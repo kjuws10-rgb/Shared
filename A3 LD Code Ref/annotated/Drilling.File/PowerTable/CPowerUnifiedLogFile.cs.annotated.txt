@@ -1,0 +1,662 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: Drilling.File/PowerTable/CPowerUnifiedLogFile.cs
+Commit: c685e8bb1d4a6561222c2760cabffde8882a1e21
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.Diagnostics;
+L000001 | using System.Diagnostics; ⟦EOL⟧
+// 해설 L2: 네임스페이스 또는 자원 사용 선언입니다: using System.Globalization;
+L000002 | using System.Globalization; ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using System.Security.Cryptography;
+L000003 | using System.Security.Cryptography; ⟦EOL⟧
+// 해설 L4: 네임스페이스 또는 자원 사용 선언입니다: using System.Text;
+L000004 | using System.Text; ⟦EOL⟧
+// 해설 L5: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Interface;
+L000005 | using Drilling.Common.Interface; ⟦EOL⟧
+L000006 |  ⟦EOL⟧
+// 해설 L7: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.File.PowerTable;
+L000007 | namespace Drilling.File.PowerTable; ⟦EOL⟧
+L000008 |  ⟦EOL⟧
+// 해설 L9: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000009 | /// <summary>A bounded-line, intentionally abbreviated power log; never a lossless evidence export.</summary> ⟦EOL⟧
+// 해설 L10: 타입의 구조/상속 선언입니다: public static class CPowerUnifiedLogFile
+L000010 | public static class CPowerUnifiedLogFile ⟦EOL⟧
+// 해설 L11: 구문 블록 경계입니다.
+L000011 | { ⟦EOL⟧
+// 해설 L12: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(false, true) / 변수의 초기값을 지정합니다: Utf8 = new(false, true)
+L000012 |     private static readonly UTF8Encoding Utf8 = new(false, true); ⟦EOL⟧
+// 해설 L13: 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(5) / 변수의 초기값을 지정합니다: DefaultLockTimeout = TimeSpan.FromSeconds(5)
+L000013 |     private static readonly TimeSpan DefaultLockTimeout = TimeSpan.FromSeconds(5); ⟦EOL⟧
+// 해설 L14: 변수의 초기값을 지정합니다: FormatHeader = "# A3 Power Correction Log | CompactLog/1"
+L000014 |     public const string FormatHeader = "# A3 Power Correction Log | CompactLog/1"; ⟦EOL⟧
+// 해설 L15: 변수의 초기값을 지정합니다: MaxLineLength = 160
+L000015 |     public const int MaxLineLength = 160; ⟦EOL⟧
+// 해설 L16: 변수의 초기값을 지정합니다: LegacyFormatHeader = "# A3 Power Correction Log | TextLog/1"
+L000016 |     private const string LegacyFormatHeader = "# A3 Power Correction Log | TextLog/1"; ⟦EOL⟧
+L000017 |  ⟦EOL⟧
+// 해설 L18: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000018 |     /// <summary>A short display tag of the entire ID, not a guarantee of collision-free identity.</summary> ⟦EOL⟧
+// 해설 L19: 선언·서명/매개변수·접근 조건입니다 · string Drilling.File.PowerTable.CPowerUnifiedLogFile.GetRunTag(string)
+L000019 |     public static string GetRunTag(string runId) ⟦EOL⟧
+// 해설 L20: 구문 블록 경계입니다 · 소속 GetRunTag.
+L000020 |     { ⟦EOL⟧
+// 해설 L21: 함수·델리게이트 또는 객체 생성자를 호출합니다: ArgumentException.ThrowIfNullOrWhiteSpace(runId)
+L000021 |         ArgumentException.ThrowIfNullOrWhiteSpace(runId); ⟦EOL⟧
+// 해설 L22: 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToHexString(SHA256.HashData(Utf8.GetBytes(runId)))[..16].ToLowerInvariant() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToHexString(SHA256.HashData(Utf8.GetBytes(runId))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SHA256.HashData(Utf8.GetBytes(runId)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Utf8.GetBytes(runId) / 호출자에게 값 또는 제어를 반환합니다: return Convert.ToHexString(SHA256.HashData(Utf8.GetBytes(runId)))[..16].ToLowerInvariant();
+L000022 |         return Convert.ToHexString(SHA256.HashData(Utf8.GetBytes(runId)))[..16].ToLowerInvariant(); ⟦EOL⟧
+// 해설 L23: 구문 블록 경계입니다 · 소속 GetRunTag.
+L000023 |     } ⟦EOL⟧
+L000024 |  ⟦EOL⟧
+// 해설 L25: 선언·서명/매개변수·접근 조건입니다 · string Drilling.File.PowerTable.CPowerUnifiedLogFile.GetPath(string)
+L000025 |     public static string GetPath(string configRoot) ⟦EOL⟧
+// 해설 L26: 구문 블록 경계입니다 · 소속 GetPath.
+L000026 |     { ⟦EOL⟧
+// 해설 L27: 함수·델리게이트 또는 객체 생성자를 호출합니다: ArgumentException.ThrowIfNullOrWhiteSpace(configRoot)
+L000027 |         ArgumentException.ThrowIfNullOrWhiteSpace(configRoot); ⟦EOL⟧
+// 해설 L28: 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetDirectoryName(Path.TrimEndingDirectorySeparator(Path.GetFullPath(configRoot))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.TrimEndingDirectorySeparator(Path.GetFullPath(configRoot)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetFullPath(configRoot) / 지역 변수를 선언합니다: var directory = Path.GetDirectoryName(Path.TrimEndingDirectorySeparator(Path.GetFullPath(configRoot))) ?? throw new ArgumentException("Config 상위 폴더를 확인할 수 없습니다.", nameof(configRoot)); / 변수의 초기값을 지정합니다: directory = Path.GetDirectoryName(Path.TrimEndingDirector
+L000028 |         var directory = Path.GetDirectoryName(Path.TrimEndingDirectorySeparator(Path.GetFullPath(configRoot))) ⟦EOL⟧
+// 해설 L29: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentException("Config 상위 폴더를 확인할 수 없습니다.", nameof(configRoot)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(configRoot) / 예외를 발생/전달합니다: throw new ArgumentException("Config 상위 폴더를 확인할 수 없습니다.", nameof(configRoot))
+L000029 |             ?? throw new ArgumentException("Config 상위 폴더를 확인할 수 없습니다.", nameof(configRoot)); ⟦EOL⟧
+// 해설 L30: 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(directory, "Log", "PowerMeasure", "PowerCorrection.log") / 호출자에게 값 또는 제어를 반환합니다: return Path.Combine(directory, "Log", "PowerMeasure", "PowerCorrection.log");
+L000030 |         return Path.Combine(directory, "Log", "PowerMeasure", "PowerCorrection.log"); ⟦EOL⟧
+// 해설 L31: 구문 블록 경계입니다 · 소속 GetPath.
+L000031 |     } ⟦EOL⟧
+L000032 |  ⟦EOL⟧
+// 해설 L33: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000033 |     /// <summary> ⟦EOL⟧
+// 해설 L34: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000034 |     /// Appends one preformatted batch while holding both an inter-process mutex and the file's write handle. ⟦EOL⟧
+// 해설 L35: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000035 |     /// A caught write/flush failure truncates to the preceding length when the filesystem permits it. ⟦EOL⟧
+// 해설 L36: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000036 |     /// This is not crash/power-loss atomicity; an interrupted or externally edited file is never repaired silently. ⟦EOL⟧
+// 해설 L37: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000037 |     /// </summary> ⟦EOL⟧
+// 해설 L38: 선언·서명/매개변수·접근 조건입니다 · string Drilling.File.PowerTable.CPowerUnifiedLogFile.Append(string, Drilling.Common.Interface.ST_POWER_MEASURE_REPORT, System.TimeSpan?)
+L000038 |     public static string Append(string configRoot, ST_POWER_MEASURE_REPORT report, TimeSpan? lockTimeout = null) ⟦EOL⟧
+// 해설 L39: 구문 블록 경계입니다 · 소속 Append.
+L000039 |     { ⟦EOL⟧
+// 해설 L40: 함수·델리게이트 또는 객체 생성자를 호출합니다: ArgumentNullException.ThrowIfNull(report)
+L000040 |         ArgumentNullException.ThrowIfNull(report); ⟦EOL⟧
+// 해설 L41: 함수·델리게이트 또는 객체 생성자를 호출합니다: ArgumentNullException.ThrowIfNull(report.Snapshot)
+L000041 |         ArgumentNullException.ThrowIfNull(report.Snapshot); ⟦EOL⟧
+// 해설 L42: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(report.Snapshot.RunId) / 조건에 따라 분기합니다: if (string.IsNullOrWhiteSpace(report.Snapshot.RunId))
+L000042 |         if (string.IsNullOrWhiteSpace(report.Snapshot.RunId)) ⟦EOL⟧
+// 해설 L43: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("파워 보정 로그에는 비어 있지 않은 RunId가 필요합니다.") / 예외를 발생/전달합니다: throw new InvalidDataException("파워 보정 로그에는 비어 있지 않은 RunId가 필요합니다.");
+L000043 |             throw new InvalidDataException("파워 보정 로그에는 비어 있지 않은 RunId가 필요합니다."); ⟦EOL⟧
+// 해설 L44: 지역 변수를 선언합니다: var timeout = lockTimeout ?? DefaultLockTimeout; / 변수의 초기값을 지정합니다: timeout = lockTimeout ?? DefaultLockTimeout
+L000044 |         var timeout = lockTimeout ?? DefaultLockTimeout; ⟦EOL⟧
+// 해설 L45: 조건에 따라 분기합니다: if (timeout <= TimeSpan.Zero || timeout.TotalMilliseconds > int.MaxValue)
+L000045 |         if (timeout <= TimeSpan.Zero || timeout.TotalMilliseconds > int.MaxValue) ⟦EOL⟧
+// 해설 L46: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentOutOfRangeException(nameof(lockTimeout), "로그 잠금 대기는 유한한 양수여야 합니다.") / 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(lockTimeout) / 예외를 발생/전달합니다: throw new ArgumentOutOfRangeException(nameof(lockTimeout), "로그 잠금 대기는 유한한 양수여야 합니다.");
+L000046 |             throw new ArgumentOutOfRangeException(nameof(lockTimeout), "로그 잠금 대기는 유한한 양수여야 합니다."); ⟦EOL⟧
+L000047 |  ⟦EOL⟧
+// 해설 L48: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetPath(configRoot) / 지역 변수를 선언합니다: var path = GetPath(configRoot); / 변수의 초기값을 지정합니다: path = GetPath(configRoot)
+L000048 |         var path = GetPath(configRoot); ⟦EOL⟧
+// 해설 L49: 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildBatch(report) / 지역 변수를 선언합니다: var batch = BuildBatch(report); / 변수의 초기값을 지정합니다: batch = BuildBatch(report)
+L000049 |         var batch = BuildBatch(report); // Validate/format every row before creating or changing the log. ⟦EOL⟧
+// 해설 L50: 조건에 따라 분기합니다: if (batch.Length == 0) / 호출자에게 값 또는 제어를 반환합니다: return path;
+L000050 |         if (batch.Length == 0) return path; ⟦EOL⟧
+// 해설 L51: 함수·델리게이트 또는 객체 생성자를 호출합니다: Utf8.GetBytes(batch) / 지역 변수를 선언합니다: var payload = Utf8.GetBytes(batch); / 변수의 초기값을 지정합니다: payload = Utf8.GetBytes(batch)
+L000051 |         var payload = Utf8.GetBytes(batch); ⟦EOL⟧
+// 해설 L52: 함수·델리게이트 또는 객체 생성자를 호출합니다: Stopwatch.StartNew() / 지역 변수를 선언합니다: var clock = Stopwatch.StartNew(); / 변수의 초기값을 지정합니다: clock = Stopwatch.StartNew()
+L000052 |         var clock = Stopwatch.StartNew(); ⟦EOL⟧
+// 해설 L53: 함수·델리게이트 또는 객체 생성자를 호출합니다: OperatingSystem.IsWindows() / 함수·델리게이트 또는 객체 생성자를 호출합니다: path.ToUpperInvariant() / 조건에 따라 결과식을 선택합니다: OperatingSystem.IsWindows() ? path.ToUpperInvariant() : path / 지역 변수를 선언합니다: var identity = OperatingSystem.IsWindows() ? path.ToUpperInvariant() : path; / 변수의 초기값을 지정합니다: identity = OperatingSystem.IsWindows() ? path.ToUpperInvariant() : path
+L000053 |         var identity = OperatingSystem.IsWindows() ? path.ToUpperInvariant() : path; ⟦EOL⟧
+// 해설 L54: 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToHexString(SHA256.HashData(Utf8.GetBytes(identity))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SHA256.HashData(Utf8.GetBytes(identity)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Utf8.GetBytes(identity) / 지역 변수를 선언합니다: var hash = Convert.ToHexString(SHA256.HashData(Utf8.GetBytes(identity))); / 변수의 초기값을 지정합니다: hash = Convert.ToHexString(SHA256.HashData(Utf8.GetBytes(identity)))
+L000054 |         var hash = Convert.ToHexString(SHA256.HashData(Utf8.GetBytes(identity))); ⟦EOL⟧
+// 해설 L55: 함수·델리게이트 또는 객체 생성자를 호출합니다: OperatingSystem.IsWindows() / 조건에 따라 결과식을 선택합니다: OperatingSystem.IsWindows() ? @"Global\" : "" / 지역 변수를 선언합니다: var mutexName = (OperatingSystem.IsWindows() ? @"Global\" : "") + "A3PowerCorrection_" + hash; / 변수의 초기값을 지정합니다: mutexName = (OperatingSystem.IsWindows() ? @"Global\" : "") + "A3PowerCorrection_" + hash
+L000055 |         var mutexName = (OperatingSystem.IsWindows() ? @"Global\" : "") + "A3PowerCorrection_" + hash; ⟦EOL⟧
+// 해설 L56: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Mutex(false, mutexName) / 정리할 자원을 선언합니다: using var mutex = new Mutex(false, mutexName); / 변수의 초기값을 지정합니다: mutex = new Mutex(false, mutexName)
+L000056 |         using var mutex = new Mutex(false, mutexName); ⟦EOL⟧
+// 해설 L57: 지역 변수를 선언합니다: var owned = false; / 변수의 초기값을 지정합니다: owned = false
+L000057 |         var owned = false; ⟦EOL⟧
+// 해설 L58: 예외 처리 범위입니다: try
+L000058 |         try ⟦EOL⟧
+// 해설 L59: 구문 블록 경계입니다 · 소속 Append.
+L000059 |         { ⟦EOL⟧
+// 해설 L60: 값을 대상에 대입합니다: owned = mutex.WaitOne(Remaining(timeout, clock)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: mutex.WaitOne(Remaining(timeout, clock)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Remaining(timeout, clock) / 예외 처리 범위입니다: try
+L000060 |             try { owned = mutex.WaitOne(Remaining(timeout, clock)); } ⟦EOL⟧
+// 해설 L61: 값을 대상에 대입합니다: owned = true / 지정 예외를 처리합니다: catch (AbandonedMutexException)
+L000061 |             catch (AbandonedMutexException) { owned = true; } ⟦EOL⟧
+// 해설 L62: 함수·델리게이트 또는 객체 생성자를 호출합니다: LockTimeout(path) / 조건에 따라 분기합니다: if (!owned) / 예외를 발생/전달합니다: throw LockTimeout(path);
+L000062 |             if (!owned) throw LockTimeout(path); ⟦EOL⟧
+// 해설 L63: 함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.CreateDirectory(Path.GetDirectoryName(path)!) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetDirectoryName(path)
+L000063 |             Directory.CreateDirectory(Path.GetDirectoryName(path)!); ⟦EOL⟧
+// 해설 L64: 함수·델리게이트 또는 객체 생성자를 호출합니다: OpenForAppend(path, timeout, clock) / 정리할 자원을 선언합니다: using var stream = OpenForAppend(path, timeout, clock); / 변수의 초기값을 지정합니다: stream = OpenForAppend(path, timeout, clock)
+L000064 |             using var stream = OpenForAppend(path, timeout, clock); ⟦EOL⟧
+// 해설 L65: 지역 변수를 선언합니다: var originalLength = stream.Length; / 변수의 초기값을 지정합니다: originalLength = stream.Length
+L000065 |             var originalLength = stream.Length; ⟦EOL⟧
+// 해설 L66: 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateExistingFile(stream, path) / 조건에 따라 분기합니다: if (originalLength > 0)
+L000066 |             if (originalLength > 0) ValidateExistingFile(stream, path); ⟦EOL⟧
+// 해설 L67: 값을 대상에 대입합니다: stream.Position = originalLength
+L000067 |             stream.Position = originalLength; ⟦EOL⟧
+// 해설 L68: 예외 처리 범위입니다: try
+L000068 |             try ⟦EOL⟧
+// 해설 L69: 구문 블록 경계입니다 · 소속 Append.
+L000069 |             { ⟦EOL⟧
+// 해설 L70: 함수·델리게이트 또는 객체 생성자를 호출합니다: stream.Write(Utf8.GetBytes(FormatHeader + "\r\n")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Utf8.GetBytes(FormatHeader + "\r\n") / 조건에 따라 분기합니다: if (originalLength == 0)
+L000070 |                 if (originalLength == 0) stream.Write(Utf8.GetBytes(FormatHeader + "\r\n")); ⟦EOL⟧
+// 해설 L71: 함수·델리게이트 또는 객체 생성자를 호출합니다: stream.Write(payload)
+L000071 |                 stream.Write(payload); ⟦EOL⟧
+// 해설 L72: 함수·델리게이트 또는 객체 생성자를 호출합니다: stream.Flush(flushToDisk: true)
+L000072 |                 stream.Flush(flushToDisk: true); ⟦EOL⟧
+// 해설 L73: 구문 블록 경계입니다 · 소속 Append.
+L000073 |             } ⟦EOL⟧
+// 해설 L74: 지정 예외를 처리합니다: catch (Exception appendError)
+L000074 |             catch (Exception appendError) ⟦EOL⟧
+// 해설 L75: 구문 블록 경계입니다 · 소속 Append.
+L000075 |             { ⟦EOL⟧
+// 해설 L76: 예외 처리 범위입니다: try
+L000076 |                 try ⟦EOL⟧
+// 해설 L77: 구문 블록 경계입니다 · 소속 Append.
+L000077 |                 { ⟦EOL⟧
+// 해설 L78: 함수·델리게이트 또는 객체 생성자를 호출합니다: stream.SetLength(originalLength)
+L000078 |                     stream.SetLength(originalLength); ⟦EOL⟧
+// 해설 L79: 함수·델리게이트 또는 객체 생성자를 호출합니다: stream.Flush(flushToDisk: true)
+L000079 |                     stream.Flush(flushToDisk: true); ⟦EOL⟧
+// 해설 L80: 구문 블록 경계입니다 · 소속 Append.
+L000080 |                 } ⟦EOL⟧
+// 해설 L81: 지정 예외를 처리합니다: catch (Exception rollbackError)
+L000081 |                 catch (Exception rollbackError) ⟦EOL⟧
+// 해설 L82: 구문 블록 경계입니다 · 소속 Append.
+L000082 |                 { ⟦EOL⟧
+// 해설 L83: 함수·델리게이트 또는 객체 생성자를 호출합니다: new IOException($"파워 보정 로그 추가와 기존 길이 복원이 모두 실패했습니다. 자동 재시도 전에 파일을 확인해 주세요: {path}", new AggregateException(appendError, rollbackError)) / 지역 변수를 선언합니다: var error = new IOException($"파워 보정 로그 추가와 기존 길이 복원이 모두 실패했습니다. 자동 재시도 전에 파일을 확인해 주세요: {path}", new AggregateException(appendError, rollbackError)); / 변수의 초기값을 지정합니다: error = new IOException($"파워 보정 로그 추가와 기존 길이 복원이 모두 실패했습니다. 자동 재시도 전에 파일을 확인해 주세요: {path}", new AggregateException(appendError, rollbackError))
+L000083 |                     var error = new IOException($"파워 보정 로그 추가와 기존 길이 복원이 모두 실패했습니다. 자동 재시도 전에 파일을 확인해 주세요: {path}", ⟦EOL⟧
+// 해설 L84: 함수·델리게이트 또는 객체 생성자를 호출합니다: new AggregateException(appendError, rollbackError)
+L000084 |                         new AggregateException(appendError, rollbackError)); ⟦EOL⟧
+// 해설 L85: 값을 대상에 대입합니다: error.Data["PowerLogRollbackFailed"] = true
+L000085 |                     error.Data["PowerLogRollbackFailed"] = true; ⟦EOL⟧
+// 해설 L86: 예외를 발생/전달합니다: throw error;
+L000086 |                     throw error; ⟦EOL⟧
+// 해설 L87: 구문 블록 경계입니다 · 소속 Append.
+L000087 |                 } ⟦EOL⟧
+// 해설 L88: 함수·델리게이트 또는 객체 생성자를 호출합니다: new IOException($"파워 보정 로그 추가에 실패하여 기존 길이로 복원했습니다: {path}", appendError) / 예외를 발생/전달합니다: throw new IOException($"파워 보정 로그 추가에 실패하여 기존 길이로 복원했습니다: {path}", appendError);
+L000088 |                 throw new IOException($"파워 보정 로그 추가에 실패하여 기존 길이로 복원했습니다: {path}", appendError); ⟦EOL⟧
+// 해설 L89: 구문 블록 경계입니다 · 소속 Append.
+L000089 |             } ⟦EOL⟧
+// 해설 L90: 구문 블록 경계입니다 · 소속 Append.
+L000090 |         } ⟦EOL⟧
+// 해설 L91: 함수·델리게이트 또는 객체 생성자를 호출합니다: mutex.ReleaseMutex() / 종료 정리 구간입니다: finally / 조건에 따라 분기합니다: if (owned)
+L000091 |         finally { if (owned) mutex.ReleaseMutex(); } ⟦EOL⟧
+// 해설 L92: 호출자에게 값 또는 제어를 반환합니다: return path;
+L000092 |         return path; ⟦EOL⟧
+// 해설 L93: 구문 블록 경계입니다 · 소속 Append.
+L000093 |     } ⟦EOL⟧
+L000094 |  ⟦EOL⟧
+// 해설 L95: 선언·서명/매개변수·접근 조건입니다 · string Drilling.File.PowerTable.CPowerUnifiedLogFile.BuildBatch(Drilling.Common.Interface.ST_POWER_MEASURE_REPORT)
+L000095 |     private static string BuildBatch(ST_POWER_MEASURE_REPORT report) ⟦EOL⟧
+// 해설 L96: 구문 블록 경계입니다 · 소속 BuildBatch.
+L000096 |     { ⟦EOL⟧
+// 해설 L97: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CompactLines(report) / 지역 변수를 선언합니다: var lines = new CompactLines(report); / 변수의 초기값을 지정합니다: lines = new CompactLines(report)
+L000097 |         var lines = new CompactLines(report); ⟦EOL⟧
+// 해설 L98: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000098 |         // The caller controls incremental batches. No cross-run or cross-process context cache is used. ⟦EOL⟧
+// 해설 L99: 함수·델리게이트 또는 객체 생성자를 호출합니다: report.Lifecycle.Any(item => item.Sequence == 1) / 조건에 따라 분기합니다: if (report.IncludeHeadResults || report.Lifecycle.Any(item => item.Sequence == 1))
+L000099 |         if (report.IncludeHeadResults || report.Lifecycle.Any(item => item.Sequence == 1)) ⟦EOL⟧
+// 해설 L100: 구문 블록 경계입니다 · 소속 BuildBatch.
+L000100 |         { ⟦EOL⟧
+// 해설 L101: 함수·델리게이트 또는 객체 생성자를 호출합니다: lines.Add(report.StartedAt, null, "기준", report.StartedAt.ToLocalTime().ToString("yyyy-MM-dd zzz", CultureInfo.InvariantCulture) + $" v{CPowerMeasureEvidence.SchemaVersion} 반올림:G7·각도4자리") / 함수·델리게이트 또는 객체 생성자를 호출합니다: report.StartedAt.ToLocalTime().ToString("yyyy-MM-dd zzz", CultureInfo.InvariantCulture) / 함수·델리게이트 또는 객체 생성자를 호출합니다: report.StartedAt.ToLocalTime()
+L000101 |             lines.Add(report.StartedAt, null, "기준", report.StartedAt.ToLocalTime().ToString("yyyy-MM-dd zzz", CultureInfo.InvariantCulture) ⟦EOL⟧
+// 해설 L102: 선언·서명/매개변수·접근 조건입니다 · string Drilling.File.PowerTable.CPowerUnifiedLogFile.BuildBatch(Drilling.Common.Interface.ST_POWER_MEASURE_REPORT)
+L000102 |                 + $" v{CPowerMeasureEvidence.SchemaVersion} 반올림:G7·각도4자리"); ⟦EOL⟧
+// 해설 L103: 함수·델리게이트 또는 객체 생성자를 호출합니다: lines.Add(report.StartedAt, null, "ID", report.Snapshot.RunId)
+L000103 |             lines.Add(report.StartedAt, null, "ID", report.Snapshot.RunId); ⟦EOL⟧
+// 해설 L104: 함수·델리게이트 또는 객체 생성자를 호출합니다: lines.Add(report.StartedAt, null, "모델", report.RecipeId.Length == 0 ? "(미지정)" : report.RecipeId) / 조건에 따라 결과식을 선택합니다: report.RecipeId.Length == 0 ? "(미지정)" : report.RecipeId
+L000104 |             lines.Add(report.StartedAt, null, "모델", report.RecipeId.Length == 0 ? "(미지정)" : report.RecipeId); ⟦EOL⟧
+// 해설 L105: 함수·델리게이트 또는 객체 생성자를 호출합니다: lines.Add(report.StartedAt, null, "경로", report.Source + " / " + report.Trigger)
+L000105 |             lines.Add(report.StartedAt, null, "경로", report.Source + " / " + report.Trigger); ⟦EOL⟧
+// 해설 L106: 구문 블록 경계입니다 · 소속 BuildBatch.
+L000106 |         } ⟦EOL⟧
+// 해설 L107: 함수·델리게이트 또는 객체 생성자를 호출합니다: new HashSet<(int Head, string Event, string Detail)>() / 지역 변수를 선언합니다: var causes = new HashSet<(int Head, string Event, string Detail)>(); / 변수의 초기값을 지정합니다: causes = new HashSet<(int Head, string Event, string Detail)>()
+L000107 |         var causes = new HashSet<(int Head, string Event, string Detail)>(); ⟦EOL⟧
+// 해설 L108: 함수·델리게이트 또는 객체 생성자를 호출합니다: new HashSet<(int Head, string Detail)>() / 지역 변수를 선언합니다: var explained = new HashSet<(int Head, string Detail)>(); / 변수의 초기값을 지정합니다: explained = new HashSet<(int Head, string Detail)>()
+L000108 |         var explained = new HashSet<(int Head, string Detail)>(); ⟦EOL⟧
+// 해설 L109: 조건에 따라 분기합니다: if (report.IncludeHeadResults)
+L000109 |         if (report.IncludeHeadResults) ⟦EOL⟧
+// 해설 L110: 구문 블록 경계입니다 · 소속 BuildBatch.
+L000110 |         { ⟦EOL⟧
+// 해설 L111: 컬렉션 요소를 순회합니다: foreach (var head in report.Snapshot.Heads)
+L000111 |             foreach (var head in report.Snapshot.Heads) ⟦EOL⟧
+// 해설 L112: 구문 블록 경계입니다 · 소속 BuildBatch.
+L000112 |             { ⟦EOL⟧
+// 해설 L113: 함수·델리게이트 또는 객체 생성자를 호출합니다: report.Simulation.TryGetValue(head.Target.HeadNo, out var simulation) / 조건에 따라 분기합니다: if (!report.Simulation.TryGetValue(head.Target.HeadNo, out var simulation))
+L000113 |                 if (!report.Simulation.TryGetValue(head.Target.HeadNo, out var simulation)) ⟦EOL⟧
+// 해설 L114: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"HEAD {head.Target.HeadNo:00}의 Simulation 구분이 없습니다.") / 예외를 발생/전달합니다: throw new InvalidDataException($"HEAD {head.Target.HeadNo:00}의 Simulation 구분이 없습니다.");
+L000114 |                     throw new InvalidDataException($"HEAD {head.Target.HeadNo:00}의 Simulation 구분이 없습니다."); ⟦EOL⟧
+// 해설 L115: 함수·델리게이트 또는 객체 생성자를 호출합니다: head.Trace.FirstOrDefault(item => item.Event == "START") / 지역 변수를 선언합니다: var start = head.Trace.FirstOrDefault(item => item.Event == "START"); / 변수의 초기값을 지정합니다: start = head.Trace.FirstOrDefault(item => item.Event == "START")
+L000115 |                 var start = head.Trace.FirstOrDefault(item => item.Event == "START"); ⟦EOL⟧
+// 해설 L116: 지역 변수를 선언합니다: var monitor = report.Source == "MONITOR_POWER_TUNE"; / 변수의 초기값을 지정합니다: monitor = report.Source == "MONITOR_POWER_TUNE"
+L000116 |                 var monitor = report.Source == "MONITOR_POWER_TUNE"; ⟦EOL⟧
+// 해설 L117: 조건에 따라 결과식을 선택합니다: monitor ? head.Trace.FirstOrDefault(item => item.Event == "INITIAL_POSITION")?.RequestedAngle : start?.Start?.Angle ?? start?.ActualAngle / 지역 변수를 선언합니다: var initial = head.InitialAngle ?? (monitor ? head.Trace.FirstOrDefault(item => item.Event == "INITIAL_POSITION")?.RequestedAngle : start?.Start?.Angle ?? start?.ActualAngle); / 변수의 초기값을 지정합니다: initial = head.InitialAngle ?? (monitor ? head.Trace.FirstOrDefault(item => item.Event == "INITIAL_POSITION")?.RequestedAngle : start?.Start?.Angle ?? start?.ActualAngle)
+L000117 |                 var initial = head.InitialAngle ?? (monitor ⟦EOL⟧
+// 해설 L118: 함수·델리게이트 또는 객체 생성자를 호출합니다: head.Trace.FirstOrDefault(item => item.Event == "INITIAL_POSITION")
+L000118 |                     ? head.Trace.FirstOrDefault(item => item.Event == "INITIAL_POSITION")?.RequestedAngle ⟦EOL⟧
+// 해설 L119: 선언·서명/매개변수·접근 조건입니다 · string Drilling.File.PowerTable.CPowerUnifiedLogFile.BuildBatch(Drilling.Common.Interface.ST_POWER_MEASURE_REPORT)
+L000119 |                     : start?.Start?.Angle ?? start?.ActualAngle); ⟦EOL⟧
+// 해설 L120: 조건에 따라 결과식을 선택합니다: monitor || start?.Start?.Angle.HasValue == true ? "시작요청" : "시작확인" / 지역 변수를 선언합니다: var basis = monitor || start?.Start?.Angle.HasValue == true ? "시작요청" : "시작확인"; / 변수의 초기값을 지정합니다: basis = monitor || start?.Start?.Angle.HasValue == true ? "시작요청" : "시작확인"
+L000120 |                 var basis = monitor || start?.Start?.Angle.HasValue == true ? "시작요청" : "시작확인"; ⟦EOL⟧
+// 해설 L121: 지역 변수를 선언합니다: var options = head.Target.Options; / 변수의 초기값을 지정합니다: options = head.Target.Options
+L000121 |                 var options = head.Target.Options; ⟦EOL⟧
+// 해설 L122: 함수·델리게이트 또는 객체 생성자를 호출합니다: lines.Add(start?.AtUtc ?? report.StartedAt, head.Target.HeadNo, "시작", $"센서{head.Target.PowerMeterNo} SIM={(simulation ? "Y" : "N")} 목표{N(head.Target.TargetPower)}W 허용±{N(options.Tolerance)}W " + $"{basis}{A(initial)} {op…
+L000122 |                 lines.Add(start?.AtUtc ?? report.StartedAt, head.Target.HeadNo, "시작", ⟦EOL⟧
+// 해설 L123: 함수·델리게이트 또는 객체 생성자를 호출합니다: N(head.Target.TargetPower) / 함수·델리게이트 또는 객체 생성자를 호출합니다: N(options.Tolerance) / 조건에 따라 결과식을 선택합니다: simulation ? "Y" : "N"
+L000123 |                     $"센서{head.Target.PowerMeterNo} SIM={(simulation ? "Y" : "N")} 목표{N(head.Target.TargetPower)}W 허용±{N(options.Tolerance)}W " ⟦EOL⟧
+// 해설 L124: 함수·델리게이트 또는 객체 생성자를 호출합니다: A(initial)
+L000124 |                     + $"{basis}{A(initial)} {options.Mode} 평균{options.MeasureCount}회"); ⟦EOL⟧
+// 해설 L125: 구문 블록 경계입니다 · 소속 BuildBatch.
+L000125 |             } ⟦EOL⟧
+// 해설 L126: 함수·델리게이트 또는 객체 생성자를 호출합니다: report.Snapshot.Heads.SelectMany(head => head.Trace.Select(trace => (head, trace))) .OrderBy(item => item.trace.Sequence) / 함수·델리게이트 또는 객체 생성자를 호출합니다: report.Snapshot.Heads.SelectMany(head => head.Trace.Select(trace => (head, trace))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: head.Trace.Select(trace => (head, trace)) / 컬렉션 요소를 순회합니다: foreach (var item in report.Snapshot.Heads.SelectMany(head => head.Trace.Select(trace => (head, trace))) .OrderBy(item => item.trace.Sequence))
+L000126 |             foreach (var item in report.Snapshot.Heads.SelectMany(head => head.Trace.Select(trace => (head, trace))) ⟦EOL⟧
+// 해설 L127: 선언·서명/매개변수·접근 조건입니다 · string Drilling.File.PowerTable.CPowerUnifiedLogFile.BuildBatch(Drilling.Common.Interface.ST_POWER_MEASURE_REPORT)
+L000127 |                          .OrderBy(item => item.trace.Sequence)) ⟦EOL⟧
+// 해설 L128: 구문 블록 경계입니다 · 소속 BuildBatch.
+L000128 |             { ⟦EOL⟧
+// 해설 L129: 지역 변수를 선언합니다: var trace = item.trace; / 변수의 초기값을 지정합니다: trace = item.trace
+L000129 |                 var trace = item.trace; ⟦EOL⟧
+// 해설 L130: 조건에 따라 분기합니다: if (trace.RunId != report.Snapshot.RunId || trace.HeadNo != item.head.Target.HeadNo)
+L000130 |                 if (trace.RunId != report.Snapshot.RunId || trace.HeadNo != item.head.Target.HeadNo) ⟦EOL⟧
+// 해설 L131: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("파워 보정 Trace의 RunId/Head가 결과 Snapshot과 다릅니다.") / 예외를 발생/전달합니다: throw new InvalidDataException("파워 보정 Trace의 RunId/Head가 결과 Snapshot과 다릅니다.");
+L000131 |                     throw new InvalidDataException("파워 보정 Trace의 RunId/Head가 결과 Snapshot과 다릅니다."); ⟦EOL⟧
+// 해설 L132: 조건에 따라 분기합니다: if (trace.Event == "MEASURED" && trace.Measurement is { } sample)
+L000132 |                 if (trace.Event == "MEASURED" && trace.Measurement is { } sample) ⟦EOL⟧
+// 해설 L133: 구문 블록 경계입니다 · 소속 BuildBatch.
+L000133 |                 { ⟦EOL⟧
+// 해설 L134: 지역 변수를 선언합니다: var requested = trace.RequestedAngle ?? sample.RequestedAngle; / 변수의 초기값을 지정합니다: requested = trace.RequestedAngle ?? sample.RequestedAngle
+L000134 |                     var requested = trace.RequestedAngle ?? sample.RequestedAngle; ⟦EOL⟧
+// 해설 L135: 조건에 따라 결과식을 선택합니다: trace.ReferenceAngleBasis == "REQUESTED_SETPOINT" ? $"요청{A(requested)} 관측{A(trace.ActualAngle)}" : requested.HasValue && requested != trace.ActualAngle ? $"요청{A(requested)} 확인{A(trace.ActualAngle)}" : "확인" + A(trace.ActualAngle) / 지역 변수를 선언합니다: var position = trace.ReferenceAngleBasis == "REQUESTED_SETPOINT" ? $"요청{A(requested)} 관측{A(trace.ActualAngle)}" : requested.HasValue && requested != trace.ActualAngle ? $"요청{A(requested)} 확인{A(trace.ActualAngle)}" : "확인" + A(trace / 변수의 초기값을 지정합니다: position = trace.ReferenceA
+L000135 |                     var position = trace.ReferenceAngleBasis == "REQUESTED_SETPOINT" ⟦EOL⟧
+// 해설 L136: 함수·델리게이트 또는 객체 생성자를 호출합니다: A(requested) / 함수·델리게이트 또는 객체 생성자를 호출합니다: A(trace.ActualAngle)
+L000136 |                         ? $"요청{A(requested)} 관측{A(trace.ActualAngle)}" ⟦EOL⟧
+// 해설 L137: 조건에 따라 결과식을 선택합니다: requested.HasValue && requested != trace.ActualAngle ? $"요청{A(requested)} 확인{A(trace.ActualAngle)}" : "확인" + A(trace.ActualAngle)
+L000137 |                         : requested.HasValue && requested != trace.ActualAngle ⟦EOL⟧
+// 해설 L138: 함수·델리게이트 또는 객체 생성자를 호출합니다: A(requested) / 함수·델리게이트 또는 객체 생성자를 호출합니다: A(trace.ActualAngle)
+L000138 |                             ? $"요청{A(requested)} 확인{A(trace.ActualAngle)}" : "확인" + A(trace.ActualAngle); ⟦EOL⟧
+// 해설 L139: 함수·델리게이트 또는 객체 생성자를 호출합니다: lines.Add(trace.AtUtc, trace.HeadNo, "측정", $"{sample.Attempt}회 목표{N(trace.TargetPower)}W 평균{N(sample.Power)}W Δ{S(sample.Error)}W {sample.Result} {position}")
+L000139 |                     lines.Add(trace.AtUtc, trace.HeadNo, "측정", ⟦EOL⟧
+// 해설 L140: 함수·델리게이트 또는 객체 생성자를 호출합니다: N(trace.TargetPower) / 함수·델리게이트 또는 객체 생성자를 호출합니다: N(sample.Power) / 함수·델리게이트 또는 객체 생성자를 호출합니다: S(sample.Error)
+L000140 |                         $"{sample.Attempt}회 목표{N(trace.TargetPower)}W 평균{N(sample.Power)}W Δ{S(sample.Error)}W {sample.Result} {position}"); ⟦EOL⟧
+// 해설 L141: 구문 블록 경계입니다 · 소속 BuildBatch.
+L000141 |                 } ⟦EOL⟧
+// 해설 L142: 앞 조건이 거짓인 경로입니다: else / 조건에 따라 분기합니다: if (trace.Event == "CORRECTION_DECISION" && trace.Decision is { } decision)
+L000142 |                 else if (trace.Event == "CORRECTION_DECISION" && trace.Decision is { } decision) ⟦EOL⟧
+// 해설 L143: 함수·델리게이트 또는 객체 생성자를 호출합니다: lines.Add(trace.AtUtc, trace.HeadNo, "계산", DecisionText(decision, trace.ReferenceAngleBasis)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: DecisionText(decision, trace.ReferenceAngleBasis)
+L000143 |                     lines.Add(trace.AtUtc, trace.HeadNo, "계산", DecisionText(decision, trace.ReferenceAngleBasis)); ⟦EOL⟧
+// 해설 L144: 앞 조건이 거짓인 경로입니다: else / 조건에 따라 분기합니다: if (trace.Event is "HEAD_ERROR" or "HEAD_STOPPED" or "HEAD_NG")
+L000144 |                 else if (trace.Event is "HEAD_ERROR" or "HEAD_STOPPED" or "HEAD_NG") ⟦EOL⟧
+// 해설 L145: 구문 블록 경계입니다 · 소속 BuildBatch.
+L000145 |                 { ⟦EOL⟧
+// 해설 L146: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000146 |                     // Keep distinct sensor and later OFF/Finish failures, even when Head.Message was overwritten. ⟦EOL⟧
+// 해설 L147: 함수·델리게이트 또는 객체 생성자를 호출합니다: causes.Add((trace.HeadNo, trace.Event, trace.Detail)) / 조건에 따라 분기합니다: if (causes.Add((trace.HeadNo, trace.Event, trace.Detail)))
+L000147 |                     if (causes.Add((trace.HeadNo, trace.Event, trace.Detail))) ⟦EOL⟧
+// 해설 L148: 함수·델리게이트 또는 객체 생성자를 호출합니다: lines.Add(trace.AtUtc, trace.HeadNo, "오류", trace.Event + ": " + trace.Detail)
+L000148 |                         lines.Add(trace.AtUtc, trace.HeadNo, "오류", trace.Event + ": " + trace.Detail); ⟦EOL⟧
+// 해설 L149: 함수·델리게이트 또는 객체 생성자를 호출합니다: explained.Add((trace.HeadNo, trace.Detail))
+L000149 |                     explained.Add((trace.HeadNo, trace.Detail)); ⟦EOL⟧
+// 해설 L150: 구문 블록 경계입니다 · 소속 BuildBatch.
+L000150 |                 } ⟦EOL⟧
+// 해설 L151: 함수·델리게이트 또는 객체 생성자를 호출합니다: SuppressedTrace(trace.Event) / 앞 조건이 거짓인 경로입니다: else / 조건에 따라 분기합니다: if (!SuppressedTrace(trace.Event))
+L000151 |                 else if (!SuppressedTrace(trace.Event)) ⟦EOL⟧
+// 해설 L152: 함수·델리게이트 또는 객체 생성자를 호출합니다: lines.Add(trace.AtUtc, trace.HeadNo, "상태", trace.Event + ": " + trace.Detail)
+L000152 |                     lines.Add(trace.AtUtc, trace.HeadNo, "상태", trace.Event + ": " + trace.Detail); ⟦EOL⟧
+// 해설 L153: 구문 블록 경계입니다 · 소속 BuildBatch.
+L000153 |             } ⟦EOL⟧
+// 해설 L154: 컬렉션 요소를 순회합니다: foreach (var head in report.Snapshot.Heads)
+L000154 |             foreach (var head in report.Snapshot.Heads) ⟦EOL⟧
+// 해설 L155: 구문 블록 경계입니다 · 소속 BuildBatch.
+L000155 |             { ⟦EOL⟧
+// 해설 L156: 함수·델리게이트 또는 객체 생성자를 호출합니다: head.Samples.LastOrDefault() / 지역 변수를 선언합니다: var last = head.Samples.LastOrDefault(); / 변수의 초기값을 지정합니다: last = head.Samples.LastOrDefault()
+L000156 |                 var last = head.Samples.LastOrDefault(); ⟦EOL⟧
+// 해설 L157: 지역 변수를 선언합니다: var table = head.TableState switch { "NOT_APPLICABLE" => "N/A", "" => "미기록", _ => head.TableState }; / 값별 결과식을 선택합니다: head.TableState switch { "NOT_APPLICABLE" => "N/A", "" => "미기록", _ => head.TableState } / 변수의 초기값을 지정합니다: table = head.TableState switch { "NOT_APPLICABLE" => "N/A", "" => "미기록", _ => head.TableState }
+L000157 |                 var table = head.TableState switch { "NOT_APPLICABLE" => "N/A", "" => "미기록", _ => head.TableState }; ⟦EOL⟧
+// 해설 L158: 조건에 따라 결과식을 선택합니다: report.Source == "MONITOR_POWER_TUNE" ? $"요청{A(last?.RequestedAngle)} 관측{A(head.Angle)}" : last is null ? "최근확인" + A(head.Angle) : "측정확인" + A(last.Angle) + (head.Angle != last.Angle ? " 최근확인" + A(head.Angle) : "") / 지역 변수를 선언합니다: var position = report.Source == "MONITOR_POWER_TUNE" ? $"요청{A(last?.RequestedAngle)} 관측{A(head.Angle)}" : last is null ? "최근확인" + A(head.Angle) : "측정확인" + A(last.Angle) + (head.Angle != last.Angle ? " 최근확인" + A(head.Angle) : ""); / 변수의 초기값을 지정합니다: position = report.Source == "MONITOR_POWER_
+L000158 |                 var position = report.Source == "MONITOR_POWER_TUNE" ⟦EOL⟧
+// 해설 L159: 함수·델리게이트 또는 객체 생성자를 호출합니다: A(last?.RequestedAngle) / 함수·델리게이트 또는 객체 생성자를 호출합니다: A(head.Angle)
+L000159 |                     ? $"요청{A(last?.RequestedAngle)} 관측{A(head.Angle)}" ⟦EOL⟧
+// 해설 L160: 함수·델리게이트 또는 객체 생성자를 호출합니다: A(head.Angle) / 조건에 따라 결과식을 선택합니다: last is null ? "최근확인" + A(head.Angle) : "측정확인" + A(last.Angle) + (head.Angle != last.Angle ? " 최근확인" + A(head.Angle) : "")
+L000160 |                     : last is null ? "최근확인" + A(head.Angle) ⟦EOL⟧
+// 해설 L161: 함수·델리게이트 또는 객체 생성자를 호출합니다: A(last.Angle) / 함수·델리게이트 또는 객체 생성자를 호출합니다: A(head.Angle) / 조건에 따라 결과식을 선택합니다: head.Angle != last.Angle ? " 최근확인" + A(head.Angle) : ""
+L000161 |                     : "측정확인" + A(last.Angle) + (head.Angle != last.Angle ? " 최근확인" + A(head.Angle) : ""); ⟦EOL⟧
+// 해설 L162: 조건에 따라 결과식을 선택합니다: last is null ? $"측정없음 상태={head.State} 목표판정불가 {position} Table={table}" : !double.IsFinite(last.Power) ? $"실측무효 상태={head.State} 목표판정불가 {position} Table={table}" : $"{head.State} 평균{N(last.Power)}W Δ{S(last.Error)}W {position} Table / 지역 변수를 선언합니다: var result = last is null ? $"측정없음 상태={head.State} 목표판정불가 {position} Table={table}" : !double.IsFinite(last.Power) ? $"실측무효 상태={head.State} 목표판정불가 {position} Table={table}" : $"{head.State} 평균{N(last.Power)}W Δ{S(last.Error)}W {po / 변수의 초기값을 지정합니다: result = last is null ? $
+L000162 |                 var result = last is null ? $"측정없음 상태={head.State} 목표판정불가 {position} Table={table}" ⟦EOL⟧
+// 해설 L163: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(last.Power) / 조건에 따라 결과식을 선택합니다: !double.IsFinite(last.Power) ? $"실측무효 상태={head.State} 목표판정불가 {position} Table={table}" : $"{head.State} 평균{N(last.Power)}W Δ{S(last.Error)}W {position} Table={table}"
+L000163 |                     : !double.IsFinite(last.Power) ? $"실측무효 상태={head.State} 목표판정불가 {position} Table={table}" ⟦EOL⟧
+// 해설 L164: 함수·델리게이트 또는 객체 생성자를 호출합니다: N(last.Power) / 함수·델리게이트 또는 객체 생성자를 호출합니다: S(last.Error)
+L000164 |                     : $"{head.State} 평균{N(last.Power)}W Δ{S(last.Error)}W {position} Table={table}"; ⟦EOL⟧
+// 해설 L165: 함수·델리게이트 또는 객체 생성자를 호출합니다: lines.Add(report.FinishedAt, head.Target.HeadNo, "결과", result)
+L000165 |                 lines.Add(report.FinishedAt, head.Target.HeadNo, "결과", result); ⟦EOL⟧
+// 해설 L166: 함수·델리게이트 또는 객체 생성자를 호출합니다: explained.Contains((head.Target.HeadNo, head.Message)) / 조건에 따라 분기합니다: if (head.State != "OK" && head.Message.Length > 0 && !explained.Contains((head.Target.HeadNo, head.Message)))
+L000166 |                 if (head.State != "OK" && head.Message.Length > 0 && !explained.Contains((head.Target.HeadNo, head.Message))) ⟦EOL⟧
+// 해설 L167: 함수·델리게이트 또는 객체 생성자를 호출합니다: lines.Add(report.FinishedAt, head.Target.HeadNo, "오류", head.State + ": " + head.Message)
+L000167 |                     lines.Add(report.FinishedAt, head.Target.HeadNo, "오류", head.State + ": " + head.Message); ⟦EOL⟧
+// 해설 L168: 구문 블록 경계입니다 · 소속 BuildBatch.
+L000168 |             } ⟦EOL⟧
+// 해설 L169: 구문 블록 경계입니다 · 소속 BuildBatch.
+L000169 |         } ⟦EOL⟧
+// 해설 L170: 함수·델리게이트 또는 객체 생성자를 호출합니다: report.Lifecycle.OrderBy(item => item.Sequence) / 컬렉션 요소를 순회합니다: foreach (var item in report.Lifecycle.OrderBy(item => item.Sequence))
+L000170 |         foreach (var item in report.Lifecycle.OrderBy(item => item.Sequence)) ⟦EOL⟧
+// 해설 L171: 구문 블록 경계입니다 · 소속 BuildBatch.
+L000171 |         { ⟦EOL⟧
+// 해설 L172: 함수·델리게이트 또는 객체 생성자를 호출합니다: SuppressedLifecycle(item.Event) / 다음 반복으로 진행합니다: continue; / 조건에 따라 분기합니다: if (SuppressedLifecycle(item.Event))
+L000172 |             if (SuppressedLifecycle(item.Event)) continue; ⟦EOL⟧
+// 해설 L173: 지역 변수를 선언합니다: var message = item.Event switch { "SAVED" => "Recipe SAVED", "RELEASED" => "RELEASED 정리 완료", _ => item.Event + ": " + item.Detail }; / 값별 결과식을 선택합니다: item.Event switch { "SAVED" => "Recipe SAVED", "RELEASED" => "RELEASED 정리 완료", _ => item.Event + ": " + item.Detail } / 변수의 초기값을 지정합니다: message = item.Event switch { "SAVED" => "Recipe SAVED", "RELEASED" => "RELEASED 정리 완료", _ => item.Event + ": " + item.Detail }
+L000173 |             var message = item.Event switch ⟦EOL⟧
+// 해설 L174: 구문 블록 경계입니다 · 소속 BuildBatch.
+L000174 |             { ⟦EOL⟧
+// 해설 L175: 선언·서명/매개변수·접근 조건입니다 · string Drilling.File.PowerTable.CPowerUnifiedLogFile.BuildBatch(Drilling.Common.Interface.ST_POWER_MEASURE_REPORT)
+L000175 |                 "SAVED" => "Recipe SAVED", ⟦EOL⟧
+// 해설 L176: 선언·서명/매개변수·접근 조건입니다 · string Drilling.File.PowerTable.CPowerUnifiedLogFile.BuildBatch(Drilling.Common.Interface.ST_POWER_MEASURE_REPORT)
+L000176 |                 "RELEASED" => "RELEASED 정리 완료", ⟦EOL⟧
+// 해설 L177: 선언·서명/매개변수·접근 조건입니다 · string Drilling.File.PowerTable.CPowerUnifiedLogFile.BuildBatch(Drilling.Common.Interface.ST_POWER_MEASURE_REPORT)
+L000177 |                 _ => item.Event + ": " + item.Detail ⟦EOL⟧
+// 해설 L178: 구문 블록 경계입니다 · 소속 BuildBatch.
+L000178 |             }; ⟦EOL⟧
+// 해설 L179: 함수·델리게이트 또는 객체 생성자를 호출합니다: lines.Add(item.AtUtc, null, item.Event.Contains("FAILED", StringComparison.Ordinal) || item.Event.Contains("STOPPED", StringComparison.Ordinal) || item.Event == "FAILED" ? "오류" : "상태", message) / 함수·델리게이트 또는 객체 생성자를 호출합니다: item.Event.Contains("FAILED", StringComparison.Ordinal) / 조건에 따라 결과식을 선택합니다: item.Event.Contains("FAILED", StringComparison.Ordinal) || item.Event.Contains("STOPPED", StringComparison.Ordinal) || item.Event == "FAILED" ? "오류" : "상태"
+L000179 |             lines.Add(item.AtUtc, null, item.Event.Contains("FAILED", StringComparison.Ordinal) ⟦EOL⟧
+// 해설 L180: 함수·델리게이트 또는 객체 생성자를 호출합니다: item.Event.Contains("STOPPED", StringComparison.Ordinal)
+L000180 |                 || item.Event.Contains("STOPPED", StringComparison.Ordinal) || item.Event == "FAILED" ? "오류" : "상태", message); ⟦EOL⟧
+// 해설 L181: 구문 블록 경계입니다 · 소속 BuildBatch.
+L000181 |         } ⟦EOL⟧
+// 해설 L182: 함수·델리게이트 또는 객체 생성자를 호출합니다: lines.ToString() / 호출자에게 값 또는 제어를 반환합니다: return lines.ToString();
+L000182 |         return lines.ToString(); ⟦EOL⟧
+// 해설 L183: 구문 블록 경계입니다 · 소속 BuildBatch.
+L000183 |     } ⟦EOL⟧
+L000184 |  ⟦EOL⟧
+// 해설 L185: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.File.PowerTable.CPowerUnifiedLogFile.SuppressedTrace(string)
+L000185 |     private static bool SuppressedTrace(string name) => name is "START" or "INITIAL_POSITION" or "MOVE_REQUEST" ⟦EOL⟧
+// 해설 L186: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.File.PowerTable.CPowerUnifiedLogFile.SuppressedTrace(string)
+L000186 |         or "MOVE_CONFIRMED" or "MOVE_COMMAND_ACCEPTED" or "FINISH_REQUEST" or "FINISH_CONFIRMED" ⟦EOL⟧
+// 해설 L187: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.File.PowerTable.CPowerUnifiedLogFile.SuppressedTrace(string)
+L000187 |         or "TABLE_SAVE_REQUEST" or "TABLE_SAVED" or "HEAD_OK"; ⟦EOL⟧
+L000188 |  ⟦EOL⟧
+// 해설 L189: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.File.PowerTable.CPowerUnifiedLogFile.SuppressedLifecycle(string)
+L000189 |     private static bool SuppressedLifecycle(string name) => name is "PREPARE_REQUEST" or "PREPARED" or "MEASURED" ⟦EOL⟧
+// 해설 L190: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.File.PowerTable.CPowerUnifiedLogFile.SuppressedLifecycle(string)
+L000190 |         or "REPORT_SAVE_REQUEST" or "REPORT_SAVED" or "RECIPE_SAVE_REQUEST" or "RELEASE_REQUEST"; ⟦EOL⟧
+L000191 |  ⟦EOL⟧
+// 해설 L192: 선언·서명/매개변수·접근 조건입니다 · string Drilling.File.PowerTable.CPowerUnifiedLogFile.DecisionText(Drilling.Common.Interface.ST_POWER_CORRECTION_DECISION, string)
+L000192 |     private static string DecisionText(ST_POWER_CORRECTION_DECISION decision, string basis) ⟦EOL⟧
+// 해설 L193: 구문 블록 경계입니다 · 소속 DecisionText.
+L000193 |     { ⟦EOL⟧
+// 해설 L194: 조건에 따라 결과식을 선택합니다: basis == "REQUESTED_SETPOINT" ? "현재요청" : "현재확인" / 지역 변수를 선언합니다: var current = basis == "REQUESTED_SETPOINT" ? "현재요청" : "현재확인"; / 변수의 초기값을 지정합니다: current = basis == "REQUESTED_SETPOINT" ? "현재요청" : "현재확인"
+L000194 |         var current = basis == "REQUESTED_SETPOINT" ? "현재요청" : "현재확인"; ⟦EOL⟧
+// 해설 L195: 지역 변수를 선언합니다: var method = decision.Method switch { "MONITOR_GUARDED_BRACKET" => "모니터보간", "MONITOR_BOUNDARY_BISECTION" => "모니터반분", "NO_NEW_ANGLE" => "최선각유지", _ => decision.Method }; / 값별 결과식을 선택합니다: decision.Method switch { "MONITOR_GUARDED_BRACKET" => "모니터보간", "MONITOR_BOUNDARY_BISECTION" => "모니터반분", "NO_NEW_ANGLE" => "최선각유지", _ => decision.Method } / 변수의 초기값을 지정합니다: method = decision.Method switch { "MONITOR_GUARDED_BRACKET" => "모니터보간", "MONITOR_BOUNDARY_BISECTION" => "모니터반분", "NO_NEW_ANGLE" => "최선각유지", _ => decision.Method }
+L000195 |         var method = decision.Method switch ⟦EOL⟧
+// 해설 L196: 구문 블록 경계입니다 · 소속 DecisionText.
+L000196 |         { ⟦EOL⟧
+// 해설 L197: 선언·서명/매개변수·접근 조건입니다 · string Drilling.File.PowerTable.CPowerUnifiedLogFile.DecisionText(Drilling.Common.Interface.ST_POWER_CORRECTION_DECISION, string)
+L000197 |             "MONITOR_GUARDED_BRACKET" => "모니터보간", ⟦EOL⟧
+// 해설 L198: 선언·서명/매개변수·접근 조건입니다 · string Drilling.File.PowerTable.CPowerUnifiedLogFile.DecisionText(Drilling.Common.Interface.ST_POWER_CORRECTION_DECISION, string)
+L000198 |             "MONITOR_BOUNDARY_BISECTION" => "모니터반분", ⟦EOL⟧
+// 해설 L199: 선언·서명/매개변수·접근 조건입니다 · string Drilling.File.PowerTable.CPowerUnifiedLogFile.DecisionText(Drilling.Common.Interface.ST_POWER_CORRECTION_DECISION, string)
+L000199 |             "NO_NEW_ANGLE" => "최선각유지", ⟦EOL⟧
+// 해설 L200: 선언·서명/매개변수·접근 조건입니다 · string Drilling.File.PowerTable.CPowerUnifiedLogFile.DecisionText(Drilling.Common.Interface.ST_POWER_CORRECTION_DECISION, string)
+L000200 |             _ => decision.Method ⟦EOL⟧
+// 해설 L201: 구문 블록 경계입니다 · 소속 DecisionText.
+L000201 |         }; ⟦EOL⟧
+// 해설 L202: 지역 변수를 선언합니다: var note = decision.Method switch { "PROBE" => " 기울기미사용 탐색" + SA(decision.ProbeStep), "NO_NEW_ANGLE" => " 새후보없음·기울기미사용", "MONITOR_BOUNDARY_BISECTION" => decision.SlopeRole == "REQUESTED_ANGLE_DIRECTION" ? " 기울기=방향용·경계반분" : " 기울기미사 / 값별 결과식을 선택합니다: decision.Method switch { "PROBE" => " 기울기미사용 탐색" + SA(decision.ProbeStep), "NO_NEW_ANGLE" => " 새후보없음·기울기미사용", "MONITOR_BOUNDARY_BISECTION" => decision.SlopeRole == "REQUESTED_ANGLE_DIRECTION" ? " 기울기=방향용·경계반분" : " 기울기미사용·경계반분", "M / 변수의 초기값을 지정합니다: note = decision.Method switch
+L000202 |         var note = decision.Method switch ⟦EOL⟧
+// 해설 L203: 구문 블록 경계입니다 · 소속 DecisionText.
+L000203 |         { ⟦EOL⟧
+// 해설 L204: 함수·델리게이트 또는 객체 생성자를 호출합니다: SA(decision.ProbeStep)
+L000204 |             "PROBE" => " 기울기미사용 탐색" + SA(decision.ProbeStep), ⟦EOL⟧
+// 해설 L205: 선언·서명/매개변수·접근 조건입니다 · string Drilling.File.PowerTable.CPowerUnifiedLogFile.DecisionText(Drilling.Common.Interface.ST_POWER_CORRECTION_DECISION, string)
+L000205 |             "NO_NEW_ANGLE" => " 새후보없음·기울기미사용", ⟦EOL⟧
+// 해설 L206: 조건에 따라 결과식을 선택합니다: decision.SlopeRole == "REQUESTED_ANGLE_DIRECTION" ? " 기울기=방향용·경계반분" : " 기울기미사용·경계반분"
+L000206 |             "MONITOR_BOUNDARY_BISECTION" => decision.SlopeRole == "REQUESTED_ANGLE_DIRECTION" ? " 기울기=방향용·경계반분" : " 기울기미사용·경계반분", ⟦EOL⟧
+// 해설 L207: 선언·서명/매개변수·접근 조건입니다 · string Drilling.File.PowerTable.CPowerUnifiedLogFile.DecisionText(Drilling.Common.Interface.ST_POWER_CORRECTION_DECISION, string)
+L000207 |             "MONITOR_GUARDED_BRACKET" => " 구간안쪽보간", ⟦EOL⟧
+// 해설 L208: 선언·서명/매개변수·접근 조건입니다 · string Drilling.File.PowerTable.CPowerUnifiedLogFile.DecisionText(Drilling.Common.Interface.ST_POWER_CORRECTION_DECISION, string)
+L000208 |             "BRACKET" => " 양쪽점보간", ⟦EOL⟧
+// 해설 L209: 선언·서명/매개변수·접근 조건입니다 · string Drilling.File.PowerTable.CPowerUnifiedLogFile.DecisionText(Drilling.Common.Interface.ST_POWER_CORRECTION_DECISION, string)
+L000209 |             "SECANT" => " 두점추정", ⟦EOL⟧
+// 해설 L210: 선언·서명/매개변수·접근 조건입니다 · string Drilling.File.PowerTable.CPowerUnifiedLogFile.DecisionText(Drilling.Common.Interface.ST_POWER_CORRECTION_DECISION, string)
+L000210 |             _ => "" ⟦EOL⟧
+// 해설 L211: 구문 블록 경계입니다 · 소속 DecisionText.
+L000211 |         }; ⟦EOL⟧
+// 해설 L212: 조건에 따라 분기합니다: if (decision.WasClamped)
+L000212 |         if (decision.WasClamped) ⟦EOL⟧
+// 해설 L213: 함수·델리게이트 또는 객체 생성자를 호출합니다: decision.Method.StartsWith("MONITOR_", StringComparison.Ordinal) / 복합 대입 또는 이벤트 구독/해지 표현입니다: note += decision.Method.StartsWith("MONITOR_", StringComparison.Ordinal) ? " 후처리(raw" + A(decision.RawNextAngle) + ")" : " 범위제한" / 조건에 따라 결과식을 선택합니다: decision.Method.StartsWith("MONITOR_", StringComparison.Ordinal) ? " 후처리(raw" + A(decision.RawNextAngle) + ")" : " 범위제한"
+L000213 |             note += decision.Method.StartsWith("MONITOR_", StringComparison.Ordinal) ⟦EOL⟧
+// 해설 L214: 함수·델리게이트 또는 객체 생성자를 호출합니다: A(decision.RawNextAngle)
+L000214 |                 ? " 후처리(raw" + A(decision.RawNextAngle) + ")" : " 범위제한"; ⟦EOL⟧
+// 해설 L215: 함수·델리게이트 또는 객체 생성자를 호출합니다: S(decision.SlopeWPerDegree, "미산출") / 함수·델리게이트 또는 객체 생성자를 호출합니다: A(decision.CurrentAngle) / 함수·델리게이트 또는 객체 생성자를 호출합니다: A(decision.NextAngle) / 호출자에게 값 또는 제어를 반환합니다: return $"{method} W/deg={S(decision.SlopeWPerDegree, "미산출")} {current}{A(decision.CurrentAngle)}→요청{A(decision.NextAngle)} " + $"Δ{SA(decision.RequestedDeltaAngle)}{note}";
+L000215 |         return $"{method} W/deg={S(decision.SlopeWPerDegree, "미산출")} {current}{A(decision.CurrentAngle)}→요청{A(decision.NextAngle)} " ⟦EOL⟧
+// 해설 L216: 함수·델리게이트 또는 객체 생성자를 호출합니다: SA(decision.RequestedDeltaAngle)
+L000216 |             + $"Δ{SA(decision.RequestedDeltaAngle)}{note}"; ⟦EOL⟧
+// 해설 L217: 구문 블록 경계입니다 · 소속 DecisionText.
+L000217 |     } ⟦EOL⟧
+L000218 |  ⟦EOL⟧
+// 해설 L219: 조건에 따라 결과식을 선택합니다: value is null ? missing : double.IsNaN(value.Value) ? "NaN" : double.IsPositiveInfinity(value.Value) ? "+∞" : double.IsNegativeInfinity(value.Value) ? "-∞" : value.Value.ToString("G7", CultureInfo.InvariantCulture)
+L000219 |     private static string N(double? value, string missing = "미확인") => value is null ? missing ⟦EOL⟧
+// 해설 L220: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsNaN(value.Value) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsPositiveInfinity(value.Value) / 조건에 따라 결과식을 선택합니다: double.IsNaN(value.Value) ? "NaN" : double.IsPositiveInfinity(value.Value) ? "+∞" : double.IsNegativeInfinity(value.Value) ? "-∞" : value.Value.ToString("G7", CultureInfo.InvariantCulture) / 조건에 따라 결과식을 선택합니다: double.IsPositiveInfinity(value.Value) ? "+∞" : double.IsNegativeInfinity(value.Value) ? "-∞" : value.Value.ToString("G7", CultureInfo.InvariantCulture)
+L000220 |         : double.IsNaN(value.Value) ? "NaN" : double.IsPositiveInfinity(value.Value) ? "+∞" ⟦EOL⟧
+// 해설 L221: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsNegativeInfinity(value.Value) / 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Value.ToString("G7", CultureInfo.InvariantCulture) / 조건에 따라 결과식을 선택합니다: double.IsNegativeInfinity(value.Value) ? "-∞" : value.Value.ToString("G7", CultureInfo.InvariantCulture)
+L000221 |         : double.IsNegativeInfinity(value.Value) ? "-∞" : value.Value.ToString("G7", CultureInfo.InvariantCulture); ⟦EOL⟧
+// 해설 L222: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(value.Value) / 조건에 따라 결과식을 선택합니다: value is > 0 && double.IsFinite(value.Value) ? "+" + N(value, missing) : N(value, missing)
+L000222 |     private static string S(double? value, string missing = "미확인") => value is > 0 && double.IsFinite(value.Value) ⟦EOL⟧
+// 해설 L223: 함수·델리게이트 또는 객체 생성자를 호출합니다: N(value, missing)
+L000223 |         ? "+" + N(value, missing) : N(value, missing); ⟦EOL⟧
+// 해설 L224: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(value.Value) / 함수·델리게이트 또는 객체 생성자를 호출합니다: N(value) / 조건에 따라 결과식을 선택합니다: value is null ? "미확인" : !double.IsFinite(value.Value) ? N(value) : value.Value.ToString("0.####", CultureInfo.InvariantCulture) + "°" / 조건에 따라 결과식을 선택합니다: !double.IsFinite(value.Value) ? N(value) : value.Value.ToString("0.####", CultureInfo.InvariantCulture) + "°"
+L000224 |     private static string A(double? value) => value is null ? "미확인" : !double.IsFinite(value.Value) ? N(value) ⟦EOL⟧
+// 해설 L225: 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Value.ToString("0.####", CultureInfo.InvariantCulture)
+L000225 |         : value.Value.ToString("0.####", CultureInfo.InvariantCulture) + "°"; ⟦EOL⟧
+// 해설 L226: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(value.Value) / 함수·델리게이트 또는 객체 생성자를 호출합니다: N(value) / 조건에 따라 결과식을 선택합니다: value is null ? "미산출" : !double.IsFinite(value.Value) ? N(value) : (value > 0 ? "+" : "") + A(value) / 조건에 따라 결과식을 선택합니다: !double.IsFinite(value.Value) ? N(value) : (value > 0 ? "+" : "") + A(value)
+L000226 |     private static string SA(double? value) => value is null ? "미산출" : !double.IsFinite(value.Value) ? N(value) ⟦EOL⟧
+// 해설 L227: 함수·델리게이트 또는 객체 생성자를 호출합니다: A(value) / 조건에 따라 결과식을 선택합니다: value > 0 ? "+" : ""
+L000227 |         : (value > 0 ? "+" : "") + A(value); ⟦EOL⟧
+L000228 |  ⟦EOL⟧
+// 해설 L229: 타입의 구조/상속 선언입니다: private sealed class CompactLines
+L000229 |     private sealed class CompactLines ⟦EOL⟧
+// 해설 L230: 구문 블록 경계입니다.
+L000230 |     { ⟦EOL⟧
+// 해설 L231: 함수·델리게이트 또는 객체 생성자를 호출합니다: new() / 변수의 초기값을 지정합니다: _text = new()
+L000231 |         private readonly StringBuilder _text = new(); ⟦EOL⟧
+// 해설 L232: 선언·서명/매개변수·접근 조건입니다 · string Drilling.File.PowerTable.CPowerUnifiedLogFile.CompactLines._actor
+L000232 |         private readonly string _actor; ⟦EOL⟧
+// 해설 L233: 선언·서명/매개변수·접근 조건입니다 · string Drilling.File.PowerTable.CPowerUnifiedLogFile.CompactLines._tag
+L000233 |         private readonly string _tag; ⟦EOL⟧
+// 해설 L234: 선언·서명/매개변수·접근 조건입니다 · Drilling.File.PowerTable.CPowerUnifiedLogFile.CompactLines.CompactLines(Drilling.Common.Interface.ST_POWER_MEASURE_REPORT)
+L000234 |         public CompactLines(ST_POWER_MEASURE_REPORT report) ⟦EOL⟧
+// 해설 L235: 구문 블록 경계입니다 · 소속 .ctor.
+L000235 |         { ⟦EOL⟧
+// 해설 L236: 값을 대상에 대입합니다: _tag = GetRunTag(report.Snapshot.RunId) / 함수·델리게이트 또는 객체 생성자를 호출합니다: GetRunTag(report.Snapshot.RunId)
+L000236 |             _tag = GetRunTag(report.Snapshot.RunId); ⟦EOL⟧
+// 해설 L237: 조건에 따라 결과식을 선택합니다: report.ExecutionMode.Length == 0 ? report.Origin : report.ExecutionMode / 지역 변수를 선언합니다: var mode = report.ExecutionMode.Length == 0 ? report.Origin : report.ExecutionMode; / 변수의 초기값을 지정합니다: mode = report.ExecutionMode.Length == 0 ? report.Origin : report.ExecutionMode
+L000237 |             var mode = report.ExecutionMode.Length == 0 ? report.Origin : report.ExecutionMode; ⟦EOL⟧
+// 해설 L238: 값을 대상에 대입합니다: _actor = report.Source == "MONITOR_POWER_TUNE" ? "모니터" : mode is "AUTO" or "AUTO TPM" ? "자동" : mode == "MANUAL" ? "수동" : "실행" / 조건에 따라 결과식을 선택합니다: report.Source == "MONITOR_POWER_TUNE" ? "모니터" : mode is "AUTO" or "AUTO TPM" ? "자동" : mode == "MANUAL" ? "수동" : "실행" / 조건에 따라 결과식을 선택합니다: mode is "AUTO" or "AUTO TPM" ? "자동" : mode == "MANUAL" ? "수동" : "실행" / 조건에 따라 결과식을 선택합니다: mode == "MANUAL" ? "수동" : "실행"
+L000238 |             _actor = report.Source == "MONITOR_POWER_TUNE" ? "모니터" : mode is "AUTO" or "AUTO TPM" ? "자동" : mode == "MANUAL" ? "수동" : "실행"; ⟦EOL⟧
+// 해설 L239: 구문 블록 경계입니다 · 소속 .ctor.
+L000239 |         } ⟦EOL⟧
+L000240 |  ⟦EOL⟧
+// 해설 L241: 선언·서명/매개변수·접근 조건입니다 · void Drilling.File.PowerTable.CPowerUnifiedLogFile.CompactLines.Add(System.DateTimeOffset, int?, string, string)
+L000241 |         public void Add(DateTimeOffset time, int? head, string label, string message) ⟦EOL⟧
+// 해설 L242: 구문 블록 경계입니다 · 소속 Add.
+L000242 |         { ⟦EOL⟧
+// 해설 L243: 함수·델리게이트 또는 객체 생성자를 호출합니다: head.Value.ToString("00", CultureInfo.InvariantCulture) / 조건에 따라 결과식을 선택합니다: head is null ? "RUN" : "H" + head.Value.ToString("00", CultureInfo.InvariantCulture) / 지역 변수를 선언합니다: var position = head is null ? "RUN" : "H" + head.Value.ToString("00", CultureInfo.InvariantCulture); / 변수의 초기값을 지정합니다: position = head is null ? "RUN" : "H" + head.Value.ToString("00", CultureInfo.InvariantCulture)
+L000243 |             var position = head is null ? "RUN" : "H" + head.Value.ToString("00", CultureInfo.InvariantCulture); ⟦EOL⟧
+// 해설 L244: 함수·델리게이트 또는 객체 생성자를 호출합니다: time.ToLocalTime().ToString("MM-dd HH:mm:ss.fff", CultureInfo.InvariantCulture) / 함수·델리게이트 또는 객체 생성자를 호출합니다: time.ToLocalTime() / 지역 변수를 선언합니다: var prefix = time.ToLocalTime().ToString("MM-dd HH:mm:ss.fff", CultureInfo.InvariantCulture) + $" [{_actor}][#{_tag}][{position}]"; / 변수의 초기값을 지정합니다: prefix = time.ToLocalTime().ToString("MM-dd HH:mm:ss.fff", CultureInfo.InvariantCulture) + $" [{_actor}][#{_tag}][{position}]"
+L000244 |             var prefix = time.ToLocalTime().ToString("MM-dd HH:mm:ss.fff", CultureInfo.InvariantCulture) ⟦EOL⟧
+// 해설 L245: 선언·서명/매개변수·접근 조건입니다 · void Drilling.File.PowerTable.CPowerUnifiedLogFile.CompactLines.Add(System.DateTimeOffset, int?, string, string)
+L000245 |                 + $" [{_actor}][#{_tag}][{position}]"; ⟦EOL⟧
+// 해설 L246: 함수·델리게이트 또는 객체 생성자를 호출합니다: EscapeText(message) / 지역 변수를 선언합니다: var body = EscapeText(message); / 변수의 초기값을 지정합니다: body = EscapeText(message)
+L000246 |             var body = EscapeText(message); ⟦EOL⟧
+// 해설 L247: 지역 변수를 선언합니다: var lead = prefix + " [" + label + "] "; / 변수의 초기값을 지정합니다: lead = prefix + " [" + label + "] "
+L000247 |             var lead = prefix + " [" + label + "] "; ⟦EOL⟧
+// 해설 L248: 조건에 따라 분기합니다: if (lead.Length + body.Length <= MaxLineLength)
+L000248 |             if (lead.Length + body.Length <= MaxLineLength) ⟦EOL⟧
+// 해설 L249: 구문 블록 경계입니다 · 소속 Add.
+L000249 |             { ⟦EOL⟧
+// 해설 L250: 함수·델리게이트 또는 객체 생성자를 호출합니다: _text.Append(lead).Append(body).Append("\r\n") / 함수·델리게이트 또는 객체 생성자를 호출합니다: _text.Append(lead).Append(body) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _text.Append(lead)
+L000250 |                 _text.Append(lead).Append(body).Append("\r\n"); ⟦EOL⟧
+// 해설 L251: 호출자에게 값 또는 제어를 반환합니다: return;
+L000251 |                 return; ⟦EOL⟧
+// 해설 L252: 구문 블록 경계입니다 · 소속 Add.
+L000252 |             } ⟦EOL⟧
+// 해설 L253: 지역 변수를 선언합니다: var count = 2; / 변수의 초기값을 지정합니다: count = 2
+L000253 |             var count = 2; ⟦EOL⟧
+// 해설 L254: 지역 변수를 선언합니다: List<string> chunks;
+L000254 |             List<string> chunks; ⟦EOL⟧
+// 해설 L255: 조건을 먼저 확인하며 반복합니다: while (true)
+L000255 |             while (true) ⟦EOL⟧
+// 해설 L256: 구문 블록 경계입니다 · 소속 Add.
+L000256 |             { ⟦EOL⟧
+// 해설 L257: 값을 대상에 대입합니다: chunks = Split(body, index => MaxLineLength - (prefix + $" [{label} {index}/{count}] ").Length) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Split(body, index => MaxLineLength - (prefix + $" [{label} {index}/{count}] ").Length)
+L000257 |                 chunks = Split(body, index => MaxLineLength - (prefix + $" [{label} {index}/{count}] ").Length); ⟦EOL⟧
+// 해설 L258: 해당 반복/분기 구간을 종료합니다: break; / 조건에 따라 분기합니다: if (chunks.Count == count)
+L000258 |                 if (chunks.Count == count) break; ⟦EOL⟧
+// 해설 L259: 값을 대상에 대입합니다: count = chunks.Count
+L000259 |                 count = chunks.Count; ⟦EOL⟧
+// 해설 L260: 구문 블록 경계입니다 · 소속 Add.
+L000260 |             } ⟦EOL⟧
+// 해설 L261: 초기화·조건·증감이 있는 반복입니다: for (var index = 0; index < chunks.Count; index++) / 변수의 초기값을 지정합니다: index = 0
+L000261 |             for (var index = 0; index < chunks.Count; index++) ⟦EOL⟧
+// 해설 L262: 함수·델리게이트 또는 객체 생성자를 호출합니다: _text.Append(prefix).Append($" [{label} {index + 1}/{chunks.Count}] ").Append(chunks[index]).Append("\r\n") / 함수·델리게이트 또는 객체 생성자를 호출합니다: _text.Append(prefix).Append($" [{label} {index + 1}/{chunks.Count}] ").Append(chunks[index]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _text.Append(prefix).Append($" [{label} {index + 1}/{chunks.Count}] ") / 함수·델리게이트 또는 객체 생성자를 호출합니다: _text.Append(prefix)
+L000262 |                 _text.Append(prefix).Append($" [{label} {index + 1}/{chunks.Count}] ").Append(chunks[index]).Append("\r\n"); ⟦EOL⟧
+// 해설 L263: 구문 블록 경계입니다 · 소속 Add.
+L000263 |         } ⟦EOL⟧
+L000264 |  ⟦EOL⟧
+// 해설 L265: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.List<string> Drilling.File.PowerTable.CPowerUnifiedLogFile.CompactLines.Split(string, System.Func<int, int>)
+L000265 |         private static List<string> Split(string body, Func<int, int> capacity) ⟦EOL⟧
+// 해설 L266: 구문 블록 경계입니다 · 소속 Split.
+L000266 |         { ⟦EOL⟧
+// 해설 L267: 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<string>() / 지역 변수를 선언합니다: var result = new List<string>(); / 변수의 초기값을 지정합니다: result = new List<string>()
+L000267 |             var result = new List<string>(); ⟦EOL⟧
+// 해설 L268: 초기화·조건·증감이 있는 반복입니다: for (var offset = 0; offset < body.Length; ) / 변수의 초기값을 지정합니다: offset = 0
+L000268 |             for (var offset = 0; offset < body.Length;) ⟦EOL⟧
+// 해설 L269: 구문 블록 경계입니다 · 소속 Split.
+L000269 |             { ⟦EOL⟧
+// 해설 L270: 함수·델리게이트 또는 객체 생성자를 호출합니다: capacity(result.Count + 1) / 지역 변수를 선언합니다: var limit = capacity(result.Count + 1); / 변수의 초기값을 지정합니다: limit = capacity(result.Count + 1)
+L000270 |                 var limit = capacity(result.Count + 1); ⟦EOL⟧
+// 해설 L271: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("컴팩트 로그의 고정 머리말이 너무 깁니다.") / 조건에 따라 분기합니다: if (limit < 2) / 예외를 발생/전달합니다: throw new InvalidDataException("컴팩트 로그의 고정 머리말이 너무 깁니다.");
+L000271 |                 if (limit < 2) throw new InvalidDataException("컴팩트 로그의 고정 머리말이 너무 깁니다."); ⟦EOL⟧
+// 해설 L272: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Min(limit, body.Length - offset) / 지역 변수를 선언합니다: var count = Math.Min(limit, body.Length - offset); / 변수의 초기값을 지정합니다: count = Math.Min(limit, body.Length - offset)
+L000272 |                 var count = Math.Min(limit, body.Length - offset); ⟦EOL⟧
+// 해설 L273: 함수·델리게이트 또는 객체 생성자를 호출합니다: char.IsHighSurrogate(body[offset + count - 1]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: char.IsLowSurrogate(body[offset + count]) / 조건에 따라 분기합니다: if (offset + count < body.Length && char.IsHighSurrogate(body[offset + count - 1]) && char.IsLowSurrogate(body[offset + count]))
+L000273 |                 if (offset + count < body.Length && char.IsHighSurrogate(body[offset + count - 1]) && char.IsLowSurrogate(body[offset + count])) count--; ⟦EOL⟧
+// 해설 L274: 함수·델리게이트 또는 객체 생성자를 호출합니다: result.Add(body.Substring(offset, count)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: body.Substring(offset, count)
+L000274 |                 result.Add(body.Substring(offset, count)); ⟦EOL⟧
+// 해설 L275: 복합 대입 또는 이벤트 구독/해지 표현입니다: offset += count
+L000275 |                 offset += count; ⟦EOL⟧
+// 해설 L276: 구문 블록 경계입니다 · 소속 Split.
+L000276 |             } ⟦EOL⟧
+// 해설 L277: 호출자에게 값 또는 제어를 반환합니다: return result;
+L000277 |             return result; ⟦EOL⟧
+// 해설 L278: 구문 블록 경계입니다 · 소속 Split.
+L000278 |         } ⟦EOL⟧
+L000279 |  ⟦EOL⟧
+// 해설 L280: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000280 |         // Reversible display escapes keep a message on physical lines; this is not a raw-data export. ⟦EOL⟧
+// 해설 L281: 선언·서명/매개변수·접근 조건입니다 · string Drilling.File.PowerTable.CPowerUnifiedLogFile.CompactLines.EscapeText(string)
+L000281 |         private static string EscapeText(string value) ⟦EOL⟧
+// 해설 L282: 구문 블록 경계입니다 · 소속 EscapeText.
+L000282 |         { ⟦EOL⟧
+// 해설 L283: 함수·델리게이트 또는 객체 생성자를 호출합니다: Utf8.GetByteCount(value)
+L000283 |             Utf8.GetByteCount(value); // Reject malformed UTF-16 before any file mutation. ⟦EOL⟧
+// 해설 L284: 함수·델리게이트 또는 객체 생성자를 호출합니다: new StringBuilder(value.Length) / 지역 변수를 선언합니다: var text = new StringBuilder(value.Length); / 변수의 초기값을 지정합니다: text = new StringBuilder(value.Length)
+L000284 |             var text = new StringBuilder(value.Length); ⟦EOL⟧
+// 해설 L285: 컬렉션 요소를 순회합니다: foreach (var character in value)
+L000285 |             foreach (var character in value) ⟦EOL⟧
+// 해설 L286: 함수·델리게이트 또는 객체 생성자를 호출합니다: text.Append(character switch { '\\' => "\\\\", '\r' => "\\r", '\n' => "\\n", '\t' => "\\t", '\u2028' => "\\u2028", '\u2029' => "\\u2029", _ when char.IsControl(character) => "\\u" + ((int)character).ToString("x4", Cultur… / 값별 결과식을 선택합니다: character switch { '\\' => "\\\\", '\r' => "\\r", '\n' => "\\n", '\t' => "\\t", '\u2028' => "\\u2028", '\u2029' => "\\u2029", _ when char.IsControl(character) => "\\u" + ((int)character).ToString("x4", CultureInfo.InvariantCulture
+L000286 |                 text.Append(character switch ⟦EOL⟧
+// 해설 L287: 구문 블록 경계입니다 · 소속 EscapeText.
+L000287 |                 { ⟦EOL⟧
+// 해설 L288: 선언·서명/매개변수·접근 조건입니다 · string Drilling.File.PowerTable.CPowerUnifiedLogFile.CompactLines.EscapeText(string)
+L000288 |                     '\\' => "\\\\", '\r' => "\\r", '\n' => "\\n", '\t' => "\\t", ⟦EOL⟧
+// 해설 L289: 선언·서명/매개변수·접근 조건입니다 · string Drilling.File.PowerTable.CPowerUnifiedLogFile.CompactLines.EscapeText(string)
+L000289 |                     '\u2028' => "\\u2028", '\u2029' => "\\u2029", ⟦EOL⟧
+// 해설 L290: 함수·델리게이트 또는 객체 생성자를 호출합니다: char.IsControl(character) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ((int)character).ToString("x4", CultureInfo.InvariantCulture)
+L000290 |                     _ when char.IsControl(character) => "\\u" + ((int)character).ToString("x4", CultureInfo.InvariantCulture), ⟦EOL⟧
+// 해설 L291: 함수·델리게이트 또는 객체 생성자를 호출합니다: character.ToString()
+L000291 |                     _ => character.ToString() ⟦EOL⟧
+// 해설 L292: 선언·서명/매개변수·접근 조건입니다 · string Drilling.File.PowerTable.CPowerUnifiedLogFile.CompactLines.EscapeText(string)
+L000292 |                 }); ⟦EOL⟧
+// 해설 L293: 함수·델리게이트 또는 객체 생성자를 호출합니다: text.ToString() / 호출자에게 값 또는 제어를 반환합니다: return text.ToString();
+L000293 |             return text.ToString(); ⟦EOL⟧
+// 해설 L294: 구문 블록 경계입니다 · 소속 EscapeText.
+L000294 |         } ⟦EOL⟧
+// 해설 L295: 함수·델리게이트 또는 객체 생성자를 호출합니다: _text.ToString()
+L000295 |         public override string ToString() => _text.ToString(); ⟦EOL⟧
+// 해설 L296: 구문 블록 경계입니다.
+L000296 |     } ⟦EOL⟧
+L000297 |  ⟦EOL⟧
+// 해설 L298: 선언·서명/매개변수·접근 조건입니다 · System.IO.FileStream Drilling.File.PowerTable.CPowerUnifiedLogFile.OpenForAppend(string, System.TimeSpan, System.Diagnostics.Stopwatch)
+L000298 |     private static FileStream OpenForAppend(string path, TimeSpan timeout, Stopwatch clock) ⟦EOL⟧
+// 해설 L299: 구문 블록 경계입니다 · 소속 OpenForAppend.
+L000299 |     { ⟦EOL⟧
+// 해설 L300: 조건을 먼저 확인하며 반복합니다: while (true)
+L000300 |         while (true) ⟦EOL⟧
+// 해설 L301: 구문 블록 경계입니다 · 소속 OpenForAppend.
+L000301 |         { ⟦EOL⟧
+// 해설 L302: 함수·델리게이트 또는 객체 생성자를 호출합니다: new FileStream(path, FileMode.OpenOrCreate, FileAccess.ReadWrite, FileShare.Read, bufferSize: 1) / 호출자에게 값 또는 제어를 반환합니다: return new FileStream(path, FileMode.OpenOrCreate, FileAccess.ReadWrite, FileShare.Read, bufferSize: 1); / 예외 처리 범위입니다: try
+L000302 |             try { return new FileStream(path, FileMode.OpenOrCreate, FileAccess.ReadWrite, FileShare.Read, bufferSize: 1); } ⟦EOL⟧
+// 해설 L303: 지정 예외를 처리합니다: catch (IOException error) when ((error.HResult & 0xffff) is 32 or 33)
+L000303 |             catch (IOException error) when ((error.HResult & 0xffff) is 32 or 33) ⟦EOL⟧
+// 해설 L304: 구문 블록 경계입니다 · 소속 OpenForAppend.
+L000304 |             { ⟦EOL⟧
+// 해설 L305: 함수·델리게이트 또는 객체 생성자를 호출합니다: Remaining(timeout, clock) / 지역 변수를 선언합니다: var remaining = Remaining(timeout, clock); / 변수의 초기값을 지정합니다: remaining = Remaining(timeout, clock)
+L000305 |                 var remaining = Remaining(timeout, clock); ⟦EOL⟧
+// 해설 L306: 함수·델리게이트 또는 객체 생성자를 호출합니다: LockTimeout(path, error) / 조건에 따라 분기합니다: if (remaining <= TimeSpan.Zero) / 예외를 발생/전달합니다: throw LockTimeout(path, error);
+L000306 |                 if (remaining <= TimeSpan.Zero) throw LockTimeout(path, error); ⟦EOL⟧
+// 해설 L307: 함수·델리게이트 또는 객체 생성자를 호출합니다: Thread.Sleep(remaining < TimeSpan.FromMilliseconds(25) ? remaining : TimeSpan.FromMilliseconds(25)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromMilliseconds(25) / 조건에 따라 결과식을 선택합니다: remaining < TimeSpan.FromMilliseconds(25) ? remaining : TimeSpan.FromMilliseconds(25)
+L000307 |                 Thread.Sleep(remaining < TimeSpan.FromMilliseconds(25) ? remaining : TimeSpan.FromMilliseconds(25)); ⟦EOL⟧
+// 해설 L308: 구문 블록 경계입니다 · 소속 OpenForAppend.
+L000308 |             } ⟦EOL⟧
+// 해설 L309: 구문 블록 경계입니다 · 소속 OpenForAppend.
+L000309 |         } ⟦EOL⟧
+// 해설 L310: 구문 블록 경계입니다 · 소속 OpenForAppend.
+L000310 |     } ⟦EOL⟧
+L000311 |  ⟦EOL⟧
+// 해설 L312: 선언·서명/매개변수·접근 조건입니다 · void Drilling.File.PowerTable.CPowerUnifiedLogFile.ValidateExistingFile(System.IO.FileStream, string)
+L000312 |     private static void ValidateExistingFile(FileStream stream, string path) ⟦EOL⟧
+// 해설 L313: 구문 블록 경계입니다 · 소속 ValidateExistingFile.
+L000313 |     { ⟦EOL⟧
+// 해설 L314: 값을 대상에 대입합니다: stream.Position = 0
+L000314 |         stream.Position = 0; ⟦EOL⟧
+// 해설 L315: 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<byte>() / 지역 변수를 선언합니다: var bytes = new List<byte>(); / 변수의 초기값을 지정합니다: bytes = new List<byte>()
+L000315 |         var bytes = new List<byte>(); ⟦EOL⟧
+// 해설 L316: 지역 변수를 선언합니다: var newline = false; / 변수의 초기값을 지정합니다: newline = false
+L000316 |         var newline = false; ⟦EOL⟧
+// 해설 L317: 함수·델리게이트 또는 객체 생성자를 호출합니다: stream.ReadByte() / 조건을 먼저 확인하며 반복합니다: while (bytes.Count < 16384 && stream.ReadByte() is var next && next >= 0)
+L000317 |         while (bytes.Count < 16384 && stream.ReadByte() is var next && next >= 0) ⟦EOL⟧
+// 해설 L318: 구문 블록 경계입니다 · 소속 ValidateExistingFile.
+L000318 |         { ⟦EOL⟧
+// 해설 L319: 값을 대상에 대입합니다: newline = true / 해당 반복/분기 구간을 종료합니다: break; / 조건에 따라 분기합니다: if (next == '\n')
+L000319 |             if (next == '\n') { newline = true; break; } ⟦EOL⟧
+// 해설 L320: 함수·델리게이트 또는 객체 생성자를 호출합니다: bytes.Add((byte)next)
+L000320 |             bytes.Add((byte)next); ⟦EOL⟧
+// 해설 L321: 구문 블록 경계입니다 · 소속 ValidateExistingFile.
+L000321 |         } ⟦EOL⟧
+// 해설 L322: 지역 변수를 선언합니다: string header;
+L000322 |         string header; ⟦EOL⟧
+// 해설 L323: 값을 대상에 대입합니다: header = Utf8.GetString(bytes.ToArray()).TrimStart('\uFEFF').TrimEnd('\r') / 함수·델리게이트 또는 객체 생성자를 호출합니다: Utf8.GetString(bytes.ToArray()).TrimStart('\uFEFF').TrimEnd('\r') / 함수·델리게이트 또는 객체 생성자를 호출합니다: Utf8.GetString(bytes.ToArray()).TrimStart('\uFEFF') / 함수·델리게이트 또는 객체 생성자를 호출합니다: Utf8.GetString(bytes.ToArray()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: bytes.ToArray() / 예외 처리 범위입니다: try
+L000323 |         try { header = Utf8.GetString(bytes.ToArray()).TrimStart('\uFEFF').TrimEnd('\r'); } ⟦EOL⟧
+// 해설 L324: 지정 예외를 처리합니다: catch (DecoderFallbackException error)
+L000324 |         catch (DecoderFallbackException error) ⟦EOL⟧
+// 해설 L325: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"기존 파워 보정 텍스트 로그 헤더가 유효한 UTF-8이 아닙니다. 덮어쓰지 않았습니다: {path}", error) / 예외를 발생/전달합니다: throw new InvalidDataException($"기존 파워 보정 텍스트 로그 헤더가 유효한 UTF-8이 아닙니다. 덮어쓰지 않았습니다: {path}", error);
+L000325 |         { throw new InvalidDataException($"기존 파워 보정 텍스트 로그 헤더가 유효한 UTF-8이 아닙니다. 덮어쓰지 않았습니다: {path}", error); } ⟦EOL⟧
+// 해설 L326: 조건에 따라 분기합니다: if (!newline || (header != FormatHeader && header != LegacyFormatHeader))
+L000326 |         if (!newline || (header != FormatHeader && header != LegacyFormatHeader)) ⟦EOL⟧
+// 해설 L327: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"기존 파워 보정 파일이 CompactLog/1 또는 TextLog/1 형식과 다릅니다. 덮어쓰지 않았습니다: {path}") / 예외를 발생/전달합니다: throw new InvalidDataException($"기존 파워 보정 파일이 CompactLog/1 또는 TextLog/1 형식과 다릅니다. 덮어쓰지 않았습니다: {path}");
+L000327 |             throw new InvalidDataException($"기존 파워 보정 파일이 CompactLog/1 또는 TextLog/1 형식과 다릅니다. 덮어쓰지 않았습니다: {path}"); ⟦EOL⟧
+// 해설 L328: 값을 대상에 대입합니다: stream.Position = stream.Length - 1
+L000328 |         stream.Position = stream.Length - 1; ⟦EOL⟧
+// 해설 L329: 함수·델리게이트 또는 객체 생성자를 호출합니다: stream.ReadByte() / 조건에 따라 분기합니다: if (stream.ReadByte() != '\n')
+L000329 |         if (stream.ReadByte() != '\n') ⟦EOL⟧
+// 해설 L330: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"기존 파워 보정 텍스트 로그 끝이 완전한 줄이 아닙니다. 복구 후 다시 시도해 주세요: {path}") / 예외를 발생/전달합니다: throw new InvalidDataException($"기존 파워 보정 텍스트 로그 끝이 완전한 줄이 아닙니다. 복구 후 다시 시도해 주세요: {path}");
+L000330 |             throw new InvalidDataException($"기존 파워 보정 텍스트 로그 끝이 완전한 줄이 아닙니다. 복구 후 다시 시도해 주세요: {path}"); ⟦EOL⟧
+// 해설 L331: 구문 블록 경계입니다 · 소속 ValidateExistingFile.
+L000331 |     } ⟦EOL⟧
+L000332 |  ⟦EOL⟧
+// 해설 L333: 선언·서명/매개변수·접근 조건입니다 · System.TimeSpan Drilling.File.PowerTable.CPowerUnifiedLogFile.Remaining(System.TimeSpan, System.Diagnostics.Stopwatch)
+L000333 |     private static TimeSpan Remaining(TimeSpan timeout, Stopwatch clock) ⟦EOL⟧
+// 해설 L334: 조건에 따라 결과식을 선택합니다: timeout > clock.Elapsed ? timeout - clock.Elapsed : TimeSpan.Zero
+L000334 |         => timeout > clock.Elapsed ? timeout - clock.Elapsed : TimeSpan.Zero; ⟦EOL⟧
+L000335 |  ⟦EOL⟧
+// 해설 L336: 선언·서명/매개변수·접근 조건입니다 · System.TimeoutException Drilling.File.PowerTable.CPowerUnifiedLogFile.LockTimeout(string, System.Exception?)
+L000336 |     private static TimeoutException LockTimeout(string path, Exception? inner = null) ⟦EOL⟧
+// 해설 L337: 함수·델리게이트 또는 객체 생성자를 호출합니다: new($"파워 보정 로그 파일의 잠금 대기 시간이 초과되었습니다: {path}", inner)
+L000337 |         => new($"파워 보정 로그 파일의 잠금 대기 시간이 초과되었습니다: {path}", inner); ⟦EOL⟧
+// 해설 L338: 구문 블록 경계입니다.
+L000338 | } ⟦EOL⟧

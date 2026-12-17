@@ -1,6 +1,6 @@
 A3 LD Code Ref · 문서용 전체 주석 해설본
 원본: Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs
-Commit: 9864b096b93ac57652014d5b64393d6f3bd50097
+Commit: c685e8bb1d4a6561222c2760cabffde8882a1e21
 각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
 
 // 해설 L1: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.UI.Views;
@@ -408,69 +408,73 @@ L000209 |         InspectionModeSelector.IsEnabled = false; ⟦EOL⟧
 L000210 |         try ⟦EOL⟧
 // 해설 L211: 구문 블록 경계입니다 · 소속 RunSampleResultActionAsync.
 L000211 |         { ⟦EOL⟧
-// 해설 L212: 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshMapsCore(resultOnly: true)
-L000212 |             RefreshMapsCore(resultOnly: true); ⟦EOL⟧
-// 해설 L213: 비동기 완료를 기다립니다: await action() / 함수·델리게이트 또는 객체 생성자를 호출합니다: action() / 지역 변수를 선언합니다: var revised = await action(); / 변수의 초기값을 지정합니다: revised = await action()
-L000213 |             var revised = await action(); ⟦EOL⟧
-// 해설 L214: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(provider, InspectionPreviewProvider) / 조건에 따라 분기합니다: if (revised is not null && IsLoaded && ReferenceEquals(provider, InspectionPreviewProvider) && ReferenceEquals(frame, CurrentLoadedSampleResult()))
-L000214 |             if (revised is not null && IsLoaded && ReferenceEquals(provider, InspectionPreviewProvider) ⟦EOL⟧
-// 해설 L215: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(frame, CurrentLoadedSampleResult()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentLoadedSampleResult()
-L000215 |                 && ReferenceEquals(frame, CurrentLoadedSampleResult())) ⟦EOL⟧
-// 해설 L216: 구문 블록 경계입니다 · 소속 RunSampleResultActionAsync.
-L000216 |             { ⟦EOL⟧
-// 해설 L217: 함수·델리게이트 또는 객체 생성자를 호출합니다: ClearSampleOffsetPreview()
-L000217 |                 ClearSampleOffsetPreview(); ⟦EOL⟧
-// 해설 L218: 값을 대상에 대입합니다: _loadedSampleResult = revised
-L000218 |                 _loadedSampleResult = revised; ⟦EOL⟧
-// 해설 L219: 구문 블록 경계입니다 · 소속 RunSampleResultActionAsync.
-L000219 |             } ⟦EOL⟧
-// 해설 L220: 구문 블록 경계입니다 · 소속 RunSampleResultActionAsync.
-L000220 |         } ⟦EOL⟧
-// 해설 L221: 지정 예외를 처리합니다: catch (CSampleReinspectionReloadException error)
-L000221 |         catch (CSampleReinspectionReloadException error) ⟦EOL⟧
+// 해설 L212: 비동기 완료를 기다립니다: await ReadyForInspectionConfirmationAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadyForInspectionConfirmationAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(provider, InspectionPreviewProvider) / 조건에 따라 분기합니다: if (!await ReadyForInspectionConfirmationAsync() || !ReferenceEquals(provider, InspectionPreviewProvider) || !ReferenceEquals(frame, CurrentLoadedSampleResult()))
+L000212 |             if (!await ReadyForInspectionConfirmationAsync() || !ReferenceEquals(provider, InspectionPreviewProvider) ⟦EOL⟧
+// 해설 L213: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(frame, CurrentLoadedSampleResult()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentLoadedSampleResult() / 호출자에게 값 또는 제어를 반환합니다: return;
+L000213 |                 || !ReferenceEquals(frame, CurrentLoadedSampleResult())) return; ⟦EOL⟧
+// 해설 L214: 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshMapsCore(resultOnly: true)
+L000214 |             RefreshMapsCore(resultOnly: true); ⟦EOL⟧
+// 해설 L215: 비동기 완료를 기다립니다: await action() / 함수·델리게이트 또는 객체 생성자를 호출합니다: action() / 지역 변수를 선언합니다: var revised = await action(); / 변수의 초기값을 지정합니다: revised = await action()
+L000215 |             var revised = await action(); ⟦EOL⟧
+// 해설 L216: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(provider, InspectionPreviewProvider) / 조건에 따라 분기합니다: if (revised is not null && IsLoaded && ReferenceEquals(provider, InspectionPreviewProvider) && ReferenceEquals(frame, CurrentLoadedSampleResult()))
+L000216 |             if (revised is not null && IsLoaded && ReferenceEquals(provider, InspectionPreviewProvider) ⟦EOL⟧
+// 해설 L217: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(frame, CurrentLoadedSampleResult()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentLoadedSampleResult()
+L000217 |                 && ReferenceEquals(frame, CurrentLoadedSampleResult())) ⟦EOL⟧
+// 해설 L218: 구문 블록 경계입니다 · 소속 RunSampleResultActionAsync.
+L000218 |             { ⟦EOL⟧
+// 해설 L219: 함수·델리게이트 또는 객체 생성자를 호출합니다: ClearSampleOffsetPreview()
+L000219 |                 ClearSampleOffsetPreview(); ⟦EOL⟧
+// 해설 L220: 값을 대상에 대입합니다: _loadedSampleResult = revised
+L000220 |                 _loadedSampleResult = revised; ⟦EOL⟧
+// 해설 L221: 구문 블록 경계입니다 · 소속 RunSampleResultActionAsync.
+L000221 |             } ⟦EOL⟧
 // 해설 L222: 구문 블록 경계입니다 · 소속 RunSampleResultActionAsync.
-L000222 |         { ⟦EOL⟧
-// 해설 L223: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(provider, InspectionPreviewProvider) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(frame, CurrentLoadedSampleResult()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentLoadedSampleResult() / 조건에 따라 분기합니다: if (ReferenceEquals(provider, InspectionPreviewProvider) && ReferenceEquals(frame, CurrentLoadedSampleResult()))
-L000223 |             if (ReferenceEquals(provider, InspectionPreviewProvider) && ReferenceEquals(frame, CurrentLoadedSampleResult())) ⟦EOL⟧
+L000222 |         } ⟦EOL⟧
+// 해설 L223: 지정 예외를 처리합니다: catch (CSampleReinspectionReloadException error)
+L000223 |         catch (CSampleReinspectionReloadException error) ⟦EOL⟧
 // 해설 L224: 구문 블록 경계입니다 · 소속 RunSampleResultActionAsync.
-L000224 |             { ⟦EOL⟧
-// 해설 L225: 함수·델리게이트 또는 객체 생성자를 호출합니다: ClearSampleOffsetPreview()
-L000225 |                 ClearSampleOffsetPreview(); ⟦EOL⟧
-// 해설 L226: 값을 대상에 대입합니다: _loadedSampleResult = null
-L000226 |                 _loadedSampleResult = null; ⟦EOL⟧
-// 해설 L227: 값을 대상에 대입합니다: _sampleCopyReference = null
-L000227 |                 _sampleCopyReference = null; ⟦EOL⟧
-// 해설 L228: 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshMapsCore(resultOnly: true) / 조건에 따라 분기합니다: if (IsLoaded)
-L000228 |                 if (IsLoaded) RefreshMapsCore(resultOnly: true); ⟦EOL⟧
-// 해설 L229: 구문 블록 경계입니다 · 소속 RunSampleResultActionAsync.
-L000229 |             } ⟦EOL⟧
-// 해설 L230: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowWarning("재검사 결과 다시 열기 실패", error.Message) / 조건에 따라 분기합니다: if (IsLoaded)
-L000230 |             if (IsLoaded) CRecipeConfirmDialog.ShowWarning("재검사 결과 다시 열기 실패", error.Message); ⟦EOL⟧
+L000224 |         { ⟦EOL⟧
+// 해설 L225: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(provider, InspectionPreviewProvider) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(frame, CurrentLoadedSampleResult()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentLoadedSampleResult() / 조건에 따라 분기합니다: if (ReferenceEquals(provider, InspectionPreviewProvider) && ReferenceEquals(frame, CurrentLoadedSampleResult()))
+L000225 |             if (ReferenceEquals(provider, InspectionPreviewProvider) && ReferenceEquals(frame, CurrentLoadedSampleResult())) ⟦EOL⟧
+// 해설 L226: 구문 블록 경계입니다 · 소속 RunSampleResultActionAsync.
+L000226 |             { ⟦EOL⟧
+// 해설 L227: 함수·델리게이트 또는 객체 생성자를 호출합니다: ClearSampleOffsetPreview()
+L000227 |                 ClearSampleOffsetPreview(); ⟦EOL⟧
+// 해설 L228: 값을 대상에 대입합니다: _loadedSampleResult = null
+L000228 |                 _loadedSampleResult = null; ⟦EOL⟧
+// 해설 L229: 값을 대상에 대입합니다: _sampleCopyReference = null
+L000229 |                 _sampleCopyReference = null; ⟦EOL⟧
+// 해설 L230: 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshMapsCore(resultOnly: true) / 조건에 따라 분기합니다: if (IsLoaded)
+L000230 |                 if (IsLoaded) RefreshMapsCore(resultOnly: true); ⟦EOL⟧
 // 해설 L231: 구문 블록 경계입니다 · 소속 RunSampleResultActionAsync.
-L000231 |         } ⟦EOL⟧
-// 해설 L232: 지정 예외를 처리합니다: catch (Exception error)
-L000232 |         catch (Exception error) ⟦EOL⟧
+L000231 |             } ⟦EOL⟧
+// 해설 L232: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowWarning("재검사 결과 다시 열기 실패", error.Message) / 조건에 따라 분기합니다: if (IsLoaded)
+L000232 |             if (IsLoaded) CRecipeConfirmDialog.ShowWarning("재검사 결과 다시 열기 실패", error.Message); ⟦EOL⟧
 // 해설 L233: 구문 블록 경계입니다 · 소속 RunSampleResultActionAsync.
-L000233 |         { ⟦EOL⟧
-// 해설 L234: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowWarning("검사 결과 작업", error.Message)
-L000234 |             CRecipeConfirmDialog.ShowWarning("검사 결과 작업", error.Message); ⟦EOL⟧
+L000233 |         } ⟦EOL⟧
+// 해설 L234: 지정 예외를 처리합니다: catch (Exception error)
+L000234 |         catch (Exception error) ⟦EOL⟧
 // 해설 L235: 구문 블록 경계입니다 · 소속 RunSampleResultActionAsync.
-L000235 |         } ⟦EOL⟧
-// 해설 L236: 종료 정리 구간입니다: finally
-L000236 |         finally ⟦EOL⟧
+L000235 |         { ⟦EOL⟧
+// 해설 L236: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowWarning("검사 결과 작업", error.Message)
+L000236 |             CRecipeConfirmDialog.ShowWarning("검사 결과 작업", error.Message); ⟦EOL⟧
 // 해설 L237: 구문 블록 경계입니다 · 소속 RunSampleResultActionAsync.
-L000237 |         { ⟦EOL⟧
-// 해설 L238: 함수·델리게이트 또는 객체 생성자를 호출합니다: ClearLiveSampleOffsetPreview()
-L000238 |             ClearLiveSampleOffsetPreview(); ⟦EOL⟧
-// 해설 L239: 값을 대상에 대입합니다: InspectionModeSelector.IsEnabled = true
-L000239 |             InspectionModeSelector.IsEnabled = true; ⟦EOL⟧
-// 해설 L240: 값을 대상에 대입합니다: _sampleResultPending = false
-L000240 |             _sampleResultPending = false; ⟦EOL⟧
-// 해설 L241: 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshMaps() / 조건에 따라 분기합니다: if (IsLoaded)
-L000241 |             if (IsLoaded) RefreshMaps(); ⟦EOL⟧
-// 해설 L242: 구문 블록 경계입니다 · 소속 RunSampleResultActionAsync.
-L000242 |         } ⟦EOL⟧
-// 해설 L243: 구문 블록 경계입니다 · 소속 RunSampleResultActionAsync.
-L000243 |     } ⟦EOL⟧
-// 해설 L244: 구문 블록 경계입니다.
-L000244 | } ⟦EOL⟧
+L000237 |         } ⟦EOL⟧
+// 해설 L238: 종료 정리 구간입니다: finally
+L000238 |         finally ⟦EOL⟧
+// 해설 L239: 구문 블록 경계입니다 · 소속 RunSampleResultActionAsync.
+L000239 |         { ⟦EOL⟧
+// 해설 L240: 함수·델리게이트 또는 객체 생성자를 호출합니다: ClearLiveSampleOffsetPreview()
+L000240 |             ClearLiveSampleOffsetPreview(); ⟦EOL⟧
+// 해설 L241: 값을 대상에 대입합니다: InspectionModeSelector.IsEnabled = true
+L000241 |             InspectionModeSelector.IsEnabled = true; ⟦EOL⟧
+// 해설 L242: 값을 대상에 대입합니다: _sampleResultPending = false
+L000242 |             _sampleResultPending = false; ⟦EOL⟧
+// 해설 L243: 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshMaps() / 조건에 따라 분기합니다: if (IsLoaded)
+L000243 |             if (IsLoaded) RefreshMaps(); ⟦EOL⟧
+// 해설 L244: 구문 블록 경계입니다 · 소속 RunSampleResultActionAsync.
+L000244 |         } ⟦EOL⟧
+// 해설 L245: 구문 블록 경계입니다 · 소속 RunSampleResultActionAsync.
+L000245 |     } ⟦EOL⟧
+// 해설 L246: 구문 블록 경계입니다.
+L000246 | } ⟦EOL⟧

@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
-| 원본 SHA256 | b635bb6a97f1f0f3afaf5518ff86bb23ec3d562a997ec640ddc940f921011d0c |
+| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
+| 원본 SHA256 | c9562d7943d5006430021f8bb18f3926f9e86ee8ba9996addbc3e1635e0d8d9a |
 | 파일 분류 | code |
-| 원본 크기/행 | 287,249 bytes / 3,916 physical lines |
+| 원본 크기/행 | 288,142 bytes / 3,925 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -22,516 +22,520 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | 항목 | 추출 값 |
 | --- | --- |
 | 코드 비하인드 후보 | Drilling.UI/Views/CMonitorView.xaml.cs |
-| 이름 있는 요소 | TabBorder, InputBorder, ItemBorder, ToggleButton, Shell, SelectedText, PART_Popup, XpsOperationScrollViewer, MelsecReadGrid, MelsecWriteGrid, CoordinatePositionValuesToggle, ToggleBorder, CoordinateGlassPreviewViewport, CoordinateGlassPreviewHoverTip, CoordinateGlassPreviewHoverTipTranslateTransform, CoordinateGlassPreviewHoverTipText, CoordinateShotCoordinateGrid |
-| 이벤트 개수 | 49 |
-| Binding 표현 개수 | 430 |
+| 이름 있는 요소 | TabBorder, InputBorder, ItemBorder, ToggleButton, Shell, SelectedText, PART_Popup, XpsOperationLockButton, XpsOperationScrollViewer, MelsecReadGrid, MelsecWriteGrid, CoordinatePositionValuesToggle, ToggleBorder, CoordinateGlassPreviewViewport, CoordinateGlassPreviewHoverTip, CoordinateGlassPreviewHoverTipTranslateTransform, CoordinateGlassPreviewHoverTipText, CoordinateShotCoordinateGrid |
+| 이벤트 개수 | 50 |
+| Binding 표현 개수 | 432 |
 
 이름 있는 요소는 WPF가 필드를 생성할 수 있는 XAML 선언입니다. 문서 추출기는 WPF 생성 코드를 만들거나 로드하지 않으므로 C# 원문 멤버 수에 합산하지 않습니다.
 
 | 요소 이름 | 원본 범위 |
 | --- | --- |
-| TabBorder | L56–56 |
-| InputBorder | L131–131 |
-| ItemBorder | L160–160 |
-| ToggleButton | L172–172 |
-| Shell | L172–172 |
-| SelectedText | L172–172 |
-| PART_Popup | L172–172 |
-| XpsOperationScrollViewer | L482–482 |
-| MelsecReadGrid | L2971–2971 |
-| MelsecWriteGrid | L3040–3040 |
-| CoordinatePositionValuesToggle | L3270–3270 |
-| ToggleBorder | L3291–3291 |
-| CoordinateGlassPreviewViewport | L3359–3359 |
-| CoordinateGlassPreviewHoverTip | L3419–3419 |
-| CoordinateGlassPreviewHoverTipTranslateTransform | L3431–3431 |
-| CoordinateGlassPreviewHoverTipText | L3433–3433 |
-| CoordinateShotCoordinateGrid | L3778–3778 |
+| TabBorder | L64–64 |
+| InputBorder | L139–139 |
+| ItemBorder | L168–168 |
+| ToggleButton | L180–180 |
+| Shell | L180–180 |
+| SelectedText | L180–180 |
+| PART_Popup | L180–180 |
+| XpsOperationLockButton | L454–454 |
+| XpsOperationScrollViewer | L500–500 |
+| MelsecReadGrid | L2980–2980 |
+| MelsecWriteGrid | L3049–3049 |
+| CoordinatePositionValuesToggle | L3279–3279 |
+| ToggleBorder | L3300–3300 |
+| CoordinateGlassPreviewViewport | L3368–3368 |
+| CoordinateGlassPreviewHoverTip | L3428–3428 |
+| CoordinateGlassPreviewHoverTipTranslateTransform | L3440–3440 |
+| CoordinateGlassPreviewHoverTipText | L3442–3442 |
+| CoordinateShotCoordinateGrid | L3787–3787 |
 
 | 이벤트 | 핸들러 이름 | 원본 범위 | 해석 |
 | --- | --- | --- | --- |
 | Loaded | MonitorViewLoaded | L10–10 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
 | Unloaded | MonitorViewUnloaded | L11–11 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | OpenMotorOperationInput | L553–553 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | OpenMotorOperationInput | L573–573 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | OpenMotorOperationInput | L593–593 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | OpenMotorOperationInput | L665–665 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | OpenMotorOperationInput | L685–685 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | OpenMotorOperationInput | L705–705 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | OpenMotorOperationInput | L765–765 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | OpenMotorOperationInput | L785–785 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| PreviewMouseLeftButtonDown | StartXpsJogNegative | L800–800 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| PreviewMouseLeftButtonUp | StopXpsJog | L801–801 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| MouseLeave | StopXpsJogOnMouseLeave | L802–802 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| LostMouseCapture | StopXpsJogOnLostMouseCapture | L803–803 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| LostKeyboardFocus | StopXpsJogOnLostKeyboardFocus | L804–804 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| PreviewMouseLeftButtonDown | StartXpsJogPositive | L810–810 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| PreviewMouseLeftButtonUp | StopXpsJog | L811–811 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| MouseLeave | StopXpsJogOnMouseLeave | L812–812 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| LostMouseCapture | StopXpsJogOnLostMouseCapture | L813–813 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| LostKeyboardFocus | StopXpsJogOnLostKeyboardFocus | L814–814 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| PreviewMouseWheel | XpsMultiMoveGrid_PreviewMouseWheel | L842–842 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | OpenXpsMultiMoveTargetInput | L881–881 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | OpenMotorOperationInput | L907–907 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | OpenMotorOperationInput | L928–928 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | OpenLaserSettingInput | L1172–1172 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| PreviewMouseDown | PowerMeterSettingSelection_PreviewMouseDown | L1400–1400 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| PreviewKeyDown | PowerMeterSettingSelection_PreviewKeyDown | L1401–1401 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| PreviewMouseWheel | PowerMeterSettingSelection_PreviewMouseWheel | L1402–1402 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| DropDownOpened | PowerMeterSettingSelection_DropDownOpened | L1403–1403 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| ScrollChanged | AttenuatorScrollViewer_ScrollChanged | L1863–1863 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| PreviewMouseWheel | OuterScrollViewer_PreviewMouseWheel | L1864–1864 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | OpenAttenuatorPositionInput | L2187–2187 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| PreviewMouseWheel | OuterScrollViewer_PreviewMouseWheel | L2354–2354 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | OpenBetTableInput | L2475–2475 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | OpenBetTableInput | L2479–2479 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | OpenBetTableInput | L2483–2483 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | OpenBetPositionInput | L2608–2608 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | OpenBetPositionInput | L2642–2642 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| SizeChanged | MelsecGrid_SizeChanged | L2980–2980 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| SizeChanged | MelsecGrid_SizeChanged | L3049–3049 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | OpenMelsecWriteInput | L3080–3080 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| PreviewMouseDown | MelsecWriteSelectionPreviewInput | L3096–3096 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| PreviewMouseWheel | MelsecWriteSelectionPreviewInput | L3097–3097 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| PreviewKeyDown | MelsecWriteSelectionPreviewInput | L3098–3098 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| PreviewTextInput | MelsecWriteSelectionPreviewInput | L3099–3099 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| MouseMove | CoordinateCellPreviewLabel_MouseMove | L3380–3380 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| MouseLeave | CoordinateCellPreviewLabel_MouseLeave | L3381–3381 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| MouseLeftButtonDown | CoordinateShotMap_MouseLeftButtonDown | L3521–3521 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| SelectionChanged | CoordinateShotCoordinateGrid_SelectionChanged | L3781–3781 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | XpsOperationLockClick | L455–455 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | OpenMotorOperationInput | L572–572 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | OpenMotorOperationInput | L592–592 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | OpenMotorOperationInput | L612–612 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | OpenMotorOperationInput | L684–684 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | OpenMotorOperationInput | L704–704 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | OpenMotorOperationInput | L724–724 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | OpenMotorOperationInput | L774–774 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | OpenMotorOperationInput | L794–794 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| PreviewMouseLeftButtonDown | StartXpsJogNegative | L809–809 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| PreviewMouseLeftButtonUp | StopXpsJog | L810–810 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| MouseLeave | StopXpsJogOnMouseLeave | L811–811 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| LostMouseCapture | StopXpsJogOnLostMouseCapture | L812–812 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| LostKeyboardFocus | StopXpsJogOnLostKeyboardFocus | L813–813 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| PreviewMouseLeftButtonDown | StartXpsJogPositive | L819–819 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| PreviewMouseLeftButtonUp | StopXpsJog | L820–820 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| MouseLeave | StopXpsJogOnMouseLeave | L821–821 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| LostMouseCapture | StopXpsJogOnLostMouseCapture | L822–822 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| LostKeyboardFocus | StopXpsJogOnLostKeyboardFocus | L823–823 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| PreviewMouseWheel | XpsMultiMoveGrid_PreviewMouseWheel | L851–851 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | OpenXpsMultiMoveTargetInput | L890–890 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | OpenMotorOperationInput | L916–916 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | OpenMotorOperationInput | L937–937 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | OpenLaserSettingInput | L1181–1181 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| PreviewMouseDown | PowerMeterSettingSelection_PreviewMouseDown | L1409–1409 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| PreviewKeyDown | PowerMeterSettingSelection_PreviewKeyDown | L1410–1410 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| PreviewMouseWheel | PowerMeterSettingSelection_PreviewMouseWheel | L1411–1411 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| DropDownOpened | PowerMeterSettingSelection_DropDownOpened | L1412–1412 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| ScrollChanged | AttenuatorScrollViewer_ScrollChanged | L1872–1872 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| PreviewMouseWheel | OuterScrollViewer_PreviewMouseWheel | L1873–1873 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | OpenAttenuatorPositionInput | L2196–2196 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| PreviewMouseWheel | OuterScrollViewer_PreviewMouseWheel | L2363–2363 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | OpenBetTableInput | L2484–2484 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | OpenBetTableInput | L2488–2488 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | OpenBetTableInput | L2492–2492 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | OpenBetPositionInput | L2617–2617 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | OpenBetPositionInput | L2651–2651 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| SizeChanged | MelsecGrid_SizeChanged | L2989–2989 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| SizeChanged | MelsecGrid_SizeChanged | L3058–3058 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | OpenMelsecWriteInput | L3089–3089 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| PreviewMouseDown | MelsecWriteSelectionPreviewInput | L3105–3105 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| PreviewMouseWheel | MelsecWriteSelectionPreviewInput | L3106–3106 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| PreviewKeyDown | MelsecWriteSelectionPreviewInput | L3107–3107 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| PreviewTextInput | MelsecWriteSelectionPreviewInput | L3108–3108 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| MouseMove | CoordinateCellPreviewLabel_MouseMove | L3389–3389 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| MouseLeave | CoordinateCellPreviewLabel_MouseLeave | L3390–3390 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| MouseLeftButtonDown | CoordinateShotMap_MouseLeftButtonDown | L3530–3530 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| SelectionChanged | CoordinateShotCoordinateGrid_SelectionChanged | L3790–3790 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
 
 | Binding 표현 | 원본 범위 |
 | --- | --- |
-| {Binding PlacementTarget.DataContext.Description, RelativeSource={RelativeSource AncestorType=ToolTip}} | L18–18 |
-| {Binding Description} | L25–25 |
-| {Binding IsDropDownOpen, Mode=TwoWay, RelativeSource={RelativeSource TemplatedParent}} | L172–172 |
-| {Binding SelectionBoxItem, RelativeSource={RelativeSource AncestorType=ComboBox}} | L172–172 |
-| {Binding ActualWidth, ElementName=ToggleButton} | L172–172 |
-| {Binding CurrentScreen.IsMonitorLayout, Converter={StaticResource BooleanToVisibilityConverter}} | L287–287 |
-| {Binding CurrentScreen.Monitor.Tabs} | L295–295 |
-| {Binding Name} | L304–304 |
-| {Binding DataContext.CurrentScreen.Monitor.SelectTabCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L305–305 |
-| {Binding Name} | L306–306 |
-| {Binding IsSelected} | L310–310 |
-| {Binding CurrentScreen.Monitor.IsMotor, Converter={StaticResource BooleanToVisibilityConverter}} | L324–324 |
-| {Binding CurrentScreen.Monitor.AxisRows} | L339–339 |
-| {Binding CurrentScreen.Monitor.SelectedAxisRow, Mode=TwoWay} | L340–340 |
-| {Binding IsSelected} | L352–352 |
-| {Binding Axis} | L360–360 |
-| {Binding Name} | L361–361 |
-| {Binding CurrentPosition} | L362–362 |
-| {Binding FeedbackVelocity} | L363–363 |
-| {Binding FeedbackAcceleration} | L364–364 |
-| {Binding Servo} | L365–365 |
-| {Binding ServoBrush} | L368–368 |
-| {Binding HomeBrush} | L383–383 |
-| {Binding Home} | L384–384 |
-| {Binding LimitPlusBrush} | L402–402 |
-| {Binding LimitMinusBrush} | L415–415 |
-| {Binding AlarmBrush} | L428–428 |
-| {Binding CurrentScreen.Monitor.SelectedAxisRow.Name, StringFormat=XPS Axis Operation  (Selected Axis : {0})} | L445–445 |
-| {Binding CurrentScreen.Monitor.ExecuteOperationCommand} | L451–451 |
-| {Binding CurrentScreen.Monitor.ExecuteOperationCommand} | L458–458 |
-| {Binding CurrentScreen.Monitor.ExecuteOperationCommand} | L466–466 |
-| {Binding CurrentScreen.Monitor.ExecuteOperationCommand} | L473–473 |
-| {Binding RelativeSource={RelativeSource AncestorType=ScrollViewer}, Path=ViewportHeight} | L487–487 |
-| {Binding CurrentScreen.Monitor.SelectedAxisRow.CurrentPosition} | L530–530 |
-| {Binding CurrentScreen.Monitor.OperationFields[0].Value} | L551–551 |
-| {Binding CurrentScreen.Monitor.OperationFields[0]} | L552–552 |
-| {Binding CurrentScreen.Monitor.OperationFields[0].Unit} | L556–556 |
-| {Binding CurrentScreen.Monitor.OperationFields[1].Value} | L571–571 |
-| {Binding CurrentScreen.Monitor.OperationFields[1]} | L572–572 |
-| {Binding CurrentScreen.Monitor.OperationFields[1].Unit} | L576–576 |
-| {Binding CurrentScreen.Monitor.OperationFields[2].Value} | L591–591 |
-| {Binding CurrentScreen.Monitor.OperationFields[2]} | L592–592 |
-| {Binding CurrentScreen.Monitor.OperationFields[2].Unit} | L596–596 |
-| {Binding CurrentScreen.Monitor.ExecuteOperationCommand} | L603–603 |
-| {Binding CurrentScreen.Monitor.SelectedAxisRow.CurrentPosition} | L642–642 |
-| {Binding CurrentScreen.Monitor.OperationFields[3].Value} | L663–663 |
-| {Binding CurrentScreen.Monitor.OperationFields[3]} | L664–664 |
-| {Binding CurrentScreen.Monitor.OperationFields[3].Unit} | L668–668 |
-| {Binding CurrentScreen.Monitor.OperationFields[4].Value} | L683–683 |
-| {Binding CurrentScreen.Monitor.OperationFields[4]} | L684–684 |
-| {Binding CurrentScreen.Monitor.OperationFields[4].Unit} | L688–688 |
-| {Binding CurrentScreen.Monitor.OperationFields[5].Value} | L703–703 |
-| {Binding CurrentScreen.Monitor.OperationFields[5]} | L704–704 |
-| {Binding CurrentScreen.Monitor.OperationFields[5].Unit} | L708–708 |
-| {Binding CurrentScreen.Monitor.ExecuteOperationCommand} | L715–715 |
-| {Binding CurrentScreen.Monitor.ExecuteOperationCommand} | L728–728 |
-| {Binding CurrentScreen.Monitor.OperationFields[6].Value} | L763–763 |
-| {Binding CurrentScreen.Monitor.OperationFields[6]} | L764–764 |
-| {Binding CurrentScreen.Monitor.OperationFields[6].Unit} | L768–768 |
-| {Binding CurrentScreen.Monitor.OperationFields[7].Value} | L783–783 |
-| {Binding CurrentScreen.Monitor.OperationFields[7]} | L784–784 |
-| {Binding CurrentScreen.Monitor.OperationFields[7].Unit} | L788–788 |
-| {Binding CurrentScreen.Monitor.MultiMoveAxisRows} | L841–841 |
-| {Binding IsSelected, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L856–856 |
-| {Binding Axis} | L862–862 |
-| {Binding Name} | L863–863 |
-| {Binding CurrentPosition} | L864–864 |
-| {Binding TargetPosition} | L875–875 |
-| {Binding} | L876–876 |
-| {Binding CurrentScreen.Monitor.OperationFields[8].Value} | L905–905 |
-| {Binding CurrentScreen.Monitor.OperationFields[8]} | L906–906 |
-| {Binding CurrentScreen.Monitor.OperationFields[8].Unit} | L910–910 |
-| {Binding CurrentScreen.Monitor.OperationFields[9].Value} | L926–926 |
-| {Binding CurrentScreen.Monitor.OperationFields[9]} | L927–927 |
-| {Binding CurrentScreen.Monitor.OperationFields[9].Unit} | L931–931 |
-| {Binding CurrentScreen.Monitor.ExecuteOperationCommand} | L940–940 |
-| {Binding CurrentScreen.Monitor.IsLaser, Converter={StaticResource BooleanToVisibilityConverter}} | L957–957 |
-| {Binding CurrentScreen.Monitor.HeadDeviceSelectorTitle} | L975–975 |
-| {Binding CurrentScreen.Monitor.SelectedHeadDeviceName} | L982–982 |
-| {Binding CurrentScreen.Monitor.HeadSelectRows} | L991–991 |
-| {Binding DataContext.CurrentScreen.Monitor.SelectHeadDeviceCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L1000–1000 |
-| {Binding} | L1001–1001 |
-| {Binding BackgroundBrush} | L1002–1002 |
-| {Binding BorderBrush} | L1003–1003 |
-| {Binding BorderThicknessValue} | L1004–1004 |
-| {Binding ButtonOpacity} | L1008–1008 |
-| {Binding HeadName} | L1031–1031 |
-| {Binding TextBrush} | L1032–1032 |
-| {Binding StateIndicatorBrush} | L1038–1038 |
-| {Binding State} | L1042–1042 |
-| {Binding StateTextBrush} | L1043–1043 |
-| {Binding StateIndicatorBrush} | L1051–1051 |
-| {Binding CurrentScreen.Monitor.OperationButtons} | L1075–1075 |
-| {Binding BackgroundBrush} | L1084–1084 |
-| {Binding BorderBrush} | L1085–1085 |
-| {Binding DataContext.CurrentScreen.Monitor.ExecuteOperationCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L1086–1086 |
-| {Binding} | L1087–1087 |
-| {Binding Label} | L1093–1093 |
-| {Binding CurrentScreen.Monitor.LaserControlRows} | L1130–1130 |
-| {Binding CurrentLabel} | L1152–1152 |
-| {Binding CurrentValue} | L1156–1156 |
-| {Binding CurrentValueBrush} | L1157–1157 |
-| {Binding CurrentUnit} | L1160–1160 |
-| {Binding Setting.Value} | L1171–1171 |
-| {Binding CanCommand} | L1177–1177 |
-| {Binding CanCommand} | L1192–1192 |
-| {Binding SetUnit} | L1204–1204 |
-| {Binding BackgroundBrush} | L1211–1211 |
-| {Binding BorderBrush} | L1212–1212 |
-| {Binding DataContext.CurrentScreen.Monitor.ExecuteOperationCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L1213–1213 |
-| {Binding CommandLabel} | L1214–1214 |
-| {Binding CanCommand} | L1215–1215 |
-| {Binding CommandOpacity} | L1216–1216 |
-| {Binding CommandLabel} | L1219–1219 |
-| {Binding CurrentScreen.Monitor.OperationButtons} | L1252–1252 |
-| {Binding BackgroundBrush} | L1261–1261 |
-| {Binding BorderBrush} | L1262–1262 |
-| {Binding DataContext.CurrentScreen.Monitor.ExecuteOperationCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L1263–1263 |
-| {Binding} | L1264–1264 |
-| {Binding IconGeometry} | L1272–1272 |
-| {Binding Label} | L1281–1281 |
-| {Binding CurrentScreen.Monitor.ParameterRows} | L1318–1318 |
-| {Binding Parameter} | L1339–1339 |
-| {Binding Value} | L1343–1343 |
-| {Binding ValueBrush} | L1344–1344 |
-| {Binding Unit} | L1347–1347 |
-| {Binding CurrentScreen.Monitor.PwmSettingRows[0]} | L1385–1385 |
-| {Binding ValueOptions} | L1394–1394 |
-| {Binding Value, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L1395–1395 |
-| {Binding CurrentScreen.Monitor.PwmDeviceRows} | L1407–1407 |
-| {Binding Item} | L1421–1421 |
-| {Binding Value} | L1422–1422 |
-| {Binding ValueBrush} | L1425–1425 |
-| {Binding Unit} | L1431–1431 |
-| {Binding Command} | L1442–1442 |
-| {Binding DataContext.CurrentScreen.Monitor.ExecuteOperationCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L1445–1445 |
-| {Binding} | L1446–1446 |
-| {Binding CurrentScreen.Monitor.IsControlDevice, Converter={StaticResource BooleanToVisibilityConverter}} | L1463–1463 |
-| {Binding CurrentScreen.Monitor.StatusPanelTitle} | L1473–1473 |
-| {Binding CurrentScreen.Monitor.StatusRows} | L1476–1476 |
-| {Binding Item} | L1483–1483 |
-| {Binding Value} | L1484–1484 |
-| {Binding ValueBrush} | L1487–1487 |
-| {Binding StateBrush} | L1495–1495 |
-| {Binding State} | L1500–1500 |
-| {Binding Unit} | L1510–1510 |
-| {Binding Description} | L1511–1511 |
-| {Binding CurrentScreen.Monitor.OperationPanelTitle} | L1532–1532 |
-| {Binding CurrentScreen.Monitor.OperationButtons} | L1537–1537 |
-| {Binding BackgroundBrush} | L1546–1546 |
-| {Binding BorderBrush} | L1547–1547 |
-| {Binding DataContext.CurrentScreen.Monitor.ExecuteOperationCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L1548–1548 |
-| {Binding} | L1549–1549 |
-| {Binding IconGeometry} | L1557–1557 |
-| {Binding Label} | L1566–1566 |
-| {Binding CurrentScreen.Monitor.OperationFields} | L1579–1579 |
-| {Binding Parameter} | L1594–1594 |
-| {Binding Value} | L1598–1598 |
-| {Binding Unit} | L1605–1605 |
-| {Binding CurrentScreen.Monitor.ParameterPanelTitle} | L1636–1636 |
-| {Binding CurrentScreen.Monitor.ParameterRows} | L1639–1639 |
-| {Binding Parameter} | L1646–1646 |
-| {Binding Value} | L1647–1647 |
-| {Binding ValueBrush} | L1650–1650 |
-| {Binding Unit} | L1655–1655 |
-| {Binding CurrentScreen.Monitor.TrendPanelTitle} | L1680–1680 |
-| {Binding CurrentScreen.Monitor.SummaryItems} | L1721–1721 |
-| {Binding Name} | L1731–1731 |
-| {Binding Value} | L1737–1737 |
-| {Binding ValueBrush} | L1738–1738 |
-| {Binding Unit} | L1741–1741 |
-| {Binding CurrentScreen.Monitor.IsAttenuator, Converter={StaticResource BooleanToVisibilityConverter}} | L1756–1756 |
-| {Binding CurrentScreen.Monitor.HeadDeviceSelectorTitle} | L1773–1773 |
-| {Binding CurrentScreen.Monitor.SelectedHeadDeviceName} | L1780–1780 |
-| {Binding CurrentScreen.Monitor.HeadSelectRows} | L1789–1789 |
-| {Binding DataContext.CurrentScreen.Monitor.SelectHeadDeviceCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L1798–1798 |
-| {Binding} | L1799–1799 |
-| {Binding BackgroundBrush} | L1800–1800 |
-| {Binding BorderBrush} | L1801–1801 |
-| {Binding BorderThicknessValue} | L1802–1802 |
-| {Binding HeadName} | L1828–1828 |
-| {Binding TextBrush} | L1829–1829 |
-| {Binding StateIndicatorBrush} | L1835–1835 |
-| {Binding State} | L1839–1839 |
-| {Binding StateTextBrush} | L1840–1840 |
-| {Binding StateIndicatorBrush} | L1848–1848 |
-| {Binding RelativeSource={RelativeSource AncestorType=ScrollViewer}, Path=ViewportHeight} | L1865–1865 |
-| {Binding CurrentScreen.Monitor.AttenuatorStatusItems[0]} | L1899–1899 |
-| {Binding Name} | L1905–1905 |
-| {Binding Value} | L1912–1912 |
-| {Binding ValueBrush} | L1913–1913 |
-| {Binding Unit} | L1919–1919 |
-| {Binding CurrentScreen.Monitor.AttenuatorStatusItems[1]} | L1940–1940 |
-| {Binding Name} | L1946–1946 |
-| {Binding Value} | L1952–1952 |
-| {Binding ValueBrush} | L1953–1953 |
-| {Binding CurrentScreen.Monitor.AttenuatorStatusItems[2]} | L1968–1968 |
-| {Binding Name} | L1974–1974 |
-| {Binding Value} | L1980–1980 |
-| {Binding ValueBrush} | L1981–1981 |
-| {Binding CurrentScreen.Monitor.AttenuatorStatusItems[3]} | L1996–1996 |
-| {Binding Name} | L2002–2002 |
-| {Binding Value} | L2008–2008 |
-| {Binding ValueBrush} | L2009–2009 |
-| {Binding CurrentScreen.Monitor.ExecuteOperationCommand} | L2031–2031 |
-| {Binding CurrentScreen.Monitor.AttenuatorSettingItems} | L2048–2048 |
-| {Binding Name} | L2067–2067 |
-| {Binding Value} | L2074–2074 |
-| {Binding ValueBrush} | L2075–2075 |
-| {Binding Unit} | L2081–2081 |
-| {Binding CurrentScreen.Monitor.OperationPanelTitle} | L2104–2104 |
-| {Binding CurrentScreen.Monitor.ExecuteOperationCommand} | L2115–2115 |
-| {Binding CurrentScreen.Monitor.ExecuteOperationCommand} | L2129–2129 |
-| {Binding CurrentScreen.Monitor.ExecuteOperationCommand} | L2143–2143 |
-| {Binding CurrentScreen.Monitor.OperationFields} | L2168–2168 |
-| {Binding Parameter} | L2180–2180 |
-| {Binding Value} | L2184–2184 |
-| {Binding} | L2185–2185 |
-| {Binding UsesSelectionEditor} | L2192–2192 |
-| {Binding ValueOptions} | L2199–2199 |
-| {Binding Value, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L2200–2200 |
-| {Binding UsesSelectionEditor} | L2206–2206 |
-| {Binding Unit} | L2215–2215 |
-| {Binding DataContext.CurrentScreen.Monitor.ExecuteOperationCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L2220–2220 |
-| {Binding CommandLabel} | L2221–2221 |
-| {Binding HasCommand} | L2222–2222 |
-| {Binding CommandLabel} | L2228–2228 |
-| {Binding CurrentScreen.Monitor.IsBet, Converter={StaticResource BooleanToVisibilityConverter}} | L2247–2247 |
-| {Binding CurrentScreen.Monitor.HeadDeviceSelectorTitle} | L2264–2264 |
-| {Binding CurrentScreen.Monitor.SelectedHeadDeviceName} | L2271–2271 |
-| {Binding CurrentScreen.Monitor.HeadSelectRows} | L2280–2280 |
-| {Binding DataContext.CurrentScreen.Monitor.SelectHeadDeviceCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L2289–2289 |
-| {Binding} | L2290–2290 |
-| {Binding BackgroundBrush} | L2291–2291 |
-| {Binding BorderBrush} | L2292–2292 |
-| {Binding BorderThicknessValue} | L2293–2293 |
-| {Binding HeadName} | L2319–2319 |
-| {Binding TextBrush} | L2320–2320 |
-| {Binding StateIndicatorBrush} | L2326–2326 |
-| {Binding State} | L2330–2330 |
-| {Binding StateTextBrush} | L2331–2331 |
-| {Binding StateIndicatorBrush} | L2339–2339 |
-| {Binding RelativeSource={RelativeSource AncestorType=ScrollViewer}, Path=ViewportHeight} | L2355–2355 |
-| {Binding CurrentScreen.Monitor.SummaryItems} | L2376–2376 |
-| {Binding Name} | L2396–2396 |
-| {Binding Value} | L2405–2405 |
-| {Binding ValueBrush} | L2406–2406 |
-| {Binding Unit} | L2410–2410 |
-| {Binding CurrentScreen.Monitor.ParameterPanelTitle} | L2427–2427 |
-| {Binding CurrentScreen.Monitor.ExecuteOperationCommand} | L2432–2432 |
-| {Binding CurrentScreen.Monitor.BetTableRows} | L2446–2446 |
-| {Binding RowBrush} | L2457–2457 |
-| {Binding No} | L2465–2465 |
+| {Binding CurrentScreen.Monitor.IsXpsOperationUnlocked, FallbackValue=False} | L15–15 |
+| {Binding PlacementTarget.DataContext.Description, RelativeSource={RelativeSource AncestorType=ToolTip}} | L26–26 |
+| {Binding Description} | L33–33 |
+| {Binding IsDropDownOpen, Mode=TwoWay, RelativeSource={RelativeSource TemplatedParent}} | L180–180 |
+| {Binding SelectionBoxItem, RelativeSource={RelativeSource AncestorType=ComboBox}} | L180–180 |
+| {Binding ActualWidth, ElementName=ToggleButton} | L180–180 |
+| {Binding CurrentScreen.IsMonitorLayout, Converter={StaticResource BooleanToVisibilityConverter}} | L295–295 |
+| {Binding CurrentScreen.Monitor.Tabs} | L303–303 |
+| {Binding Name} | L312–312 |
+| {Binding DataContext.CurrentScreen.Monitor.SelectTabCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L313–313 |
+| {Binding Name} | L314–314 |
+| {Binding IsSelected} | L318–318 |
+| {Binding CurrentScreen.Monitor.IsMotor, Converter={StaticResource BooleanToVisibilityConverter}} | L332–332 |
+| {Binding CurrentScreen.Monitor.AxisRows} | L347–347 |
+| {Binding CurrentScreen.Monitor.SelectedAxisRow, Mode=TwoWay} | L348–348 |
+| {Binding IsSelected} | L360–360 |
+| {Binding Axis} | L368–368 |
+| {Binding Name} | L369–369 |
+| {Binding CurrentPosition} | L370–370 |
+| {Binding FeedbackVelocity} | L371–371 |
+| {Binding FeedbackAcceleration} | L372–372 |
+| {Binding Servo} | L373–373 |
+| {Binding ServoBrush} | L376–376 |
+| {Binding HomeBrush} | L391–391 |
+| {Binding Home} | L392–392 |
+| {Binding LimitPlusBrush} | L410–410 |
+| {Binding LimitMinusBrush} | L423–423 |
+| {Binding AlarmBrush} | L436–436 |
+| {Binding CurrentScreen.Monitor.TiltLockText} | L455–455 |
+| {Binding CurrentScreen.Monitor.ExecuteOperationCommand} | L459–459 |
+| {Binding CurrentScreen.Monitor.SelectedAxisRow.Name, StringFormat=XPS Axis · {0}} | L462–462 |
+| {Binding CurrentScreen.Monitor.ExecuteOperationCommand} | L469–469 |
+| {Binding CurrentScreen.Monitor.ExecuteOperationCommand} | L476–476 |
+| {Binding CurrentScreen.Monitor.ExecuteOperationCommand} | L484–484 |
+| {Binding CurrentScreen.Monitor.ExecuteOperationCommand} | L491–491 |
+| {Binding RelativeSource={RelativeSource AncestorType=ScrollViewer}, Path=ViewportHeight} | L506–506 |
+| {Binding CurrentScreen.Monitor.SelectedAxisRow.CurrentPosition} | L549–549 |
+| {Binding CurrentScreen.Monitor.OperationFields[0].Value} | L570–570 |
+| {Binding CurrentScreen.Monitor.OperationFields[0]} | L571–571 |
+| {Binding CurrentScreen.Monitor.OperationFields[0].Unit} | L575–575 |
+| {Binding CurrentScreen.Monitor.OperationFields[1].Value} | L590–590 |
+| {Binding CurrentScreen.Monitor.OperationFields[1]} | L591–591 |
+| {Binding CurrentScreen.Monitor.OperationFields[1].Unit} | L595–595 |
+| {Binding CurrentScreen.Monitor.OperationFields[2].Value} | L610–610 |
+| {Binding CurrentScreen.Monitor.OperationFields[2]} | L611–611 |
+| {Binding CurrentScreen.Monitor.OperationFields[2].Unit} | L615–615 |
+| {Binding CurrentScreen.Monitor.ExecuteOperationCommand} | L622–622 |
+| {Binding CurrentScreen.Monitor.SelectedAxisRow.CurrentPosition} | L661–661 |
+| {Binding CurrentScreen.Monitor.OperationFields[3].Value} | L682–682 |
+| {Binding CurrentScreen.Monitor.OperationFields[3]} | L683–683 |
+| {Binding CurrentScreen.Monitor.OperationFields[3].Unit} | L687–687 |
+| {Binding CurrentScreen.Monitor.OperationFields[4].Value} | L702–702 |
+| {Binding CurrentScreen.Monitor.OperationFields[4]} | L703–703 |
+| {Binding CurrentScreen.Monitor.OperationFields[4].Unit} | L707–707 |
+| {Binding CurrentScreen.Monitor.OperationFields[5].Value} | L722–722 |
+| {Binding CurrentScreen.Monitor.OperationFields[5]} | L723–723 |
+| {Binding CurrentScreen.Monitor.OperationFields[5].Unit} | L727–727 |
+| {Binding CurrentScreen.Monitor.ExecuteOperationCommand} | L734–734 |
+| {Binding CurrentScreen.Monitor.OperationFields[6].Value} | L772–772 |
+| {Binding CurrentScreen.Monitor.OperationFields[6]} | L773–773 |
+| {Binding CurrentScreen.Monitor.OperationFields[6].Unit} | L777–777 |
+| {Binding CurrentScreen.Monitor.OperationFields[7].Value} | L792–792 |
+| {Binding CurrentScreen.Monitor.OperationFields[7]} | L793–793 |
+| {Binding CurrentScreen.Monitor.OperationFields[7].Unit} | L797–797 |
+| {Binding CurrentScreen.Monitor.MultiMoveAxisRows} | L850–850 |
+| {Binding IsSelected, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L865–865 |
+| {Binding Axis} | L871–871 |
+| {Binding Name} | L872–872 |
+| {Binding CurrentPosition} | L873–873 |
+| {Binding TargetPosition} | L884–884 |
+| {Binding} | L885–885 |
+| {Binding CurrentScreen.Monitor.OperationFields[8].Value} | L914–914 |
+| {Binding CurrentScreen.Monitor.OperationFields[8]} | L915–915 |
+| {Binding CurrentScreen.Monitor.OperationFields[8].Unit} | L919–919 |
+| {Binding CurrentScreen.Monitor.OperationFields[9].Value} | L935–935 |
+| {Binding CurrentScreen.Monitor.OperationFields[9]} | L936–936 |
+| {Binding CurrentScreen.Monitor.OperationFields[9].Unit} | L940–940 |
+| {Binding CurrentScreen.Monitor.ExecuteOperationCommand} | L949–949 |
+| {Binding CurrentScreen.Monitor.IsLaser, Converter={StaticResource BooleanToVisibilityConverter}} | L966–966 |
+| {Binding CurrentScreen.Monitor.HeadDeviceSelectorTitle} | L984–984 |
+| {Binding CurrentScreen.Monitor.SelectedHeadDeviceName} | L991–991 |
+| {Binding CurrentScreen.Monitor.HeadSelectRows} | L1000–1000 |
+| {Binding DataContext.CurrentScreen.Monitor.SelectHeadDeviceCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L1009–1009 |
+| {Binding} | L1010–1010 |
+| {Binding BackgroundBrush} | L1011–1011 |
+| {Binding BorderBrush} | L1012–1012 |
+| {Binding BorderThicknessValue} | L1013–1013 |
+| {Binding ButtonOpacity} | L1017–1017 |
+| {Binding HeadName} | L1040–1040 |
+| {Binding TextBrush} | L1041–1041 |
+| {Binding StateIndicatorBrush} | L1047–1047 |
+| {Binding State} | L1051–1051 |
+| {Binding StateTextBrush} | L1052–1052 |
+| {Binding StateIndicatorBrush} | L1060–1060 |
+| {Binding CurrentScreen.Monitor.OperationButtons} | L1084–1084 |
+| {Binding BackgroundBrush} | L1093–1093 |
+| {Binding BorderBrush} | L1094–1094 |
+| {Binding DataContext.CurrentScreen.Monitor.ExecuteOperationCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L1095–1095 |
+| {Binding} | L1096–1096 |
+| {Binding Label} | L1102–1102 |
+| {Binding CurrentScreen.Monitor.LaserControlRows} | L1139–1139 |
+| {Binding CurrentLabel} | L1161–1161 |
+| {Binding CurrentValue} | L1165–1165 |
+| {Binding CurrentValueBrush} | L1166–1166 |
+| {Binding CurrentUnit} | L1169–1169 |
+| {Binding Setting.Value} | L1180–1180 |
+| {Binding CanCommand} | L1186–1186 |
+| {Binding CanCommand} | L1201–1201 |
+| {Binding SetUnit} | L1213–1213 |
+| {Binding BackgroundBrush} | L1220–1220 |
+| {Binding BorderBrush} | L1221–1221 |
+| {Binding DataContext.CurrentScreen.Monitor.ExecuteOperationCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L1222–1222 |
+| {Binding CommandLabel} | L1223–1223 |
+| {Binding CanCommand} | L1224–1224 |
+| {Binding CommandOpacity} | L1225–1225 |
+| {Binding CommandLabel} | L1228–1228 |
+| {Binding CurrentScreen.Monitor.OperationButtons} | L1261–1261 |
+| {Binding BackgroundBrush} | L1270–1270 |
+| {Binding BorderBrush} | L1271–1271 |
+| {Binding DataContext.CurrentScreen.Monitor.ExecuteOperationCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L1272–1272 |
+| {Binding} | L1273–1273 |
+| {Binding IconGeometry} | L1281–1281 |
+| {Binding Label} | L1290–1290 |
+| {Binding CurrentScreen.Monitor.ParameterRows} | L1327–1327 |
+| {Binding Parameter} | L1348–1348 |
+| {Binding Value} | L1352–1352 |
+| {Binding ValueBrush} | L1353–1353 |
+| {Binding Unit} | L1356–1356 |
+| {Binding CurrentScreen.Monitor.PwmSettingRows[0]} | L1394–1394 |
+| {Binding ValueOptions} | L1403–1403 |
+| {Binding Value, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L1404–1404 |
+| {Binding CurrentScreen.Monitor.PwmDeviceRows} | L1416–1416 |
+| {Binding Item} | L1430–1430 |
+| {Binding Value} | L1431–1431 |
+| {Binding ValueBrush} | L1434–1434 |
+| {Binding Unit} | L1440–1440 |
+| {Binding Command} | L1451–1451 |
+| {Binding DataContext.CurrentScreen.Monitor.ExecuteOperationCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L1454–1454 |
+| {Binding} | L1455–1455 |
+| {Binding CurrentScreen.Monitor.IsControlDevice, Converter={StaticResource BooleanToVisibilityConverter}} | L1472–1472 |
+| {Binding CurrentScreen.Monitor.StatusPanelTitle} | L1482–1482 |
+| {Binding CurrentScreen.Monitor.StatusRows} | L1485–1485 |
+| {Binding Item} | L1492–1492 |
+| {Binding Value} | L1493–1493 |
+| {Binding ValueBrush} | L1496–1496 |
+| {Binding StateBrush} | L1504–1504 |
+| {Binding State} | L1509–1509 |
+| {Binding Unit} | L1519–1519 |
+| {Binding Description} | L1520–1520 |
+| {Binding CurrentScreen.Monitor.OperationPanelTitle} | L1541–1541 |
+| {Binding CurrentScreen.Monitor.OperationButtons} | L1546–1546 |
+| {Binding BackgroundBrush} | L1555–1555 |
+| {Binding BorderBrush} | L1556–1556 |
+| {Binding DataContext.CurrentScreen.Monitor.ExecuteOperationCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L1557–1557 |
+| {Binding} | L1558–1558 |
+| {Binding IconGeometry} | L1566–1566 |
+| {Binding Label} | L1575–1575 |
+| {Binding CurrentScreen.Monitor.OperationFields} | L1588–1588 |
+| {Binding Parameter} | L1603–1603 |
+| {Binding Value} | L1607–1607 |
+| {Binding Unit} | L1614–1614 |
+| {Binding CurrentScreen.Monitor.ParameterPanelTitle} | L1645–1645 |
+| {Binding CurrentScreen.Monitor.ParameterRows} | L1648–1648 |
+| {Binding Parameter} | L1655–1655 |
+| {Binding Value} | L1656–1656 |
+| {Binding ValueBrush} | L1659–1659 |
+| {Binding Unit} | L1664–1664 |
+| {Binding CurrentScreen.Monitor.TrendPanelTitle} | L1689–1689 |
+| {Binding CurrentScreen.Monitor.SummaryItems} | L1730–1730 |
+| {Binding Name} | L1740–1740 |
+| {Binding Value} | L1746–1746 |
+| {Binding ValueBrush} | L1747–1747 |
+| {Binding Unit} | L1750–1750 |
+| {Binding CurrentScreen.Monitor.IsAttenuator, Converter={StaticResource BooleanToVisibilityConverter}} | L1765–1765 |
+| {Binding CurrentScreen.Monitor.HeadDeviceSelectorTitle} | L1782–1782 |
+| {Binding CurrentScreen.Monitor.SelectedHeadDeviceName} | L1789–1789 |
+| {Binding CurrentScreen.Monitor.HeadSelectRows} | L1798–1798 |
+| {Binding DataContext.CurrentScreen.Monitor.SelectHeadDeviceCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L1807–1807 |
+| {Binding} | L1808–1808 |
+| {Binding BackgroundBrush} | L1809–1809 |
+| {Binding BorderBrush} | L1810–1810 |
+| {Binding BorderThicknessValue} | L1811–1811 |
+| {Binding HeadName} | L1837–1837 |
+| {Binding TextBrush} | L1838–1838 |
+| {Binding StateIndicatorBrush} | L1844–1844 |
+| {Binding State} | L1848–1848 |
+| {Binding StateTextBrush} | L1849–1849 |
+| {Binding StateIndicatorBrush} | L1857–1857 |
+| {Binding RelativeSource={RelativeSource AncestorType=ScrollViewer}, Path=ViewportHeight} | L1874–1874 |
+| {Binding CurrentScreen.Monitor.AttenuatorStatusItems[0]} | L1908–1908 |
+| {Binding Name} | L1914–1914 |
+| {Binding Value} | L1921–1921 |
+| {Binding ValueBrush} | L1922–1922 |
+| {Binding Unit} | L1928–1928 |
+| {Binding CurrentScreen.Monitor.AttenuatorStatusItems[1]} | L1949–1949 |
+| {Binding Name} | L1955–1955 |
+| {Binding Value} | L1961–1961 |
+| {Binding ValueBrush} | L1962–1962 |
+| {Binding CurrentScreen.Monitor.AttenuatorStatusItems[2]} | L1977–1977 |
+| {Binding Name} | L1983–1983 |
+| {Binding Value} | L1989–1989 |
+| {Binding ValueBrush} | L1990–1990 |
+| {Binding CurrentScreen.Monitor.AttenuatorStatusItems[3]} | L2005–2005 |
+| {Binding Name} | L2011–2011 |
+| {Binding Value} | L2017–2017 |
+| {Binding ValueBrush} | L2018–2018 |
+| {Binding CurrentScreen.Monitor.ExecuteOperationCommand} | L2040–2040 |
+| {Binding CurrentScreen.Monitor.AttenuatorSettingItems} | L2057–2057 |
+| {Binding Name} | L2076–2076 |
+| {Binding Value} | L2083–2083 |
+| {Binding ValueBrush} | L2084–2084 |
+| {Binding Unit} | L2090–2090 |
+| {Binding CurrentScreen.Monitor.OperationPanelTitle} | L2113–2113 |
+| {Binding CurrentScreen.Monitor.ExecuteOperationCommand} | L2124–2124 |
+| {Binding CurrentScreen.Monitor.ExecuteOperationCommand} | L2138–2138 |
+| {Binding CurrentScreen.Monitor.ExecuteOperationCommand} | L2152–2152 |
+| {Binding CurrentScreen.Monitor.OperationFields} | L2177–2177 |
+| {Binding Parameter} | L2189–2189 |
+| {Binding Value} | L2193–2193 |
+| {Binding} | L2194–2194 |
+| {Binding UsesSelectionEditor} | L2201–2201 |
+| {Binding ValueOptions} | L2208–2208 |
+| {Binding Value, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L2209–2209 |
+| {Binding UsesSelectionEditor} | L2215–2215 |
+| {Binding Unit} | L2224–2224 |
+| {Binding DataContext.CurrentScreen.Monitor.ExecuteOperationCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L2229–2229 |
+| {Binding CommandLabel} | L2230–2230 |
+| {Binding HasCommand} | L2231–2231 |
+| {Binding CommandLabel} | L2237–2237 |
+| {Binding CurrentScreen.Monitor.IsBet, Converter={StaticResource BooleanToVisibilityConverter}} | L2256–2256 |
+| {Binding CurrentScreen.Monitor.HeadDeviceSelectorTitle} | L2273–2273 |
+| {Binding CurrentScreen.Monitor.SelectedHeadDeviceName} | L2280–2280 |
+| {Binding CurrentScreen.Monitor.HeadSelectRows} | L2289–2289 |
+| {Binding DataContext.CurrentScreen.Monitor.SelectHeadDeviceCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L2298–2298 |
+| {Binding} | L2299–2299 |
+| {Binding BackgroundBrush} | L2300–2300 |
+| {Binding BorderBrush} | L2301–2301 |
+| {Binding BorderThicknessValue} | L2302–2302 |
+| {Binding HeadName} | L2328–2328 |
+| {Binding TextBrush} | L2329–2329 |
+| {Binding StateIndicatorBrush} | L2335–2335 |
+| {Binding State} | L2339–2339 |
+| {Binding StateTextBrush} | L2340–2340 |
+| {Binding StateIndicatorBrush} | L2348–2348 |
+| {Binding RelativeSource={RelativeSource AncestorType=ScrollViewer}, Path=ViewportHeight} | L2364–2364 |
+| {Binding CurrentScreen.Monitor.SummaryItems} | L2385–2385 |
+| {Binding Name} | L2405–2405 |
+| {Binding Value} | L2414–2414 |
+| {Binding ValueBrush} | L2415–2415 |
+| {Binding Unit} | L2419–2419 |
+| {Binding CurrentScreen.Monitor.ParameterPanelTitle} | L2436–2436 |
+| {Binding CurrentScreen.Monitor.ExecuteOperationCommand} | L2441–2441 |
+| {Binding CurrentScreen.Monitor.BetTableRows} | L2455–2455 |
 | {Binding RowBrush} | L2466–2466 |
-| {Binding Description} | L2475–2475 |
-| {Binding Div} | L2479–2479 |
-| {Binding Mag} | L2483–2483 |
-| {Binding State} | L2488–2488 |
-| {Binding StateBrush} | L2489–2489 |
-| {Binding DataContext.CurrentScreen.Monitor.ExecuteOperationCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L2500–2500 |
-| {Binding} | L2501–2501 |
-| {Binding CurrentScreen.Monitor.TrendPanelTitle} | L2525–2525 |
-| {Binding CurrentScreen.Monitor.ExecuteOperationCommand} | L2536–2536 |
-| {Binding CurrentScreen.Monitor.ExecuteOperationCommand} | L2550–2550 |
-| {Binding CurrentScreen.Monitor.ExecuteOperationCommand} | L2564–2564 |
-| {Binding CurrentScreen.Monitor.OperationFields[0].Value} | L2605–2605 |
-| {Binding CurrentScreen.Monitor.OperationFields[0]} | L2606–2606 |
-| {Binding CurrentScreen.Monitor.OperationFields[0].Unit} | L2612–2612 |
-| {Binding CurrentScreen.Monitor.ExecuteOperationCommand} | L2618–2618 |
-| {Binding CurrentScreen.Monitor.OperationFields[1].Value} | L2639–2639 |
-| {Binding CurrentScreen.Monitor.OperationFields[1]} | L2640–2640 |
-| {Binding CurrentScreen.Monitor.OperationFields[1].Unit} | L2646–2646 |
-| {Binding CurrentScreen.Monitor.ExecuteOperationCommand} | L2652–2652 |
-| {Binding CurrentScreen.Monitor.IsProduct, Converter={StaticResource BooleanToVisibilityConverter}} | L2673–2673 |
-| {Binding CurrentScreen.Monitor.CreateGlassCommand} | L2695–2695 |
-| {Binding CurrentScreen.Monitor.DeleteGlassCommand} | L2700–2700 |
-| {Binding CurrentScreen.Monitor.ProductGlassItems} | L2702–2702 |
-| {Binding Name} | L2711–2711 |
-| {Binding Value} | L2712–2712 |
-| {Binding ValueBrush} | L2715–2715 |
-| {Binding Value} | L2719–2719 |
-| {Binding CurrentScreen.Monitor.ProductHistoryRows} | L2734–2734 |
-| {Binding Time} | L2741–2741 |
-| {Binding GlassId} | L2742–2742 |
-| {Binding RecipeId} | L2743–2743 |
-| {Binding Action} | L2744–2744 |
-| {Binding Result} | L2745–2745 |
-| {Binding ResultBrush} | L2748–2748 |
-| {Binding Detail} | L2754–2754 |
-| {Binding CurrentScreen.Monitor.ProductAlignItems} | L2771–2771 |
-| {Binding Name} | L2775–2775 |
-| {Binding Value} | L2776–2776 |
-| {Binding ValueBrush} | L2779–2779 |
-| {Binding Value} | L2782–2782 |
-| {Binding CurrentScreen.Monitor.ProductDistortionItems} | L2793–2793 |
-| {Binding Name} | L2797–2797 |
-| {Binding Value} | L2798–2798 |
-| {Binding ValueBrush} | L2801–2801 |
-| {Binding Value} | L2804–2804 |
-| {Binding CurrentScreen.Monitor.ProductProcessItems} | L2824–2824 |
-| {Binding Name} | L2828–2828 |
-| {Binding Value} | L2829–2829 |
-| {Binding ValueBrush} | L2832–2832 |
-| {Binding Value} | L2835–2835 |
-| {Binding CurrentScreen.Monitor.ProductRecipeItems} | L2846–2846 |
-| {Binding Name} | L2850–2850 |
-| {Binding Value} | L2851–2851 |
-| {Binding CurrentScreen.Monitor.ProductReviewItems} | L2868–2868 |
-| {Binding Name} | L2872–2872 |
-| {Binding Value} | L2873–2873 |
-| {Binding ValueBrush} | L2876–2876 |
-| {Binding Value} | L2879–2879 |
-| {Binding CurrentScreen.Monitor.ProductReviewRows} | L2890–2890 |
-| {Binding Shot} | L2893–2893 |
-| {Binding CellNo} | L2894–2894 |
-| {Binding BeamNo} | L2895–2895 |
-| {Binding ErrorX} | L2896–2896 |
-| {Binding ErrorY} | L2897–2897 |
-| {Binding Judge} | L2898–2898 |
-| {Binding JudgeBrush} | L2901–2901 |
-| {Binding CurrentScreen.Monitor.IsMelsec, Converter={StaticResource BooleanToVisibilityConverter}} | L2915–2915 |
-| {Binding CurrentScreen.Monitor.MelsecGroups} | L2944–2944 |
-| {Binding CurrentScreen.Monitor.SelectedMelsecGroupOption, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L2947–2947 |
-| {Binding CurrentScreen.Monitor.SelectMelsecGroupCommand} | L2954–2954 |
-| {Binding CurrentScreen.Monitor.SelectedMelsecGroupOption} | L2955–2955 |
-| {Binding CurrentScreen.Monitor.MelsecReadRows} | L2972–2972 |
-| {Binding Id} | L2986–2986 |
-| {Binding Group} | L2987–2987 |
-| {Binding Address} | L2988–2988 |
-| {Binding DataType} | L2989–2989 |
-| {Binding ReadValue} | L2990–2990 |
-| {Binding ValueBrush} | L2993–2993 |
-| {Binding PollMs} | L2998–2998 |
-| {Binding CurrentScreen.Monitor.MelsecWriteLockText} | L3015–3015 |
-| {Binding CurrentScreen.Monitor.ToggleMelsecWriteLockCommand} | L3016–3016 |
-| {Binding CurrentScreen.Monitor.IsMelsecWriteLockVisible} | L3028–3028 |
-| {Binding CurrentScreen.Monitor.IsMelsecWriteUnlocked} | L3031–3031 |
-| {Binding CurrentScreen.Monitor.MelsecWriteRows} | L3041–3041 |
-| {Binding Id} | L3055–3055 |
-| {Binding Group} | L3056–3056 |
-| {Binding Address} | L3057–3057 |
-| {Binding DataType} | L3058–3058 |
-| {Binding ReadValue} | L3059–3059 |
-| {Binding ValueBrush} | L3062–3062 |
-| {Binding WriteValue} | L3078–3078 |
-| {Binding CanWrite} | L3079–3079 |
-| {Binding UsesWriteSelection} | L3088–3088 |
-| {Binding WriteValueOptions} | L3093–3093 |
-| {Binding WriteValue, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L3094–3094 |
-| {Binding CanWrite} | L3095–3095 |
-| {Binding UsesWriteSelection} | L3109–3109 |
-| {Binding CanWrite} | L3127–3127 |
-| {Binding DataContext.CurrentScreen.Monitor.WriteMelsecCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L3130–3130 |
-| {Binding} | L3131–3131 |
-| {Binding} | L3152–3152 |
-| {Binding CurrentScreen.Monitor.IsPicoMotor, Converter={StaticResource BooleanToVisibilityConverter}} | L3153–3153 |
-| {Binding CurrentScreen.Monitor.IsLogViewer, Converter={StaticResource BooleanToVisibilityConverter}} | L3155–3155 |
-| {Binding CurrentScreen.Monitor.LogViewer} | L3156–3156 |
-| {Binding CurrentScreen.Monitor.IsCoordinateViewer, Converter={StaticResource BooleanToVisibilityConverter}} | L3158–3158 |
-| {Binding CurrentScreen.Monitor.CoordinateBasisOptions} | L3180–3180 |
-| {Binding BackgroundBrush} | L3191–3191 |
-| {Binding BorderBrush} | L3192–3192 |
-| {Binding TextBrush} | L3193–3193 |
-| {Binding DataContext.CurrentScreen.Monitor.SelectCoordinateBasisCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L3195–3195 |
-| {Binding} | L3196–3196 |
-| {Binding Name} | L3197–3197 |
-| {Binding IsChecked, ElementName=CoordinatePositionValuesToggle} | L3222–3222 |
-| {Binding CurrentScreen.Monitor.CoordinateValueRows} | L3234–3234 |
-| {Binding Source} | L3242–3242 |
-| {Binding Parameter} | L3243–3243 |
-| {Binding Value} | L3244–3244 |
-| {Binding Unit} | L3245–3245 |
-| {Binding CurrentScreen.Monitor.CoordinateGlassPreviewSummary} | L3352–3352 |
-| {Binding CurrentScreen.Monitor.CoordinateGlassPreviewImage} | L3362–3362 |
-| {Binding CurrentScreen.Monitor.CoordinateCellPreviewLabels} | L3366–3366 |
-| {Binding CellNo} | L3371–3371 |
-| {Binding Width} | L3372–3372 |
-| {Binding Height} | L3373–3373 |
-| {Binding DataContext.CurrentScreen.Monitor.SelectCoordinateCellCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L3374–3374 |
-| {Binding CellNo} | L3375–3375 |
-| {Binding IsSelected} | L3404–3404 |
-| {Binding CurrentScreen.Monitor.CoordinateSelectedCellName} | L3463–3463 |
-| {Binding CurrentScreen.Monitor.CoordinateShotMapSurfaceWidth} | L3517–3517 |
-| {Binding CurrentScreen.Monitor.CoordinateShotMapSurfaceHeight} | L3518–3518 |
-| {Binding CurrentScreen.Monitor.CoordinateShotMapImage} | L3522–3522 |
-| {Binding CurrentScreen.Monitor.CoordinateHasShotMap} | L3539–3539 |
-| {Binding CurrentScreen.Monitor.CoordinateCalculationSummary} | L3571–3571 |
-| {Binding CurrentScreen.Monitor.CoordinateReviewSavedInfoText} | L3578–3578 |
-| {Binding CurrentScreen.Monitor.CoordinateReviewSavedInfoToolTip} | L3579–3579 |
-| {Binding CurrentScreen.Monitor.CoordinateCalculationRows} | L3591–3591 |
-| {Binding Description} | L3602–3602 |
-| {Binding IsResult} | L3604–3604 |
-| {Binding IsSelected, Mode=OneWay} | L3616–3616 |
-| {Binding DataContext.CurrentScreen.Monitor.ToggleCoordinateOffsetCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L3620–3620 |
-| {Binding} | L3621–3621 |
-| {Binding IsSelectable} | L3626–3626 |
-| {Binding Step} | L3636–3636 |
-| {Binding X} | L3637–3637 |
-| {Binding Y} | L3638–3638 |
-| {Binding CurrentScreen.Monitor.CoordinateOffsetPreviewMinimumText, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L3675–3675 |
-| {Binding CurrentScreen.Monitor.CoordinateOffsetPreviewMaximumText, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L3692–3692 |
-| {Binding CurrentScreen.Monitor.CoordinateOffsetPreviewGridText} | L3698–3698 |
-| {Binding DataContext.CurrentScreen.Monitor.ApplyCoordinateOffsetPreviewRangeCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L3711–3711 |
-| {Binding CurrentScreen.Monitor.CoordinateOffsetPreviewImage} | L3714–3714 |
-| {Binding CurrentScreen.Monitor.CoordinateHasCalculationRows} | L3726–3726 |
-| {Binding CurrentScreen.Monitor.CoordinateShotCoordinateSummary} | L3771–3771 |
-| {Binding CurrentScreen.Monitor.CoordinateShotCoordinateRows} | L3779–3779 |
-| {Binding CurrentScreen.Monitor.CoordinateSelectedShotCoordinateRow, Mode=OneWay} | L3780–3780 |
-| {Binding Shot} | L3796–3796 |
-| {Binding IsSelected} | L3798–3798 |
-| {Binding Shot} | L3807–3807 |
-| {Binding Head} | L3808–3808 |
-| {Binding X} | L3809–3809 |
-| {Binding Y} | L3810–3810 |
-| {Binding State} | L3814–3814 |
-| {Binding State} | L3822–3822 |
-| {Binding State} | L3825–3825 |
-| {Binding CurrentScreen.Monitor.CoordinateHasShotCoordinateRows} | L3843–3843 |
-| {Binding CurrentScreen.Monitor.IsGenericDevice, Converter={StaticResource BooleanToVisibilityConverter}} | L3866–3866 |
-| {Binding CurrentScreen.Monitor.StatusPanelTitle} | L3875–3875 |
-| {Binding CurrentScreen.Monitor.StatusRows} | L3878–3878 |
-| {Binding Item} | L3884–3884 |
-| {Binding Value} | L3885–3885 |
-| {Binding State} | L3886–3886 |
-| {Binding Description} | L3887–3887 |
-| {Binding CurrentScreen.Monitor.ParameterPanelTitle} | L3896–3896 |
-| {Binding CurrentScreen.Monitor.ParameterRows} | L3899–3899 |
-| {Binding Parameter} | L3905–3905 |
-| {Binding Value} | L3906–3906 |
-| {Binding Unit} | L3907–3907 |
+| {Binding No} | L2474–2474 |
+| {Binding RowBrush} | L2475–2475 |
+| {Binding Description} | L2484–2484 |
+| {Binding Div} | L2488–2488 |
+| {Binding Mag} | L2492–2492 |
+| {Binding State} | L2497–2497 |
+| {Binding StateBrush} | L2498–2498 |
+| {Binding DataContext.CurrentScreen.Monitor.ExecuteOperationCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L2509–2509 |
+| {Binding} | L2510–2510 |
+| {Binding CurrentScreen.Monitor.TrendPanelTitle} | L2534–2534 |
+| {Binding CurrentScreen.Monitor.ExecuteOperationCommand} | L2545–2545 |
+| {Binding CurrentScreen.Monitor.ExecuteOperationCommand} | L2559–2559 |
+| {Binding CurrentScreen.Monitor.ExecuteOperationCommand} | L2573–2573 |
+| {Binding CurrentScreen.Monitor.OperationFields[0].Value} | L2614–2614 |
+| {Binding CurrentScreen.Monitor.OperationFields[0]} | L2615–2615 |
+| {Binding CurrentScreen.Monitor.OperationFields[0].Unit} | L2621–2621 |
+| {Binding CurrentScreen.Monitor.ExecuteOperationCommand} | L2627–2627 |
+| {Binding CurrentScreen.Monitor.OperationFields[1].Value} | L2648–2648 |
+| {Binding CurrentScreen.Monitor.OperationFields[1]} | L2649–2649 |
+| {Binding CurrentScreen.Monitor.OperationFields[1].Unit} | L2655–2655 |
+| {Binding CurrentScreen.Monitor.ExecuteOperationCommand} | L2661–2661 |
+| {Binding CurrentScreen.Monitor.IsProduct, Converter={StaticResource BooleanToVisibilityConverter}} | L2682–2682 |
+| {Binding CurrentScreen.Monitor.CreateGlassCommand} | L2704–2704 |
+| {Binding CurrentScreen.Monitor.DeleteGlassCommand} | L2709–2709 |
+| {Binding CurrentScreen.Monitor.ProductGlassItems} | L2711–2711 |
+| {Binding Name} | L2720–2720 |
+| {Binding Value} | L2721–2721 |
+| {Binding ValueBrush} | L2724–2724 |
+| {Binding Value} | L2728–2728 |
+| {Binding CurrentScreen.Monitor.ProductHistoryRows} | L2743–2743 |
+| {Binding Time} | L2750–2750 |
+| {Binding GlassId} | L2751–2751 |
+| {Binding RecipeId} | L2752–2752 |
+| {Binding Action} | L2753–2753 |
+| {Binding Result} | L2754–2754 |
+| {Binding ResultBrush} | L2757–2757 |
+| {Binding Detail} | L2763–2763 |
+| {Binding CurrentScreen.Monitor.ProductAlignItems} | L2780–2780 |
+| {Binding Name} | L2784–2784 |
+| {Binding Value} | L2785–2785 |
+| {Binding ValueBrush} | L2788–2788 |
+| {Binding Value} | L2791–2791 |
+| {Binding CurrentScreen.Monitor.ProductDistortionItems} | L2802–2802 |
+| {Binding Name} | L2806–2806 |
+| {Binding Value} | L2807–2807 |
+| {Binding ValueBrush} | L2810–2810 |
+| {Binding Value} | L2813–2813 |
+| {Binding CurrentScreen.Monitor.ProductProcessItems} | L2833–2833 |
+| {Binding Name} | L2837–2837 |
+| {Binding Value} | L2838–2838 |
+| {Binding ValueBrush} | L2841–2841 |
+| {Binding Value} | L2844–2844 |
+| {Binding CurrentScreen.Monitor.ProductRecipeItems} | L2855–2855 |
+| {Binding Name} | L2859–2859 |
+| {Binding Value} | L2860–2860 |
+| {Binding CurrentScreen.Monitor.ProductReviewItems} | L2877–2877 |
+| {Binding Name} | L2881–2881 |
+| {Binding Value} | L2882–2882 |
+| {Binding ValueBrush} | L2885–2885 |
+| {Binding Value} | L2888–2888 |
+| {Binding CurrentScreen.Monitor.ProductReviewRows} | L2899–2899 |
+| {Binding Shot} | L2902–2902 |
+| {Binding CellNo} | L2903–2903 |
+| {Binding BeamNo} | L2904–2904 |
+| {Binding ErrorX} | L2905–2905 |
+| {Binding ErrorY} | L2906–2906 |
+| {Binding Judge} | L2907–2907 |
+| {Binding JudgeBrush} | L2910–2910 |
+| {Binding CurrentScreen.Monitor.IsMelsec, Converter={StaticResource BooleanToVisibilityConverter}} | L2924–2924 |
+| {Binding CurrentScreen.Monitor.MelsecGroups} | L2953–2953 |
+| {Binding CurrentScreen.Monitor.SelectedMelsecGroupOption, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L2956–2956 |
+| {Binding CurrentScreen.Monitor.SelectMelsecGroupCommand} | L2963–2963 |
+| {Binding CurrentScreen.Monitor.SelectedMelsecGroupOption} | L2964–2964 |
+| {Binding CurrentScreen.Monitor.MelsecReadRows} | L2981–2981 |
+| {Binding Id} | L2995–2995 |
+| {Binding Group} | L2996–2996 |
+| {Binding Address} | L2997–2997 |
+| {Binding DataType} | L2998–2998 |
+| {Binding ReadValue} | L2999–2999 |
+| {Binding ValueBrush} | L3002–3002 |
+| {Binding PollMs} | L3007–3007 |
+| {Binding CurrentScreen.Monitor.MelsecWriteLockText} | L3024–3024 |
+| {Binding CurrentScreen.Monitor.ToggleMelsecWriteLockCommand} | L3025–3025 |
+| {Binding CurrentScreen.Monitor.IsMelsecWriteLockVisible} | L3037–3037 |
+| {Binding CurrentScreen.Monitor.IsMelsecWriteUnlocked} | L3040–3040 |
+| {Binding CurrentScreen.Monitor.MelsecWriteRows} | L3050–3050 |
+| {Binding Id} | L3064–3064 |
+| {Binding Group} | L3065–3065 |
+| {Binding Address} | L3066–3066 |
+| {Binding DataType} | L3067–3067 |
+| {Binding ReadValue} | L3068–3068 |
+| {Binding ValueBrush} | L3071–3071 |
+| {Binding WriteValue} | L3087–3087 |
+| {Binding CanWrite} | L3088–3088 |
+| {Binding UsesWriteSelection} | L3097–3097 |
+| {Binding WriteValueOptions} | L3102–3102 |
+| {Binding WriteValue, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L3103–3103 |
+| {Binding CanWrite} | L3104–3104 |
+| {Binding UsesWriteSelection} | L3118–3118 |
+| {Binding CanWrite} | L3136–3136 |
+| {Binding DataContext.CurrentScreen.Monitor.WriteMelsecCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L3139–3139 |
+| {Binding} | L3140–3140 |
+| {Binding} | L3161–3161 |
+| {Binding CurrentScreen.Monitor.IsPicoMotor, Converter={StaticResource BooleanToVisibilityConverter}} | L3162–3162 |
+| {Binding CurrentScreen.Monitor.IsLogViewer, Converter={StaticResource BooleanToVisibilityConverter}} | L3164–3164 |
+| {Binding CurrentScreen.Monitor.LogViewer} | L3165–3165 |
+| {Binding CurrentScreen.Monitor.IsCoordinateViewer, Converter={StaticResource BooleanToVisibilityConverter}} | L3167–3167 |
+| {Binding CurrentScreen.Monitor.CoordinateBasisOptions} | L3189–3189 |
+| {Binding BackgroundBrush} | L3200–3200 |
+| {Binding BorderBrush} | L3201–3201 |
+| {Binding TextBrush} | L3202–3202 |
+| {Binding DataContext.CurrentScreen.Monitor.SelectCoordinateBasisCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L3204–3204 |
+| {Binding} | L3205–3205 |
+| {Binding Name} | L3206–3206 |
+| {Binding IsChecked, ElementName=CoordinatePositionValuesToggle} | L3231–3231 |
+| {Binding CurrentScreen.Monitor.CoordinateValueRows} | L3243–3243 |
+| {Binding Source} | L3251–3251 |
+| {Binding Parameter} | L3252–3252 |
+| {Binding Value} | L3253–3253 |
+| {Binding Unit} | L3254–3254 |
+| {Binding CurrentScreen.Monitor.CoordinateGlassPreviewSummary} | L3361–3361 |
+| {Binding CurrentScreen.Monitor.CoordinateGlassPreviewImage} | L3371–3371 |
+| {Binding CurrentScreen.Monitor.CoordinateCellPreviewLabels} | L3375–3375 |
+| {Binding CellNo} | L3380–3380 |
+| {Binding Width} | L3381–3381 |
+| {Binding Height} | L3382–3382 |
+| {Binding DataContext.CurrentScreen.Monitor.SelectCoordinateCellCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L3383–3383 |
+| {Binding CellNo} | L3384–3384 |
+| {Binding IsSelected} | L3413–3413 |
+| {Binding CurrentScreen.Monitor.CoordinateSelectedCellName} | L3472–3472 |
+| {Binding CurrentScreen.Monitor.CoordinateShotMapSurfaceWidth} | L3526–3526 |
+| {Binding CurrentScreen.Monitor.CoordinateShotMapSurfaceHeight} | L3527–3527 |
+| {Binding CurrentScreen.Monitor.CoordinateShotMapImage} | L3531–3531 |
+| {Binding CurrentScreen.Monitor.CoordinateHasShotMap} | L3548–3548 |
+| {Binding CurrentScreen.Monitor.CoordinateCalculationSummary} | L3580–3580 |
+| {Binding CurrentScreen.Monitor.CoordinateReviewSavedInfoText} | L3587–3587 |
+| {Binding CurrentScreen.Monitor.CoordinateReviewSavedInfoToolTip} | L3588–3588 |
+| {Binding CurrentScreen.Monitor.CoordinateCalculationRows} | L3600–3600 |
+| {Binding Description} | L3611–3611 |
+| {Binding IsResult} | L3613–3613 |
+| {Binding IsSelected, Mode=OneWay} | L3625–3625 |
+| {Binding DataContext.CurrentScreen.Monitor.ToggleCoordinateOffsetCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L3629–3629 |
+| {Binding} | L3630–3630 |
+| {Binding IsSelectable} | L3635–3635 |
+| {Binding Step} | L3645–3645 |
+| {Binding X} | L3646–3646 |
+| {Binding Y} | L3647–3647 |
+| {Binding CurrentScreen.Monitor.CoordinateOffsetPreviewMinimumText, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L3684–3684 |
+| {Binding CurrentScreen.Monitor.CoordinateOffsetPreviewMaximumText, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L3701–3701 |
+| {Binding CurrentScreen.Monitor.CoordinateOffsetPreviewGridText} | L3707–3707 |
+| {Binding DataContext.CurrentScreen.Monitor.ApplyCoordinateOffsetPreviewRangeCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L3720–3720 |
+| {Binding CurrentScreen.Monitor.CoordinateOffsetPreviewImage} | L3723–3723 |
+| {Binding CurrentScreen.Monitor.CoordinateHasCalculationRows} | L3735–3735 |
+| {Binding CurrentScreen.Monitor.CoordinateShotCoordinateSummary} | L3780–3780 |
+| {Binding CurrentScreen.Monitor.CoordinateShotCoordinateRows} | L3788–3788 |
+| {Binding CurrentScreen.Monitor.CoordinateSelectedShotCoordinateRow, Mode=OneWay} | L3789–3789 |
+| {Binding Shot} | L3805–3805 |
+| {Binding IsSelected} | L3807–3807 |
+| {Binding Shot} | L3816–3816 |
+| {Binding Head} | L3817–3817 |
+| {Binding X} | L3818–3818 |
+| {Binding Y} | L3819–3819 |
+| {Binding State} | L3823–3823 |
+| {Binding State} | L3831–3831 |
+| {Binding State} | L3834–3834 |
+| {Binding CurrentScreen.Monitor.CoordinateHasShotCoordinateRows} | L3852–3852 |
+| {Binding CurrentScreen.Monitor.IsGenericDevice, Converter={StaticResource BooleanToVisibilityConverter}} | L3875–3875 |
+| {Binding CurrentScreen.Monitor.StatusPanelTitle} | L3884–3884 |
+| {Binding CurrentScreen.Monitor.StatusRows} | L3887–3887 |
+| {Binding Item} | L3893–3893 |
+| {Binding Value} | L3894–3894 |
+| {Binding State} | L3895–3895 |
+| {Binding Description} | L3896–3896 |
+| {Binding CurrentScreen.Monitor.ParameterPanelTitle} | L3905–3905 |
+| {Binding CurrentScreen.Monitor.ParameterRows} | L3908–3908 |
+| {Binding Parameter} | L3914–3914 |
+| {Binding Value} | L3915–3915 |
+| {Binding Unit} | L3916–3916 |
 
 ## 원문 전체 주석 해설본
 

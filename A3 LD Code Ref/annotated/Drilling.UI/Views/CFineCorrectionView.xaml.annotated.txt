@@ -1,6 +1,6 @@
 A3 LD Code Ref · 문서용 전체 주석 해설본
 원본: Drilling.UI/Views/CFineCorrectionView.xaml
-Commit: 9864b096b93ac57652014d5b64393d6f3bd50097
+Commit: c685e8bb1d4a6561222c2760cabffde8882a1e21
 각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
 
 // 해설 L1: XAML UI 구조·속성·리소스 선언입니다: <UserControl x:Class="Drilling.UI.Views.CFineCorrectionView"
@@ -127,199 +127,203 @@ L000060 |                 <Grid> ⟦EOL⟧
 L000061 |                     <Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="Auto" /></Grid.RowDefinitions> ⟦EOL⟧
 // 해설 L62: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <StackPanel Orientation="Horizontal"><TextBlock Text="CURRENT RECIPE" FontSize="11" VerticalAlignment="Center" Margin="0,0,12,0" Foreground="{DynamicResource TextPrimaryBrush}" /><
 L000062 |                     <StackPanel Orientation="Horizontal"><TextBlock Text="CURRENT RECIPE" FontSize="11" VerticalAlignment="Center" Margin="0,0,12,0" Foreground="{DynamicResource TextPrimaryBrush}" /><TextBlock Text="{Binding RecipeName}" FontSize="18" FontWeight="Bold" Foreground="{DynamicResource TextPrimaryBrush}" /></StackPanel> ⟦EOL⟧
-// 해설 L63: XAML UI 구조·속성·리소스 선언입니다: <Grid Grid.Row="1" Margin="0,6,0,0"><Grid.ColumnDefinitions><ColumnDefinition Width="*" /><ColumnDefinition Width="*" /><ColumnDefinition Width="Auto" /></Grid.ColumnDefinitions>
-L000063 |                     <Grid Grid.Row="1" Margin="0,6,0,0"><Grid.ColumnDefinitions><ColumnDefinition Width="*" /><ColumnDefinition Width="*" /><ColumnDefinition Width="Auto" /></Grid.ColumnDefinitions> ⟦EOL⟧
-// 해설 L64: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <StackPanel><TextBlock Text="Stage Y Cur (mm)" FontSize="11" Foreground="{DynamicResource TextPrimaryBrush}" /><TextBlock Text="{Binding StageY}" FontSize="16" FontWeight="Bold" Fo
-L000064 |                         <StackPanel><TextBlock Text="Stage Y Cur (mm)" FontSize="11" Foreground="{DynamicResource TextPrimaryBrush}" /><TextBlock Text="{Binding StageY}" FontSize="16" FontWeight="Bold" Foreground="{DynamicResource TextPrimaryBrush}" /></StackPanel> ⟦EOL⟧
-// 해설 L65: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <StackPanel Grid.Column="1"><TextBlock Text="Review X Cur (mm)" FontSize="11" Foreground="{DynamicResource TextPrimaryBrush}" /><TextBlock Text="{Binding ReviewX}" FontSize="16" Fo
-L000065 |                         <StackPanel Grid.Column="1"><TextBlock Text="Review X Cur (mm)" FontSize="11" Foreground="{DynamicResource TextPrimaryBrush}" /><TextBlock Text="{Binding ReviewX}" FontSize="16" FontWeight="Bold" Foreground="{DynamicResource TextPrimaryBrush}" /></StackPanel> ⟦EOL⟧
-// 해설 L66: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Grid.Column="2" Text="{Binding Mode}" FontSize="11" Foreground="{DynamicResource TextPrimaryBrush}" VerticalAlignment="Center" />
-L000066 |                         <TextBlock Grid.Column="2" Text="{Binding Mode}" FontSize="11" Foreground="{DynamicResource TextPrimaryBrush}" VerticalAlignment="Center" /> ⟦EOL⟧
-// 해설 L67: XAML 요소 범위를 닫습니다.
-L000067 |                     </Grid> ⟦EOL⟧
-// 해설 L68: XAML 요소 범위를 닫습니다.
-L000068 |                 </Grid> ⟦EOL⟧
+// 해설 L63: XAML UI 구조·속성·리소스 선언입니다: <Grid Grid.Row="1" Margin="0,6,0,0"><Grid.ColumnDefinitions><ColumnDefinition Width="*" /><ColumnDefinition Width="*" /><ColumnDefinition Width="*" /><ColumnDefinition Width="*" />
+L000063 |                     <Grid Grid.Row="1" Margin="0,6,0,0"><Grid.ColumnDefinitions><ColumnDefinition Width="*" /><ColumnDefinition Width="*" /><ColumnDefinition Width="*" /><ColumnDefinition Width="*" /><ColumnDefinition Width="Auto" /></Grid.ColumnDefinitions> ⟦EOL⟧
+// 해설 L64: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <StackPanel><TextBlock Text="Stage Y Cur APos (mm)" FontSize="11" Foreground="{DynamicResource TextPrimaryBrush}" /><TextBlock Text="{Binding StageY}" FontSize="16" FontWeight="Bol
+L000064 |                         <StackPanel><TextBlock Text="Stage Y Cur APos (mm)" FontSize="11" Foreground="{DynamicResource TextPrimaryBrush}" /><TextBlock Text="{Binding StageY}" FontSize="16" FontWeight="Bold" Foreground="{DynamicResource TextPrimaryBrush}" /></StackPanel> ⟦EOL⟧
+// 해설 L65: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <StackPanel Grid.Column="1"><TextBlock Text="Stage Y Cur FPos (mm)" FontSize="11" Foreground="{DynamicResource TextPrimaryBrush}" /><TextBlock Text="{Binding StageYF}" FontSize="16
+L000065 |                         <StackPanel Grid.Column="1"><TextBlock Text="Stage Y Cur FPos (mm)" FontSize="11" Foreground="{DynamicResource TextPrimaryBrush}" /><TextBlock Text="{Binding StageYF}" FontSize="16" FontWeight="Bold" Foreground="{DynamicResource TextPrimaryBrush}" /></StackPanel> ⟦EOL⟧
+// 해설 L66: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <StackPanel Grid.Column="2"><TextBlock Text="Review X Cur APos (mm)" FontSize="11" Foreground="{DynamicResource TextPrimaryBrush}" /><TextBlock Text="{Binding ReviewX}" FontSize="1
+L000066 |                         <StackPanel Grid.Column="2"><TextBlock Text="Review X Cur APos (mm)" FontSize="11" Foreground="{DynamicResource TextPrimaryBrush}" /><TextBlock Text="{Binding ReviewX}" FontSize="16" FontWeight="Bold" Foreground="{DynamicResource TextPrimaryBrush}" /></StackPanel> ⟦EOL⟧
+// 해설 L67: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <StackPanel Grid.Column="3"><TextBlock Text="Review X Cur FPos (mm)" FontSize="11" Foreground="{DynamicResource TextPrimaryBrush}" /><TextBlock Text="{Binding ReviewXF}" FontSize="
+L000067 |                         <StackPanel Grid.Column="3"><TextBlock Text="Review X Cur FPos (mm)" FontSize="11" Foreground="{DynamicResource TextPrimaryBrush}" /><TextBlock Text="{Binding ReviewXF}" FontSize="16" FontWeight="Bold" Foreground="{DynamicResource TextPrimaryBrush}" /></StackPanel> ⟦EOL⟧
+// 해설 L68: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Grid.Column="4" Text="{Binding Mode}" FontSize="11" Foreground="{DynamicResource TextPrimaryBrush}" VerticalAlignment="Center" />
+L000068 |                         <TextBlock Grid.Column="4" Text="{Binding Mode}" FontSize="11" Foreground="{DynamicResource TextPrimaryBrush}" VerticalAlignment="Center" /> ⟦EOL⟧
 // 해설 L69: XAML 요소 범위를 닫습니다.
-L000069 |             </Border> ⟦EOL⟧
-// 해설 L70: XAML UI 구조·속성·리소스 선언입니다: <Border Grid.Row="1" Style="{StaticResource PanelBorder}" Padding="10" Margin="0,8,0,0">
-L000070 |             <Border Grid.Row="1" Style="{StaticResource PanelBorder}" Padding="10" Margin="0,8,0,0"> ⟦EOL⟧
-// 해설 L71: XAML UI 구조·속성·리소스 선언입니다: <Grid><Grid.ColumnDefinitions><ColumnDefinition Width="98" /><ColumnDefinition Width="*" /></Grid.ColumnDefinitions>
-L000071 |                 <Grid><Grid.ColumnDefinitions><ColumnDefinition Width="98" /><ColumnDefinition Width="*" /></Grid.ColumnDefinitions> ⟦EOL⟧
-// 해설 L72: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="LINE SELECT" FontSize="14" FontWeight="SemiBold" Foreground="{DynamicResource TextPrimaryBrush}" Margin="2,0,4,0" VerticalAlignment="Center" />
-L000072 |                     <TextBlock Text="LINE SELECT" FontSize="14" FontWeight="SemiBold" Foreground="{DynamicResource TextPrimaryBrush}" Margin="2,0,4,0" VerticalAlignment="Center" /> ⟦EOL⟧
-// 해설 L73: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <UniformGrid Grid.Column="1" Rows="1" IsEnabled="{Binding CanConfigure}">
-L000073 |                     <UniformGrid Grid.Column="1" Rows="1" IsEnabled="{Binding CanConfigure}"> ⟦EOL⟧
-// 해설 L74: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Button Content="1 Line" Tag="{Binding IsOneLine}" Style="{StaticResource FineButton}" menu:CButtonCommandBehavior.Command="{Binding SelectLineCountCommand}" CommandParameter="1" /
-L000074 |                         <Button Content="1 Line" Tag="{Binding IsOneLine}" Style="{StaticResource FineButton}" menu:CButtonCommandBehavior.Command="{Binding SelectLineCountCommand}" CommandParameter="1" /> ⟦EOL⟧
-// 해설 L75: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Button Content="3 Line" Tag="{Binding IsThreeLine}" Style="{StaticResource FineButton}" menu:CButtonCommandBehavior.Command="{Binding SelectLineCountCommand}" CommandParameter="3"
-L000075 |                         <Button Content="3 Line" Tag="{Binding IsThreeLine}" Style="{StaticResource FineButton}" menu:CButtonCommandBehavior.Command="{Binding SelectLineCountCommand}" CommandParameter="3" /> ⟦EOL⟧
-// 해설 L76: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Button Content="5 Line" Tag="{Binding IsFiveLine}" Style="{StaticResource FineButton}" menu:CButtonCommandBehavior.Command="{Binding SelectLineCountCommand}" CommandParameter="5"
-L000076 |                         <Button Content="5 Line" Tag="{Binding IsFiveLine}" Style="{StaticResource FineButton}" menu:CButtonCommandBehavior.Command="{Binding SelectLineCountCommand}" CommandParameter="5" /> ⟦EOL⟧
-// 해설 L77: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Button Content="7 Line" Tag="{Binding IsSevenLine}" Style="{StaticResource FineButton}" menu:CButtonCommandBehavior.Command="{Binding SelectLineCountCommand}" CommandParameter="7"
-L000077 |                         <Button Content="7 Line" Tag="{Binding IsSevenLine}" Style="{StaticResource FineButton}" menu:CButtonCommandBehavior.Command="{Binding SelectLineCountCommand}" CommandParameter="7" /> ⟦EOL⟧
-// 해설 L78: XAML 요소 범위를 닫습니다.
-L000078 |                     </UniformGrid> ⟦EOL⟧
-// 해설 L79: XAML 요소 범위를 닫습니다.
-L000079 |                 </Grid> ⟦EOL⟧
+L000069 |                     </Grid> ⟦EOL⟧
+// 해설 L70: XAML 요소 범위를 닫습니다.
+L000070 |                 </Grid> ⟦EOL⟧
+// 해설 L71: XAML 요소 범위를 닫습니다.
+L000071 |             </Border> ⟦EOL⟧
+// 해설 L72: XAML UI 구조·속성·리소스 선언입니다: <Border Grid.Row="1" Style="{StaticResource PanelBorder}" Padding="10" Margin="0,8,0,0">
+L000072 |             <Border Grid.Row="1" Style="{StaticResource PanelBorder}" Padding="10" Margin="0,8,0,0"> ⟦EOL⟧
+// 해설 L73: XAML UI 구조·속성·리소스 선언입니다: <Grid><Grid.ColumnDefinitions><ColumnDefinition Width="98" /><ColumnDefinition Width="*" /></Grid.ColumnDefinitions>
+L000073 |                 <Grid><Grid.ColumnDefinitions><ColumnDefinition Width="98" /><ColumnDefinition Width="*" /></Grid.ColumnDefinitions> ⟦EOL⟧
+// 해설 L74: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="LINE SELECT" FontSize="14" FontWeight="SemiBold" Foreground="{DynamicResource TextPrimaryBrush}" Margin="2,0,4,0" VerticalAlignment="Center" />
+L000074 |                     <TextBlock Text="LINE SELECT" FontSize="14" FontWeight="SemiBold" Foreground="{DynamicResource TextPrimaryBrush}" Margin="2,0,4,0" VerticalAlignment="Center" /> ⟦EOL⟧
+// 해설 L75: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <UniformGrid Grid.Column="1" Rows="1" IsEnabled="{Binding CanConfigure}">
+L000075 |                     <UniformGrid Grid.Column="1" Rows="1" IsEnabled="{Binding CanConfigure}"> ⟦EOL⟧
+// 해설 L76: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Button Content="1 Line" Tag="{Binding IsOneLine}" Style="{StaticResource FineButton}" menu:CButtonCommandBehavior.Command="{Binding SelectLineCountCommand}" CommandParameter="1" /
+L000076 |                         <Button Content="1 Line" Tag="{Binding IsOneLine}" Style="{StaticResource FineButton}" menu:CButtonCommandBehavior.Command="{Binding SelectLineCountCommand}" CommandParameter="1" /> ⟦EOL⟧
+// 해설 L77: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Button Content="3 Line" Tag="{Binding IsThreeLine}" Style="{StaticResource FineButton}" menu:CButtonCommandBehavior.Command="{Binding SelectLineCountCommand}" CommandParameter="3"
+L000077 |                         <Button Content="3 Line" Tag="{Binding IsThreeLine}" Style="{StaticResource FineButton}" menu:CButtonCommandBehavior.Command="{Binding SelectLineCountCommand}" CommandParameter="3" /> ⟦EOL⟧
+// 해설 L78: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Button Content="5 Line" Tag="{Binding IsFiveLine}" Style="{StaticResource FineButton}" menu:CButtonCommandBehavior.Command="{Binding SelectLineCountCommand}" CommandParameter="5"
+L000078 |                         <Button Content="5 Line" Tag="{Binding IsFiveLine}" Style="{StaticResource FineButton}" menu:CButtonCommandBehavior.Command="{Binding SelectLineCountCommand}" CommandParameter="5" /> ⟦EOL⟧
+// 해설 L79: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Button Content="7 Line" Tag="{Binding IsSevenLine}" Style="{StaticResource FineButton}" menu:CButtonCommandBehavior.Command="{Binding SelectLineCountCommand}" CommandParameter="7"
+L000079 |                         <Button Content="7 Line" Tag="{Binding IsSevenLine}" Style="{StaticResource FineButton}" menu:CButtonCommandBehavior.Command="{Binding SelectLineCountCommand}" CommandParameter="7" /> ⟦EOL⟧
 // 해설 L80: XAML 요소 범위를 닫습니다.
-L000080 |             </Border> ⟦EOL⟧
-// 해설 L81: XAML UI 구조·속성·리소스 선언입니다: <Border Grid.Row="2" Style="{StaticResource PanelBorder}" Padding="10" Margin="0,8,0,0">
-L000081 |             <Border Grid.Row="2" Style="{StaticResource PanelBorder}" Padding="10" Margin="0,8,0,0"> ⟦EOL⟧
-// 해설 L82: XAML UI 구조·속성·리소스 선언입니다: <StackPanel>
-L000082 |                 <StackPanel> ⟦EOL⟧
-// 해설 L83: XAML UI 구조·속성·리소스 선언입니다: <Grid Margin="2,0,2,8"><Grid.ColumnDefinitions><ColumnDefinition Width="*" /><ColumnDefinition Width="Auto" /><ColumnDefinition Width="80" /></Grid.ColumnDefinitions>
-L000083 |                     <Grid Margin="2,0,2,8"><Grid.ColumnDefinitions><ColumnDefinition Width="*" /><ColumnDefinition Width="Auto" /><ColumnDefinition Width="80" /></Grid.ColumnDefinitions> ⟦EOL⟧
-// 해설 L84: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="INSPECTION METHOD" FontSize="16" FontWeight="SemiBold" VerticalAlignment="Center" Foreground="{DynamicResource TextPrimaryBrush}" />
-L000084 |                         <TextBlock Text="INSPECTION METHOD" FontSize="16" FontWeight="SemiBold" VerticalAlignment="Center" Foreground="{DynamicResource TextPrimaryBrush}" /> ⟦EOL⟧
-// 해설 L85: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Grid.Column="1" Text="BEAM" VerticalAlignment="Center" FontWeight="SemiBold" Foreground="{DynamicResource TextPrimaryBrush}" Margin="8,0" />
-L000085 |                         <TextBlock Grid.Column="1" Text="BEAM" VerticalAlignment="Center" FontWeight="SemiBold" Foreground="{DynamicResource TextPrimaryBrush}" Margin="8,0" /> ⟦EOL⟧
-// 해설 L86: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <ComboBox Grid.Column="2" ItemsSource="{Binding BeamNumbers}" SelectedItem="{Binding SelectedBeam, Mode=TwoWay}"
-L000086 |                         <ComboBox Grid.Column="2" ItemsSource="{Binding BeamNumbers}" SelectedItem="{Binding SelectedBeam, Mode=TwoWay}" ⟦EOL⟧
-// 해설 L87: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: IsEnabled="{Binding CanConfigure}" Height="30" HorizontalContentAlignment="Center" />
-L000087 |                                   IsEnabled="{Binding CanConfigure}" Height="30" HorizontalContentAlignment="Center" /> ⟦EOL⟧
-// 해설 L88: XAML 요소 범위를 닫습니다.
-L000088 |                     </Grid> ⟦EOL⟧
-// 해설 L89: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <UniformGrid Rows="1" IsEnabled="{Binding CanConfigure}">
-L000089 |                     <UniformGrid Rows="1" IsEnabled="{Binding CanConfigure}"> ⟦EOL⟧
-// 해설 L90: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Button Content="Flying" Tag="{Binding IsFlying}" Style="{StaticResource FineButton}" menu:CButtonCommandBehavior.Command="{Binding SelectMethodCommand}" CommandParameter="FLYING"
-L000090 |                         <Button Content="Flying" Tag="{Binding IsFlying}" Style="{StaticResource FineButton}" menu:CButtonCommandBehavior.Command="{Binding SelectMethodCommand}" CommandParameter="FLYING" /> ⟦EOL⟧
-// 해설 L91: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Button Content="PtoP" Tag="{Binding IsPtoP}" Style="{StaticResource FineButton}" menu:CButtonCommandBehavior.Command="{Binding SelectMethodCommand}" CommandParameter="P2P" />
-L000091 |                         <Button Content="PtoP" Tag="{Binding IsPtoP}" Style="{StaticResource FineButton}" menu:CButtonCommandBehavior.Command="{Binding SelectMethodCommand}" CommandParameter="P2P" /> ⟦EOL⟧
-// 해설 L92: XAML 요소 범위를 닫습니다.
-L000092 |                     </UniformGrid> ⟦EOL⟧
-// 해설 L93: XAML 요소 범위를 닫습니다.
-L000093 |                 </StackPanel> ⟦EOL⟧
+L000080 |                     </UniformGrid> ⟦EOL⟧
+// 해설 L81: XAML 요소 범위를 닫습니다.
+L000081 |                 </Grid> ⟦EOL⟧
+// 해설 L82: XAML 요소 범위를 닫습니다.
+L000082 |             </Border> ⟦EOL⟧
+// 해설 L83: XAML UI 구조·속성·리소스 선언입니다: <Border Grid.Row="2" Style="{StaticResource PanelBorder}" Padding="10" Margin="0,8,0,0">
+L000083 |             <Border Grid.Row="2" Style="{StaticResource PanelBorder}" Padding="10" Margin="0,8,0,0"> ⟦EOL⟧
+// 해설 L84: XAML UI 구조·속성·리소스 선언입니다: <StackPanel>
+L000084 |                 <StackPanel> ⟦EOL⟧
+// 해설 L85: XAML UI 구조·속성·리소스 선언입니다: <Grid Margin="2,0,2,8"><Grid.ColumnDefinitions><ColumnDefinition Width="*" /><ColumnDefinition Width="Auto" /><ColumnDefinition Width="80" /></Grid.ColumnDefinitions>
+L000085 |                     <Grid Margin="2,0,2,8"><Grid.ColumnDefinitions><ColumnDefinition Width="*" /><ColumnDefinition Width="Auto" /><ColumnDefinition Width="80" /></Grid.ColumnDefinitions> ⟦EOL⟧
+// 해설 L86: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="INSPECTION METHOD" FontSize="16" FontWeight="SemiBold" VerticalAlignment="Center" Foreground="{DynamicResource TextPrimaryBrush}" />
+L000086 |                         <TextBlock Text="INSPECTION METHOD" FontSize="16" FontWeight="SemiBold" VerticalAlignment="Center" Foreground="{DynamicResource TextPrimaryBrush}" /> ⟦EOL⟧
+// 해설 L87: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Grid.Column="1" Text="BEAM" VerticalAlignment="Center" FontWeight="SemiBold" Foreground="{DynamicResource TextPrimaryBrush}" Margin="8,0" />
+L000087 |                         <TextBlock Grid.Column="1" Text="BEAM" VerticalAlignment="Center" FontWeight="SemiBold" Foreground="{DynamicResource TextPrimaryBrush}" Margin="8,0" /> ⟦EOL⟧
+// 해설 L88: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <ComboBox Grid.Column="2" ItemsSource="{Binding BeamNumbers}" SelectedItem="{Binding SelectedBeam, Mode=TwoWay}"
+L000088 |                         <ComboBox Grid.Column="2" ItemsSource="{Binding BeamNumbers}" SelectedItem="{Binding SelectedBeam, Mode=TwoWay}" ⟦EOL⟧
+// 해설 L89: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: IsEnabled="{Binding CanConfigure}" Height="30" HorizontalContentAlignment="Center" />
+L000089 |                                   IsEnabled="{Binding CanConfigure}" Height="30" HorizontalContentAlignment="Center" /> ⟦EOL⟧
+// 해설 L90: XAML 요소 범위를 닫습니다.
+L000090 |                     </Grid> ⟦EOL⟧
+// 해설 L91: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <UniformGrid Rows="1" IsEnabled="{Binding CanConfigure}">
+L000091 |                     <UniformGrid Rows="1" IsEnabled="{Binding CanConfigure}"> ⟦EOL⟧
+// 해설 L92: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Button Content="Flying" Tag="{Binding IsFlying}" Style="{StaticResource FineButton}" menu:CButtonCommandBehavior.Command="{Binding SelectMethodCommand}" CommandParameter="FLYING"
+L000092 |                         <Button Content="Flying" Tag="{Binding IsFlying}" Style="{StaticResource FineButton}" menu:CButtonCommandBehavior.Command="{Binding SelectMethodCommand}" CommandParameter="FLYING" /> ⟦EOL⟧
+// 해설 L93: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Button Content="PtoP" Tag="{Binding IsPtoP}" Style="{StaticResource FineButton}" menu:CButtonCommandBehavior.Command="{Binding SelectMethodCommand}" CommandParameter="P2P" />
+L000093 |                         <Button Content="PtoP" Tag="{Binding IsPtoP}" Style="{StaticResource FineButton}" menu:CButtonCommandBehavior.Command="{Binding SelectMethodCommand}" CommandParameter="P2P" /> ⟦EOL⟧
 // 해설 L94: XAML 요소 범위를 닫습니다.
-L000094 |             </Border> ⟦EOL⟧
-// 해설 L95: XAML UI 구조·속성·리소스 선언입니다: <Border Grid.Row="3" Style="{StaticResource PanelBorder}" Padding="10" Margin="0,8,0,0">
-L000095 |             <Border Grid.Row="3" Style="{StaticResource PanelBorder}" Padding="10" Margin="0,8,0,0"> ⟦EOL⟧
-// 해설 L96: XAML UI 구조·속성·리소스 선언입니다: <Grid><Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="Auto" /><RowDefinition Height="*" /><RowDefinition Height="Auto" /><RowDefinition Height="Auto" /><
-L000096 |                 <Grid><Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="Auto" /><RowDefinition Height="*" /><RowDefinition Height="Auto" /><RowDefinition Height="Auto" /><RowDefinition Height="Auto" /><RowDefinition Height="Auto" /><RowDefinition Height="Auto" /></Grid.RowDefinitions> ⟦EOL⟧
-// 해설 L97: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="CORRECTION" FontSize="18" FontWeight="SemiBold" Foreground="{DynamicResource TextPrimaryBrush}" />
-L000097 |                     <TextBlock Text="CORRECTION" FontSize="18" FontWeight="SemiBold" Foreground="{DynamicResource TextPrimaryBrush}" /> ⟦EOL⟧
-// 해설 L98: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Grid.Row="1" Text="{Binding ModelOrder}" TextWrapping="Wrap" Foreground="{DynamicResource TextSecondaryBrush}" FontSize="11" Margin="0,5,0,7" />
-L000098 |                     <TextBlock Grid.Row="1" Text="{Binding ModelOrder}" TextWrapping="Wrap" Foreground="{DynamicResource TextSecondaryBrush}" FontSize="11" Margin="0,5,0,7" /> ⟦EOL⟧
-// 해설 L99: XAML UI 구조·속성·리소스 선언입니다: <ScrollViewer Grid.Row="2" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
-L000099 |                     <ScrollViewer Grid.Row="2" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled"> ⟦EOL⟧
-// 해설 L100: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <ItemsControl ItemsSource="{Binding Lines}"><ItemsControl.ItemTemplate><DataTemplate>
-L000100 |                         <ItemsControl ItemsSource="{Binding Lines}"><ItemsControl.ItemTemplate><DataTemplate> ⟦EOL⟧
-// 해설 L101: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Button Style="{StaticResource FineSummaryButton}" CommandParameter="{Binding}"
-L000101 |                             <Button Style="{StaticResource FineSummaryButton}" CommandParameter="{Binding}" ⟦EOL⟧
-// 해설 L102: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: menu:CButtonCommandBehavior.Command="{Binding DataContext.OpenLineDetailsCommand, RelativeSource={RelativeSource AncestorType=UserControl}}">
-L000102 |                                     menu:CButtonCommandBehavior.Command="{Binding DataContext.OpenLineDetailsCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"> ⟦EOL⟧
-// 해설 L103: XAML UI 구조·속성·리소스 선언입니다: <StackPanel>
-L000103 |                                 <StackPanel> ⟦EOL⟧
-// 해설 L104: XAML UI 구조·속성·리소스 선언입니다: <Grid><Grid.ColumnDefinitions><ColumnDefinition Width="*" /><ColumnDefinition Width="Auto" /></Grid.ColumnDefinitions>
-L000104 |                                     <Grid><Grid.ColumnDefinitions><ColumnDefinition Width="*" /><ColumnDefinition Width="Auto" /></Grid.ColumnDefinitions> ⟦EOL⟧
-// 해설 L105: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Text="{Binding Title}" FontWeight="Bold" Foreground="{DynamicResource TextPrimaryBrush}" />
-L000105 |                                         <TextBlock Text="{Binding Title}" FontWeight="Bold" Foreground="{DynamicResource TextPrimaryBrush}" /> ⟦EOL⟧
-// 해설 L106: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Grid.Column="1" Text="{Binding StateText}" Foreground="{Binding StateBrush}" FontWeight="Bold" />
-L000106 |                                         <TextBlock Grid.Column="1" Text="{Binding StateText}" Foreground="{Binding StateBrush}" FontWeight="Bold" /> ⟦EOL⟧
-// 해설 L107: XAML 요소 범위를 닫습니다.
-L000107 |                                     </Grid> ⟦EOL⟧
-// 해설 L108: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Text="{Binding Detail}" Foreground="{DynamicResource TextSecondaryBrush}" FontSize="11" Margin="0,3,0,0" />
-L000108 |                                     <TextBlock Text="{Binding Detail}" Foreground="{DynamicResource TextSecondaryBrush}" FontSize="11" Margin="0,3,0,0" /> ⟦EOL⟧
-// 해설 L109: XAML UI 구조·속성·리소스 선언입니다: <Border BorderBrush="{DynamicResource PanelBorderBrush}" BorderThickness="0,1" Padding="0,4" Margin="0,6,0,0">
-L000109 |                                     <Border BorderBrush="{DynamicResource PanelBorderBrush}" BorderThickness="0,1" Padding="0,4" Margin="0,6,0,0"> ⟦EOL⟧
-// 해설 L110: XAML UI 구조·속성·리소스 선언입니다: <Grid>
-L000110 |                                         <Grid> ⟦EOL⟧
-// 해설 L111: XAML UI 구조·속성·리소스 선언입니다: <Grid.ColumnDefinitions><ColumnDefinition Width="78" /><ColumnDefinition Width="*" /><ColumnDefinition Width="*" /></Grid.ColumnDefinitions>
-L000111 |                                             <Grid.ColumnDefinitions><ColumnDefinition Width="78" /><ColumnDefinition Width="*" /><ColumnDefinition Width="*" /></Grid.ColumnDefinitions> ⟦EOL⟧
-// 해설 L112: XAML UI 구조·속성·리소스 선언입니다: <Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="Auto" /><RowDefinition Height="Auto" /></Grid.RowDefinitions>
-L000112 |                                             <Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="Auto" /><RowDefinition Height="Auto" /></Grid.RowDefinitions> ⟦EOL⟧
-// 해설 L113: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="Axis (mm)" Style="{StaticResource FineStatisticText}" FontSize="10" />
-L000113 |                                             <TextBlock Text="Axis (mm)" Style="{StaticResource FineStatisticText}" FontSize="10" /> ⟦EOL⟧
-// 해설 L114: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Grid.Column="1" Text="START" Style="{StaticResource FineStatisticText}" FontSize="10" />
-L000114 |                                             <TextBlock Grid.Column="1" Text="START" Style="{StaticResource FineStatisticText}" FontSize="10" /> ⟦EOL⟧
-// 해설 L115: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Grid.Column="2" Text="END" Style="{StaticResource FineStatisticText}" FontSize="10" />
-L000115 |                                             <TextBlock Grid.Column="2" Text="END" Style="{StaticResource FineStatisticText}" FontSize="10" /> ⟦EOL⟧
-// 해설 L116: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Grid.Row="1" Text="Stage Y" Style="{StaticResource FineStatisticText}" FontSize="11" Margin="0,2,0,0" />
-L000116 |                                             <TextBlock Grid.Row="1" Text="Stage Y" Style="{StaticResource FineStatisticText}" FontSize="11" Margin="0,2,0,0" /> ⟦EOL⟧
-// 해설 L117: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Grid.Row="1" Grid.Column="1" Text="{Binding StartStageY}" Style="{StaticResource FineStatisticText}" FontWeight="SemiBold" Margin="0,2,0,0" />
-L000117 |                                             <TextBlock Grid.Row="1" Grid.Column="1" Text="{Binding StartStageY}" Style="{StaticResource FineStatisticText}" FontWeight="SemiBold" Margin="0,2,0,0" /> ⟦EOL⟧
-// 해설 L118: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Grid.Row="1" Grid.Column="2" Text="{Binding EndStageY}" Style="{StaticResource FineStatisticText}" FontWeight="SemiBold" Margin="0,2,0,0" />
-L000118 |                                             <TextBlock Grid.Row="1" Grid.Column="2" Text="{Binding EndStageY}" Style="{StaticResource FineStatisticText}" FontWeight="SemiBold" Margin="0,2,0,0" /> ⟦EOL⟧
-// 해설 L119: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Grid.Row="2" Text="Review X" Style="{StaticResource FineStatisticText}" FontSize="11" Margin="0,2,0,0" />
-L000119 |                                             <TextBlock Grid.Row="2" Text="Review X" Style="{StaticResource FineStatisticText}" FontSize="11" Margin="0,2,0,0" /> ⟦EOL⟧
-// 해설 L120: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Grid.Row="2" Grid.Column="1" Text="{Binding StartReviewX}" Style="{StaticResource FineStatisticText}" FontWeight="SemiBold" Margin="0,2,0,0" />
-L000120 |                                             <TextBlock Grid.Row="2" Grid.Column="1" Text="{Binding StartReviewX}" Style="{StaticResource FineStatisticText}" FontWeight="SemiBold" Margin="0,2,0,0" /> ⟦EOL⟧
-// 해설 L121: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Grid.Row="2" Grid.Column="2" Text="{Binding EndReviewX}" Style="{StaticResource FineStatisticText}" FontWeight="SemiBold" Margin="0,2,0,0" />
-L000121 |                                             <TextBlock Grid.Row="2" Grid.Column="2" Text="{Binding EndReviewX}" Style="{StaticResource FineStatisticText}" FontWeight="SemiBold" Margin="0,2,0,0" /> ⟦EOL⟧
-// 해설 L122: XAML 요소 범위를 닫습니다.
-L000122 |                                         </Grid> ⟦EOL⟧
-// 해설 L123: XAML 요소 범위를 닫습니다.
-L000123 |                                     </Border> ⟦EOL⟧
-// 해설 L124: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Text="{Binding ResultSummary}" Foreground="{Binding NgBrush}" FontSize="12" FontWeight="SemiBold" Margin="0,5,0,6" />
-L000124 |                                     <TextBlock Text="{Binding ResultSummary}" Foreground="{Binding NgBrush}" FontSize="12" FontWeight="SemiBold" Margin="0,5,0,6" /> ⟦EOL⟧
-// 해설 L125: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="Vision Flip Convert" Foreground="{DynamicResource TextSecondaryBrush}" FontSize="11" Margin="0,0,0,3" />
-L000125 |                                     <TextBlock Text="Vision Flip Convert" Foreground="{DynamicResource TextSecondaryBrush}" FontSize="11" Margin="0,0,0,3" /> ⟦EOL⟧
-// 해설 L126: XAML UI 구조·속성·리소스 선언입니다: <Grid Margin="0,0,0,2"><Grid.ColumnDefinitions><ColumnDefinition Width="28" /><ColumnDefinition Width="*" /><ColumnDefinition Width="*" /><ColumnDefinition Width="*" /></Grid.Colum
-L000126 |                                     <Grid Margin="0,0,0,2"><Grid.ColumnDefinitions><ColumnDefinition Width="28" /><ColumnDefinition Width="*" /><ColumnDefinition Width="*" /><ColumnDefinition Width="*" /></Grid.ColumnDefinitions> ⟦EOL⟧
-// 해설 L127: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Grid.Column="1" Text="MAX" Style="{StaticResource FineStatisticText}" FontSize="10" />
-L000127 |                                         <TextBlock Grid.Column="1" Text="MAX" Style="{StaticResource FineStatisticText}" FontSize="10" /> ⟦EOL⟧
-// 해설 L128: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Grid.Column="2" Text="MIN" Style="{StaticResource FineStatisticText}" FontSize="10" />
-L000128 |                                         <TextBlock Grid.Column="2" Text="MIN" Style="{StaticResource FineStatisticText}" FontSize="10" /> ⟦EOL⟧
-// 해설 L129: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Grid.Column="3" Text="AVG" Style="{StaticResource FineStatisticText}" FontSize="10" />
-L000129 |                                         <TextBlock Grid.Column="3" Text="AVG" Style="{StaticResource FineStatisticText}" FontSize="10" /> ⟦EOL⟧
-// 해설 L130: XAML 요소 범위를 닫습니다.
-L000130 |                                     </Grid> ⟦EOL⟧
-// 해설 L131: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <ItemsControl ItemsSource="{Binding Statistics}"><ItemsControl.ItemTemplate><DataTemplate>
-L000131 |                                     <ItemsControl ItemsSource="{Binding Statistics}"><ItemsControl.ItemTemplate><DataTemplate> ⟦EOL⟧
-// 해설 L132: XAML UI 구조·속성·리소스 선언입니다: <Grid Margin="0,1"><Grid.ColumnDefinitions><ColumnDefinition Width="28" /><ColumnDefinition Width="*" /><ColumnDefinition Width="*" /><ColumnDefinition Width="*" /></Grid.ColumnDef
-L000132 |                                         <Grid Margin="0,1"><Grid.ColumnDefinitions><ColumnDefinition Width="28" /><ColumnDefinition Width="*" /><ColumnDefinition Width="*" /><ColumnDefinition Width="*" /></Grid.ColumnDefinitions> ⟦EOL⟧
-// 해설 L133: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Text="{Binding Axis}" Style="{StaticResource FineStatisticText}" FontWeight="Bold" />
-L000133 |                                             <TextBlock Text="{Binding Axis}" Style="{StaticResource FineStatisticText}" FontWeight="Bold" /> ⟦EOL⟧
-// 해설 L134: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Grid.Column="1" Text="{Binding Maximum}" Style="{StaticResource FineStatisticText}" />
-L000134 |                                             <TextBlock Grid.Column="1" Text="{Binding Maximum}" Style="{StaticResource FineStatisticText}" /> ⟦EOL⟧
-// 해설 L135: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Grid.Column="2" Text="{Binding Minimum}" Style="{StaticResource FineStatisticText}" />
-L000135 |                                             <TextBlock Grid.Column="2" Text="{Binding Minimum}" Style="{StaticResource FineStatisticText}" /> ⟦EOL⟧
-// 해설 L136: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Grid.Column="3" Text="{Binding Average}" Style="{StaticResource FineStatisticText}" />
-L000136 |                                             <TextBlock Grid.Column="3" Text="{Binding Average}" Style="{StaticResource FineStatisticText}" /> ⟦EOL⟧
-// 해설 L137: XAML 요소 범위를 닫습니다.
-L000137 |                                         </Grid> ⟦EOL⟧
-// 해설 L138: XAML 요소 범위를 닫습니다.
-L000138 |                                     </DataTemplate></ItemsControl.ItemTemplate></ItemsControl> ⟦EOL⟧
+L000094 |                     </UniformGrid> ⟦EOL⟧
+// 해설 L95: XAML 요소 범위를 닫습니다.
+L000095 |                 </StackPanel> ⟦EOL⟧
+// 해설 L96: XAML 요소 범위를 닫습니다.
+L000096 |             </Border> ⟦EOL⟧
+// 해설 L97: XAML UI 구조·속성·리소스 선언입니다: <Border Grid.Row="3" Style="{StaticResource PanelBorder}" Padding="10" Margin="0,8,0,0">
+L000097 |             <Border Grid.Row="3" Style="{StaticResource PanelBorder}" Padding="10" Margin="0,8,0,0"> ⟦EOL⟧
+// 해설 L98: XAML UI 구조·속성·리소스 선언입니다: <Grid><Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="Auto" /><RowDefinition Height="*" /><RowDefinition Height="Auto" /><RowDefinition Height="Auto" /><
+L000098 |                 <Grid><Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="Auto" /><RowDefinition Height="*" /><RowDefinition Height="Auto" /><RowDefinition Height="Auto" /><RowDefinition Height="Auto" /><RowDefinition Height="Auto" /><RowDefinition Height="Auto" /></Grid.RowDefinitions> ⟦EOL⟧
+// 해설 L99: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="CORRECTION" FontSize="18" FontWeight="SemiBold" Foreground="{DynamicResource TextPrimaryBrush}" />
+L000099 |                     <TextBlock Text="CORRECTION" FontSize="18" FontWeight="SemiBold" Foreground="{DynamicResource TextPrimaryBrush}" /> ⟦EOL⟧
+// 해설 L100: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Grid.Row="1" Text="{Binding ModelOrder}" TextWrapping="Wrap" Foreground="{DynamicResource TextSecondaryBrush}" FontSize="11" Margin="0,5,0,7" />
+L000100 |                     <TextBlock Grid.Row="1" Text="{Binding ModelOrder}" TextWrapping="Wrap" Foreground="{DynamicResource TextSecondaryBrush}" FontSize="11" Margin="0,5,0,7" /> ⟦EOL⟧
+// 해설 L101: XAML UI 구조·속성·리소스 선언입니다: <ScrollViewer Grid.Row="2" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+L000101 |                     <ScrollViewer Grid.Row="2" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled"> ⟦EOL⟧
+// 해설 L102: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <ItemsControl ItemsSource="{Binding Lines}"><ItemsControl.ItemTemplate><DataTemplate>
+L000102 |                         <ItemsControl ItemsSource="{Binding Lines}"><ItemsControl.ItemTemplate><DataTemplate> ⟦EOL⟧
+// 해설 L103: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Button Style="{StaticResource FineSummaryButton}" CommandParameter="{Binding}"
+L000103 |                             <Button Style="{StaticResource FineSummaryButton}" CommandParameter="{Binding}" ⟦EOL⟧
+// 해설 L104: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: menu:CButtonCommandBehavior.Command="{Binding DataContext.OpenLineDetailsCommand, RelativeSource={RelativeSource AncestorType=UserControl}}">
+L000104 |                                     menu:CButtonCommandBehavior.Command="{Binding DataContext.OpenLineDetailsCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"> ⟦EOL⟧
+// 해설 L105: XAML UI 구조·속성·리소스 선언입니다: <StackPanel>
+L000105 |                                 <StackPanel> ⟦EOL⟧
+// 해설 L106: XAML UI 구조·속성·리소스 선언입니다: <Grid><Grid.ColumnDefinitions><ColumnDefinition Width="*" /><ColumnDefinition Width="Auto" /></Grid.ColumnDefinitions>
+L000106 |                                     <Grid><Grid.ColumnDefinitions><ColumnDefinition Width="*" /><ColumnDefinition Width="Auto" /></Grid.ColumnDefinitions> ⟦EOL⟧
+// 해설 L107: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Text="{Binding Title}" FontWeight="Bold" Foreground="{DynamicResource TextPrimaryBrush}" />
+L000107 |                                         <TextBlock Text="{Binding Title}" FontWeight="Bold" Foreground="{DynamicResource TextPrimaryBrush}" /> ⟦EOL⟧
+// 해설 L108: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Grid.Column="1" Text="{Binding StateText}" Foreground="{Binding StateBrush}" FontWeight="Bold" />
+L000108 |                                         <TextBlock Grid.Column="1" Text="{Binding StateText}" Foreground="{Binding StateBrush}" FontWeight="Bold" /> ⟦EOL⟧
+// 해설 L109: XAML 요소 범위를 닫습니다.
+L000109 |                                     </Grid> ⟦EOL⟧
+// 해설 L110: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Text="{Binding Detail}" Foreground="{DynamicResource TextSecondaryBrush}" FontSize="11" Margin="0,3,0,0" />
+L000110 |                                     <TextBlock Text="{Binding Detail}" Foreground="{DynamicResource TextSecondaryBrush}" FontSize="11" Margin="0,3,0,0" /> ⟦EOL⟧
+// 해설 L111: XAML UI 구조·속성·리소스 선언입니다: <Border BorderBrush="{DynamicResource PanelBorderBrush}" BorderThickness="0,1" Padding="0,4" Margin="0,6,0,0">
+L000111 |                                     <Border BorderBrush="{DynamicResource PanelBorderBrush}" BorderThickness="0,1" Padding="0,4" Margin="0,6,0,0"> ⟦EOL⟧
+// 해설 L112: XAML UI 구조·속성·리소스 선언입니다: <Grid>
+L000112 |                                         <Grid> ⟦EOL⟧
+// 해설 L113: XAML UI 구조·속성·리소스 선언입니다: <Grid.ColumnDefinitions><ColumnDefinition Width="78" /><ColumnDefinition Width="*" /><ColumnDefinition Width="*" /></Grid.ColumnDefinitions>
+L000113 |                                             <Grid.ColumnDefinitions><ColumnDefinition Width="78" /><ColumnDefinition Width="*" /><ColumnDefinition Width="*" /></Grid.ColumnDefinitions> ⟦EOL⟧
+// 해설 L114: XAML UI 구조·속성·리소스 선언입니다: <Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="Auto" /><RowDefinition Height="Auto" /></Grid.RowDefinitions>
+L000114 |                                             <Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="Auto" /><RowDefinition Height="Auto" /></Grid.RowDefinitions> ⟦EOL⟧
+// 해설 L115: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="Axis (mm)" Style="{StaticResource FineStatisticText}" FontSize="10" />
+L000115 |                                             <TextBlock Text="Axis (mm)" Style="{StaticResource FineStatisticText}" FontSize="10" /> ⟦EOL⟧
+// 해설 L116: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Grid.Column="1" Text="START" Style="{StaticResource FineStatisticText}" FontSize="10" />
+L000116 |                                             <TextBlock Grid.Column="1" Text="START" Style="{StaticResource FineStatisticText}" FontSize="10" /> ⟦EOL⟧
+// 해설 L117: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Grid.Column="2" Text="END" Style="{StaticResource FineStatisticText}" FontSize="10" />
+L000117 |                                             <TextBlock Grid.Column="2" Text="END" Style="{StaticResource FineStatisticText}" FontSize="10" /> ⟦EOL⟧
+// 해설 L118: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Grid.Row="1" Text="Stage Y" Style="{StaticResource FineStatisticText}" FontSize="11" Margin="0,2,0,0" />
+L000118 |                                             <TextBlock Grid.Row="1" Text="Stage Y" Style="{StaticResource FineStatisticText}" FontSize="11" Margin="0,2,0,0" /> ⟦EOL⟧
+// 해설 L119: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Grid.Row="1" Grid.Column="1" Text="{Binding StartStageY}" Style="{StaticResource FineStatisticText}" FontWeight="SemiBold" Margin="0,2,0,0" />
+L000119 |                                             <TextBlock Grid.Row="1" Grid.Column="1" Text="{Binding StartStageY}" Style="{StaticResource FineStatisticText}" FontWeight="SemiBold" Margin="0,2,0,0" /> ⟦EOL⟧
+// 해설 L120: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Grid.Row="1" Grid.Column="2" Text="{Binding EndStageY}" Style="{StaticResource FineStatisticText}" FontWeight="SemiBold" Margin="0,2,0,0" />
+L000120 |                                             <TextBlock Grid.Row="1" Grid.Column="2" Text="{Binding EndStageY}" Style="{StaticResource FineStatisticText}" FontWeight="SemiBold" Margin="0,2,0,0" /> ⟦EOL⟧
+// 해설 L121: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Grid.Row="2" Text="Review X" Style="{StaticResource FineStatisticText}" FontSize="11" Margin="0,2,0,0" />
+L000121 |                                             <TextBlock Grid.Row="2" Text="Review X" Style="{StaticResource FineStatisticText}" FontSize="11" Margin="0,2,0,0" /> ⟦EOL⟧
+// 해설 L122: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Grid.Row="2" Grid.Column="1" Text="{Binding StartReviewX}" Style="{StaticResource FineStatisticText}" FontWeight="SemiBold" Margin="0,2,0,0" />
+L000122 |                                             <TextBlock Grid.Row="2" Grid.Column="1" Text="{Binding StartReviewX}" Style="{StaticResource FineStatisticText}" FontWeight="SemiBold" Margin="0,2,0,0" /> ⟦EOL⟧
+// 해설 L123: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Grid.Row="2" Grid.Column="2" Text="{Binding EndReviewX}" Style="{StaticResource FineStatisticText}" FontWeight="SemiBold" Margin="0,2,0,0" />
+L000123 |                                             <TextBlock Grid.Row="2" Grid.Column="2" Text="{Binding EndReviewX}" Style="{StaticResource FineStatisticText}" FontWeight="SemiBold" Margin="0,2,0,0" /> ⟦EOL⟧
+// 해설 L124: XAML 요소 범위를 닫습니다.
+L000124 |                                         </Grid> ⟦EOL⟧
+// 해설 L125: XAML 요소 범위를 닫습니다.
+L000125 |                                     </Border> ⟦EOL⟧
+// 해설 L126: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Text="{Binding ResultSummary}" Foreground="{Binding NgBrush}" FontSize="12" FontWeight="SemiBold" Margin="0,5,0,6" />
+L000126 |                                     <TextBlock Text="{Binding ResultSummary}" Foreground="{Binding NgBrush}" FontSize="12" FontWeight="SemiBold" Margin="0,5,0,6" /> ⟦EOL⟧
+// 해설 L127: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="Vision Flip Convert" Foreground="{DynamicResource TextSecondaryBrush}" FontSize="11" Margin="0,0,0,3" />
+L000127 |                                     <TextBlock Text="Vision Flip Convert" Foreground="{DynamicResource TextSecondaryBrush}" FontSize="11" Margin="0,0,0,3" /> ⟦EOL⟧
+// 해설 L128: XAML UI 구조·속성·리소스 선언입니다: <Grid Margin="0,0,0,2"><Grid.ColumnDefinitions><ColumnDefinition Width="28" /><ColumnDefinition Width="*" /><ColumnDefinition Width="*" /><ColumnDefinition Width="*" /></Grid.Colum
+L000128 |                                     <Grid Margin="0,0,0,2"><Grid.ColumnDefinitions><ColumnDefinition Width="28" /><ColumnDefinition Width="*" /><ColumnDefinition Width="*" /><ColumnDefinition Width="*" /></Grid.ColumnDefinitions> ⟦EOL⟧
+// 해설 L129: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Grid.Column="1" Text="MAX" Style="{StaticResource FineStatisticText}" FontSize="10" />
+L000129 |                                         <TextBlock Grid.Column="1" Text="MAX" Style="{StaticResource FineStatisticText}" FontSize="10" /> ⟦EOL⟧
+// 해설 L130: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Grid.Column="2" Text="MIN" Style="{StaticResource FineStatisticText}" FontSize="10" />
+L000130 |                                         <TextBlock Grid.Column="2" Text="MIN" Style="{StaticResource FineStatisticText}" FontSize="10" /> ⟦EOL⟧
+// 해설 L131: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Grid.Column="3" Text="AVG" Style="{StaticResource FineStatisticText}" FontSize="10" />
+L000131 |                                         <TextBlock Grid.Column="3" Text="AVG" Style="{StaticResource FineStatisticText}" FontSize="10" /> ⟦EOL⟧
+// 해설 L132: XAML 요소 범위를 닫습니다.
+L000132 |                                     </Grid> ⟦EOL⟧
+// 해설 L133: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <ItemsControl ItemsSource="{Binding Statistics}"><ItemsControl.ItemTemplate><DataTemplate>
+L000133 |                                     <ItemsControl ItemsSource="{Binding Statistics}"><ItemsControl.ItemTemplate><DataTemplate> ⟦EOL⟧
+// 해설 L134: XAML UI 구조·속성·리소스 선언입니다: <Grid Margin="0,1"><Grid.ColumnDefinitions><ColumnDefinition Width="28" /><ColumnDefinition Width="*" /><ColumnDefinition Width="*" /><ColumnDefinition Width="*" /></Grid.ColumnDef
+L000134 |                                         <Grid Margin="0,1"><Grid.ColumnDefinitions><ColumnDefinition Width="28" /><ColumnDefinition Width="*" /><ColumnDefinition Width="*" /><ColumnDefinition Width="*" /></Grid.ColumnDefinitions> ⟦EOL⟧
+// 해설 L135: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Text="{Binding Axis}" Style="{StaticResource FineStatisticText}" FontWeight="Bold" />
+L000135 |                                             <TextBlock Text="{Binding Axis}" Style="{StaticResource FineStatisticText}" FontWeight="Bold" /> ⟦EOL⟧
+// 해설 L136: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Grid.Column="1" Text="{Binding Maximum}" Style="{StaticResource FineStatisticText}" />
+L000136 |                                             <TextBlock Grid.Column="1" Text="{Binding Maximum}" Style="{StaticResource FineStatisticText}" /> ⟦EOL⟧
+// 해설 L137: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Grid.Column="2" Text="{Binding Minimum}" Style="{StaticResource FineStatisticText}" />
+L000137 |                                             <TextBlock Grid.Column="2" Text="{Binding Minimum}" Style="{StaticResource FineStatisticText}" /> ⟦EOL⟧
+// 해설 L138: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Grid.Column="3" Text="{Binding Average}" Style="{StaticResource FineStatisticText}" />
+L000138 |                                             <TextBlock Grid.Column="3" Text="{Binding Average}" Style="{StaticResource FineStatisticText}" /> ⟦EOL⟧
 // 해설 L139: XAML 요소 범위를 닫습니다.
-L000139 |                                 </StackPanel> ⟦EOL⟧
+L000139 |                                         </Grid> ⟦EOL⟧
 // 해설 L140: XAML 요소 범위를 닫습니다.
-L000140 |                             </Button> ⟦EOL⟧
+L000140 |                                     </DataTemplate></ItemsControl.ItemTemplate></ItemsControl> ⟦EOL⟧
 // 해설 L141: XAML 요소 범위를 닫습니다.
-L000141 |                         </DataTemplate></ItemsControl.ItemTemplate></ItemsControl> ⟦EOL⟧
+L000141 |                                 </StackPanel> ⟦EOL⟧
 // 해설 L142: XAML 요소 범위를 닫습니다.
-L000142 |                     </ScrollViewer> ⟦EOL⟧
-// 해설 L143: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Grid.Row="3" Text="{Binding Status}" TextWrapping="Wrap" FontSize="11" Foreground="{DynamicResource TextPrimaryBrush}" Margin="0,6" />
-L000143 |                     <TextBlock Grid.Row="3" Text="{Binding Status}" TextWrapping="Wrap" FontSize="11" Foreground="{DynamicResource TextPrimaryBrush}" Margin="0,6" /> ⟦EOL⟧
-// 해설 L144: XAML UI 구조·속성·리소스 선언입니다: <UniformGrid Grid.Row="4" Rows="1">
-L000144 |                     <UniformGrid Grid.Row="4" Rows="1"> ⟦EOL⟧
-// 해설 L145: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Button Content="Review Start" Style="{StaticResource FineStartButton}" menu:CButtonCommandBehavior.Command="{Binding ActionCommand}" CommandParameter="START" />
-L000145 |                         <Button Content="Review Start" Style="{StaticResource FineStartButton}" menu:CButtonCommandBehavior.Command="{Binding ActionCommand}" CommandParameter="START" /> ⟦EOL⟧
-// 해설 L146: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Button Content="Review Stop" Style="{StaticResource FineStopButton}" menu:CButtonCommandBehavior.Command="{Binding ActionCommand}" CommandParameter="STOP" />
-L000146 |                         <Button Content="Review Stop" Style="{StaticResource FineStopButton}" menu:CButtonCommandBehavior.Command="{Binding ActionCommand}" CommandParameter="STOP" /> ⟦EOL⟧
-// 해설 L147: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Button Content="NG RETRY" Style="{StaticResource FineButton}" menu:CButtonCommandBehavior.Command="{Binding ActionCommand}" CommandParameter="NG_RETRY" />
-L000147 |                         <Button Content="NG RETRY" Style="{StaticResource FineButton}" menu:CButtonCommandBehavior.Command="{Binding ActionCommand}" CommandParameter="NG_RETRY" /> ⟦EOL⟧
-// 해설 L148: XAML 요소 범위를 닫습니다.
-L000148 |                     </UniformGrid> ⟦EOL⟧
-// 해설 L149: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Grid.Row="5" Text="{Binding OffsetStatus}" TextWrapping="Wrap" FontSize="11" Foreground="{DynamicResource TextPrimaryBrush}" Margin="0,6,0,3" />
-L000149 |                     <TextBlock Grid.Row="5" Text="{Binding OffsetStatus}" TextWrapping="Wrap" FontSize="11" Foreground="{DynamicResource TextPrimaryBrush}" Margin="0,6,0,3" /> ⟦EOL⟧
-// 해설 L150: XAML UI 구조·속성·리소스 선언입니다: <UniformGrid Grid.Row="6" Rows="1">
-L000150 |                     <UniformGrid Grid.Row="6" Rows="1"> ⟦EOL⟧
-// 해설 L151: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Button Content="OFFSET APPLY" Style="{StaticResource FineStartButton}" menu:CButtonCommandBehavior.Command="{Binding ActionCommand}" CommandParameter="OFFSET_APPLY" />
-L000151 |                         <Button Content="OFFSET APPLY" Style="{StaticResource FineStartButton}" menu:CButtonCommandBehavior.Command="{Binding ActionCommand}" CommandParameter="OFFSET_APPLY" /> ⟦EOL⟧
-// 해설 L152: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Button Content="OFFSET ROLLBACK" Style="{StaticResource FineRollbackButton}" menu:CButtonCommandBehavior.Command="{Binding ActionCommand}" CommandParameter="OFFSET_ROLLBACK" />
-L000152 |                         <Button Content="OFFSET ROLLBACK" Style="{StaticResource FineRollbackButton}" menu:CButtonCommandBehavior.Command="{Binding ActionCommand}" CommandParameter="OFFSET_ROLLBACK" /> ⟦EOL⟧
-// 해설 L153: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Button Content="OFFSET INIT" Style="{StaticResource FineStopButton}" menu:CButtonCommandBehavior.Command="{Binding ActionCommand}" CommandParameter="OFFSET_INIT" />
-L000153 |                         <Button Content="OFFSET INIT" Style="{StaticResource FineStopButton}" menu:CButtonCommandBehavior.Command="{Binding ActionCommand}" CommandParameter="OFFSET_INIT" /> ⟦EOL⟧
-// 해설 L154: XAML 요소 범위를 닫습니다.
-L000154 |                     </UniformGrid> ⟦EOL⟧
-// 해설 L155: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Button Grid.Row="7" Content="CUR REVIEW OFFSET VIEW" Height="34" Margin="2,6,2,0" Style="{StaticResource FineButton}" menu:CButtonCommandBehavior.Command="{Binding ActionCommand}"
-L000155 |                     <Button Grid.Row="7" Content="CUR REVIEW OFFSET VIEW" Height="34" Margin="2,6,2,0" Style="{StaticResource FineButton}" menu:CButtonCommandBehavior.Command="{Binding ActionCommand}" CommandParameter="OFFSET_VIEW" /> ⟦EOL⟧
+L000142 |                             </Button> ⟦EOL⟧
+// 해설 L143: XAML 요소 범위를 닫습니다.
+L000143 |                         </DataTemplate></ItemsControl.ItemTemplate></ItemsControl> ⟦EOL⟧
+// 해설 L144: XAML 요소 범위를 닫습니다.
+L000144 |                     </ScrollViewer> ⟦EOL⟧
+// 해설 L145: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Grid.Row="3" Text="{Binding Status}" TextWrapping="Wrap" FontSize="11" Foreground="{DynamicResource TextPrimaryBrush}" Margin="0,6" />
+L000145 |                     <TextBlock Grid.Row="3" Text="{Binding Status}" TextWrapping="Wrap" FontSize="11" Foreground="{DynamicResource TextPrimaryBrush}" Margin="0,6" /> ⟦EOL⟧
+// 해설 L146: XAML UI 구조·속성·리소스 선언입니다: <UniformGrid Grid.Row="4" Rows="1">
+L000146 |                     <UniformGrid Grid.Row="4" Rows="1"> ⟦EOL⟧
+// 해설 L147: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Button Content="Review Start" Style="{StaticResource FineStartButton}" menu:CButtonCommandBehavior.Command="{Binding ActionCommand}" CommandParameter="START" />
+L000147 |                         <Button Content="Review Start" Style="{StaticResource FineStartButton}" menu:CButtonCommandBehavior.Command="{Binding ActionCommand}" CommandParameter="START" /> ⟦EOL⟧
+// 해설 L148: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Button Content="Review Stop" Style="{StaticResource FineStopButton}" menu:CButtonCommandBehavior.Command="{Binding ActionCommand}" CommandParameter="STOP" />
+L000148 |                         <Button Content="Review Stop" Style="{StaticResource FineStopButton}" menu:CButtonCommandBehavior.Command="{Binding ActionCommand}" CommandParameter="STOP" /> ⟦EOL⟧
+// 해설 L149: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Button Content="NG RETRY" Style="{StaticResource FineButton}" menu:CButtonCommandBehavior.Command="{Binding ActionCommand}" CommandParameter="NG_RETRY" />
+L000149 |                         <Button Content="NG RETRY" Style="{StaticResource FineButton}" menu:CButtonCommandBehavior.Command="{Binding ActionCommand}" CommandParameter="NG_RETRY" /> ⟦EOL⟧
+// 해설 L150: XAML 요소 범위를 닫습니다.
+L000150 |                     </UniformGrid> ⟦EOL⟧
+// 해설 L151: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Grid.Row="5" Text="{Binding OffsetStatus}" TextWrapping="Wrap" FontSize="11" Foreground="{DynamicResource TextPrimaryBrush}" Margin="0,6,0,3" />
+L000151 |                     <TextBlock Grid.Row="5" Text="{Binding OffsetStatus}" TextWrapping="Wrap" FontSize="11" Foreground="{DynamicResource TextPrimaryBrush}" Margin="0,6,0,3" /> ⟦EOL⟧
+// 해설 L152: XAML UI 구조·속성·리소스 선언입니다: <UniformGrid Grid.Row="6" Rows="1">
+L000152 |                     <UniformGrid Grid.Row="6" Rows="1"> ⟦EOL⟧
+// 해설 L153: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Button Content="OFFSET APPLY" Style="{StaticResource FineStartButton}" menu:CButtonCommandBehavior.Command="{Binding ActionCommand}" CommandParameter="OFFSET_APPLY" />
+L000153 |                         <Button Content="OFFSET APPLY" Style="{StaticResource FineStartButton}" menu:CButtonCommandBehavior.Command="{Binding ActionCommand}" CommandParameter="OFFSET_APPLY" /> ⟦EOL⟧
+// 해설 L154: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Button Content="OFFSET ROLLBACK" Style="{StaticResource FineRollbackButton}" menu:CButtonCommandBehavior.Command="{Binding ActionCommand}" CommandParameter="OFFSET_ROLLBACK" />
+L000154 |                         <Button Content="OFFSET ROLLBACK" Style="{StaticResource FineRollbackButton}" menu:CButtonCommandBehavior.Command="{Binding ActionCommand}" CommandParameter="OFFSET_ROLLBACK" /> ⟦EOL⟧
+// 해설 L155: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Button Content="OFFSET INIT" Style="{StaticResource FineStopButton}" menu:CButtonCommandBehavior.Command="{Binding ActionCommand}" CommandParameter="OFFSET_INIT" />
+L000155 |                         <Button Content="OFFSET INIT" Style="{StaticResource FineStopButton}" menu:CButtonCommandBehavior.Command="{Binding ActionCommand}" CommandParameter="OFFSET_INIT" /> ⟦EOL⟧
 // 해설 L156: XAML 요소 범위를 닫습니다.
-L000156 |                 </Grid> ⟦EOL⟧
-// 해설 L157: XAML 요소 범위를 닫습니다.
-L000157 |             </Border> ⟦EOL⟧
+L000156 |                     </UniformGrid> ⟦EOL⟧
+// 해설 L157: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Button Grid.Row="7" Content="CUR REVIEW OFFSET VIEW" Height="34" Margin="2,6,2,0" Style="{StaticResource FineButton}" menu:CButtonCommandBehavior.Command="{Binding ActionCommand}"
+L000157 |                     <Button Grid.Row="7" Content="CUR REVIEW OFFSET VIEW" Height="34" Margin="2,6,2,0" Style="{StaticResource FineButton}" menu:CButtonCommandBehavior.Command="{Binding ActionCommand}" CommandParameter="OFFSET_VIEW" /> ⟦EOL⟧
 // 해설 L158: XAML 요소 범위를 닫습니다.
-L000158 |         </Grid> ⟦EOL⟧
+L000158 |                 </Grid> ⟦EOL⟧
 // 해설 L159: XAML 요소 범위를 닫습니다.
-L000159 |     </Grid> ⟦EOL⟧
+L000159 |             </Border> ⟦EOL⟧
 // 해설 L160: XAML 요소 범위를 닫습니다.
-L000160 | </UserControl> ⟦EOL⟧
+L000160 |         </Grid> ⟦EOL⟧
+// 해설 L161: XAML 요소 범위를 닫습니다.
+L000161 |     </Grid> ⟦EOL⟧
+// 해설 L162: XAML 요소 범위를 닫습니다.
+L000162 | </UserControl> ⟦EOL⟧

@@ -1,0 +1,14 @@
+{
+  "configuration": "Debug",
+  "warnings": 0,
+  "exitCode": 0,
+  "errors": 0,
+  "scope": "Full solution compile in separate validation clone; no equipment runtime or metrology certification",
+  "command": "dotnet build Drilling.sln -c Debug --nologo -p:UseSharedCompilation=false -p:NuGetAudit=false -m:1",
+  "equipmentCommunicationTested": false,
+  "passed": true,
+  "sourceCommit": "9864b096b93ac57652014d5b64393d6f3bd50097",
+  "clone": "build_validation",
+  "equipmentApplicationExecuted": false,
+  "vendorSdkExecuted": false
+}

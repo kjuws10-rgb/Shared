@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="642" viewBox="0 0 1200 642" font-family="Malgun Gothic, Noto Sans KR, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">Review 계획과 보정값 전달 순서</title>
+<desc id="desc">측정할 점을 고르고 결과를 저장한 뒤 화면과 가공 준비 단계에서 각각 어떤 조건을 확인하는지 보여 준다.</desc>
+<rect x="0" y="0" width="1200" height="642" rx="14" fill="#fff"/>
+<text x="32" y="50" font-size="32" font-weight="700" fill="#122f4b">Review 측정점에서 가공용 보정값까지</text>
+<text x="32" y="84" font-size="21" font-weight="500" fill="#22374b">측정점은 Beam까지 구분하고, 가공용 보정은 Cell과 Shot으로 찾는다.</text>
+<text x="32" y="130" font-size="20" font-weight="700" fill="#115e86">① 계획과 측정</text>
+<rect x="32" y="144" width="355" height="90" rx="14" fill="#edf6fd"/>
+<text x="49" y="179" font-size="21" font-weight="700" fill="#115e86">레시피와 선택 조건</text>
+<text x="49" y="211" font-size="18" font-weight="500" fill="#22374b">Cell · Shot · Head · Beam</text>
+<path d="M393 189h22m-7 -7l7 7 -7 7" fill="none" stroke="#115e86" stroke-width="2.5"/>
+<rect x="422" y="144" width="355" height="90" rx="14" fill="#edf6fd"/>
+<text x="439" y="179" font-size="21" font-weight="700" fill="#115e86">Ready 또는 Skip 결정</text>
+<text x="439" y="211" font-size="18" font-weight="500" fill="#22374b">배정과 제외 조건 확인</text>
+<path d="M783 189h22m-7 -7l7 7 -7 7" fill="none" stroke="#115e86" stroke-width="2.5"/>
+<rect x="812" y="144" width="355" height="90" rx="14" fill="#edf6fd"/>
+<text x="829" y="179" font-size="21" font-weight="700" fill="#115e86">Review 측정 결과</text>
+<text x="829" y="211" font-size="18" font-weight="500" fill="#22374b">측정점별 편차와 상태</text>
+<text x="32" y="270" font-size="20" font-weight="700" fill="#106755">② 보정과 저장</text>
+<rect x="32" y="284" width="355" height="90" rx="14" fill="#e7f6f1"/>
+<text x="49" y="319" font-size="21" font-weight="700" fill="#106755">Sample 보정 계산</text>
+<text x="49" y="351" font-size="18" font-weight="500" fill="#22374b">대체 또는 누적 · µm → mm</text>
+<path d="M393 329h22m-7 -7l7 7 -7 7" fill="none" stroke="#106755" stroke-width="2.5"/>
+<rect x="422" y="284" width="355" height="90" rx="14" fill="#e7f6f1"/>
+<text x="439" y="319" font-size="21" font-weight="700" fill="#106755">저장 전 변경 검사</text>
+<text x="439" y="351" font-size="18" font-weight="500" fill="#22374b">Manual은 경로와 SHA 확인</text>
+<path d="M783 329h22m-7 -7l7 7 -7 7" fill="none" stroke="#106755" stroke-width="2.5"/>
+<rect x="812" y="284" width="355" height="90" rx="14" fill="#e7f6f1"/>
+<text x="829" y="319" font-size="21" font-weight="700" fill="#106755">새 CSV와 이력</text>
+<text x="829" y="351" font-size="18" font-weight="500" fill="#22374b">좌표계와 초기화 상태 구분</text>
+<text x="32" y="410" font-size="20" font-weight="700" fill="#53458c">③ 저장 후 조회</text>
+<rect x="32" y="424" width="355" height="90" rx="14" fill="#f2effc"/>
+<text x="49" y="459" font-size="21" font-weight="700" fill="#53458c">Recipe · Monitor</text>
+<text x="49" y="491" font-size="18" font-weight="500" fill="#22374b">파일 속성으로 표시값 재사용</text>
+<rect x="422" y="424" width="355" height="90" rx="14" fill="#f2effc"/>
+<text x="439" y="459" font-size="21" font-weight="700" fill="#53458c">MAIN START · 준비</text>
+<text x="439" y="491" font-size="18" font-weight="500" fill="#22374b">파일 읽기와 Cell · Shot 조회</text>
+<path d="M783 469h22m-7 -7l7 7 -7 7" fill="none" stroke="#53458c" stroke-width="2.5"/>
+<rect x="812" y="424" width="355" height="90" rx="14" fill="#f2effc"/>
+<text x="829" y="459" font-size="21" font-weight="700" fill="#53458c">스크립트 생성 전 대조</text>
+<text x="829" y="491" font-size="18" font-weight="500" fill="#22374b">무효화 · 경로 · 저장 시각</text>
+<rect x="32" y="550" width="1135" height="74" rx="14" fill="#fff4db"/>
+<text x="52" y="580" font-size="20" font-weight="700" fill="#844107">외부에서 동일 경로와 저장 시각을 유지한 채 파일을 바꾼 경우</text>
+<text x="52" y="608" font-size="18" font-weight="500" fill="#763e09">읽기 단계의 SHA 확인과 스크립트 생성 전 대조는 별개이므로 준비된 값이 그대로 남는지 추가 확인이 필요하다.</text>
+</svg>

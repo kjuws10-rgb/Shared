@@ -1,6 +1,6 @@
 A3 LD Code Ref · 문서용 전체 주석 해설본
 원본: Drilling.Common/Managers/CSettingManager.cs
-Commit: 9864b096b93ac57652014d5b64393d6f3bd50097
+Commit: c685e8bb1d4a6561222c2760cabffde8882a1e21
 각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
 
 // 해설 L1: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.Common.Managers
@@ -32,539 +32,531 @@ L000013 |  ⟦EOL⟧
 L000014 |     public sealed class CSettingManager(CSettingFileBase settingFile, CInterfaceFileBase interfaceFile, CInterfaceManager interfaceManager) ⟦EOL⟧
 // 해설 L15: 구문 블록 경계입니다.
 L000015 |     { ⟦EOL⟧
-// 해설 L16: 변수의 초기값을 지정합니다: ReviewCameraResolutionKey = "Review_Camera_Resolution"
-L000016 |         public const string ReviewCameraResolutionKey = "Review_Camera_Resolution"; ⟦EOL⟧
-// 해설 L17: 변수의 초기값을 지정합니다: VisionCameraResolutionKey = ReviewCameraResolutionKey
-L000017 |         public const string VisionCameraResolutionKey = ReviewCameraResolutionKey; ⟦EOL⟧
-// 해설 L18: 변수의 초기값을 지정합니다: DefaultVisionCameraResolution = 0.0025
-L000018 |         public const double DefaultVisionCameraResolution = 0.0025; ⟦EOL⟧
-// 해설 L19: 변수의 초기값을 지정합니다: AlignCameraResolutionKey = "Align_Camera_Resolution"
-L000019 |         public const string AlignCameraResolutionKey = "Align_Camera_Resolution"; ⟦EOL⟧
-// 해설 L20: 변수의 초기값을 지정합니다: DefaultAlignCameraResolution = 0.00345
-L000020 |         public const double DefaultAlignCameraResolution = 0.00345; ⟦EOL⟧
-// 해설 L21: 변수의 초기값을 지정합니다: WapageAlignBaseToleranceKey = "Wapage_AlignBase_Tolerance"
-L000021 |         public const string WapageAlignBaseToleranceKey = "Wapage_AlignBase_Tolerance"; ⟦EOL⟧
-// 해설 L22: 변수의 초기값을 지정합니다: DefaultWapageAlignBaseTolerance = 0.1
-L000022 |         public const double DefaultWapageAlignBaseTolerance = 0.1; ⟦EOL⟧
-// 해설 L23: 함수·델리게이트 또는 객체 생성자를 호출합니다: new() / 변수의 초기값을 지정합니다: _cacheLock = new()
-L000023 |         private readonly object _cacheLock = new(); ⟦EOL⟧
-// 해설 L24: 함수·델리게이트 또는 객체 생성자를 호출합니다: new() / 변수의 초기값을 지정합니다: _saveLock = new()
-L000024 |         private readonly object _saveLock = new(); ⟦EOL⟧
-// 해설 L25: 함수·델리게이트 또는 객체 생성자를 호출합니다: new() / 변수의 초기값을 지정합니다: _sectionCache = new()
-L000025 |         private readonly Dictionary<EN_SETTING_TAB, IReadOnlyList<ST_SYSTEM_PARAMETER>> _sectionCache = new(); ⟦EOL⟧
-// 해설 L26: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER> Drilling.Common.Managers.CSettingManager.LoadSection(Drilling.Common.Managers.EN_SETTING_TAB, System.Threading.Cancellation
-L000026 |         public IReadOnlyList<ST_SYSTEM_PARAMETER> LoadSection(EN_SETTING_TAB section, CancellationToken cancellationToken = default) ⟦EOL⟧
-// 해설 L27: 구문 블록 경계입니다 · 소속 LoadSection.
-L000027 |         { ⟦EOL⟧
-// 해설 L28: 함수·델리게이트 또는 객체 생성자를 호출합니다: cancellationToken.ThrowIfCancellationRequested()
-L000028 |             cancellationToken.ThrowIfCancellationRequested(); ⟦EOL⟧
-// 해설 L29: 공유 상태의 임계 구역에 진입합니다: lock (_cacheLock)
-L000029 |             lock (_cacheLock) ⟦EOL⟧
-// 해설 L30: 구문 블록 경계입니다 · 소속 LoadSection.
-L000030 |             { ⟦EOL⟧
-// 해설 L31: 함수·델리게이트 또는 객체 생성자를 호출합니다: _sectionCache.TryGetValue(section, out var cachedParameters) / 조건에 따라 분기합니다: if (_sectionCache.TryGetValue(section, out var cachedParameters))
-L000031 |                 if (_sectionCache.TryGetValue(section, out var cachedParameters)) ⟦EOL⟧
+// 해설 L16: 변수의 초기값을 지정합니다: AutoRunMofLaserKey = "AUTORUN_MOF_LASER_ON_OFF"
+L000016 |         public const string AutoRunMofLaserKey = "AUTORUN_MOF_LASER_ON_OFF"; ⟦EOL⟧
+// 해설 L17: 변수의 초기값을 지정합니다: ManualMofShiftOffsetRangeKey = "MANUAL_MOF_SHIFT_OFFSET_RANGE"
+L000017 |         public const string ManualMofShiftOffsetRangeKey = "MANUAL_MOF_SHIFT_OFFSET_RANGE"; ⟦EOL⟧
+// 해설 L18: 변수의 초기값을 지정합니다: ReviewCameraResolutionKey = "Review_Camera_Resolution"
+L000018 |         public const string ReviewCameraResolutionKey = "Review_Camera_Resolution"; ⟦EOL⟧
+// 해설 L19: 변수의 초기값을 지정합니다: VisionCameraResolutionKey = ReviewCameraResolutionKey
+L000019 |         public const string VisionCameraResolutionKey = ReviewCameraResolutionKey; ⟦EOL⟧
+// 해설 L20: 변수의 초기값을 지정합니다: DefaultVisionCameraResolution = 0.0025
+L000020 |         public const double DefaultVisionCameraResolution = 0.0025; ⟦EOL⟧
+// 해설 L21: 변수의 초기값을 지정합니다: AlignCameraResolutionKey = "Align_Camera_Resolution"
+L000021 |         public const string AlignCameraResolutionKey = "Align_Camera_Resolution"; ⟦EOL⟧
+// 해설 L22: 변수의 초기값을 지정합니다: DefaultAlignCameraResolution = 0.00345
+L000022 |         public const double DefaultAlignCameraResolution = 0.00345; ⟦EOL⟧
+// 해설 L23: 변수의 초기값을 지정합니다: WapageAlignBaseToleranceKey = "Wapage_AlignBase_Tolerance"
+L000023 |         public const string WapageAlignBaseToleranceKey = "Wapage_AlignBase_Tolerance"; ⟦EOL⟧
+// 해설 L24: 변수의 초기값을 지정합니다: DefaultWapageAlignBaseTolerance = 0.1
+L000024 |         public const double DefaultWapageAlignBaseTolerance = 0.1; ⟦EOL⟧
+// 해설 L25: 함수·델리게이트 또는 객체 생성자를 호출합니다: new() / 변수의 초기값을 지정합니다: _cacheLock = new()
+L000025 |         private readonly object _cacheLock = new(); ⟦EOL⟧
+// 해설 L26: 함수·델리게이트 또는 객체 생성자를 호출합니다: new() / 변수의 초기값을 지정합니다: _saveLock = new()
+L000026 |         private readonly object _saveLock = new(); ⟦EOL⟧
+// 해설 L27: 함수·델리게이트 또는 객체 생성자를 호출합니다: new() / 변수의 초기값을 지정합니다: _sectionCache = new()
+L000027 |         private readonly Dictionary<EN_SETTING_TAB, IReadOnlyList<ST_SYSTEM_PARAMETER>> _sectionCache = new(); ⟦EOL⟧
+// 해설 L28: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER> Drilling.Common.Managers.CSettingManager.LoadSection(Drilling.Common.Managers.EN_SETTING_TAB, System.Threading.Cancellation
+L000028 |         public IReadOnlyList<ST_SYSTEM_PARAMETER> LoadSection(EN_SETTING_TAB section, CancellationToken cancellationToken = default) ⟦EOL⟧
+// 해설 L29: 구문 블록 경계입니다 · 소속 LoadSection.
+L000029 |         { ⟦EOL⟧
+// 해설 L30: 함수·델리게이트 또는 객체 생성자를 호출합니다: cancellationToken.ThrowIfCancellationRequested()
+L000030 |             cancellationToken.ThrowIfCancellationRequested(); ⟦EOL⟧
+// 해설 L31: 공유 상태의 임계 구역에 진입합니다: lock (_cacheLock)
+L000031 |             lock (_cacheLock) ⟦EOL⟧
 // 해설 L32: 구문 블록 경계입니다 · 소속 LoadSection.
-L000032 |                 { ⟦EOL⟧
-// 해설 L33: 호출자에게 값 또는 제어를 반환합니다: return cachedParameters;
-L000033 |                     return cachedParameters; ⟦EOL⟧
+L000032 |             { ⟦EOL⟧
+// 해설 L33: 함수·델리게이트 또는 객체 생성자를 호출합니다: _sectionCache.TryGetValue(section, out var cachedParameters) / 조건에 따라 분기합니다: if (_sectionCache.TryGetValue(section, out var cachedParameters))
+L000033 |                 if (_sectionCache.TryGetValue(section, out var cachedParameters)) ⟦EOL⟧
 // 해설 L34: 구문 블록 경계입니다 · 소속 LoadSection.
-L000034 |                 } ⟦EOL⟧
-// 해설 L35: 구문 블록 경계입니다 · 소속 LoadSection.
-L000035 |             } ⟦EOL⟧
-L000036 |  ⟦EOL⟧
-// 해설 L37: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReloadSection(section, cancellationToken) / 호출자에게 값 또는 제어를 반환합니다: return ReloadSection(section, cancellationToken);
-L000037 |             return ReloadSection(section, cancellationToken); ⟦EOL⟧
-// 해설 L38: 구문 블록 경계입니다 · 소속 LoadSection.
-L000038 |         } ⟦EOL⟧
-L000039 |  ⟦EOL⟧
-// 해설 L40: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER> Drilling.Common.Managers.CSettingManager.ReloadSection(Drilling.Common.Managers.EN_SETTING_TAB, System.Threading.Cancellati
-L000040 |         public IReadOnlyList<ST_SYSTEM_PARAMETER> ReloadSection(EN_SETTING_TAB section, CancellationToken cancellationToken = default) ⟦EOL⟧
-// 해설 L41: 구문 블록 경계입니다 · 소속 ReloadSection.
-L000041 |         { ⟦EOL⟧
-// 해설 L42: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000042 |             // @스레드 [Setting] 재로딩 - Save와 같은 Lock에서 파일을 읽어 저장 중간 상태가 Cache에 보이지 않게 한다. ⟦EOL⟧
-// 해설 L43: 공유 상태의 임계 구역에 진입합니다: lock (_saveLock)
-L000043 |             lock (_saveLock) ⟦EOL⟧
-// 해설 L44: 구문 블록 경계입니다 · 소속 ReloadSection.
-L000044 |             { ⟦EOL⟧
-// 해설 L45: 함수·델리게이트 또는 객체 생성자를 호출합니다: settingFile.Load(section, cancellationToken).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: settingFile.Load(section, cancellationToken) / 지역 변수를 선언합니다: var loadedParameters = settingFile.Load(section, cancellationToken).ToArray(); / 변수의 초기값을 지정합니다: loadedParameters = settingFile.Load(section, cancellationToken).ToArray()
-L000045 |                 var loadedParameters = settingFile.Load(section, cancellationToken).ToArray(); ⟦EOL⟧
-// 해설 L46: 공유 상태의 임계 구역에 진입합니다: lock (_cacheLock)
-L000046 |                 lock (_cacheLock) ⟦EOL⟧
-// 해설 L47: 값을 대상에 대입합니다: _sectionCache[section] = loadedParameters
-L000047 |                     _sectionCache[section] = loadedParameters; ⟦EOL⟧
-// 해설 L48: 호출자에게 값 또는 제어를 반환합니다: return loadedParameters;
-L000048 |                 return loadedParameters; ⟦EOL⟧
-// 해설 L49: 구문 블록 경계입니다 · 소속 ReloadSection.
-L000049 |             } ⟦EOL⟧
-// 해설 L50: 구문 블록 경계입니다 · 소속 ReloadSection.
-L000050 |         } ⟦EOL⟧
-L000051 |  ⟦EOL⟧
-// 해설 L52: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Managers.CSettingManager.LoadAllSections(System.Threading.CancellationToken)
-L000052 |         public void LoadAllSections(CancellationToken cancellationToken = default) ⟦EOL⟧
-// 해설 L53: 구문 블록 경계입니다 · 소속 LoadAllSections.
-L000053 |         { ⟦EOL⟧
-// 해설 L54: 함수·델리게이트 또는 객체 생성자를 호출합니다: Enum.GetValues<EN_SETTING_TAB>() / 컬렉션 요소를 순회합니다: foreach (var section in Enum.GetValues<EN_SETTING_TAB>())
-L000054 |             foreach (var section in Enum.GetValues<EN_SETTING_TAB>()) ⟦EOL⟧
+L000034 |                 { ⟦EOL⟧
+// 해설 L35: 호출자에게 값 또는 제어를 반환합니다: return cachedParameters;
+L000035 |                     return cachedParameters; ⟦EOL⟧
+// 해설 L36: 구문 블록 경계입니다 · 소속 LoadSection.
+L000036 |                 } ⟦EOL⟧
+// 해설 L37: 구문 블록 경계입니다 · 소속 LoadSection.
+L000037 |             } ⟦EOL⟧
+L000038 |  ⟦EOL⟧
+// 해설 L39: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReloadSection(section, cancellationToken) / 호출자에게 값 또는 제어를 반환합니다: return ReloadSection(section, cancellationToken);
+L000039 |             return ReloadSection(section, cancellationToken); ⟦EOL⟧
+// 해설 L40: 구문 블록 경계입니다 · 소속 LoadSection.
+L000040 |         } ⟦EOL⟧
+L000041 |  ⟦EOL⟧
+// 해설 L42: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER> Drilling.Common.Managers.CSettingManager.ReloadSection(Drilling.Common.Managers.EN_SETTING_TAB, System.Threading.Cancellati
+L000042 |         public IReadOnlyList<ST_SYSTEM_PARAMETER> ReloadSection(EN_SETTING_TAB section, CancellationToken cancellationToken = default) ⟦EOL⟧
+// 해설 L43: 구문 블록 경계입니다 · 소속 ReloadSection.
+L000043 |         { ⟦EOL⟧
+// 해설 L44: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000044 |             // @스레드 [Setting] 재로딩 - Save와 같은 Lock에서 파일을 읽어 저장 중간 상태가 Cache에 보이지 않게 한다. ⟦EOL⟧
+// 해설 L45: 공유 상태의 임계 구역에 진입합니다: lock (_saveLock)
+L000045 |             lock (_saveLock) ⟦EOL⟧
+// 해설 L46: 구문 블록 경계입니다 · 소속 ReloadSection.
+L000046 |             { ⟦EOL⟧
+// 해설 L47: 함수·델리게이트 또는 객체 생성자를 호출합니다: settingFile.Load(section, cancellationToken).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: settingFile.Load(section, cancellationToken) / 지역 변수를 선언합니다: var loadedParameters = settingFile.Load(section, cancellationToken).ToArray(); / 변수의 초기값을 지정합니다: loadedParameters = settingFile.Load(section, cancellationToken).ToArray()
+L000047 |                 var loadedParameters = settingFile.Load(section, cancellationToken).ToArray(); ⟦EOL⟧
+// 해설 L48: 공유 상태의 임계 구역에 진입합니다: lock (_cacheLock)
+L000048 |                 lock (_cacheLock) ⟦EOL⟧
+// 해설 L49: 값을 대상에 대입합니다: _sectionCache[section] = loadedParameters
+L000049 |                     _sectionCache[section] = loadedParameters; ⟦EOL⟧
+// 해설 L50: 호출자에게 값 또는 제어를 반환합니다: return loadedParameters;
+L000050 |                 return loadedParameters; ⟦EOL⟧
+// 해설 L51: 구문 블록 경계입니다 · 소속 ReloadSection.
+L000051 |             } ⟦EOL⟧
+// 해설 L52: 구문 블록 경계입니다 · 소속 ReloadSection.
+L000052 |         } ⟦EOL⟧
+L000053 |  ⟦EOL⟧
+// 해설 L54: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Managers.CSettingManager.LoadAllSections(System.Threading.CancellationToken)
+L000054 |         public void LoadAllSections(CancellationToken cancellationToken = default) ⟦EOL⟧
 // 해설 L55: 구문 블록 경계입니다 · 소속 LoadAllSections.
-L000055 |             { ⟦EOL⟧
-// 해설 L56: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReloadSection(section, cancellationToken)
-L000056 |                 ReloadSection(section, cancellationToken); ⟦EOL⟧
+L000055 |         { ⟦EOL⟧
+// 해설 L56: 함수·델리게이트 또는 객체 생성자를 호출합니다: Enum.GetValues<EN_SETTING_TAB>() / 컬렉션 요소를 순회합니다: foreach (var section in Enum.GetValues<EN_SETTING_TAB>())
+L000056 |             foreach (var section in Enum.GetValues<EN_SETTING_TAB>()) ⟦EOL⟧
 // 해설 L57: 구문 블록 경계입니다 · 소속 LoadAllSections.
-L000057 |             } ⟦EOL⟧
-// 해설 L58: 구문 블록 경계입니다 · 소속 LoadAllSections.
-L000058 |         } ⟦EOL⟧
-L000059 |  ⟦EOL⟧
-// 해설 L60: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Managers.CSettingManager.GetValue(Drilling.Common.Managers.EN_SETTING_TAB, string, string, System.Threading.CancellationToken)
-L000060 |         public string GetValue(EN_SETTING_TAB section, string name, string defaultValue = "", CancellationToken cancellationToken = default) ⟦EOL⟧
-// 해설 L61: 구문 블록 경계입니다 · 소속 GetValue.
-L000061 |         { ⟦EOL⟧
-// 해설 L62: 함수·델리게이트 또는 객체 생성자를 호출합니다: ArgumentException.ThrowIfNullOrWhiteSpace(name)
-L000062 |             ArgumentException.ThrowIfNullOrWhiteSpace(name); ⟦EOL⟧
-// 해설 L63: 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadSection(section, cancellationToken) / 지역 변수를 선언합니다: var parameters = LoadSection(section, cancellationToken); / 변수의 초기값을 지정합니다: parameters = LoadSection(section, cancellationToken)
-L000063 |             var parameters = LoadSection(section, cancellationToken); ⟦EOL⟧
-// 해설 L64: 선언·서명/매개변수·접근 조건입니다 · bool MatchesItem(Drilling.Common.Managers.ST_SYSTEM_PARAMETER)
-L000064 |             bool MatchesItem(global::Drilling.Common.Managers.ST_SYSTEM_PARAMETER item) ⟦EOL⟧
-// 해설 L65: 구문 블록 경계입니다 · 소속 MatchesItem.
-L000065 |             { ⟦EOL⟧
-// 해설 L66: 함수·델리게이트 또는 객체 생성자를 호출합니다: item.Key.Equals(name, StringComparison.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: item.Name.Equals(name, StringComparison.OrdinalIgnoreCase) / 호출자에게 값 또는 제어를 반환합니다: return item.Key.Equals(name, StringComparison.OrdinalIgnoreCase) || item.Name.Equals(name, StringComparison.OrdinalIgnoreCase);
-L000066 |                 return item.Key.Equals(name, StringComparison.OrdinalIgnoreCase) || item.Name.Equals(name, StringComparison.OrdinalIgnoreCase); ⟦EOL⟧
+L000057 |             { ⟦EOL⟧
+// 해설 L58: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReloadSection(section, cancellationToken)
+L000058 |                 ReloadSection(section, cancellationToken); ⟦EOL⟧
+// 해설 L59: 구문 블록 경계입니다 · 소속 LoadAllSections.
+L000059 |             } ⟦EOL⟧
+// 해설 L60: 구문 블록 경계입니다 · 소속 LoadAllSections.
+L000060 |         } ⟦EOL⟧
+L000061 |  ⟦EOL⟧
+// 해설 L62: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Managers.CSettingManager.GetValue(Drilling.Common.Managers.EN_SETTING_TAB, string, string, System.Threading.CancellationToken)
+L000062 |         public string GetValue(EN_SETTING_TAB section, string name, string defaultValue = "", CancellationToken cancellationToken = default) ⟦EOL⟧
+// 해설 L63: 구문 블록 경계입니다 · 소속 GetValue.
+L000063 |         { ⟦EOL⟧
+// 해설 L64: 함수·델리게이트 또는 객체 생성자를 호출합니다: ArgumentException.ThrowIfNullOrWhiteSpace(name)
+L000064 |             ArgumentException.ThrowIfNullOrWhiteSpace(name); ⟦EOL⟧
+// 해설 L65: 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadSection(section, cancellationToken) / 지역 변수를 선언합니다: var parameters = LoadSection(section, cancellationToken); / 변수의 초기값을 지정합니다: parameters = LoadSection(section, cancellationToken)
+L000065 |             var parameters = LoadSection(section, cancellationToken); ⟦EOL⟧
+// 해설 L66: 선언·서명/매개변수·접근 조건입니다 · bool MatchesItem(Drilling.Common.Managers.ST_SYSTEM_PARAMETER)
+L000066 |             bool MatchesItem(global::Drilling.Common.Managers.ST_SYSTEM_PARAMETER item) ⟦EOL⟧
 // 해설 L67: 구문 블록 경계입니다 · 소속 MatchesItem.
-L000067 |             } ⟦EOL⟧
-L000068 |  ⟦EOL⟧
-// 해설 L69: 함수·델리게이트 또는 객체 생성자를 호출합니다: parameters.FirstOrDefault(MatchesItem) / 지역 변수를 선언합니다: var parameter = parameters.FirstOrDefault(MatchesItem); / 변수의 초기값을 지정합니다: parameter = parameters.FirstOrDefault(MatchesItem)
-L000069 |             var parameter = parameters.FirstOrDefault(MatchesItem); ⟦EOL⟧
-// 해설 L70: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(parameter.Value) / 조건에 따라 결과식을 선택합니다: parameter is null || string.IsNullOrWhiteSpace(parameter.Value) ? defaultValue : parameter.Value / 호출자에게 값 또는 제어를 반환합니다: return parameter is null || string.IsNullOrWhiteSpace(parameter.Value) ? defaultValue : parameter.Value;
-L000070 |             return parameter is null || string.IsNullOrWhiteSpace(parameter.Value) ? defaultValue : parameter.Value; ⟦EOL⟧
-// 해설 L71: 구문 블록 경계입니다 · 소속 GetValue.
-L000071 |         } ⟦EOL⟧
-L000072 |  ⟦EOL⟧
-// 해설 L73: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Managers.CSettingManager.SetValue(Drilling.Common.Managers.EN_SETTING_TAB, string, string, System.Threading.CancellationToken)
-L000073 |         public void SetValue(EN_SETTING_TAB section, string name, string value, CancellationToken cancellationToken = default) ⟦EOL⟧
-// 해설 L74: 구문 블록 경계입니다 · 소속 SetValue.
-L000074 |         { ⟦EOL⟧
-// 해설 L75: 공유 상태의 임계 구역에 진입합니다: lock (_saveLock)
-L000075 |             lock (_saveLock) ⟦EOL⟧
+L000067 |             { ⟦EOL⟧
+// 해설 L68: 함수·델리게이트 또는 객체 생성자를 호출합니다: item.Key.Equals(name, StringComparison.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: item.Name.Equals(name, StringComparison.OrdinalIgnoreCase) / 호출자에게 값 또는 제어를 반환합니다: return item.Key.Equals(name, StringComparison.OrdinalIgnoreCase) || item.Name.Equals(name, StringComparison.OrdinalIgnoreCase);
+L000068 |                 return item.Key.Equals(name, StringComparison.OrdinalIgnoreCase) || item.Name.Equals(name, StringComparison.OrdinalIgnoreCase); ⟦EOL⟧
+// 해설 L69: 구문 블록 경계입니다 · 소속 MatchesItem.
+L000069 |             } ⟦EOL⟧
+L000070 |  ⟦EOL⟧
+// 해설 L71: 함수·델리게이트 또는 객체 생성자를 호출합니다: parameters.FirstOrDefault(MatchesItem) / 지역 변수를 선언합니다: var parameter = parameters.FirstOrDefault(MatchesItem); / 변수의 초기값을 지정합니다: parameter = parameters.FirstOrDefault(MatchesItem)
+L000071 |             var parameter = parameters.FirstOrDefault(MatchesItem); ⟦EOL⟧
+// 해설 L72: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(parameter.Value) / 조건에 따라 결과식을 선택합니다: parameter is null || string.IsNullOrWhiteSpace(parameter.Value) ? defaultValue : parameter.Value / 호출자에게 값 또는 제어를 반환합니다: return parameter is null || string.IsNullOrWhiteSpace(parameter.Value) ? defaultValue : parameter.Value;
+L000072 |             return parameter is null || string.IsNullOrWhiteSpace(parameter.Value) ? defaultValue : parameter.Value; ⟦EOL⟧
+// 해설 L73: 구문 블록 경계입니다 · 소속 GetValue.
+L000073 |         } ⟦EOL⟧
+L000074 |  ⟦EOL⟧
+// 해설 L75: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Managers.CSettingManager.SetValue(Drilling.Common.Managers.EN_SETTING_TAB, string, string, System.Threading.CancellationToken)
+L000075 |         public void SetValue(EN_SETTING_TAB section, string name, string value, CancellationToken cancellationToken = default) ⟦EOL⟧
 // 해설 L76: 구문 블록 경계입니다 · 소속 SetValue.
-L000076 |             { ⟦EOL⟧
-// 해설 L77: 함수·델리게이트 또는 객체 생성자를 호출합니다: ArgumentException.ThrowIfNullOrWhiteSpace(name)
-L000077 |                 ArgumentException.ThrowIfNullOrWhiteSpace(name); ⟦EOL⟧
-// 해설 L78: 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadSection(section, cancellationToken) / 지역 변수를 선언합니다: var parameters = LoadSection(section, cancellationToken); / 변수의 초기값을 지정합니다: parameters = LoadSection(section, cancellationToken)
-L000078 |                 var parameters = LoadSection(section, cancellationToken); ⟦EOL⟧
-// 해설 L79: 지역 변수를 선언합니다: var found = false; / 변수의 초기값을 지정합니다: found = false
-L000079 |                 var found = false; ⟦EOL⟧
-// 해설 L80: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Managers.ST_SYSTEM_PARAMETER SelectParameter(Drilling.Common.Managers.ST_SYSTEM_PARAMETER)
-L000080 |                 global::Drilling.Common.Managers.ST_SYSTEM_PARAMETER SelectParameter(global::Drilling.Common.Managers.ST_SYSTEM_PARAMETER parameter) ⟦EOL⟧
-// 해설 L81: 구문 블록 경계입니다 · 소속 SelectParameter.
-L000081 |                 { ⟦EOL⟧
-// 해설 L82: 함수·델리게이트 또는 객체 생성자를 호출합니다: parameter.Key.Equals(name, StringComparison.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: parameter.Name.Equals(name, StringComparison.OrdinalIgnoreCase) / 지역 변수를 선언합니다: var isTarget = parameter.Key.Equals(name, StringComparison.OrdinalIgnoreCase) || parameter.Name.Equals(name, StringComparison.OrdinalIgnoreCase); / 변수의 초기값을 지정합니다: isTarget = parameter.Key.Equals(name, StringComparison.OrdinalIgnoreCase) || parameter.Name.Equals(name, StringComparison.OrdinalIgnoreCase)
-L000082 |                     var isTarget = parameter.Key.Equals(name, StringComparison.OrdinalIgnoreCase) || parameter.Name.Equals(name, StringComparison.OrdinalIgnoreCase); ⟦EOL⟧
-// 해설 L83: 조건에 따라 분기합니다: if (!isTarget)
-L000083 |                     if (!isTarget) ⟦EOL⟧
-// 해설 L84: 구문 블록 경계입니다 · 소속 SelectParameter.
-L000084 |                     { ⟦EOL⟧
-// 해설 L85: 호출자에게 값 또는 제어를 반환합니다: return parameter;
-L000085 |                         return parameter; ⟦EOL⟧
-// 해설 L86: 구문 블록 경계입니다 · 소속 SelectParameter.
-L000086 |                     } ⟦EOL⟧
-L000087 |  ⟦EOL⟧
-// 해설 L88: 값을 대상에 대입합니다: found = true
-L000088 |                     found = true; ⟦EOL⟧
-// 해설 L89: 호출자에게 값 또는 제어를 반환합니다: return parameter with { Value = value };
-L000089 |                     return parameter with ⟦EOL⟧
-// 해설 L90: 구문 블록 경계입니다 · 소속 SelectParameter.
-L000090 |                     { ⟦EOL⟧
-// 해설 L91: 값을 대상에 대입합니다: Value = value
-L000091 |                         Value = value ⟦EOL⟧
-// 해설 L92: 구문 블록 경계입니다 · 소속 SelectParameter.
-L000092 |                     }; ⟦EOL⟧
-// 해설 L93: 구문 블록 경계입니다 · 소속 SelectParameter.
-L000093 |                 } ⟦EOL⟧
-L000094 |  ⟦EOL⟧
-// 해설 L95: 함수·델리게이트 또는 객체 생성자를 호출합니다: parameters.Select(SelectParameter).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: parameters.Select(SelectParameter) / 지역 변수를 선언합니다: var editedParameters = parameters.Select(SelectParameter).ToArray(); / 변수의 초기값을 지정합니다: editedParameters = parameters.Select(SelectParameter).ToArray()
-L000095 |                 var editedParameters = parameters.Select(SelectParameter).ToArray(); ⟦EOL⟧
-// 해설 L96: 조건에 따라 분기합니다: if (!found)
-L000096 |                 if (!found) ⟦EOL⟧
-// 해설 L97: 구문 블록 경계입니다 · 소속 SetValue.
-L000097 |                 { ⟦EOL⟧
-// 해설 L98: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"Setting parameter is not defined: {section}/{name}") / 예외를 발생/전달합니다: throw new InvalidDataException($"Setting parameter is not defined: {section}/{name}");
-L000098 |                     throw new InvalidDataException($"Setting parameter is not defined: {section}/{name}"); ⟦EOL⟧
-// 해설 L99: 구문 블록 경계입니다 · 소속 SetValue.
-L000099 |                 } ⟦EOL⟧
+L000076 |         { ⟦EOL⟧
+// 해설 L77: 공유 상태의 임계 구역에 진입합니다: lock (_saveLock)
+L000077 |             lock (_saveLock) ⟦EOL⟧
+// 해설 L78: 구문 블록 경계입니다 · 소속 SetValue.
+L000078 |             { ⟦EOL⟧
+// 해설 L79: 함수·델리게이트 또는 객체 생성자를 호출합니다: ArgumentException.ThrowIfNullOrWhiteSpace(name)
+L000079 |                 ArgumentException.ThrowIfNullOrWhiteSpace(name); ⟦EOL⟧
+// 해설 L80: 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadSection(section, cancellationToken).FirstOrDefault(p => p.Use && (p.Key.Equals(name, StringComparison.OrdinalIgnoreCase) || p.Name.Equals(name, StringComparison.OrdinalIgnoreCase))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadSection(section, cancellationToken) / 지역 변수를 선언합니다: var target = LoadSection(section, cancellationToken).FirstOrDefault(p => p.Use && (p.Key.Equals(name, StringComparison.OrdinalIgnoreCase) || p.Name.Equals(name, StringComparison.OrdinalIgnoreCase))); / 변수의 초기값을 지정합니다: target = LoadSection(sec
+L000080 |                 var target = LoadSection(section, cancellationToken).FirstOrDefault(p => p.Use && ⟦EOL⟧
+// 해설 L81: 함수·델리게이트 또는 객체 생성자를 호출합니다: p.Key.Equals(name, StringComparison.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: p.Name.Equals(name, StringComparison.OrdinalIgnoreCase)
+L000081 |                     (p.Key.Equals(name, StringComparison.OrdinalIgnoreCase) || p.Name.Equals(name, StringComparison.OrdinalIgnoreCase))); ⟦EOL⟧
+// 해설 L82: 조건에 따라 분기합니다: if (target is null)
+L000082 |                 if (target is null) ⟦EOL⟧
+// 해설 L83: 구문 블록 경계입니다 · 소속 SetValue.
+L000083 |                 { ⟦EOL⟧
+// 해설 L84: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"Setting parameter is not defined: {section}/{name}") / 예외를 발생/전달합니다: throw new InvalidDataException($"Setting parameter is not defined: {section}/{name}");
+L000084 |                     throw new InvalidDataException($"Setting parameter is not defined: {section}/{name}"); ⟦EOL⟧
+// 해설 L85: 구문 블록 경계입니다 · 소속 SetValue.
+L000085 |                 } ⟦EOL⟧
+L000086 |  ⟦EOL⟧
+// 해설 L87: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000087 |                 // 단일 항목 변경 시 캐시의 다른 설정값을 파일에 덮어쓰지 않는다. ⟦EOL⟧
+// 해설 L88: 값을 대상에 대입합니다: Value = value / 함수·델리게이트 또는 객체 생성자를 호출합니다: SaveSection(section, [target with { Value = value }], cancellationToken)
+L000088 |                 SaveSection(section, [target with { Value = value }], cancellationToken); ⟦EOL⟧
+// 해설 L89: 구문 블록 경계입니다 · 소속 SetValue.
+L000089 |             } ⟦EOL⟧
+// 해설 L90: 구문 블록 경계입니다 · 소속 SetValue.
+L000090 |         } ⟦EOL⟧
+L000091 |  ⟦EOL⟧
+// 해설 L92: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Managers.CSettingManager.GetVisionMaxHoleCountPerLine()
+L000092 |         public int GetVisionMaxHoleCountPerLine() ⟦EOL⟧
+// 해설 L93: 구문 블록 경계입니다 · 소속 GetVisionMaxHoleCountPerLine.
+L000093 |         { ⟦EOL⟧
+// 해설 L94: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000094 |             // GetValue uses the shared Setting cache, never a per-command file read. ⟦EOL⟧
+// 해설 L95: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetValue(EN_SETTING_TAB.Option, CVisionProtocol.MaxHoleCountPerLineSettingKey, CVisionProtocol.DefaultMaxHoleCountPerLine.ToString(CultureInfo.InvariantCulture)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CVisionProtocol.DefaultMaxHoleCountPerLine.ToString(CultureInfo.InvariantCulture) / 지역 변수를 선언합니다: var text = GetValue(EN_SETTING_TAB.Option, CVisionProtocol.MaxHoleCountPerLineSettingKey, CVisionProtocol.DefaultMaxHoleCountPerLine.ToString(CultureInfo.InvariantCulture)); / 변수의 초기값을 지정합니다: text = GetValue(EN_SETTING_TAB.O
+L000095 |             var text = GetValue(EN_SETTING_TAB.Option, CVisionProtocol.MaxHoleCountPerLineSettingKey, CVisionProtocol.DefaultMaxHoleCountPerLine.ToString(CultureInfo.InvariantCulture)); ⟦EOL⟧
+// 해설 L96: 함수·델리게이트 또는 객체 생성자를 호출합니다: int.TryParse(text, NumberStyles.Integer, CultureInfo.InvariantCulture, out var value) / 조건에 따라 분기합니다: if (!int.TryParse(text, NumberStyles.Integer, CultureInfo.InvariantCulture, out var value))
+L000096 |             if (!int.TryParse(text, NumberStyles.Integer, CultureInfo.InvariantCulture, out var value)) ⟦EOL⟧
+// 해설 L97: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("Setting-Review MaxHoleCountPerLine은 정수여야 합니다.") / 예외를 발생/전달합니다: throw new InvalidDataException("Setting-Review MaxHoleCountPerLine은 정수여야 합니다.");
+L000097 |                 throw new InvalidDataException("Setting-Review MaxHoleCountPerLine은 정수여야 합니다."); ⟦EOL⟧
+// 해설 L98: 함수·델리게이트 또는 객체 생성자를 호출합니다: CVisionProtocol.ValidateLineCapacity(value) / 호출자에게 값 또는 제어를 반환합니다: return CVisionProtocol.ValidateLineCapacity(value);
+L000098 |             return CVisionProtocol.ValidateLineCapacity(value); ⟦EOL⟧
+// 해설 L99: 구문 블록 경계입니다 · 소속 GetVisionMaxHoleCountPerLine.
+L000099 |         } ⟦EOL⟧
 L000100 |  ⟦EOL⟧
-// 해설 L101: 함수·델리게이트 또는 객체 생성자를 호출합니다: SaveSection(section, editedParameters, cancellationToken)
-L000101 |                 SaveSection(section, editedParameters, cancellationToken); ⟦EOL⟧
-// 해설 L102: 구문 블록 경계입니다 · 소속 SetValue.
-L000102 |             } ⟦EOL⟧
-// 해설 L103: 구문 블록 경계입니다 · 소속 SetValue.
-L000103 |         } ⟦EOL⟧
-L000104 |  ⟦EOL⟧
-// 해설 L105: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Managers.CSettingManager.GetVisionMaxHoleCountPerLine()
-L000105 |         public int GetVisionMaxHoleCountPerLine() ⟦EOL⟧
-// 해설 L106: 구문 블록 경계입니다 · 소속 GetVisionMaxHoleCountPerLine.
-L000106 |         { ⟦EOL⟧
-// 해설 L107: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000107 |             // GetValue uses the shared Setting cache, never a per-command file read. ⟦EOL⟧
-// 해설 L108: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetValue(EN_SETTING_TAB.Option, CVisionProtocol.MaxHoleCountPerLineSettingKey, CVisionProtocol.DefaultMaxHoleCountPerLine.ToString(CultureInfo.InvariantCulture)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CVisionProtocol.DefaultMaxHoleCountPerLine.ToString(CultureInfo.InvariantCulture) / 지역 변수를 선언합니다: var text = GetValue(EN_SETTING_TAB.Option, CVisionProtocol.MaxHoleCountPerLineSettingKey, CVisionProtocol.DefaultMaxHoleCountPerLine.ToString(CultureInfo.InvariantCulture)); / 변수의 초기값을 지정합니다: text = GetValue(EN_SETTING_TAB.O
-L000108 |             var text = GetValue(EN_SETTING_TAB.Option, CVisionProtocol.MaxHoleCountPerLineSettingKey, CVisionProtocol.DefaultMaxHoleCountPerLine.ToString(CultureInfo.InvariantCulture)); ⟦EOL⟧
-// 해설 L109: 함수·델리게이트 또는 객체 생성자를 호출합니다: int.TryParse(text, NumberStyles.Integer, CultureInfo.InvariantCulture, out var value) / 조건에 따라 분기합니다: if (!int.TryParse(text, NumberStyles.Integer, CultureInfo.InvariantCulture, out var value))
-L000109 |             if (!int.TryParse(text, NumberStyles.Integer, CultureInfo.InvariantCulture, out var value)) ⟦EOL⟧
-// 해설 L110: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("Setting-Review MaxHoleCountPerLine은 정수여야 합니다.") / 예외를 발생/전달합니다: throw new InvalidDataException("Setting-Review MaxHoleCountPerLine은 정수여야 합니다.");
-L000110 |                 throw new InvalidDataException("Setting-Review MaxHoleCountPerLine은 정수여야 합니다."); ⟦EOL⟧
-// 해설 L111: 함수·델리게이트 또는 객체 생성자를 호출합니다: CVisionProtocol.ValidateLineCapacity(value) / 호출자에게 값 또는 제어를 반환합니다: return CVisionProtocol.ValidateLineCapacity(value);
-L000111 |             return CVisionProtocol.ValidateLineCapacity(value); ⟦EOL⟧
-// 해설 L112: 구문 블록 경계입니다 · 소속 GetVisionMaxHoleCountPerLine.
-L000112 |         } ⟦EOL⟧
-L000113 |  ⟦EOL⟧
-// 해설 L114: 함수·델리게이트 또는 객체 생성자를 호출합니다: ParseVisionCameraResolution(GetValue(EN_SETTING_TAB.Option, VisionCameraResolutionKey, DefaultVisionCameraResolution.ToString("R", CultureInfo.InvariantCulture))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: GetValue(EN_SETTING_TAB.Option, VisionCameraResolutionKey, DefaultVisionCameraResolution.ToString("R", CultureInfo.InvariantCulture)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: DefaultVisionCameraResolution.ToString("R", CultureInfo.InvariantCulture)
-L000114 |         public double GetVisionCameraResolution() => ParseVisionCameraResolution(GetValue(EN_SETTING_TAB.Option, VisionCameraResolutionKey, DefaultVisionCameraResolution.ToString("R", CultureInfo.InvariantCulture))); ⟦EOL⟧
-L000115 |  ⟦EOL⟧
-// 해설 L116: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Managers.ST_ALIGN_KEY_MARGINS Drilling.Common.Managers.CSettingManager.GetAlignKeyMargins(System.Threading.CancellationToken)
-L000116 |         public ST_ALIGN_KEY_MARGINS GetAlignKeyMargins(CancellationToken cancellationToken = default) => ⟦EOL⟧
-// 해설 L117: 함수·델리게이트 또는 객체 생성자를 호출합니다: CAlignKeyMarginSettings.Read(LoadSection(EN_SETTING_TAB.Option, cancellationToken)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadSection(EN_SETTING_TAB.Option, cancellationToken)
-L000117 |             CAlignKeyMarginSettings.Read(LoadSection(EN_SETTING_TAB.Option, cancellationToken)); ⟦EOL⟧
-L000118 |  ⟦EOL⟧
-// 해설 L119: 선언·서명/매개변수·접근 조건입니다 · double Drilling.Common.Managers.CSettingManager.ParseVisionCameraResolution(string)
-L000119 |         private static double ParseVisionCameraResolution(string text) ⟦EOL⟧
-// 해설 L120: 구문 블록 경계입니다 · 소속 ParseVisionCameraResolution.
-L000120 |         { ⟦EOL⟧
-// 해설 L121: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out var value) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(value) / 조건에 따라 분기합니다: if (!double.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out var value) || !double.IsFinite(value) || value <= 0)
-L000121 |             if (!double.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out var value) || !double.IsFinite(value) || value <= 0) ⟦EOL⟧
-// 해설 L122: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("Setting-Review Review_Camera_Resolution은 0보다 큰 유한한 mm/pixel 값이어야 합니다.") / 예외를 발생/전달합니다: throw new InvalidDataException("Setting-Review Review_Camera_Resolution은 0보다 큰 유한한 mm/pixel 값이어야 합니다.");
-L000122 |                 throw new InvalidDataException("Setting-Review Review_Camera_Resolution은 0보다 큰 유한한 mm/pixel 값이어야 합니다."); ⟦EOL⟧
-// 해설 L123: 호출자에게 값 또는 제어를 반환합니다: return value;
-L000123 |             return value; ⟦EOL⟧
-// 해설 L124: 구문 블록 경계입니다 · 소속 ParseVisionCameraResolution.
-L000124 |         } ⟦EOL⟧
-L000125 |  ⟦EOL⟧
-// 해설 L126: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Managers.CSettingManager.SaveSection(Drilling.Common.Managers.EN_SETTING_TAB, System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>, System.Threading.Cancel
-L000126 |         public void SaveSection(EN_SETTING_TAB section, IReadOnlyList<ST_SYSTEM_PARAMETER> parameters, CancellationToken cancellationToken = default) ⟦EOL⟧
-// 해설 L127: 구문 블록 경계입니다 · 소속 SaveSection.
-L000127 |         { ⟦EOL⟧
-// 해설 L128: 공유 상태의 임계 구역에 진입합니다: lock (_saveLock)
-L000128 |             lock (_saveLock) ⟦EOL⟧
-// 해설 L129: 구문 블록 경계입니다 · 소속 SaveSection.
-L000129 |             { ⟦EOL⟧
-// 해설 L130: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000130 |                 // @보호 [Setting] 저장검증 - Option의 해상도, Tolerance, AK Margin, Review Level, Run Option을 파일 Write 전에 검증한다. ⟦EOL⟧
-// 해설 L131: 조건에 따라 분기합니다: if (section == EN_SETTING_TAB.Option)
-L000131 |                 if (section == EN_SETTING_TAB.Option) ⟦EOL⟧
-// 해설 L132: 구문 블록 경계입니다 · 소속 SaveSection.
-L000132 |                 { ⟦EOL⟧
-// 해설 L133: 함수·델리게이트 또는 객체 생성자를 호출합니다: parameters.FirstOrDefault(p => p.Key.Equals(VisionCameraResolutionKey, StringComparison.OrdinalIgnoreCase)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: p.Key.Equals(VisionCameraResolutionKey, StringComparison.OrdinalIgnoreCase) / 지역 변수를 선언합니다: var resolution = parameters.FirstOrDefault(p => p.Key.Equals(VisionCameraResolutionKey, StringComparison.OrdinalIgnoreCase)); / 변수의 초기값을 지정합니다: resolution = parameters.FirstOrDefault(p => p.Key.Equals(VisionCameraResolutionKey, StringComparison.OrdinalIgnoreCase))
-L000133 |                     var resolution = parameters.FirstOrDefault(p => p.Key.Equals(VisionCameraResolutionKey, StringComparison.OrdinalIgnoreCase)); ⟦EOL⟧
-// 해설 L134: 조건에 따라 분기합니다: if (resolution is not null)
-L000134 |                     if (resolution is not null) ⟦EOL⟧
-// 해설 L135: 값을 대상에 대입합니다: _ = ParseVisionCameraResolution(resolution.Value) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ParseVisionCameraResolution(resolution.Value)
-L000135 |                         _ = ParseVisionCameraResolution(resolution.Value); ⟦EOL⟧
-// 해설 L136: 함수·델리게이트 또는 객체 생성자를 호출합니다: parameters.FirstOrDefault(p => p.Key.Equals(AlignCameraResolutionKey, StringComparison.OrdinalIgnoreCase)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: p.Key.Equals(AlignCameraResolutionKey, StringComparison.OrdinalIgnoreCase) / 지역 변수를 선언합니다: var alignResolution = parameters.FirstOrDefault(p => p.Key.Equals(AlignCameraResolutionKey, StringComparison.OrdinalIgnoreCase)); / 변수의 초기값을 지정합니다: alignResolution = parameters.FirstOrDefault(p => p.Key.Equals(AlignCameraResolutionKey, StringComparison.OrdinalIgnoreCase))
-L000136 |                     var alignResolution = parameters.FirstOrDefault(p => p.Key.Equals(AlignCameraResolutionKey, StringComparison.OrdinalIgnoreCase)); ⟦EOL⟧
-// 해설 L137: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(alignResolution.Value, NumberStyles.Float, CultureInfo.InvariantCulture, out var alignValue) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(alignValue) / 조건에 따라 분기합니다: if (alignResolution is not null && (!double.TryParse(alignResolution.Value, NumberStyles.Float, CultureInfo.InvariantCulture, out var alignValue) || !double.IsFinite(alignValue) || alignValue <= 0))
-L000137 |                     if (alignResolution is not null && (!double.TryParse(alignResolution.Value, NumberStyles.Float, CultureInfo.InvariantCulture, out var alignValue) || !double.IsFinite(alignValue) || alignValue <= 0)) ⟦EOL⟧
-// 해설 L138: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("Setting-Align Align_Camera_Resolution은 0보다 큰 유한한 mm/pixel 값이어야 합니다.") / 예외를 발생/전달합니다: throw new InvalidDataException("Setting-Align Align_Camera_Resolution은 0보다 큰 유한한 mm/pixel 값이어야 합니다.");
-L000138 |                         throw new InvalidDataException("Setting-Align Align_Camera_Resolution은 0보다 큰 유한한 mm/pixel 값이어야 합니다."); ⟦EOL⟧
-// 해설 L139: 함수·델리게이트 또는 객체 생성자를 호출합니다: parameters.FirstOrDefault(p => p.Key.Equals(WapageAlignBaseToleranceKey, StringComparison.OrdinalIgnoreCase)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: p.Key.Equals(WapageAlignBaseToleranceKey, StringComparison.OrdinalIgnoreCase) / 지역 변수를 선언합니다: var tolerance = parameters.FirstOrDefault(p => p.Key.Equals(WapageAlignBaseToleranceKey, StringComparison.OrdinalIgnoreCase)); / 변수의 초기값을 지정합니다: tolerance = parameters.FirstOrDefault(p => p.Key.Equals(WapageAlignBaseToleranceKey, StringComparison.OrdinalIgnoreCase))
-L000139 |                     var tolerance = parameters.FirstOrDefault(p => p.Key.Equals(WapageAlignBaseToleranceKey, StringComparison.OrdinalIgnoreCase)); ⟦EOL⟧
-// 해설 L140: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(tolerance.Value, NumberStyles.Float, CultureInfo.InvariantCulture, out var toleranceValue) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(toleranceValue) / 조건에 따라 분기합니다: if (tolerance is not null && (!double.TryParse(tolerance.Value, NumberStyles.Float, CultureInfo.InvariantCulture, out var toleranceValue) || !double.IsFinite(toleranceValue) || toleranceValue < 0))
-L000140 |                     if (tolerance is not null && (!double.TryParse(tolerance.Value, NumberStyles.Float, CultureInfo.InvariantCulture, out var toleranceValue) || !double.IsFinite(toleranceValue) || toleranceValue < 0)) ⟦EOL⟧
-// 해설 L141: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("Setting-Align Wapage_AlignBase_Tolerance는 0 이상의 유한한 mm 값이어야 합니다.") / 예외를 발생/전달합니다: throw new InvalidDataException("Setting-Align Wapage_AlignBase_Tolerance는 0 이상의 유한한 mm 값이어야 합니다.");
-L000141 |                         throw new InvalidDataException("Setting-Align Wapage_AlignBase_Tolerance는 0 이상의 유한한 mm 값이어야 합니다."); ⟦EOL⟧
-// 해설 L142: 값을 대상에 대입합니다: _ = CAlignKeyMarginSettings.Read(parameters) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CAlignKeyMarginSettings.Read(parameters)
-L000142 |                     _ = CAlignKeyMarginSettings.Read(parameters); ⟦EOL⟧
-// 해설 L143: 값을 대상에 대입합니다: _ = CReviewResultLevelSettings.Read(parameters) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewResultLevelSettings.Read(parameters)
-L000143 |                     _ = CReviewResultLevelSettings.Read(parameters); ⟦EOL⟧
-// 해설 L144: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRunOptionSettings.Read(parameters) / 지역 변수를 선언합니다: var edited = CRunOptionSettings.Read(parameters); / 변수의 초기값을 지정합니다: edited = CRunOptionSettings.Read(parameters)
-L000144 |                     var edited = CRunOptionSettings.Read(parameters); ⟦EOL⟧
-// 해설 L145: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRunOptionSettings.Read(LoadSection(section, cancellationToken)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadSection(section, cancellationToken) / 지역 변수를 선언합니다: var current = CRunOptionSettings.Read(LoadSection(section, cancellationToken)); / 변수의 초기값을 지정합니다: current = CRunOptionSettings.Read(LoadSection(section, cancellationToken))
-L000145 |                     var current = CRunOptionSettings.Read(LoadSection(section, cancellationToken)); ⟦EOL⟧
-// 해설 L146: 함수·델리게이트 또는 객체 생성자를 호출합니다: .Melsec.GetCachedValue("HANDSHAKE_PRC_REVIEW_ABLE") / 지역 변수를 선언합니다: var able = interfaceManager?.Melsec.GetCachedValue("HANDSHAKE_PRC_REVIEW_ABLE"); / 변수의 초기값을 지정합니다: able = interfaceManager?.Melsec.GetCachedValue("HANDSHAKE_PRC_REVIEW_ABLE")
-L000146 |                     var able = interfaceManager?.Melsec.GetCachedValue("HANDSHAKE_PRC_REVIEW_ABLE"); ⟦EOL⟧
-// 해설 L147: 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToDouble(able.Value, System.Globalization.CultureInfo.InvariantCulture) / 조건에 따라 분기합니다: if (edited.ReviewOptions != current.ReviewOptions && able?.IsValid == true && Convert.ToDouble(able.Value, System.Globalization.CultureInfo.InvariantCulture) == 1)
-L000147 |                     if (edited.ReviewOptions != current.ReviewOptions && able?.IsValid == true && Convert.ToDouble(able.Value, System.Globalization.CultureInfo.InvariantCulture) == 1) ⟦EOL⟧
-// 해설 L148: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("Review ABLE ON 상태에서는 리뷰 Run Option을 변경할 수 없습니다.") / 예외를 발생/전달합니다: throw new InvalidDataException("Review ABLE ON 상태에서는 리뷰 Run Option을 변경할 수 없습니다.");
-L000148 |                         throw new InvalidDataException("Review ABLE ON 상태에서는 리뷰 Run Option을 변경할 수 없습니다."); ⟦EOL⟧
-// 해설 L149: 구문 블록 경계입니다 · 소속 SaveSection.
-L000149 |                 } ⟦EOL⟧
-L000150 |  ⟦EOL⟧
-// 해설 L151: 함수·델리게이트 또는 객체 생성자를 호출합니다: settingFile.Save(section, parameters, cancellationToken)
-L000151 |                 settingFile.Save(section, parameters, cancellationToken); ⟦EOL⟧
-// 해설 L152: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000152 |                 // @파일 [Setting] Cache게시 - 파일 저장이 성공한 뒤에만 Section Cache를 새 값으로 교체한다. ⟦EOL⟧
-// 해설 L153: 공유 상태의 임계 구역에 진입합니다: lock (_cacheLock)
-L000153 |                 lock (_cacheLock) ⟦EOL⟧
-// 해설 L154: 값을 대상에 대입합니다: _sectionCache[section] = parameters.ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: parameters.ToArray()
-L000154 |                     _sectionCache[section] = parameters.ToArray(); ⟦EOL⟧
-// 해설 L155: 구문 블록 경계입니다 · 소속 SaveSection.
-L000155 |             } ⟦EOL⟧
-// 해설 L156: 구문 블록 경계입니다 · 소속 SaveSection.
+// 해설 L101: 함수·델리게이트 또는 객체 생성자를 호출합니다: ParseVisionCameraResolution(GetValue(EN_SETTING_TAB.Option, VisionCameraResolutionKey, DefaultVisionCameraResolution.ToString("R", CultureInfo.InvariantCulture))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: GetValue(EN_SETTING_TAB.Option, VisionCameraResolutionKey, DefaultVisionCameraResolution.ToString("R", CultureInfo.InvariantCulture)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: DefaultVisionCameraResolution.ToString("R", CultureInfo.InvariantCulture)
+L000101 |         public double GetVisionCameraResolution() => ParseVisionCameraResolution(GetValue(EN_SETTING_TAB.Option, VisionCameraResolutionKey, DefaultVisionCameraResolution.ToString("R", CultureInfo.InvariantCulture))); ⟦EOL⟧
+L000102 |  ⟦EOL⟧
+// 해설 L103: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Managers.ST_ALIGN_KEY_MARGINS Drilling.Common.Managers.CSettingManager.GetAlignKeyMargins(System.Threading.CancellationToken)
+L000103 |         public ST_ALIGN_KEY_MARGINS GetAlignKeyMargins(CancellationToken cancellationToken = default) => ⟦EOL⟧
+// 해설 L104: 함수·델리게이트 또는 객체 생성자를 호출합니다: CAlignKeyMarginSettings.Read(LoadSection(EN_SETTING_TAB.Option, cancellationToken)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadSection(EN_SETTING_TAB.Option, cancellationToken)
+L000104 |             CAlignKeyMarginSettings.Read(LoadSection(EN_SETTING_TAB.Option, cancellationToken)); ⟦EOL⟧
+L000105 |  ⟦EOL⟧
+// 해설 L106: 선언·서명/매개변수·접근 조건입니다 · double Drilling.Common.Managers.CSettingManager.ParseVisionCameraResolution(string)
+L000106 |         private static double ParseVisionCameraResolution(string text) ⟦EOL⟧
+// 해설 L107: 구문 블록 경계입니다 · 소속 ParseVisionCameraResolution.
+L000107 |         { ⟦EOL⟧
+// 해설 L108: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out var value) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(value) / 조건에 따라 분기합니다: if (!double.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out var value) || !double.IsFinite(value) || value <= 0)
+L000108 |             if (!double.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out var value) || !double.IsFinite(value) || value <= 0) ⟦EOL⟧
+// 해설 L109: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("Setting-Review Review_Camera_Resolution은 0보다 큰 유한한 mm/pixel 값이어야 합니다.") / 예외를 발생/전달합니다: throw new InvalidDataException("Setting-Review Review_Camera_Resolution은 0보다 큰 유한한 mm/pixel 값이어야 합니다.");
+L000109 |                 throw new InvalidDataException("Setting-Review Review_Camera_Resolution은 0보다 큰 유한한 mm/pixel 값이어야 합니다."); ⟦EOL⟧
+// 해설 L110: 호출자에게 값 또는 제어를 반환합니다: return value;
+L000110 |             return value; ⟦EOL⟧
+// 해설 L111: 구문 블록 경계입니다 · 소속 ParseVisionCameraResolution.
+L000111 |         } ⟦EOL⟧
+L000112 |  ⟦EOL⟧
+// 해설 L113: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Managers.CSettingManager.SaveSection(Drilling.Common.Managers.EN_SETTING_TAB, System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>, System.Threading.Cancel
+L000113 |         public void SaveSection(EN_SETTING_TAB section, IReadOnlyList<ST_SYSTEM_PARAMETER> parameters, CancellationToken cancellationToken = default) ⟦EOL⟧
+// 해설 L114: 구문 블록 경계입니다 · 소속 SaveSection.
+L000114 |         { ⟦EOL⟧
+// 해설 L115: 공유 상태의 임계 구역에 진입합니다: lock (_saveLock)
+L000115 |             lock (_saveLock) ⟦EOL⟧
+// 해설 L116: 구문 블록 경계입니다 · 소속 SaveSection.
+L000116 |             { ⟦EOL⟧
+// 해설 L117: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000117 |                 // @보호 [Setting] 저장검증 - Option의 해상도, Tolerance, AK Margin, Review Level, Run Option을 파일 Write 전에 검증한다. ⟦EOL⟧
+// 해설 L118: 조건에 따라 분기합니다: if (section == EN_SETTING_TAB.Option)
+L000118 |                 if (section == EN_SETTING_TAB.Option) ⟦EOL⟧
+// 해설 L119: 구문 블록 경계입니다 · 소속 SaveSection.
+L000119 |                 { ⟦EOL⟧
+// 해설 L120: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000120 |                     // 화면에서 전달하지 않는 SHOW=0 항목까지 포함해 저장 후의 설정 조합을 검증한다. ⟦EOL⟧
+// 해설 L121: 함수·델리게이트 또는 객체 생성자를 호출합니다: settingFile.Load(section, cancellationToken) / 지역 변수를 선언합니다: var stored = settingFile.Load(section, cancellationToken); / 변수의 초기값을 지정합니다: stored = settingFile.Load(section, cancellationToken)
+L000121 |                     var stored = settingFile.Load(section, cancellationToken); ⟦EOL⟧
+// 해설 L122: 함수·델리게이트 또는 객체 생성자를 호출합니다: parameters.Where(p => p.Use).ToDictionary( p => string.IsNullOrWhiteSpace(p.Key) ? p.Name : p.Key, p => p.Value, StringComparer.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: parameters.Where(p => p.Use) / 지역 변수를 선언합니다: var edits = parameters.Where(p => p.Use).ToDictionary( p => string.IsNullOrWhiteSpace(p.Key) ? p.Name : p.Key, p => p.Value, StringComparer.OrdinalIgnoreCase); / 변수의 초기값을 지정합니다: edits = parameters.Where(p => p.Use).ToDictionary( p => string.IsNullOrWhiteSpace(p.Key) ? p.Name : p.Key, p => p.
+L000122 |                     var edits = parameters.Where(p => p.Use).ToDictionary( ⟦EOL⟧
+// 해설 L123: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(p.Key) / 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(p.Key) ? p.Name : p.Key
+L000123 |                         p => string.IsNullOrWhiteSpace(p.Key) ? p.Name : p.Key, p => p.Value, StringComparer.OrdinalIgnoreCase); ⟦EOL⟧
+// 해설 L124: 함수·델리게이트 또는 객체 생성자를 호출합니다: stored.Select(p => p.Use && edits.TryGetValue(p.Key, out var value) ? p with { Value = value } : p).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: stored.Select(p => p.Use && edits.TryGetValue(p.Key, out var value) ? p with { Value = value } : p) / 함수·델리게이트 또는 객체 생성자를 호출합니다: edits.TryGetValue(p.Key, out var value) / 조건에 따라 결과식을 선택합니다: p.Use && edits.TryGetValue(p.Key, out var value) ? p with { Value = value } : p / 지역 변수를 선언합니다: var merged = stored.Select(p => p.Use && edits.TryGetValue(p.Key, out var value) ? p wit
+L000124 |                     var merged = stored.Select(p => p.Use && edits.TryGetValue(p.Key, out var value) ⟦EOL⟧
+// 해설 L125: 값을 대상에 대입합니다: Value = value
+L000125 |                         ? p with { Value = value } : p).ToArray(); ⟦EOL⟧
+// 해설 L126: 함수·델리게이트 또는 객체 생성자를 호출합니다: merged.FirstOrDefault(p => p.Key.Equals(ManualMofShiftOffsetRangeKey, StringComparison.OrdinalIgnoreCase)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: p.Key.Equals(ManualMofShiftOffsetRangeKey, StringComparison.OrdinalIgnoreCase) / 지역 변수를 선언합니다: var shiftRange = merged.FirstOrDefault(p => p.Key.Equals(ManualMofShiftOffsetRangeKey, StringComparison.OrdinalIgnoreCase)); / 변수의 초기값을 지정합니다: shiftRange = merged.FirstOrDefault(p => p.Key.Equals(ManualMofShiftOffsetRangeKey, StringComparison.OrdinalIgnoreCase))
+L000126 |                     var shiftRange = merged.FirstOrDefault(p => p.Key.Equals(ManualMofShiftOffsetRangeKey, StringComparison.OrdinalIgnoreCase)); ⟦EOL⟧
+// 해설 L127: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualMofShiftOffset.TryParseRange(shiftRange.Value, out _) / 조건에 따라 분기합니다: if (shiftRange is not null && !CManualMofShiftOffset.TryParseRange(shiftRange.Value, out _))
+L000127 |                     if (shiftRange is not null && !CManualMofShiftOffset.TryParseRange(shiftRange.Value, out _)) ⟦EOL⟧
+// 해설 L128: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException(CManualMofShiftOffset.InvalidRangeMessage) / 예외를 발생/전달합니다: throw new InvalidDataException(CManualMofShiftOffset.InvalidRangeMessage);
+L000128 |                         throw new InvalidDataException(CManualMofShiftOffset.InvalidRangeMessage); ⟦EOL⟧
+// 해설 L129: 함수·델리게이트 또는 객체 생성자를 호출합니다: merged.FirstOrDefault(p => p.Key.Equals(VisionCameraResolutionKey, StringComparison.OrdinalIgnoreCase)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: p.Key.Equals(VisionCameraResolutionKey, StringComparison.OrdinalIgnoreCase) / 지역 변수를 선언합니다: var resolution = merged.FirstOrDefault(p => p.Key.Equals(VisionCameraResolutionKey, StringComparison.OrdinalIgnoreCase)); / 변수의 초기값을 지정합니다: resolution = merged.FirstOrDefault(p => p.Key.Equals(VisionCameraResolutionKey, StringComparison.OrdinalIgnoreCase))
+L000129 |                     var resolution = merged.FirstOrDefault(p => p.Key.Equals(VisionCameraResolutionKey, StringComparison.OrdinalIgnoreCase)); ⟦EOL⟧
+// 해설 L130: 조건에 따라 분기합니다: if (resolution is not null)
+L000130 |                     if (resolution is not null) ⟦EOL⟧
+// 해설 L131: 값을 대상에 대입합니다: _ = ParseVisionCameraResolution(resolution.Value) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ParseVisionCameraResolution(resolution.Value)
+L000131 |                         _ = ParseVisionCameraResolution(resolution.Value); ⟦EOL⟧
+// 해설 L132: 함수·델리게이트 또는 객체 생성자를 호출합니다: merged.FirstOrDefault(p => p.Key.Equals(AlignCameraResolutionKey, StringComparison.OrdinalIgnoreCase)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: p.Key.Equals(AlignCameraResolutionKey, StringComparison.OrdinalIgnoreCase) / 지역 변수를 선언합니다: var alignResolution = merged.FirstOrDefault(p => p.Key.Equals(AlignCameraResolutionKey, StringComparison.OrdinalIgnoreCase)); / 변수의 초기값을 지정합니다: alignResolution = merged.FirstOrDefault(p => p.Key.Equals(AlignCameraResolutionKey, StringComparison.OrdinalIgnoreCase))
+L000132 |                     var alignResolution = merged.FirstOrDefault(p => p.Key.Equals(AlignCameraResolutionKey, StringComparison.OrdinalIgnoreCase)); ⟦EOL⟧
+// 해설 L133: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(alignResolution.Value, NumberStyles.Float, CultureInfo.InvariantCulture, out var alignValue) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(alignValue) / 조건에 따라 분기합니다: if (alignResolution is not null && (!double.TryParse(alignResolution.Value, NumberStyles.Float, CultureInfo.InvariantCulture, out var alignValue) || !double.IsFinite(alignValue) || alignValue <= 0))
+L000133 |                     if (alignResolution is not null && (!double.TryParse(alignResolution.Value, NumberStyles.Float, CultureInfo.InvariantCulture, out var alignValue) || !double.IsFinite(alignValue) || alignValue <= 0)) ⟦EOL⟧
+// 해설 L134: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("Setting-Align Align_Camera_Resolution은 0보다 큰 유한한 mm/pixel 값이어야 합니다.") / 예외를 발생/전달합니다: throw new InvalidDataException("Setting-Align Align_Camera_Resolution은 0보다 큰 유한한 mm/pixel 값이어야 합니다.");
+L000134 |                         throw new InvalidDataException("Setting-Align Align_Camera_Resolution은 0보다 큰 유한한 mm/pixel 값이어야 합니다."); ⟦EOL⟧
+// 해설 L135: 함수·델리게이트 또는 객체 생성자를 호출합니다: merged.FirstOrDefault(p => p.Key.Equals(WapageAlignBaseToleranceKey, StringComparison.OrdinalIgnoreCase)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: p.Key.Equals(WapageAlignBaseToleranceKey, StringComparison.OrdinalIgnoreCase) / 지역 변수를 선언합니다: var tolerance = merged.FirstOrDefault(p => p.Key.Equals(WapageAlignBaseToleranceKey, StringComparison.OrdinalIgnoreCase)); / 변수의 초기값을 지정합니다: tolerance = merged.FirstOrDefault(p => p.Key.Equals(WapageAlignBaseToleranceKey, StringComparison.OrdinalIgnoreCase))
+L000135 |                     var tolerance = merged.FirstOrDefault(p => p.Key.Equals(WapageAlignBaseToleranceKey, StringComparison.OrdinalIgnoreCase)); ⟦EOL⟧
+// 해설 L136: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(tolerance.Value, NumberStyles.Float, CultureInfo.InvariantCulture, out var toleranceValue) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(toleranceValue) / 조건에 따라 분기합니다: if (tolerance is not null && (!double.TryParse(tolerance.Value, NumberStyles.Float, CultureInfo.InvariantCulture, out var toleranceValue) || !double.IsFinite(toleranceValue) || toleranceValue < 0))
+L000136 |                     if (tolerance is not null && (!double.TryParse(tolerance.Value, NumberStyles.Float, CultureInfo.InvariantCulture, out var toleranceValue) || !double.IsFinite(toleranceValue) || toleranceValue < 0)) ⟦EOL⟧
+// 해설 L137: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("Setting-Align Wapage_AlignBase_Tolerance는 0 이상의 유한한 mm 값이어야 합니다.") / 예외를 발생/전달합니다: throw new InvalidDataException("Setting-Align Wapage_AlignBase_Tolerance는 0 이상의 유한한 mm 값이어야 합니다.");
+L000137 |                         throw new InvalidDataException("Setting-Align Wapage_AlignBase_Tolerance는 0 이상의 유한한 mm 값이어야 합니다."); ⟦EOL⟧
+// 해설 L138: 값을 대상에 대입합니다: _ = CAlignKeyMarginSettings.Read(merged) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CAlignKeyMarginSettings.Read(merged)
+L000138 |                     _ = CAlignKeyMarginSettings.Read(merged); ⟦EOL⟧
+// 해설 L139: 값을 대상에 대입합니다: _ = CReviewResultLevelSettings.Read(merged) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewResultLevelSettings.Read(merged)
+L000139 |                     _ = CReviewResultLevelSettings.Read(merged); ⟦EOL⟧
+// 해설 L140: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRunOptionSettings.Read(merged) / 지역 변수를 선언합니다: var edited = CRunOptionSettings.Read(merged); / 변수의 초기값을 지정합니다: edited = CRunOptionSettings.Read(merged)
+L000140 |                     var edited = CRunOptionSettings.Read(merged); ⟦EOL⟧
+// 해설 L141: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRunOptionSettings.Read(stored) / 지역 변수를 선언합니다: var current = CRunOptionSettings.Read(stored); / 변수의 초기값을 지정합니다: current = CRunOptionSettings.Read(stored)
+L000141 |                     var current = CRunOptionSettings.Read(stored); ⟦EOL⟧
+// 해설 L142: 함수·델리게이트 또는 객체 생성자를 호출합니다: .Melsec.GetCachedValue("HANDSHAKE_PRC_REVIEW_ABLE") / 지역 변수를 선언합니다: var able = interfaceManager?.Melsec.GetCachedValue("HANDSHAKE_PRC_REVIEW_ABLE"); / 변수의 초기값을 지정합니다: able = interfaceManager?.Melsec.GetCachedValue("HANDSHAKE_PRC_REVIEW_ABLE")
+L000142 |                     var able = interfaceManager?.Melsec.GetCachedValue("HANDSHAKE_PRC_REVIEW_ABLE"); ⟦EOL⟧
+// 해설 L143: 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToDouble(able.Value, System.Globalization.CultureInfo.InvariantCulture) / 조건에 따라 분기합니다: if (edited.ReviewOptions != current.ReviewOptions && able?.IsValid == true && Convert.ToDouble(able.Value, System.Globalization.CultureInfo.InvariantCulture) == 1)
+L000143 |                     if (edited.ReviewOptions != current.ReviewOptions && able?.IsValid == true && Convert.ToDouble(able.Value, System.Globalization.CultureInfo.InvariantCulture) == 1) ⟦EOL⟧
+// 해설 L144: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("Review ABLE ON 상태에서는 리뷰 Run Option을 변경할 수 없습니다.") / 예외를 발생/전달합니다: throw new InvalidDataException("Review ABLE ON 상태에서는 리뷰 Run Option을 변경할 수 없습니다.");
+L000144 |                         throw new InvalidDataException("Review ABLE ON 상태에서는 리뷰 Run Option을 변경할 수 없습니다."); ⟦EOL⟧
+// 해설 L145: 구문 블록 경계입니다 · 소속 SaveSection.
+L000145 |                 } ⟦EOL⟧
+L000146 |  ⟦EOL⟧
+// 해설 L147: 함수·델리게이트 또는 객체 생성자를 호출합니다: settingFile.Save(section, parameters, cancellationToken)
+L000147 |                 settingFile.Save(section, parameters, cancellationToken); ⟦EOL⟧
+// 해설 L148: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000148 |                 // 저장 성공 후 화면에 없는 항목과 실행 전용 값도 포함해 캐시를 갱신한다. ⟦EOL⟧
+// 해설 L149: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReloadSection(section, CancellationToken.None)
+L000149 |                 ReloadSection(section, CancellationToken.None); ⟦EOL⟧
+// 해설 L150: 구문 블록 경계입니다 · 소속 SaveSection.
+L000150 |             } ⟦EOL⟧
+// 해설 L151: 구문 블록 경계입니다 · 소속 SaveSection.
+L000151 |         } ⟦EOL⟧
+L000152 |  ⟦EOL⟧
+// 해설 L153: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SETTING_HISTORY> Drilling.Common.Managers.CSettingManager.LoadHistory(Drilling.Common.Managers.EN_SETTING_TAB, System.Threading.CancellationT
+L000153 |         public IReadOnlyList<ST_SETTING_HISTORY> LoadHistory(EN_SETTING_TAB section, CancellationToken cancellationToken = default) ⟦EOL⟧
+// 해설 L154: 구문 블록 경계입니다 · 소속 LoadHistory.
+L000154 |         { ⟦EOL⟧
+// 해설 L155: 함수·델리게이트 또는 객체 생성자를 호출합니다: settingFile.LoadHistory(section, cancellationToken) / 호출자에게 값 또는 제어를 반환합니다: return settingFile.LoadHistory(section, cancellationToken);
+L000155 |             return settingFile.LoadHistory(section, cancellationToken); ⟦EOL⟧
+// 해설 L156: 구문 블록 경계입니다 · 소속 LoadHistory.
 L000156 |         } ⟦EOL⟧
 L000157 |  ⟦EOL⟧
-// 해설 L158: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SETTING_HISTORY> Drilling.Common.Managers.CSettingManager.LoadHistory(Drilling.Common.Managers.EN_SETTING_TAB, System.Threading.CancellationT
-L000158 |         public IReadOnlyList<ST_SETTING_HISTORY> LoadHistory(EN_SETTING_TAB section, CancellationToken cancellationToken = default) ⟦EOL⟧
-// 해설 L159: 구문 블록 경계입니다 · 소속 LoadHistory.
+// 해설 L158: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA> Drilling.Common.Managers.CSettingManager.LoadInterfaceList(System.Threading.CancellationToken)
+L000158 |         public IReadOnlyList<ST_INTERFACE_DATA> LoadInterfaceList(CancellationToken cancellationToken = default) ⟦EOL⟧
+// 해설 L159: 구문 블록 경계입니다 · 소속 LoadInterfaceList.
 L000159 |         { ⟦EOL⟧
-// 해설 L160: 함수·델리게이트 또는 객체 생성자를 호출합니다: settingFile.LoadHistory(section, cancellationToken) / 호출자에게 값 또는 제어를 반환합니다: return settingFile.LoadHistory(section, cancellationToken);
-L000160 |             return settingFile.LoadHistory(section, cancellationToken); ⟦EOL⟧
-// 해설 L161: 구문 블록 경계입니다 · 소속 LoadHistory.
+// 해설 L160: 함수·델리게이트 또는 객체 생성자를 호출합니다: interfaceFile.LoadAll(cancellationToken) / 호출자에게 값 또는 제어를 반환합니다: return interfaceFile.LoadAll(cancellationToken);
+L000160 |             return interfaceFile.LoadAll(cancellationToken); ⟦EOL⟧
+// 해설 L161: 구문 블록 경계입니다 · 소속 LoadInterfaceList.
 L000161 |         } ⟦EOL⟧
 L000162 |  ⟦EOL⟧
-// 해설 L163: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA> Drilling.Common.Managers.CSettingManager.LoadInterfaceList(System.Threading.CancellationToken)
-L000163 |         public IReadOnlyList<ST_INTERFACE_DATA> LoadInterfaceList(CancellationToken cancellationToken = default) ⟦EOL⟧
-// 해설 L164: 구문 블록 경계입니다 · 소속 LoadInterfaceList.
+// 해설 L163: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.Common.Managers.CSettingManager.SaveInterfaceList(System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA>, System.Threading.CancellationToken)
+L000163 |         public async Task SaveInterfaceList(IReadOnlyList<ST_INTERFACE_DATA> interfaces, CancellationToken cancellationToken = default) ⟦EOL⟧
+// 해설 L164: 구문 블록 경계입니다 · 소속 SaveInterfaceList.
 L000164 |         { ⟦EOL⟧
-// 해설 L165: 함수·델리게이트 또는 객체 생성자를 호출합니다: interfaceFile.LoadAll(cancellationToken) / 호출자에게 값 또는 제어를 반환합니다: return interfaceFile.LoadAll(cancellationToken);
-L000165 |             return interfaceFile.LoadAll(cancellationToken); ⟦EOL⟧
-// 해설 L166: 구문 블록 경계입니다 · 소속 LoadInterfaceList.
-L000166 |         } ⟦EOL⟧
-L000167 |  ⟦EOL⟧
-// 해설 L168: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.Common.Managers.CSettingManager.SaveInterfaceList(System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA>, System.Threading.CancellationToken)
-L000168 |         public async Task SaveInterfaceList(IReadOnlyList<ST_INTERFACE_DATA> interfaces, CancellationToken cancellationToken = default) ⟦EOL⟧
-// 해설 L169: 구문 블록 경계입니다 · 소속 SaveInterfaceList.
-L000169 |         { ⟦EOL⟧
-// 해설 L170: 함수·델리게이트 또는 객체 생성자를 호출합니다: interfaceFile.SaveAll(interfaces, cancellationToken)
-L000170 |             interfaceFile.SaveAll(interfaces, cancellationToken); ⟦EOL⟧
-// 해설 L171: 비동기 완료를 기다립니다: await interfaceManager.Reload(interfaces, reconnect: true, cancellationToken) / 함수·델리게이트 또는 객체 생성자를 호출합니다: interfaceManager.Reload(interfaces, reconnect: true, cancellationToken)
-L000171 |             await interfaceManager.Reload(interfaces, reconnect: true, cancellationToken); ⟦EOL⟧
-// 해설 L172: 구문 블록 경계입니다 · 소속 SaveInterfaceList.
-L000172 |         } ⟦EOL⟧
-L000173 |  ⟦EOL⟧
-// 해설 L174: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> Drilling.Common.Managers.CSettingManager.ConnectInterface(Drilling.Common.Interface.EN_EQP_MODULE, int, System.Threading.Cancellat
-L000174 |         public async Task<ST_INTERFACE_COMM_STATUS> ConnectInterface(EN_EQP_MODULE module, int number, CancellationToken cancellationToken = default) ⟦EOL⟧
-// 해설 L175: 구문 블록 경계입니다 · 소속 ConnectInterface.
-L000175 |         { ⟦EOL⟧
-// 해설 L176: 비동기 완료를 기다립니다: await interfaceManager.Connect(module, number, cancellationToken: cancellationToken) / 함수·델리게이트 또는 객체 생성자를 호출합니다: interfaceManager.Connect(module, number, cancellationToken: cancellationToken)
-L000176 |             await interfaceManager.Connect(module, number, cancellationToken: cancellationToken); ⟦EOL⟧
-// 해설 L177: 함수·델리게이트 또는 객체 생성자를 호출합니다: interfaceManager.GetInterfaceCommunicationList(module).Single(status => status.Number == number) / 함수·델리게이트 또는 객체 생성자를 호출합니다: interfaceManager.GetInterfaceCommunicationList(module) / 호출자에게 값 또는 제어를 반환합니다: return interfaceManager.GetInterfaceCommunicationList(module).Single(status => status.Number == number);
-L000177 |             return interfaceManager.GetInterfaceCommunicationList(module).Single(status => status.Number == number); ⟦EOL⟧
-// 해설 L178: 구문 블록 경계입니다 · 소속 ConnectInterface.
-L000178 |         } ⟦EOL⟧
-L000179 |  ⟦EOL⟧
-// 해설 L180: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.Common.Interface.ST_INTERFACE_CONNECT_RESULT> Drilling.Common.Managers.CSettingManager.ConnectOfflineInterfaces(System.IProgress<Drilling.Common.Interface.ST_INTERFACE_CONNE
-L000180 |         public Task<ST_INTERFACE_CONNECT_RESULT> ConnectOfflineInterfaces(IProgress<ST_INTERFACE_CONNECT_PROGRESS> progress, CancellationToken stopAfterCurrent) ⟦EOL⟧
-// 해설 L181: 함수·델리게이트 또는 객체 생성자를 호출합니다: interfaceManager.ConnectOfflineInterfaces(progress, stopAfterCurrent: stopAfterCurrent)
-L000181 |             => interfaceManager.ConnectOfflineInterfaces(progress, stopAfterCurrent: stopAfterCurrent); ⟦EOL⟧
+// 해설 L165: 함수·델리게이트 또는 객체 생성자를 호출합니다: interfaceFile.SaveAll(interfaces, cancellationToken)
+L000165 |             interfaceFile.SaveAll(interfaces, cancellationToken); ⟦EOL⟧
+// 해설 L166: 비동기 완료를 기다립니다: await interfaceManager.Reload(interfaces, reconnect: true, cancellationToken) / 함수·델리게이트 또는 객체 생성자를 호출합니다: interfaceManager.Reload(interfaces, reconnect: true, cancellationToken)
+L000166 |             await interfaceManager.Reload(interfaces, reconnect: true, cancellationToken); ⟦EOL⟧
+// 해설 L167: 구문 블록 경계입니다 · 소속 SaveInterfaceList.
+L000167 |         } ⟦EOL⟧
+L000168 |  ⟦EOL⟧
+// 해설 L169: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> Drilling.Common.Managers.CSettingManager.ConnectInterface(Drilling.Common.Interface.EN_EQP_MODULE, int, System.Threading.Cancellat
+L000169 |         public async Task<ST_INTERFACE_COMM_STATUS> ConnectInterface(EN_EQP_MODULE module, int number, CancellationToken cancellationToken = default) ⟦EOL⟧
+// 해설 L170: 구문 블록 경계입니다 · 소속 ConnectInterface.
+L000170 |         { ⟦EOL⟧
+// 해설 L171: 비동기 완료를 기다립니다: await interfaceManager.Connect(module, number, cancellationToken: cancellationToken) / 함수·델리게이트 또는 객체 생성자를 호출합니다: interfaceManager.Connect(module, number, cancellationToken: cancellationToken)
+L000171 |             await interfaceManager.Connect(module, number, cancellationToken: cancellationToken); ⟦EOL⟧
+// 해설 L172: 함수·델리게이트 또는 객체 생성자를 호출합니다: interfaceManager.GetInterfaceCommunicationList(module).Single(status => status.Number == number) / 함수·델리게이트 또는 객체 생성자를 호출합니다: interfaceManager.GetInterfaceCommunicationList(module) / 호출자에게 값 또는 제어를 반환합니다: return interfaceManager.GetInterfaceCommunicationList(module).Single(status => status.Number == number);
+L000172 |             return interfaceManager.GetInterfaceCommunicationList(module).Single(status => status.Number == number); ⟦EOL⟧
+// 해설 L173: 구문 블록 경계입니다 · 소속 ConnectInterface.
+L000173 |         } ⟦EOL⟧
+L000174 |  ⟦EOL⟧
+// 해설 L175: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.Common.Interface.ST_INTERFACE_CONNECT_RESULT> Drilling.Common.Managers.CSettingManager.ConnectOfflineInterfaces(System.IProgress<Drilling.Common.Interface.ST_INTERFACE_CONNE
+L000175 |         public Task<ST_INTERFACE_CONNECT_RESULT> ConnectOfflineInterfaces(IProgress<ST_INTERFACE_CONNECT_PROGRESS> progress, CancellationToken stopAfterCurrent) ⟦EOL⟧
+// 해설 L176: 함수·델리게이트 또는 객체 생성자를 호출합니다: interfaceManager.ConnectOfflineInterfaces(progress, stopAfterCurrent: stopAfterCurrent)
+L000176 |             => interfaceManager.ConnectOfflineInterfaces(progress, stopAfterCurrent: stopAfterCurrent); ⟦EOL⟧
+L000177 |  ⟦EOL⟧
+// 해설 L178: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.Common.Managers.CSettingManager.DisconnectInterface(Drilling.Common.Interface.EN_EQP_MODULE, int, System.Threading.CancellationToken)
+L000178 |         public Task DisconnectInterface(EN_EQP_MODULE module, int number, CancellationToken cancellationToken = default) ⟦EOL⟧
+// 해설 L179: 구문 블록 경계입니다 · 소속 DisconnectInterface.
+L000179 |         { ⟦EOL⟧
+// 해설 L180: 함수·델리게이트 또는 객체 생성자를 호출합니다: interfaceManager.Disconnect(module, number, cancellationToken) / 호출자에게 값 또는 제어를 반환합니다: return interfaceManager.Disconnect(module, number, cancellationToken);
+L000180 |             return interfaceManager.Disconnect(module, number, cancellationToken); ⟦EOL⟧
+// 해설 L181: 구문 블록 경계입니다 · 소속 DisconnectInterface.
+L000181 |         } ⟦EOL⟧
 L000182 |  ⟦EOL⟧
-// 해설 L183: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.Common.Managers.CSettingManager.DisconnectInterface(Drilling.Common.Interface.EN_EQP_MODULE, int, System.Threading.CancellationToken)
-L000183 |         public Task DisconnectInterface(EN_EQP_MODULE module, int number, CancellationToken cancellationToken = default) ⟦EOL⟧
-// 해설 L184: 구문 블록 경계입니다 · 소속 DisconnectInterface.
+// 해설 L183: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.Common.Managers.CSettingManager.ReconnectInterface(Drilling.Common.Interface.EN_EQP_MODULE, int, System.Threading.CancellationToken)
+L000183 |         public Task ReconnectInterface(EN_EQP_MODULE module, int number, CancellationToken cancellationToken = default) ⟦EOL⟧
+// 해설 L184: 구문 블록 경계입니다 · 소속 ReconnectInterface.
 L000184 |         { ⟦EOL⟧
-// 해설 L185: 함수·델리게이트 또는 객체 생성자를 호출합니다: interfaceManager.Disconnect(module, number, cancellationToken) / 호출자에게 값 또는 제어를 반환합니다: return interfaceManager.Disconnect(module, number, cancellationToken);
-L000185 |             return interfaceManager.Disconnect(module, number, cancellationToken); ⟦EOL⟧
-// 해설 L186: 구문 블록 경계입니다 · 소속 DisconnectInterface.
+// 해설 L185: 함수·델리게이트 또는 객체 생성자를 호출합니다: interfaceManager.Reconnect(module, number, cancellationToken) / 호출자에게 값 또는 제어를 반환합니다: return interfaceManager.Reconnect(module, number, cancellationToken);
+L000185 |             return interfaceManager.Reconnect(module, number, cancellationToken); ⟦EOL⟧
+// 해설 L186: 구문 블록 경계입니다 · 소속 ReconnectInterface.
 L000186 |         } ⟦EOL⟧
-L000187 |  ⟦EOL⟧
-// 해설 L188: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.Common.Managers.CSettingManager.ReconnectInterface(Drilling.Common.Interface.EN_EQP_MODULE, int, System.Threading.CancellationToken)
-L000188 |         public Task ReconnectInterface(EN_EQP_MODULE module, int number, CancellationToken cancellationToken = default) ⟦EOL⟧
-// 해설 L189: 구문 블록 경계입니다 · 소속 ReconnectInterface.
-L000189 |         { ⟦EOL⟧
-// 해설 L190: 함수·델리게이트 또는 객체 생성자를 호출합니다: interfaceManager.Reconnect(module, number, cancellationToken) / 호출자에게 값 또는 제어를 반환합니다: return interfaceManager.Reconnect(module, number, cancellationToken);
-L000190 |             return interfaceManager.Reconnect(module, number, cancellationToken); ⟦EOL⟧
-// 해설 L191: 구문 블록 경계입니다 · 소속 ReconnectInterface.
-L000191 |         } ⟦EOL⟧
-// 해설 L192: 구문 블록 경계입니다.
-L000192 |     } ⟦EOL⟧
-L000193 |  ⟦EOL⟧
-// 해설 L194: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000194 |     /// <summary>Numeric Setting storage contract; UI labels and execution counts are decoded here.</summary> ⟦EOL⟧
-// 해설 L195: 타입의 구조/상속 선언입니다: public static class CRunOptionSettings
-L000195 |     public static class CRunOptionSettings ⟦EOL⟧
-// 해설 L196: 구문 블록 경계입니다.
-L000196 |     { ⟦EOL⟧
-// 해설 L197: 변수의 초기값을 지정합니다: ZeroDefence = "RUNOPTION_ZERO_DEFENCE_USE"
-L000197 |         public const string ZeroDefence = "RUNOPTION_ZERO_DEFENCE_USE"; ⟦EOL⟧
-// 해설 L198: 변수의 초기값을 지정합니다: CurrentGroup = "RUNOPTION_CURRENT_GROUP"
-L000198 |         public const string CurrentGroup = "RUNOPTION_CURRENT_GROUP"; ⟦EOL⟧
-// 해설 L199: 변수의 초기값을 지정합니다: FollowUp = "RUNOPTION_FOLLOWUP_USE"
-L000199 |         public const string FollowUp = "RUNOPTION_FOLLOWUP_USE"; ⟦EOL⟧
-// 해설 L200: 변수의 초기값을 지정합니다: DistortionGroup0 = "RUNOPTION_DISTORTION_GROUP0_USE"
-L000200 |         public const string DistortionGroup0 = "RUNOPTION_DISTORTION_GROUP0_USE"; ⟦EOL⟧
-// 해설 L201: 변수의 초기값을 지정합니다: DistortionGroup1 = "RUNOPTION_DISTORTION_GROUP1_USE"
-L000201 |         public const string DistortionGroup1 = "RUNOPTION_DISTORTION_GROUP1_USE"; ⟦EOL⟧
-// 해설 L202: 변수의 초기값을 지정합니다: DistortionGroup2 = "RUNOPTION_DISTORTION_GROUP2_USE"
-L000202 |         public const string DistortionGroup2 = "RUNOPTION_DISTORTION_GROUP2_USE"; ⟦EOL⟧
-// 해설 L203: 변수의 초기값을 지정합니다: ReviewMethod = "RUNOPTION_REVIEW_METHOD"
-L000203 |         public const string ReviewMethod = "RUNOPTION_REVIEW_METHOD"; ⟦EOL⟧
-// 해설 L204: 변수의 초기값을 지정합니다: ReviewLine = "RUNOPTION_REVIEW_LINE"
-L000204 |         public const string ReviewLine = "RUNOPTION_REVIEW_LINE"; ⟦EOL⟧
-// 해설 L205: 변수의 초기값을 지정합니다: ImmediateRetry = "RUNOPTION_REVIEW_IMMEDIATE_RETRY"
-L000205 |         public const string ImmediateRetry = "RUNOPTION_REVIEW_IMMEDIATE_RETRY"; ⟦EOL⟧
-// 해설 L206: 변수의 초기값을 지정합니다: RetryCount = "RUNOPTION_REVIEW_RETRY_COUNT"
-L000206 |         public const string RetryCount = "RUNOPTION_REVIEW_RETRY_COUNT"; ⟦EOL⟧
-// 해설 L207: 함수·델리게이트 또는 객체 생성자를 호출합니다: new([ZeroDefence, CurrentGroup, FollowUp, DistortionGroup0, DistortionGroup1, DistortionGroup2, ReviewMethod, ReviewLine, ImmediateRetry, RetryCount], StringComparer.OrdinalIgnoreCase) / 변수의 초기값을 지정합니다: Keys = new([ZeroDefence, CurrentGroup, FollowUp, DistortionGroup0, DistortionGroup1, DistortionGroup2, ReviewMethod, ReviewLine, ImmediateRetry, RetryCount], StringComparer.OrdinalIgnoreCase)
-L000207 |         private static readonly HashSet<string> Keys = new([ZeroDefence, CurrentGroup, FollowUp, DistortionGroup0, DistortionGroup1, DistortionGroup2, ReviewMethod, ReviewLine, ImmediateRetry, RetryCount], StringComparer.OrdinalIgnoreCase); ⟦EOL⟧
-// 해설 L208: 함수·델리게이트 또는 객체 생성자를 호출합니다: Keys.Contains(key)
-L000208 |         public static bool IsKey(string key) => Keys.Contains(key); ⟦EOL⟧
-// 해설 L209: 함수·델리게이트 또는 객체 생성자를 호출합니다: Read(settings.LoadSection(EN_SETTING_TAB.Option)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: settings.LoadSection(EN_SETTING_TAB.Option)
-L000209 |         public static ST_RUN_OPTION_SETTINGS Read(CSettingManager settings) => Read(settings.LoadSection(EN_SETTING_TAB.Option)); ⟦EOL⟧
-// 해설 L210: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS Drilling.Common.Managers.CRunOptionSettings.Read(System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>)
-L000210 |         public static ST_RUN_OPTION_SETTINGS Read(IReadOnlyList<ST_SYSTEM_PARAMETER> parameters) ⟦EOL⟧
-// 해설 L211: 구문 블록 경계입니다 · 소속 Read.
-L000211 |         { ⟦EOL⟧
-// 해설 L212: 함수·델리게이트 또는 객체 생성자를 호출합니다: parameters.Where(p => IsKey(p.Key)).ToDictionary(p => p.Key, p => p.Value, StringComparer.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: parameters.Where(p => IsKey(p.Key)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: IsKey(p.Key) / 지역 변수를 선언합니다: var values = parameters.Where(p => IsKey(p.Key)).ToDictionary(p => p.Key, p => p.Value, StringComparer.OrdinalIgnoreCase); / 변수의 초기값을 지정합니다: values = parameters.Where(p => IsKey(p.Key)).ToDictionary(p => p.Key, p => p.Value, StringComparer.OrdinalIgnoreCase)
-L000212 |             var values = parameters.Where(p => IsKey(p.Key)).ToDictionary(p => p.Key, p => p.Value, StringComparer.OrdinalIgnoreCase); ⟦EOL⟧
-// 해설 L213: 함수·델리게이트 또는 객체 생성자를 호출합니다: new( Number(ZeroDefence, 0, 0, 1) == 1, Number(CurrentGroup, 1, 1, 4), Number(FollowUp, 0, 0, 1) == 1, Number(ReviewMethod, 1, 0, 1), Number(ReviewLine, 0, 0, 3), Number(ImmediateRetry, 0, 0, 1) == 1, Number(RetryCount, … / 호출자에게 값 또는 제어를 반환합니다: return new( Number(ZeroDefence, 0, 0, 1) == 1, Number(CurrentGroup, 1, 1, 4), Number(FollowUp, 0, 0, 1) == 1, Number(ReviewMethod, 1, 0, 1), Number(ReviewLine, 0, 0, 3), Number(ImmediateRetry, 0, 0, 1) == 1, Number(RetryCount, 1,
-L000213 |             return new( ⟦EOL⟧
-// 해설 L214: 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(ZeroDefence, 0, 0, 1)
-L000214 |                 Number(ZeroDefence, 0, 0, 1) == 1,  ⟦EOL⟧
-// 해설 L215: 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(CurrentGroup, 1, 1, 4)
-L000215 |                 Number(CurrentGroup, 1, 1, 4),  ⟦EOL⟧
-// 해설 L216: 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(FollowUp, 0, 0, 1)
-L000216 |                 Number(FollowUp, 0, 0, 1) == 1,  ⟦EOL⟧
-// 해설 L217: 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(ReviewMethod, 1, 0, 1)
-L000217 |                 Number(ReviewMethod, 1, 0, 1),  ⟦EOL⟧
-// 해설 L218: 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(ReviewLine, 0, 0, 3)
-L000218 |                 Number(ReviewLine, 0, 0, 3),  ⟦EOL⟧
-// 해설 L219: 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(ImmediateRetry, 0, 0, 1)
-L000219 |                 Number(ImmediateRetry, 0, 0, 1) == 1,  ⟦EOL⟧
-// 해설 L220: 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(RetryCount, 1, 1, 3)
-L000220 |                 Number(RetryCount, 1, 1, 3) ⟦EOL⟧
-// 해설 L221: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS Drilling.Common.Managers.CRunOptionSettings.Read(System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>)
-L000221 |             ) ⟦EOL⟧
-// 해설 L222: 구문 블록 경계입니다 · 소속 Read.
-L000222 |             { ⟦EOL⟧
-// 해설 L223: 값을 대상에 대입합니다: DistortionGroupMask = Number(DistortionGroup0, 0, 0, 1) | Number(DistortionGroup1, 0, 0, 1) << 1 | Number(DistortionGroup2, 0, 0, 1) << 2 / 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(DistortionGroup0, 0, 0, 1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(DistortionGroup1, 0, 0, 1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(DistortionGroup2, 0, 0, 1)
-L000223 |                 DistortionGroupMask = Number(DistortionGroup0, 0, 0, 1) | Number(DistortionGroup1, 0, 0, 1) << 1 | Number(DistortionGroup2, 0, 0, 1) << 2 ⟦EOL⟧
-// 해설 L224: 구문 블록 경계입니다 · 소속 Read.
-L000224 |             }; ⟦EOL⟧
-// 해설 L225: 선언·서명/매개변수·접근 조건입니다 · int Number(string, int, int, int)
-L000225 |             int Number(string key, int fallback, int min, int max) ⟦EOL⟧
-// 해설 L226: 구문 블록 경계입니다 · 소속 Number.
-L000226 |             { ⟦EOL⟧
-// 해설 L227: 함수·델리게이트 또는 객체 생성자를 호출합니다: values.TryGetValue(key, out var text) / 조건에 따라 분기합니다: if (!values.TryGetValue(key, out var text))
-L000227 |                 if (!values.TryGetValue(key, out var text)) ⟦EOL⟧
-// 해설 L228: 호출자에게 값 또는 제어를 반환합니다: return fallback;
-L000228 |                     return fallback; ⟦EOL⟧
-// 해설 L229: 함수·델리게이트 또는 객체 생성자를 호출합니다: int.TryParse(text, NumberStyles.Integer, CultureInfo.InvariantCulture, out var value) / 조건에 따라 분기합니다: if (int.TryParse(text, NumberStyles.Integer, CultureInfo.InvariantCulture, out var value) && value >= min && value <= max)
-L000229 |                 if (int.TryParse(text, NumberStyles.Integer, CultureInfo.InvariantCulture, out var value) && value >= min && value <= max) ⟦EOL⟧
-// 해설 L230: 호출자에게 값 또는 제어를 반환합니다: return value;
-L000230 |                     return value; ⟦EOL⟧
-// 해설 L231: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"{key}: {min}~{max} 범위의 정수를 입력해 주세요.") / 예외를 발생/전달합니다: throw new InvalidDataException($"{key}: {min}~{max} 범위의 정수를 입력해 주세요.");
-L000231 |                 throw new InvalidDataException($"{key}: {min}~{max} 범위의 정수를 입력해 주세요."); ⟦EOL⟧
-// 해설 L232: 구문 블록 경계입니다 · 소속 Number.
-L000232 |             } ⟦EOL⟧
-// 해설 L233: 구문 블록 경계입니다 · 소속 Read.
-L000233 |         } ⟦EOL⟧
-L000234 |  ⟦EOL⟧
-// 해설 L235: 값별 결과식을 선택합니다: count switch { 1 => 0, 3 => 1, 5 => 2, 7 => 3, _ => throw new ArgumentOutOfRangeException(nameof(count))}
-L000235 |         public static int EncodeLine(int count) => count switch ⟦EOL⟧
-// 해설 L236: 구문 블록 경계입니다 · 소속 EncodeLine.
-L000236 |         { ⟦EOL⟧
-// 해설 L237: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Managers.CRunOptionSettings.EncodeLine(int)
-L000237 |             1 => 0, ⟦EOL⟧
-// 해설 L238: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Managers.CRunOptionSettings.EncodeLine(int)
-L000238 |             3 => 1, ⟦EOL⟧
-// 해설 L239: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Managers.CRunOptionSettings.EncodeLine(int)
-L000239 |             5 => 2, ⟦EOL⟧
-// 해설 L240: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Managers.CRunOptionSettings.EncodeLine(int)
-L000240 |             7 => 3, ⟦EOL⟧
-// 해설 L241: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentOutOfRangeException(nameof(count)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(count) / 예외를 발생/전달합니다: throw new ArgumentOutOfRangeException(nameof(count))
-L000241 |             _ => throw new ArgumentOutOfRangeException(nameof(count))}; ⟦EOL⟧
-// 해설 L242: 구문 블록 경계입니다.
-L000242 |     } ⟦EOL⟧
-L000243 |  ⟦EOL⟧
-// 해설 L244: 타입의 구조/상속 선언입니다: public sealed record ST_RUN_OPTION_SETTINGS(bool ZeroDefence, int CurrentGroup, bool FollowUp, int ReviewMethod, int ReviewLineIndex, bool ImmediateRetry, int RetryCount)
-L000244 |     public sealed record ST_RUN_OPTION_SETTINGS(bool ZeroDefence, int CurrentGroup, bool FollowUp, int ReviewMethod, int ReviewLineIndex, bool ImmediateRetry, int RetryCount) ⟦EOL⟧
-// 해설 L245: 구문 블록 경계입니다.
-L000245 |     { ⟦EOL⟧
-// 해설 L246: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS.DistortionGroupMask
-L000246 |         public int DistortionGroupMask { get; init; } ⟦EOL⟧
-// 해설 L247: 함수·델리게이트 또는 객체 생성자를 호출합니다: Enumerable.Range(0, 3).Where(index => (DistortionGroupMask & (1 << index)) != 0).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Enumerable.Range(0, 3).Where(index => (DistortionGroupMask & (1 << index)) != 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Enumerable.Range(0, 3)
-L000247 |         public IReadOnlyList<int> DistortionGroups => Enumerable.Range(0, 3).Where(index => (DistortionGroupMask & (1 << index)) != 0).ToArray(); ⟦EOL⟧
-// 해설 L248: 값별 결과식을 선택합니다: ReviewLineIndex switch { 0 => 1, 1 => 3, 2 => 5, 3 => 7, _ => throw new InvalidDataException("Review Line 설정 오류")}
-L000248 |         public int ReviewLineCount => ReviewLineIndex switch ⟦EOL⟧
-// 해설 L249: 구문 블록 경계입니다 · 소속 ReviewLineCount.
-L000249 |         { ⟦EOL⟧
-// 해설 L250: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS.ReviewLineCount
-L000250 |             0 => 1, ⟦EOL⟧
-// 해설 L251: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS.ReviewLineCount
-L000251 |             1 => 3, ⟦EOL⟧
-// 해설 L252: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS.ReviewLineCount
-L000252 |             2 => 5, ⟦EOL⟧
-// 해설 L253: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS.ReviewLineCount
-L000253 |             3 => 7, ⟦EOL⟧
-// 해설 L254: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("Review Line 설정 오류") / 예외를 발생/전달합니다: throw new InvalidDataException("Review Line 설정 오류")
-L000254 |             _ => throw new InvalidDataException("Review Line 설정 오류")}; ⟦EOL⟧
-// 해설 L255: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(ReviewLineCount, ReviewMethod == 0 ? EN_FINE_INSPECTION_METHOD.PtoP : EN_FINE_INSPECTION_METHOD.Flying, RetryCount, ImmediateRetry) / 조건에 따라 결과식을 선택합니다: ReviewMethod == 0 ? EN_FINE_INSPECTION_METHOD.PtoP : EN_FINE_INSPECTION_METHOD.Flying
-L000255 |         public ST_AUTO_REVIEW_OPTIONS ReviewOptions => new(ReviewLineCount, ReviewMethod == 0 ? EN_FINE_INSPECTION_METHOD.PtoP : EN_FINE_INSPECTION_METHOD.Flying, RetryCount, ImmediateRetry); ⟦EOL⟧
-// 해설 L256: 구문 블록 경계입니다.
-L000256 |     } ⟦EOL⟧
-L000257 |  ⟦EOL⟧
-// 해설 L258: 타입의 구조/상속 선언입니다: public enum EN_SETTING_TAB
-L000258 |     public enum EN_SETTING_TAB ⟦EOL⟧
-// 해설 L259: 구문 블록 경계입니다.
-L000259 |     { ⟦EOL⟧
-// 해설 L260: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Managers.EN_SETTING_TAB.Option
-L000260 |         Option, ⟦EOL⟧
-// 해설 L261: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Managers.EN_SETTING_TAB.Interface
-L000261 |         Interface, ⟦EOL⟧
-// 해설 L262: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Managers.EN_SETTING_TAB.Io
-L000262 |         Io, ⟦EOL⟧
-// 해설 L263: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Managers.EN_SETTING_TAB.Motor
-L000263 |         Motor, ⟦EOL⟧
-// 해설 L264: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Managers.EN_SETTING_TAB.Alarm
-L000264 |         Alarm ⟦EOL⟧
-// 해설 L265: 구문 블록 경계입니다.
-L000265 |     } ⟦EOL⟧
-L000266 |  ⟦EOL⟧
-// 해설 L267: 타입의 구조/상속 선언입니다: public sealed record ST_SYSTEM_PARAMETER(
-L000267 |     public sealed record ST_SYSTEM_PARAMETER( ⟦EOL⟧
+// 해설 L187: 구문 블록 경계입니다.
+L000187 |     } ⟦EOL⟧
+L000188 |  ⟦EOL⟧
+// 해설 L189: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000189 |     /// <summary>Numeric Setting storage contract; UI labels and execution counts are decoded here.</summary> ⟦EOL⟧
+// 해설 L190: 타입의 구조/상속 선언입니다: public static class CRunOptionSettings
+L000190 |     public static class CRunOptionSettings ⟦EOL⟧
+// 해설 L191: 구문 블록 경계입니다.
+L000191 |     { ⟦EOL⟧
+// 해설 L192: 변수의 초기값을 지정합니다: ZeroDefence = "RUNOPTION_ZERO_DEFENCE_USE"
+L000192 |         public const string ZeroDefence = "RUNOPTION_ZERO_DEFENCE_USE"; ⟦EOL⟧
+// 해설 L193: 변수의 초기값을 지정합니다: CurrentGroup = "RUNOPTION_CURRENT_GROUP"
+L000193 |         public const string CurrentGroup = "RUNOPTION_CURRENT_GROUP"; ⟦EOL⟧
+// 해설 L194: 변수의 초기값을 지정합니다: FollowUp = "RUNOPTION_FOLLOWUP_USE"
+L000194 |         public const string FollowUp = "RUNOPTION_FOLLOWUP_USE"; ⟦EOL⟧
+// 해설 L195: 변수의 초기값을 지정합니다: DistortionGroup0 = "RUNOPTION_DISTORTION_GROUP0_USE"
+L000195 |         public const string DistortionGroup0 = "RUNOPTION_DISTORTION_GROUP0_USE"; ⟦EOL⟧
+// 해설 L196: 변수의 초기값을 지정합니다: DistortionGroup1 = "RUNOPTION_DISTORTION_GROUP1_USE"
+L000196 |         public const string DistortionGroup1 = "RUNOPTION_DISTORTION_GROUP1_USE"; ⟦EOL⟧
+// 해설 L197: 변수의 초기값을 지정합니다: DistortionGroup2 = "RUNOPTION_DISTORTION_GROUP2_USE"
+L000197 |         public const string DistortionGroup2 = "RUNOPTION_DISTORTION_GROUP2_USE"; ⟦EOL⟧
+// 해설 L198: 변수의 초기값을 지정합니다: ReviewMethod = "RUNOPTION_REVIEW_METHOD"
+L000198 |         public const string ReviewMethod = "RUNOPTION_REVIEW_METHOD"; ⟦EOL⟧
+// 해설 L199: 변수의 초기값을 지정합니다: ReviewLine = "RUNOPTION_REVIEW_LINE"
+L000199 |         public const string ReviewLine = "RUNOPTION_REVIEW_LINE"; ⟦EOL⟧
+// 해설 L200: 변수의 초기값을 지정합니다: ImmediateRetry = "RUNOPTION_REVIEW_IMMEDIATE_RETRY"
+L000200 |         public const string ImmediateRetry = "RUNOPTION_REVIEW_IMMEDIATE_RETRY"; ⟦EOL⟧
+// 해설 L201: 변수의 초기값을 지정합니다: RetryCount = "RUNOPTION_REVIEW_RETRY_COUNT"
+L000201 |         public const string RetryCount = "RUNOPTION_REVIEW_RETRY_COUNT"; ⟦EOL⟧
+// 해설 L202: 함수·델리게이트 또는 객체 생성자를 호출합니다: new([ZeroDefence, CurrentGroup, FollowUp, DistortionGroup0, DistortionGroup1, DistortionGroup2, ReviewMethod, ReviewLine, ImmediateRetry, RetryCount], StringComparer.OrdinalIgnoreCase) / 변수의 초기값을 지정합니다: Keys = new([ZeroDefence, CurrentGroup, FollowUp, DistortionGroup0, DistortionGroup1, DistortionGroup2, ReviewMethod, ReviewLine, ImmediateRetry, RetryCount], StringComparer.OrdinalIgnoreCase)
+L000202 |         private static readonly HashSet<string> Keys = new([ZeroDefence, CurrentGroup, FollowUp, DistortionGroup0, DistortionGroup1, DistortionGroup2, ReviewMethod, ReviewLine, ImmediateRetry, RetryCount], StringComparer.OrdinalIgnoreCase); ⟦EOL⟧
+// 해설 L203: 함수·델리게이트 또는 객체 생성자를 호출합니다: Keys.Contains(key)
+L000203 |         public static bool IsKey(string key) => Keys.Contains(key); ⟦EOL⟧
+// 해설 L204: 함수·델리게이트 또는 객체 생성자를 호출합니다: Read(settings.LoadSection(EN_SETTING_TAB.Option)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: settings.LoadSection(EN_SETTING_TAB.Option)
+L000204 |         public static ST_RUN_OPTION_SETTINGS Read(CSettingManager settings) => Read(settings.LoadSection(EN_SETTING_TAB.Option)); ⟦EOL⟧
+// 해설 L205: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS Drilling.Common.Managers.CRunOptionSettings.Read(System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>)
+L000205 |         public static ST_RUN_OPTION_SETTINGS Read(IReadOnlyList<ST_SYSTEM_PARAMETER> parameters) ⟦EOL⟧
+// 해설 L206: 구문 블록 경계입니다 · 소속 Read.
+L000206 |         { ⟦EOL⟧
+// 해설 L207: 함수·델리게이트 또는 객체 생성자를 호출합니다: parameters.Where(p => IsKey(p.Key)).ToDictionary(p => p.Key, p => p.Value, StringComparer.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: parameters.Where(p => IsKey(p.Key)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: IsKey(p.Key) / 지역 변수를 선언합니다: var values = parameters.Where(p => IsKey(p.Key)).ToDictionary(p => p.Key, p => p.Value, StringComparer.OrdinalIgnoreCase); / 변수의 초기값을 지정합니다: values = parameters.Where(p => IsKey(p.Key)).ToDictionary(p => p.Key, p => p.Value, StringComparer.OrdinalIgnoreCase)
+L000207 |             var values = parameters.Where(p => IsKey(p.Key)).ToDictionary(p => p.Key, p => p.Value, StringComparer.OrdinalIgnoreCase); ⟦EOL⟧
+// 해설 L208: 함수·델리게이트 또는 객체 생성자를 호출합니다: new( Number(ZeroDefence, 0, 0, 1) == 1, Number(CurrentGroup, 1, 1, 4), Number(FollowUp, 0, 0, 1) == 1, Number(ReviewMethod, 1, 0, 1), Number(ReviewLine, 0, 0, 3), Number(ImmediateRetry, 0, 0, 1) == 1, Number(RetryCount, … / 호출자에게 값 또는 제어를 반환합니다: return new( Number(ZeroDefence, 0, 0, 1) == 1, Number(CurrentGroup, 1, 1, 4), Number(FollowUp, 0, 0, 1) == 1, Number(ReviewMethod, 1, 0, 1), Number(ReviewLine, 0, 0, 3), Number(ImmediateRetry, 0, 0, 1) == 1, Number(RetryCount, 1,
+L000208 |             return new( ⟦EOL⟧
+// 해설 L209: 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(ZeroDefence, 0, 0, 1)
+L000209 |                 Number(ZeroDefence, 0, 0, 1) == 1,  ⟦EOL⟧
+// 해설 L210: 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(CurrentGroup, 1, 1, 4)
+L000210 |                 Number(CurrentGroup, 1, 1, 4),  ⟦EOL⟧
+// 해설 L211: 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(FollowUp, 0, 0, 1)
+L000211 |                 Number(FollowUp, 0, 0, 1) == 1,  ⟦EOL⟧
+// 해설 L212: 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(ReviewMethod, 1, 0, 1)
+L000212 |                 Number(ReviewMethod, 1, 0, 1),  ⟦EOL⟧
+// 해설 L213: 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(ReviewLine, 0, 0, 3)
+L000213 |                 Number(ReviewLine, 0, 0, 3),  ⟦EOL⟧
+// 해설 L214: 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(ImmediateRetry, 0, 0, 1)
+L000214 |                 Number(ImmediateRetry, 0, 0, 1) == 1,  ⟦EOL⟧
+// 해설 L215: 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(RetryCount, 1, 1, 3)
+L000215 |                 Number(RetryCount, 1, 1, 3) ⟦EOL⟧
+// 해설 L216: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS Drilling.Common.Managers.CRunOptionSettings.Read(System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>)
+L000216 |             ) ⟦EOL⟧
+// 해설 L217: 구문 블록 경계입니다 · 소속 Read.
+L000217 |             { ⟦EOL⟧
+// 해설 L218: 값을 대상에 대입합니다: DistortionGroupMask = Number(DistortionGroup0, 0, 0, 1) | Number(DistortionGroup1, 0, 0, 1) << 1 | Number(DistortionGroup2, 0, 0, 1) << 2 / 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(DistortionGroup0, 0, 0, 1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(DistortionGroup1, 0, 0, 1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(DistortionGroup2, 0, 0, 1)
+L000218 |                 DistortionGroupMask = Number(DistortionGroup0, 0, 0, 1) | Number(DistortionGroup1, 0, 0, 1) << 1 | Number(DistortionGroup2, 0, 0, 1) << 2 ⟦EOL⟧
+// 해설 L219: 구문 블록 경계입니다 · 소속 Read.
+L000219 |             }; ⟦EOL⟧
+// 해설 L220: 선언·서명/매개변수·접근 조건입니다 · int Number(string, int, int, int)
+L000220 |             int Number(string key, int fallback, int min, int max) ⟦EOL⟧
+// 해설 L221: 구문 블록 경계입니다 · 소속 Number.
+L000221 |             { ⟦EOL⟧
+// 해설 L222: 함수·델리게이트 또는 객체 생성자를 호출합니다: values.TryGetValue(key, out var text) / 조건에 따라 분기합니다: if (!values.TryGetValue(key, out var text))
+L000222 |                 if (!values.TryGetValue(key, out var text)) ⟦EOL⟧
+// 해설 L223: 호출자에게 값 또는 제어를 반환합니다: return fallback;
+L000223 |                     return fallback; ⟦EOL⟧
+// 해설 L224: 함수·델리게이트 또는 객체 생성자를 호출합니다: int.TryParse(text, NumberStyles.Integer, CultureInfo.InvariantCulture, out var value) / 조건에 따라 분기합니다: if (int.TryParse(text, NumberStyles.Integer, CultureInfo.InvariantCulture, out var value) && value >= min && value <= max)
+L000224 |                 if (int.TryParse(text, NumberStyles.Integer, CultureInfo.InvariantCulture, out var value) && value >= min && value <= max) ⟦EOL⟧
+// 해설 L225: 호출자에게 값 또는 제어를 반환합니다: return value;
+L000225 |                     return value; ⟦EOL⟧
+// 해설 L226: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"{key}: {min}~{max} 범위의 정수를 입력해 주세요.") / 예외를 발생/전달합니다: throw new InvalidDataException($"{key}: {min}~{max} 범위의 정수를 입력해 주세요.");
+L000226 |                 throw new InvalidDataException($"{key}: {min}~{max} 범위의 정수를 입력해 주세요."); ⟦EOL⟧
+// 해설 L227: 구문 블록 경계입니다 · 소속 Number.
+L000227 |             } ⟦EOL⟧
+// 해설 L228: 구문 블록 경계입니다 · 소속 Read.
+L000228 |         } ⟦EOL⟧
+L000229 |  ⟦EOL⟧
+// 해설 L230: 값별 결과식을 선택합니다: count switch { 1 => 0, 3 => 1, 5 => 2, 7 => 3, _ => throw new ArgumentOutOfRangeException(nameof(count))}
+L000230 |         public static int EncodeLine(int count) => count switch ⟦EOL⟧
+// 해설 L231: 구문 블록 경계입니다 · 소속 EncodeLine.
+L000231 |         { ⟦EOL⟧
+// 해설 L232: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Managers.CRunOptionSettings.EncodeLine(int)
+L000232 |             1 => 0, ⟦EOL⟧
+// 해설 L233: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Managers.CRunOptionSettings.EncodeLine(int)
+L000233 |             3 => 1, ⟦EOL⟧
+// 해설 L234: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Managers.CRunOptionSettings.EncodeLine(int)
+L000234 |             5 => 2, ⟦EOL⟧
+// 해설 L235: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Managers.CRunOptionSettings.EncodeLine(int)
+L000235 |             7 => 3, ⟦EOL⟧
+// 해설 L236: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentOutOfRangeException(nameof(count)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(count) / 예외를 발생/전달합니다: throw new ArgumentOutOfRangeException(nameof(count))
+L000236 |             _ => throw new ArgumentOutOfRangeException(nameof(count))}; ⟦EOL⟧
+// 해설 L237: 구문 블록 경계입니다.
+L000237 |     } ⟦EOL⟧
+L000238 |  ⟦EOL⟧
+// 해설 L239: 타입의 구조/상속 선언입니다: public sealed record ST_RUN_OPTION_SETTINGS(bool ZeroDefence, int CurrentGroup, bool FollowUp, int ReviewMethod, int ReviewLineIndex, bool ImmediateRetry, int RetryCount)
+L000239 |     public sealed record ST_RUN_OPTION_SETTINGS(bool ZeroDefence, int CurrentGroup, bool FollowUp, int ReviewMethod, int ReviewLineIndex, bool ImmediateRetry, int RetryCount) ⟦EOL⟧
+// 해설 L240: 구문 블록 경계입니다.
+L000240 |     { ⟦EOL⟧
+// 해설 L241: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS.DistortionGroupMask
+L000241 |         public int DistortionGroupMask { get; init; } ⟦EOL⟧
+// 해설 L242: 함수·델리게이트 또는 객체 생성자를 호출합니다: Enumerable.Range(0, 3).Where(index => (DistortionGroupMask & (1 << index)) != 0).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Enumerable.Range(0, 3).Where(index => (DistortionGroupMask & (1 << index)) != 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Enumerable.Range(0, 3)
+L000242 |         public IReadOnlyList<int> DistortionGroups => Enumerable.Range(0, 3).Where(index => (DistortionGroupMask & (1 << index)) != 0).ToArray(); ⟦EOL⟧
+// 해설 L243: 값별 결과식을 선택합니다: ReviewLineIndex switch { 0 => 1, 1 => 3, 2 => 5, 3 => 7, _ => throw new InvalidDataException("Review Line 설정 오류")}
+L000243 |         public int ReviewLineCount => ReviewLineIndex switch ⟦EOL⟧
+// 해설 L244: 구문 블록 경계입니다 · 소속 ReviewLineCount.
+L000244 |         { ⟦EOL⟧
+// 해설 L245: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS.ReviewLineCount
+L000245 |             0 => 1, ⟦EOL⟧
+// 해설 L246: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS.ReviewLineCount
+L000246 |             1 => 3, ⟦EOL⟧
+// 해설 L247: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS.ReviewLineCount
+L000247 |             2 => 5, ⟦EOL⟧
+// 해설 L248: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS.ReviewLineCount
+L000248 |             3 => 7, ⟦EOL⟧
+// 해설 L249: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("Review Line 설정 오류") / 예외를 발생/전달합니다: throw new InvalidDataException("Review Line 설정 오류")
+L000249 |             _ => throw new InvalidDataException("Review Line 설정 오류")}; ⟦EOL⟧
+// 해설 L250: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(ReviewLineCount, ReviewMethod == 0 ? EN_FINE_INSPECTION_METHOD.PtoP : EN_FINE_INSPECTION_METHOD.Flying, RetryCount, ImmediateRetry) / 조건에 따라 결과식을 선택합니다: ReviewMethod == 0 ? EN_FINE_INSPECTION_METHOD.PtoP : EN_FINE_INSPECTION_METHOD.Flying
+L000250 |         public ST_AUTO_REVIEW_OPTIONS ReviewOptions => new(ReviewLineCount, ReviewMethod == 0 ? EN_FINE_INSPECTION_METHOD.PtoP : EN_FINE_INSPECTION_METHOD.Flying, RetryCount, ImmediateRetry); ⟦EOL⟧
+// 해설 L251: 구문 블록 경계입니다.
+L000251 |     } ⟦EOL⟧
+L000252 |  ⟦EOL⟧
+// 해설 L253: 타입의 구조/상속 선언입니다: public enum EN_SETTING_TAB
+L000253 |     public enum EN_SETTING_TAB ⟦EOL⟧
+// 해설 L254: 구문 블록 경계입니다.
+L000254 |     { ⟦EOL⟧
+// 해설 L255: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Managers.EN_SETTING_TAB.Option
+L000255 |         Option, ⟦EOL⟧
+// 해설 L256: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Managers.EN_SETTING_TAB.Interface
+L000256 |         Interface, ⟦EOL⟧
+// 해설 L257: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Managers.EN_SETTING_TAB.Io
+L000257 |         Io, ⟦EOL⟧
+// 해설 L258: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Managers.EN_SETTING_TAB.Motor
+L000258 |         Motor, ⟦EOL⟧
+// 해설 L259: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Managers.EN_SETTING_TAB.Alarm
+L000259 |         Alarm ⟦EOL⟧
+// 해설 L260: 구문 블록 경계입니다.
+L000260 |     } ⟦EOL⟧
+L000261 |  ⟦EOL⟧
+// 해설 L262: 타입의 구조/상속 선언입니다: public sealed record ST_SYSTEM_PARAMETER(
+L000262 |     public sealed record ST_SYSTEM_PARAMETER( ⟦EOL⟧
+// 해설 L263: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000263 |         EN_SETTING_TAB Section,  ⟦EOL⟧
+// 해설 L264: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000264 |         string Name,  ⟦EOL⟧
+// 해설 L265: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000265 |         string Value,  ⟦EOL⟧
+// 해설 L266: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000266 |         string Unit,  ⟦EOL⟧
+// 해설 L267: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000267 |         string Description,  ⟦EOL⟧
 // 해설 L268: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000268 |         EN_SETTING_TAB Section,  ⟦EOL⟧
+L000268 |         string Group = "",  ⟦EOL⟧
 // 해설 L269: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000269 |         string Name,  ⟦EOL⟧
+L000269 |         string Key = "",  ⟦EOL⟧
 // 해설 L270: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000270 |         string Value,  ⟦EOL⟧
+L000270 |         string DefaultValue = "",  ⟦EOL⟧
 // 해설 L271: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000271 |         string Unit,  ⟦EOL⟧
+L000271 |         EN_RECIPE_DATA_TYPE DataType = EN_RECIPE_DATA_TYPE.String,  ⟦EOL⟧
 // 해설 L272: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000272 |         string Description,  ⟦EOL⟧
+L000272 |         double Min = 0.0,  ⟦EOL⟧
 // 해설 L273: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000273 |         string Group = "",  ⟦EOL⟧
+L000273 |         double Max = 0.0,  ⟦EOL⟧
 // 해설 L274: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000274 |         string Key = "",  ⟦EOL⟧
+L000274 |         bool Show = true,  ⟦EOL⟧
 // 해설 L275: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000275 |         string DefaultValue = "",  ⟦EOL⟧
+L000275 |         bool Use = true,  ⟦EOL⟧
 // 해설 L276: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000276 |         EN_RECIPE_DATA_TYPE DataType = EN_RECIPE_DATA_TYPE.String,  ⟦EOL⟧
+L000276 |         int DisplayOrder = 0,  ⟦EOL⟧
 // 해설 L277: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000277 |         double Min = 0.0,  ⟦EOL⟧
+L000277 |         IReadOnlyDictionary<string, string>? Extra = null ⟦EOL⟧
 // 해설 L278: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000278 |         double Max = 0.0,  ⟦EOL⟧
-// 해설 L279: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000279 |         bool Show = true,  ⟦EOL⟧
-// 해설 L280: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000280 |         bool Use = true,  ⟦EOL⟧
-// 해설 L281: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000281 |         int DisplayOrder = 0,  ⟦EOL⟧
-// 해설 L282: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000282 |         IReadOnlyDictionary<string, string>? Extra = null ⟦EOL⟧
-// 해설 L283: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000283 |     ); ⟦EOL⟧
-// 해설 L284: 타입의 구조/상속 선언입니다: public sealed record ST_SETTING_HISTORY(DateTimeOffset ChangedAt, EN_SETTING_TAB Section, string ParameterName, string OldValue, string NewValue, string OperatorId, string Action);
-L000284 |     public sealed record ST_SETTING_HISTORY(DateTimeOffset ChangedAt, EN_SETTING_TAB Section, string ParameterName, string OldValue, string NewValue, string OperatorId, string Action); ⟦EOL⟧
-// 해설 L285: 타입의 구조/상속 선언입니다: public abstract class CSettingFileBase
-L000285 |     public abstract class CSettingFileBase ⟦EOL⟧
-// 해설 L286: 구문 블록 경계입니다.
-L000286 |     { ⟦EOL⟧
-// 해설 L287: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER> Drilling.Common.Managers.CSettingFileBase.Load(Drilling.Common.Managers.EN_SETTING_TAB, System.Threading.CancellationToken)
-L000287 |         public abstract IReadOnlyList<ST_SYSTEM_PARAMETER> Load(EN_SETTING_TAB section, CancellationToken cancellationToken = default); ⟦EOL⟧
-// 해설 L288: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Managers.CSettingFileBase.Save(Drilling.Common.Managers.EN_SETTING_TAB, System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>, System.Threading.Cancellation
-L000288 |         public abstract void Save(EN_SETTING_TAB section, IReadOnlyList<ST_SYSTEM_PARAMETER> parameters, CancellationToken cancellationToken = default); ⟦EOL⟧
-// 해설 L289: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SETTING_HISTORY> Drilling.Common.Managers.CSettingFileBase.LoadHistory(Drilling.Common.Managers.EN_SETTING_TAB, System.Threading.Cancellation
-L000289 |         public abstract IReadOnlyList<ST_SETTING_HISTORY> LoadHistory(EN_SETTING_TAB section, CancellationToken cancellationToken = default); ⟦EOL⟧
-// 해설 L290: 구문 블록 경계입니다.
-L000290 |     } ⟦EOL⟧
-L000291 |  ⟦EOL⟧
-// 해설 L292: 타입의 구조/상속 선언입니다: public abstract class CInterfaceFileBase
-L000292 |     public abstract class CInterfaceFileBase ⟦EOL⟧
-// 해설 L293: 구문 블록 경계입니다.
-L000293 |     { ⟦EOL⟧
-// 해설 L294: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA> Drilling.Common.Managers.CInterfaceFileBase.LoadAll(System.Threading.CancellationToken)
-L000294 |         public abstract IReadOnlyList<ST_INTERFACE_DATA> LoadAll(CancellationToken cancellationToken = default); ⟦EOL⟧
-// 해설 L295: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Managers.CInterfaceFileBase.SaveAll(System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA>, System.Threading.CancellationToken)
-L000295 |         public abstract void SaveAll(IReadOnlyList<ST_INTERFACE_DATA> interfaces, CancellationToken cancellationToken = default); ⟦EOL⟧
-// 해설 L296: 구문 블록 경계입니다.
-L000296 |     } ⟦EOL⟧
-// 해설 L297: 구문 블록 경계입니다.
-L000297 | } ⟦EOL⟧
+L000278 |     ); ⟦EOL⟧
+// 해설 L279: 타입의 구조/상속 선언입니다: public sealed record ST_SETTING_HISTORY(DateTimeOffset ChangedAt, EN_SETTING_TAB Section, string ParameterName, string OldValue, string NewValue, string OperatorId, string Action);
+L000279 |     public sealed record ST_SETTING_HISTORY(DateTimeOffset ChangedAt, EN_SETTING_TAB Section, string ParameterName, string OldValue, string NewValue, string OperatorId, string Action); ⟦EOL⟧
+// 해설 L280: 타입의 구조/상속 선언입니다: public abstract class CSettingFileBase
+L000280 |     public abstract class CSettingFileBase ⟦EOL⟧
+// 해설 L281: 구문 블록 경계입니다.
+L000281 |     { ⟦EOL⟧
+// 해설 L282: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER> Drilling.Common.Managers.CSettingFileBase.Load(Drilling.Common.Managers.EN_SETTING_TAB, System.Threading.CancellationToken)
+L000282 |         public abstract IReadOnlyList<ST_SYSTEM_PARAMETER> Load(EN_SETTING_TAB section, CancellationToken cancellationToken = default); ⟦EOL⟧
+// 해설 L283: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Managers.CSettingFileBase.Save(Drilling.Common.Managers.EN_SETTING_TAB, System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>, System.Threading.Cancellation
+L000283 |         public abstract void Save(EN_SETTING_TAB section, IReadOnlyList<ST_SYSTEM_PARAMETER> parameters, CancellationToken cancellationToken = default); ⟦EOL⟧
+// 해설 L284: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SETTING_HISTORY> Drilling.Common.Managers.CSettingFileBase.LoadHistory(Drilling.Common.Managers.EN_SETTING_TAB, System.Threading.Cancellation
+L000284 |         public abstract IReadOnlyList<ST_SETTING_HISTORY> LoadHistory(EN_SETTING_TAB section, CancellationToken cancellationToken = default); ⟦EOL⟧
+// 해설 L285: 구문 블록 경계입니다.
+L000285 |     } ⟦EOL⟧
+L000286 |  ⟦EOL⟧
+// 해설 L287: 타입의 구조/상속 선언입니다: public abstract class CInterfaceFileBase
+L000287 |     public abstract class CInterfaceFileBase ⟦EOL⟧
+// 해설 L288: 구문 블록 경계입니다.
+L000288 |     { ⟦EOL⟧
+// 해설 L289: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA> Drilling.Common.Managers.CInterfaceFileBase.LoadAll(System.Threading.CancellationToken)
+L000289 |         public abstract IReadOnlyList<ST_INTERFACE_DATA> LoadAll(CancellationToken cancellationToken = default); ⟦EOL⟧
+// 해설 L290: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Managers.CInterfaceFileBase.SaveAll(System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA>, System.Threading.CancellationToken)
+L000290 |         public abstract void SaveAll(IReadOnlyList<ST_INTERFACE_DATA> interfaces, CancellationToken cancellationToken = default); ⟦EOL⟧
+// 해설 L291: 구문 블록 경계입니다.
+L000291 |     } ⟦EOL⟧
+// 해설 L292: 구문 블록 경계입니다.
+L000292 | } ⟦EOL⟧

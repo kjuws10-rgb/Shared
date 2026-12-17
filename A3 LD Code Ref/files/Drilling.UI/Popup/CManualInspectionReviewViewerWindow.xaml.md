@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
-| 원본 SHA256 | 68f36dbbe28388719eb05cb762dccc9f8bc418944cf2168c12c4c44dba7352b8 |
+| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
+| 원본 SHA256 | 51b5bead52230ade49a9e51bbcba21036394992f1a170e7a0968c75a42e14616 |
 | 파일 분류 | code |
-| 원본 크기/행 | 14,288 bytes / 220 physical lines |
+| 원본 크기/행 | 15,032 bytes / 230 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -24,7 +24,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | 코드 비하인드 후보 | Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs |
 | 이름 있는 요소 | GlassPreviewViewport |
 | 이벤트 개수 | 3 |
-| Binding 표현 개수 | 24 |
+| Binding 표현 개수 | 26 |
 
 이름 있는 요소는 WPF가 필드를 생성할 수 있는 XAML 선언입니다. 문서 추출기는 WPF 생성 코드를 만들거나 로드하지 않으므로 C# 원문 멤버 수에 합산하지 않습니다.
 
@@ -59,11 +59,13 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | {Binding ShotRows} | L163–163 |
 | {Binding HasShotRows} | L174–174 |
 | {Binding ReviewViewerCamera} | L189–189 |
-| {Binding StageY} | L199–199 |
-| {Binding StageYSpeed} | L203–203 |
-| {Binding ReviewX} | L207–207 |
-| {Binding ReviewXSpeed} | L211–211 |
-| {Binding Mode} | L213–213 |
+| {Binding StageY} | L201–201 |
+| {Binding StageYF} | L205–205 |
+| {Binding StageYSpeed} | L209–209 |
+| {Binding ReviewX} | L213–213 |
+| {Binding ReviewXF} | L217–217 |
+| {Binding ReviewXSpeed} | L221–221 |
+| {Binding Mode} | L223–223 |
 
 ## 원문 전체 주석 해설본
 

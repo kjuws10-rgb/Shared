@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
+| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
 | 원본 SHA256 | afd3212f1e713ceb712a4da4c3e2a9e09af6fccd84386c951337c684e2bfe4e2 |
 | 파일 분류 | code |
 | 원본 크기/행 | 13,267 bytes / 339 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -54,7 +54,7 @@
 
 ### MethodDeclaration `ControllerAxisMismatchTitle` · L8–9
 
-[Drilling.Common/Automation/CScannerAxisConfiguration.cs:8–9](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L8-L9)
+[Drilling.Common/Automation/CScannerAxisConfiguration.cs:8–9](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L8-L9)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -73,14 +73,14 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L27-L27) | ControllerAxisMismatchTitle | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:355–355](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L355-L355) | CScannerAxisConfiguration.ControllerAxisMismatchTitle | False |
+| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L27-L27) | ControllerAxisMismatchTitle | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:334–334](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L334-L334) | CScannerAxisConfiguration.ControllerAxisMismatchTitle | False |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
 ### MethodDeclaration `GetControllerAxisMismatch` · L11–29
 
-[Drilling.Common/Automation/CScannerAxisConfiguration.cs:11–29](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L11-L29)
+[Drilling.Common/Automation/CScannerAxisConfiguration.cs:11–29](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L11-L29)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -101,7 +101,7 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CManager.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CManager.cs#L104-L104) | CScannerAxisConfiguration.GetControllerAxisMismatch | False |
+| [Drilling.Common/Managers/CManager.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Managers/CManager.cs#L104-L104) | CScannerAxisConfiguration.GetControllerAxisMismatch | False |
 
 호출하는 대상과 해석 범위:
 
@@ -163,7 +163,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildAxisDefinitions` · L31–50
 
-[Drilling.Common/Automation/CScannerAxisConfiguration.cs:31–50](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L31-L50)
+[Drilling.Common/Automation/CScannerAxisConfiguration.cs:31–50](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L31-L50)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -183,11 +183,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Alarm/CAlarmManager.cs:609–609](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Alarm/CAlarmManager.cs#L609-L609) | CScannerAxisConfiguration.BuildAxisDefinitions | False |
-| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L16-L16) | BuildAxisDefinitions | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:261–261](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/CPowerMeasureRun.cs#L261-L261) | CScannerAxisConfiguration.BuildAxisDefinitions | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3830–3830](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3830-L3830) | CScannerAxisConfiguration.BuildAxisDefinitions | False |
-| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:121–121](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L121-L121) | CScannerAxisConfiguration.BuildAxisDefinitions | False |
+| [Drilling.Common/Alarm/CAlarmManager.cs:646–646](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Alarm/CAlarmManager.cs#L646-L646) | CScannerAxisConfiguration.BuildAxisDefinitions | False |
+| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L16-L16) | BuildAxisDefinitions | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:363–363](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureRun.cs#L363-L363) | CScannerAxisConfiguration.BuildAxisDefinitions | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3832–3832](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3832-L3832) | CScannerAxisConfiguration.BuildAxisDefinitions | False |
+| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:121–121](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L121-L121) | CScannerAxisConfiguration.BuildAxisDefinitions | False |
 
 호출하는 대상과 해석 범위:
 
@@ -248,7 +248,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildAxisDefinitions` · L52–71
 
-[Drilling.Common/Automation/CScannerAxisConfiguration.cs:52–71](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L52-L71)
+[Drilling.Common/Automation/CScannerAxisConfiguration.cs:52–71](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L52-L71)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -268,8 +268,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/InterLock/CInterLockManager.cs:131–131](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/InterLock/CInterLockManager.cs#L131-L131) | CScannerAxisConfiguration.BuildAxisDefinitions | False |
-| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:124–124](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L124-L124) | CScannerAxisConfiguration.BuildAxisDefinitions | False |
+| [Drilling.Common/InterLock/CInterLockManager.cs:210–210](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/InterLock/CInterLockManager.cs#L210-L210) | CScannerAxisConfiguration.BuildAxisDefinitions | False |
+| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:124–124](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L124-L124) | CScannerAxisConfiguration.BuildAxisDefinitions | False |
 
 호출하는 대상과 해석 범위:
 
@@ -330,7 +330,7 @@ flowchart TD
 
 ### MethodDeclaration `AppendScannerZAxisDefinition` · L73–83
 
-[Drilling.Common/Automation/CScannerAxisConfiguration.cs:73–83](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L73-L83)
+[Drilling.Common/Automation/CScannerAxisConfiguration.cs:73–83](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L73-L83)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -353,7 +353,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:48–48](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L48-L48) | AppendScannerZAxisDefinition | False |
+| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:48–48](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L48-L48) | AppendScannerZAxisDefinition | False |
 
 호출하는 대상과 해석 범위:
 
@@ -394,7 +394,7 @@ flowchart TD
 
 ### MethodDeclaration `AppendScannerZAxisDefinition` · L85–95
 
-[Drilling.Common/Automation/CScannerAxisConfiguration.cs:85–95](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L85-L95)
+[Drilling.Common/Automation/CScannerAxisConfiguration.cs:85–95](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L85-L95)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -417,7 +417,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L69-L69) | AppendScannerZAxisDefinition | False |
+| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L69-L69) | AppendScannerZAxisDefinition | False |
 
 호출하는 대상과 해석 범위:
 
@@ -458,7 +458,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateUnusedAxisDefinition` · L97–100
 
-[Drilling.Common/Automation/CScannerAxisConfiguration.cs:97–100](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L97-L100)
+[Drilling.Common/Automation/CScannerAxisConfiguration.cs:97–100](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L97-L100)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -480,8 +480,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L77-L77) | CreateUnusedAxisDefinition | False |
-| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L89-L89) | CreateUnusedAxisDefinition | False |
+| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L77-L77) | CreateUnusedAxisDefinition | False |
+| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L89-L89) | CreateUnusedAxisDefinition | False |
 
 호출하는 대상과 해석 범위:
 
@@ -500,7 +500,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateAxisDefinition` · L102–112
 
-[Drilling.Common/Automation/CScannerAxisConfiguration.cs:102–112](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L102-L112)
+[Drilling.Common/Automation/CScannerAxisConfiguration.cs:102–112](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L102-L112)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -524,12 +524,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L45-L45) | CreateAxisDefinition | False |
-| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L46-L46) | CreateAxisDefinition | False |
-| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L66-L66) | CreateAxisDefinition | False |
-| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L67-L67) | CreateAxisDefinition | False |
-| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L82-L82) | CreateAxisDefinition | False |
-| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L94-L94) | CreateAxisDefinition | False |
+| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L45-L45) | CreateAxisDefinition | False |
+| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L46-L46) | CreateAxisDefinition | False |
+| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L66-L66) | CreateAxisDefinition | False |
+| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L67-L67) | CreateAxisDefinition | False |
+| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L82-L82) | CreateAxisDefinition | False |
+| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L94-L94) | CreateAxisDefinition | False |
 
 호출하는 대상과 해석 범위:
 
@@ -571,7 +571,7 @@ flowchart TD
 
 ### MethodDeclaration `ValidateConfiguredAxisName` · L114–132
 
-[Drilling.Common/Automation/CScannerAxisConfiguration.cs:114–132](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L114-L132)
+[Drilling.Common/Automation/CScannerAxisConfiguration.cs:114–132](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L114-L132)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -592,7 +592,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L105-L105) | ValidateConfiguredAxisName | False |
+| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L105-L105) | ValidateConfiguredAxisName | False |
 
 호출하는 대상과 해석 범위:
 
@@ -636,7 +636,7 @@ flowchart TD
 
 ### MethodDeclaration `IsAllAsciiDigits` · L134–150
 
-[Drilling.Common/Automation/CScannerAxisConfiguration.cs:134–150](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L134-L150)
+[Drilling.Common/Automation/CScannerAxisConfiguration.cs:134–150](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L134-L150)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -655,7 +655,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:121–121](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L121-L121) | IsAllAsciiDigits | False |
+| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:121–121](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L121-L121) | IsAllAsciiDigits | False |
 
 호출하는 대상과 해석 범위:
 
@@ -692,7 +692,7 @@ flowchart TD
 
 ### MethodDeclaration `IsAutomationAxisName` · L152–168
 
-[Drilling.Common/Automation/CScannerAxisConfiguration.cs:152–168](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L152-L168)
+[Drilling.Common/Automation/CScannerAxisConfiguration.cs:152–168](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L152-L168)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -711,7 +711,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L126-L126) | IsAutomationAxisName | False |
+| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L126-L126) | IsAutomationAxisName | False |
 
 호출하는 대상과 해석 범위:
 
@@ -752,7 +752,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildEnabledHeadNumbers` · L170–182
 
-[Drilling.Common/Automation/CScannerAxisConfiguration.cs:170–182](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L170-L182)
+[Drilling.Common/Automation/CScannerAxisConfiguration.cs:170–182](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L170-L182)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -772,8 +772,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L15-L15) | BuildEnabledHeadNumbers | False |
-| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L127-L127) | CScannerAxisConfiguration.BuildEnabledHeadNumbers | False |
+| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L15-L15) | BuildEnabledHeadNumbers | False |
+| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L127-L127) | CScannerAxisConfiguration.BuildEnabledHeadNumbers | False |
 
 호출하는 대상과 해석 범위:
 
@@ -812,7 +812,7 @@ flowchart TD
 
 ### MethodDeclaration `IsHeadEnabled` · L184–187
 
-[Drilling.Common/Automation/CScannerAxisConfiguration.cs:184–187](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L184-L187)
+[Drilling.Common/Automation/CScannerAxisConfiguration.cs:184–187](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L184-L187)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -832,10 +832,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L34-L34) | IsHeadEnabled | False |
-| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:175–175](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L175-L175) | IsHeadEnabled | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:259–259](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/CPowerMeasureRun.cs#L259-L259) | CScannerAxisConfiguration.IsHeadEnabled | False |
-| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:130–130](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L130-L130) | CScannerAxisConfiguration.IsHeadEnabled | False |
+| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L34-L34) | IsHeadEnabled | False |
+| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:175–175](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L175-L175) | IsHeadEnabled | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:361–361](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureRun.cs#L361-L361) | CScannerAxisConfiguration.IsHeadEnabled | False |
+| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:130–130](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L130-L130) | CScannerAxisConfiguration.IsHeadEnabled | False |
 
 호출하는 대상과 해석 범위:
 
@@ -854,7 +854,7 @@ flowchart TD
 
 ### MethodDeclaration `IsHeadEnabled` · L189–192
 
-[Drilling.Common/Automation/CScannerAxisConfiguration.cs:189–192](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L189-L192)
+[Drilling.Common/Automation/CScannerAxisConfiguration.cs:189–192](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L189-L192)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -874,9 +874,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L55-L55) | IsHeadEnabled | False |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:269–269](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L269-L269) | CScannerAxisConfiguration.IsHeadEnabled | False |
-| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:133–133](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L133-L133) | CScannerAxisConfiguration.IsHeadEnabled | False |
+| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L55-L55) | IsHeadEnabled | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:269–269](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L269-L269) | CScannerAxisConfiguration.IsHeadEnabled | False |
+| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:133–133](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L133-L133) | CScannerAxisConfiguration.IsHeadEnabled | False |
 
 호출하는 대상과 해석 범위:
 
@@ -895,7 +895,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadHeadSettingText` · L194–215
 
-[Drilling.Common/Automation/CScannerAxisConfiguration.cs:194–215](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L194-L215)
+[Drilling.Common/Automation/CScannerAxisConfiguration.cs:194–215](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L194-L215)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -917,9 +917,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L40-L40) | ReadHeadSettingText | False |
-| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L41-L41) | ReadHeadSettingText | False |
-| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L81-L81) | ReadHeadSettingText | False |
+| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L40-L40) | ReadHeadSettingText | False |
+| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L41-L41) | ReadHeadSettingText | False |
+| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L81-L81) | ReadHeadSettingText | False |
 
 호출하는 대상과 해석 범위:
 
@@ -969,7 +969,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadHeadSettingBool` · L217–245
 
-[Drilling.Common/Automation/CScannerAxisConfiguration.cs:217–245](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L217-L245)
+[Drilling.Common/Automation/CScannerAxisConfiguration.cs:217–245](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L217-L245)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -991,8 +991,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L75-L75) | ReadHeadSettingBool | False |
-| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:186–186](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L186-L186) | ReadHeadSettingBool | False |
+| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L75-L75) | ReadHeadSettingBool | False |
+| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:186–186](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L186-L186) | ReadHeadSettingBool | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1048,7 +1048,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadHeadSettingInt` · L247–268
 
-[Drilling.Common/Automation/CScannerAxisConfiguration.cs:247–268](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L247-L268)
+[Drilling.Common/Automation/CScannerAxisConfiguration.cs:247–268](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L247-L268)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1070,8 +1070,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L39-L39) | ReadHeadSettingInt | False |
-| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L42-L42) | ReadHeadSettingInt | False |
+| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L39-L39) | ReadHeadSettingInt | False |
+| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L42-L42) | ReadHeadSettingInt | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1119,7 +1119,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadHeadSettingText` · L270–283
 
-[Drilling.Common/Automation/CScannerAxisConfiguration.cs:270–283](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L270-L283)
+[Drilling.Common/Automation/CScannerAxisConfiguration.cs:270–283](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L270-L283)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1141,9 +1141,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:61–61](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L61-L61) | ReadHeadSettingText | False |
-| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L62-L62) | ReadHeadSettingText | False |
-| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L93-L93) | ReadHeadSettingText | False |
+| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:61–61](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L61-L61) | ReadHeadSettingText | False |
+| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L62-L62) | ReadHeadSettingText | False |
+| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L93-L93) | ReadHeadSettingText | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1184,7 +1184,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadHeadSettingBool` · L285–310
 
-[Drilling.Common/Automation/CScannerAxisConfiguration.cs:285–310](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L285-L310)
+[Drilling.Common/Automation/CScannerAxisConfiguration.cs:285–310](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L285-L310)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1206,8 +1206,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L87-L87) | ReadHeadSettingBool | False |
-| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L191-L191) | ReadHeadSettingBool | False |
+| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L87-L87) | ReadHeadSettingBool | False |
+| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L191-L191) | ReadHeadSettingBool | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1258,7 +1258,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadHeadSettingInt` · L312–325
 
-[Drilling.Common/Automation/CScannerAxisConfiguration.cs:312–325](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L312-L325)
+[Drilling.Common/Automation/CScannerAxisConfiguration.cs:312–325](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L312-L325)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1280,8 +1280,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:60–60](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L60-L60) | ReadHeadSettingInt | False |
-| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:63–63](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L63-L63) | ReadHeadSettingInt | False |
+| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:60–60](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L60-L60) | ReadHeadSettingInt | False |
+| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:63–63](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L63-L63) | ReadHeadSettingInt | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1320,7 +1320,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeHeadNo` · L327–327
 
-[Drilling.Common/Automation/CScannerAxisConfiguration.cs:327–327](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L327-L327)
+[Drilling.Common/Automation/CScannerAxisConfiguration.cs:327–327](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L327-L327)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1339,8 +1339,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L33-L33) | NormalizeHeadNo | False |
-| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:54–54](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L54-L54) | NormalizeHeadNo | False |
+| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L33-L33) | NormalizeHeadNo | False |
+| [Drilling.Common/Automation/CScannerAxisConfiguration.cs:54–54](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L54-L54) | NormalizeHeadNo | False |
 
 호출하는 대상과 해석 범위:
 

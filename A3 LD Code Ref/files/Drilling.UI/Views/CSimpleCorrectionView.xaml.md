@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
-| 원본 SHA256 | 5425655e3db541303168239d60bba5ccd9536438b10d2687c731600d3231700a |
+| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
+| 원본 SHA256 | c62c758465051a65e91474a12e861cc5089b13acace474b488678a9fbd3c12a2 |
 | 파일 분류 | code |
-| 원본 크기/행 | 41,600 bytes / 371 physical lines |
+| 원본 크기/행 | 42,276 bytes / 373 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CSimpleCorrectionView.xaml) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CSimpleCorrectionView.xaml) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -24,7 +24,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | 코드 비하인드 후보 | Drilling.UI/Views/CSimpleCorrectionView.xaml.cs |
 | 이름 있는 요소 | StatusColorBorder, RoughCardBlink, SimplePreviewPanel, SimpleGlassViewport, SimplePreviewScroll, SimpleFirstShotCallouts, CalloutMarker, CalloutLeader, CalloutLabel, RoughPreviewBlink, SimpleCellViewport, SimpleCurrentRecipePanel, SimpleHeadSelectPanel, SimpleCorrectionPanel, SimpleCorrectionScroll |
 | 이벤트 개수 | 5 |
-| Binding 표현 개수 | 125 |
+| Binding 표현 개수 | 127 |
 
 이름 있는 요소는 WPF가 필드를 생성할 수 있는 XAML 선언입니다. 문서 추출기는 WPF 생성 코드를 만들거나 로드하지 않으므로 C# 원문 멤버 수에 합산하지 않습니다.
 
@@ -42,17 +42,17 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | RoughPreviewBlink | L139–139 |
 | SimpleCellViewport | L159–159 |
 | SimpleCurrentRecipePanel | L214–214 |
-| SimpleHeadSelectPanel | L232–232 |
-| SimpleCorrectionPanel | L264–264 |
-| SimpleCorrectionScroll | L268–268 |
+| SimpleHeadSelectPanel | L234–234 |
+| SimpleCorrectionPanel | L266–266 |
+| SimpleCorrectionScroll | L270–270 |
 
 | 이벤트 | 핸들러 이름 | 원본 범위 | 해석 |
 | --- | --- | --- | --- |
 | SizeChanged | PreviewSizeChanged | L77–77 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
 | ScrollChanged | PreviewScrollChanged | L77–77 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
 | MouseLeftButtonUp | SelectRepresentativeShot | L173–173 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| PreviewMouseLeftButtonDown | OpenCorrectionInput | L283–283 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
 | PreviewMouseLeftButtonDown | OpenCorrectionInput | L285–285 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| PreviewMouseLeftButtonDown | OpenCorrectionInput | L287–287 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
 
 | Binding 표현 | 원본 범위 |
 | --- | --- |
@@ -132,55 +132,57 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | {Binding ErrorText} | L222–222 |
 | {Binding IsRough, Converter={StaticResource BooleanToVisibilityConverter}} | L224–224 |
 | {Binding Inspection.StageY} | L226–226 |
-| {Binding Inspection.ReviewX} | L227–227 |
-| {Binding Inspection.Mode} | L228–228 |
-| {Binding HeadSelectionTitle} | L234–234 |
-| {Binding HeadSelections} | L235–235 |
-| {Binding SelectScopeCommand} | L242–242 |
-| {Binding IsHeadScope} | L244–244 |
-| {Binding SelectScopeCommand} | L250–250 |
-| {Binding IsHeadCellScope} | L252–252 |
-| {Binding IsRough, Converter={StaticResource BooleanToVisibilityConverter}} | L258–258 |
-| {Binding Inspection.BeamNumbers} | L260–260 |
-| {Binding Inspection.SelectedBeam, Mode=TwoWay} | L260–260 |
-| {Binding Inspection.CanConfigure} | L260–260 |
-| {Binding IsSimple, Converter={StaticResource BooleanToVisibilityConverter}} | L268–268 |
-| {Binding CorrectionRows} | L269–269 |
-| {Binding Title} | L275–275 |
-| {Binding CurrentX} | L279–279 |
-| {Binding CurrentY} | L280–280 |
-| {Binding InputX, Mode=OneWay} | L282–282 |
-| {Binding InputY, Mode=OneWay} | L284–284 |
-| {Binding IsSimple, Converter={StaticResource BooleanToVisibilityConverter}} | L291–291 |
-| {Binding CorrectionEmptyText} | L292–292 |
-| {Binding CorrectionEmptyVisibility} | L292–292 |
-| {Binding IsRough, Converter={StaticResource BooleanToVisibilityConverter}} | L295–295 |
-| {Binding Inspection.Summary} | L297–297 |
-| {Binding Inspection.Rows} | L299–299 |
-| {Binding Title} | L305–305 |
-| {Binding State} | L306–306 |
-| {Binding ReviewX, StringFormat='X {0}'} | L308–308 |
-| {Binding StageY, StringFormat='Y {0}'} | L309–309 |
-| {Binding CurrentX} | L311–311 |
-| {Binding CurrentY} | L312–312 |
-| {Binding DeltaX} | L314–314 |
-| {Binding DeltaY} | L315–315 |
-| {Binding ConvertedX} | L317–317 |
-| {Binding ConvertedY} | L318–318 |
-| {Binding IsRough, Converter={StaticResource BooleanToVisibilityConverter}} | L325–325 |
-| {Binding Inspection.Status} | L326–326 |
-| {Binding OffsetActionCommand} | L328–328 |
-| {Binding OffsetActionCommand} | L329–329 |
-| {Binding OffsetActionCommand} | L345–345 |
-| {Binding OffsetActionCommand} | L348–348 |
-| {Binding OffsetActionCommand} | L349–349 |
+| {Binding Inspection.StageYF} | L227–227 |
+| {Binding Inspection.ReviewX} | L228–228 |
+| {Binding Inspection.ReviewXF} | L229–229 |
+| {Binding Inspection.Mode} | L230–230 |
+| {Binding HeadSelectionTitle} | L236–236 |
+| {Binding HeadSelections} | L237–237 |
+| {Binding SelectScopeCommand} | L244–244 |
+| {Binding IsHeadScope} | L246–246 |
+| {Binding SelectScopeCommand} | L252–252 |
+| {Binding IsHeadCellScope} | L254–254 |
+| {Binding IsRough, Converter={StaticResource BooleanToVisibilityConverter}} | L260–260 |
+| {Binding Inspection.BeamNumbers} | L262–262 |
+| {Binding Inspection.SelectedBeam, Mode=TwoWay} | L262–262 |
+| {Binding Inspection.CanConfigure} | L262–262 |
+| {Binding IsSimple, Converter={StaticResource BooleanToVisibilityConverter}} | L270–270 |
+| {Binding CorrectionRows} | L271–271 |
+| {Binding Title} | L277–277 |
+| {Binding CurrentX} | L281–281 |
+| {Binding CurrentY} | L282–282 |
+| {Binding InputX, Mode=OneWay} | L284–284 |
+| {Binding InputY, Mode=OneWay} | L286–286 |
+| {Binding IsSimple, Converter={StaticResource BooleanToVisibilityConverter}} | L293–293 |
+| {Binding CorrectionEmptyText} | L294–294 |
+| {Binding CorrectionEmptyVisibility} | L294–294 |
+| {Binding IsRough, Converter={StaticResource BooleanToVisibilityConverter}} | L297–297 |
+| {Binding Inspection.Summary} | L299–299 |
+| {Binding Inspection.Rows} | L301–301 |
+| {Binding Title} | L307–307 |
+| {Binding State} | L308–308 |
+| {Binding ReviewX, StringFormat='X {0}'} | L310–310 |
+| {Binding StageY, StringFormat='Y {0}'} | L311–311 |
+| {Binding CurrentX} | L313–313 |
+| {Binding CurrentY} | L314–314 |
+| {Binding DeltaX} | L316–316 |
+| {Binding DeltaY} | L317–317 |
+| {Binding ConvertedX} | L319–319 |
+| {Binding ConvertedY} | L320–320 |
+| {Binding IsRough, Converter={StaticResource BooleanToVisibilityConverter}} | L327–327 |
+| {Binding Inspection.Status} | L328–328 |
+| {Binding OffsetActionCommand} | L330–330 |
+| {Binding OffsetActionCommand} | L331–331 |
+| {Binding OffsetActionCommand} | L347–347 |
 | {Binding OffsetActionCommand} | L350–350 |
+| {Binding OffsetActionCommand} | L351–351 |
 | {Binding OffsetActionCommand} | L352–352 |
-| {Binding IsSimple, Converter={StaticResource BooleanToVisibilityConverter}} | L354–354 |
-| {Binding OffsetActionCommand} | L358–358 |
+| {Binding OffsetActionCommand} | L354–354 |
+| {Binding IsSimple, Converter={StaticResource BooleanToVisibilityConverter}} | L356–356 |
 | {Binding OffsetActionCommand} | L360–360 |
 | {Binding OffsetActionCommand} | L362–362 |
-| {Binding OffsetActionCommand} | L365–365 |
+| {Binding OffsetActionCommand} | L364–364 |
+| {Binding OffsetActionCommand} | L367–367 |
 
 ## 원문 전체 주석 해설본
 

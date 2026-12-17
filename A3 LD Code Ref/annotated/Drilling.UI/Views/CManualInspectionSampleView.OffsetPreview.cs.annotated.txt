@@ -1,6 +1,6 @@
 A3 LD Code Ref · 문서용 전체 주석 해설본
 원본: Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs
-Commit: 9864b096b93ac57652014d5b64393d6f3bd50097
+Commit: c685e8bb1d4a6561222c2760cabffde8882a1e21
 각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
 
 // 해설 L1: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.UI.Views;
@@ -316,7 +316,7 @@ L000161 |         } ⟦EOL⟧
 L000162 |     } ⟦EOL⟧
 L000163 |  ⟦EOL⟧
 // 해설 L164: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.OffsetApply_Click(object, RoutedEventArgs)
-L000164 |     private void OffsetApply_Click(object sender, RoutedEventArgs e) ⟦EOL⟧
+L000164 |     private async void OffsetApply_Click(object sender, RoutedEventArgs e) ⟦EOL⟧
 // 해설 L165: 구문 블록 경계입니다 · 소속 OffsetApply_Click.
 L000165 |     { ⟦EOL⟧
 // 해설 L166: 조건에 따라 분기합니다: if (_offsetWriteBusy || _offsetCalculation is not null || _sampleResultPending || InspectionPreviewProvider is not { IsSampleReviewActive: false } provider || CurrentLoadedSampleResult() is not { } frame || CurrentSampleOffs…)
@@ -337,172 +337,180 @@ L000172 |         UpdateSampleOffsetControls(frame, showingPreview: true); ⟦EO
 L000173 |         try ⟦EOL⟧
 // 해설 L174: 구문 블록 경계입니다 · 소속 OffsetApply_Click.
 L000174 |         { ⟦EOL⟧
-// 해설 L175: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.CreateOffsetApplyConfirmation( frame.OffsetMethodLabel, preview.Mode == ENSampleOffsetApplyMode.Accumulate) / 지역 변수를 선언합니다: var dialog = CRecipeConfirmDialog.CreateOffsetApplyConfirmation( frame.OffsetMethodLabel, preview.Mode == ENSampleOffsetApplyMode.Accumulate); / 변수의 초기값을 지정합니다: dialog = CRecipeConfirmDialog.CreateOffsetApplyConfirmation( frame.OffsetMethodLabel, preview.Mode == ENSampleOffsetApplyMode.Accumulate)
-L000175 |             var dialog = CRecipeConfirmDialog.CreateOffsetApplyConfirmation( ⟦EOL⟧
-// 해설 L176: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.OffsetApply_Click(object, RoutedEventArgs)
-L000176 |                 frame.OffsetMethodLabel, preview.Mode == ENSampleOffsetApplyMode.Accumulate); ⟦EOL⟧
-// 해설 L177: 값을 대상에 대입합니다: dialog.Owner = Window.GetWindow(this) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)
-L000177 |             dialog.Owner = Window.GetWindow(this); ⟦EOL⟧
-// 해설 L178: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(provider, InspectionPreviewProvider) / 조건에 따라 분기합니다: if (dialog.ShowDialog() != true || !IsLoaded || !ReferenceEquals(provider, InspectionPreviewProvider) || !ReferenceEquals(frame, CurrentLoadedSampleResult()) || !ReferenceEquals(preview, CurrentSampleOffsetWritePreview()))
-L000178 |             if (dialog.ShowDialog() != true || !IsLoaded || !ReferenceEquals(provider, InspectionPreviewProvider) ⟦EOL⟧
-// 해설 L179: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(frame, CurrentLoadedSampleResult()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentLoadedSampleResult() / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(preview, CurrentSampleOffsetWritePreview()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentSampleOffsetWritePreview() / 호출자에게 값 또는 제어를 반환합니다: return;
-L000179 |                 || !ReferenceEquals(frame, CurrentLoadedSampleResult()) || !ReferenceEquals(preview, CurrentSampleOffsetWritePreview())) return; ⟦EOL⟧
-L000180 |  ⟦EOL⟧
-// 해설 L181: 함수·델리게이트 또는 객체 생성자를 호출합니다: COffsetApplyProgressDialog.Apply(Window.GetWindow(this), () => provider.SaveSampleOffsetApplyPreviewAsync(frame, preview)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this) / 조건에 따라 분기합니다: if (COffsetApplyProgressDialog.Apply(Window.GetWindow(this), () => provider.SaveSampleOffsetApplyPreviewAsync(frame, preview)) is not null)
-L000181 |             if (COffsetApplyProgressDialog.Apply(Window.GetWindow(this), ⟦EOL⟧
-// 해설 L182: 함수·델리게이트 또는 객체 생성자를 호출합니다: provider.SaveSampleOffsetApplyPreviewAsync(frame, preview)
-L000182 |                 () => provider.SaveSampleOffsetApplyPreviewAsync(frame, preview)) is not null) ⟦EOL⟧
-// 해설 L183: 구문 블록 경계입니다 · 소속 OffsetApply_Click.
-L000183 |             { ⟦EOL⟧
-// 해설 L184: 값을 대상에 대입합니다: _offsetWritePreview = null
-L000184 |                 _offsetWritePreview = null; ⟦EOL⟧
-// 해설 L185: 값을 대상에 대입합니다: applied = true
-L000185 |                 applied = true; ⟦EOL⟧
-// 해설 L186: 구문 블록 경계입니다 · 소속 OffsetApply_Click.
-L000186 |             } ⟦EOL⟧
-// 해설 L187: 구문 블록 경계입니다 · 소속 OffsetApply_Click.
-L000187 |         } ⟦EOL⟧
-// 해설 L188: 지정 예외를 처리합니다: catch (Exception error)
-L000188 |         catch (Exception error) ⟦EOL⟧
+// 해설 L175: 비동기 완료를 기다립니다: await ReadyForInspectionConfirmationAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadyForInspectionConfirmationAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(provider, InspectionPreviewProvider) / 조건에 따라 분기합니다: if (!await ReadyForInspectionConfirmationAsync() || !ReferenceEquals(provider, InspectionPreviewProvider) || !ReferenceEquals(frame, CurrentLoadedSampleResult()) || !ReferenceEquals(preview, CurrentSampleOffsetWritePreview()…)
+L000175 |             if (!await ReadyForInspectionConfirmationAsync() || !ReferenceEquals(provider, InspectionPreviewProvider) ⟦EOL⟧
+// 해설 L176: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(frame, CurrentLoadedSampleResult()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentLoadedSampleResult() / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(preview, CurrentSampleOffsetWritePreview()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentSampleOffsetWritePreview() / 호출자에게 값 또는 제어를 반환합니다: return;
+L000176 |                 || !ReferenceEquals(frame, CurrentLoadedSampleResult()) || !ReferenceEquals(preview, CurrentSampleOffsetWritePreview())) return; ⟦EOL⟧
+// 해설 L177: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.CreateOffsetApplyConfirmation( frame.OffsetMethodLabel, preview.Mode == ENSampleOffsetApplyMode.Accumulate) / 지역 변수를 선언합니다: var dialog = CRecipeConfirmDialog.CreateOffsetApplyConfirmation( frame.OffsetMethodLabel, preview.Mode == ENSampleOffsetApplyMode.Accumulate); / 변수의 초기값을 지정합니다: dialog = CRecipeConfirmDialog.CreateOffsetApplyConfirmation( frame.OffsetMethodLabel, preview.Mode == ENSampleOffsetApplyMode.Accumulate)
+L000177 |             var dialog = CRecipeConfirmDialog.CreateOffsetApplyConfirmation( ⟦EOL⟧
+// 해설 L178: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.OffsetApply_Click(object, RoutedEventArgs)
+L000178 |                 frame.OffsetMethodLabel, preview.Mode == ENSampleOffsetApplyMode.Accumulate); ⟦EOL⟧
+// 해설 L179: 값을 대상에 대입합니다: dialog.Owner = Window.GetWindow(this) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)
+L000179 |             dialog.Owner = Window.GetWindow(this); ⟦EOL⟧
+// 해설 L180: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(provider, InspectionPreviewProvider) / 조건에 따라 분기합니다: if (dialog.ShowDialog() != true || !IsLoaded || !ReferenceEquals(provider, InspectionPreviewProvider) || !ReferenceEquals(frame, CurrentLoadedSampleResult()) || !ReferenceEquals(preview, CurrentSampleOffsetWritePreview()))
+L000180 |             if (dialog.ShowDialog() != true || !IsLoaded || !ReferenceEquals(provider, InspectionPreviewProvider) ⟦EOL⟧
+// 해설 L181: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(frame, CurrentLoadedSampleResult()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentLoadedSampleResult() / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(preview, CurrentSampleOffsetWritePreview()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentSampleOffsetWritePreview() / 호출자에게 값 또는 제어를 반환합니다: return;
+L000181 |                 || !ReferenceEquals(frame, CurrentLoadedSampleResult()) || !ReferenceEquals(preview, CurrentSampleOffsetWritePreview())) return; ⟦EOL⟧
+L000182 |  ⟦EOL⟧
+// 해설 L183: 함수·델리게이트 또는 객체 생성자를 호출합니다: COffsetApplyProgressDialog.Apply(Window.GetWindow(this), () => provider.SaveSampleOffsetApplyPreviewAsync(frame, preview)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this) / 조건에 따라 분기합니다: if (COffsetApplyProgressDialog.Apply(Window.GetWindow(this), () => provider.SaveSampleOffsetApplyPreviewAsync(frame, preview)) is not null)
+L000183 |             if (COffsetApplyProgressDialog.Apply(Window.GetWindow(this), ⟦EOL⟧
+// 해설 L184: 함수·델리게이트 또는 객체 생성자를 호출합니다: provider.SaveSampleOffsetApplyPreviewAsync(frame, preview)
+L000184 |                 () => provider.SaveSampleOffsetApplyPreviewAsync(frame, preview)) is not null) ⟦EOL⟧
+// 해설 L185: 구문 블록 경계입니다 · 소속 OffsetApply_Click.
+L000185 |             { ⟦EOL⟧
+// 해설 L186: 값을 대상에 대입합니다: _offsetWritePreview = null
+L000186 |                 _offsetWritePreview = null; ⟦EOL⟧
+// 해설 L187: 값을 대상에 대입합니다: applied = true
+L000187 |                 applied = true; ⟦EOL⟧
+// 해설 L188: 구문 블록 경계입니다 · 소속 OffsetApply_Click.
+L000188 |             } ⟦EOL⟧
 // 해설 L189: 구문 블록 경계입니다 · 소속 OffsetApply_Click.
-L000189 |         { ⟦EOL⟧
-// 해설 L190: 값을 대상에 대입합니다: _offsetWritePreview = null
-L000190 |             _offsetWritePreview = null; ⟦EOL⟧
-// 해설 L191: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowWarning("OFFSET 적용", error.Message, Window.GetWindow(this)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this) / 조건에 따라 분기합니다: if (IsLoaded)
-L000191 |             if (IsLoaded) CRecipeConfirmDialog.ShowWarning("OFFSET 적용", error.Message, Window.GetWindow(this)); ⟦EOL⟧
-// 해설 L192: 구문 블록 경계입니다 · 소속 OffsetApply_Click.
-L000192 |         } ⟦EOL⟧
-// 해설 L193: 종료 정리 구간입니다: finally
-L000193 |         finally ⟦EOL⟧
+L000189 |         } ⟦EOL⟧
+// 해설 L190: 지정 예외를 처리합니다: catch (Exception error)
+L000190 |         catch (Exception error) ⟦EOL⟧
+// 해설 L191: 구문 블록 경계입니다 · 소속 OffsetApply_Click.
+L000191 |         { ⟦EOL⟧
+// 해설 L192: 값을 대상에 대입합니다: _offsetWritePreview = null
+L000192 |             _offsetWritePreview = null; ⟦EOL⟧
+// 해설 L193: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowWarning("OFFSET 적용", error.Message, Window.GetWindow(this)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this) / 조건에 따라 분기합니다: if (IsLoaded)
+L000193 |             if (IsLoaded) CRecipeConfirmDialog.ShowWarning("OFFSET 적용", error.Message, Window.GetWindow(this)); ⟦EOL⟧
 // 해설 L194: 구문 블록 경계입니다 · 소속 OffsetApply_Click.
-L000194 |         { ⟦EOL⟧
-// 해설 L195: 값을 대상에 대입합니다: _offsetWriteBusy = false
-L000195 |             _offsetWriteBusy = false; ⟦EOL⟧
-// 해설 L196: 값을 대상에 대입합니다: InspectionModeSelector.IsEnabled = ResultEditFilesPanel.IsEnabled = true / 값을 대상에 대입합니다: ResultEditFilesPanel.IsEnabled = true
-L000196 |             InspectionModeSelector.IsEnabled = ResultEditFilesPanel.IsEnabled = true; ⟦EOL⟧
-// 해설 L197: 함수·델리게이트 또는 객체 생성자를 호출합니다: Refresh() / 조건에 따라 분기합니다: if (IsLoaded)
-L000197 |             if (IsLoaded) Refresh(); ⟦EOL⟧
-// 해설 L198: 구문 블록 경계입니다 · 소속 OffsetApply_Click.
-L000198 |         } ⟦EOL⟧
-// 해설 L199: 조건에 따라 분기합니다: if (applied && IsLoaded)
-L000199 |         if (applied && IsLoaded) ⟦EOL⟧
-// 해설 L200: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowCompletion("OFFSET 적용 완료", "OFFSET 적용이 완료되었습니다.", Window.GetWindow(this)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)
-L000200 |             CRecipeConfirmDialog.ShowCompletion("OFFSET 적용 완료", "OFFSET 적용이 완료되었습니다.", Window.GetWindow(this)); ⟦EOL⟧
-// 해설 L201: 구문 블록 경계입니다 · 소속 OffsetApply_Click.
-L000201 |     } ⟦EOL⟧
-L000202 |  ⟦EOL⟧
-// 해설 L203: 비동기 완료를 기다립니다: await RunSampleOffsetHistoryAction(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: RunSampleOffsetHistoryAction(false)
-L000203 |     private async void OffsetRollback_Click(object sender, RoutedEventArgs e) => await RunSampleOffsetHistoryAction(false); ⟦EOL⟧
-// 해설 L204: 비동기 완료를 기다립니다: await RunSampleOffsetHistoryAction(true) / 함수·델리게이트 또는 객체 생성자를 호출합니다: RunSampleOffsetHistoryAction(true)
-L000204 |     private async void OffsetInit_Click(object sender, RoutedEventArgs e) => await RunSampleOffsetHistoryAction(true); ⟦EOL⟧
-L000205 |  ⟦EOL⟧
-// 해설 L206: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.Views.CManualInspectionSampleView.RunSampleOffsetHistoryAction(bool)
-L000206 |     private async Task RunSampleOffsetHistoryAction(bool initialize) ⟦EOL⟧
-// 해설 L207: 구문 블록 경계입니다 · 소속 RunSampleOffsetHistoryAction.
-L000207 |     { ⟦EOL⟧
-// 해설 L208: 조건에 따라 분기합니다: if (_offsetWriteBusy || InspectionPreviewProvider is not { } provider) / 호출자에게 값 또는 제어를 반환합니다: return;
-L000208 |         if (_offsetWriteBusy || InspectionPreviewProvider is not { } provider) return; ⟦EOL⟧
-// 해설 L209: 값을 대상에 대입합니다: _offsetWriteBusy = true
-L000209 |         _offsetWriteBusy = true; ⟦EOL⟧
-// 해설 L210: 값을 대상에 대입합니다: InspectionModeSelector.IsEnabled = ResultEditFilesPanel.IsEnabled = false / 값을 대상에 대입합니다: ResultEditFilesPanel.IsEnabled = false
-L000210 |         InspectionModeSelector.IsEnabled = ResultEditFilesPanel.IsEnabled = false; ⟦EOL⟧
-// 해설 L211: 함수·델리게이트 또는 객체 생성자를 호출합니다: UpdateSampleOffsetControls(CurrentLoadedSampleResult(), CurrentSampleOffsetPreview() is not null) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentLoadedSampleResult() / 함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentSampleOffsetPreview()
-L000211 |         UpdateSampleOffsetControls(CurrentLoadedSampleResult(), CurrentSampleOffsetPreview() is not null); ⟦EOL⟧
-// 해설 L212: 예외 처리 범위입니다: try
-L000212 |         try ⟦EOL⟧
-// 해설 L213: 구문 블록 경계입니다 · 소속 RunSampleOffsetHistoryAction.
-L000213 |         { ⟦EOL⟧
-// 해설 L214: 비동기 완료를 기다립니다: await provider.RunSampleOffsetHistoryActionAsync(initialize) / 함수·델리게이트 또는 객체 생성자를 호출합니다: provider.RunSampleOffsetHistoryActionAsync(initialize) / 조건에 따라 분기합니다: if (await provider.RunSampleOffsetHistoryActionAsync(initialize))
-L000214 |             if (await provider.RunSampleOffsetHistoryActionAsync(initialize)) ⟦EOL⟧
-// 해설 L215: 구문 블록 경계입니다 · 소속 RunSampleOffsetHistoryAction.
-L000215 |             { ⟦EOL⟧
-// 해설 L216: 함수·델리게이트 또는 객체 생성자를 호출합니다: ClearSampleOffsetPreview()
-L000216 |                 ClearSampleOffsetPreview(); ⟦EOL⟧
-// 해설 L217: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetOffsetCollapsed(false)
-L000217 |                 SetOffsetCollapsed(false); ⟦EOL⟧
-// 해설 L218: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetOffsetMode(false)
-L000218 |                 SetOffsetMode(false); ⟦EOL⟧
+L000194 |         } ⟦EOL⟧
+// 해설 L195: 종료 정리 구간입니다: finally
+L000195 |         finally ⟦EOL⟧
+// 해설 L196: 구문 블록 경계입니다 · 소속 OffsetApply_Click.
+L000196 |         { ⟦EOL⟧
+// 해설 L197: 값을 대상에 대입합니다: _offsetWriteBusy = false
+L000197 |             _offsetWriteBusy = false; ⟦EOL⟧
+// 해설 L198: 값을 대상에 대입합니다: InspectionModeSelector.IsEnabled = ResultEditFilesPanel.IsEnabled = true / 값을 대상에 대입합니다: ResultEditFilesPanel.IsEnabled = true
+L000198 |             InspectionModeSelector.IsEnabled = ResultEditFilesPanel.IsEnabled = true; ⟦EOL⟧
+// 해설 L199: 함수·델리게이트 또는 객체 생성자를 호출합니다: Refresh() / 조건에 따라 분기합니다: if (IsLoaded)
+L000199 |             if (IsLoaded) Refresh(); ⟦EOL⟧
+// 해설 L200: 구문 블록 경계입니다 · 소속 OffsetApply_Click.
+L000200 |         } ⟦EOL⟧
+// 해설 L201: 조건에 따라 분기합니다: if (applied && IsLoaded)
+L000201 |         if (applied && IsLoaded) ⟦EOL⟧
+// 해설 L202: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowCompletion("OFFSET 적용 완료", "OFFSET 적용이 완료되었습니다.", Window.GetWindow(this)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)
+L000202 |             CRecipeConfirmDialog.ShowCompletion("OFFSET 적용 완료", "OFFSET 적용이 완료되었습니다.", Window.GetWindow(this)); ⟦EOL⟧
+// 해설 L203: 구문 블록 경계입니다 · 소속 OffsetApply_Click.
+L000203 |     } ⟦EOL⟧
+L000204 |  ⟦EOL⟧
+// 해설 L205: 비동기 완료를 기다립니다: await RunSampleOffsetHistoryAction(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: RunSampleOffsetHistoryAction(false)
+L000205 |     private async void OffsetRollback_Click(object sender, RoutedEventArgs e) => await RunSampleOffsetHistoryAction(false); ⟦EOL⟧
+// 해설 L206: 비동기 완료를 기다립니다: await RunSampleOffsetHistoryAction(true) / 함수·델리게이트 또는 객체 생성자를 호출합니다: RunSampleOffsetHistoryAction(true)
+L000206 |     private async void OffsetInit_Click(object sender, RoutedEventArgs e) => await RunSampleOffsetHistoryAction(true); ⟦EOL⟧
+L000207 |  ⟦EOL⟧
+// 해설 L208: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.Views.CManualInspectionSampleView.RunSampleOffsetHistoryAction(bool)
+L000208 |     private async Task RunSampleOffsetHistoryAction(bool initialize) ⟦EOL⟧
+// 해설 L209: 구문 블록 경계입니다 · 소속 RunSampleOffsetHistoryAction.
+L000209 |     { ⟦EOL⟧
+// 해설 L210: 조건에 따라 분기합니다: if (_offsetWriteBusy || _sampleStartClickInProgress || _sampleResultPending || InspectionPreviewProvider is not { IsSampleReviewActive: false } provider)
+L000210 |         if (_offsetWriteBusy || _sampleStartClickInProgress || _sampleResultPending ⟦EOL⟧
+// 해설 L211: 호출자에게 값 또는 제어를 반환합니다: return;
+L000211 |             || InspectionPreviewProvider is not { IsSampleReviewActive: false } provider) return; ⟦EOL⟧
+// 해설 L212: 값을 대상에 대입합니다: _offsetWriteBusy = true
+L000212 |         _offsetWriteBusy = true; ⟦EOL⟧
+// 해설 L213: 값을 대상에 대입합니다: InspectionModeSelector.IsEnabled = ResultEditFilesPanel.IsEnabled = false / 값을 대상에 대입합니다: ResultEditFilesPanel.IsEnabled = false
+L000213 |         InspectionModeSelector.IsEnabled = ResultEditFilesPanel.IsEnabled = false; ⟦EOL⟧
+// 해설 L214: 함수·델리게이트 또는 객체 생성자를 호출합니다: UpdateSampleOffsetControls(CurrentLoadedSampleResult(), CurrentSampleOffsetPreview() is not null) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentLoadedSampleResult() / 함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentSampleOffsetPreview()
+L000214 |         UpdateSampleOffsetControls(CurrentLoadedSampleResult(), CurrentSampleOffsetPreview() is not null); ⟦EOL⟧
+// 해설 L215: 예외 처리 범위입니다: try
+L000215 |         try ⟦EOL⟧
+// 해설 L216: 구문 블록 경계입니다 · 소속 RunSampleOffsetHistoryAction.
+L000216 |         { ⟦EOL⟧
+// 해설 L217: 비동기 완료를 기다립니다: await ReadyForInspectionConfirmationAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadyForInspectionConfirmationAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(provider, InspectionPreviewProvider) / 조건에 따라 분기합니다: if (!await ReadyForInspectionConfirmationAsync() || !ReferenceEquals(provider, InspectionPreviewProvider)) / 호출자에게 값 또는 제어를 반환합니다: return;
+L000217 |             if (!await ReadyForInspectionConfirmationAsync() || !ReferenceEquals(provider, InspectionPreviewProvider)) return; ⟦EOL⟧
+// 해설 L218: 비동기 완료를 기다립니다: await provider.RunSampleOffsetHistoryActionAsync(initialize) / 함수·델리게이트 또는 객체 생성자를 호출합니다: provider.RunSampleOffsetHistoryActionAsync(initialize) / 조건에 따라 분기합니다: if (await provider.RunSampleOffsetHistoryActionAsync(initialize))
+L000218 |             if (await provider.RunSampleOffsetHistoryActionAsync(initialize)) ⟦EOL⟧
 // 해설 L219: 구문 블록 경계입니다 · 소속 RunSampleOffsetHistoryAction.
-L000219 |             } ⟦EOL⟧
-// 해설 L220: 구문 블록 경계입니다 · 소속 RunSampleOffsetHistoryAction.
-L000220 |         } ⟦EOL⟧
-// 해설 L221: 지정 예외를 처리합니다: catch (Exception error)
-L000221 |         catch (Exception error) ⟦EOL⟧
-// 해설 L222: 구문 블록 경계입니다 · 소속 RunSampleOffsetHistoryAction.
-L000222 |         { ⟦EOL⟧
-// 해설 L223: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowWarning(initialize ? "OFFSET INIT" : "OFFSET 롤백", error.Message, Window.GetWindow(this)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this) / 조건에 따라 결과식을 선택합니다: initialize ? "OFFSET INIT" : "OFFSET 롤백" / 조건에 따라 분기합니다: if (IsLoaded)
-L000223 |             if (IsLoaded) CRecipeConfirmDialog.ShowWarning(initialize ? "OFFSET INIT" : "OFFSET 롤백", error.Message, Window.GetWindow(this)); ⟦EOL⟧
+L000219 |             { ⟦EOL⟧
+// 해설 L220: 함수·델리게이트 또는 객체 생성자를 호출합니다: ClearSampleOffsetPreview()
+L000220 |                 ClearSampleOffsetPreview(); ⟦EOL⟧
+// 해설 L221: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetOffsetCollapsed(false)
+L000221 |                 SetOffsetCollapsed(false); ⟦EOL⟧
+// 해설 L222: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetOffsetMode(false)
+L000222 |                 SetOffsetMode(false); ⟦EOL⟧
+// 해설 L223: 구문 블록 경계입니다 · 소속 RunSampleOffsetHistoryAction.
+L000223 |             } ⟦EOL⟧
 // 해설 L224: 구문 블록 경계입니다 · 소속 RunSampleOffsetHistoryAction.
 L000224 |         } ⟦EOL⟧
-// 해설 L225: 종료 정리 구간입니다: finally
-L000225 |         finally ⟦EOL⟧
+// 해설 L225: 지정 예외를 처리합니다: catch (Exception error)
+L000225 |         catch (Exception error) ⟦EOL⟧
 // 해설 L226: 구문 블록 경계입니다 · 소속 RunSampleOffsetHistoryAction.
 L000226 |         { ⟦EOL⟧
-// 해설 L227: 값을 대상에 대입합니다: _offsetWriteBusy = false
-L000227 |             _offsetWriteBusy = false; ⟦EOL⟧
-// 해설 L228: 값을 대상에 대입합니다: InspectionModeSelector.IsEnabled = ResultEditFilesPanel.IsEnabled = true / 값을 대상에 대입합니다: ResultEditFilesPanel.IsEnabled = true
-L000228 |             InspectionModeSelector.IsEnabled = ResultEditFilesPanel.IsEnabled = true; ⟦EOL⟧
-// 해설 L229: 함수·델리게이트 또는 객체 생성자를 호출합니다: Refresh() / 조건에 따라 분기합니다: if (IsLoaded)
-L000229 |             if (IsLoaded) Refresh(); ⟦EOL⟧
+// 해설 L227: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowWarning(initialize ? "OFFSET INIT" : "OFFSET 롤백", error.Message, Window.GetWindow(this)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this) / 조건에 따라 결과식을 선택합니다: initialize ? "OFFSET INIT" : "OFFSET 롤백" / 조건에 따라 분기합니다: if (IsLoaded)
+L000227 |             if (IsLoaded) CRecipeConfirmDialog.ShowWarning(initialize ? "OFFSET INIT" : "OFFSET 롤백", error.Message, Window.GetWindow(this)); ⟦EOL⟧
+// 해설 L228: 구문 블록 경계입니다 · 소속 RunSampleOffsetHistoryAction.
+L000228 |         } ⟦EOL⟧
+// 해설 L229: 종료 정리 구간입니다: finally
+L000229 |         finally ⟦EOL⟧
 // 해설 L230: 구문 블록 경계입니다 · 소속 RunSampleOffsetHistoryAction.
-L000230 |         } ⟦EOL⟧
-// 해설 L231: 구문 블록 경계입니다 · 소속 RunSampleOffsetHistoryAction.
-L000231 |     } ⟦EOL⟧
-L000232 |  ⟦EOL⟧
-// 해설 L233: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.OverlaySampleOffsetWritePreview(System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>, Dri
-L000233 |     private static CManualInspectionUiPoint[] OverlaySampleOffsetWritePreview(IEnumerable<CManualInspectionUiPoint> points, ⟦EOL⟧
-// 해설 L234: 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => { var value = preview.Offsets.GetValueOrDefault(SamplePointId(point)); return point with { BaseXUm = value?.XUm ?? 0, BaseYUm = value?.YUm ?? 0, HasAppliedOffset = value is { IsInitialized: false }…
-L000234 |         CSampleOffsetApplyPreview preview) => points.Select(point => ⟦EOL⟧
-// 해설 L235: 구문 블록 경계입니다 · 소속 OverlaySampleOffsetWritePreview.
-L000235 |     { ⟦EOL⟧
-// 해설 L236: 함수·델리게이트 또는 객체 생성자를 호출합니다: preview.Offsets.GetValueOrDefault(SamplePointId(point)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SamplePointId(point) / 지역 변수를 선언합니다: var value = preview.Offsets.GetValueOrDefault(SamplePointId(point)); / 변수의 초기값을 지정합니다: value = preview.Offsets.GetValueOrDefault(SamplePointId(point))
-L000236 |         var value = preview.Offsets.GetValueOrDefault(SamplePointId(point)); ⟦EOL⟧
-// 해설 L237: 호출자에게 값 또는 제어를 반환합니다: return point with { BaseXUm = value?.XUm ?? 0, BaseYUm = value?.YUm ?? 0, HasAppliedOffset = value is { IsInitialized: false }, IsMeasurementOffsetInitialized = value?.IsInitialized == true };
-L000237 |         return point with ⟦EOL⟧
-// 해설 L238: 구문 블록 경계입니다 · 소속 OverlaySampleOffsetWritePreview.
-L000238 |         { ⟦EOL⟧
-// 해설 L239: 값을 대상에 대입합니다: BaseXUm = value?.XUm ?? 0
-L000239 |             BaseXUm = value?.XUm ?? 0, ⟦EOL⟧
-// 해설 L240: 값을 대상에 대입합니다: BaseYUm = value?.YUm ?? 0
-L000240 |             BaseYUm = value?.YUm ?? 0, ⟦EOL⟧
-// 해설 L241: 값을 대상에 대입합니다: HasAppliedOffset = value is { IsInitialized: false }
-L000241 |             HasAppliedOffset = value is { IsInitialized: false }, ⟦EOL⟧
-// 해설 L242: 값을 대상에 대입합니다: IsMeasurementOffsetInitialized = value?.IsInitialized == true
-L000242 |             IsMeasurementOffsetInitialized = value?.IsInitialized == true ⟦EOL⟧
-// 해설 L243: 구문 블록 경계입니다 · 소속 OverlaySampleOffsetWritePreview.
-L000243 |         }; ⟦EOL⟧
-// 해설 L244: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.OverlaySampleOffsetWritePreview(System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>, Dri
-L000244 |     }).ToArray(); ⟦EOL⟧
-L000245 |  ⟦EOL⟧
-// 해설 L246: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.OverlaySampleOffsetPreview(System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>, System.C
-L000246 |     private static CManualInspectionUiPoint[] OverlaySampleOffsetPreview(IEnumerable<CManualInspectionUiPoint> points, ⟦EOL⟧
-// 해설 L247: 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => { var value = point.IsMasked ? null : preview.GetValueOrDefault(SamplePointId(point)); if (value is null) return point; return point with { WorkingJudge = value is null ? "UNMEASURED" : "OK", Worki…
-L000247 |         IReadOnlyDictionary<CSampleReviewPointId, CManualInspectionUiOffset> preview) => points.Select(point => ⟦EOL⟧
-// 해설 L248: 구문 블록 경계입니다 · 소속 OverlaySampleOffsetPreview.
-L000248 |     { ⟦EOL⟧
-// 해설 L249: 함수·델리게이트 또는 객체 생성자를 호출합니다: preview.GetValueOrDefault(SamplePointId(point)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SamplePointId(point) / 조건에 따라 결과식을 선택합니다: point.IsMasked ? null : preview.GetValueOrDefault(SamplePointId(point)) / 지역 변수를 선언합니다: var value = point.IsMasked ? null : preview.GetValueOrDefault(SamplePointId(point)); / 변수의 초기값을 지정합니다: value = point.IsMasked ? null : preview.GetValueOrDefault(SamplePointId(point))
-L000249 |         var value = point.IsMasked ? null : preview.GetValueOrDefault(SamplePointId(point)); ⟦EOL⟧
-// 해설 L250: 조건에 따라 분기합니다: if (value is null) / 호출자에게 값 또는 제어를 반환합니다: return point;
-L000250 |         if (value is null) return point; ⟦EOL⟧
-// 해설 L251: 호출자에게 값 또는 제어를 반환합니다: return point with { WorkingJudge = value is null ? "UNMEASURED" : "OK", WorkingXUm = value?.XUm, WorkingYUm = value?.YUm, IsMeasurementOffsetInitialized = false, IsMeasurementStateCleared = false, IsProxy = false };
-L000251 |         return point with ⟦EOL⟧
+L000230 |         { ⟦EOL⟧
+// 해설 L231: 값을 대상에 대입합니다: _offsetWriteBusy = false
+L000231 |             _offsetWriteBusy = false; ⟦EOL⟧
+// 해설 L232: 값을 대상에 대입합니다: InspectionModeSelector.IsEnabled = ResultEditFilesPanel.IsEnabled = true / 값을 대상에 대입합니다: ResultEditFilesPanel.IsEnabled = true
+L000232 |             InspectionModeSelector.IsEnabled = ResultEditFilesPanel.IsEnabled = true; ⟦EOL⟧
+// 해설 L233: 함수·델리게이트 또는 객체 생성자를 호출합니다: Refresh() / 조건에 따라 분기합니다: if (IsLoaded)
+L000233 |             if (IsLoaded) Refresh(); ⟦EOL⟧
+// 해설 L234: 구문 블록 경계입니다 · 소속 RunSampleOffsetHistoryAction.
+L000234 |         } ⟦EOL⟧
+// 해설 L235: 구문 블록 경계입니다 · 소속 RunSampleOffsetHistoryAction.
+L000235 |     } ⟦EOL⟧
+L000236 |  ⟦EOL⟧
+// 해설 L237: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.OverlaySampleOffsetWritePreview(System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>, Dri
+L000237 |     private static CManualInspectionUiPoint[] OverlaySampleOffsetWritePreview(IEnumerable<CManualInspectionUiPoint> points, ⟦EOL⟧
+// 해설 L238: 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => { var value = preview.Offsets.GetValueOrDefault(SamplePointId(point)); return point with { BaseXUm = value?.XUm ?? 0, BaseYUm = value?.YUm ?? 0, HasAppliedOffset = value is { IsInitialized: false }…
+L000238 |         CSampleOffsetApplyPreview preview) => points.Select(point => ⟦EOL⟧
+// 해설 L239: 구문 블록 경계입니다 · 소속 OverlaySampleOffsetWritePreview.
+L000239 |     { ⟦EOL⟧
+// 해설 L240: 함수·델리게이트 또는 객체 생성자를 호출합니다: preview.Offsets.GetValueOrDefault(SamplePointId(point)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SamplePointId(point) / 지역 변수를 선언합니다: var value = preview.Offsets.GetValueOrDefault(SamplePointId(point)); / 변수의 초기값을 지정합니다: value = preview.Offsets.GetValueOrDefault(SamplePointId(point))
+L000240 |         var value = preview.Offsets.GetValueOrDefault(SamplePointId(point)); ⟦EOL⟧
+// 해설 L241: 호출자에게 값 또는 제어를 반환합니다: return point with { BaseXUm = value?.XUm ?? 0, BaseYUm = value?.YUm ?? 0, HasAppliedOffset = value is { IsInitialized: false }, IsMeasurementOffsetInitialized = value?.IsInitialized == true };
+L000241 |         return point with ⟦EOL⟧
+// 해설 L242: 구문 블록 경계입니다 · 소속 OverlaySampleOffsetWritePreview.
+L000242 |         { ⟦EOL⟧
+// 해설 L243: 값을 대상에 대입합니다: BaseXUm = value?.XUm ?? 0
+L000243 |             BaseXUm = value?.XUm ?? 0, ⟦EOL⟧
+// 해설 L244: 값을 대상에 대입합니다: BaseYUm = value?.YUm ?? 0
+L000244 |             BaseYUm = value?.YUm ?? 0, ⟦EOL⟧
+// 해설 L245: 값을 대상에 대입합니다: HasAppliedOffset = value is { IsInitialized: false }
+L000245 |             HasAppliedOffset = value is { IsInitialized: false }, ⟦EOL⟧
+// 해설 L246: 값을 대상에 대입합니다: IsMeasurementOffsetInitialized = value?.IsInitialized == true
+L000246 |             IsMeasurementOffsetInitialized = value?.IsInitialized == true ⟦EOL⟧
+// 해설 L247: 구문 블록 경계입니다 · 소속 OverlaySampleOffsetWritePreview.
+L000247 |         }; ⟦EOL⟧
+// 해설 L248: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.OverlaySampleOffsetWritePreview(System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>, Dri
+L000248 |     }).ToArray(); ⟦EOL⟧
+L000249 |  ⟦EOL⟧
+// 해설 L250: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.OverlaySampleOffsetPreview(System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>, System.C
+L000250 |     private static CManualInspectionUiPoint[] OverlaySampleOffsetPreview(IEnumerable<CManualInspectionUiPoint> points, ⟦EOL⟧
+// 해설 L251: 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => { var value = point.IsMasked ? null : preview.GetValueOrDefault(SamplePointId(point)); if (value is null) return point; return point with { WorkingJudge = value is null ? "UNMEASURED" : "OK", Worki…
+L000251 |         IReadOnlyDictionary<CSampleReviewPointId, CManualInspectionUiOffset> preview) => points.Select(point => ⟦EOL⟧
 // 해설 L252: 구문 블록 경계입니다 · 소속 OverlaySampleOffsetPreview.
-L000252 |         { ⟦EOL⟧
-// 해설 L253: 값을 대상에 대입합니다: WorkingJudge = value is null ? "UNMEASURED" : "OK" / 조건에 따라 결과식을 선택합니다: value is null ? "UNMEASURED" : "OK"
-L000253 |             WorkingJudge = value is null ? "UNMEASURED" : "OK", ⟦EOL⟧
-// 해설 L254: 값을 대상에 대입합니다: WorkingXUm = value?.XUm
-L000254 |             WorkingXUm = value?.XUm, ⟦EOL⟧
-// 해설 L255: 값을 대상에 대입합니다: WorkingYUm = value?.YUm
-L000255 |             WorkingYUm = value?.YUm, ⟦EOL⟧
-// 해설 L256: 값을 대상에 대입합니다: IsMeasurementOffsetInitialized = false
-L000256 |             IsMeasurementOffsetInitialized = false, ⟦EOL⟧
-// 해설 L257: 값을 대상에 대입합니다: IsMeasurementStateCleared = false
-L000257 |             IsMeasurementStateCleared = false, ⟦EOL⟧
-// 해설 L258: 값을 대상에 대입합니다: IsProxy = false
-L000258 |             IsProxy = false ⟦EOL⟧
-// 해설 L259: 구문 블록 경계입니다 · 소속 OverlaySampleOffsetPreview.
-L000259 |         }; ⟦EOL⟧
-// 해설 L260: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.OverlaySampleOffsetPreview(System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>, System.C
-L000260 |     }).ToArray(); ⟦EOL⟧
-// 해설 L261: 구문 블록 경계입니다.
-L000261 | } ⟦EOL⟧
+L000252 |     { ⟦EOL⟧
+// 해설 L253: 함수·델리게이트 또는 객체 생성자를 호출합니다: preview.GetValueOrDefault(SamplePointId(point)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SamplePointId(point) / 조건에 따라 결과식을 선택합니다: point.IsMasked ? null : preview.GetValueOrDefault(SamplePointId(point)) / 지역 변수를 선언합니다: var value = point.IsMasked ? null : preview.GetValueOrDefault(SamplePointId(point)); / 변수의 초기값을 지정합니다: value = point.IsMasked ? null : preview.GetValueOrDefault(SamplePointId(point))
+L000253 |         var value = point.IsMasked ? null : preview.GetValueOrDefault(SamplePointId(point)); ⟦EOL⟧
+// 해설 L254: 조건에 따라 분기합니다: if (value is null) / 호출자에게 값 또는 제어를 반환합니다: return point;
+L000254 |         if (value is null) return point; ⟦EOL⟧
+// 해설 L255: 호출자에게 값 또는 제어를 반환합니다: return point with { WorkingJudge = value is null ? "UNMEASURED" : "OK", WorkingXUm = value?.XUm, WorkingYUm = value?.YUm, IsMeasurementOffsetInitialized = false, IsMeasurementStateCleared = false, IsProxy = false };
+L000255 |         return point with ⟦EOL⟧
+// 해설 L256: 구문 블록 경계입니다 · 소속 OverlaySampleOffsetPreview.
+L000256 |         { ⟦EOL⟧
+// 해설 L257: 값을 대상에 대입합니다: WorkingJudge = value is null ? "UNMEASURED" : "OK" / 조건에 따라 결과식을 선택합니다: value is null ? "UNMEASURED" : "OK"
+L000257 |             WorkingJudge = value is null ? "UNMEASURED" : "OK", ⟦EOL⟧
+// 해설 L258: 값을 대상에 대입합니다: WorkingXUm = value?.XUm
+L000258 |             WorkingXUm = value?.XUm, ⟦EOL⟧
+// 해설 L259: 값을 대상에 대입합니다: WorkingYUm = value?.YUm
+L000259 |             WorkingYUm = value?.YUm, ⟦EOL⟧
+// 해설 L260: 값을 대상에 대입합니다: IsMeasurementOffsetInitialized = false
+L000260 |             IsMeasurementOffsetInitialized = false, ⟦EOL⟧
+// 해설 L261: 값을 대상에 대입합니다: IsMeasurementStateCleared = false
+L000261 |             IsMeasurementStateCleared = false, ⟦EOL⟧
+// 해설 L262: 값을 대상에 대입합니다: IsProxy = false
+L000262 |             IsProxy = false ⟦EOL⟧
+// 해설 L263: 구문 블록 경계입니다 · 소속 OverlaySampleOffsetPreview.
+L000263 |         }; ⟦EOL⟧
+// 해설 L264: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.OverlaySampleOffsetPreview(System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>, System.C
+L000264 |     }).ToArray(); ⟦EOL⟧
+// 해설 L265: 구문 블록 경계입니다.
+L000265 | } ⟦EOL⟧

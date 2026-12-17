@@ -1,0 +1,1385 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Drilling.File/PowerTable/CPowerUnifiedLogFile.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs">Git 원본</a></p><h1>Drilling.File/PowerTable/CPowerUnifiedLogFile.cs</h1>
+<table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
+<tr><td>원본 저장소</td><td>https://github.com/kjuws10-rgb/A3Drilling.git</td></tr>
+<tr><td>원본 Commit</td><td>c685e8bb1d4a6561222c2760cabffde8882a1e21</td></tr>
+<tr><td>원본 SHA256</td><td>0379af4c6c01f8c5916090bdc48e4baf7d6fdc088f880ad06d9bdbf4438550ad</td></tr>
+<tr><td>파일 분류</td><td>code</td></tr>
+<tr><td>원본 크기/행</td><td>19,773 bytes / 338 physical lines</td></tr>
+<tr><td>인코딩</td><td>utf-8-sig</td></tr>
+<tr><td>검토 범위</td><td>구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다.</td></tr>
+<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs">고정 Commit 원본</a></td></tr>
+</tbody></table>
+<h2>파일의 역할과 읽는 순서</h2>
+<p>정의·설정·레시피·결과·스크립트의 파일 입출력과 데이터 형식을 담당합니다. 저장 필드를 통신 송신 필드로 단정하지 않습니다.</p>
+<p><img alt="파일 관계도" src="../diagrams/files/c177b0ac504cff663332.svg"></p>
+<h2>네임스페이스·타입·상속</h2>
+<table><thead><tr><th>타입</th><th>구분</th><th>원본 범위</th><th>선언/상속</th></tr></thead><tbody>
+<tr><td>CPowerUnifiedLogFile</td><td>ClassDeclaration</td><td>10–338</td><td>CPowerUnifiedLogFile</td></tr>
+<tr><td>CompactLines</td><td>ClassDeclaration</td><td>229–296</td><td>CompactLines</td></tr>
+</tbody></table>
+<h2>멤버 빠른 목록</h2>
+<table><thead><tr><th>이름</th><th>종류</th><th>범위</th><th>서명</th></tr></thead><tbody>
+<tr><td>Utf8</td><td>FieldDeclaration</td><td>L12–12</td><td>System.Text.UTF8Encoding Drilling.File.PowerTable.CPowerUnifiedLogFile.Utf8</td></tr>
+<tr><td>DefaultLockTimeout</td><td>FieldDeclaration</td><td>L13–13</td><td>System.TimeSpan Drilling.File.PowerTable.CPowerUnifiedLogFile.DefaultLockTimeout</td></tr>
+<tr><td>FormatHeader</td><td>FieldDeclaration</td><td>L14–14</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.FormatHeader</td></tr>
+<tr><td>MaxLineLength</td><td>FieldDeclaration</td><td>L15–15</td><td>int Drilling.File.PowerTable.CPowerUnifiedLogFile.MaxLineLength</td></tr>
+<tr><td>LegacyFormatHeader</td><td>FieldDeclaration</td><td>L16–16</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.LegacyFormatHeader</td></tr>
+<tr><td>GetRunTag</td><td>MethodDeclaration</td><td>L19–23</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.GetRunTag(string)</td></tr>
+<tr><td>GetPath</td><td>MethodDeclaration</td><td>L25–31</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.GetPath(string)</td></tr>
+<tr><td>Append</td><td>MethodDeclaration</td><td>L38–93</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.Append(string, Drilling.Common.Interface.ST_POWER_MEASURE_REPORT, System.TimeSpan?)</td></tr>
+<tr><td>BuildBatch</td><td>MethodDeclaration</td><td>L95–183</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.BuildBatch(Drilling.Common.Interface.ST_POWER_MEASURE_REPORT)</td></tr>
+<tr><td>SuppressedTrace</td><td>MethodDeclaration</td><td>L185–187</td><td>bool Drilling.File.PowerTable.CPowerUnifiedLogFile.SuppressedTrace(string)</td></tr>
+<tr><td>SuppressedLifecycle</td><td>MethodDeclaration</td><td>L189–190</td><td>bool Drilling.File.PowerTable.CPowerUnifiedLogFile.SuppressedLifecycle(string)</td></tr>
+<tr><td>DecisionText</td><td>MethodDeclaration</td><td>L192–217</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.DecisionText(Drilling.Common.Interface.ST_POWER_CORRECTION_DECISION, string)</td></tr>
+<tr><td>N</td><td>MethodDeclaration</td><td>L219–221</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.N(double?, string)</td></tr>
+<tr><td>S</td><td>MethodDeclaration</td><td>L222–223</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.S(double?, string)</td></tr>
+<tr><td>A</td><td>MethodDeclaration</td><td>L224–225</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.A(double?)</td></tr>
+<tr><td>SA</td><td>MethodDeclaration</td><td>L226–227</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.SA(double?)</td></tr>
+<tr><td>_text</td><td>FieldDeclaration</td><td>L231–231</td><td>System.Text.StringBuilder Drilling.File.PowerTable.CPowerUnifiedLogFile.CompactLines._text</td></tr>
+<tr><td>_actor</td><td>FieldDeclaration</td><td>L232–232</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.CompactLines._actor</td></tr>
+<tr><td>_tag</td><td>FieldDeclaration</td><td>L233–233</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.CompactLines._tag</td></tr>
+<tr><td>.ctor</td><td>ConstructorDeclaration</td><td>L234–239</td><td>Drilling.File.PowerTable.CPowerUnifiedLogFile.CompactLines.CompactLines(Drilling.Common.Interface.ST_POWER_MEASURE_REPORT)</td></tr>
+<tr><td>Add</td><td>MethodDeclaration</td><td>L241–263</td><td>void Drilling.File.PowerTable.CPowerUnifiedLogFile.CompactLines.Add(System.DateTimeOffset, int?, string, string)</td></tr>
+<tr><td>Split</td><td>MethodDeclaration</td><td>L265–278</td><td>System.Collections.Generic.List&lt;string&gt; Drilling.File.PowerTable.CPowerUnifiedLogFile.CompactLines.Split(string, System.Func&lt;int, int&gt;)</td></tr>
+<tr><td>EscapeText</td><td>MethodDeclaration</td><td>L281–294</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.CompactLines.EscapeText(string)</td></tr>
+<tr><td>ToString</td><td>MethodDeclaration</td><td>L295–295</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.CompactLines.ToString()</td></tr>
+<tr><td>OpenForAppend</td><td>MethodDeclaration</td><td>L298–310</td><td>System.IO.FileStream Drilling.File.PowerTable.CPowerUnifiedLogFile.OpenForAppend(string, System.TimeSpan, System.Diagnostics.Stopwatch)</td></tr>
+<tr><td>ValidateExistingFile</td><td>MethodDeclaration</td><td>L312–331</td><td>void Drilling.File.PowerTable.CPowerUnifiedLogFile.ValidateExistingFile(System.IO.FileStream, string)</td></tr>
+<tr><td>Remaining</td><td>MethodDeclaration</td><td>L333–334</td><td>System.TimeSpan Drilling.File.PowerTable.CPowerUnifiedLogFile.Remaining(System.TimeSpan, System.Diagnostics.Stopwatch)</td></tr>
+<tr><td>LockTimeout</td><td>MethodDeclaration</td><td>L336–337</td><td>System.TimeoutException Drilling.File.PowerTable.CPowerUnifiedLogFile.LockTimeout(string, System.Exception?)</td></tr>
+</tbody></table>
+<h2>멤버별 상세 계약·호출·처리 해설</h2>
+<h3 id="L12">FieldDeclaration <code>Utf8</code> · L12–12</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L12-L12">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:12–12</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Text.UTF8Encoding Drilling.File.PowerTable.CPowerUnifiedLogFile.Utf8</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static, readonly</td></tr>
+<tr><td>반환/값 타입</td><td>System.Text.UTF8Encoding</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:299:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>12</td><td>new</td><td>resolved</td><td>System.Text.UTF8Encoding.UTF8Encoding(bool, bool)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>12</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(false, true)</td></tr>
+<tr><td>12</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: Utf8 = new(false, true)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L13">FieldDeclaration <code>DefaultLockTimeout</code> · L13–13</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L13-L13">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:13–13</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.TimeSpan Drilling.File.PowerTable.CPowerUnifiedLogFile.DefaultLockTimeout</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static, readonly</td></tr>
+<tr><td>반환/값 타입</td><td>System.TimeSpan</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:299:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>13</td><td>TimeSpan.FromSeconds</td><td>resolved</td><td>System.TimeSpan System.TimeSpan.FromSeconds(long)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>13</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(5)</td></tr>
+<tr><td>13</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: DefaultLockTimeout = TimeSpan.FromSeconds(5)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L14">FieldDeclaration <code>FormatHeader</code> · L14–14</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L14-L14">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:14–14</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.FormatHeader</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, const</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:299:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>14</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: FormatHeader = &quot;# A3 Power Correction Log | CompactLog/1&quot;</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L15">FieldDeclaration <code>MaxLineLength</code> · L15–15</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L15-L15">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:15–15</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>int Drilling.File.PowerTable.CPowerUnifiedLogFile.MaxLineLength</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, const</td></tr>
+<tr><td>반환/값 타입</td><td>int</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:299:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>15</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: MaxLineLength = 160</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L16">FieldDeclaration <code>LegacyFormatHeader</code> · L16–16</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L16-L16">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:16–16</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.LegacyFormatHeader</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, const</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:299:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>16</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: LegacyFormatHeader = &quot;# A3 Power Correction Log | TextLog/1&quot;</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L19">MethodDeclaration <code>GetRunTag</code> · L19–23</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L19-L23">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:19–23</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.GetRunTag(string)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, static</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:299:ClassDeclaration</td></tr>
+</tbody></table>
+<p>원본 XML 주석:</p>
+<pre data-language="xml"><code>/// &lt;summary&gt;A short display tag of the entire ID, not a guarantee of collision-free identity.&lt;/summary&gt;</code></pre>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>runId</td><td>string</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L236-L236">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:236–236</a></td><td>GetRunTag</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>21</td><td>ArgumentException.ThrowIfNullOrWhiteSpace</td><td>resolved</td><td>void System.ArgumentException.ThrowIfNullOrWhiteSpace(string?, string?)</td></tr>
+<tr><td>22</td><td>Convert.ToHexString(SHA256.HashData(Utf8.GetBytes(runId)))[..16].ToLowerInvariant</td><td>resolved</td><td>string string.ToLowerInvariant()</td></tr>
+<tr><td>22</td><td>Convert.ToHexString</td><td>resolved</td><td>string System.Convert.ToHexString(byte[])</td></tr>
+<tr><td>22</td><td>SHA256.HashData</td><td>resolved</td><td>byte[] System.Security.Cryptography.SHA256.HashData(byte[])</td></tr>
+<tr><td>22</td><td>Utf8.GetBytes</td><td>resolved · 동적 구현 선택 가능</td><td>byte[] System.Text.Encoding.GetBytes(string)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>21</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ArgumentException.ThrowIfNullOrWhiteSpace(runId)</td></tr>
+<tr><td>22</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToHexString(SHA256.HashData(Utf8.GetBytes(runId)))[..16].ToLowerInvariant()</td></tr>
+<tr><td>22</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToHexString(SHA256.HashData(Utf8.GetBytes(runId)))</td></tr>
+<tr><td>22</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SHA256.HashData(Utf8.GetBytes(runId))</td></tr>
+<tr><td>22</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Utf8.GetBytes(runId)</td></tr>
+<tr><td>22</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return Convert.ToHexString(SHA256.HashData(Utf8.GetBytes(runId)))[..16].ToLowerInvariant();</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L25">MethodDeclaration <code>GetPath</code> · L25–31</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L25-L31">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:25–31</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.GetPath(string)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, static</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:299:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>configRoot</td><td>string</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L48-L48">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:48–48</a></td><td>GetPath</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>27</td><td>ArgumentException.ThrowIfNullOrWhiteSpace</td><td>resolved</td><td>void System.ArgumentException.ThrowIfNullOrWhiteSpace(string?, string?)</td></tr>
+<tr><td>28</td><td>Path.GetDirectoryName</td><td>resolved</td><td>string? System.IO.Path.GetDirectoryName(string?)</td></tr>
+<tr><td>28</td><td>Path.TrimEndingDirectorySeparator</td><td>resolved</td><td>string System.IO.Path.TrimEndingDirectorySeparator(string)</td></tr>
+<tr><td>28</td><td>Path.GetFullPath</td><td>resolved</td><td>string System.IO.Path.GetFullPath(string)</td></tr>
+<tr><td>29</td><td>new ArgumentException</td><td>resolved</td><td>System.ArgumentException.ArgumentException(string?, string?)</td></tr>
+<tr><td>29</td><td>nameof</td><td>unresolved</td><td>None</td></tr>
+<tr><td>30</td><td>Path.Combine</td><td>resolved</td><td>string System.IO.Path.Combine(string, string, string, string)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>27</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ArgumentException.ThrowIfNullOrWhiteSpace(configRoot)</td></tr>
+<tr><td>28</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetDirectoryName(Path.TrimEndingDirectorySeparator(Path.GetFullPath(configRoot)))</td></tr>
+<tr><td>28</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.TrimEndingDirectorySeparator(Path.GetFullPath(configRoot))</td></tr>
+<tr><td>28</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetFullPath(configRoot)</td></tr>
+<tr><td>28</td><td>local-declaration</td><td>지역 변수를 선언합니다: var directory = Path.GetDirectoryName(Path.TrimEndingDirectorySeparator(Path.GetFullPath(configRoot))) ?? throw new ArgumentException(&quot;Config 상위 폴더를 확인할 수 없습니다.&quot;, nameof(configRoot));</td></tr>
+<tr><td>28</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: directory = Path.GetDirectoryName(Path.TrimEndingDirectorySeparator(Path.GetFullPath(configRoot))) ?? throw new ArgumentException(&quot;Config 상위 폴더를 확인할 수 없습니다.&quot;, nameof(configRoot))</td></tr>
+<tr><td>29</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentException(&quot;Config 상위 폴더를 확인할 수 없습니다.&quot;, nameof(configRoot))</td></tr>
+<tr><td>29</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(configRoot)</td></tr>
+<tr><td>29</td><td>throw</td><td>예외를 발생/전달합니다: throw new ArgumentException(&quot;Config 상위 폴더를 확인할 수 없습니다.&quot;, nameof(configRoot))</td></tr>
+<tr><td>30</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(directory, &quot;Log&quot;, &quot;PowerMeasure&quot;, &quot;PowerCorrection.log&quot;)</td></tr>
+<tr><td>30</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return Path.Combine(directory, &quot;Log&quot;, &quot;PowerMeasure&quot;, &quot;PowerCorrection.log&quot;);</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L38">MethodDeclaration <code>Append</code> · L38–93</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L38-L93">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:38–93</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.Append(string, Drilling.Common.Interface.ST_POWER_MEASURE_REPORT, System.TimeSpan?)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, static</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:299:ClassDeclaration</td></tr>
+</tbody></table>
+<p>원본 XML 주석:</p>
+<pre data-language="xml"><code>/// &lt;summary&gt;
+    /// Appends one preformatted batch while holding both an inter-process mutex and the file&#x27;s write handle.
+    /// A caught write/flush failure truncates to the preceding length when the filesystem permits it.
+    /// This is not crash/power-loss atomicity; an interrupted or externally edited file is never repaired silently.
+    /// &lt;/summary&gt;</code></pre>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>configRoot</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>report</td><td>Drilling.Common.Interface.ST_POWER_MEASURE_REPORT</td><td>None</td><td>False /</td></tr>
+<tr><td>lockTimeout</td><td>System.TimeSpan?</td><td>None</td><td>True / null</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerTableFile.cs#L40-L40">Drilling.File/PowerTable/CPowerTableFile.cs:40–40</a></td><td>CPowerUnifiedLogFile.Append</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L92-L92">Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:92–92</a></td><td>Drilling.File.PowerTable.CPowerUnifiedLogFile.Append</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>40</td><td>ArgumentNullException.ThrowIfNull</td><td>resolved</td><td>void System.ArgumentNullException.ThrowIfNull(object?, string?)</td></tr>
+<tr><td>41</td><td>ArgumentNullException.ThrowIfNull</td><td>resolved</td><td>void System.ArgumentNullException.ThrowIfNull(object?, string?)</td></tr>
+<tr><td>42</td><td>string.IsNullOrWhiteSpace</td><td>resolved</td><td>bool string.IsNullOrWhiteSpace(string?)</td></tr>
+<tr><td>43</td><td>new InvalidDataException</td><td>resolved</td><td>System.IO.InvalidDataException.InvalidDataException(string?)</td></tr>
+<tr><td>46</td><td>new ArgumentOutOfRangeException</td><td>resolved</td><td>System.ArgumentOutOfRangeException.ArgumentOutOfRangeException(string?, string?)</td></tr>
+<tr><td>46</td><td>nameof</td><td>unresolved</td><td>None</td></tr>
+<tr><td>48</td><td>GetPath</td><td>resolved</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.GetPath(string) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:25</td></tr>
+<tr><td>49</td><td>BuildBatch</td><td>resolved</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.BuildBatch(Drilling.Common.Interface.ST_POWER_MEASURE_REPORT) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:95</td></tr>
+<tr><td>51</td><td>Utf8.GetBytes</td><td>resolved · 동적 구현 선택 가능</td><td>byte[] System.Text.Encoding.GetBytes(string)</td></tr>
+<tr><td>52</td><td>Stopwatch.StartNew</td><td>resolved</td><td>System.Diagnostics.Stopwatch System.Diagnostics.Stopwatch.StartNew()</td></tr>
+<tr><td>53</td><td>OperatingSystem.IsWindows</td><td>resolved</td><td>bool System.OperatingSystem.IsWindows()</td></tr>
+<tr><td>53</td><td>path.ToUpperInvariant</td><td>resolved</td><td>string string.ToUpperInvariant()</td></tr>
+<tr><td>54</td><td>Convert.ToHexString</td><td>resolved</td><td>string System.Convert.ToHexString(byte[])</td></tr>
+<tr><td>54</td><td>SHA256.HashData</td><td>resolved</td><td>byte[] System.Security.Cryptography.SHA256.HashData(byte[])</td></tr>
+<tr><td>54</td><td>Utf8.GetBytes</td><td>resolved · 동적 구현 선택 가능</td><td>byte[] System.Text.Encoding.GetBytes(string)</td></tr>
+<tr><td>55</td><td>OperatingSystem.IsWindows</td><td>resolved</td><td>bool System.OperatingSystem.IsWindows()</td></tr>
+<tr><td>56</td><td>new Mutex</td><td>resolved</td><td>System.Threading.Mutex.Mutex(bool, string?)</td></tr>
+<tr><td>60</td><td>mutex.WaitOne</td><td>resolved · 동적 구현 선택 가능</td><td>bool System.Threading.WaitHandle.WaitOne(System.TimeSpan)</td></tr>
+<tr><td>60</td><td>Remaining</td><td>resolved</td><td>System.TimeSpan Drilling.File.PowerTable.CPowerUnifiedLogFile.Remaining(System.TimeSpan, System.Diagnostics.Stopwatch) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:333</td></tr>
+<tr><td>62</td><td>LockTimeout</td><td>resolved</td><td>System.TimeoutException Drilling.File.PowerTable.CPowerUnifiedLogFile.LockTimeout(string, System.Exception?) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:336</td></tr>
+<tr><td>63</td><td>Directory.CreateDirectory</td><td>resolved</td><td>System.IO.DirectoryInfo System.IO.Directory.CreateDirectory(string)</td></tr>
+<tr><td>63</td><td>Path.GetDirectoryName</td><td>resolved</td><td>string? System.IO.Path.GetDirectoryName(string?)</td></tr>
+<tr><td>64</td><td>OpenForAppend</td><td>resolved</td><td>System.IO.FileStream Drilling.File.PowerTable.CPowerUnifiedLogFile.OpenForAppend(string, System.TimeSpan, System.Diagnostics.Stopwatch) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:298</td></tr>
+<tr><td>66</td><td>ValidateExistingFile</td><td>resolved</td><td>void Drilling.File.PowerTable.CPowerUnifiedLogFile.ValidateExistingFile(System.IO.FileStream, string) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:312</td></tr>
+<tr><td>70</td><td>stream.Write</td><td>resolved · 동적 구현 선택 가능</td><td>void System.IO.FileStream.Write(System.ReadOnlySpan&lt;byte&gt;)</td></tr>
+<tr><td>70</td><td>Utf8.GetBytes</td><td>resolved · 동적 구현 선택 가능</td><td>byte[] System.Text.Encoding.GetBytes(string)</td></tr>
+<tr><td>71</td><td>stream.Write</td><td>resolved · 동적 구현 선택 가능</td><td>void System.IO.FileStream.Write(System.ReadOnlySpan&lt;byte&gt;)</td></tr>
+<tr><td>72</td><td>stream.Flush</td><td>resolved · 동적 구현 선택 가능</td><td>void System.IO.FileStream.Flush(bool)</td></tr>
+<tr><td>78</td><td>stream.SetLength</td><td>resolved · 동적 구현 선택 가능</td><td>void System.IO.FileStream.SetLength(long)</td></tr>
+<tr><td>79</td><td>stream.Flush</td><td>resolved · 동적 구현 선택 가능</td><td>void System.IO.FileStream.Flush(bool)</td></tr>
+<tr><td>83</td><td>new IOException</td><td>resolved</td><td>System.IO.IOException.IOException(string?, System.Exception?)</td></tr>
+<tr><td>84</td><td>new AggregateException</td><td>resolved</td><td>System.AggregateException.AggregateException(params System.Exception[])</td></tr>
+<tr><td>88</td><td>new IOException</td><td>resolved</td><td>System.IO.IOException.IOException(string?, System.Exception?)</td></tr>
+<tr><td>91</td><td>mutex.ReleaseMutex</td><td>resolved</td><td>void System.Threading.Mutex.ReleaseMutex()</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>40</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ArgumentNullException.ThrowIfNull(report)</td></tr>
+<tr><td>41</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ArgumentNullException.ThrowIfNull(report.Snapshot)</td></tr>
+<tr><td>42</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(report.Snapshot.RunId)</td></tr>
+<tr><td>42</td><td>if</td><td>조건에 따라 분기합니다: if (string.IsNullOrWhiteSpace(report.Snapshot.RunId))</td></tr>
+<tr><td>43</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException(&quot;파워 보정 로그에는 비어 있지 않은 RunId가 필요합니다.&quot;)</td></tr>
+<tr><td>43</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidDataException(&quot;파워 보정 로그에는 비어 있지 않은 RunId가 필요합니다.&quot;);</td></tr>
+<tr><td>44</td><td>local-declaration</td><td>지역 변수를 선언합니다: var timeout = lockTimeout ?? DefaultLockTimeout;</td></tr>
+<tr><td>44</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: timeout = lockTimeout ?? DefaultLockTimeout</td></tr>
+<tr><td>45</td><td>if</td><td>조건에 따라 분기합니다: if (timeout &lt;= TimeSpan.Zero || timeout.TotalMilliseconds &gt; int.MaxValue)</td></tr>
+<tr><td>46</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentOutOfRangeException(nameof(lockTimeout), &quot;로그 잠금 대기는 유한한 양수여야 합니다.&quot;)</td></tr>
+<tr><td>46</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(lockTimeout)</td></tr>
+<tr><td>46</td><td>throw</td><td>예외를 발생/전달합니다: throw new ArgumentOutOfRangeException(nameof(lockTimeout), &quot;로그 잠금 대기는 유한한 양수여야 합니다.&quot;);</td></tr>
+<tr><td>48</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: GetPath(configRoot)</td></tr>
+<tr><td>48</td><td>local-declaration</td><td>지역 변수를 선언합니다: var path = GetPath(configRoot);</td></tr>
+<tr><td>48</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: path = GetPath(configRoot)</td></tr>
+<tr><td>49</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: BuildBatch(report)</td></tr>
+<tr><td>49</td><td>local-declaration</td><td>지역 변수를 선언합니다: var batch = BuildBatch(report);</td></tr>
+<tr><td>49</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: batch = BuildBatch(report)</td></tr>
+<tr><td>50</td><td>if</td><td>조건에 따라 분기합니다: if (batch.Length == 0)</td></tr>
+<tr><td>50</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return path;</td></tr>
+<tr><td>51</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Utf8.GetBytes(batch)</td></tr>
+<tr><td>51</td><td>local-declaration</td><td>지역 변수를 선언합니다: var payload = Utf8.GetBytes(batch);</td></tr>
+<tr><td>51</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: payload = Utf8.GetBytes(batch)</td></tr>
+<tr><td>52</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Stopwatch.StartNew()</td></tr>
+<tr><td>52</td><td>local-declaration</td><td>지역 변수를 선언합니다: var clock = Stopwatch.StartNew();</td></tr>
+<tr><td>52</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: clock = Stopwatch.StartNew()</td></tr>
+<tr><td>53</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: OperatingSystem.IsWindows()</td></tr>
+<tr><td>53</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: path.ToUpperInvariant()</td></tr>
+<tr><td>53</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: OperatingSystem.IsWindows() ? path.ToUpperInvariant() : path</td></tr>
+<tr><td>53</td><td>local-declaration</td><td>지역 변수를 선언합니다: var identity = OperatingSystem.IsWindows() ? path.ToUpperInvariant() : path;</td></tr>
+<tr><td>53</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: identity = OperatingSystem.IsWindows() ? path.ToUpperInvariant() : path</td></tr>
+<tr><td>54</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToHexString(SHA256.HashData(Utf8.GetBytes(identity)))</td></tr>
+<tr><td>54</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SHA256.HashData(Utf8.GetBytes(identity))</td></tr>
+<tr><td>54</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Utf8.GetBytes(identity)</td></tr>
+<tr><td>54</td><td>local-declaration</td><td>지역 변수를 선언합니다: var hash = Convert.ToHexString(SHA256.HashData(Utf8.GetBytes(identity)));</td></tr>
+<tr><td>54</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: hash = Convert.ToHexString(SHA256.HashData(Utf8.GetBytes(identity)))</td></tr>
+<tr><td>55</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: OperatingSystem.IsWindows()</td></tr>
+<tr><td>55</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: OperatingSystem.IsWindows() ? @&quot;Global\&quot; : &quot;&quot;</td></tr>
+<tr><td>55</td><td>local-declaration</td><td>지역 변수를 선언합니다: var mutexName = (OperatingSystem.IsWindows() ? @&quot;Global\&quot; : &quot;&quot;) + &quot;A3PowerCorrection_&quot; + hash;</td></tr>
+<tr><td>55</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: mutexName = (OperatingSystem.IsWindows() ? @&quot;Global\&quot; : &quot;&quot;) + &quot;A3PowerCorrection_&quot; + hash</td></tr>
+<tr><td>56</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Mutex(false, mutexName)</td></tr>
+<tr><td>56</td><td>using-declaration</td><td>정리할 자원을 선언합니다: using var mutex = new Mutex(false, mutexName);</td></tr>
+<tr><td>56</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: mutex = new Mutex(false, mutexName)</td></tr>
+<tr><td>57</td><td>local-declaration</td><td>지역 변수를 선언합니다: var owned = false;</td></tr>
+<tr><td>57</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: owned = false</td></tr>
+<tr><td>58</td><td>try</td><td>예외 처리 범위입니다: try</td></tr>
+<tr><td>60</td><td>assignment</td><td>값을 대상에 대입합니다: owned = mutex.WaitOne(Remaining(timeout, clock))</td></tr>
+<tr><td>60</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: mutex.WaitOne(Remaining(timeout, clock))</td></tr>
+<tr><td>60</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Remaining(timeout, clock)</td></tr>
+<tr><td>60</td><td>try</td><td>예외 처리 범위입니다: try</td></tr>
+<tr><td>61</td><td>assignment</td><td>값을 대상에 대입합니다: owned = true</td></tr>
+<tr><td>61</td><td>catch</td><td>지정 예외를 처리합니다: catch (AbandonedMutexException)</td></tr>
+<tr><td>62</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: LockTimeout(path)</td></tr>
+<tr><td>62</td><td>if</td><td>조건에 따라 분기합니다: if (!owned)</td></tr>
+<tr><td>62</td><td>throw</td><td>예외를 발생/전달합니다: throw LockTimeout(path);</td></tr>
+<tr><td>63</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.CreateDirectory(Path.GetDirectoryName(path)!)</td></tr>
+<tr><td>63</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetDirectoryName(path)</td></tr>
+<tr><td>64</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: OpenForAppend(path, timeout, clock)</td></tr>
+<tr><td>64</td><td>using-declaration</td><td>정리할 자원을 선언합니다: using var stream = OpenForAppend(path, timeout, clock);</td></tr>
+<tr><td>64</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: stream = OpenForAppend(path, timeout, clock)</td></tr>
+<tr><td>65</td><td>local-declaration</td><td>지역 변수를 선언합니다: var originalLength = stream.Length;</td></tr>
+<tr><td>65</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: originalLength = stream.Length</td></tr>
+<tr><td>66</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateExistingFile(stream, path)</td></tr>
+<tr><td>66</td><td>if</td><td>조건에 따라 분기합니다: if (originalLength &gt; 0)</td></tr>
+<tr><td>67</td><td>assignment</td><td>값을 대상에 대입합니다: stream.Position = originalLength</td></tr>
+<tr><td>68</td><td>try</td><td>예외 처리 범위입니다: try</td></tr>
+<tr><td>70</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: stream.Write(Utf8.GetBytes(FormatHeader + &quot;\r\n&quot;))</td></tr>
+<tr><td>70</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Utf8.GetBytes(FormatHeader + &quot;\r\n&quot;)</td></tr>
+<tr><td>70</td><td>if</td><td>조건에 따라 분기합니다: if (originalLength == 0)</td></tr>
+<tr><td>71</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: stream.Write(payload)</td></tr>
+<tr><td>72</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: stream.Flush(flushToDisk: true)</td></tr>
+<tr><td>74</td><td>catch</td><td>지정 예외를 처리합니다: catch (Exception appendError)</td></tr>
+<tr><td>76</td><td>try</td><td>예외 처리 범위입니다: try</td></tr>
+<tr><td>78</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: stream.SetLength(originalLength)</td></tr>
+<tr><td>79</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: stream.Flush(flushToDisk: true)</td></tr>
+<tr><td>81</td><td>catch</td><td>지정 예외를 처리합니다: catch (Exception rollbackError)</td></tr>
+<tr><td>83</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new IOException($&quot;파워 보정 로그 추가와 기존 길이 복원이 모두 실패했습니다. 자동 재시도 전에 파일을 확인해 주세요: {path}&quot;, new AggregateException(appendError, rollbackError))</td></tr>
+<tr><td>83</td><td>local-declaration</td><td>지역 변수를 선언합니다: var error = new IOException($&quot;파워 보정 로그 추가와 기존 길이 복원이 모두 실패했습니다. 자동 재시도 전에 파일을 확인해 주세요: {path}&quot;, new AggregateException(appendError, rollbackError));</td></tr>
+<tr><td>83</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: error = new IOException($&quot;파워 보정 로그 추가와 기존 길이 복원이 모두 실패했습니다. 자동 재시도 전에 파일을 확인해 주세요: {path}&quot;, new AggregateException(appendError, rollbackError))</td></tr>
+<tr><td>84</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new AggregateException(appendError, rollbackError)</td></tr>
+<tr><td>85</td><td>assignment</td><td>값을 대상에 대입합니다: error.Data[&quot;PowerLogRollbackFailed&quot;] = true</td></tr>
+<tr><td>86</td><td>throw</td><td>예외를 발생/전달합니다: throw error;</td></tr>
+<tr><td>88</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new IOException($&quot;파워 보정 로그 추가에 실패하여 기존 길이로 복원했습니다: {path}&quot;, appendError)</td></tr>
+<tr><td>88</td><td>throw</td><td>예외를 발생/전달합니다: throw new IOException($&quot;파워 보정 로그 추가에 실패하여 기존 길이로 복원했습니다: {path}&quot;, appendError);</td></tr>
+<tr><td>91</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: mutex.ReleaseMutex()</td></tr>
+<tr><td>91</td><td>finally</td><td>종료 정리 구간입니다: finally</td></tr>
+<tr><td>91</td><td>if</td><td>조건에 따라 분기합니다: if (owned)</td></tr>
+<tr><td>92</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return path;</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;Append&quot;]
+ N0[&quot;L42 if&quot;]
+ M --&gt;|포함| N0
+ N1[&quot;L45 if&quot;]
+ M --&gt;|포함| N1
+ N2[&quot;L50 if&quot;]
+ M --&gt;|포함| N2
+ N3[&quot;L58 try&quot;]
+ M --&gt;|포함| N3
+ N4[&quot;L60 try&quot;]
+ N3 --&gt;|포함| N4
+ N5[&quot;L61 catch&quot;]
+ N4 --&gt;|포함| N5
+ N6[&quot;L62 if&quot;]
+ N3 --&gt;|포함| N6
+ N7[&quot;L66 if&quot;]
+ N3 --&gt;|포함| N7
+ N8[&quot;L68 try&quot;]
+ N3 --&gt;|포함| N8
+ N9[&quot;L70 if&quot;]
+ N8 --&gt;|포함| N9
+ N10[&quot;L74 catch&quot;]
+ N8 --&gt;|포함| N10
+ N11[&quot;L76 try&quot;]
+ N10 --&gt;|포함| N11
+ N12[&quot;L81 catch&quot;]
+ N11 --&gt;|포함| N12
+ N13[&quot;L91 finally&quot;]
+ N3 --&gt;|포함| N13
+ N14[&quot;L91 if&quot;]
+ N3 --&gt;|포함| N14</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L95">MethodDeclaration <code>BuildBatch</code> · L95–183</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L95-L183">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:95–183</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.BuildBatch(Drilling.Common.Interface.ST_POWER_MEASURE_REPORT)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:299:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>report</td><td>Drilling.Common.Interface.ST_POWER_MEASURE_REPORT</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L49-L49">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:49–49</a></td><td>BuildBatch</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>97</td><td>new CompactLines</td><td>resolved</td><td>Drilling.File.PowerTable.CPowerUnifiedLogFile.CompactLines.CompactLines(Drilling.Common.Interface.ST_POWER_MEASURE_REPORT) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:234</td></tr>
+<tr><td>99</td><td>report.Lifecycle.Any</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;Drilling.Common.Interface.ST_POWER_MEASURE_LIFECYCLE&gt;.Any&lt;Drilling.Common.Interface.ST_POWER_MEASURE_LIFECYCLE&gt;(System.Func&lt;Drilling.Common.Interface.ST_POWER_MEASURE_LIFECYCLE, bool&gt;)</td></tr>
+<tr><td>101</td><td>lines.Add</td><td>resolved</td><td>void Drilling.File.PowerTable.CPowerUnifiedLogFile.CompactLines.Add(System.DateTimeOffset, int?, string, string) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:241</td></tr>
+<tr><td>101</td><td>report.StartedAt.ToLocalTime().ToString</td><td>resolved</td><td>string System.DateTimeOffset.ToString(string?, System.IFormatProvider?)</td></tr>
+<tr><td>101</td><td>report.StartedAt.ToLocalTime</td><td>resolved</td><td>System.DateTimeOffset System.DateTimeOffset.ToLocalTime()</td></tr>
+<tr><td>103</td><td>lines.Add</td><td>resolved</td><td>void Drilling.File.PowerTable.CPowerUnifiedLogFile.CompactLines.Add(System.DateTimeOffset, int?, string, string) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:241</td></tr>
+<tr><td>104</td><td>lines.Add</td><td>resolved</td><td>void Drilling.File.PowerTable.CPowerUnifiedLogFile.CompactLines.Add(System.DateTimeOffset, int?, string, string) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:241</td></tr>
+<tr><td>105</td><td>lines.Add</td><td>resolved</td><td>void Drilling.File.PowerTable.CPowerUnifiedLogFile.CompactLines.Add(System.DateTimeOffset, int?, string, string) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:241</td></tr>
+<tr><td>107</td><td>new HashSet&lt;(int Head, string Event, string Detail)&gt;</td><td>resolved</td><td>System.Collections.Generic.HashSet&lt;(int Head, string Event, string Detail)&gt;.HashSet()</td></tr>
+<tr><td>108</td><td>new HashSet&lt;(int Head, string Detail)&gt;</td><td>resolved</td><td>System.Collections.Generic.HashSet&lt;(int Head, string Detail)&gt;.HashSet()</td></tr>
+<tr><td>113</td><td>report.Simulation.TryGetValue</td><td>resolved · 동적 구현 선택 가능</td><td>bool System.Collections.Generic.IReadOnlyDictionary&lt;int, bool&gt;.TryGetValue(int, out bool)</td></tr>
+<tr><td>114</td><td>new InvalidDataException</td><td>resolved</td><td>System.IO.InvalidDataException.InvalidDataException(string?)</td></tr>
+<tr><td>115</td><td>head.Trace.FirstOrDefault</td><td>resolved</td><td>Drilling.Common.Interface.ST_POWER_MEASURE_TRACE? System.Collections.Generic.IEnumerable&lt;Drilling.Common.Interface.ST_POWER_MEASURE_TRACE&gt;.FirstOrDefault&lt;Drilling.Common.Interface.ST_POWER_MEASURE_TRACE&gt;(System.Func&lt;Drilling.Common.Interface.ST_POWER_MEASURE_TRACE, bool&gt;)</td></tr>
+<tr><td>118</td><td>head.Trace.FirstOrDefault</td><td>resolved</td><td>Drilling.Common.Interface.ST_POWER_MEASURE_TRACE? System.Collections.Generic.IEnumerable&lt;Drilling.Common.Interface.ST_POWER_MEASURE_TRACE&gt;.FirstOrDefault&lt;Drilling.Common.Interface.ST_POWER_MEASURE_TRACE&gt;(System.Func&lt;Drilling.Common.Interface.ST_POWER_MEASURE_TRACE, bool&gt;)</td></tr>
+<tr><td>122</td><td>lines.Add</td><td>resolved</td><td>void Drilling.File.PowerTable.CPowerUnifiedLogFile.CompactLines.Add(System.DateTimeOffset, int?, string, string) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:241</td></tr>
+<tr><td>123</td><td>N</td><td>resolved</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.N(double?, string) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:219</td></tr>
+<tr><td>123</td><td>N</td><td>resolved</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.N(double?, string) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:219</td></tr>
+<tr><td>124</td><td>A</td><td>resolved</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.A(double?) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:224</td></tr>
+<tr><td>126</td><td>report.Snapshot.Heads.SelectMany(head =&gt; head.Trace.Select(trace =&gt; (head, trace))) .OrderBy</td><td>resolved</td><td>System.Linq.IOrderedEnumerable&lt;(Drilling.Common.Interface.ST_POWER_MEASURE_HEAD head, Drilling.Common.Interface.ST_POWER_MEASURE_TRACE trace)&gt; System.Collections.Generic.IEnumerable&lt;(Drilling.Common.Interface.ST_POWER_MEASURE_HEAD head, Drilling.Common.Interface.ST_POWER_MEASURE_TRACE trace)&gt;.OrderBy&lt;(Drilling.Common.Interface.ST_POWER_MEASURE_HEAD head, Drilling.Common.Interface.ST_POWER_MEASURE_TRACE trace), long&gt;(System.Func&lt;(Drilling.Common.Interface.ST_POWER_MEASURE_HEAD head, Drilling.Common.Interface.ST_POWER_MEASURE_TRACE trace), long&gt;)</td></tr>
+<tr><td>126</td><td>report.Snapshot.Heads.SelectMany</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;(Drilling.Common.Interface.ST_POWER_MEASURE_HEAD head, Drilling.Common.Interface.ST_POWER_MEASURE_TRACE trace)&gt; System.Collections.Generic.IEnumerable&lt;Drilling.Common.Interface.ST_POWER_MEASURE_HEAD&gt;.SelectMany&lt;Drilling.Common.Interface.ST_POWER_MEASURE_HEAD, (Drilling.Common.Interface.ST_POWER_MEASURE_HEAD head, Drilling.Common.Interface.ST_POWER_MEASURE_TRACE trace)&gt;(System.Func&lt;Drilling.Common.Interface.ST_POWER_MEASURE_HEAD, System.Collections.Generic.IEnumerable&lt;(Drilling.Common.Interface.ST_POWER_MEASURE_HEAD head, Drilling.Common.Interface.ST_POWER_MEASURE_TRACE trace)&gt;&gt;)</td></tr>
+<tr><td>126</td><td>head.Trace.Select</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;(Drilling.Common.Interface.ST_POWER_MEASURE_HEAD head, Drilling.Common.Interface.ST_POWER_MEASURE_TRACE trace)&gt; System.Collections.Generic.IEnumerable&lt;Drilling.Common.Interface.ST_POWER_MEASURE_TRACE&gt;.Select&lt;Drilling.Common.Interface.ST_POWER_MEASURE_TRACE, (Drilling.Common.Interface.ST_POWER_MEASURE_HEAD head, Drilling.Common.Interface.ST_POWER_MEASURE_TRACE trace)&gt;(System.Func&lt;Drilling.Common.Interface.ST_POWER_MEASURE_TRACE, (Drilling.Common.Interface.ST_POWER_MEASURE_HEAD head, Drilling.Common.Interface.ST_POWER_MEASURE_TRACE trace)&gt;)</td></tr>
+<tr><td>131</td><td>new InvalidDataException</td><td>resolved</td><td>System.IO.InvalidDataException.InvalidDataException(string?)</td></tr>
+<tr><td>136</td><td>A</td><td>resolved</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.A(double?) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:224</td></tr>
+<tr><td>136</td><td>A</td><td>resolved</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.A(double?) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:224</td></tr>
+<tr><td>138</td><td>A</td><td>resolved</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.A(double?) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:224</td></tr>
+<tr><td>138</td><td>A</td><td>resolved</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.A(double?) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:224</td></tr>
+<tr><td>138</td><td>A</td><td>resolved</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.A(double?) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:224</td></tr>
+<tr><td>139</td><td>lines.Add</td><td>resolved</td><td>void Drilling.File.PowerTable.CPowerUnifiedLogFile.CompactLines.Add(System.DateTimeOffset, int?, string, string) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:241</td></tr>
+<tr><td>140</td><td>N</td><td>resolved</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.N(double?, string) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:219</td></tr>
+<tr><td>140</td><td>N</td><td>resolved</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.N(double?, string) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:219</td></tr>
+<tr><td>140</td><td>S</td><td>resolved</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.S(double?, string) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:222</td></tr>
+<tr><td>143</td><td>lines.Add</td><td>resolved</td><td>void Drilling.File.PowerTable.CPowerUnifiedLogFile.CompactLines.Add(System.DateTimeOffset, int?, string, string) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:241</td></tr>
+<tr><td>143</td><td>DecisionText</td><td>resolved</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.DecisionText(Drilling.Common.Interface.ST_POWER_CORRECTION_DECISION, string) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:192</td></tr>
+<tr><td>147</td><td>causes.Add</td><td>resolved</td><td>bool System.Collections.Generic.HashSet&lt;(int Head, string Event, string Detail)&gt;.Add((int Head, string Event, string Detail))</td></tr>
+<tr><td>148</td><td>lines.Add</td><td>resolved</td><td>void Drilling.File.PowerTable.CPowerUnifiedLogFile.CompactLines.Add(System.DateTimeOffset, int?, string, string) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:241</td></tr>
+<tr><td>149</td><td>explained.Add</td><td>resolved</td><td>bool System.Collections.Generic.HashSet&lt;(int Head, string Detail)&gt;.Add((int Head, string Detail))</td></tr>
+<tr><td>151</td><td>SuppressedTrace</td><td>resolved</td><td>bool Drilling.File.PowerTable.CPowerUnifiedLogFile.SuppressedTrace(string) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:185</td></tr>
+<tr><td>152</td><td>lines.Add</td><td>resolved</td><td>void Drilling.File.PowerTable.CPowerUnifiedLogFile.CompactLines.Add(System.DateTimeOffset, int?, string, string) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:241</td></tr>
+<tr><td>156</td><td>head.Samples.LastOrDefault</td><td>resolved</td><td>Drilling.Common.Interface.ST_POWER_MEASURE_SAMPLE? System.Collections.Generic.IEnumerable&lt;Drilling.Common.Interface.ST_POWER_MEASURE_SAMPLE&gt;.LastOrDefault&lt;Drilling.Common.Interface.ST_POWER_MEASURE_SAMPLE&gt;()</td></tr>
+<tr><td>159</td><td>A</td><td>resolved</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.A(double?) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:224</td></tr>
+<tr><td>159</td><td>A</td><td>resolved</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.A(double?) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:224</td></tr>
+<tr><td>160</td><td>A</td><td>resolved</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.A(double?) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:224</td></tr>
+<tr><td>161</td><td>A</td><td>resolved</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.A(double?) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:224</td></tr>
+<tr><td>161</td><td>A</td><td>resolved</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.A(double?) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:224</td></tr>
+<tr><td>163</td><td>double.IsFinite</td><td>resolved</td><td>bool double.IsFinite(double)</td></tr>
+<tr><td>164</td><td>N</td><td>resolved</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.N(double?, string) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:219</td></tr>
+<tr><td>164</td><td>S</td><td>resolved</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.S(double?, string) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:222</td></tr>
+<tr><td>165</td><td>lines.Add</td><td>resolved</td><td>void Drilling.File.PowerTable.CPowerUnifiedLogFile.CompactLines.Add(System.DateTimeOffset, int?, string, string) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:241</td></tr>
+<tr><td>166</td><td>explained.Contains</td><td>resolved</td><td>bool System.Collections.Generic.HashSet&lt;(int Head, string Detail)&gt;.Contains((int Head, string Detail))</td></tr>
+<tr><td>167</td><td>lines.Add</td><td>resolved</td><td>void Drilling.File.PowerTable.CPowerUnifiedLogFile.CompactLines.Add(System.DateTimeOffset, int?, string, string) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:241</td></tr>
+<tr><td>170</td><td>report.Lifecycle.OrderBy</td><td>resolved</td><td>System.Linq.IOrderedEnumerable&lt;Drilling.Common.Interface.ST_POWER_MEASURE_LIFECYCLE&gt; System.Collections.Generic.IEnumerable&lt;Drilling.Common.Interface.ST_POWER_MEASURE_LIFECYCLE&gt;.OrderBy&lt;Drilling.Common.Interface.ST_POWER_MEASURE_LIFECYCLE, long&gt;(System.Func&lt;Drilling.Common.Interface.ST_POWER_MEASURE_LIFECYCLE, long&gt;)</td></tr>
+<tr><td>172</td><td>SuppressedLifecycle</td><td>resolved</td><td>bool Drilling.File.PowerTable.CPowerUnifiedLogFile.SuppressedLifecycle(string) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:189</td></tr>
+<tr><td>179</td><td>lines.Add</td><td>resolved</td><td>void Drilling.File.PowerTable.CPowerUnifiedLogFile.CompactLines.Add(System.DateTimeOffset, int?, string, string) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:241</td></tr>
+<tr><td>179</td><td>item.Event.Contains</td><td>resolved</td><td>bool string.Contains(string, System.StringComparison)</td></tr>
+<tr><td>180</td><td>item.Event.Contains</td><td>resolved</td><td>bool string.Contains(string, System.StringComparison)</td></tr>
+<tr><td>182</td><td>lines.ToString</td><td>resolved · 동적 구현 선택 가능</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.CompactLines.ToString() · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:295</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>97</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CompactLines(report)</td></tr>
+<tr><td>97</td><td>local-declaration</td><td>지역 변수를 선언합니다: var lines = new CompactLines(report);</td></tr>
+<tr><td>97</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: lines = new CompactLines(report)</td></tr>
+<tr><td>99</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: report.Lifecycle.Any(item =&gt; item.Sequence == 1)</td></tr>
+<tr><td>99</td><td>if</td><td>조건에 따라 분기합니다: if (report.IncludeHeadResults || report.Lifecycle.Any(item =&gt; item.Sequence == 1))</td></tr>
+<tr><td>101</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: report.StartedAt.ToLocalTime().ToString(&quot;yyyy-MM-dd zzz&quot;, CultureInfo.InvariantCulture)</td></tr>
+<tr><td>101</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: report.StartedAt.ToLocalTime()</td></tr>
+<tr><td>101</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: lines.Add(report.StartedAt, null, &quot;기준&quot;, report.StartedAt.ToLocalTime().ToString(&quot;yyyy-MM-dd zzz&quot;, CultureInfo.InvariantCulture) + $&quot; v{CPowerMeasureEvidence.SchemaVersion} 반올림:G7·각도4자리&quot;)</td></tr>
+<tr><td>103</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: lines.Add(report.StartedAt, null, &quot;ID&quot;, report.Snapshot.RunId)</td></tr>
+<tr><td>104</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: lines.Add(report.StartedAt, null, &quot;모델&quot;, report.RecipeId.Length == 0 ? &quot;(미지정)&quot; : report.RecipeId)</td></tr>
+<tr><td>104</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: report.RecipeId.Length == 0 ? &quot;(미지정)&quot; : report.RecipeId</td></tr>
+<tr><td>105</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: lines.Add(report.StartedAt, null, &quot;경로&quot;, report.Source + &quot; / &quot; + report.Trigger)</td></tr>
+<tr><td>107</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new HashSet&lt;(int Head, string Event, string Detail)&gt;()</td></tr>
+<tr><td>107</td><td>local-declaration</td><td>지역 변수를 선언합니다: var causes = new HashSet&lt;(int Head, string Event, string Detail)&gt;();</td></tr>
+<tr><td>107</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: causes = new HashSet&lt;(int Head, string Event, string Detail)&gt;()</td></tr>
+<tr><td>108</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new HashSet&lt;(int Head, string Detail)&gt;()</td></tr>
+<tr><td>108</td><td>local-declaration</td><td>지역 변수를 선언합니다: var explained = new HashSet&lt;(int Head, string Detail)&gt;();</td></tr>
+<tr><td>108</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: explained = new HashSet&lt;(int Head, string Detail)&gt;()</td></tr>
+<tr><td>109</td><td>if</td><td>조건에 따라 분기합니다: if (report.IncludeHeadResults)</td></tr>
+<tr><td>111</td><td>foreach</td><td>컬렉션 요소를 순회합니다: foreach (var head in report.Snapshot.Heads)</td></tr>
+<tr><td>113</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: report.Simulation.TryGetValue(head.Target.HeadNo, out var simulation)</td></tr>
+<tr><td>113</td><td>if</td><td>조건에 따라 분기합니다: if (!report.Simulation.TryGetValue(head.Target.HeadNo, out var simulation))</td></tr>
+<tr><td>114</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($&quot;HEAD {head.Target.HeadNo:00}의 Simulation 구분이 없습니다.&quot;)</td></tr>
+<tr><td>114</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidDataException($&quot;HEAD {head.Target.HeadNo:00}의 Simulation 구분이 없습니다.&quot;);</td></tr>
+<tr><td>115</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: head.Trace.FirstOrDefault(item =&gt; item.Event == &quot;START&quot;)</td></tr>
+<tr><td>115</td><td>local-declaration</td><td>지역 변수를 선언합니다: var start = head.Trace.FirstOrDefault(item =&gt; item.Event == &quot;START&quot;);</td></tr>
+<tr><td>115</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: start = head.Trace.FirstOrDefault(item =&gt; item.Event == &quot;START&quot;)</td></tr>
+<tr><td>116</td><td>local-declaration</td><td>지역 변수를 선언합니다: var monitor = report.Source == &quot;MONITOR_POWER_TUNE&quot;;</td></tr>
+<tr><td>116</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: monitor = report.Source == &quot;MONITOR_POWER_TUNE&quot;</td></tr>
+<tr><td>117</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: monitor ? head.Trace.FirstOrDefault(item =&gt; item.Event == &quot;INITIAL_POSITION&quot;)?.RequestedAngle : start?.Start?.Angle ?? start?.ActualAngle</td></tr>
+<tr><td>117</td><td>local-declaration</td><td>지역 변수를 선언합니다: var initial = head.InitialAngle ?? (monitor ? head.Trace.FirstOrDefault(item =&gt; item.Event == &quot;INITIAL_POSITION&quot;)?.RequestedAngle : start?.Start?.Angle ?? start?.ActualAngle);</td></tr>
+<tr><td>117</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: initial = head.InitialAngle ?? (monitor ? head.Trace.FirstOrDefault(item =&gt; item.Event == &quot;INITIAL_POSITION&quot;)?.RequestedAngle : start?.Start?.Angle ?? start?.ActualAngle)</td></tr>
+<tr><td>118</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: head.Trace.FirstOrDefault(item =&gt; item.Event == &quot;INITIAL_POSITION&quot;)</td></tr>
+<tr><td>120</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: monitor || start?.Start?.Angle.HasValue == true ? &quot;시작요청&quot; : &quot;시작확인&quot;</td></tr>
+<tr><td>120</td><td>local-declaration</td><td>지역 변수를 선언합니다: var basis = monitor || start?.Start?.Angle.HasValue == true ? &quot;시작요청&quot; : &quot;시작확인&quot;;</td></tr>
+<tr><td>120</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: basis = monitor || start?.Start?.Angle.HasValue == true ? &quot;시작요청&quot; : &quot;시작확인&quot;</td></tr>
+<tr><td>121</td><td>local-declaration</td><td>지역 변수를 선언합니다: var options = head.Target.Options;</td></tr>
+<tr><td>121</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: options = head.Target.Options</td></tr>
+<tr><td>122</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: lines.Add(start?.AtUtc ?? report.StartedAt, head.Target.HeadNo, &quot;시작&quot;, $&quot;센서{head.Target.PowerMeterNo} SIM={(simulation ? &quot;Y&quot; : &quot;N&quot;)} 목표{N(head.Target.TargetPower)}W 허용±{N(options.Tolerance)}W &quot; + $&quot;{basis}{A(initial)} {op…</td></tr>
+<tr><td>123</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: N(head.Target.TargetPower)</td></tr>
+<tr><td>123</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: N(options.Tolerance)</td></tr>
+<tr><td>123</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: simulation ? &quot;Y&quot; : &quot;N&quot;</td></tr>
+<tr><td>124</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: A(initial)</td></tr>
+<tr><td>126</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: report.Snapshot.Heads.SelectMany(head =&gt; head.Trace.Select(trace =&gt; (head, trace)))</td></tr>
+<tr><td>126</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: head.Trace.Select(trace =&gt; (head, trace))</td></tr>
+<tr><td>126</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: report.Snapshot.Heads.SelectMany(head =&gt; head.Trace.Select(trace =&gt; (head, trace))) .OrderBy(item =&gt; item.trace.Sequence)</td></tr>
+<tr><td>126</td><td>foreach</td><td>컬렉션 요소를 순회합니다: foreach (var item in report.Snapshot.Heads.SelectMany(head =&gt; head.Trace.Select(trace =&gt; (head, trace))) .OrderBy(item =&gt; item.trace.Sequence))</td></tr>
+<tr><td>129</td><td>local-declaration</td><td>지역 변수를 선언합니다: var trace = item.trace;</td></tr>
+<tr><td>129</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: trace = item.trace</td></tr>
+<tr><td>130</td><td>if</td><td>조건에 따라 분기합니다: if (trace.RunId != report.Snapshot.RunId || trace.HeadNo != item.head.Target.HeadNo)</td></tr>
+<tr><td>131</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException(&quot;파워 보정 Trace의 RunId/Head가 결과 Snapshot과 다릅니다.&quot;)</td></tr>
+<tr><td>131</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidDataException(&quot;파워 보정 Trace의 RunId/Head가 결과 Snapshot과 다릅니다.&quot;);</td></tr>
+<tr><td>132</td><td>if</td><td>조건에 따라 분기합니다: if (trace.Event == &quot;MEASURED&quot; &amp;&amp; trace.Measurement is { } sample)</td></tr>
+<tr><td>134</td><td>local-declaration</td><td>지역 변수를 선언합니다: var requested = trace.RequestedAngle ?? sample.RequestedAngle;</td></tr>
+<tr><td>134</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: requested = trace.RequestedAngle ?? sample.RequestedAngle</td></tr>
+<tr><td>135</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: trace.ReferenceAngleBasis == &quot;REQUESTED_SETPOINT&quot; ? $&quot;요청{A(requested)} 관측{A(trace.ActualAngle)}&quot; : requested.HasValue &amp;&amp; requested != trace.ActualAngle ? $&quot;요청{A(requested)} 확인{A(trace.ActualAngle)}&quot; : &quot;확인&quot; + A(trace.ActualAngle)</td></tr>
+<tr><td>135</td><td>local-declaration</td><td>지역 변수를 선언합니다: var position = trace.ReferenceAngleBasis == &quot;REQUESTED_SETPOINT&quot; ? $&quot;요청{A(requested)} 관측{A(trace.ActualAngle)}&quot; : requested.HasValue &amp;&amp; requested != trace.ActualAngle ? $&quot;요청{A(requested)} 확인{A(trace.ActualAngle)}&quot; : &quot;확인&quot; + A(trace</td></tr>
+<tr><td>135</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: position = trace.ReferenceAngleBasis == &quot;REQUESTED_SETPOINT&quot; ? $&quot;요청{A(requested)} 관측{A(trace.ActualAngle)}&quot; : requested.HasValue &amp;&amp; requested != trace.ActualAngle ? $&quot;요청{A(requested)} 확인{A(trace.ActualAngle)}&quot; : &quot;확인&quot; + A(trace.Act</td></tr>
+<tr><td>136</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: A(requested)</td></tr>
+<tr><td>136</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: A(trace.ActualAngle)</td></tr>
+<tr><td>137</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: requested.HasValue &amp;&amp; requested != trace.ActualAngle ? $&quot;요청{A(requested)} 확인{A(trace.ActualAngle)}&quot; : &quot;확인&quot; + A(trace.ActualAngle)</td></tr>
+<tr><td>138</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: A(requested)</td></tr>
+<tr><td>138</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: A(trace.ActualAngle)</td></tr>
+<tr><td>138</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: A(trace.ActualAngle)</td></tr>
+<tr><td>139</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: lines.Add(trace.AtUtc, trace.HeadNo, &quot;측정&quot;, $&quot;{sample.Attempt}회 목표{N(trace.TargetPower)}W 평균{N(sample.Power)}W Δ{S(sample.Error)}W {sample.Result} {position}&quot;)</td></tr>
+<tr><td>140</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: N(trace.TargetPower)</td></tr>
+<tr><td>140</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: N(sample.Power)</td></tr>
+<tr><td>140</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: S(sample.Error)</td></tr>
+<tr><td>142</td><td>else</td><td>앞 조건이 거짓인 경로입니다: else</td></tr>
+<tr><td>142</td><td>if</td><td>조건에 따라 분기합니다: if (trace.Event == &quot;CORRECTION_DECISION&quot; &amp;&amp; trace.Decision is { } decision)</td></tr>
+<tr><td>143</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: lines.Add(trace.AtUtc, trace.HeadNo, &quot;계산&quot;, DecisionText(decision, trace.ReferenceAngleBasis))</td></tr>
+<tr><td>143</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: DecisionText(decision, trace.ReferenceAngleBasis)</td></tr>
+<tr><td>144</td><td>else</td><td>앞 조건이 거짓인 경로입니다: else</td></tr>
+<tr><td>144</td><td>if</td><td>조건에 따라 분기합니다: if (trace.Event is &quot;HEAD_ERROR&quot; or &quot;HEAD_STOPPED&quot; or &quot;HEAD_NG&quot;)</td></tr>
+<tr><td>147</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: causes.Add((trace.HeadNo, trace.Event, trace.Detail))</td></tr>
+<tr><td>147</td><td>if</td><td>조건에 따라 분기합니다: if (causes.Add((trace.HeadNo, trace.Event, trace.Detail)))</td></tr>
+<tr><td>148</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: lines.Add(trace.AtUtc, trace.HeadNo, &quot;오류&quot;, trace.Event + &quot;: &quot; + trace.Detail)</td></tr>
+<tr><td>149</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: explained.Add((trace.HeadNo, trace.Detail))</td></tr>
+<tr><td>151</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SuppressedTrace(trace.Event)</td></tr>
+<tr><td>151</td><td>else</td><td>앞 조건이 거짓인 경로입니다: else</td></tr>
+<tr><td>151</td><td>if</td><td>조건에 따라 분기합니다: if (!SuppressedTrace(trace.Event))</td></tr>
+<tr><td>152</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: lines.Add(trace.AtUtc, trace.HeadNo, &quot;상태&quot;, trace.Event + &quot;: &quot; + trace.Detail)</td></tr>
+<tr><td>154</td><td>foreach</td><td>컬렉션 요소를 순회합니다: foreach (var head in report.Snapshot.Heads)</td></tr>
+<tr><td>156</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: head.Samples.LastOrDefault()</td></tr>
+<tr><td>156</td><td>local-declaration</td><td>지역 변수를 선언합니다: var last = head.Samples.LastOrDefault();</td></tr>
+<tr><td>156</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: last = head.Samples.LastOrDefault()</td></tr>
+<tr><td>157</td><td>local-declaration</td><td>지역 변수를 선언합니다: var table = head.TableState switch { &quot;NOT_APPLICABLE&quot; =&gt; &quot;N/A&quot;, &quot;&quot; =&gt; &quot;미기록&quot;, _ =&gt; head.TableState };</td></tr>
+<tr><td>157</td><td>switch-expression</td><td>값별 결과식을 선택합니다: head.TableState switch { &quot;NOT_APPLICABLE&quot; =&gt; &quot;N/A&quot;, &quot;&quot; =&gt; &quot;미기록&quot;, _ =&gt; head.TableState }</td></tr>
+<tr><td>157</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: table = head.TableState switch { &quot;NOT_APPLICABLE&quot; =&gt; &quot;N/A&quot;, &quot;&quot; =&gt; &quot;미기록&quot;, _ =&gt; head.TableState }</td></tr>
+<tr><td>158</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: report.Source == &quot;MONITOR_POWER_TUNE&quot; ? $&quot;요청{A(last?.RequestedAngle)} 관측{A(head.Angle)}&quot; : last is null ? &quot;최근확인&quot; + A(head.Angle) : &quot;측정확인&quot; + A(last.Angle) + (head.Angle != last.Angle ? &quot; 최근확인&quot; + A(head.Angle) : &quot;&quot;)</td></tr>
+<tr><td>158</td><td>local-declaration</td><td>지역 변수를 선언합니다: var position = report.Source == &quot;MONITOR_POWER_TUNE&quot; ? $&quot;요청{A(last?.RequestedAngle)} 관측{A(head.Angle)}&quot; : last is null ? &quot;최근확인&quot; + A(head.Angle) : &quot;측정확인&quot; + A(last.Angle) + (head.Angle != last.Angle ? &quot; 최근확인&quot; + A(head.Angle) : &quot;&quot;);</td></tr>
+<tr><td>158</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: position = report.Source == &quot;MONITOR_POWER_TUNE&quot; ? $&quot;요청{A(last?.RequestedAngle)} 관측{A(head.Angle)}&quot; : last is null ? &quot;최근확인&quot; + A(head.Angle) : &quot;측정확인&quot; + A(last.Angle) + (head.Angle != last.Angle ? &quot; 최근확인&quot; + A(head.Angle) : &quot;&quot;)</td></tr>
+<tr><td>159</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: A(last?.RequestedAngle)</td></tr>
+<tr><td>159</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: A(head.Angle)</td></tr>
+<tr><td>160</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: A(head.Angle)</td></tr>
+<tr><td>160</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: last is null ? &quot;최근확인&quot; + A(head.Angle) : &quot;측정확인&quot; + A(last.Angle) + (head.Angle != last.Angle ? &quot; 최근확인&quot; + A(head.Angle) : &quot;&quot;)</td></tr>
+<tr><td>161</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: A(last.Angle)</td></tr>
+<tr><td>161</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: A(head.Angle)</td></tr>
+<tr><td>161</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: head.Angle != last.Angle ? &quot; 최근확인&quot; + A(head.Angle) : &quot;&quot;</td></tr>
+<tr><td>162</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: last is null ? $&quot;측정없음 상태={head.State} 목표판정불가 {position} Table={table}&quot; : !double.IsFinite(last.Power) ? $&quot;실측무효 상태={head.State} 목표판정불가 {position} Table={table}&quot; : $&quot;{head.State} 평균{N(last.Power)}W Δ{S(last.Error)}W {position} Table</td></tr>
+<tr><td>162</td><td>local-declaration</td><td>지역 변수를 선언합니다: var result = last is null ? $&quot;측정없음 상태={head.State} 목표판정불가 {position} Table={table}&quot; : !double.IsFinite(last.Power) ? $&quot;실측무효 상태={head.State} 목표판정불가 {position} Table={table}&quot; : $&quot;{head.State} 평균{N(last.Power)}W Δ{S(last.Error)}W {po</td></tr>
+<tr><td>162</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: result = last is null ? $&quot;측정없음 상태={head.State} 목표판정불가 {position} Table={table}&quot; : !double.IsFinite(last.Power) ? $&quot;실측무효 상태={head.State} 목표판정불가 {position} Table={table}&quot; : $&quot;{head.State} 평균{N(last.Power)}W Δ{S(last.Error)}W {positi</td></tr>
+<tr><td>163</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(last.Power)</td></tr>
+<tr><td>163</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: !double.IsFinite(last.Power) ? $&quot;실측무효 상태={head.State} 목표판정불가 {position} Table={table}&quot; : $&quot;{head.State} 평균{N(last.Power)}W Δ{S(last.Error)}W {position} Table={table}&quot;</td></tr>
+<tr><td>164</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: N(last.Power)</td></tr>
+<tr><td>164</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: S(last.Error)</td></tr>
+<tr><td>165</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: lines.Add(report.FinishedAt, head.Target.HeadNo, &quot;결과&quot;, result)</td></tr>
+<tr><td>166</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: explained.Contains((head.Target.HeadNo, head.Message))</td></tr>
+<tr><td>166</td><td>if</td><td>조건에 따라 분기합니다: if (head.State != &quot;OK&quot; &amp;&amp; head.Message.Length &gt; 0 &amp;&amp; !explained.Contains((head.Target.HeadNo, head.Message)))</td></tr>
+<tr><td>167</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: lines.Add(report.FinishedAt, head.Target.HeadNo, &quot;오류&quot;, head.State + &quot;: &quot; + head.Message)</td></tr>
+<tr><td>170</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: report.Lifecycle.OrderBy(item =&gt; item.Sequence)</td></tr>
+<tr><td>170</td><td>foreach</td><td>컬렉션 요소를 순회합니다: foreach (var item in report.Lifecycle.OrderBy(item =&gt; item.Sequence))</td></tr>
+<tr><td>172</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SuppressedLifecycle(item.Event)</td></tr>
+<tr><td>172</td><td>continue</td><td>다음 반복으로 진행합니다: continue;</td></tr>
+<tr><td>172</td><td>if</td><td>조건에 따라 분기합니다: if (SuppressedLifecycle(item.Event))</td></tr>
+<tr><td>173</td><td>local-declaration</td><td>지역 변수를 선언합니다: var message = item.Event switch { &quot;SAVED&quot; =&gt; &quot;Recipe SAVED&quot;, &quot;RELEASED&quot; =&gt; &quot;RELEASED 정리 완료&quot;, _ =&gt; item.Event + &quot;: &quot; + item.Detail };</td></tr>
+<tr><td>173</td><td>switch-expression</td><td>값별 결과식을 선택합니다: item.Event switch { &quot;SAVED&quot; =&gt; &quot;Recipe SAVED&quot;, &quot;RELEASED&quot; =&gt; &quot;RELEASED 정리 완료&quot;, _ =&gt; item.Event + &quot;: &quot; + item.Detail }</td></tr>
+<tr><td>173</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: message = item.Event switch { &quot;SAVED&quot; =&gt; &quot;Recipe SAVED&quot;, &quot;RELEASED&quot; =&gt; &quot;RELEASED 정리 완료&quot;, _ =&gt; item.Event + &quot;: &quot; + item.Detail }</td></tr>
+<tr><td>179</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: item.Event.Contains(&quot;FAILED&quot;, StringComparison.Ordinal)</td></tr>
+<tr><td>179</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: lines.Add(item.AtUtc, null, item.Event.Contains(&quot;FAILED&quot;, StringComparison.Ordinal) || item.Event.Contains(&quot;STOPPED&quot;, StringComparison.Ordinal) || item.Event == &quot;FAILED&quot; ? &quot;오류&quot; : &quot;상태&quot;, message)</td></tr>
+<tr><td>179</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: item.Event.Contains(&quot;FAILED&quot;, StringComparison.Ordinal) || item.Event.Contains(&quot;STOPPED&quot;, StringComparison.Ordinal) || item.Event == &quot;FAILED&quot; ? &quot;오류&quot; : &quot;상태&quot;</td></tr>
+<tr><td>180</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: item.Event.Contains(&quot;STOPPED&quot;, StringComparison.Ordinal)</td></tr>
+<tr><td>182</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: lines.ToString()</td></tr>
+<tr><td>182</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return lines.ToString();</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;BuildBatch&quot;]
+ N0[&quot;L99 if&quot;]
+ M --&gt;|포함| N0
+ N1[&quot;L109 if&quot;]
+ M --&gt;|포함| N1
+ N2[&quot;L111 foreach&quot;]
+ N1 --&gt;|포함| N2
+ N3[&quot;L113 if&quot;]
+ N2 --&gt;|포함| N3
+ N4[&quot;L126 foreach&quot;]
+ N1 --&gt;|포함| N4
+ N5[&quot;L130 if&quot;]
+ N4 --&gt;|포함| N5
+ N6[&quot;L132 if&quot;]
+ N4 --&gt;|포함| N6
+ N7[&quot;L142 else&quot;]
+ N6 --&gt;|포함| N7
+ N8[&quot;L142 if&quot;]
+ N6 --&gt;|포함| N8
+ N9[&quot;L144 else&quot;]
+ N7 --&gt;|포함| N9
+ N10[&quot;L144 if&quot;]
+ N7 --&gt;|포함| N10
+ N11[&quot;L147 if&quot;]
+ N9 --&gt;|포함| N11
+ N12[&quot;L151 else&quot;]
+ N9 --&gt;|포함| N12
+ N13[&quot;L151 if&quot;]
+ N9 --&gt;|포함| N13
+ N14[&quot;L154 foreach&quot;]
+ N1 --&gt;|포함| N14
+ N15[&quot;L157 switch-expression&quot;]
+ N14 --&gt;|포함| N15
+ N16[&quot;L166 if&quot;]
+ N14 --&gt;|포함| N16
+ N17[&quot;L170 foreach&quot;]
+ M --&gt;|포함| N17
+ N18[&quot;L172 if&quot;]
+ N17 --&gt;|포함| N18
+ N19[&quot;L173 switch-expression&quot;]
+ N17 --&gt;|포함| N19</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L185">MethodDeclaration <code>SuppressedTrace</code> · L185–187</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L185-L187">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:185–187</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>bool Drilling.File.PowerTable.CPowerUnifiedLogFile.SuppressedTrace(string)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>반환/값 타입</td><td>bool</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:299:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>name</td><td>string</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L151-L151">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:151–151</a></td><td>SuppressedTrace</td><td>False</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L189">MethodDeclaration <code>SuppressedLifecycle</code> · L189–190</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L189-L190">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:189–190</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>bool Drilling.File.PowerTable.CPowerUnifiedLogFile.SuppressedLifecycle(string)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>반환/값 타입</td><td>bool</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:299:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>name</td><td>string</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L172-L172">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:172–172</a></td><td>SuppressedLifecycle</td><td>False</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L192">MethodDeclaration <code>DecisionText</code> · L192–217</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L192-L217">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:192–217</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.DecisionText(Drilling.Common.Interface.ST_POWER_CORRECTION_DECISION, string)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:299:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>decision</td><td>Drilling.Common.Interface.ST_POWER_CORRECTION_DECISION</td><td>None</td><td>False /</td></tr>
+<tr><td>basis</td><td>string</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L143-L143">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:143–143</a></td><td>DecisionText</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>204</td><td>SA</td><td>resolved</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.SA(double?) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:226</td></tr>
+<tr><td>213</td><td>decision.Method.StartsWith</td><td>resolved</td><td>bool string.StartsWith(string, System.StringComparison)</td></tr>
+<tr><td>214</td><td>A</td><td>resolved</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.A(double?) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:224</td></tr>
+<tr><td>215</td><td>S</td><td>resolved</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.S(double?, string) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:222</td></tr>
+<tr><td>215</td><td>A</td><td>resolved</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.A(double?) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:224</td></tr>
+<tr><td>215</td><td>A</td><td>resolved</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.A(double?) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:224</td></tr>
+<tr><td>216</td><td>SA</td><td>resolved</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.SA(double?) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:226</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>194</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: basis == &quot;REQUESTED_SETPOINT&quot; ? &quot;현재요청&quot; : &quot;현재확인&quot;</td></tr>
+<tr><td>194</td><td>local-declaration</td><td>지역 변수를 선언합니다: var current = basis == &quot;REQUESTED_SETPOINT&quot; ? &quot;현재요청&quot; : &quot;현재확인&quot;;</td></tr>
+<tr><td>194</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: current = basis == &quot;REQUESTED_SETPOINT&quot; ? &quot;현재요청&quot; : &quot;현재확인&quot;</td></tr>
+<tr><td>195</td><td>local-declaration</td><td>지역 변수를 선언합니다: var method = decision.Method switch { &quot;MONITOR_GUARDED_BRACKET&quot; =&gt; &quot;모니터보간&quot;, &quot;MONITOR_BOUNDARY_BISECTION&quot; =&gt; &quot;모니터반분&quot;, &quot;NO_NEW_ANGLE&quot; =&gt; &quot;최선각유지&quot;, _ =&gt; decision.Method };</td></tr>
+<tr><td>195</td><td>switch-expression</td><td>값별 결과식을 선택합니다: decision.Method switch { &quot;MONITOR_GUARDED_BRACKET&quot; =&gt; &quot;모니터보간&quot;, &quot;MONITOR_BOUNDARY_BISECTION&quot; =&gt; &quot;모니터반분&quot;, &quot;NO_NEW_ANGLE&quot; =&gt; &quot;최선각유지&quot;, _ =&gt; decision.Method }</td></tr>
+<tr><td>195</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: method = decision.Method switch { &quot;MONITOR_GUARDED_BRACKET&quot; =&gt; &quot;모니터보간&quot;, &quot;MONITOR_BOUNDARY_BISECTION&quot; =&gt; &quot;모니터반분&quot;, &quot;NO_NEW_ANGLE&quot; =&gt; &quot;최선각유지&quot;, _ =&gt; decision.Method }</td></tr>
+<tr><td>202</td><td>local-declaration</td><td>지역 변수를 선언합니다: var note = decision.Method switch { &quot;PROBE&quot; =&gt; &quot; 기울기미사용 탐색&quot; + SA(decision.ProbeStep), &quot;NO_NEW_ANGLE&quot; =&gt; &quot; 새후보없음·기울기미사용&quot;, &quot;MONITOR_BOUNDARY_BISECTION&quot; =&gt; decision.SlopeRole == &quot;REQUESTED_ANGLE_DIRECTION&quot; ? &quot; 기울기=방향용·경계반분&quot; : &quot; 기울기미사</td></tr>
+<tr><td>202</td><td>switch-expression</td><td>값별 결과식을 선택합니다: decision.Method switch { &quot;PROBE&quot; =&gt; &quot; 기울기미사용 탐색&quot; + SA(decision.ProbeStep), &quot;NO_NEW_ANGLE&quot; =&gt; &quot; 새후보없음·기울기미사용&quot;, &quot;MONITOR_BOUNDARY_BISECTION&quot; =&gt; decision.SlopeRole == &quot;REQUESTED_ANGLE_DIRECTION&quot; ? &quot; 기울기=방향용·경계반분&quot; : &quot; 기울기미사용·경계반분&quot;, &quot;M</td></tr>
+<tr><td>202</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: note = decision.Method switch { &quot;PROBE&quot; =&gt; &quot; 기울기미사용 탐색&quot; + SA(decision.ProbeStep), &quot;NO_NEW_ANGLE&quot; =&gt; &quot; 새후보없음·기울기미사용&quot;, &quot;MONITOR_BOUNDARY_BISECTION&quot; =&gt; decision.SlopeRole == &quot;REQUESTED_ANGLE_DIRECTION&quot; ? &quot; 기울기=방향용·경계반분&quot; : &quot; 기울기미사용·경계</td></tr>
+<tr><td>204</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SA(decision.ProbeStep)</td></tr>
+<tr><td>206</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: decision.SlopeRole == &quot;REQUESTED_ANGLE_DIRECTION&quot; ? &quot; 기울기=방향용·경계반분&quot; : &quot; 기울기미사용·경계반분&quot;</td></tr>
+<tr><td>212</td><td>if</td><td>조건에 따라 분기합니다: if (decision.WasClamped)</td></tr>
+<tr><td>213</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: decision.Method.StartsWith(&quot;MONITOR_&quot;, StringComparison.Ordinal)</td></tr>
+<tr><td>213</td><td>compound-assignment-or-event-subscription</td><td>복합 대입 또는 이벤트 구독/해지 표현입니다: note += decision.Method.StartsWith(&quot;MONITOR_&quot;, StringComparison.Ordinal) ? &quot; 후처리(raw&quot; + A(decision.RawNextAngle) + &quot;)&quot; : &quot; 범위제한&quot;</td></tr>
+<tr><td>213</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: decision.Method.StartsWith(&quot;MONITOR_&quot;, StringComparison.Ordinal) ? &quot; 후처리(raw&quot; + A(decision.RawNextAngle) + &quot;)&quot; : &quot; 범위제한&quot;</td></tr>
+<tr><td>214</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: A(decision.RawNextAngle)</td></tr>
+<tr><td>215</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: S(decision.SlopeWPerDegree, &quot;미산출&quot;)</td></tr>
+<tr><td>215</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: A(decision.CurrentAngle)</td></tr>
+<tr><td>215</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: A(decision.NextAngle)</td></tr>
+<tr><td>215</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return $&quot;{method} W/deg={S(decision.SlopeWPerDegree, &quot;미산출&quot;)} {current}{A(decision.CurrentAngle)}→요청{A(decision.NextAngle)} &quot; + $&quot;Δ{SA(decision.RequestedDeltaAngle)}{note}&quot;;</td></tr>
+<tr><td>216</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SA(decision.RequestedDeltaAngle)</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;DecisionText&quot;]
+ N0[&quot;L195 switch-expression&quot;]
+ M --&gt;|포함| N0
+ N1[&quot;L202 switch-expression&quot;]
+ M --&gt;|포함| N1
+ N2[&quot;L212 if&quot;]
+ M --&gt;|포함| N2</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L219">MethodDeclaration <code>N</code> · L219–221</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L219-L221">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:219–221</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.N(double?, string)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:299:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>double?</td><td>None</td><td>False /</td></tr>
+<tr><td>missing</td><td>string</td><td>None</td><td>True / &quot;\uBBF8\uD655\uC778&quot;</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L123-L123">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:123–123</a></td><td>N</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L123-L123">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:123–123</a></td><td>N</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L140-L140">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:140–140</a></td><td>N</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L140-L140">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:140–140</a></td><td>N</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L164-L164">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:164–164</a></td><td>N</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L223-L223">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:223–223</a></td><td>N</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L223-L223">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:223–223</a></td><td>N</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L224-L224">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:224–224</a></td><td>N</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L226-L226">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:226–226</a></td><td>N</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>220</td><td>double.IsNaN</td><td>resolved</td><td>bool double.IsNaN(double)</td></tr>
+<tr><td>220</td><td>double.IsPositiveInfinity</td><td>resolved</td><td>bool double.IsPositiveInfinity(double)</td></tr>
+<tr><td>221</td><td>double.IsNegativeInfinity</td><td>resolved</td><td>bool double.IsNegativeInfinity(double)</td></tr>
+<tr><td>221</td><td>value.Value.ToString</td><td>resolved</td><td>string double.ToString(string?, System.IFormatProvider?)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>219</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: value is null ? missing : double.IsNaN(value.Value) ? &quot;NaN&quot; : double.IsPositiveInfinity(value.Value) ? &quot;+∞&quot; : double.IsNegativeInfinity(value.Value) ? &quot;-∞&quot; : value.Value.ToString(&quot;G7&quot;, CultureInfo.InvariantCulture)</td></tr>
+<tr><td>220</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsNaN(value.Value)</td></tr>
+<tr><td>220</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsPositiveInfinity(value.Value)</td></tr>
+<tr><td>220</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: double.IsNaN(value.Value) ? &quot;NaN&quot; : double.IsPositiveInfinity(value.Value) ? &quot;+∞&quot; : double.IsNegativeInfinity(value.Value) ? &quot;-∞&quot; : value.Value.ToString(&quot;G7&quot;, CultureInfo.InvariantCulture)</td></tr>
+<tr><td>220</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: double.IsPositiveInfinity(value.Value) ? &quot;+∞&quot; : double.IsNegativeInfinity(value.Value) ? &quot;-∞&quot; : value.Value.ToString(&quot;G7&quot;, CultureInfo.InvariantCulture)</td></tr>
+<tr><td>221</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsNegativeInfinity(value.Value)</td></tr>
+<tr><td>221</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: value.Value.ToString(&quot;G7&quot;, CultureInfo.InvariantCulture)</td></tr>
+<tr><td>221</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: double.IsNegativeInfinity(value.Value) ? &quot;-∞&quot; : value.Value.ToString(&quot;G7&quot;, CultureInfo.InvariantCulture)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L222">MethodDeclaration <code>S</code> · L222–223</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L222-L223">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:222–223</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.S(double?, string)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:299:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>double?</td><td>None</td><td>False /</td></tr>
+<tr><td>missing</td><td>string</td><td>None</td><td>True / &quot;\uBBF8\uD655\uC778&quot;</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L140-L140">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:140–140</a></td><td>S</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L164-L164">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:164–164</a></td><td>S</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L215-L215">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:215–215</a></td><td>S</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>222</td><td>double.IsFinite</td><td>resolved</td><td>bool double.IsFinite(double)</td></tr>
+<tr><td>223</td><td>N</td><td>resolved</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.N(double?, string) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:219</td></tr>
+<tr><td>223</td><td>N</td><td>resolved</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.N(double?, string) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:219</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>222</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(value.Value)</td></tr>
+<tr><td>222</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: value is &gt; 0 &amp;&amp; double.IsFinite(value.Value) ? &quot;+&quot; + N(value, missing) : N(value, missing)</td></tr>
+<tr><td>223</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: N(value, missing)</td></tr>
+<tr><td>223</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: N(value, missing)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L224">MethodDeclaration <code>A</code> · L224–225</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L224-L225">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:224–225</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.A(double?)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:299:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>double?</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L124-L124">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:124–124</a></td><td>A</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L136-L136">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:136–136</a></td><td>A</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L136-L136">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:136–136</a></td><td>A</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L138-L138">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:138–138</a></td><td>A</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L138-L138">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:138–138</a></td><td>A</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L138-L138">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:138–138</a></td><td>A</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L159-L159">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:159–159</a></td><td>A</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L159-L159">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:159–159</a></td><td>A</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L160-L160">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:160–160</a></td><td>A</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L161-L161">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:161–161</a></td><td>A</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L161-L161">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:161–161</a></td><td>A</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L214-L214">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:214–214</a></td><td>A</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L215-L215">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:215–215</a></td><td>A</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L215-L215">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:215–215</a></td><td>A</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L227-L227">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:227–227</a></td><td>A</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>224</td><td>double.IsFinite</td><td>resolved</td><td>bool double.IsFinite(double)</td></tr>
+<tr><td>224</td><td>N</td><td>resolved</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.N(double?, string) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:219</td></tr>
+<tr><td>225</td><td>value.Value.ToString</td><td>resolved</td><td>string double.ToString(string?, System.IFormatProvider?)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>224</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(value.Value)</td></tr>
+<tr><td>224</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: N(value)</td></tr>
+<tr><td>224</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: value is null ? &quot;미확인&quot; : !double.IsFinite(value.Value) ? N(value) : value.Value.ToString(&quot;0.####&quot;, CultureInfo.InvariantCulture) + &quot;°&quot;</td></tr>
+<tr><td>224</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: !double.IsFinite(value.Value) ? N(value) : value.Value.ToString(&quot;0.####&quot;, CultureInfo.InvariantCulture) + &quot;°&quot;</td></tr>
+<tr><td>225</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: value.Value.ToString(&quot;0.####&quot;, CultureInfo.InvariantCulture)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L226">MethodDeclaration <code>SA</code> · L226–227</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L226-L227">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:226–227</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.SA(double?)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:299:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>double?</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L204-L204">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:204–204</a></td><td>SA</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L216-L216">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:216–216</a></td><td>SA</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>226</td><td>double.IsFinite</td><td>resolved</td><td>bool double.IsFinite(double)</td></tr>
+<tr><td>226</td><td>N</td><td>resolved</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.N(double?, string) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:219</td></tr>
+<tr><td>227</td><td>A</td><td>resolved</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.A(double?) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:224</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>226</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(value.Value)</td></tr>
+<tr><td>226</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: N(value)</td></tr>
+<tr><td>226</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: value is null ? &quot;미산출&quot; : !double.IsFinite(value.Value) ? N(value) : (value &gt; 0 ? &quot;+&quot; : &quot;&quot;) + A(value)</td></tr>
+<tr><td>226</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: !double.IsFinite(value.Value) ? N(value) : (value &gt; 0 ? &quot;+&quot; : &quot;&quot;) + A(value)</td></tr>
+<tr><td>227</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: A(value)</td></tr>
+<tr><td>227</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: value &gt; 0 ? &quot;+&quot; : &quot;&quot;</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L231">FieldDeclaration <code>_text</code> · L231–231</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L231-L231">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:231–231</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Text.StringBuilder Drilling.File.PowerTable.CPowerUnifiedLogFile.CompactLines._text</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, readonly</td></tr>
+<tr><td>반환/값 타입</td><td>System.Text.StringBuilder</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:13393:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>231</td><td>new</td><td>resolved</td><td>System.Text.StringBuilder.StringBuilder()</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>231</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new()</td></tr>
+<tr><td>231</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: _text = new()</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L232">FieldDeclaration <code>_actor</code> · L232–232</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L232-L232">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:232–232</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.CompactLines._actor</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, readonly</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:13393:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L233">FieldDeclaration <code>_tag</code> · L233–233</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L233-L233">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:233–233</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.CompactLines._tag</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, readonly</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:13393:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L234">ConstructorDeclaration <code>.ctor</code> · L234–239</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L234-L239">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:234–239</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.File.PowerTable.CPowerUnifiedLogFile.CompactLines.CompactLines(Drilling.Common.Interface.ST_POWER_MEASURE_REPORT)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:13393:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>report</td><td>Drilling.Common.Interface.ST_POWER_MEASURE_REPORT</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L97-L97">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:97–97</a></td><td>new CompactLines</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>236</td><td>GetRunTag</td><td>resolved</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.GetRunTag(string) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:19</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>236</td><td>assignment</td><td>값을 대상에 대입합니다: _tag = GetRunTag(report.Snapshot.RunId)</td></tr>
+<tr><td>236</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: GetRunTag(report.Snapshot.RunId)</td></tr>
+<tr><td>237</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: report.ExecutionMode.Length == 0 ? report.Origin : report.ExecutionMode</td></tr>
+<tr><td>237</td><td>local-declaration</td><td>지역 변수를 선언합니다: var mode = report.ExecutionMode.Length == 0 ? report.Origin : report.ExecutionMode;</td></tr>
+<tr><td>237</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: mode = report.ExecutionMode.Length == 0 ? report.Origin : report.ExecutionMode</td></tr>
+<tr><td>238</td><td>assignment</td><td>값을 대상에 대입합니다: _actor = report.Source == &quot;MONITOR_POWER_TUNE&quot; ? &quot;모니터&quot; : mode is &quot;AUTO&quot; or &quot;AUTO TPM&quot; ? &quot;자동&quot; : mode == &quot;MANUAL&quot; ? &quot;수동&quot; : &quot;실행&quot;</td></tr>
+<tr><td>238</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: report.Source == &quot;MONITOR_POWER_TUNE&quot; ? &quot;모니터&quot; : mode is &quot;AUTO&quot; or &quot;AUTO TPM&quot; ? &quot;자동&quot; : mode == &quot;MANUAL&quot; ? &quot;수동&quot; : &quot;실행&quot;</td></tr>
+<tr><td>238</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: mode is &quot;AUTO&quot; or &quot;AUTO TPM&quot; ? &quot;자동&quot; : mode == &quot;MANUAL&quot; ? &quot;수동&quot; : &quot;실행&quot;</td></tr>
+<tr><td>238</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: mode == &quot;MANUAL&quot; ? &quot;수동&quot; : &quot;실행&quot;</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L241">MethodDeclaration <code>Add</code> · L241–263</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L241-L263">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:241–263</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.File.PowerTable.CPowerUnifiedLogFile.CompactLines.Add(System.DateTimeOffset, int?, string, string)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:13393:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>time</td><td>System.DateTimeOffset</td><td>None</td><td>False /</td></tr>
+<tr><td>head</td><td>int?</td><td>None</td><td>False /</td></tr>
+<tr><td>label</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>message</td><td>string</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L101-L102">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:101–102</a></td><td>lines.Add</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L103-L103">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:103–103</a></td><td>lines.Add</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L104-L104">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:104–104</a></td><td>lines.Add</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L105-L105">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:105–105</a></td><td>lines.Add</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L122-L124">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:122–124</a></td><td>lines.Add</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L139-L140">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:139–140</a></td><td>lines.Add</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L143-L143">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:143–143</a></td><td>lines.Add</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L148-L148">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:148–148</a></td><td>lines.Add</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L152-L152">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:152–152</a></td><td>lines.Add</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L165-L165">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:165–165</a></td><td>lines.Add</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L167-L167">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:167–167</a></td><td>lines.Add</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L179-L180">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:179–180</a></td><td>lines.Add</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>243</td><td>head.Value.ToString</td><td>resolved</td><td>string int.ToString(string?, System.IFormatProvider?)</td></tr>
+<tr><td>244</td><td>time.ToLocalTime().ToString</td><td>resolved</td><td>string System.DateTimeOffset.ToString(string?, System.IFormatProvider?)</td></tr>
+<tr><td>244</td><td>time.ToLocalTime</td><td>resolved</td><td>System.DateTimeOffset System.DateTimeOffset.ToLocalTime()</td></tr>
+<tr><td>246</td><td>EscapeText</td><td>resolved</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.CompactLines.EscapeText(string) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:281</td></tr>
+<tr><td>250</td><td>_text.Append(lead).Append(body).Append</td><td>resolved</td><td>System.Text.StringBuilder System.Text.StringBuilder.Append(string?)</td></tr>
+<tr><td>250</td><td>_text.Append(lead).Append</td><td>resolved</td><td>System.Text.StringBuilder System.Text.StringBuilder.Append(string?)</td></tr>
+<tr><td>250</td><td>_text.Append</td><td>resolved</td><td>System.Text.StringBuilder System.Text.StringBuilder.Append(string?)</td></tr>
+<tr><td>257</td><td>Split</td><td>resolved</td><td>System.Collections.Generic.List&lt;string&gt; Drilling.File.PowerTable.CPowerUnifiedLogFile.CompactLines.Split(string, System.Func&lt;int, int&gt;) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:265</td></tr>
+<tr><td>262</td><td>_text.Append(prefix).Append($&quot; [{label} {index + 1}/{chunks.Count}] &quot;).Append(chunks[index]).Append</td><td>resolved</td><td>System.Text.StringBuilder System.Text.StringBuilder.Append(string?)</td></tr>
+<tr><td>262</td><td>_text.Append(prefix).Append($&quot; [{label} {index + 1}/{chunks.Count}] &quot;).Append</td><td>resolved</td><td>System.Text.StringBuilder System.Text.StringBuilder.Append(string?)</td></tr>
+<tr><td>262</td><td>_text.Append(prefix).Append</td><td>resolved</td><td>System.Text.StringBuilder System.Text.StringBuilder.Append(ref System.Text.StringBuilder.AppendInterpolatedStringHandler)</td></tr>
+<tr><td>262</td><td>_text.Append</td><td>resolved</td><td>System.Text.StringBuilder System.Text.StringBuilder.Append(string?)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>243</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: head.Value.ToString(&quot;00&quot;, CultureInfo.InvariantCulture)</td></tr>
+<tr><td>243</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: head is null ? &quot;RUN&quot; : &quot;H&quot; + head.Value.ToString(&quot;00&quot;, CultureInfo.InvariantCulture)</td></tr>
+<tr><td>243</td><td>local-declaration</td><td>지역 변수를 선언합니다: var position = head is null ? &quot;RUN&quot; : &quot;H&quot; + head.Value.ToString(&quot;00&quot;, CultureInfo.InvariantCulture);</td></tr>
+<tr><td>243</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: position = head is null ? &quot;RUN&quot; : &quot;H&quot; + head.Value.ToString(&quot;00&quot;, CultureInfo.InvariantCulture)</td></tr>
+<tr><td>244</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: time.ToLocalTime().ToString(&quot;MM-dd HH:mm:ss.fff&quot;, CultureInfo.InvariantCulture)</td></tr>
+<tr><td>244</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: time.ToLocalTime()</td></tr>
+<tr><td>244</td><td>local-declaration</td><td>지역 변수를 선언합니다: var prefix = time.ToLocalTime().ToString(&quot;MM-dd HH:mm:ss.fff&quot;, CultureInfo.InvariantCulture) + $&quot; [{_actor}][#{_tag}][{position}]&quot;;</td></tr>
+<tr><td>244</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: prefix = time.ToLocalTime().ToString(&quot;MM-dd HH:mm:ss.fff&quot;, CultureInfo.InvariantCulture) + $&quot; [{_actor}][#{_tag}][{position}]&quot;</td></tr>
+<tr><td>246</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: EscapeText(message)</td></tr>
+<tr><td>246</td><td>local-declaration</td><td>지역 변수를 선언합니다: var body = EscapeText(message);</td></tr>
+<tr><td>246</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: body = EscapeText(message)</td></tr>
+<tr><td>247</td><td>local-declaration</td><td>지역 변수를 선언합니다: var lead = prefix + &quot; [&quot; + label + &quot;] &quot;;</td></tr>
+<tr><td>247</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: lead = prefix + &quot; [&quot; + label + &quot;] &quot;</td></tr>
+<tr><td>248</td><td>if</td><td>조건에 따라 분기합니다: if (lead.Length + body.Length &lt;= MaxLineLength)</td></tr>
+<tr><td>250</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _text.Append(lead).Append(body).Append(&quot;\r\n&quot;)</td></tr>
+<tr><td>250</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _text.Append(lead).Append(body)</td></tr>
+<tr><td>250</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _text.Append(lead)</td></tr>
+<tr><td>251</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
+<tr><td>253</td><td>local-declaration</td><td>지역 변수를 선언합니다: var count = 2;</td></tr>
+<tr><td>253</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: count = 2</td></tr>
+<tr><td>254</td><td>local-declaration</td><td>지역 변수를 선언합니다: List&lt;string&gt; chunks;</td></tr>
+<tr><td>255</td><td>while</td><td>조건을 먼저 확인하며 반복합니다: while (true)</td></tr>
+<tr><td>257</td><td>assignment</td><td>값을 대상에 대입합니다: chunks = Split(body, index =&gt; MaxLineLength - (prefix + $&quot; [{label} {index}/{count}] &quot;).Length)</td></tr>
+<tr><td>257</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Split(body, index =&gt; MaxLineLength - (prefix + $&quot; [{label} {index}/{count}] &quot;).Length)</td></tr>
+<tr><td>258</td><td>break</td><td>해당 반복/분기 구간을 종료합니다: break;</td></tr>
+<tr><td>258</td><td>if</td><td>조건에 따라 분기합니다: if (chunks.Count == count)</td></tr>
+<tr><td>259</td><td>assignment</td><td>값을 대상에 대입합니다: count = chunks.Count</td></tr>
+<tr><td>261</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: index = 0</td></tr>
+<tr><td>261</td><td>for</td><td>초기화·조건·증감이 있는 반복입니다: for (var index = 0; index &lt; chunks.Count; index++)</td></tr>
+<tr><td>262</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _text.Append(prefix).Append($&quot; [{label} {index + 1}/{chunks.Count}] &quot;).Append(chunks[index]).Append(&quot;\r\n&quot;)</td></tr>
+<tr><td>262</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _text.Append(prefix).Append($&quot; [{label} {index + 1}/{chunks.Count}] &quot;).Append(chunks[index])</td></tr>
+<tr><td>262</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _text.Append(prefix).Append($&quot; [{label} {index + 1}/{chunks.Count}] &quot;)</td></tr>
+<tr><td>262</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _text.Append(prefix)</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;Add&quot;]
+ N0[&quot;L248 if&quot;]
+ M --&gt;|포함| N0
+ N1[&quot;L255 while&quot;]
+ M --&gt;|포함| N1
+ N2[&quot;L258 if&quot;]
+ N1 --&gt;|포함| N2
+ N3[&quot;L261 for&quot;]
+ M --&gt;|포함| N3</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L265">MethodDeclaration <code>Split</code> · L265–278</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L265-L278">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:265–278</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Collections.Generic.List&lt;string&gt; Drilling.File.PowerTable.CPowerUnifiedLogFile.CompactLines.Split(string, System.Func&lt;int, int&gt;)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>반환/값 타입</td><td>System.Collections.Generic.List&lt;string&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:13393:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>body</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>capacity</td><td>System.Func&lt;int, int&gt;</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L257-L257">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:257–257</a></td><td>Split</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>267</td><td>new List&lt;string&gt;</td><td>resolved</td><td>System.Collections.Generic.List&lt;string&gt;.List()</td></tr>
+<tr><td>270</td><td>capacity</td><td>resolved · 동적 구현 선택 가능</td><td>int System.Func&lt;int, int&gt;.Invoke(int)</td></tr>
+<tr><td>271</td><td>new InvalidDataException</td><td>resolved</td><td>System.IO.InvalidDataException.InvalidDataException(string?)</td></tr>
+<tr><td>272</td><td>Math.Min</td><td>resolved</td><td>int System.Math.Min(int, int)</td></tr>
+<tr><td>273</td><td>char.IsHighSurrogate</td><td>resolved</td><td>bool char.IsHighSurrogate(char)</td></tr>
+<tr><td>273</td><td>char.IsLowSurrogate</td><td>resolved</td><td>bool char.IsLowSurrogate(char)</td></tr>
+<tr><td>274</td><td>result.Add</td><td>resolved</td><td>void System.Collections.Generic.List&lt;string&gt;.Add(string)</td></tr>
+<tr><td>274</td><td>body.Substring</td><td>resolved</td><td>string string.Substring(int, int)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>267</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new List&lt;string&gt;()</td></tr>
+<tr><td>267</td><td>local-declaration</td><td>지역 변수를 선언합니다: var result = new List&lt;string&gt;();</td></tr>
+<tr><td>267</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: result = new List&lt;string&gt;()</td></tr>
+<tr><td>268</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: offset = 0</td></tr>
+<tr><td>268</td><td>for</td><td>초기화·조건·증감이 있는 반복입니다: for (var offset = 0; offset &lt; body.Length; )</td></tr>
+<tr><td>270</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: capacity(result.Count + 1)</td></tr>
+<tr><td>270</td><td>local-declaration</td><td>지역 변수를 선언합니다: var limit = capacity(result.Count + 1);</td></tr>
+<tr><td>270</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: limit = capacity(result.Count + 1)</td></tr>
+<tr><td>271</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException(&quot;컴팩트 로그의 고정 머리말이 너무 깁니다.&quot;)</td></tr>
+<tr><td>271</td><td>if</td><td>조건에 따라 분기합니다: if (limit &lt; 2)</td></tr>
+<tr><td>271</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidDataException(&quot;컴팩트 로그의 고정 머리말이 너무 깁니다.&quot;);</td></tr>
+<tr><td>272</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Min(limit, body.Length - offset)</td></tr>
+<tr><td>272</td><td>local-declaration</td><td>지역 변수를 선언합니다: var count = Math.Min(limit, body.Length - offset);</td></tr>
+<tr><td>272</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: count = Math.Min(limit, body.Length - offset)</td></tr>
+<tr><td>273</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: char.IsHighSurrogate(body[offset + count - 1])</td></tr>
+<tr><td>273</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: char.IsLowSurrogate(body[offset + count])</td></tr>
+<tr><td>273</td><td>if</td><td>조건에 따라 분기합니다: if (offset + count &lt; body.Length &amp;&amp; char.IsHighSurrogate(body[offset + count - 1]) &amp;&amp; char.IsLowSurrogate(body[offset + count]))</td></tr>
+<tr><td>274</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: result.Add(body.Substring(offset, count))</td></tr>
+<tr><td>274</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: body.Substring(offset, count)</td></tr>
+<tr><td>275</td><td>compound-assignment-or-event-subscription</td><td>복합 대입 또는 이벤트 구독/해지 표현입니다: offset += count</td></tr>
+<tr><td>277</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return result;</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;Split&quot;]
+ N0[&quot;L268 for&quot;]
+ M --&gt;|포함| N0
+ N1[&quot;L271 if&quot;]
+ N0 --&gt;|포함| N1
+ N2[&quot;L273 if&quot;]
+ N0 --&gt;|포함| N2</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L281">MethodDeclaration <code>EscapeText</code> · L281–294</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L281-L294">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:281–294</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.CompactLines.EscapeText(string)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:13393:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>string</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L246-L246">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:246–246</a></td><td>EscapeText</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>283</td><td>Utf8.GetByteCount</td><td>resolved · 동적 구현 선택 가능</td><td>int System.Text.UTF8Encoding.GetByteCount(string)</td></tr>
+<tr><td>284</td><td>new StringBuilder</td><td>resolved</td><td>System.Text.StringBuilder.StringBuilder(int)</td></tr>
+<tr><td>286</td><td>text.Append</td><td>resolved</td><td>System.Text.StringBuilder System.Text.StringBuilder.Append(string?)</td></tr>
+<tr><td>290</td><td>char.IsControl</td><td>resolved</td><td>bool char.IsControl(char)</td></tr>
+<tr><td>290</td><td>((int)character).ToString</td><td>resolved</td><td>string int.ToString(string?, System.IFormatProvider?)</td></tr>
+<tr><td>291</td><td>character.ToString</td><td>resolved · 동적 구현 선택 가능</td><td>string char.ToString()</td></tr>
+<tr><td>293</td><td>text.ToString</td><td>resolved · 동적 구현 선택 가능</td><td>string System.Text.StringBuilder.ToString()</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>283</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Utf8.GetByteCount(value)</td></tr>
+<tr><td>284</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new StringBuilder(value.Length)</td></tr>
+<tr><td>284</td><td>local-declaration</td><td>지역 변수를 선언합니다: var text = new StringBuilder(value.Length);</td></tr>
+<tr><td>284</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: text = new StringBuilder(value.Length)</td></tr>
+<tr><td>285</td><td>foreach</td><td>컬렉션 요소를 순회합니다: foreach (var character in value)</td></tr>
+<tr><td>286</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: text.Append(character switch { &#x27;\\&#x27; =&gt; &quot;\\\\&quot;, &#x27;\r&#x27; =&gt; &quot;\\r&quot;, &#x27;\n&#x27; =&gt; &quot;\\n&quot;, &#x27;\t&#x27; =&gt; &quot;\\t&quot;, &#x27;\u2028&#x27; =&gt; &quot;\\u2028&quot;, &#x27;\u2029&#x27; =&gt; &quot;\\u2029&quot;, _ when char.IsControl(character) =&gt; &quot;\\u&quot; + ((int)character).ToString(&quot;x4&quot;, Cultur…</td></tr>
+<tr><td>286</td><td>switch-expression</td><td>값별 결과식을 선택합니다: character switch { &#x27;\\&#x27; =&gt; &quot;\\\\&quot;, &#x27;\r&#x27; =&gt; &quot;\\r&quot;, &#x27;\n&#x27; =&gt; &quot;\\n&quot;, &#x27;\t&#x27; =&gt; &quot;\\t&quot;, &#x27;\u2028&#x27; =&gt; &quot;\\u2028&quot;, &#x27;\u2029&#x27; =&gt; &quot;\\u2029&quot;, _ when char.IsControl(character) =&gt; &quot;\\u&quot; + ((int)character).ToString(&quot;x4&quot;, CultureInfo.InvariantCulture</td></tr>
+<tr><td>290</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: char.IsControl(character)</td></tr>
+<tr><td>290</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ((int)character).ToString(&quot;x4&quot;, CultureInfo.InvariantCulture)</td></tr>
+<tr><td>291</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: character.ToString()</td></tr>
+<tr><td>293</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: text.ToString()</td></tr>
+<tr><td>293</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return text.ToString();</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;EscapeText&quot;]
+ N0[&quot;L285 foreach&quot;]
+ M --&gt;|포함| N0
+ N1[&quot;L286 switch-expression&quot;]
+ N0 --&gt;|포함| N1</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L295">MethodDeclaration <code>ToString</code> · L295–295</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L295-L295">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:295–295</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.File.PowerTable.CPowerUnifiedLogFile.CompactLines.ToString()</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, override</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:13393:ClassDeclaration</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L182-L182">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:182–182</a></td><td>lines.ToString</td><td>True</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>295</td><td>_text.ToString</td><td>resolved · 동적 구현 선택 가능</td><td>string System.Text.StringBuilder.ToString()</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>295</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _text.ToString()</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L298">MethodDeclaration <code>OpenForAppend</code> · L298–310</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L298-L310">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:298–310</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.IO.FileStream Drilling.File.PowerTable.CPowerUnifiedLogFile.OpenForAppend(string, System.TimeSpan, System.Diagnostics.Stopwatch)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>반환/값 타입</td><td>System.IO.FileStream</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:299:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>path</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>timeout</td><td>System.TimeSpan</td><td>None</td><td>False /</td></tr>
+<tr><td>clock</td><td>System.Diagnostics.Stopwatch</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L64-L64">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:64–64</a></td><td>OpenForAppend</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>302</td><td>new FileStream</td><td>resolved</td><td>System.IO.FileStream.FileStream(string, System.IO.FileMode, System.IO.FileAccess, System.IO.FileShare, int)</td></tr>
+<tr><td>305</td><td>Remaining</td><td>resolved</td><td>System.TimeSpan Drilling.File.PowerTable.CPowerUnifiedLogFile.Remaining(System.TimeSpan, System.Diagnostics.Stopwatch) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:333</td></tr>
+<tr><td>306</td><td>LockTimeout</td><td>resolved</td><td>System.TimeoutException Drilling.File.PowerTable.CPowerUnifiedLogFile.LockTimeout(string, System.Exception?) · Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:336</td></tr>
+<tr><td>307</td><td>Thread.Sleep</td><td>resolved</td><td>void System.Threading.Thread.Sleep(System.TimeSpan)</td></tr>
+<tr><td>307</td><td>TimeSpan.FromMilliseconds</td><td>resolved</td><td>System.TimeSpan System.TimeSpan.FromMilliseconds(long)</td></tr>
+<tr><td>307</td><td>TimeSpan.FromMilliseconds</td><td>resolved</td><td>System.TimeSpan System.TimeSpan.FromMilliseconds(long)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>300</td><td>while</td><td>조건을 먼저 확인하며 반복합니다: while (true)</td></tr>
+<tr><td>302</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new FileStream(path, FileMode.OpenOrCreate, FileAccess.ReadWrite, FileShare.Read, bufferSize: 1)</td></tr>
+<tr><td>302</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return new FileStream(path, FileMode.OpenOrCreate, FileAccess.ReadWrite, FileShare.Read, bufferSize: 1);</td></tr>
+<tr><td>302</td><td>try</td><td>예외 처리 범위입니다: try</td></tr>
+<tr><td>303</td><td>catch</td><td>지정 예외를 처리합니다: catch (IOException error) when ((error.HResult &amp; 0xffff) is 32 or 33)</td></tr>
+<tr><td>305</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Remaining(timeout, clock)</td></tr>
+<tr><td>305</td><td>local-declaration</td><td>지역 변수를 선언합니다: var remaining = Remaining(timeout, clock);</td></tr>
+<tr><td>305</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: remaining = Remaining(timeout, clock)</td></tr>
+<tr><td>306</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: LockTimeout(path, error)</td></tr>
+<tr><td>306</td><td>if</td><td>조건에 따라 분기합니다: if (remaining &lt;= TimeSpan.Zero)</td></tr>
+<tr><td>306</td><td>throw</td><td>예외를 발생/전달합니다: throw LockTimeout(path, error);</td></tr>
+<tr><td>307</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Thread.Sleep(remaining &lt; TimeSpan.FromMilliseconds(25) ? remaining : TimeSpan.FromMilliseconds(25))</td></tr>
+<tr><td>307</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromMilliseconds(25)</td></tr>
+<tr><td>307</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromMilliseconds(25)</td></tr>
+<tr><td>307</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: remaining &lt; TimeSpan.FromMilliseconds(25) ? remaining : TimeSpan.FromMilliseconds(25)</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;OpenForAppend&quot;]
+ N0[&quot;L300 while&quot;]
+ M --&gt;|포함| N0
+ N1[&quot;L302 try&quot;]
+ N0 --&gt;|포함| N1
+ N2[&quot;L303 catch&quot;]
+ N1 --&gt;|포함| N2
+ N3[&quot;L306 if&quot;]
+ N2 --&gt;|포함| N3</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L312">MethodDeclaration <code>ValidateExistingFile</code> · L312–331</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L312-L331">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:312–331</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.File.PowerTable.CPowerUnifiedLogFile.ValidateExistingFile(System.IO.FileStream, string)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:299:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>stream</td><td>System.IO.FileStream</td><td>None</td><td>False /</td></tr>
+<tr><td>path</td><td>string</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L66-L66">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:66–66</a></td><td>ValidateExistingFile</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>315</td><td>new List&lt;byte&gt;</td><td>resolved</td><td>System.Collections.Generic.List&lt;byte&gt;.List()</td></tr>
+<tr><td>317</td><td>stream.ReadByte</td><td>resolved · 동적 구현 선택 가능</td><td>int System.IO.FileStream.ReadByte()</td></tr>
+<tr><td>320</td><td>bytes.Add</td><td>resolved</td><td>void System.Collections.Generic.List&lt;byte&gt;.Add(byte)</td></tr>
+<tr><td>323</td><td>Utf8.GetString(bytes.ToArray()).TrimStart(&#x27;\uFEFF&#x27;).TrimEnd</td><td>resolved</td><td>string string.TrimEnd(char)</td></tr>
+<tr><td>323</td><td>Utf8.GetString(bytes.ToArray()).TrimStart</td><td>resolved</td><td>string string.TrimStart(char)</td></tr>
+<tr><td>323</td><td>Utf8.GetString</td><td>resolved · 동적 구현 선택 가능</td><td>string System.Text.Encoding.GetString(byte[])</td></tr>
+<tr><td>323</td><td>bytes.ToArray</td><td>resolved</td><td>byte[] System.Collections.Generic.List&lt;byte&gt;.ToArray()</td></tr>
+<tr><td>325</td><td>new InvalidDataException</td><td>resolved</td><td>System.IO.InvalidDataException.InvalidDataException(string?, System.Exception?)</td></tr>
+<tr><td>327</td><td>new InvalidDataException</td><td>resolved</td><td>System.IO.InvalidDataException.InvalidDataException(string?)</td></tr>
+<tr><td>329</td><td>stream.ReadByte</td><td>resolved · 동적 구현 선택 가능</td><td>int System.IO.FileStream.ReadByte()</td></tr>
+<tr><td>330</td><td>new InvalidDataException</td><td>resolved</td><td>System.IO.InvalidDataException.InvalidDataException(string?)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>314</td><td>assignment</td><td>값을 대상에 대입합니다: stream.Position = 0</td></tr>
+<tr><td>315</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new List&lt;byte&gt;()</td></tr>
+<tr><td>315</td><td>local-declaration</td><td>지역 변수를 선언합니다: var bytes = new List&lt;byte&gt;();</td></tr>
+<tr><td>315</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: bytes = new List&lt;byte&gt;()</td></tr>
+<tr><td>316</td><td>local-declaration</td><td>지역 변수를 선언합니다: var newline = false;</td></tr>
+<tr><td>316</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: newline = false</td></tr>
+<tr><td>317</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: stream.ReadByte()</td></tr>
+<tr><td>317</td><td>while</td><td>조건을 먼저 확인하며 반복합니다: while (bytes.Count &lt; 16384 &amp;&amp; stream.ReadByte() is var next &amp;&amp; next &gt;= 0)</td></tr>
+<tr><td>319</td><td>assignment</td><td>값을 대상에 대입합니다: newline = true</td></tr>
+<tr><td>319</td><td>break</td><td>해당 반복/분기 구간을 종료합니다: break;</td></tr>
+<tr><td>319</td><td>if</td><td>조건에 따라 분기합니다: if (next == &#x27;\n&#x27;)</td></tr>
+<tr><td>320</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: bytes.Add((byte)next)</td></tr>
+<tr><td>322</td><td>local-declaration</td><td>지역 변수를 선언합니다: string header;</td></tr>
+<tr><td>323</td><td>assignment</td><td>값을 대상에 대입합니다: header = Utf8.GetString(bytes.ToArray()).TrimStart(&#x27;\uFEFF&#x27;).TrimEnd(&#x27;\r&#x27;)</td></tr>
+<tr><td>323</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Utf8.GetString(bytes.ToArray()).TrimStart(&#x27;\uFEFF&#x27;).TrimEnd(&#x27;\r&#x27;)</td></tr>
+<tr><td>323</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Utf8.GetString(bytes.ToArray()).TrimStart(&#x27;\uFEFF&#x27;)</td></tr>
+<tr><td>323</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Utf8.GetString(bytes.ToArray())</td></tr>
+<tr><td>323</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: bytes.ToArray()</td></tr>
+<tr><td>323</td><td>try</td><td>예외 처리 범위입니다: try</td></tr>
+<tr><td>324</td><td>catch</td><td>지정 예외를 처리합니다: catch (DecoderFallbackException error)</td></tr>
+<tr><td>325</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($&quot;기존 파워 보정 텍스트 로그 헤더가 유효한 UTF-8이 아닙니다. 덮어쓰지 않았습니다: {path}&quot;, error)</td></tr>
+<tr><td>325</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidDataException($&quot;기존 파워 보정 텍스트 로그 헤더가 유효한 UTF-8이 아닙니다. 덮어쓰지 않았습니다: {path}&quot;, error);</td></tr>
+<tr><td>326</td><td>if</td><td>조건에 따라 분기합니다: if (!newline || (header != FormatHeader &amp;&amp; header != LegacyFormatHeader))</td></tr>
+<tr><td>327</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($&quot;기존 파워 보정 파일이 CompactLog/1 또는 TextLog/1 형식과 다릅니다. 덮어쓰지 않았습니다: {path}&quot;)</td></tr>
+<tr><td>327</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidDataException($&quot;기존 파워 보정 파일이 CompactLog/1 또는 TextLog/1 형식과 다릅니다. 덮어쓰지 않았습니다: {path}&quot;);</td></tr>
+<tr><td>328</td><td>assignment</td><td>값을 대상에 대입합니다: stream.Position = stream.Length - 1</td></tr>
+<tr><td>329</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: stream.ReadByte()</td></tr>
+<tr><td>329</td><td>if</td><td>조건에 따라 분기합니다: if (stream.ReadByte() != &#x27;\n&#x27;)</td></tr>
+<tr><td>330</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($&quot;기존 파워 보정 텍스트 로그 끝이 완전한 줄이 아닙니다. 복구 후 다시 시도해 주세요: {path}&quot;)</td></tr>
+<tr><td>330</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidDataException($&quot;기존 파워 보정 텍스트 로그 끝이 완전한 줄이 아닙니다. 복구 후 다시 시도해 주세요: {path}&quot;);</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;ValidateExistingFile&quot;]
+ N0[&quot;L317 while&quot;]
+ M --&gt;|포함| N0
+ N1[&quot;L319 if&quot;]
+ N0 --&gt;|포함| N1
+ N2[&quot;L323 try&quot;]
+ M --&gt;|포함| N2
+ N3[&quot;L324 catch&quot;]
+ N2 --&gt;|포함| N3
+ N4[&quot;L326 if&quot;]
+ M --&gt;|포함| N4
+ N5[&quot;L329 if&quot;]
+ M --&gt;|포함| N5</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L333">MethodDeclaration <code>Remaining</code> · L333–334</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L333-L334">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:333–334</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.TimeSpan Drilling.File.PowerTable.CPowerUnifiedLogFile.Remaining(System.TimeSpan, System.Diagnostics.Stopwatch)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>반환/값 타입</td><td>System.TimeSpan</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:299:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>timeout</td><td>System.TimeSpan</td><td>None</td><td>False /</td></tr>
+<tr><td>clock</td><td>System.Diagnostics.Stopwatch</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L60-L60">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:60–60</a></td><td>Remaining</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L305-L305">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:305–305</a></td><td>Remaining</td><td>False</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>334</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: timeout &gt; clock.Elapsed ? timeout - clock.Elapsed : TimeSpan.Zero</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L336">MethodDeclaration <code>LockTimeout</code> · L336–337</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L336-L337">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:336–337</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.TimeoutException Drilling.File.PowerTable.CPowerUnifiedLogFile.LockTimeout(string, System.Exception?)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>반환/값 타입</td><td>System.TimeoutException</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:299:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>path</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>inner</td><td>System.Exception?</td><td>None</td><td>True / null</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L62-L62">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:62–62</a></td><td>LockTimeout</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L306-L306">Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:306–306</a></td><td>LockTimeout</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>337</td><td>new</td><td>resolved</td><td>System.TimeoutException.TimeoutException(string?, System.Exception?)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>337</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new($&quot;파워 보정 로그 파일의 잠금 대기 시간이 초과되었습니다: {path}&quot;, inner)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h2>구문·바인딩 한계</h2>
+<p>전체 WPF/벤더 SDK/프로젝트별 빌드 조건을 로드한 정식 빌드가 아닙니다. <code>resolved</code>는 이 부분 컴파일에서의 심볼 연결이며 virtual/interface/delegate/이벤트/Reflection/XAML의 실제 런타임 구현을 확정하지 않습니다. <code>candidate</code>와 <code>unresolved</code>는 후속 확인 대상으로 남깁니다.</p>
+<h2>원문 전체 주석 해설본</h2>
+<p><a href="../annotated/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs.annotated.txt">원본 모든 행과 행별 해설 보기</a></p>
+<p>원본을 빠뜨리거나 임의로 줄이지 않았습니다. <code>L000001 |</code> 표시는 원본 행 번호, <code>// 해설</code>은 별도 설명입니다. 실행용 소스가 아닌 문서입니다.</p>
+<h2>수정·재검증 체크</h2>
+<p>• 원본 Commit과 현재 작업 파일 SHA가 같은지 먼저 확인합니다. 다르면 이 문서를 과거 버전 자료로 취급합니다.</p>
+<p>• 선언·직접 호출·이벤트/인터페이스 경계·설정 소비를 함께 확인합니다. 정적 연결의 빈 곳을 정상 경로로 추정하지 않습니다.</p>
+<p>• 저장 형식/단위/식별자·재시도·취소·예외·롤백에 영향을 주는 변경은 상세 해설장과 호출자를 다시 검토합니다.</p>
+<p>• 도구의 구문 추출과 별도 정적 추적 해설, 실제 빌드·시뮬레이션·실장비 검증 결과를 분리합니다.</p></main></html>

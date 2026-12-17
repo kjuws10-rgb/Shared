@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
+| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
 | 원본 SHA256 | c558f1ed9af3f784eb1f225956fb049205bc8d6fb04751397b38e8d8490a827f |
 | 파일 분류 | code |
 | 원본 크기/행 | 10,703 bytes / 122 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -35,7 +35,7 @@
 
 ### MethodDeclaration `FileEpoch` · L10–10
 
-[tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L10-L10)
+[tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L10-L10)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -70,7 +70,7 @@
 
 ### MethodDeclaration `RefreshFixture` · L11–14
 
-[tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:11–14](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L11-L14)
+[tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:11–14](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L11-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -87,8 +87,8 @@
 | --- | --- | --- | --- |
 | 13 | Fixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 13 | new FinalBackend | candidate | OverloadResolutionFailure |
-| 13 | new CManualInspectionController | resolved | Drilling.UI.Menu.Menus.CManualInspectionController.CManualInspectionController(Drilling.UI.Menu.Menus.IManualInspectionBackend, System.Action<string>?, System.TimeProvider?, System.Func<Drilling.Common.Review.ST_REVIEW_RESULT_LEVEL_SETTINGS>?) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:96 |
-| 13 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:107 |
+| 13 | new CManualInspectionController | resolved | Drilling.UI.Menu.Menus.CManualInspectionController.CManualInspectionController(Drilling.UI.Menu.Menus.IManualInspectionBackend, System.Action<string>?, System.TimeProvider?, System.Func<Drilling.Common.Review.ST_REVIEW_RESULT_LEVEL_SETTINGS>?) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:134 |
+| 13 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:145 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -111,7 +111,7 @@
 
 ### MethodDeclaration `RunRefreshScopeChecks` · L15–121
 
-[tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:15–121](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L15-L121)
+[tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:15–121](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L15-L121)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -129,7 +129,7 @@
 | 17 | Check | candidate | OverloadResolutionFailure |
 | 19 | RefreshFixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 19 | c.Snapshot.Points.ToArray | resolved | Drilling.UI.Views.CManualInspectionUiPoint[] System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.ToArray<Drilling.UI.Views.CManualInspectionUiPoint>() |
-| 20 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:107 |
+| 20 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:145 |
 | 21 | True | candidate | OverloadResolutionFailure |
 | 21 | c.Snapshot.Points.SequenceEqual | resolved | bool System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.SequenceEqual<Drilling.UI.Views.CManualInspectionUiPoint>(System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>) |
 | 23 | Check | candidate | OverloadResolutionFailure |
@@ -137,14 +137,14 @@
 | 26 | Application.Current.Dispatcher.CheckAccess | unresolved | None |
 | 27 | Application.Current.Dispatcher.CheckAccess | unresolved | None |
 | 28 | Task.Run | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.Run(System.Func<System.Threading.Tasks.Task?>) |
-| 28 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:107 |
+| 28 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:145 |
 | 29 | True | candidate | OverloadResolutionFailure |
 | 31 | Check | candidate | OverloadResolutionFailure |
 | 33 | RefreshFixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 33 | Path.Combine | resolved | string System.IO.Path.Combine(string, string) |
 | 33 | Directory.CreateDirectory | resolved | System.IO.DirectoryInfo System.IO.Directory.CreateDirectory(string) |
 | 34 | FileEpoch | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 34 | c.EnableAutomaticUpdates | resolved | void Drilling.UI.Menu.Menus.CManualInspectionController.EnableAutomaticUpdates() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:153 |
+| 34 | c.EnableAutomaticUpdates | resolved | void Drilling.UI.Menu.Menus.CManualInspectionController.EnableAutomaticUpdates() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:192 |
 | 37 | SetIncoming | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 37 | DateTimeOffset.UtcNow.AddMinutes | resolved | System.DateTimeOffset System.DateTimeOffset.AddMinutes(double) |
 | 38 | Path.Combine | resolved | string System.IO.Path.Combine(string, string) |
@@ -153,11 +153,11 @@
 | 39 | FileEpoch | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 40 | True | candidate | OverloadResolutionFailure |
 | 40 | File.Exists | unresolved | None |
-| 41 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:107 |
+| 41 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:145 |
 | 41 | True | candidate | OverloadResolutionFailure |
-| 42 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:107 |
+| 42 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:145 |
 | 42 | True | candidate | OverloadResolutionFailure |
-| 44 | c.DisableAutomaticUpdates | resolved | void Drilling.UI.Menu.Menus.CManualInspectionController.DisableAutomaticUpdates() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:165 |
+| 44 | c.DisableAutomaticUpdates | resolved | void Drilling.UI.Menu.Menus.CManualInspectionController.DisableAutomaticUpdates() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:204 |
 | 46 | Check | candidate | OverloadResolutionFailure |
 | 48 | RefreshFixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 48 | Path.Combine | resolved | string System.IO.Path.Combine(string, string) |
@@ -167,7 +167,7 @@
 | 50 | FileEpoch | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 50 | new List<string> | resolved | System.Collections.Generic.List<string>.List() |
 | 50 | phases.Add | resolved | void System.Collections.Generic.List<string>.Add(string) |
-| 50 | c.EnableAutomaticUpdates | resolved | void Drilling.UI.Menu.Menus.CManualInspectionController.EnableAutomaticUpdates() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:153 |
+| 50 | c.EnableAutomaticUpdates | resolved | void Drilling.UI.Menu.Menus.CManualInspectionController.EnableAutomaticUpdates() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:192 |
 | 51 | Do | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 54 | f.Entered.Task.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.WaitAsync(System.TimeSpan) |
 | 54 | TimeSpan.FromSeconds | resolved | System.TimeSpan System.TimeSpan.FromSeconds(long) |
@@ -181,18 +181,18 @@
 | 56 | release.TrySetResult | resolved | bool System.Threading.Tasks.TaskCompletionSource.TrySetResult() |
 | 57 | True | candidate | OverloadResolutionFailure |
 | 57 | phases.Contains | resolved | bool System.Collections.Generic.List<string>.Contains(string) |
-| 58 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:107 |
+| 58 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:145 |
 | 58 | True | candidate | OverloadResolutionFailure |
 | 60 | release.TrySetResult | resolved | bool System.Threading.Tasks.TaskCompletionSource.TrySetResult() |
-| 60 | c.DisableAutomaticUpdates | resolved | void Drilling.UI.Menu.Menus.CManualInspectionController.DisableAutomaticUpdates() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:165 |
+| 60 | c.DisableAutomaticUpdates | resolved | void Drilling.UI.Menu.Menus.CManualInspectionController.DisableAutomaticUpdates() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:204 |
 | 62 | Check | candidate | OverloadResolutionFailure |
 | 64 | RefreshFixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 64 | new List<string> | resolved | System.Collections.Generic.List<string>.List() |
 | 64 | phases.Add | resolved | void System.Collections.Generic.List<string>.Add(string) |
-| 65 | c.NotifyFilesChanged | resolved | void Drilling.UI.Menu.Menus.CManualInspectionController.NotifyFilesChanged() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:172 |
+| 65 | c.NotifyFilesChanged | resolved | void Drilling.UI.Menu.Menus.CManualInspectionController.NotifyFilesChanged() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:221 |
 | 65 | Do | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 66 | Do | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 67 | c.NotifyFilesChanged | resolved | void Drilling.UI.Menu.Menus.CManualInspectionController.NotifyFilesChanged() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:172 |
+| 67 | c.NotifyFilesChanged | resolved | void Drilling.UI.Menu.Menus.CManualInspectionController.NotifyFilesChanged() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:221 |
 | 67 | Do | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 68 | Do | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 69 | Do | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -211,28 +211,28 @@
 | 79 | TimeSpan.FromSeconds | resolved | System.TimeSpan System.TimeSpan.FromSeconds(long) |
 | 79 | SetIncoming | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 79 | DateTimeOffset.UtcNow.AddMinutes | resolved | System.DateTimeOffset System.DateTimeOffset.AddMinutes(double) |
-| 80 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:178 |
+| 80 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:227 |
 | 81 | True | candidate | OverloadResolutionFailure |
 | 81 | release.TrySetResult | resolved | bool System.Threading.Tasks.TaskCompletionSource.TrySetResult() |
 | 82 | True | candidate | OverloadResolutionFailure |
-| 83 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:178 |
+| 83 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:227 |
 | 83 | True | candidate | OverloadResolutionFailure |
 | 85 | release.TrySetResult | resolved | bool System.Threading.Tasks.TaskCompletionSource.TrySetResult() |
 | 87 | Check | candidate | OverloadResolutionFailure |
 | 89 | RefreshFixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 89 | c.NotifyFilesChanged | resolved | void Drilling.UI.Menu.Menus.CManualInspectionController.NotifyFilesChanged() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:172 |
+| 89 | c.NotifyFilesChanged | resolved | void Drilling.UI.Menu.Menus.CManualInspectionController.NotifyFilesChanged() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:221 |
 | 92 | Do | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 92 | True | candidate | OverloadResolutionFailure |
 | 94 | True | candidate | OverloadResolutionFailure |
 | 94 | c.Snapshot.Points.All | resolved | bool System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.All<Drilling.UI.Views.CManualInspectionUiPoint>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, bool>) |
 | 96 | Check | candidate | OverloadResolutionFailure |
 | 98 | RefreshFixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 98 | c.NotifyFilesChanged | resolved | void Drilling.UI.Menu.Menus.CManualInspectionController.NotifyFilesChanged() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:172 |
+| 98 | c.NotifyFilesChanged | resolved | void Drilling.UI.Menu.Menus.CManualInspectionController.NotifyFilesChanged() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:221 |
 | 99 | Throws | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 99 | Do | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 99 | True | candidate | OverloadResolutionFailure |
 | 100 | RefreshFixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 100 | c2.NotifyFilesChanged | resolved | void Drilling.UI.Menu.Menus.CManualInspectionController.NotifyFilesChanged() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:172 |
+| 100 | c2.NotifyFilesChanged | resolved | void Drilling.UI.Menu.Menus.CManualInspectionController.NotifyFilesChanged() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:221 |
 | 100 | c2.Snapshot.Points.Select(p=>p.OriginalXUm).ToArray | resolved | double?[] System.Collections.Generic.IEnumerable<double?>.ToArray<double?>() |
 | 100 | c2.Snapshot.Points.Select | resolved | System.Collections.Generic.IEnumerable<double?> System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Select<Drilling.UI.Views.CManualInspectionUiPoint, double?>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, double?>) |
 | 101 | Throws | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -247,25 +247,25 @@
 | 107 | RefreshFixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 107 | SetIncoming | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 107 | DateTimeOffset.UtcNow.AddMinutes | resolved | System.DateTimeOffset System.DateTimeOffset.AddMinutes(double) |
-| 107 | c.NotifyFilesChanged | resolved | void Drilling.UI.Menu.Menus.CManualInspectionController.NotifyFilesChanged() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:172 |
+| 107 | c.NotifyFilesChanged | resolved | void Drilling.UI.Menu.Menus.CManualInspectionController.NotifyFilesChanged() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:221 |
 | 108 | SetIncoming | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 108 | DateTimeOffset.UtcNow.AddMinutes | resolved | System.DateTimeOffset System.DateTimeOffset.AddMinutes(double) |
-| 108 | c.NotifyFilesChanged | resolved | void Drilling.UI.Menu.Menus.CManualInspectionController.NotifyFilesChanged() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:172 |
-| 109 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:107 |
+| 108 | c.NotifyFilesChanged | resolved | void Drilling.UI.Menu.Menus.CManualInspectionController.NotifyFilesChanged() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:221 |
+| 109 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:145 |
 | 109 | True | candidate | OverloadResolutionFailure |
-| 110 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:107 |
+| 110 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:145 |
 | 110 | True | candidate | OverloadResolutionFailure |
-| 111 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:107 |
+| 111 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:145 |
 | 111 | True | candidate | OverloadResolutionFailure |
 | 113 | Check | candidate | OverloadResolutionFailure |
 | 115 | RefreshFixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 115 | c.NotifyFilesChanged | resolved | void Drilling.UI.Menu.Menus.CManualInspectionController.NotifyFilesChanged() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:172 |
+| 115 | c.NotifyFilesChanged | resolved | void Drilling.UI.Menu.Menus.CManualInspectionController.NotifyFilesChanged() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:221 |
 | 116 | Throws | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 116 | Do | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 117 | True | candidate | OverloadResolutionFailure |
-| 118 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:107 |
+| 118 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:145 |
 | 118 | True | candidate | OverloadResolutionFailure |
-| 119 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:107 |
+| 119 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:145 |
 | 119 | True | candidate | OverloadResolutionFailure |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):

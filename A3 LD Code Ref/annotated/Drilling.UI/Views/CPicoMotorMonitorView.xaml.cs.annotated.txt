@@ -1,6 +1,6 @@
 A3 LD Code Ref · 문서용 전체 주석 해설본
 원본: Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs
-Commit: 9864b096b93ac57652014d5b64393d6f3bd50097
+Commit: c685e8bb1d4a6561222c2760cabffde8882a1e21
 각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
 
 // 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows;
@@ -207,115 +207,130 @@ L000107 |         } ⟦EOL⟧
 // 해설 L108: 구문 블록 경계입니다 · 소속 FindVisualChildren.
 L000108 |     } ⟦EOL⟧
 L000109 |  ⟦EOL⟧
-// 해설 L110: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CPicoMotorMonitorView.PicoJogButtonPreviewMouseDown(object, MouseButtonEventArgs)
-L000110 |     private void PicoJogButtonPreviewMouseDown(object sender, MouseButtonEventArgs e) ⟦EOL⟧
-// 해설 L111: 구문 블록 경계입니다 · 소속 PicoJogButtonPreviewMouseDown.
+// 해설 L110: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CPicoMotorMonitorView.DoeOperationLockClick(object, RoutedEventArgs)
+L000110 |     private void DoeOperationLockClick(object sender, RoutedEventArgs e) ⟦EOL⟧
+// 해설 L111: 구문 블록 경계입니다 · 소속 DoeOperationLockClick.
 L000111 |     { ⟦EOL⟧
-// 해설 L112: 조건에 따라 분기합니다: if (sender is Button { DataContext: { } parameter } button && DataContext is CRootView rootView && rootView.CurrentScreen.Monitor is { } monitor)
-L000112 |         if (sender is Button { DataContext: { } parameter } button && DataContext is CRootView rootView && rootView.CurrentScreen.Monitor is { } monitor) ⟦EOL⟧
-// 해설 L113: 구문 블록 경계입니다 · 소속 PicoJogButtonPreviewMouseDown.
-L000113 |         { ⟦EOL⟧
-// 해설 L114: 함수·델리게이트 또는 객체 생성자를 호출합니다: Mouse.Capture(button)
-L000114 |             Mouse.Capture(button); ⟦EOL⟧
-// 해설 L115: 함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.PicoJogStartCommand.Execute(parameter)
-L000115 |             monitor.PicoJogStartCommand.Execute(parameter); ⟦EOL⟧
-// 해설 L116: 값을 대상에 대입합니다: e.Handled = true
-L000116 |             e.Handled = true; ⟦EOL⟧
-// 해설 L117: 구문 블록 경계입니다 · 소속 PicoJogButtonPreviewMouseDown.
-L000117 |         } ⟦EOL⟧
+// 해설 L112: 값을 대상에 대입합니다: e.Handled = true
+L000112 |         e.Handled = true; ⟦EOL⟧
+// 해설 L113: 조건에 따라 분기합니다: if (DataContext is CRootView root && root.CurrentScreen.Monitor is { IsPicoMotor: true } monitor)
+L000113 |         if (DataContext is CRootView root && root.CurrentScreen.Monitor is { IsPicoMotor: true } monitor) ⟦EOL⟧
+// 해설 L114: 함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.ToggleTiltLock(Window.GetWindow(this)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)
+L000114 |             monitor.ToggleTiltLock(Window.GetWindow(this)); ⟦EOL⟧
+// 해설 L115: 구문 블록 경계입니다 · 소속 DoeOperationLockClick.
+L000115 |     } ⟦EOL⟧
+L000116 |  ⟦EOL⟧
+// 해설 L117: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CPicoMotorMonitorView.PicoJogButtonPreviewMouseDown(object, MouseButtonEventArgs)
+L000117 |     private void PicoJogButtonPreviewMouseDown(object sender, MouseButtonEventArgs e) ⟦EOL⟧
 // 해설 L118: 구문 블록 경계입니다 · 소속 PicoJogButtonPreviewMouseDown.
-L000118 |     } ⟦EOL⟧
-L000119 |  ⟦EOL⟧
-// 해설 L120: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CPicoMotorMonitorView.PicoJogButtonPreviewMouseUp(object, MouseButtonEventArgs)
-L000120 |     private void PicoJogButtonPreviewMouseUp(object sender, MouseButtonEventArgs e) ⟦EOL⟧
-// 해설 L121: 구문 블록 경계입니다 · 소속 PicoJogButtonPreviewMouseUp.
-L000121 |     { ⟦EOL⟧
-// 해설 L122: 조건에 따라 분기합니다: if (sender is Button button)
-L000122 |         if (sender is Button button) ⟦EOL⟧
-// 해설 L123: 구문 블록 경계입니다 · 소속 PicoJogButtonPreviewMouseUp.
-L000123 |         { ⟦EOL⟧
-// 해설 L124: 함수·델리게이트 또는 객체 생성자를 호출합니다: button.ReleaseMouseCapture()
-L000124 |             button.ReleaseMouseCapture(); ⟦EOL⟧
-// 해설 L125: 구문 블록 경계입니다 · 소속 PicoJogButtonPreviewMouseUp.
-L000125 |         } ⟦EOL⟧
+L000118 |     { ⟦EOL⟧
+// 해설 L119: 조건에 따라 분기합니다: if (sender is Button { DataContext: { } parameter } button && DataContext is CRootView rootView && rootView.CurrentScreen.Monitor is { IsDoeOperationUnlocked: true } monitor)
+L000119 |         if (sender is Button { DataContext: { } parameter } button && DataContext is CRootView rootView && rootView.CurrentScreen.Monitor is { IsDoeOperationUnlocked: true } monitor) ⟦EOL⟧
+// 해설 L120: 구문 블록 경계입니다 · 소속 PicoJogButtonPreviewMouseDown.
+L000120 |         { ⟦EOL⟧
+// 해설 L121: 함수·델리게이트 또는 객체 생성자를 호출합니다: Mouse.Capture(button)
+L000121 |             Mouse.Capture(button); ⟦EOL⟧
+// 해설 L122: 함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.PicoJogStartCommand.Execute(parameter)
+L000122 |             monitor.PicoJogStartCommand.Execute(parameter); ⟦EOL⟧
+// 해설 L123: 값을 대상에 대입합니다: e.Handled = true
+L000123 |             e.Handled = true; ⟦EOL⟧
+// 해설 L124: 구문 블록 경계입니다 · 소속 PicoJogButtonPreviewMouseDown.
+L000124 |         } ⟦EOL⟧
+// 해설 L125: 구문 블록 경계입니다 · 소속 PicoJogButtonPreviewMouseDown.
+L000125 |     } ⟦EOL⟧
 L000126 |  ⟦EOL⟧
-// 해설 L127: 함수·델리게이트 또는 객체 생성자를 호출합니다: StopPicoJog()
-L000127 |         StopPicoJog(); ⟦EOL⟧
-// 해설 L128: 값을 대상에 대입합니다: e.Handled = true
-L000128 |         e.Handled = true; ⟦EOL⟧
-// 해설 L129: 구문 블록 경계입니다 · 소속 PicoJogButtonPreviewMouseUp.
-L000129 |     } ⟦EOL⟧
-L000130 |  ⟦EOL⟧
-// 해설 L131: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CPicoMotorMonitorView.PicoJogButtonMouseLeave(object, MouseEventArgs)
-L000131 |     private void PicoJogButtonMouseLeave(object sender, MouseEventArgs e) ⟦EOL⟧
-// 해설 L132: 구문 블록 경계입니다 · 소속 PicoJogButtonMouseLeave.
-L000132 |     { ⟦EOL⟧
-// 해설 L133: 조건에 따라 분기합니다: if (sender is Button button && button.IsMouseCaptured)
-L000133 |         if (sender is Button button && button.IsMouseCaptured) ⟦EOL⟧
-// 해설 L134: 구문 블록 경계입니다 · 소속 PicoJogButtonMouseLeave.
-L000134 |         { ⟦EOL⟧
-// 해설 L135: 함수·델리게이트 또는 객체 생성자를 호출합니다: button.ReleaseMouseCapture()
-L000135 |             button.ReleaseMouseCapture(); ⟦EOL⟧
-// 해설 L136: 함수·델리게이트 또는 객체 생성자를 호출합니다: StopPicoJog()
-L000136 |             StopPicoJog(); ⟦EOL⟧
-// 해설 L137: 구문 블록 경계입니다 · 소속 PicoJogButtonMouseLeave.
-L000137 |         } ⟦EOL⟧
-// 해설 L138: 구문 블록 경계입니다 · 소속 PicoJogButtonMouseLeave.
-L000138 |     } ⟦EOL⟧
-L000139 |  ⟦EOL⟧
-// 해설 L140: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CPicoMotorMonitorView.StopPicoJog()
-L000140 |     private void StopPicoJog() ⟦EOL⟧
-// 해설 L141: 구문 블록 경계입니다 · 소속 StopPicoJog.
-L000141 |     { ⟦EOL⟧
-// 해설 L142: 조건에 따라 분기합니다: if (DataContext is CRootView rootView && rootView.CurrentScreen.Monitor is { } monitor)
-L000142 |         if (DataContext is CRootView rootView && rootView.CurrentScreen.Monitor is { } monitor) ⟦EOL⟧
-// 해설 L143: 구문 블록 경계입니다 · 소속 StopPicoJog.
-L000143 |         { ⟦EOL⟧
-// 해설 L144: 함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.PicoJogStopCommand.Execute(null)
-L000144 |             monitor.PicoJogStopCommand.Execute(null); ⟦EOL⟧
-// 해설 L145: 구문 블록 경계입니다 · 소속 StopPicoJog.
-L000145 |         } ⟦EOL⟧
-// 해설 L146: 구문 블록 경계입니다 · 소속 StopPicoJog.
-L000146 |     } ⟦EOL⟧
-L000147 |  ⟦EOL⟧
-// 해설 L148: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CPicoMotorMonitorView.OpenPicoValueInput(object, RoutedEventArgs)
-L000148 |     private void OpenPicoValueInput(object sender, RoutedEventArgs e) ⟦EOL⟧
-// 해설 L149: 구문 블록 경계입니다 · 소속 OpenPicoValueInput.
-L000149 |     { ⟦EOL⟧
-// 해설 L150: 조건에 따라 분기합니다: if (sender is not Button { Tag: ST_MONITOR_PARAMETER_ROW row } button)
-L000150 |         if (sender is not Button { Tag: ST_MONITOR_PARAMETER_ROW row } button) ⟦EOL⟧
-// 해설 L151: 구문 블록 경계입니다 · 소속 OpenPicoValueInput.
-L000151 |         { ⟦EOL⟧
-// 해설 L152: 호출자에게 값 또는 제어를 반환합니다: return;
-L000152 |             return; ⟦EOL⟧
-// 해설 L153: 구문 블록 경계입니다 · 소속 OpenPicoValueInput.
-L000153 |         } ⟦EOL⟧
+// 해설 L127: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CPicoMotorMonitorView.PicoJogButtonPreviewMouseUp(object, MouseButtonEventArgs)
+L000127 |     private void PicoJogButtonPreviewMouseUp(object sender, MouseButtonEventArgs e) ⟦EOL⟧
+// 해설 L128: 구문 블록 경계입니다 · 소속 PicoJogButtonPreviewMouseUp.
+L000128 |     { ⟦EOL⟧
+// 해설 L129: 조건에 따라 분기합니다: if (sender is Button button)
+L000129 |         if (sender is Button button) ⟦EOL⟧
+// 해설 L130: 구문 블록 경계입니다 · 소속 PicoJogButtonPreviewMouseUp.
+L000130 |         { ⟦EOL⟧
+// 해설 L131: 함수·델리게이트 또는 객체 생성자를 호출합니다: button.ReleaseMouseCapture()
+L000131 |             button.ReleaseMouseCapture(); ⟦EOL⟧
+// 해설 L132: 구문 블록 경계입니다 · 소속 PicoJogButtonPreviewMouseUp.
+L000132 |         } ⟦EOL⟧
+L000133 |  ⟦EOL⟧
+// 해설 L134: 함수·델리게이트 또는 객체 생성자를 호출합니다: StopPicoJog()
+L000134 |         StopPicoJog(); ⟦EOL⟧
+// 해설 L135: 값을 대상에 대입합니다: e.Handled = true
+L000135 |         e.Handled = true; ⟦EOL⟧
+// 해설 L136: 구문 블록 경계입니다 · 소속 PicoJogButtonPreviewMouseUp.
+L000136 |     } ⟦EOL⟧
+L000137 |  ⟦EOL⟧
+// 해설 L138: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CPicoMotorMonitorView.PicoJogButtonMouseLeave(object, MouseEventArgs)
+L000138 |     private void PicoJogButtonMouseLeave(object sender, MouseEventArgs e) ⟦EOL⟧
+// 해설 L139: 구문 블록 경계입니다 · 소속 PicoJogButtonMouseLeave.
+L000139 |     { ⟦EOL⟧
+// 해설 L140: 조건에 따라 분기합니다: if (sender is Button button && button.IsMouseCaptured)
+L000140 |         if (sender is Button button && button.IsMouseCaptured) ⟦EOL⟧
+// 해설 L141: 구문 블록 경계입니다 · 소속 PicoJogButtonMouseLeave.
+L000141 |         { ⟦EOL⟧
+// 해설 L142: 함수·델리게이트 또는 객체 생성자를 호출합니다: button.ReleaseMouseCapture()
+L000142 |             button.ReleaseMouseCapture(); ⟦EOL⟧
+// 해설 L143: 함수·델리게이트 또는 객체 생성자를 호출합니다: StopPicoJog()
+L000143 |             StopPicoJog(); ⟦EOL⟧
+// 해설 L144: 구문 블록 경계입니다 · 소속 PicoJogButtonMouseLeave.
+L000144 |         } ⟦EOL⟧
+// 해설 L145: 구문 블록 경계입니다 · 소속 PicoJogButtonMouseLeave.
+L000145 |     } ⟦EOL⟧
+L000146 |  ⟦EOL⟧
+// 해설 L147: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CPicoMotorMonitorView.StopPicoJog()
+L000147 |     private void StopPicoJog() ⟦EOL⟧
+// 해설 L148: 구문 블록 경계입니다 · 소속 StopPicoJog.
+L000148 |     { ⟦EOL⟧
+// 해설 L149: 조건에 따라 분기합니다: if (DataContext is CRootView rootView && rootView.CurrentScreen.Monitor is { } monitor)
+L000149 |         if (DataContext is CRootView rootView && rootView.CurrentScreen.Monitor is { } monitor) ⟦EOL⟧
+// 해설 L150: 구문 블록 경계입니다 · 소속 StopPicoJog.
+L000150 |         { ⟦EOL⟧
+// 해설 L151: 함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.PicoJogStopCommand.Execute(null)
+L000151 |             monitor.PicoJogStopCommand.Execute(null); ⟦EOL⟧
+// 해설 L152: 구문 블록 경계입니다 · 소속 StopPicoJog.
+L000152 |         } ⟦EOL⟧
+// 해설 L153: 구문 블록 경계입니다 · 소속 StopPicoJog.
+L000153 |     } ⟦EOL⟧
 L000154 |  ⟦EOL⟧
-// 해설 L155: 값을 대상에 대입합니다: e.Handled = true
-L000155 |         e.Handled = true; ⟦EOL⟧
-// 해설 L156: 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Parameter.Equals("Set Count", StringComparison.OrdinalIgnoreCase) / 지역 변수를 선언합니다: var isCount = row.Parameter.Equals("Set Count", StringComparison.OrdinalIgnoreCase); / 변수의 초기값을 지정합니다: isCount = row.Parameter.Equals("Set Count", StringComparison.OrdinalIgnoreCase)
-L000156 |         var isCount = row.Parameter.Equals("Set Count", StringComparison.OrdinalIgnoreCase); ⟦EOL⟧
-// 해설 L157: 지역 변수를 선언합니다: var nonNegative = row.Parameter is "Set Velocity" or "Set Acceleration" or "Relative Move" || isCount; / 변수의 초기값을 지정합니다: nonNegative = row.Parameter is "Set Velocity" or "Set Acceleration" or "Relative Move" || isCount
-L000157 |         var nonNegative = row.Parameter is "Set Velocity" or "Set Acceleration" or "Relative Move" || isCount; ⟦EOL⟧
-// 해설 L158: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CValueInputDialog(row.Parameter, row.Value, isCount ? EN_RECIPE_DATA_TYPE.Int : EN_RECIPE_DATA_TYPE.Double, nonNegative ? (isCount ? 1 : 0) : 0, nonNegative ? int.MaxValue : 0) { Owner = Window.GetWindow(this) } / 조건에 따라 결과식을 선택합니다: isCount ? EN_RECIPE_DATA_TYPE.Int : EN_RECIPE_DATA_TYPE.Double / 조건에 따라 결과식을 선택합니다: nonNegative ? (isCount ? 1 : 0) : 0 / 조건에 따라 결과식을 선택합니다: isCount ? 1 : 0 / 조건에 따라 결과식을 선택합니다: nonNegative ? int.MaxValue : 0 / 지역 변수를 선언합니다: var dialog = new CValueInputDialog(row.Parameter, r
-L000158 |         var dialog = new CValueInputDialog(row.Parameter, row.Value, isCount ? EN_RECIPE_DATA_TYPE.Int : EN_RECIPE_DATA_TYPE.Double, nonNegative ? (isCount ? 1 : 0) : 0, nonNegative ? int.MaxValue : 0) ⟦EOL⟧
+// 해설 L155: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CPicoMotorMonitorView.OpenPicoValueInput(object, RoutedEventArgs)
+L000155 |     private void OpenPicoValueInput(object sender, RoutedEventArgs e) ⟦EOL⟧
+// 해설 L156: 구문 블록 경계입니다 · 소속 OpenPicoValueInput.
+L000156 |     { ⟦EOL⟧
+// 해설 L157: 조건에 따라 분기합니다: if (DataContext is not CRootView root || root.CurrentScreen.Monitor?.IsDoeOperationUnlocked != true || sender is not Button { Tag: ST_MONITOR_PARAMETER_ROW row } button)
+L000157 |         if (DataContext is not CRootView root || root.CurrentScreen.Monitor?.IsDoeOperationUnlocked != true ⟦EOL⟧
+// 해설 L158: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CPicoMotorMonitorView.OpenPicoValueInput(object, RoutedEventArgs)
+L000158 |             || sender is not Button { Tag: ST_MONITOR_PARAMETER_ROW row } button) ⟦EOL⟧
 // 해설 L159: 구문 블록 경계입니다 · 소속 OpenPicoValueInput.
 L000159 |         { ⟦EOL⟧
-// 해설 L160: 값을 대상에 대입합니다: Owner = Window.GetWindow(this) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)
-L000160 |             Owner = Window.GetWindow(this) ⟦EOL⟧
+// 해설 L160: 호출자에게 값 또는 제어를 반환합니다: return;
+L000160 |             return; ⟦EOL⟧
 // 해설 L161: 구문 블록 경계입니다 · 소속 OpenPicoValueInput.
-L000161 |         }; ⟦EOL⟧
-// 해설 L162: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 조건에 따라 분기합니다: if (dialog.ShowDialog() == true)
-L000162 |         if (dialog.ShowDialog() == true) ⟦EOL⟧
-// 해설 L163: 구문 블록 경계입니다 · 소속 OpenPicoValueInput.
-L000163 |         { ⟦EOL⟧
-// 해설 L164: 값을 대상에 대입합니다: row.Value = dialog.ResultValue
-L000164 |             row.Value = dialog.ResultValue; ⟦EOL⟧
-// 해설 L165: 값을 대상에 대입합니다: button.Content = dialog.ResultValue
-L000165 |             button.Content = dialog.ResultValue; ⟦EOL⟧
-// 해설 L166: 구문 블록 경계입니다 · 소속 OpenPicoValueInput.
-L000166 |         } ⟦EOL⟧
+L000161 |         } ⟦EOL⟧
+L000162 |  ⟦EOL⟧
+// 해설 L163: 값을 대상에 대입합니다: e.Handled = true
+L000163 |         e.Handled = true; ⟦EOL⟧
+// 해설 L164: 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Parameter.Equals("Set Count", StringComparison.OrdinalIgnoreCase) / 지역 변수를 선언합니다: var isCount = row.Parameter.Equals("Set Count", StringComparison.OrdinalIgnoreCase); / 변수의 초기값을 지정합니다: isCount = row.Parameter.Equals("Set Count", StringComparison.OrdinalIgnoreCase)
+L000164 |         var isCount = row.Parameter.Equals("Set Count", StringComparison.OrdinalIgnoreCase); ⟦EOL⟧
+// 해설 L165: 지역 변수를 선언합니다: var nonNegative = row.Parameter is "Set Velocity" or "Set Acceleration" or "Relative Move" || isCount; / 변수의 초기값을 지정합니다: nonNegative = row.Parameter is "Set Velocity" or "Set Acceleration" or "Relative Move" || isCount
+L000165 |         var nonNegative = row.Parameter is "Set Velocity" or "Set Acceleration" or "Relative Move" || isCount; ⟦EOL⟧
+// 해설 L166: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CValueInputDialog(row.Parameter, row.Value, isCount ? EN_RECIPE_DATA_TYPE.Int : EN_RECIPE_DATA_TYPE.Double, nonNegative ? (isCount ? 1 : 0) : 0, nonNegative ? int.MaxValue : 0) { Owner = Window.GetWindow(this) } / 조건에 따라 결과식을 선택합니다: isCount ? EN_RECIPE_DATA_TYPE.Int : EN_RECIPE_DATA_TYPE.Double / 조건에 따라 결과식을 선택합니다: nonNegative ? (isCount ? 1 : 0) : 0 / 조건에 따라 결과식을 선택합니다: isCount ? 1 : 0 / 조건에 따라 결과식을 선택합니다: nonNegative ? int.MaxValue : 0 / 지역 변수를 선언합니다: var dialog = new CValueInputDialog(row.Parameter, r
+L000166 |         var dialog = new CValueInputDialog(row.Parameter, row.Value, isCount ? EN_RECIPE_DATA_TYPE.Int : EN_RECIPE_DATA_TYPE.Double, nonNegative ? (isCount ? 1 : 0) : 0, nonNegative ? int.MaxValue : 0) ⟦EOL⟧
 // 해설 L167: 구문 블록 경계입니다 · 소속 OpenPicoValueInput.
-L000167 |     } ⟦EOL⟧
-// 해설 L168: 구문 블록 경계입니다.
-L000168 | } ⟦EOL⟧
+L000167 |         { ⟦EOL⟧
+// 해설 L168: 값을 대상에 대입합니다: Owner = Window.GetWindow(this) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)
+L000168 |             Owner = Window.GetWindow(this) ⟦EOL⟧
+// 해설 L169: 구문 블록 경계입니다 · 소속 OpenPicoValueInput.
+L000169 |         }; ⟦EOL⟧
+// 해설 L170: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 조건에 따라 분기합니다: if (dialog.ShowDialog() == true)
+L000170 |         if (dialog.ShowDialog() == true) ⟦EOL⟧
+// 해설 L171: 구문 블록 경계입니다 · 소속 OpenPicoValueInput.
+L000171 |         { ⟦EOL⟧
+// 해설 L172: 값을 대상에 대입합니다: row.Value = dialog.ResultValue
+L000172 |             row.Value = dialog.ResultValue; ⟦EOL⟧
+// 해설 L173: 값을 대상에 대입합니다: button.Content = dialog.ResultValue
+L000173 |             button.Content = dialog.ResultValue; ⟦EOL⟧
+// 해설 L174: 구문 블록 경계입니다 · 소속 OpenPicoValueInput.
+L000174 |         } ⟦EOL⟧
+// 해설 L175: 구문 블록 경계입니다 · 소속 OpenPicoValueInput.
+L000175 |     } ⟦EOL⟧
+// 해설 L176: 구문 블록 경계입니다.
+L000176 | } ⟦EOL⟧

@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
-| 원본 SHA256 | 54c490a602711dce21828e7e19d67701dbcc6b8c30091eceefe40273f5e67466 |
+| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
+| 원본 SHA256 | fb3682e5c86346a552d53a34b7be131c9e8d23020f681c862bfa4060e8dfe945 |
 | 파일 분류 | code |
-| 원본 크기/행 | 59,048 bytes / 902 physical lines |
+| 원본 크기/행 | 59,816 bytes / 916 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CCorrectionView.xaml) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CCorrectionView.xaml) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -24,29 +24,29 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | 코드 비하인드 후보 | Drilling.UI/Views/CCorrectionView.xaml.cs |
 | 이름 있는 요소 | DefaultWorkspace, CorrectionReviewTabControl, OutputViewerPreviewViewport, OutputViewerPreviewHoverTip, OutputViewerPreviewHoverTipTranslateTransform, OutputViewerPreviewHoverTipText, OutputViewerCellShotMapSurface, OutputOffsetKinds, OutputOffsetGrid |
 | 이벤트 개수 | 5 |
-| Binding 표현 개수 | 105 |
+| Binding 표현 개수 | 107 |
 
 이름 있는 요소는 WPF가 필드를 생성할 수 있는 XAML 선언입니다. 문서 추출기는 WPF 생성 코드를 만들거나 로드하지 않으므로 C# 원문 멤버 수에 합산하지 않습니다.
 
 | 요소 이름 | 원본 범위 |
 | --- | --- |
-| DefaultWorkspace | L212–212 |
-| CorrectionReviewTabControl | L223–223 |
-| OutputViewerPreviewViewport | L530–530 |
-| OutputViewerPreviewHoverTip | L586–586 |
-| OutputViewerPreviewHoverTipTranslateTransform | L598–598 |
-| OutputViewerPreviewHoverTipText | L600–600 |
-| OutputViewerCellShotMapSurface | L655–655 |
-| OutputOffsetKinds | L698–698 |
-| OutputOffsetGrid | L766–766 |
+| DefaultWorkspace | L226–226 |
+| CorrectionReviewTabControl | L237–237 |
+| OutputViewerPreviewViewport | L544–544 |
+| OutputViewerPreviewHoverTip | L600–600 |
+| OutputViewerPreviewHoverTipTranslateTransform | L612–612 |
+| OutputViewerPreviewHoverTipText | L614–614 |
+| OutputViewerCellShotMapSurface | L669–669 |
+| OutputOffsetKinds | L712–712 |
+| OutputOffsetGrid | L780–780 |
 
 | 이벤트 | 핸들러 이름 | 원본 범위 | 해석 |
 | --- | --- | --- | --- |
-| SelectionChanged | CorrectionReviewTabControl_SelectionChanged | L224–224 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| MouseMove | OutputViewerCellPreviewLabel_MouseMove | L549–549 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| MouseLeave | OutputViewerCellPreviewLabel_MouseLeave | L550–550 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| MouseLeftButtonDown | SelectOutputViewerShotFromMap | L660–660 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| SelectionChanged | OutputOffsetGrid_SelectionChanged | L784–784 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| SelectionChanged | CorrectionReviewTabControl_SelectionChanged | L238–238 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| MouseMove | OutputViewerCellPreviewLabel_MouseMove | L563–563 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| MouseLeave | OutputViewerCellPreviewLabel_MouseLeave | L564–564 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| MouseLeftButtonDown | SelectOutputViewerShotFromMap | L674–674 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| SelectionChanged | OutputOffsetGrid_SelectionChanged | L798–798 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
 
 | Binding 표현 | 원본 범위 |
 | --- | --- |
@@ -60,101 +60,103 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | {Binding XyFlip} | L57–57 |
 | {Binding IsSelected} | L115–115 |
 | {Binding CurrentScreen.IsCorrectionLayout, Converter={StaticResource BooleanToVisibilityConverter}} | L132–132 |
-| {Binding CurrentScreen.Correction.IsCorrectionCommandsVisible, Converter={StaticResource BooleanToVisibilityConverter}} | L150–150 |
-| {Binding CurrentScreen.Correction.ExecuteCommand} | L153–153 |
-| {Binding CurrentScreen.Correction.ExecuteCommand} | L160–160 |
+| {Binding CurrentScreen.Subtitle} | L141–141 |
+| {Binding CurrentScreen.Correction} | L147–147 |
+| {Binding CurrentScreen.Correction.IsCorrectionCommandsVisible, Converter={StaticResource BooleanToVisibilityConverter}} | L164–164 |
 | {Binding CurrentScreen.Correction.ExecuteCommand} | L167–167 |
 | {Binding CurrentScreen.Correction.ExecuteCommand} | L174–174 |
-| {Binding CurrentScreen.Correction.Tabs} | L183–183 |
-| {Binding Name} | L192–192 |
-| {Binding DataContext.CurrentScreen.Correction.SelectTabCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L193–193 |
-| {Binding Name} | L194–194 |
-| {Binding IsSelected} | L198–198 |
-| {Binding CurrentScreen.Correction.IsDefaultTab, Converter={StaticResource BooleanToVisibilityConverter}} | L213–213 |
-| {Binding CurrentScreen.Correction.DefaultOffset} | L214–214 |
-| {Binding CurrentScreen.Correction.IsAlignDistortionTab, Converter={StaticResource BooleanToVisibilityConverter}} | L218–218 |
-| {Binding CurrentScreen.Correction.AlignDistortion} | L220–220 |
-| {Binding CurrentScreen.Correction.SelectedReviewTabIndex, Mode=TwoWay} | L225–225 |
-| {Binding CurrentScreen.Correction.IsReviewCorrectionTab, Converter={StaticResource BooleanToVisibilityConverter}} | L227–227 |
-| {Binding CurrentScreen.Correction.Simple} | L255–255 |
-| {Binding CurrentScreen.Correction.ManualInspection} | L262–262 |
-| {Binding DataContext.CurrentScreen.Review, RelativeSource={RelativeSource AncestorType={x:Type views:CCorrectionView}}} | L263–263 |
-| {Binding CurrentScreen.Correction.SummaryItems} | L268–268 |
-| {Binding CurrentScreen.Correction.IsOtherCorrectionTab, Converter={StaticResource BooleanToVisibilityConverter}} | L269–269 |
-| {Binding Name} | L286–286 |
-| {Binding Value} | L289–289 |
-| {Binding ValueBrush} | L290–290 |
-| {Binding CurrentScreen.Correction.IsOtherCorrectionTab, Converter={StaticResource BooleanToVisibilityConverter}} | L302–302 |
-| {Binding CurrentScreen.Correction.SourceRows} | L317–317 |
-| {Binding Type} | L326–326 |
-| {Binding Name} | L327–327 |
-| {Binding Value} | L328–328 |
-| {Binding State} | L329–329 |
-| {Binding StateBrush} | L332–332 |
-| {Binding Source} | L337–337 |
-| {Binding CurrentScreen.Correction.CandidateRows} | L351–351 |
-| {Binding Item} | L360–360 |
-| {Binding Target} | L361–361 |
-| {Binding Value} | L362–362 |
-| {Binding ValueBrush} | L365–365 |
-| {Binding Unit} | L370–370 |
-| {Binding State} | L371–371 |
-| {Binding StateBrush} | L374–374 |
-| {Binding CurrentScreen.Correction.DetailItems} | L403–403 |
-| {Binding Name} | L411–411 |
-| {Binding Value} | L414–414 |
-| {Binding CurrentScreen.Correction.ApplyRows} | L432–432 |
-| {Binding Item} | L441–441 |
-| {Binding Target} | L442–442 |
-| {Binding Value} | L443–443 |
-| {Binding ValueBrush} | L446–446 |
-| {Binding Unit} | L451–451 |
-| {Binding State} | L452–452 |
-| {Binding CurrentScreen.Correction.IsOutputHistoryTab, Converter={StaticResource BooleanToVisibilityConverter}} | L462–462 |
-| {Binding CurrentScreen.Correction.OutputViewerSummary} | L490–490 |
-| {Binding CurrentScreen.Correction.OutputViewerHeadCards} | L499–499 |
-| {Binding Background} | L510–510 |
-| {Binding BorderBrush} | L511–511 |
-| {Binding Name} | L514–514 |
-| {Binding Foreground} | L515–515 |
-| {Binding CurrentScreen.Correction.OutputViewerGlassPreviewImage} | L531–531 |
-| {Binding CurrentScreen.Correction.OutputViewerCellPreviewLabels} | L535–535 |
-| {Binding CellNo} | L540–540 |
-| {Binding Width} | L541–541 |
-| {Binding Height} | L542–542 |
-| {Binding DataContext.CurrentScreen.Correction.SelectOutputViewerCellCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L543–543 |
-| {Binding CellNo} | L544–544 |
-| {Binding IsSelected} | L573–573 |
-| {Binding CurrentScreen.Correction.OutputViewerSelectedShotName} | L628–628 |
-| {Binding CurrentScreen.Correction.OutputViewerCellShotMapSurfaceWidth} | L656–656 |
-| {Binding CurrentScreen.Correction.OutputViewerCellShotMapSurfaceHeight} | L657–657 |
-| {Binding CurrentScreen.Correction.OutputViewerCellShotMapImage} | L661–661 |
-| {Binding CurrentScreen.Correction.OutputViewerHasNoCellSelection, Converter={StaticResource BooleanToVisibilityConverter}} | L667–667 |
-| {Binding CurrentScreen.Correction.OutputOffsets.Kinds} | L699–699 |
-| {Binding Name} | L706–706 |
-| {Binding Key} | L707–707 |
-| {Binding DataContext.CurrentScreen.Correction.OutputOffsets.SelectKindCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L709–709 |
-| {Binding CurrentScreen.Correction.OutputOffsets.Description} | L714–714 |
-| {Binding CurrentScreen.Correction.OutputViewerSelectedCellName} | L732–732 |
-| {Binding CurrentScreen.Correction.OutputViewerSelectedShotName} | L738–738 |
-| {Binding CurrentScreen.Correction.OutputViewerSelectedShotDetail} | L746–746 |
-| {Binding CurrentScreen.Correction.OutputViewerHasNoCellSelection, Converter={StaticResource BooleanToVisibilityConverter}} | L754–754 |
-| {Binding CurrentScreen.Correction.OutputViewerIsCellDetailVisible, Converter={StaticResource BooleanToVisibilityConverter}} | L767–767 |
-| {Binding CurrentScreen.Correction.OutputOffsets.ShotItems} | L768–768 |
-| {Binding CurrentScreen.Correction.OutputOffsets.SelectedShotItem, Mode=OneWay} | L769–769 |
-| {Binding CoordinateDetail} | L791–791 |
-| {Binding IsSelected} | L793–793 |
-| {Binding RelativeSource={RelativeSource AncestorType=DataGridRow}, Path=Foreground} | L812–812 |
-| {Binding ShotName} | L825–825 |
+| {Binding CurrentScreen.Correction.ExecuteCommand} | L181–181 |
+| {Binding CurrentScreen.Correction.ExecuteCommand} | L188–188 |
+| {Binding CurrentScreen.Correction.Tabs} | L197–197 |
+| {Binding Name} | L206–206 |
+| {Binding DataContext.CurrentScreen.Correction.SelectTabCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L207–207 |
+| {Binding Name} | L208–208 |
+| {Binding IsSelected} | L212–212 |
+| {Binding CurrentScreen.Correction.IsDefaultTab, Converter={StaticResource BooleanToVisibilityConverter}} | L227–227 |
+| {Binding CurrentScreen.Correction.DefaultOffset} | L228–228 |
+| {Binding CurrentScreen.Correction.IsAlignDistortionTab, Converter={StaticResource BooleanToVisibilityConverter}} | L232–232 |
+| {Binding CurrentScreen.Correction.AlignDistortion} | L234–234 |
+| {Binding CurrentScreen.Correction.SelectedReviewTabIndex, Mode=TwoWay} | L239–239 |
+| {Binding CurrentScreen.Correction.IsReviewCorrectionTab, Converter={StaticResource BooleanToVisibilityConverter}} | L241–241 |
+| {Binding CurrentScreen.Correction.Simple} | L269–269 |
+| {Binding CurrentScreen.Correction.ManualInspection} | L276–276 |
+| {Binding DataContext.CurrentScreen.Review, RelativeSource={RelativeSource AncestorType={x:Type views:CCorrectionView}}} | L277–277 |
+| {Binding CurrentScreen.Correction.SummaryItems} | L282–282 |
+| {Binding CurrentScreen.Correction.IsOtherCorrectionTab, Converter={StaticResource BooleanToVisibilityConverter}} | L283–283 |
+| {Binding Name} | L300–300 |
+| {Binding Value} | L303–303 |
+| {Binding ValueBrush} | L304–304 |
+| {Binding CurrentScreen.Correction.IsOtherCorrectionTab, Converter={StaticResource BooleanToVisibilityConverter}} | L316–316 |
+| {Binding CurrentScreen.Correction.SourceRows} | L331–331 |
+| {Binding Type} | L340–340 |
+| {Binding Name} | L341–341 |
+| {Binding Value} | L342–342 |
+| {Binding State} | L343–343 |
+| {Binding StateBrush} | L346–346 |
+| {Binding Source} | L351–351 |
+| {Binding CurrentScreen.Correction.CandidateRows} | L365–365 |
+| {Binding Item} | L374–374 |
+| {Binding Target} | L375–375 |
+| {Binding Value} | L376–376 |
+| {Binding ValueBrush} | L379–379 |
+| {Binding Unit} | L384–384 |
+| {Binding State} | L385–385 |
+| {Binding StateBrush} | L388–388 |
+| {Binding CurrentScreen.Correction.DetailItems} | L417–417 |
+| {Binding Name} | L425–425 |
+| {Binding Value} | L428–428 |
+| {Binding CurrentScreen.Correction.ApplyRows} | L446–446 |
+| {Binding Item} | L455–455 |
+| {Binding Target} | L456–456 |
+| {Binding Value} | L457–457 |
+| {Binding ValueBrush} | L460–460 |
+| {Binding Unit} | L465–465 |
+| {Binding State} | L466–466 |
+| {Binding CurrentScreen.Correction.IsOutputHistoryTab, Converter={StaticResource BooleanToVisibilityConverter}} | L476–476 |
+| {Binding CurrentScreen.Correction.OutputViewerSummary} | L504–504 |
+| {Binding CurrentScreen.Correction.OutputViewerHeadCards} | L513–513 |
+| {Binding Background} | L524–524 |
+| {Binding BorderBrush} | L525–525 |
+| {Binding Name} | L528–528 |
+| {Binding Foreground} | L529–529 |
+| {Binding CurrentScreen.Correction.OutputViewerGlassPreviewImage} | L545–545 |
+| {Binding CurrentScreen.Correction.OutputViewerCellPreviewLabels} | L549–549 |
+| {Binding CellNo} | L554–554 |
+| {Binding Width} | L555–555 |
+| {Binding Height} | L556–556 |
+| {Binding DataContext.CurrentScreen.Correction.SelectOutputViewerCellCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L557–557 |
+| {Binding CellNo} | L558–558 |
+| {Binding IsSelected} | L587–587 |
+| {Binding CurrentScreen.Correction.OutputViewerSelectedShotName} | L642–642 |
+| {Binding CurrentScreen.Correction.OutputViewerCellShotMapSurfaceWidth} | L670–670 |
+| {Binding CurrentScreen.Correction.OutputViewerCellShotMapSurfaceHeight} | L671–671 |
+| {Binding CurrentScreen.Correction.OutputViewerCellShotMapImage} | L675–675 |
+| {Binding CurrentScreen.Correction.OutputViewerHasNoCellSelection, Converter={StaticResource BooleanToVisibilityConverter}} | L681–681 |
+| {Binding CurrentScreen.Correction.OutputOffsets.Kinds} | L713–713 |
+| {Binding Name} | L720–720 |
+| {Binding Key} | L721–721 |
+| {Binding DataContext.CurrentScreen.Correction.OutputOffsets.SelectKindCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L723–723 |
+| {Binding CurrentScreen.Correction.OutputOffsets.Description} | L728–728 |
+| {Binding CurrentScreen.Correction.OutputViewerSelectedCellName} | L746–746 |
+| {Binding CurrentScreen.Correction.OutputViewerSelectedShotName} | L752–752 |
+| {Binding CurrentScreen.Correction.OutputViewerSelectedShotDetail} | L760–760 |
+| {Binding CurrentScreen.Correction.OutputViewerHasNoCellSelection, Converter={StaticResource BooleanToVisibilityConverter}} | L768–768 |
+| {Binding CurrentScreen.Correction.OutputViewerIsCellDetailVisible, Converter={StaticResource BooleanToVisibilityConverter}} | L781–781 |
+| {Binding CurrentScreen.Correction.OutputOffsets.ShotItems} | L782–782 |
+| {Binding CurrentScreen.Correction.OutputOffsets.SelectedShotItem, Mode=OneWay} | L783–783 |
+| {Binding CoordinateDetail} | L805–805 |
+| {Binding IsSelected} | L807–807 |
 | {Binding RelativeSource={RelativeSource AncestorType=DataGridRow}, Path=Foreground} | L826–826 |
-| {Binding Head} | L837–837 |
-| {Binding RelativeSource={RelativeSource AncestorType=DataGridRow}, Path=Foreground} | L838–838 |
-| {Binding DesignOffsetX} | L849–849 |
-| {Binding RelativeSource={RelativeSource AncestorType=DataGridRow}, Path=Foreground} | L850–850 |
-| {Binding DesignOffsetY} | L861–861 |
-| {Binding RelativeSource={RelativeSource AncestorType=DataGridRow}, Path=Foreground} | L862–862 |
-| {Binding ScannerOffsetGx} | L873–873 |
-| {Binding ScannerOffsetGy} | L885–885 |
+| {Binding ShotName} | L839–839 |
+| {Binding RelativeSource={RelativeSource AncestorType=DataGridRow}, Path=Foreground} | L840–840 |
+| {Binding Head} | L851–851 |
+| {Binding RelativeSource={RelativeSource AncestorType=DataGridRow}, Path=Foreground} | L852–852 |
+| {Binding DesignOffsetX} | L863–863 |
+| {Binding RelativeSource={RelativeSource AncestorType=DataGridRow}, Path=Foreground} | L864–864 |
+| {Binding DesignOffsetY} | L875–875 |
+| {Binding RelativeSource={RelativeSource AncestorType=DataGridRow}, Path=Foreground} | L876–876 |
+| {Binding ScannerOffsetGx} | L887–887 |
+| {Binding ScannerOffsetGy} | L899–899 |
 
 ## 원문 전체 주석 해설본
 

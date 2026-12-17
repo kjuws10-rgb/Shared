@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
-| 원본 SHA256 | 12ab7c97f0ebda44599e20f36ca37bf9e24d8c8eaf7c5d6f9cde0d7865b69c5d |
+| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
+| 원본 SHA256 | 28410e74880f7ea88d37095ce3811430a6f714c52e2d76096acebd09a83c4591 |
 | 파일 분류 | code |
-| 원본 크기/행 | 5,847 bytes / 125 physical lines |
+| 원본 크기/행 | 6,274 bytes / 131 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsMotion.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsMotion.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -21,7 +21,7 @@
 
 | 타입 | 구분 | 원본 범위 | 선언/상속 |
 | --- | --- | --- | --- |
-| CXpsMotion | ClassDeclaration | 9–125 | CXpsMotion: CMotionController("XPS", interfaceManager, deviceNo) |
+| CXpsMotion | ClassDeclaration | 9–131 | CXpsMotion: CMotionController("XPS", interfaceManager, deviceNo) |
 
 ## 멤버 빠른 목록
 
@@ -33,18 +33,18 @@
 | get_CommandPrefix | GetAccessorDeclaration | L16–19 | string Drilling.Common.Motion.CXpsMotion.CommandPrefix.get |
 | BuildAxisCommand | MethodDeclaration | L22–41 | string Drilling.Common.Motion.CXpsMotion.BuildAxisCommand(Drilling.Common.Motion.ST_MOTOR_DATA, Drilling.Common.Motion.EN_MOTION_COMMAND, double, double?) |
 | GetGroupName | MethodDeclaration | L43–48 | string Drilling.Common.Motion.CXpsMotion.GetGroupName(Drilling.Common.Motion.ST_MOTOR_DATA) |
-| TryParseAxisStatus | MethodDeclaration | L50–91 | Drilling.Common.Motion.ST_MOTOR_AXIS_STATUS? Drilling.Common.Motion.CXpsMotion.TryParseAxisStatus(Drilling.Common.Motion.ST_MOTOR_DATA, string) |
-| ReadTokenValue | MethodDeclaration | L93–104 | string Drilling.Common.Motion.CXpsMotion.ReadTokenValue(System.Collections.Generic.IReadOnlyList<string>, string) |
-| TryReadTokenDouble | MethodDeclaration | L106–109 | bool Drilling.Common.Motion.CXpsMotion.TryReadTokenDouble(System.Collections.Generic.IReadOnlyList<string>, string, out double) |
-| TryReadTokenInt | MethodDeclaration | L111–114 | bool Drilling.Common.Motion.CXpsMotion.TryReadTokenInt(System.Collections.Generic.IReadOnlyList<string>, string, out int) |
-| ContainsAny | MethodDeclaration | L116–124 | bool Drilling.Common.Motion.CXpsMotion.ContainsAny(string, params string[]) |
-| MatchesItem | LocalFunctionStatement | L118–121 | bool MatchesItem(string) |
+| TryParseAxisStatus | MethodDeclaration | L50–97 | Drilling.Common.Motion.ST_MOTOR_AXIS_STATUS? Drilling.Common.Motion.CXpsMotion.TryParseAxisStatus(Drilling.Common.Motion.ST_MOTOR_DATA, string) |
+| ReadTokenValue | MethodDeclaration | L99–110 | string Drilling.Common.Motion.CXpsMotion.ReadTokenValue(System.Collections.Generic.IReadOnlyList<string>, string) |
+| TryReadTokenDouble | MethodDeclaration | L112–115 | bool Drilling.Common.Motion.CXpsMotion.TryReadTokenDouble(System.Collections.Generic.IReadOnlyList<string>, string, out double) |
+| TryReadTokenInt | MethodDeclaration | L117–120 | bool Drilling.Common.Motion.CXpsMotion.TryReadTokenInt(System.Collections.Generic.IReadOnlyList<string>, string, out int) |
+| ContainsAny | MethodDeclaration | L122–130 | bool Drilling.Common.Motion.CXpsMotion.ContainsAny(string, params string[]) |
+| MatchesItem | LocalFunctionStatement | L124–127 | bool MatchesItem(string) |
 
 ## 멤버별 상세 계약·호출·처리 해설
 
 ### FieldDeclaration `MinusEndOfRunMask` · L12–12
 
-[Drilling.Common/Motion/XPS/CXpsMotion.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsMotion.cs#L12-L12)
+[Drilling.Common/Motion/XPS/CXpsMotion.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsMotion.cs#L12-L12)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -65,7 +65,7 @@
 
 ### FieldDeclaration `PlusEndOfRunMask` · L13–13
 
-[Drilling.Common/Motion/XPS/CXpsMotion.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsMotion.cs#L13-L13)
+[Drilling.Common/Motion/XPS/CXpsMotion.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsMotion.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -86,7 +86,7 @@
 
 ### PropertyDeclaration `CommandPrefix` · L14–20
 
-[Drilling.Common/Motion/XPS/CXpsMotion.cs:14–20](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsMotion.cs#L14-L20)
+[Drilling.Common/Motion/XPS/CXpsMotion.cs:14–20](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsMotion.cs#L14-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -101,7 +101,7 @@
 
 ### GetAccessorDeclaration `get_CommandPrefix` · L16–19
 
-[Drilling.Common/Motion/XPS/CXpsMotion.cs:16–19](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsMotion.cs#L16-L19)
+[Drilling.Common/Motion/XPS/CXpsMotion.cs:16–19](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsMotion.cs#L16-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -122,7 +122,7 @@
 
 ### MethodDeclaration `BuildAxisCommand` · L22–41
 
-[Drilling.Common/Motion/XPS/CXpsMotion.cs:22–41](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsMotion.cs#L22-L41)
+[Drilling.Common/Motion/XPS/CXpsMotion.cs:22–41](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsMotion.cs#L22-L41)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -146,21 +146,21 @@
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 29 | FormatProtocolDouble | resolved | string Drilling.Common.Motion.CMotionController.FormatProtocolDouble(double, string) · Drilling.Common/Motion/CMotionManager.cs:1520 |
-| 30 | FormatProtocolDouble | resolved | string Drilling.Common.Motion.CMotionController.FormatProtocolDouble(double, string) · Drilling.Common/Motion/CMotionManager.cs:1520 |
-| 31 | FormatProtocolDouble | resolved | string Drilling.Common.Motion.CMotionController.FormatProtocolDouble(double, string) · Drilling.Common/Motion/CMotionManager.cs:1520 |
-| 31 | FormatProtocolDouble | resolved | string Drilling.Common.Motion.CMotionController.FormatProtocolDouble(double, string) · Drilling.Common/Motion/CMotionManager.cs:1520 |
-| 31 | RequireSecondaryParameter | resolved | double Drilling.Common.Motion.CMotionController.RequireSecondaryParameter(Drilling.Common.Motion.EN_MOTION_COMMAND, double?) · Drilling.Common/Motion/CMotionManager.cs:1530 |
-| 32 | FormatProtocolDouble | resolved | string Drilling.Common.Motion.CMotionController.FormatProtocolDouble(double, string) · Drilling.Common/Motion/CMotionManager.cs:1520 |
+| 29 | FormatProtocolDouble | resolved | string Drilling.Common.Motion.CMotionController.FormatProtocolDouble(double, string) · Drilling.Common/Motion/CMotionManager.cs:1542 |
+| 30 | FormatProtocolDouble | resolved | string Drilling.Common.Motion.CMotionController.FormatProtocolDouble(double, string) · Drilling.Common/Motion/CMotionManager.cs:1542 |
+| 31 | FormatProtocolDouble | resolved | string Drilling.Common.Motion.CMotionController.FormatProtocolDouble(double, string) · Drilling.Common/Motion/CMotionManager.cs:1542 |
+| 31 | FormatProtocolDouble | resolved | string Drilling.Common.Motion.CMotionController.FormatProtocolDouble(double, string) · Drilling.Common/Motion/CMotionManager.cs:1542 |
+| 31 | RequireSecondaryParameter | resolved | double Drilling.Common.Motion.CMotionController.RequireSecondaryParameter(Drilling.Common.Motion.EN_MOTION_COMMAND, double?) · Drilling.Common/Motion/CMotionManager.cs:1552 |
+| 32 | FormatProtocolDouble | resolved | string Drilling.Common.Motion.CMotionController.FormatProtocolDouble(double, string) · Drilling.Common/Motion/CMotionManager.cs:1542 |
 | 32 | Math.Abs | resolved | double System.Math.Abs(double) |
-| 32 | FormatProtocolDouble | resolved | string Drilling.Common.Motion.CMotionController.FormatProtocolDouble(double, string) · Drilling.Common/Motion/CMotionManager.cs:1520 |
+| 32 | FormatProtocolDouble | resolved | string Drilling.Common.Motion.CMotionController.FormatProtocolDouble(double, string) · Drilling.Common/Motion/CMotionManager.cs:1542 |
 | 32 | Math.Abs | resolved | double System.Math.Abs(double) |
-| 32 | RequireSecondaryParameter | resolved | double Drilling.Common.Motion.CMotionController.RequireSecondaryParameter(Drilling.Common.Motion.EN_MOTION_COMMAND, double?) · Drilling.Common/Motion/CMotionManager.cs:1530 |
-| 33 | FormatProtocolDouble | resolved | string Drilling.Common.Motion.CMotionController.FormatProtocolDouble(double, string) · Drilling.Common/Motion/CMotionManager.cs:1520 |
+| 32 | RequireSecondaryParameter | resolved | double Drilling.Common.Motion.CMotionController.RequireSecondaryParameter(Drilling.Common.Motion.EN_MOTION_COMMAND, double?) · Drilling.Common/Motion/CMotionManager.cs:1552 |
+| 33 | FormatProtocolDouble | resolved | string Drilling.Common.Motion.CMotionController.FormatProtocolDouble(double, string) · Drilling.Common/Motion/CMotionManager.cs:1542 |
 | 33 | Math.Abs | resolved | double System.Math.Abs(double) |
-| 33 | FormatProtocolDouble | resolved | string Drilling.Common.Motion.CMotionController.FormatProtocolDouble(double, string) · Drilling.Common/Motion/CMotionManager.cs:1520 |
+| 33 | FormatProtocolDouble | resolved | string Drilling.Common.Motion.CMotionController.FormatProtocolDouble(double, string) · Drilling.Common/Motion/CMotionManager.cs:1542 |
 | 33 | Math.Abs | resolved | double System.Math.Abs(double) |
-| 33 | RequireSecondaryParameter | resolved | double Drilling.Common.Motion.CMotionController.RequireSecondaryParameter(Drilling.Common.Motion.EN_MOTION_COMMAND, double?) · Drilling.Common/Motion/CMotionManager.cs:1530 |
+| 33 | RequireSecondaryParameter | resolved | double Drilling.Common.Motion.CMotionController.RequireSecondaryParameter(Drilling.Common.Motion.EN_MOTION_COMMAND, double?) · Drilling.Common/Motion/CMotionManager.cs:1552 |
 | 40 | GetGroupName | resolved | string Drilling.Common.Motion.CXpsMotion.GetGroupName(Drilling.Common.Motion.ST_MOTOR_DATA) · Drilling.Common/Motion/XPS/CXpsMotion.cs:43 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
@@ -201,7 +201,7 @@ flowchart TD
 
 ### MethodDeclaration `GetGroupName` · L43–48
 
-[Drilling.Common/Motion/XPS/CXpsMotion.cs:43–48](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsMotion.cs#L43-L48)
+[Drilling.Common/Motion/XPS/CXpsMotion.cs:43–48](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsMotion.cs#L43-L48)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -220,7 +220,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsMotion.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsMotion.cs#L40-L40) | GetGroupName | False |
+| [Drilling.Common/Motion/XPS/CXpsMotion.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsMotion.cs#L40-L40) | GetGroupName | False |
 
 호출하는 대상과 해석 범위:
 
@@ -244,9 +244,9 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `TryParseAxisStatus` · L50–91
+### MethodDeclaration `TryParseAxisStatus` · L50–97
 
-[Drilling.Common/Motion/XPS/CXpsMotion.cs:50–91](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsMotion.cs#L50-L91)
+[Drilling.Common/Motion/XPS/CXpsMotion.cs:50–97](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsMotion.cs#L50-L97)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -274,19 +274,27 @@ flowchart TD
 | 53 | tokens[3].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
 | 53 | double.TryParse | resolved | bool double.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out double) |
 | 53 | double.IsFinite | resolved | bool double.IsFinite(double) |
-| 58 | ReadTokenValue | resolved | string Drilling.Common.Motion.CXpsMotion.ReadTokenValue(System.Collections.Generic.IReadOnlyList<string>, string) · Drilling.Common/Motion/XPS/CXpsMotion.cs:93 |
+| 58 | ReadTokenValue | resolved | string Drilling.Common.Motion.CXpsMotion.ReadTokenValue(System.Collections.Generic.IReadOnlyList<string>, string) · Drilling.Common/Motion/XPS/CXpsMotion.cs:99 |
 | 59 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
-| 59 | TryReadTokenInt | resolved | bool Drilling.Common.Motion.CXpsMotion.TryReadTokenInt(System.Collections.Generic.IReadOnlyList<string>, string, out int) · Drilling.Common/Motion/XPS/CXpsMotion.cs:111 |
-| 59 | TryReadTokenInt | resolved | bool Drilling.Common.Motion.CXpsMotion.TryReadTokenInt(System.Collections.Generic.IReadOnlyList<string>, string, out int) · Drilling.Common/Motion/XPS/CXpsMotion.cs:111 |
-| 64 | TryReadTokenDouble | resolved | bool Drilling.Common.Motion.CXpsMotion.TryReadTokenDouble(System.Collections.Generic.IReadOnlyList<string>, string, out double) · Drilling.Common/Motion/XPS/CXpsMotion.cs:106 |
-| 64 | TryReadTokenDouble | resolved | bool Drilling.Common.Motion.CXpsMotion.TryReadTokenDouble(System.Collections.Generic.IReadOnlyList<string>, string, out double) · Drilling.Common/Motion/XPS/CXpsMotion.cs:106 |
-| 69 | ContainsAny | resolved | bool Drilling.Common.Motion.CXpsMotion.ContainsAny(string, params string[]) · Drilling.Common/Motion/XPS/CXpsMotion.cs:116 |
-| 70 | ContainsAny | resolved | bool Drilling.Common.Motion.CXpsMotion.ContainsAny(string, params string[]) · Drilling.Common/Motion/XPS/CXpsMotion.cs:116 |
-| 71 | ContainsAny | resolved | bool Drilling.Common.Motion.CXpsMotion.ContainsAny(string, params string[]) · Drilling.Common/Motion/XPS/CXpsMotion.cs:116 |
-| 75 | axis.Name.Trim().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
-| 75 | axis.Name.Trim | resolved | string string.Trim() |
-| 76 | new ST_MOTOR_AXIS_STATUS | resolved | Drilling.Common.Motion.ST_MOTOR_AXIS_STATUS.ST_MOTOR_AXIS_STATUS(string, string, double, double, double, bool, bool, bool, bool, bool, double, double, int) · Drilling.Common/Motion/CMotionManager.cs:1700 |
-| 78 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
+| 59 | TryReadTokenInt | resolved | bool Drilling.Common.Motion.CXpsMotion.TryReadTokenInt(System.Collections.Generic.IReadOnlyList<string>, string, out int) · Drilling.Common/Motion/XPS/CXpsMotion.cs:117 |
+| 59 | TryReadTokenInt | resolved | bool Drilling.Common.Motion.CXpsMotion.TryReadTokenInt(System.Collections.Generic.IReadOnlyList<string>, string, out int) · Drilling.Common/Motion/XPS/CXpsMotion.cs:117 |
+| 64 | TryReadTokenDouble | resolved | bool Drilling.Common.Motion.CXpsMotion.TryReadTokenDouble(System.Collections.Generic.IReadOnlyList<string>, string, out double) · Drilling.Common/Motion/XPS/CXpsMotion.cs:112 |
+| 64 | TryReadTokenDouble | resolved | bool Drilling.Common.Motion.CXpsMotion.TryReadTokenDouble(System.Collections.Generic.IReadOnlyList<string>, string, out double) · Drilling.Common/Motion/XPS/CXpsMotion.cs:112 |
+| 69 | ContainsAny | resolved | bool Drilling.Common.Motion.CXpsMotion.ContainsAny(string, params string[]) · Drilling.Common/Motion/XPS/CXpsMotion.cs:122 |
+| 70 | statusText.TrimStart().StartsWith | resolved | bool string.StartsWith(string, System.StringComparison) |
+| 70 | statusText.TrimStart | resolved | string string.TrimStart() |
+| 71 | ContainsAny | resolved | bool Drilling.Common.Motion.CXpsMotion.ContainsAny(string, params string[]) · Drilling.Common/Motion/XPS/CXpsMotion.cs:122 |
+| 74 | ContainsAny | resolved | bool Drilling.Common.Motion.CXpsMotion.ContainsAny(string, params string[]) · Drilling.Common/Motion/XPS/CXpsMotion.cs:122 |
+| 75 | statusText.TrimStart().StartsWith | resolved | bool string.StartsWith(string, System.StringComparison) |
+| 75 | statusText.TrimStart | resolved | string string.TrimStart() |
+| 76 | statusText.TrimStart().StartsWith | resolved | bool string.StartsWith(string, System.StringComparison) |
+| 76 | statusText.TrimStart | resolved | string string.TrimStart() |
+| 77 | statusText.TrimStart().StartsWith | resolved | bool string.StartsWith(string, System.StringComparison) |
+| 77 | statusText.TrimStart | resolved | string string.TrimStart() |
+| 81 | axis.Name.Trim().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
+| 81 | axis.Name.Trim | resolved | string string.Trim() |
+| 82 | new ST_MOTOR_AXIS_STATUS | resolved | Drilling.Common.Motion.ST_MOTOR_AXIS_STATUS.ST_MOTOR_AXIS_STATUS(string, string, double, double, double, bool, bool, bool, bool, bool, double, double, int) · Drilling.Common/Motion/CMotionManager.cs:1725 |
+| 84 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -308,36 +316,48 @@ flowchart TD
 | 59 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(statusText) |
 | 59 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryReadTokenInt(tokens, "MOTION_STATUS", out var motionStatus) |
 | 59 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryReadTokenInt(tokens, "HARDWARE_STATUS", out var hardwareStatus) |
-| 59 | if | 조건에 따라 분기합니다: if (string.IsNullOrWhiteSpace(statusText) &#124;&#124; !TryReadTokenInt(tokens, "MOTION_STATUS", out var motionStatus) &#124;&#124; motionStatus is not (0 or 1) &#124;&#124; !TryReadTokenInt(tokens, "HARDWARE_STATUS", out var hardwareStatus)) |
+| 59 | if | 조건에 따라 분기합니다: if (string.IsNullOrWhiteSpace(statusText) &#124;&#124; !TryReadTokenInt(tokens, "MOTION_STATUS", out var motionStatus) &#124;&#124; !TryReadTokenInt(tokens, "HARDWARE_STATUS", out var hardwareStatus)) |
 | 61 | return | 호출자에게 값 또는 제어를 반환합니다: return null; |
 | 64 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryReadTokenDouble(tokens, "FVEL", out var feedbackVelocity) |
 | 64 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryReadTokenDouble(tokens, "FACCEL", out var feedbackAcceleration) |
 | 64 | if | 조건에 따라 분기합니다: if (!TryReadTokenDouble(tokens, "FVEL", out var feedbackVelocity) &#124;&#124; !TryReadTokenDouble(tokens, "FACCEL", out var feedbackAcceleration)) |
 | 66 | return | 호출자에게 값 또는 제어를 반환합니다: return null; |
-| 69 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ContainsAny(statusText, "FAULT", "ERROR", "ALARM", "KILLED") |
-| 69 | local-declaration | 지역 변수를 선언합니다: var alarmOn = ContainsAny(statusText, "FAULT", "ERROR", "ALARM", "KILLED"); |
-| 69 | variable-initializer | 변수의 초기값을 지정합니다: alarmOn = ContainsAny(statusText, "FAULT", "ERROR", "ALARM", "KILLED") |
-| 70 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ContainsAny(statusText, "DISABLE", "NOT INITIALIZED", "KILLED") |
-| 70 | local-declaration | 지역 변수를 선언합니다: var servoOn = !ContainsAny(statusText, "DISABLE", "NOT INITIALIZED", "KILLED"); |
-| 70 | variable-initializer | 변수의 초기값을 지정합니다: servoOn = !ContainsAny(statusText, "DISABLE", "NOT INITIALIZED", "KILLED") |
-| 71 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ContainsAny(statusText, "NOT REFERENCED", "NOT INITIALIZED", "HOMING") |
-| 71 | local-declaration | 지역 변수를 선언합니다: var homeCompleted = !ContainsAny(statusText, "NOT REFERENCED", "NOT INITIALIZED", "HOMING"); |
-| 71 | variable-initializer | 변수의 초기값을 지정합니다: homeCompleted = !ContainsAny(statusText, "NOT REFERENCED", "NOT INITIALIZED", "HOMING") |
-| 72 | local-declaration | 지역 변수를 선언합니다: var moving = motionStatus == 1; |
-| 72 | variable-initializer | 변수의 초기값을 지정합니다: moving = motionStatus == 1 |
-| 73 | local-declaration | 지역 변수를 선언합니다: var limitMinusOn = (hardwareStatus & MinusEndOfRunMask) != 0; |
-| 73 | variable-initializer | 변수의 초기값을 지정합니다: limitMinusOn = (hardwareStatus & MinusEndOfRunMask) != 0 |
-| 74 | local-declaration | 지역 변수를 선언합니다: var limitPlusOn = (hardwareStatus & PlusEndOfRunMask) != 0; |
-| 74 | variable-initializer | 변수의 초기값을 지정합니다: limitPlusOn = (hardwareStatus & PlusEndOfRunMask) != 0 |
-| 75 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: axis.Name.Trim().ToUpperInvariant() |
-| 75 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: axis.Name.Trim() |
-| 75 | local-declaration | 지역 변수를 선언합니다: var axisId = axis.Name.Trim().ToUpperInvariant(); |
-| 75 | variable-initializer | 변수의 초기값을 지정합니다: axisId = axis.Name.Trim().ToUpperInvariant() |
-| 76 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_MOTOR_AXIS_STATUS( axisId, string.IsNullOrWhiteSpace(axis.DisplayName) ? axisId : axis.DisplayName, position, position, moving ? double.NaN : position, servoOn, homeCompleted, limitPlusOn, limitMinusOn, alarmOn, f… |
-| 76 | return | 호출자에게 값 또는 제어를 반환합니다: return new ST_MOTOR_AXIS_STATUS( axisId, string.IsNullOrWhiteSpace(axis.DisplayName) ? axisId : axis.DisplayName, position, position, moving ? double.NaN : position, servoOn, homeCompleted, limitPlusOn, limitMinusOn, alarmOn, feed |
-| 78 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(axis.DisplayName) |
-| 78 | conditional-expression | 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(axis.DisplayName) ? axisId : axis.DisplayName |
-| 81 | conditional-expression | 조건에 따라 결과식을 선택합니다: moving ? double.NaN : position |
+| 69 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ContainsAny(statusText, "NOTINIT", "NOT INIT", "KILLED") |
+| 69 | local-declaration | 지역 변수를 선언합니다: var notInitialized = ContainsAny(statusText, "NOTINIT", "NOT INIT", "KILLED"); |
+| 69 | variable-initializer | 변수의 초기값을 지정합니다: notInitialized = ContainsAny(statusText, "NOTINIT", "NOT INIT", "KILLED") |
+| 70 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: statusText.TrimStart().StartsWith("DISABLE", StringComparison.OrdinalIgnoreCase) |
+| 70 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: statusText.TrimStart() |
+| 70 | local-declaration | 지역 변수를 선언합니다: var disabled = statusText.TrimStart().StartsWith("DISABLE", StringComparison.OrdinalIgnoreCase); |
+| 70 | variable-initializer | 변수의 초기값을 지정합니다: disabled = statusText.TrimStart().StartsWith("DISABLE", StringComparison.OrdinalIgnoreCase) |
+| 71 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ContainsAny(statusText, "FAULT", "ERROR", "ALARM", "KILLED") |
+| 71 | local-declaration | 지역 변수를 선언합니다: var alarmOn = ContainsAny(statusText, "FAULT", "ERROR", "ALARM", "KILLED"); |
+| 71 | variable-initializer | 변수의 초기값을 지정합니다: alarmOn = ContainsAny(statusText, "FAULT", "ERROR", "ALARM", "KILLED") |
+| 72 | local-declaration | 지역 변수를 선언합니다: var servoOn = !(notInitialized &#124;&#124; disabled); |
+| 72 | variable-initializer | 변수의 초기값을 지정합니다: servoOn = !(notInitialized &#124;&#124; disabled) |
+| 73 | local-declaration | 지역 변수를 선언합니다: var homeCompleted = !(notInitialized &#124;&#124; ContainsAny(statusText, "NOT REF") &#124;&#124; statusText.TrimStart().StartsWith("HOMING", StringComparison.OrdinalIgnoreCase) &#124;&#124; statusText.TrimStart().StartsWith("REFERENCING", StringComparison.Ord |
+| 73 | variable-initializer | 변수의 초기값을 지정합니다: homeCompleted = !(notInitialized &#124;&#124; ContainsAny(statusText, "NOT REF") &#124;&#124; statusText.TrimStart().StartsWith("HOMING", StringComparison.OrdinalIgnoreCase) &#124;&#124; statusText.TrimStart().StartsWith("REFERENCING", StringComparison.Ordinal |
+| 74 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ContainsAny(statusText, "NOT REF") |
+| 75 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: statusText.TrimStart().StartsWith("HOMING", StringComparison.OrdinalIgnoreCase) |
+| 75 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: statusText.TrimStart() |
+| 76 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: statusText.TrimStart().StartsWith("REFERENCING", StringComparison.OrdinalIgnoreCase) |
+| 76 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: statusText.TrimStart() |
+| 77 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: statusText.TrimStart().StartsWith("MOTOR INIT", StringComparison.OrdinalIgnoreCase) |
+| 77 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: statusText.TrimStart() |
+| 78 | local-declaration | 지역 변수를 선언합니다: var moving = (motionStatus & 1) != 0; |
+| 78 | variable-initializer | 변수의 초기값을 지정합니다: moving = (motionStatus & 1) != 0 |
+| 79 | local-declaration | 지역 변수를 선언합니다: var limitMinusOn = (hardwareStatus & MinusEndOfRunMask) != 0; |
+| 79 | variable-initializer | 변수의 초기값을 지정합니다: limitMinusOn = (hardwareStatus & MinusEndOfRunMask) != 0 |
+| 80 | local-declaration | 지역 변수를 선언합니다: var limitPlusOn = (hardwareStatus & PlusEndOfRunMask) != 0; |
+| 80 | variable-initializer | 변수의 초기값을 지정합니다: limitPlusOn = (hardwareStatus & PlusEndOfRunMask) != 0 |
+| 81 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: axis.Name.Trim().ToUpperInvariant() |
+| 81 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: axis.Name.Trim() |
+| 81 | local-declaration | 지역 변수를 선언합니다: var axisId = axis.Name.Trim().ToUpperInvariant(); |
+| 81 | variable-initializer | 변수의 초기값을 지정합니다: axisId = axis.Name.Trim().ToUpperInvariant() |
+| 82 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_MOTOR_AXIS_STATUS( axisId, string.IsNullOrWhiteSpace(axis.DisplayName) ? axisId : axis.DisplayName, position, position, moving ? double.NaN : position, servoOn, homeCompleted, limitPlusOn, limitMinusOn, alarmOn, f… |
+| 82 | return | 호출자에게 값 또는 제어를 반환합니다: return new ST_MOTOR_AXIS_STATUS( axisId, string.IsNullOrWhiteSpace(axis.DisplayName) ? axisId : axis.DisplayName, position, position, moving ? double.NaN : position, servoOn, homeCompleted, limitPlusOn, limitMinusOn, alarmOn, feed |
+| 84 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(axis.DisplayName) |
+| 84 | conditional-expression | 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(axis.DisplayName) ? axisId : axis.DisplayName |
+| 87 | conditional-expression | 조건에 따라 결과식을 선택합니다: moving ? double.NaN : position |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
@@ -354,9 +374,9 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ReadTokenValue` · L93–104
+### MethodDeclaration `ReadTokenValue` · L99–110
 
-[Drilling.Common/Motion/XPS/CXpsMotion.cs:93–104](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsMotion.cs#L93-L104)
+[Drilling.Common/Motion/XPS/CXpsMotion.cs:99–110](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsMotion.cs#L99-L110)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -376,43 +396,43 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsMotion.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsMotion.cs#L58-L58) | ReadTokenValue | False |
-| [Drilling.Common/Motion/XPS/CXpsMotion.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsMotion.cs#L108-L108) | ReadTokenValue | False |
-| [Drilling.Common/Motion/XPS/CXpsMotion.cs:113–113](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsMotion.cs#L113-L113) | ReadTokenValue | False |
+| [Drilling.Common/Motion/XPS/CXpsMotion.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsMotion.cs#L58-L58) | ReadTokenValue | False |
+| [Drilling.Common/Motion/XPS/CXpsMotion.cs:114–114](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsMotion.cs#L114-L114) | ReadTokenValue | False |
+| [Drilling.Common/Motion/XPS/CXpsMotion.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsMotion.cs#L119-L119) | ReadTokenValue | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 97 | tokens[index].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 103 | tokens[index].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 95 | variable-initializer | 변수의 초기값을 지정합니다: index = 0 |
-| 95 | for | 초기화·조건·증감이 있는 반복입니다: for (var index = 0; index < tokens.Count - 1; index++) |
-| 97 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[index].Equals(name, StringComparison.OrdinalIgnoreCase) |
-| 97 | if | 조건에 따라 분기합니다: if (tokens[index].Equals(name, StringComparison.OrdinalIgnoreCase)) |
-| 99 | return | 호출자에게 값 또는 제어를 반환합니다: return tokens[index + 1]; |
-| 103 | return | 호출자에게 값 또는 제어를 반환합니다: return ""; |
+| 101 | variable-initializer | 변수의 초기값을 지정합니다: index = 0 |
+| 101 | for | 초기화·조건·증감이 있는 반복입니다: for (var index = 0; index < tokens.Count - 1; index++) |
+| 103 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[index].Equals(name, StringComparison.OrdinalIgnoreCase) |
+| 103 | if | 조건에 따라 분기합니다: if (tokens[index].Equals(name, StringComparison.OrdinalIgnoreCase)) |
+| 105 | return | 호출자에게 값 또는 제어를 반환합니다: return tokens[index + 1]; |
+| 109 | return | 호출자에게 값 또는 제어를 반환합니다: return ""; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ReadTokenValue"]
- N0["L95 for"]
+ N0["L101 for"]
  M -->|포함| N0
- N1["L97 if"]
+ N1["L103 if"]
  N0 -->|포함| N1
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `TryReadTokenDouble` · L106–109
+### MethodDeclaration `TryReadTokenDouble` · L112–115
 
-[Drilling.Common/Motion/XPS/CXpsMotion.cs:106–109](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsMotion.cs#L106-L109)
+[Drilling.Common/Motion/XPS/CXpsMotion.cs:112–115](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsMotion.cs#L112-L115)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -433,31 +453,31 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsMotion.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsMotion.cs#L64-L64) | TryReadTokenDouble | False |
-| [Drilling.Common/Motion/XPS/CXpsMotion.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsMotion.cs#L64-L64) | TryReadTokenDouble | False |
+| [Drilling.Common/Motion/XPS/CXpsMotion.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsMotion.cs#L64-L64) | TryReadTokenDouble | False |
+| [Drilling.Common/Motion/XPS/CXpsMotion.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsMotion.cs#L64-L64) | TryReadTokenDouble | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 108 | double.TryParse | resolved | bool double.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out double) |
-| 108 | ReadTokenValue | resolved | string Drilling.Common.Motion.CXpsMotion.ReadTokenValue(System.Collections.Generic.IReadOnlyList<string>, string) · Drilling.Common/Motion/XPS/CXpsMotion.cs:93 |
-| 108 | double.IsFinite | resolved | bool double.IsFinite(double) |
+| 114 | double.TryParse | resolved | bool double.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out double) |
+| 114 | ReadTokenValue | resolved | string Drilling.Common.Motion.CXpsMotion.ReadTokenValue(System.Collections.Generic.IReadOnlyList<string>, string) · Drilling.Common/Motion/XPS/CXpsMotion.cs:99 |
+| 114 | double.IsFinite | resolved | bool double.IsFinite(double) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 108 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(ReadTokenValue(tokens, name), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out value) |
-| 108 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadTokenValue(tokens, name) |
-| 108 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(value) |
-| 108 | return | 호출자에게 값 또는 제어를 반환합니다: return double.TryParse(ReadTokenValue(tokens, name), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out value) && double.IsFinite(value); |
+| 114 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(ReadTokenValue(tokens, name), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out value) |
+| 114 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadTokenValue(tokens, name) |
+| 114 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(value) |
+| 114 | return | 호출자에게 값 또는 제어를 반환합니다: return double.TryParse(ReadTokenValue(tokens, name), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out value) && double.IsFinite(value); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `TryReadTokenInt` · L111–114
+### MethodDeclaration `TryReadTokenInt` · L117–120
 
-[Drilling.Common/Motion/XPS/CXpsMotion.cs:111–114](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsMotion.cs#L111-L114)
+[Drilling.Common/Motion/XPS/CXpsMotion.cs:117–120](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsMotion.cs#L117-L120)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -478,29 +498,29 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsMotion.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsMotion.cs#L59-L59) | TryReadTokenInt | False |
-| [Drilling.Common/Motion/XPS/CXpsMotion.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsMotion.cs#L59-L59) | TryReadTokenInt | False |
+| [Drilling.Common/Motion/XPS/CXpsMotion.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsMotion.cs#L59-L59) | TryReadTokenInt | False |
+| [Drilling.Common/Motion/XPS/CXpsMotion.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsMotion.cs#L59-L59) | TryReadTokenInt | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 113 | int.TryParse | resolved | bool int.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out int) |
-| 113 | ReadTokenValue | resolved | string Drilling.Common.Motion.CXpsMotion.ReadTokenValue(System.Collections.Generic.IReadOnlyList<string>, string) · Drilling.Common/Motion/XPS/CXpsMotion.cs:93 |
+| 119 | int.TryParse | resolved | bool int.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out int) |
+| 119 | ReadTokenValue | resolved | string Drilling.Common.Motion.CXpsMotion.ReadTokenValue(System.Collections.Generic.IReadOnlyList<string>, string) · Drilling.Common/Motion/XPS/CXpsMotion.cs:99 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 113 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: int.TryParse(ReadTokenValue(tokens, name), System.Globalization.NumberStyles.Integer, System.Globalization.CultureInfo.InvariantCulture, out value) |
-| 113 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadTokenValue(tokens, name) |
-| 113 | return | 호출자에게 값 또는 제어를 반환합니다: return int.TryParse(ReadTokenValue(tokens, name), System.Globalization.NumberStyles.Integer, System.Globalization.CultureInfo.InvariantCulture, out value); |
+| 119 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: int.TryParse(ReadTokenValue(tokens, name), System.Globalization.NumberStyles.Integer, System.Globalization.CultureInfo.InvariantCulture, out value) |
+| 119 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadTokenValue(tokens, name) |
+| 119 | return | 호출자에게 값 또는 제어를 반환합니다: return int.TryParse(ReadTokenValue(tokens, name), System.Globalization.NumberStyles.Integer, System.Globalization.CultureInfo.InvariantCulture, out value); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ContainsAny` · L116–124
+### MethodDeclaration `ContainsAny` · L122–130
 
-[Drilling.Common/Motion/XPS/CXpsMotion.cs:116–124](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsMotion.cs#L116-L124)
+[Drilling.Common/Motion/XPS/CXpsMotion.cs:122–130](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsMotion.cs#L122-L130)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -520,28 +540,28 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsMotion.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsMotion.cs#L69-L69) | ContainsAny | False |
-| [Drilling.Common/Motion/XPS/CXpsMotion.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsMotion.cs#L70-L70) | ContainsAny | False |
-| [Drilling.Common/Motion/XPS/CXpsMotion.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsMotion.cs#L71-L71) | ContainsAny | False |
+| [Drilling.Common/Motion/XPS/CXpsMotion.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsMotion.cs#L69-L69) | ContainsAny | False |
+| [Drilling.Common/Motion/XPS/CXpsMotion.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsMotion.cs#L71-L71) | ContainsAny | False |
+| [Drilling.Common/Motion/XPS/CXpsMotion.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsMotion.cs#L74-L74) | ContainsAny | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 123 | patterns.Any | resolved | bool System.Collections.Generic.IEnumerable<string>.Any<string>(System.Func<string, bool>) |
+| 129 | patterns.Any | resolved | bool System.Collections.Generic.IEnumerable<string>.Any<string>(System.Func<string, bool>) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 123 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: patterns.Any(MatchesItem) |
-| 123 | return | 호출자에게 값 또는 제어를 반환합니다: return patterns.Any(MatchesItem); |
+| 129 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: patterns.Any(MatchesItem) |
+| 129 | return | 호출자에게 값 또는 제어를 반환합니다: return patterns.Any(MatchesItem); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `MatchesItem` · L118–121
+### LocalFunctionStatement `MatchesItem` · L124–127
 
-[Drilling.Common/Motion/XPS/CXpsMotion.cs:118–121](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsMotion.cs#L118-L121)
+[Drilling.Common/Motion/XPS/CXpsMotion.cs:124–127](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsMotion.cs#L124-L127)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -562,14 +582,14 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 120 | value.Contains | resolved | bool string.Contains(string, System.StringComparison) |
+| 126 | value.Contains | resolved | bool string.Contains(string, System.StringComparison) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 120 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Contains(pattern, StringComparison.OrdinalIgnoreCase) |
-| 120 | return | 호출자에게 값 또는 제어를 반환합니다: return value.Contains(pattern, StringComparison.OrdinalIgnoreCase); |
+| 126 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Contains(pattern, StringComparison.OrdinalIgnoreCase) |
+| 126 | return | 호출자에게 값 또는 제어를 반환합니다: return value.Contains(pattern, StringComparison.OrdinalIgnoreCase); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 

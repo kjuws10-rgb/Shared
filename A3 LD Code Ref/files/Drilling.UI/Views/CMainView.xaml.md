@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
-| 원본 SHA256 | 749e4866c0056a9983885b339fe19dfd8d4d18a5392bf8a32d353bbc62cbb7df |
+| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
+| 원본 SHA256 | 83ab997b8bfd8eaf8fdc5d263ed3af8a3f140ef5fa66320235db21319814ec2f |
 | 파일 분류 | code |
-| 원본 크기/행 | 62,357 bytes / 817 physical lines |
+| 원본 크기/행 | 62,905 bytes / 824 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMainView.xaml) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMainView.xaml) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -24,7 +24,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | 코드 비하인드 후보 | Drilling.UI/Views/CMainView.xaml.cs |
 | 이름 있는 요소 | TopStatusRow, HeadStatusPanel, SequenceStatusPanel, SequenceStatusView, InterlockStatusPanel, InterlockGrid, BottomStatusRow, ParameterStatusPanel, MainParameterTabs, RunOptionView, ProtectWindowView, ScannerStatusWorkspace, ScannerHeadSelector, ScannerAxisCards, AutomationStatusPanel |
 | 이벤트 개수 | 1 |
-| Binding 표현 개수 | 104 |
+| Binding 표현 개수 | 106 |
 
 이름 있는 요소는 WPF가 필드를 생성할 수 있는 XAML 선언입니다. 문서 추출기는 WPF 생성 코드를 만들거나 로드하지 않으므로 C# 원문 멤버 수에 합산하지 않습니다.
 
@@ -41,10 +41,10 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | MainParameterTabs | L301–301 |
 | RunOptionView | L323–323 |
 | ProtectWindowView | L325–325 |
-| ScannerStatusWorkspace | L705–705 |
-| ScannerHeadSelector | L727–727 |
-| ScannerAxisCards | L742–742 |
-| AutomationStatusPanel | L812–812 |
+| ScannerStatusWorkspace | L712–712 |
+| ScannerHeadSelector | L734–734 |
+| ScannerAxisCards | L749–749 |
+| AutomationStatusPanel | L819–819 |
 
 | 이벤트 | 핸들러 이름 | 원본 범위 | 해석 |
 | --- | --- | --- | --- |
@@ -128,34 +128,36 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | {Binding Name} | L688–688 |
 | {Binding Position} | L689–689 |
 | {Binding PositionMessage} | L692–692 |
-| {Binding Speed} | L696–696 |
-| {Binding SpeedMessage} | L699–699 |
-| {Binding CurrentScreen.MainOperating.ScannerStatusVisibility} | L705–705 |
-| {Binding Text, RelativeSource={RelativeSource Self}} | L720–720 |
-| {Binding CurrentScreen.MainOperating.ScannerStatusHeadTabs} | L728–728 |
-| {Binding Name} | L734–734 |
-| {Binding DataContext.CurrentScreen.MainOperating.SelectScannerStatusHeadCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L735–735 |
-| {Binding Key} | L736–736 |
-| {Binding BackgroundBrush} | L737–737 |
-| {Binding BorderBrush} | L737–737 |
-| {Binding TextBrush} | L737–737 |
-| {Binding CurrentScreen.MainOperating.ScannerStatusItems} | L743–743 |
-| {Binding Axis} | L772–772 |
-| {Binding AxisNo} | L773–773 |
-| {Binding Position} | L777–777 |
-| {Binding AuxFeedback} | L780–780 |
-| {Binding CurrentFeedback} | L783–783 |
-| {Binding GalvoTemperature} | L786–786 |
-| {Binding GalvoLaserOutputRaw} | L789–789 |
-| {Binding Able} | L792–792 |
-| {Binding AbleBrush} | L792–792 |
-| {Binding Home} | L795–795 |
-| {Binding HomeBrush} | L795–795 |
-| {Binding Fault} | L798–798 |
-| {Binding FaultBrush} | L798–798 |
-| {Binding Error} | L801–801 |
-| {Binding ErrorBrush} | L801–801 |
-| {Binding CurrentScreen.MainOperating.AutomationControllerStatusItems} | L813–813 |
+| {Binding FPosition} | L696–696 |
+| {Binding FPositionMessage} | L699–699 |
+| {Binding Speed} | L703–703 |
+| {Binding SpeedMessage} | L706–706 |
+| {Binding CurrentScreen.MainOperating.ScannerStatusVisibility} | L712–712 |
+| {Binding Text, RelativeSource={RelativeSource Self}} | L727–727 |
+| {Binding CurrentScreen.MainOperating.ScannerStatusHeadTabs} | L735–735 |
+| {Binding Name} | L741–741 |
+| {Binding DataContext.CurrentScreen.MainOperating.SelectScannerStatusHeadCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L742–742 |
+| {Binding Key} | L743–743 |
+| {Binding BackgroundBrush} | L744–744 |
+| {Binding BorderBrush} | L744–744 |
+| {Binding TextBrush} | L744–744 |
+| {Binding CurrentScreen.MainOperating.ScannerStatusItems} | L750–750 |
+| {Binding Axis} | L779–779 |
+| {Binding AxisNo} | L780–780 |
+| {Binding Position} | L784–784 |
+| {Binding AuxFeedback} | L787–787 |
+| {Binding CurrentFeedback} | L790–790 |
+| {Binding GalvoTemperature} | L793–793 |
+| {Binding GalvoLaserOutputRaw} | L796–796 |
+| {Binding Able} | L799–799 |
+| {Binding AbleBrush} | L799–799 |
+| {Binding Home} | L802–802 |
+| {Binding HomeBrush} | L802–802 |
+| {Binding Fault} | L805–805 |
+| {Binding FaultBrush} | L805–805 |
+| {Binding Error} | L808–808 |
+| {Binding ErrorBrush} | L808–808 |
+| {Binding CurrentScreen.MainOperating.AutomationControllerStatusItems} | L820–820 |
 
 ## 원문 전체 주석 해설본
 

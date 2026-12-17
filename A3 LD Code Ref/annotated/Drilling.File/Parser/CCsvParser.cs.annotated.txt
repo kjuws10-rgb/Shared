@@ -1,6 +1,6 @@
 A3 LD Code Ref · 문서용 전체 주석 해설본
 원본: Drilling.File/Parser/CCsvParser.cs
-Commit: 9864b096b93ac57652014d5b64393d6f3bd50097
+Commit: c685e8bb1d4a6561222c2760cabffde8882a1e21
 각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
 
 // 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.Text;
@@ -531,357 +531,502 @@ L000284 |             throw new FileNotFoundException($"{tableName} file not fou
 // 해설 L285: 구문 블록 경계입니다 · 소속 ValidateRequiredHeaders.
 L000285 |         } ⟦EOL⟧
 L000286 |  ⟦EOL⟧
-// 해설 L287: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadHeaders(path) / 지역 변수를 선언합니다: var headers = ReadHeaders(path); / 변수의 초기값을 지정합니다: headers = ReadHeaders(path)
-L000287 |         var headers = ReadHeaders(path); ⟦EOL⟧
-// 해설 L288: 조건에 따라 분기합니다: if (headers.Count == 0)
-L000288 |         if (headers.Count == 0) ⟦EOL⟧
-// 해설 L289: 구문 블록 경계입니다 · 소속 ValidateRequiredHeaders.
-L000289 |         { ⟦EOL⟧
-// 해설 L290: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"{tableName} validation failed. Header row is empty.") / 예외를 발생/전달합니다: throw new InvalidDataException($"{tableName} validation failed. Header row is empty.");
-L000290 |             throw new InvalidDataException($"{tableName} validation failed. Header row is empty."); ⟦EOL⟧
-// 해설 L291: 구문 블록 경계입니다 · 소속 ValidateRequiredHeaders.
-L000291 |         } ⟦EOL⟧
-L000292 |  ⟦EOL⟧
-// 해설 L293: 함수·델리게이트 또는 객체 생성자를 호출합니다: headers.Select(NormalizeHeader).ToHashSet(StringComparer.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: headers.Select(NormalizeHeader) / 지역 변수를 선언합니다: var headerSet = headers.Select(NormalizeHeader).ToHashSet(StringComparer.OrdinalIgnoreCase); / 변수의 초기값을 지정합니다: headerSet = headers.Select(NormalizeHeader).ToHashSet(StringComparer.OrdinalIgnoreCase)
-L000293 |         var headerSet = headers.Select(NormalizeHeader).ToHashSet(StringComparer.OrdinalIgnoreCase); ⟦EOL⟧
-// 해설 L294: 선언·서명/매개변수·접근 조건입니다 · bool ShouldIncludeItem(string)
-L000294 |         bool ShouldIncludeItem(string header) ⟦EOL⟧
-// 해설 L295: 구문 블록 경계입니다 · 소속 ShouldIncludeItem.
-L000295 |         { ⟦EOL⟧
-// 해설 L296: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(header) / 호출자에게 값 또는 제어를 반환합니다: return !string.IsNullOrWhiteSpace(header);
-L000296 |             return !string.IsNullOrWhiteSpace(header); ⟦EOL⟧
-// 해설 L297: 구문 블록 경계입니다 · 소속 ShouldIncludeItem.
-L000297 |         } ⟦EOL⟧
-L000298 |  ⟦EOL⟧
-// 해설 L299: 선언·서명/매개변수·접근 조건입니다 · string SelectItem(string)
-L000299 |         string SelectItem(string header) ⟦EOL⟧
-// 해설 L300: 구문 블록 경계입니다 · 소속 SelectItem.
+// 해설 L287: 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckRequiredHeaders(ReadHeaders(path), tableName, requiredHeaderGroups) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadHeaders(path)
+L000287 |         CheckRequiredHeaders(ReadHeaders(path), tableName, requiredHeaderGroups); ⟦EOL⟧
+// 해설 L288: 구문 블록 경계입니다 · 소속 ValidateRequiredHeaders.
+L000288 |     } ⟦EOL⟧
+L000289 |  ⟦EOL⟧
+// 해설 L290: 선언·서명/매개변수·접근 조건입니다 · void Drilling.File.Parser.CCsvParser.CheckRequiredHeaders(System.Collections.Generic.IReadOnlyList<string>, string, System.Collections.Generic.IEnumerable<System.Collections.Generic.IEnumerable<string>>)
+L000290 |     private static void CheckRequiredHeaders(IReadOnlyList<string> headers, string tableName, ⟦EOL⟧
+// 해설 L291: 선언·서명/매개변수·접근 조건입니다 · void Drilling.File.Parser.CCsvParser.CheckRequiredHeaders(System.Collections.Generic.IReadOnlyList<string>, string, System.Collections.Generic.IEnumerable<System.Collections.Generic.IEnumerable<string>>)
+L000291 |         IEnumerable<IEnumerable<string>> requiredHeaderGroups) ⟦EOL⟧
+// 해설 L292: 구문 블록 경계입니다 · 소속 CheckRequiredHeaders.
+L000292 |     { ⟦EOL⟧
+// 해설 L293: 조건에 따라 분기합니다: if (headers.Count == 0)
+L000293 |         if (headers.Count == 0) ⟦EOL⟧
+// 해설 L294: 구문 블록 경계입니다 · 소속 CheckRequiredHeaders.
+L000294 |         { ⟦EOL⟧
+// 해설 L295: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"{tableName} validation failed. Header row is empty.") / 예외를 발생/전달합니다: throw new InvalidDataException($"{tableName} validation failed. Header row is empty.");
+L000295 |             throw new InvalidDataException($"{tableName} validation failed. Header row is empty."); ⟦EOL⟧
+// 해설 L296: 구문 블록 경계입니다 · 소속 CheckRequiredHeaders.
+L000296 |         } ⟦EOL⟧
+L000297 |  ⟦EOL⟧
+// 해설 L298: 함수·델리게이트 또는 객체 생성자를 호출합니다: headers.Select(NormalizeHeader).ToHashSet(StringComparer.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: headers.Select(NormalizeHeader) / 지역 변수를 선언합니다: var headerSet = headers.Select(NormalizeHeader).ToHashSet(StringComparer.OrdinalIgnoreCase); / 변수의 초기값을 지정합니다: headerSet = headers.Select(NormalizeHeader).ToHashSet(StringComparer.OrdinalIgnoreCase)
+L000298 |         var headerSet = headers.Select(NormalizeHeader).ToHashSet(StringComparer.OrdinalIgnoreCase); ⟦EOL⟧
+// 해설 L299: 선언·서명/매개변수·접근 조건입니다 · bool ShouldIncludeItem(string)
+L000299 |         bool ShouldIncludeItem(string header) ⟦EOL⟧
+// 해설 L300: 구문 블록 경계입니다 · 소속 ShouldIncludeItem.
 L000300 |         { ⟦EOL⟧
-// 해설 L301: 함수·델리게이트 또는 객체 생성자를 호출합니다: header.Trim() / 호출자에게 값 또는 제어를 반환합니다: return header.Trim();
-L000301 |             return header.Trim(); ⟦EOL⟧
-// 해설 L302: 구문 블록 경계입니다 · 소속 SelectItem.
+// 해설 L301: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(header) / 호출자에게 값 또는 제어를 반환합니다: return !string.IsNullOrWhiteSpace(header);
+L000301 |             return !string.IsNullOrWhiteSpace(header); ⟦EOL⟧
+// 해설 L302: 구문 블록 경계입니다 · 소속 ShouldIncludeItem.
 L000302 |         } ⟦EOL⟧
 L000303 |  ⟦EOL⟧
-// 해설 L304: 선언·서명/매개변수·접근 조건입니다 · string[] SelectValue(System.Collections.Generic.IEnumerable<string>)
-L000304 |         string[] SelectValue(global::System.Collections.Generic.IEnumerable<string> group) ⟦EOL⟧
-// 해설 L305: 구문 블록 경계입니다 · 소속 SelectValue.
+// 해설 L304: 선언·서명/매개변수·접근 조건입니다 · string SelectItem(string)
+L000304 |         string SelectItem(string header) ⟦EOL⟧
+// 해설 L305: 구문 블록 경계입니다 · 소속 SelectItem.
 L000305 |         { ⟦EOL⟧
-// 해설 L306: 함수·델리게이트 또는 객체 생성자를 호출합니다: group.Where(ShouldIncludeItem).Select(SelectItem).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: group.Where(ShouldIncludeItem).Select(SelectItem) / 함수·델리게이트 또는 객체 생성자를 호출합니다: group.Where(ShouldIncludeItem) / 호출자에게 값 또는 제어를 반환합니다: return group.Where(ShouldIncludeItem).Select(SelectItem).ToArray();
-L000306 |             return group.Where(ShouldIncludeItem).Select(SelectItem).ToArray(); ⟦EOL⟧
-// 해설 L307: 구문 블록 경계입니다 · 소속 SelectValue.
+// 해설 L306: 함수·델리게이트 또는 객체 생성자를 호출합니다: header.Trim() / 호출자에게 값 또는 제어를 반환합니다: return header.Trim();
+L000306 |             return header.Trim(); ⟦EOL⟧
+// 해설 L307: 구문 블록 경계입니다 · 소속 SelectItem.
 L000307 |         } ⟦EOL⟧
 L000308 |  ⟦EOL⟧
-// 해설 L309: 선언·서명/매개변수·접근 조건입니다 · bool MatchesItem(string)
-L000309 |         bool MatchesItem(string header) ⟦EOL⟧
-// 해설 L310: 구문 블록 경계입니다 · 소속 MatchesItem.
+// 해설 L309: 선언·서명/매개변수·접근 조건입니다 · string[] SelectValue(System.Collections.Generic.IEnumerable<string>)
+L000309 |         string[] SelectValue(global::System.Collections.Generic.IEnumerable<string> group) ⟦EOL⟧
+// 해설 L310: 구문 블록 경계입니다 · 소속 SelectValue.
 L000310 |         { ⟦EOL⟧
-// 해설 L311: 함수·델리게이트 또는 객체 생성자를 호출합니다: headerSet.Contains(NormalizeHeader(header)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeHeader(header) / 호출자에게 값 또는 제어를 반환합니다: return headerSet.Contains(NormalizeHeader(header));
-L000311 |             return headerSet.Contains(NormalizeHeader(header)); ⟦EOL⟧
-// 해설 L312: 구문 블록 경계입니다 · 소속 MatchesItem.
+// 해설 L311: 함수·델리게이트 또는 객체 생성자를 호출합니다: group.Where(ShouldIncludeItem).Select(SelectItem).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: group.Where(ShouldIncludeItem).Select(SelectItem) / 함수·델리게이트 또는 객체 생성자를 호출합니다: group.Where(ShouldIncludeItem) / 호출자에게 값 또는 제어를 반환합니다: return group.Where(ShouldIncludeItem).Select(SelectItem).ToArray();
+L000311 |             return group.Where(ShouldIncludeItem).Select(SelectItem).ToArray(); ⟦EOL⟧
+// 해설 L312: 구문 블록 경계입니다 · 소속 SelectValue.
 L000312 |         } ⟦EOL⟧
 L000313 |  ⟦EOL⟧
-// 해설 L314: 선언·서명/매개변수·접근 조건입니다 · bool MatchesLength(string[])
-L000314 |         bool MatchesLength(string[] group) ⟦EOL⟧
-// 해설 L315: 구문 블록 경계입니다 · 소속 MatchesLength.
+// 해설 L314: 선언·서명/매개변수·접근 조건입니다 · bool MatchesItem(string)
+L000314 |         bool MatchesItem(string header) ⟦EOL⟧
+// 해설 L315: 구문 블록 경계입니다 · 소속 MatchesItem.
 L000315 |         { ⟦EOL⟧
-// 해설 L316: 함수·델리게이트 또는 객체 생성자를 호출합니다: group.Any(MatchesItem) / 호출자에게 값 또는 제어를 반환합니다: return group.Length > 0 && !group.Any(MatchesItem);
-L000316 |             return group.Length > 0 && !group.Any(MatchesItem); ⟦EOL⟧
-// 해설 L317: 구문 블록 경계입니다 · 소속 MatchesLength.
+// 해설 L316: 함수·델리게이트 또는 객체 생성자를 호출합니다: headerSet.Contains(NormalizeHeader(header)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeHeader(header) / 호출자에게 값 또는 제어를 반환합니다: return headerSet.Contains(NormalizeHeader(header));
+L000316 |             return headerSet.Contains(NormalizeHeader(header)); ⟦EOL⟧
+// 해설 L317: 구문 블록 경계입니다 · 소속 MatchesItem.
 L000317 |         } ⟦EOL⟧
 L000318 |  ⟦EOL⟧
-// 해설 L319: 선언·서명/매개변수·접근 조건입니다 · string SelectString(string[])
-L000319 |         string SelectString(string[] group) ⟦EOL⟧
-// 해설 L320: 구문 블록 경계입니다 · 소속 SelectString.
+// 해설 L319: 선언·서명/매개변수·접근 조건입니다 · bool MatchesLength(string[])
+L000319 |         bool MatchesLength(string[] group) ⟦EOL⟧
+// 해설 L320: 구문 블록 경계입니다 · 소속 MatchesLength.
 L000320 |         { ⟦EOL⟧
-// 해설 L321: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(" or ", group) / 호출자에게 값 또는 제어를 반환합니다: return string.Join(" or ", group);
-L000321 |             return string.Join(" or ", group); ⟦EOL⟧
-// 해설 L322: 구문 블록 경계입니다 · 소속 SelectString.
+// 해설 L321: 함수·델리게이트 또는 객체 생성자를 호출합니다: group.Any(MatchesItem) / 호출자에게 값 또는 제어를 반환합니다: return group.Length > 0 && !group.Any(MatchesItem);
+L000321 |             return group.Length > 0 && !group.Any(MatchesItem); ⟦EOL⟧
+// 해설 L322: 구문 블록 경계입니다 · 소속 MatchesLength.
 L000322 |         } ⟦EOL⟧
 L000323 |  ⟦EOL⟧
-// 해설 L324: 함수·델리게이트 또는 객체 생성자를 호출합니다: requiredHeaderGroups.Select(SelectValue).Where(MatchesLength).Select(SelectString).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: requiredHeaderGroups.Select(SelectValue).Where(MatchesLength).Select(SelectString) / 함수·델리게이트 또는 객체 생성자를 호출합니다: requiredHeaderGroups.Select(SelectValue).Where(MatchesLength) / 함수·델리게이트 또는 객체 생성자를 호출합니다: requiredHeaderGroups.Select(SelectValue) / 지역 변수를 선언합니다: var missing = requiredHeaderGroups.Select(SelectValue).Where(MatchesLength).Select(SelectString).ToArray(); / 변수의 초기값을 지정합니다: missi
-L000324 |         var missing = requiredHeaderGroups.Select(SelectValue).Where(MatchesLength).Select(SelectString).ToArray(); ⟦EOL⟧
-// 해설 L325: 조건에 따라 분기합니다: if (missing.Length > 0)
-L000325 |         if (missing.Length > 0) ⟦EOL⟧
-// 해설 L326: 구문 블록 경계입니다 · 소속 ValidateRequiredHeaders.
-L000326 |         { ⟦EOL⟧
-// 해설 L327: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"{tableName} validation failed. Missing column(s): {string.Join(", ", missing)}. " + $"Available: {string.Join(", ", headers)}") / 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(", ", missing) / 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(", ", headers) / 예외를 발생/전달합니다: throw new InvalidDataException($"{tableName} validation failed. Missing column(s): {string.Join(", ", missing)}. " + $"Available: {string.Join(", ", headers)}");
-L000327 |             throw new InvalidDataException($"{tableName} validation failed. Missing column(s): {string.Join(", ", missing)}. " + $"Available: {string.Join(", ", headers)}"); ⟦EOL⟧
-// 해설 L328: 구문 블록 경계입니다 · 소속 ValidateRequiredHeaders.
-L000328 |         } ⟦EOL⟧
-// 해설 L329: 구문 블록 경계입니다 · 소속 ValidateRequiredHeaders.
-L000329 |     } ⟦EOL⟧
-L000330 |  ⟦EOL⟧
-// 해설 L331: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyDictionary<string, string> Drilling.File.Parser.CCsvParser.GetExtra(System.Collections.Generic.IReadOnlyDictionary<string, string>, System.Collections.Generic.IEnumerable<str
-L000331 |     public static IReadOnlyDictionary<string, string> GetExtra(IReadOnlyDictionary<string, string> row, IEnumerable<string> knownHeaders) ⟦EOL⟧
-// 해설 L332: 구문 블록 경계입니다 · 소속 GetExtra.
-L000332 |     { ⟦EOL⟧
-// 해설 L333: 함수·델리게이트 또는 객체 생성자를 호출합니다: new HashSet<string>(knownHeaders, StringComparer.OrdinalIgnoreCase) / 지역 변수를 선언합니다: var known = new HashSet<string>(knownHeaders, StringComparer.OrdinalIgnoreCase); / 변수의 초기값을 지정합니다: known = new HashSet<string>(knownHeaders, StringComparer.OrdinalIgnoreCase)
-L000333 |         var known = new HashSet<string>(knownHeaders, StringComparer.OrdinalIgnoreCase); ⟦EOL⟧
-// 해설 L334: 선언·서명/매개변수·접근 조건입니다 · bool ShouldIncludeItem(System.Collections.Generic.KeyValuePair<string, string>)
-L000334 |         bool ShouldIncludeItem(global::System.Collections.Generic.KeyValuePair<string, string> item) ⟦EOL⟧
-// 해설 L335: 구문 블록 경계입니다 · 소속 ShouldIncludeItem.
-L000335 |         { ⟦EOL⟧
-// 해설 L336: 함수·델리게이트 또는 객체 생성자를 호출합니다: known.Contains(item.Key) / 호출자에게 값 또는 제어를 반환합니다: return !known.Contains(item.Key);
-L000336 |             return !known.Contains(item.Key); ⟦EOL⟧
-// 해설 L337: 구문 블록 경계입니다 · 소속 ShouldIncludeItem.
-L000337 |         } ⟦EOL⟧
-L000338 |  ⟦EOL⟧
-// 해설 L339: 선언·서명/매개변수·접근 조건입니다 · string SelectKey(System.Collections.Generic.KeyValuePair<string, string>)
-L000339 |         string SelectKey(global::System.Collections.Generic.KeyValuePair<string, string> item) ⟦EOL⟧
-// 해설 L340: 구문 블록 경계입니다 · 소속 SelectKey.
-L000340 |         { ⟦EOL⟧
-// 해설 L341: 호출자에게 값 또는 제어를 반환합니다: return item.Key;
-L000341 |             return item.Key; ⟦EOL⟧
-// 해설 L342: 구문 블록 경계입니다 · 소속 SelectKey.
-L000342 |         } ⟦EOL⟧
-L000343 |  ⟦EOL⟧
-// 해설 L344: 선언·서명/매개변수·접근 조건입니다 · string SelectValue(System.Collections.Generic.KeyValuePair<string, string>)
-L000344 |         string SelectValue(global::System.Collections.Generic.KeyValuePair<string, string> item) ⟦EOL⟧
-// 해설 L345: 구문 블록 경계입니다 · 소속 SelectValue.
-L000345 |         { ⟦EOL⟧
-// 해설 L346: 호출자에게 값 또는 제어를 반환합니다: return item.Value;
-L000346 |             return item.Value; ⟦EOL⟧
-// 해설 L347: 구문 블록 경계입니다 · 소속 SelectValue.
-L000347 |         } ⟦EOL⟧
-L000348 |  ⟦EOL⟧
-// 해설 L349: 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Where(ShouldIncludeItem).ToDictionary(SelectKey, SelectValue, StringComparer.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Where(ShouldIncludeItem) / 호출자에게 값 또는 제어를 반환합니다: return row.Where(ShouldIncludeItem).ToDictionary(SelectKey, SelectValue, StringComparer.OrdinalIgnoreCase);
-L000349 |         return row.Where(ShouldIncludeItem).ToDictionary(SelectKey, SelectValue, StringComparer.OrdinalIgnoreCase); ⟦EOL⟧
-// 해설 L350: 구문 블록 경계입니다 · 소속 GetExtra.
-L000350 |     } ⟦EOL⟧
-L000351 |  ⟦EOL⟧
-// 해설 L352: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.List<string> Drilling.File.Parser.CCsvParser.ParseLine(string, string, int)
-L000352 |     private static List<string> ParseLine(string line, string path, int lineNo) ⟦EOL⟧
-// 해설 L353: 구문 블록 경계입니다 · 소속 ParseLine.
-L000353 |     { ⟦EOL⟧
-// 해설 L354: 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<string>() / 지역 변수를 선언합니다: var fields = new List<string>(); / 변수의 초기값을 지정합니다: fields = new List<string>()
-L000354 |         var fields = new List<string>(); ⟦EOL⟧
-// 해설 L355: 함수·델리게이트 또는 객체 생성자를 호출합니다: new StringBuilder() / 지역 변수를 선언합니다: var value = new StringBuilder(); / 변수의 초기값을 지정합니다: value = new StringBuilder()
-L000355 |         var value = new StringBuilder(); ⟦EOL⟧
-// 해설 L356: 지역 변수를 선언합니다: var inQuotes = false; / 변수의 초기값을 지정합니다: inQuotes = false
-L000356 |         var inQuotes = false; ⟦EOL⟧
-// 해설 L357: 초기화·조건·증감이 있는 반복입니다: for (var index = 0; index < line.Length; index++) / 변수의 초기값을 지정합니다: index = 0
-L000357 |         for (var index = 0; index < line.Length; index++) ⟦EOL⟧
-// 해설 L358: 구문 블록 경계입니다 · 소속 ParseLine.
-L000358 |         { ⟦EOL⟧
-// 해설 L359: 지역 변수를 선언합니다: var current = line[index]; / 변수의 초기값을 지정합니다: current = line[index]
-L000359 |             var current = line[index]; ⟦EOL⟧
-// 해설 L360: 조건에 따라 분기합니다: if (current == '"')
-L000360 |             if (current == '"') ⟦EOL⟧
-// 해설 L361: 구문 블록 경계입니다 · 소속 ParseLine.
-L000361 |             { ⟦EOL⟧
-// 해설 L362: 조건에 따라 분기합니다: if (inQuotes && index + 1 < line.Length && line[index + 1] == '"')
-L000362 |                 if (inQuotes && index + 1 < line.Length && line[index + 1] == '"') ⟦EOL⟧
-// 해설 L363: 구문 블록 경계입니다 · 소속 ParseLine.
-L000363 |                 { ⟦EOL⟧
-// 해설 L364: 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Append('"')
-L000364 |                     value.Append('"'); ⟦EOL⟧
-// 해설 L365: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.List<string> Drilling.File.Parser.CCsvParser.ParseLine(string, string, int)
-L000365 |                     index++; ⟦EOL⟧
-// 해설 L366: 구문 블록 경계입니다 · 소속 ParseLine.
-L000366 |                 } ⟦EOL⟧
-// 해설 L367: 앞 조건이 거짓인 경로입니다: else
-L000367 |                 else ⟦EOL⟧
-// 해설 L368: 구문 블록 경계입니다 · 소속 ParseLine.
-L000368 |                 { ⟦EOL⟧
-// 해설 L369: 값을 대상에 대입합니다: inQuotes = !inQuotes
-L000369 |                     inQuotes = !inQuotes; ⟦EOL⟧
-// 해설 L370: 구문 블록 경계입니다 · 소속 ParseLine.
-L000370 |                 } ⟦EOL⟧
-// 해설 L371: 구문 블록 경계입니다 · 소속 ParseLine.
-L000371 |             } ⟦EOL⟧
-// 해설 L372: 앞 조건이 거짓인 경로입니다: else / 조건에 따라 분기합니다: if (current == ',' && !inQuotes)
-L000372 |             else if (current == ',' && !inQuotes) ⟦EOL⟧
-// 해설 L373: 구문 블록 경계입니다 · 소속 ParseLine.
-L000373 |             { ⟦EOL⟧
-// 해설 L374: 함수·델리게이트 또는 객체 생성자를 호출합니다: fields.Add(value.ToString()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: value.ToString()
-L000374 |                 fields.Add(value.ToString()); ⟦EOL⟧
-// 해설 L375: 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Clear()
-L000375 |                 value.Clear(); ⟦EOL⟧
-// 해설 L376: 구문 블록 경계입니다 · 소속 ParseLine.
-L000376 |             } ⟦EOL⟧
-// 해설 L377: 앞 조건이 거짓인 경로입니다: else
-L000377 |             else ⟦EOL⟧
-// 해설 L378: 구문 블록 경계입니다 · 소속 ParseLine.
-L000378 |             { ⟦EOL⟧
-// 해설 L379: 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Append(current)
-L000379 |                 value.Append(current); ⟦EOL⟧
-// 해설 L380: 구문 블록 경계입니다 · 소속 ParseLine.
-L000380 |             } ⟦EOL⟧
-// 해설 L381: 구문 블록 경계입니다 · 소속 ParseLine.
-L000381 |         } ⟦EOL⟧
-L000382 |  ⟦EOL⟧
-// 해설 L383: 함수·델리게이트 또는 객체 생성자를 호출합니다: fields.Add(value.ToString()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: value.ToString()
-L000383 |         fields.Add(value.ToString()); ⟦EOL⟧
-// 해설 L384: 조건에 따라 분기합니다: if (inQuotes)
-L000384 |         if (inQuotes) ⟦EOL⟧
-// 해설 L385: 구문 블록 경계입니다 · 소속 ParseLine.
-L000385 |         { ⟦EOL⟧
-// 해설 L386: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"CSV validation failed. {Path.GetFileName(path)} row {lineNo} has an unterminated quoted value.") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetFileName(path) / 예외를 발생/전달합니다: throw new InvalidDataException($"CSV validation failed. {Path.GetFileName(path)} row {lineNo} has an unterminated quoted value.");
-L000386 |             throw new InvalidDataException($"CSV validation failed. {Path.GetFileName(path)} row {lineNo} has an unterminated quoted value."); ⟦EOL⟧
-// 해설 L387: 구문 블록 경계입니다 · 소속 ParseLine.
-L000387 |         } ⟦EOL⟧
-L000388 |  ⟦EOL⟧
-// 해설 L389: 호출자에게 값 또는 제어를 반환합니다: return fields;
-L000389 |         return fields; ⟦EOL⟧
-// 해설 L390: 구문 블록 경계입니다 · 소속 ParseLine.
-L000390 |     } ⟦EOL⟧
-L000391 |  ⟦EOL⟧
-// 해설 L392: 선언·서명/매개변수·접근 조건입니다 · void Drilling.File.Parser.CCsvParser.ValidateHeaders(string, System.Collections.Generic.IReadOnlyList<string>)
-L000392 |     private static void ValidateHeaders(string path, IReadOnlyList<string> headers) ⟦EOL⟧
-// 해설 L393: 구문 블록 경계입니다 · 소속 ValidateHeaders.
-L000393 |     { ⟦EOL⟧
-// 해설 L394: 함수·델리게이트 또는 객체 생성자를 호출합니다: headers.Select((header, index) => new { Header = header, Index = index + 1 }).Where(item => string.IsNullOrWhiteSpace(item.Header)).Select(item => item.Index).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: headers.Select((header, index) => new { Header = header, Index = index + 1 }).Where(item => string.IsNullOrWhiteSpace(item.Header)).Select(item => item.Index) / 함수·델리게이트 또는 객체 생성자를 호출합니다: headers.Select((header, index) => new { Header = header, Index = index + 1 }).Where(item => string.IsNullOrWhiteSpace(item.Head
-L000394 |         var emptyIndexes = headers.Select((header, index) => new { Header = header, Index = index + 1 }).Where(item => string.IsNullOrWhiteSpace(item.Header)).Select(item => item.Index).ToArray(); ⟦EOL⟧
-// 해설 L395: 조건에 따라 분기합니다: if (emptyIndexes.Length > 0)
-L000395 |         if (emptyIndexes.Length > 0) ⟦EOL⟧
-// 해설 L396: 구문 블록 경계입니다 · 소속 ValidateHeaders.
-L000396 |         { ⟦EOL⟧
-// 해설 L397: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"CSV validation failed. {Path.GetFileName(path)} header column cannot be empty. Column(s): {string.Join(", ", emptyIndexes)}") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetFileName(path) / 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(", ", emptyIndexes) / 예외를 발생/전달합니다: throw new InvalidDataException($"CSV validation failed. {Path.GetFileName(path)} header column cannot be empty. Column(s): {string.Join(", ", emptyIndexes)}");
-L000397 |             throw new InvalidDataException($"CSV validation failed. {Path.GetFileName(path)} header column cannot be empty. Column(s): {string.Join(", ", emptyIndexes)}"); ⟦EOL⟧
-// 해설 L398: 구문 블록 경계입니다 · 소속 ValidateHeaders.
-L000398 |         } ⟦EOL⟧
-L000399 |  ⟦EOL⟧
-// 해설 L400: 선언·서명/매개변수·접근 조건입니다 · bool ShouldIncludeItem(System.Linq.IGrouping<string, string>)
-L000400 |         bool ShouldIncludeItem(global::System.Linq.IGrouping<string, string> group) ⟦EOL⟧
-// 해설 L401: 구문 블록 경계입니다 · 소속 ShouldIncludeItem.
-L000401 |         { ⟦EOL⟧
-// 해설 L402: 함수·델리게이트 또는 객체 생성자를 호출합니다: group.Count() / 호출자에게 값 또는 제어를 반환합니다: return group.Count() > 1;
-L000402 |             return group.Count() > 1; ⟦EOL⟧
-// 해설 L403: 구문 블록 경계입니다 · 소속 ShouldIncludeItem.
-L000403 |         } ⟦EOL⟧
-L000404 |  ⟦EOL⟧
-// 해설 L405: 선언·서명/매개변수·접근 조건입니다 · string SelectItem(System.Linq.IGrouping<string, string>)
-L000405 |         string SelectItem(global::System.Linq.IGrouping<string, string> group) ⟦EOL⟧
-// 해설 L406: 구문 블록 경계입니다 · 소속 SelectItem.
-L000406 |         { ⟦EOL⟧
-// 해설 L407: 함수·델리게이트 또는 객체 생성자를 호출합니다: group.First() / 호출자에게 값 또는 제어를 반환합니다: return group.First();
-L000407 |             return group.First(); ⟦EOL⟧
-// 해설 L408: 구문 블록 경계입니다 · 소속 SelectItem.
-L000408 |         } ⟦EOL⟧
-L000409 |  ⟦EOL⟧
-// 해설 L410: 함수·델리게이트 또는 객체 생성자를 호출합니다: headers.GroupBy(NormalizeHeader, StringComparer.OrdinalIgnoreCase).Where(ShouldIncludeItem).Select(SelectItem).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: headers.GroupBy(NormalizeHeader, StringComparer.OrdinalIgnoreCase).Where(ShouldIncludeItem).Select(SelectItem) / 함수·델리게이트 또는 객체 생성자를 호출합니다: headers.GroupBy(NormalizeHeader, StringComparer.OrdinalIgnoreCase).Where(ShouldIncludeItem) / 함수·델리게이트 또는 객체 생성자를 호출합니다: headers.GroupBy(NormalizeHeader, StringComparer.OrdinalIgnoreCase) / 지역 변수를 선언합니다: var duplicatedHeade
-L000410 |         var duplicatedHeaders = headers.GroupBy(NormalizeHeader, StringComparer.OrdinalIgnoreCase).Where(ShouldIncludeItem).Select(SelectItem).ToArray(); ⟦EOL⟧
-// 해설 L411: 조건에 따라 분기합니다: if (duplicatedHeaders.Length > 0)
-L000411 |         if (duplicatedHeaders.Length > 0) ⟦EOL⟧
-// 해설 L412: 구문 블록 경계입니다 · 소속 ValidateHeaders.
-L000412 |         { ⟦EOL⟧
-// 해설 L413: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"CSV validation failed. {Path.GetFileName(path)} has duplicated header(s): {string.Join(", ", duplicatedHeaders)}") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetFileName(path) / 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(", ", duplicatedHeaders) / 예외를 발생/전달합니다: throw new InvalidDataException($"CSV validation failed. {Path.GetFileName(path)} has duplicated header(s): {string.Join(", ", duplicatedHeaders)}");
-L000413 |             throw new InvalidDataException($"CSV validation failed. {Path.GetFileName(path)} has duplicated header(s): {string.Join(", ", duplicatedHeaders)}"); ⟦EOL⟧
-// 해설 L414: 구문 블록 경계입니다 · 소속 ValidateHeaders.
-L000414 |         } ⟦EOL⟧
-// 해설 L415: 구문 블록 경계입니다 · 소속 ValidateHeaders.
-L000415 |     } ⟦EOL⟧
-L000416 |  ⟦EOL⟧
-// 해설 L417: 선언·서명/매개변수·접근 조건입니다 · string Drilling.File.Parser.CCsvParser.Escape(string)
-L000417 |     private static string Escape(string value) ⟦EOL⟧
-// 해설 L418: 구문 블록 경계입니다 · 소속 Escape.
-L000418 |     { ⟦EOL⟧
-// 해설 L419: 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Contains(',') / 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Contains('"') / 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Contains('\r') / 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Contains('\n') / 조건에 따라 분기합니다: if (!value.Contains(',') && !value.Contains('"') && !value.Contains('\r') && !value.Contains('\n'))
-L000419 |         if (!value.Contains(',') && !value.Contains('"') && !value.Contains('\r') && !value.Contains('\n')) ⟦EOL⟧
-// 해설 L420: 구문 블록 경계입니다 · 소속 Escape.
-L000420 |         { ⟦EOL⟧
-// 해설 L421: 호출자에게 값 또는 제어를 반환합니다: return value;
-L000421 |             return value; ⟦EOL⟧
-// 해설 L422: 구문 블록 경계입니다 · 소속 Escape.
-L000422 |         } ⟦EOL⟧
-L000423 |  ⟦EOL⟧
-// 해설 L424: 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Replace("\"", "\"\"") / 호출자에게 값 또는 제어를 반환합니다: return $"\"{value.Replace("\"", "\"\"")}\"";
-L000424 |         return $"\"{value.Replace("\"", "\"\"")}\""; ⟦EOL⟧
-// 해설 L425: 구문 블록 경계입니다 · 소속 Escape.
-L000425 |     } ⟦EOL⟧
-L000426 |  ⟦EOL⟧
-// 해설 L427: 선언·서명/매개변수·접근 조건입니다 · string Drilling.File.Parser.CCsvParser.NormalizeHeader(string)
-L000427 |     private static string NormalizeHeader(string value) ⟦EOL⟧
-// 해설 L428: 구문 블록 경계입니다 · 소속 NormalizeHeader.
-L000428 |     { ⟦EOL⟧
-// 해설 L429: 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim().ToUpperInvariant() / 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim() / 호출자에게 값 또는 제어를 반환합니다: return value.Trim().ToUpperInvariant();
-L000429 |         return value.Trim().ToUpperInvariant(); ⟦EOL⟧
-// 해설 L430: 구문 블록 경계입니다 · 소속 NormalizeHeader.
-L000430 |     } ⟦EOL⟧
-L000431 |  ⟦EOL⟧
-// 해설 L432: 선언·서명/매개변수·접근 조건입니다 · string Drilling.File.Parser.CCsvParser.ReadCsvText(string)
-L000432 |     private static string ReadCsvText(string path) ⟦EOL⟧
-// 해설 L433: 구문 블록 경계입니다 · 소속 ReadCsvText.
-L000433 |     { ⟦EOL⟧
-// 해설 L434: 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(path) / 지역 변수를 선언합니다: var bytes = System.IO.File.ReadAllBytes(path); / 변수의 초기값을 지정합니다: bytes = System.IO.File.ReadAllBytes(path)
-L000434 |         var bytes = System.IO.File.ReadAllBytes(path); ⟦EOL⟧
-// 해설 L435: 조건에 따라 분기합니다: if (bytes.Length == 0)
-L000435 |         if (bytes.Length == 0) ⟦EOL⟧
-// 해설 L436: 구문 블록 경계입니다 · 소속 ReadCsvText.
-L000436 |         { ⟦EOL⟧
-// 해설 L437: 호출자에게 값 또는 제어를 반환합니다: return "";
-L000437 |             return ""; ⟦EOL⟧
-// 해설 L438: 구문 블록 경계입니다 · 소속 ReadCsvText.
-L000438 |         } ⟦EOL⟧
-L000439 |  ⟦EOL⟧
-// 해설 L440: 함수·델리게이트 또는 객체 생성자를 호출합니다: HasUtf8Bom(bytes) / 조건에 따라 분기합니다: if (HasUtf8Bom(bytes))
-L000440 |         if (HasUtf8Bom(bytes)) ⟦EOL⟧
-// 해설 L441: 구문 블록 경계입니다 · 소속 ReadCsvText.
-L000441 |         { ⟦EOL⟧
-// 해설 L442: 함수·델리게이트 또는 객체 생성자를 호출합니다: StrictUtf8Encoding.GetString(bytes, Utf8BomLength, bytes.Length - Utf8BomLength) / 호출자에게 값 또는 제어를 반환합니다: return StrictUtf8Encoding.GetString(bytes, Utf8BomLength, bytes.Length - Utf8BomLength);
-L000442 |             return StrictUtf8Encoding.GetString(bytes, Utf8BomLength, bytes.Length - Utf8BomLength); ⟦EOL⟧
-// 해설 L443: 구문 블록 경계입니다 · 소속 ReadCsvText.
-L000443 |         } ⟦EOL⟧
-L000444 |  ⟦EOL⟧
-// 해설 L445: 예외 처리 범위입니다: try
-L000445 |         try ⟦EOL⟧
-// 해설 L446: 구문 블록 경계입니다 · 소속 ReadCsvText.
-L000446 |         { ⟦EOL⟧
-// 해설 L447: 함수·델리게이트 또는 객체 생성자를 호출합니다: StrictUtf8Encoding.GetString(bytes) / 호출자에게 값 또는 제어를 반환합니다: return StrictUtf8Encoding.GetString(bytes);
-L000447 |             return StrictUtf8Encoding.GetString(bytes); ⟦EOL⟧
-// 해설 L448: 구문 블록 경계입니다 · 소속 ReadCsvText.
-L000448 |         } ⟦EOL⟧
-// 해설 L449: 지정 예외를 처리합니다: catch (DecoderFallbackException)
-L000449 |         catch (DecoderFallbackException) ⟦EOL⟧
-// 해설 L450: 구문 블록 경계입니다 · 소속 ReadCsvText.
-L000450 |         { ⟦EOL⟧
-// 해설 L451: 함수·델리게이트 또는 객체 생성자를 호출합니다: KoreanCsvEncoding.Value.GetString(bytes) / 호출자에게 값 또는 제어를 반환합니다: return KoreanCsvEncoding.Value.GetString(bytes);
-L000451 |             return KoreanCsvEncoding.Value.GetString(bytes); ⟦EOL⟧
-// 해설 L452: 구문 블록 경계입니다 · 소속 ReadCsvText.
-L000452 |         } ⟦EOL⟧
-// 해설 L453: 구문 블록 경계입니다 · 소속 ReadCsvText.
-L000453 |     } ⟦EOL⟧
-L000454 |  ⟦EOL⟧
-// 해설 L455: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.File.Parser.CCsvParser.HasUtf8Bom(System.Collections.Generic.IReadOnlyList<byte>)
-L000455 |     private static bool HasUtf8Bom(IReadOnlyList<byte> bytes) ⟦EOL⟧
-// 해설 L456: 구문 블록 경계입니다 · 소속 HasUtf8Bom.
-L000456 |     { ⟦EOL⟧
-// 해설 L457: 호출자에게 값 또는 제어를 반환합니다: return bytes.Count >= Utf8BomLength && bytes[0] == 0xEF && bytes[1] == 0xBB && bytes[2] == 0xBF;
-L000457 |         return bytes.Count >= Utf8BomLength && bytes[0] == 0xEF && bytes[1] == 0xBB && bytes[2] == 0xBF; ⟦EOL⟧
-// 해설 L458: 구문 블록 경계입니다 · 소속 HasUtf8Bom.
-L000458 |     } ⟦EOL⟧
-L000459 |  ⟦EOL⟧
-// 해설 L460: 선언·서명/매개변수·접근 조건입니다 · string[] Drilling.File.Parser.CCsvParser.SplitLines(string)
-L000460 |     private static string[] SplitLines(string text) ⟦EOL⟧
-// 해설 L461: 구문 블록 경계입니다 · 소속 SplitLines.
-L000461 |     { ⟦EOL⟧
-// 해설 L462: 함수·델리게이트 또는 객체 생성자를 호출합니다: new StringReader(text) / 정리할 자원을 선언합니다: using var reader = new StringReader(text); / 변수의 초기값을 지정합니다: reader = new StringReader(text)
-L000462 |         using var reader = new StringReader(text); ⟦EOL⟧
-// 해설 L463: 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<string>() / 지역 변수를 선언합니다: var lines = new List<string>(); / 변수의 초기값을 지정합니다: lines = new List<string>()
-L000463 |         var lines = new List<string>(); ⟦EOL⟧
-// 해설 L464: 함수·델리게이트 또는 객체 생성자를 호출합니다: reader.ReadLine() / 조건을 먼저 확인하며 반복합니다: while (reader.ReadLine() is { } line)
-L000464 |         while (reader.ReadLine() is { } line) ⟦EOL⟧
-// 해설 L465: 구문 블록 경계입니다 · 소속 SplitLines.
-L000465 |         { ⟦EOL⟧
-// 해설 L466: 함수·델리게이트 또는 객체 생성자를 호출합니다: lines.Add(line)
-L000466 |             lines.Add(line); ⟦EOL⟧
-// 해설 L467: 구문 블록 경계입니다 · 소속 SplitLines.
-L000467 |         } ⟦EOL⟧
-L000468 |  ⟦EOL⟧
-// 해설 L469: 함수·델리게이트 또는 객체 생성자를 호출합니다: lines.ToArray() / 호출자에게 값 또는 제어를 반환합니다: return lines.ToArray();
-L000469 |         return lines.ToArray(); ⟦EOL⟧
-// 해설 L470: 구문 블록 경계입니다 · 소속 SplitLines.
-L000470 |     } ⟦EOL⟧
-L000471 |  ⟦EOL⟧
-// 해설 L472: 선언·서명/매개변수·접근 조건입니다 · System.Text.Encoding Drilling.File.Parser.CCsvParser.GetKoreanCsvEncoding()
-L000472 |     private static Encoding GetKoreanCsvEncoding() ⟦EOL⟧
-// 해설 L473: 구문 블록 경계입니다 · 소속 GetKoreanCsvEncoding.
-L000473 |     { ⟦EOL⟧
-// 해설 L474: 함수·델리게이트 또는 객체 생성자를 호출합니다: Encoding.RegisterProvider(CodePagesEncodingProvider.Instance)
-L000474 |         Encoding.RegisterProvider(CodePagesEncodingProvider.Instance); ⟦EOL⟧
-// 해설 L475: 함수·델리게이트 또는 객체 생성자를 호출합니다: Encoding.GetEncoding(949) / 호출자에게 값 또는 제어를 반환합니다: return Encoding.GetEncoding(949);
-L000475 |         return Encoding.GetEncoding(949); ⟦EOL⟧
-// 해설 L476: 구문 블록 경계입니다 · 소속 GetKoreanCsvEncoding.
-L000476 |     } ⟦EOL⟧
-// 해설 L477: 구문 블록 경계입니다.
-L000477 | } ⟦EOL⟧
+// 해설 L324: 선언·서명/매개변수·접근 조건입니다 · string SelectString(string[])
+L000324 |         string SelectString(string[] group) ⟦EOL⟧
+// 해설 L325: 구문 블록 경계입니다 · 소속 SelectString.
+L000325 |         { ⟦EOL⟧
+// 해설 L326: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(" or ", group) / 호출자에게 값 또는 제어를 반환합니다: return string.Join(" or ", group);
+L000326 |             return string.Join(" or ", group); ⟦EOL⟧
+// 해설 L327: 구문 블록 경계입니다 · 소속 SelectString.
+L000327 |         } ⟦EOL⟧
+L000328 |  ⟦EOL⟧
+// 해설 L329: 함수·델리게이트 또는 객체 생성자를 호출합니다: requiredHeaderGroups.Select(SelectValue).Where(MatchesLength).Select(SelectString).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: requiredHeaderGroups.Select(SelectValue).Where(MatchesLength).Select(SelectString) / 함수·델리게이트 또는 객체 생성자를 호출합니다: requiredHeaderGroups.Select(SelectValue).Where(MatchesLength) / 함수·델리게이트 또는 객체 생성자를 호출합니다: requiredHeaderGroups.Select(SelectValue) / 지역 변수를 선언합니다: var missing = requiredHeaderGroups.Select(SelectValue).Where(MatchesLength).Select(SelectString).ToArray(); / 변수의 초기값을 지정합니다: missi
+L000329 |         var missing = requiredHeaderGroups.Select(SelectValue).Where(MatchesLength).Select(SelectString).ToArray(); ⟦EOL⟧
+// 해설 L330: 조건에 따라 분기합니다: if (missing.Length > 0)
+L000330 |         if (missing.Length > 0) ⟦EOL⟧
+// 해설 L331: 구문 블록 경계입니다 · 소속 CheckRequiredHeaders.
+L000331 |         { ⟦EOL⟧
+// 해설 L332: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"{tableName} validation failed. Missing column(s): {string.Join(", ", missing)}. " + $"Available: {string.Join(", ", headers)}") / 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(", ", missing) / 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(", ", headers) / 예외를 발생/전달합니다: throw new InvalidDataException($"{tableName} validation failed. Missing column(s): {string.Join(", ", missing)}. " + $"Available: {string.Join(", ", headers)}");
+L000332 |             throw new InvalidDataException($"{tableName} validation failed. Missing column(s): {string.Join(", ", missing)}. " + $"Available: {string.Join(", ", headers)}"); ⟦EOL⟧
+// 해설 L333: 구문 블록 경계입니다 · 소속 CheckRequiredHeaders.
+L000333 |         } ⟦EOL⟧
+// 해설 L334: 구문 블록 경계입니다 · 소속 CheckRequiredHeaders.
+L000334 |     } ⟦EOL⟧
+L000335 |  ⟦EOL⟧
+// 해설 L336: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000336 |     // Single decoded snapshot for large CSVs. Fields are only valid for the current ⟦EOL⟧
+// 해설 L337: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000337 |     // row. Ordinary rows use slices of the original text; quotes use the legacy parser. ⟦EOL⟧
+// 해설 L338: 타입의 구조/상속 선언입니다: internal sealed class CsvCursor
+L000338 |     internal sealed class CsvCursor ⟦EOL⟧
+// 해설 L339: 구문 블록 경계입니다.
+L000339 |     { ⟦EOL⟧
+// 해설 L340: 선언·서명/매개변수·접근 조건입니다 · string Drilling.File.Parser.CCsvParser.CsvCursor._path
+L000340 |         private readonly string _path; ⟦EOL⟧
+// 해설 L341: 선언·서명/매개변수·접근 조건입니다 · string Drilling.File.Parser.CCsvParser.CsvCursor._text
+L000341 |         private readonly string _text; ⟦EOL⟧
+// 해설 L342: 선언·서명/매개변수·접근 조건입니다 · string[] Drilling.File.Parser.CCsvParser.CsvCursor._headers
+L000342 |         private readonly string[] _headers; ⟦EOL⟧
+// 해설 L343: 선언·서명/매개변수·접근 조건입니다 · System.Range[] Drilling.File.Parser.CCsvParser.CsvCursor._fields
+L000343 |         private readonly Range[] _fields; ⟦EOL⟧
+// 해설 L344: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.List<string>? Drilling.File.Parser.CCsvParser.CsvCursor._quoted
+L000344 |         private List<string>? _quoted; ⟦EOL⟧
+// 해설 L345: 선언·서명/매개변수·접근 조건입니다 · int Drilling.File.Parser.CCsvParser.CsvCursor._next
+L000345 |         private int _next; ⟦EOL⟧
+// 해설 L346: 선언·서명/매개변수·접근 조건입니다 · int Drilling.File.Parser.CCsvParser.CsvCursor._start
+L000346 |         private int _start; ⟦EOL⟧
+// 해설 L347: 선언·서명/매개변수·접근 조건입니다 · int Drilling.File.Parser.CCsvParser.CsvCursor._length
+L000347 |         private int _length; ⟦EOL⟧
+// 해설 L348: 선언·서명/매개변수·접근 조건입니다 · int Drilling.File.Parser.CCsvParser.CsvCursor._count
+L000348 |         private int _count; ⟦EOL⟧
+// 해설 L349: 선언·서명/매개변수·접근 조건입니다 · int Drilling.File.Parser.CCsvParser.CsvCursor.LineNumber
+L000349 |         public int LineNumber { get; private set; } ⟦EOL⟧
+L000350 |  ⟦EOL⟧
+// 해설 L351: 선언·서명/매개변수·접근 조건입니다 · Drilling.File.Parser.CCsvParser.CsvCursor.CsvCursor(string, string, System.Collections.Generic.IEnumerable<System.Collections.Generic.IEnumerable<string>>)
+L000351 |         public CsvCursor(string path, string tableName, IEnumerable<IEnumerable<string>> requiredHeaderGroups) ⟦EOL⟧
+// 해설 L352: 구문 블록 경계입니다 · 소속 .ctor.
+L000352 |         { ⟦EOL⟧
+// 해설 L353: 값을 대상에 대입합니다: _path = path
+L000353 |             _path = path; ⟦EOL⟧
+// 해설 L354: 값을 대상에 대입합니다: _text = ReadCsvText(path) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadCsvText(path)
+L000354 |             _text = ReadCsvText(path); ⟦EOL⟧
+// 해설 L355: 함수·델리게이트 또는 객체 생성자를 호출합니다: NextLine() / 지역 변수를 선언합니다: var first = NextLine(); / 변수의 초기값을 지정합니다: first = NextLine()
+L000355 |             var first = NextLine(); ⟦EOL⟧
+// 해설 L356: 값을 대상에 대입합니다: _headers = first.IsWhiteSpace() ? [] : ParseLine(first.ToString(), path, 1).Select(h => h.Trim()).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: first.IsWhiteSpace() / 함수·델리게이트 또는 객체 생성자를 호출합니다: ParseLine(first.ToString(), path, 1).Select(h => h.Trim()).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: ParseLine(first.ToString(), path, 1).Select(h => h.Trim()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ParseLine(first.ToString(), path, 1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: first.ToString() / 함수·델리게이트 또는 객체 생성자를 호출합니다: h.Trim() / 조건에 따라 결과식을 선택합니다: first.IsWhi
+L000356 |             _headers = first.IsWhiteSpace() ? [] : ParseLine(first.ToString(), path, 1).Select(h => h.Trim()).ToArray(); ⟦EOL⟧
+// 해설 L357: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000357 |             // Match ReadHeaders + ValidateRequiredHeaders + Read, including which ⟦EOL⟧
+// 해설 L358: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000358 |             // diagnostic wins when a header is both incomplete and malformed. ⟦EOL⟧
+// 해설 L359: 함수·델리게이트 또는 객체 생성자를 호출합니다: _headers.Where(h => !string.IsNullOrWhiteSpace(h)).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: _headers.Where(h => !string.IsNullOrWhiteSpace(h)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(h) / 지역 변수를 선언합니다: var named = _headers.Where(h => !string.IsNullOrWhiteSpace(h)).ToArray(); / 변수의 초기값을 지정합니다: named = _headers.Where(h => !string.IsNullOrWhiteSpace(h)).ToArray()
+L000359 |             var named = _headers.Where(h => !string.IsNullOrWhiteSpace(h)).ToArray(); ⟦EOL⟧
+// 해설 L360: 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateHeaders(path, named)
+L000360 |             ValidateHeaders(path, named); ⟦EOL⟧
+// 해설 L361: 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckRequiredHeaders(named, tableName, requiredHeaderGroups)
+L000361 |             CheckRequiredHeaders(named, tableName, requiredHeaderGroups); ⟦EOL⟧
+// 해설 L362: 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateHeaders(path, _headers)
+L000362 |             ValidateHeaders(path, _headers); ⟦EOL⟧
+// 해설 L363: 값을 대상에 대입합니다: _fields = new Range[_headers.Length + 1]
+L000363 |             _fields = new Range[_headers.Length + 1]; // ignore surplus fields ⟦EOL⟧
+// 해설 L364: 구문 블록 경계입니다 · 소속 .ctor.
+L000364 |         } ⟦EOL⟧
+L000365 |  ⟦EOL⟧
+// 해설 L366: 선언·서명/매개변수·접근 조건입니다 · int Drilling.File.Parser.CCsvParser.CsvCursor.Column(string)
+L000366 |         public int Column(string name) => ⟦EOL⟧
+// 해설 L367: 함수·델리게이트 또는 객체 생성자를 호출합니다: Array.FindIndex(_headers, h => h.Equals(name, StringComparison.OrdinalIgnoreCase)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: h.Equals(name, StringComparison.OrdinalIgnoreCase)
+L000367 |             Array.FindIndex(_headers, h => h.Equals(name, StringComparison.OrdinalIgnoreCase)); ⟦EOL⟧
+L000368 |  ⟦EOL⟧
+// 해설 L369: 선언·서명/매개변수·접근 조건입니다 · System.ReadOnlySpan<char> Drilling.File.Parser.CCsvParser.CsvCursor.NextLine()
+L000369 |         private ReadOnlySpan<char> NextLine() ⟦EOL⟧
+// 해설 L370: 구문 블록 경계입니다 · 소속 NextLine.
+L000370 |         { ⟦EOL⟧
+// 해설 L371: 선언·서명/매개변수·접근 조건입니다 · System.ReadOnlySpan<char> Drilling.File.Parser.CCsvParser.CsvCursor.NextLine()
+L000371 |             LineNumber++; ⟦EOL⟧
+// 해설 L372: 값을 대상에 대입합니다: _start = _next
+L000372 |             _start = _next; ⟦EOL⟧
+// 해설 L373: 함수·델리게이트 또는 객체 생성자를 호출합니다: _text.AsSpan(_start) / 지역 변수를 선언합니다: var remaining = _text.AsSpan(_start); / 변수의 초기값을 지정합니다: remaining = _text.AsSpan(_start)
+L000373 |             var remaining = _text.AsSpan(_start); ⟦EOL⟧
+// 해설 L374: 함수·델리게이트 또는 객체 생성자를 호출합니다: remaining.IndexOfAny('\r', '\n') / 지역 변수를 선언합니다: var end = remaining.IndexOfAny('\r', '\n'); / 변수의 초기값을 지정합니다: end = remaining.IndexOfAny('\r', '\n')
+L000374 |             var end = remaining.IndexOfAny('\r', '\n'); ⟦EOL⟧
+// 해설 L375: 조건에 따라 분기합니다: if (end < 0)
+L000375 |             if (end < 0) ⟦EOL⟧
+// 해설 L376: 구문 블록 경계입니다 · 소속 NextLine.
+L000376 |             { ⟦EOL⟧
+// 해설 L377: 값을 대상에 대입합니다: _next = _text.Length
+L000377 |                 _next = _text.Length; ⟦EOL⟧
+// 해설 L378: 호출자에게 값 또는 제어를 반환합니다: return remaining;
+L000378 |                 return remaining; ⟦EOL⟧
+// 해설 L379: 구문 블록 경계입니다 · 소속 NextLine.
+L000379 |             } ⟦EOL⟧
+// 해설 L380: 복합 대입 또는 이벤트 구독/해지 표현입니다: _next += end + 1
+L000380 |             _next += end + 1; ⟦EOL⟧
+// 해설 L381: 조건에 따라 분기합니다: if (remaining[end] == '\r' && _next < _text.Length && _text[_next] == '\n')
+L000381 |             if (remaining[end] == '\r' && _next < _text.Length && _text[_next] == '\n') _next++; ⟦EOL⟧
+// 해설 L382: 호출자에게 값 또는 제어를 반환합니다: return remaining[..end];
+L000382 |             return remaining[..end]; ⟦EOL⟧
+// 해설 L383: 구문 블록 경계입니다 · 소속 NextLine.
+L000383 |         } ⟦EOL⟧
+L000384 |  ⟦EOL⟧
+// 해설 L385: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.File.Parser.CCsvParser.CsvCursor.Read()
+L000385 |         public bool Read() ⟦EOL⟧
+// 해설 L386: 구문 블록 경계입니다 · 소속 Read.
+L000386 |         { ⟦EOL⟧
+// 해설 L387: 조건을 먼저 확인하며 반복합니다: while (_next < _text.Length)
+L000387 |             while (_next < _text.Length) ⟦EOL⟧
+// 해설 L388: 구문 블록 경계입니다 · 소속 Read.
+L000388 |             { ⟦EOL⟧
+// 해설 L389: 함수·델리게이트 또는 객체 생성자를 호출합니다: NextLine() / 지역 변수를 선언합니다: var line = NextLine(); / 변수의 초기값을 지정합니다: line = NextLine()
+L000389 |                 var line = NextLine(); ⟦EOL⟧
+// 해설 L390: 함수·델리게이트 또는 객체 생성자를 호출합니다: line.IsWhiteSpace() / 다음 반복으로 진행합니다: continue; / 조건에 따라 분기합니다: if (line.IsWhiteSpace())
+L000390 |                 if (line.IsWhiteSpace()) continue; ⟦EOL⟧
+// 해설 L391: 값을 대상에 대입합니다: _length = line.Length
+L000391 |                 _length = line.Length; ⟦EOL⟧
+// 해설 L392: 값을 대상에 대입합니다: _quoted = line.Contains('"') ? ParseLine(line.ToString(), _path, LineNumber) : null / 함수·델리게이트 또는 객체 생성자를 호출합니다: line.Contains('"') / 함수·델리게이트 또는 객체 생성자를 호출합니다: ParseLine(line.ToString(), _path, LineNumber) / 함수·델리게이트 또는 객체 생성자를 호출합니다: line.ToString() / 조건에 따라 결과식을 선택합니다: line.Contains('"') ? ParseLine(line.ToString(), _path, LineNumber) : null
+L000392 |                 _quoted = line.Contains('"') ? ParseLine(line.ToString(), _path, LineNumber) : null; ⟦EOL⟧
+// 해설 L393: 값을 대상에 대입합니다: _count = _quoted?.Count ?? line.Split(_fields, ',') / 함수·델리게이트 또는 객체 생성자를 호출합니다: line.Split(_fields, ',')
+L000393 |                 _count = _quoted?.Count ?? line.Split(_fields, ','); ⟦EOL⟧
+// 해설 L394: 호출자에게 값 또는 제어를 반환합니다: return true;
+L000394 |                 return true; ⟦EOL⟧
+// 해설 L395: 구문 블록 경계입니다 · 소속 Read.
+L000395 |             } ⟦EOL⟧
+// 해설 L396: 호출자에게 값 또는 제어를 반환합니다: return false;
+L000396 |             return false; ⟦EOL⟧
+// 해설 L397: 구문 블록 경계입니다 · 소속 Read.
+L000397 |         } ⟦EOL⟧
+L000398 |  ⟦EOL⟧
+// 해설 L399: 선언·서명/매개변수·접근 조건입니다 · System.ReadOnlySpan<char> Drilling.File.Parser.CCsvParser.CsvCursor.Field(int)
+L000399 |         public ReadOnlySpan<char> Field(int column) ⟦EOL⟧
+// 해설 L400: 구문 블록 경계입니다 · 소속 Field.
+L000400 |         { ⟦EOL⟧
+// 해설 L401: 조건에 따라 분기합니다: if ((uint)column >= (uint)_count) / 호출자에게 값 또는 제어를 반환합니다: return default;
+L000401 |             if ((uint)column >= (uint)_count) return default; ⟦EOL⟧
+// 해설 L402: 조건에 따라 분기합니다: if (_quoted is not null) / 호출자에게 값 또는 제어를 반환합니다: return _quoted[column];
+L000402 |             if (_quoted is not null) return _quoted[column]; ⟦EOL⟧
+// 해설 L403: 함수·델리게이트 또는 객체 생성자를 호출합니다: _text.AsSpan(_start, _length) / 호출자에게 값 또는 제어를 반환합니다: return _text.AsSpan(_start, _length)[_fields[column]];
+L000403 |             return _text.AsSpan(_start, _length)[_fields[column]]; ⟦EOL⟧
+// 해설 L404: 구문 블록 경계입니다 · 소속 Field.
+L000404 |         } ⟦EOL⟧
+// 해설 L405: 구문 블록 경계입니다.
+L000405 |     } ⟦EOL⟧
+L000406 |  ⟦EOL⟧
+// 해설 L407: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyDictionary<string, string> Drilling.File.Parser.CCsvParser.GetExtra(System.Collections.Generic.IReadOnlyDictionary<string, string>, System.Collections.Generic.IEnumerable<str
+L000407 |     public static IReadOnlyDictionary<string, string> GetExtra(IReadOnlyDictionary<string, string> row, IEnumerable<string> knownHeaders) ⟦EOL⟧
+// 해설 L408: 구문 블록 경계입니다 · 소속 GetExtra.
+L000408 |     { ⟦EOL⟧
+// 해설 L409: 함수·델리게이트 또는 객체 생성자를 호출합니다: new HashSet<string>(knownHeaders, StringComparer.OrdinalIgnoreCase) / 지역 변수를 선언합니다: var known = new HashSet<string>(knownHeaders, StringComparer.OrdinalIgnoreCase); / 변수의 초기값을 지정합니다: known = new HashSet<string>(knownHeaders, StringComparer.OrdinalIgnoreCase)
+L000409 |         var known = new HashSet<string>(knownHeaders, StringComparer.OrdinalIgnoreCase); ⟦EOL⟧
+// 해설 L410: 선언·서명/매개변수·접근 조건입니다 · bool ShouldIncludeItem(System.Collections.Generic.KeyValuePair<string, string>)
+L000410 |         bool ShouldIncludeItem(global::System.Collections.Generic.KeyValuePair<string, string> item) ⟦EOL⟧
+// 해설 L411: 구문 블록 경계입니다 · 소속 ShouldIncludeItem.
+L000411 |         { ⟦EOL⟧
+// 해설 L412: 함수·델리게이트 또는 객체 생성자를 호출합니다: known.Contains(item.Key) / 호출자에게 값 또는 제어를 반환합니다: return !known.Contains(item.Key);
+L000412 |             return !known.Contains(item.Key); ⟦EOL⟧
+// 해설 L413: 구문 블록 경계입니다 · 소속 ShouldIncludeItem.
+L000413 |         } ⟦EOL⟧
+L000414 |  ⟦EOL⟧
+// 해설 L415: 선언·서명/매개변수·접근 조건입니다 · string SelectKey(System.Collections.Generic.KeyValuePair<string, string>)
+L000415 |         string SelectKey(global::System.Collections.Generic.KeyValuePair<string, string> item) ⟦EOL⟧
+// 해설 L416: 구문 블록 경계입니다 · 소속 SelectKey.
+L000416 |         { ⟦EOL⟧
+// 해설 L417: 호출자에게 값 또는 제어를 반환합니다: return item.Key;
+L000417 |             return item.Key; ⟦EOL⟧
+// 해설 L418: 구문 블록 경계입니다 · 소속 SelectKey.
+L000418 |         } ⟦EOL⟧
+L000419 |  ⟦EOL⟧
+// 해설 L420: 선언·서명/매개변수·접근 조건입니다 · string SelectValue(System.Collections.Generic.KeyValuePair<string, string>)
+L000420 |         string SelectValue(global::System.Collections.Generic.KeyValuePair<string, string> item) ⟦EOL⟧
+// 해설 L421: 구문 블록 경계입니다 · 소속 SelectValue.
+L000421 |         { ⟦EOL⟧
+// 해설 L422: 호출자에게 값 또는 제어를 반환합니다: return item.Value;
+L000422 |             return item.Value; ⟦EOL⟧
+// 해설 L423: 구문 블록 경계입니다 · 소속 SelectValue.
+L000423 |         } ⟦EOL⟧
+L000424 |  ⟦EOL⟧
+// 해설 L425: 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Where(ShouldIncludeItem).ToDictionary(SelectKey, SelectValue, StringComparer.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Where(ShouldIncludeItem) / 호출자에게 값 또는 제어를 반환합니다: return row.Where(ShouldIncludeItem).ToDictionary(SelectKey, SelectValue, StringComparer.OrdinalIgnoreCase);
+L000425 |         return row.Where(ShouldIncludeItem).ToDictionary(SelectKey, SelectValue, StringComparer.OrdinalIgnoreCase); ⟦EOL⟧
+// 해설 L426: 구문 블록 경계입니다 · 소속 GetExtra.
+L000426 |     } ⟦EOL⟧
+L000427 |  ⟦EOL⟧
+// 해설 L428: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.List<string> Drilling.File.Parser.CCsvParser.ParseLine(string, string, int)
+L000428 |     private static List<string> ParseLine(string line, string path, int lineNo) ⟦EOL⟧
+// 해설 L429: 구문 블록 경계입니다 · 소속 ParseLine.
+L000429 |     { ⟦EOL⟧
+// 해설 L430: 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<string>() / 지역 변수를 선언합니다: var fields = new List<string>(); / 변수의 초기값을 지정합니다: fields = new List<string>()
+L000430 |         var fields = new List<string>(); ⟦EOL⟧
+// 해설 L431: 함수·델리게이트 또는 객체 생성자를 호출합니다: new StringBuilder() / 지역 변수를 선언합니다: var value = new StringBuilder(); / 변수의 초기값을 지정합니다: value = new StringBuilder()
+L000431 |         var value = new StringBuilder(); ⟦EOL⟧
+// 해설 L432: 지역 변수를 선언합니다: var inQuotes = false; / 변수의 초기값을 지정합니다: inQuotes = false
+L000432 |         var inQuotes = false; ⟦EOL⟧
+// 해설 L433: 초기화·조건·증감이 있는 반복입니다: for (var index = 0; index < line.Length; index++) / 변수의 초기값을 지정합니다: index = 0
+L000433 |         for (var index = 0; index < line.Length; index++) ⟦EOL⟧
+// 해설 L434: 구문 블록 경계입니다 · 소속 ParseLine.
+L000434 |         { ⟦EOL⟧
+// 해설 L435: 지역 변수를 선언합니다: var current = line[index]; / 변수의 초기값을 지정합니다: current = line[index]
+L000435 |             var current = line[index]; ⟦EOL⟧
+// 해설 L436: 조건에 따라 분기합니다: if (current == '"')
+L000436 |             if (current == '"') ⟦EOL⟧
+// 해설 L437: 구문 블록 경계입니다 · 소속 ParseLine.
+L000437 |             { ⟦EOL⟧
+// 해설 L438: 조건에 따라 분기합니다: if (inQuotes && index + 1 < line.Length && line[index + 1] == '"')
+L000438 |                 if (inQuotes && index + 1 < line.Length && line[index + 1] == '"') ⟦EOL⟧
+// 해설 L439: 구문 블록 경계입니다 · 소속 ParseLine.
+L000439 |                 { ⟦EOL⟧
+// 해설 L440: 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Append('"')
+L000440 |                     value.Append('"'); ⟦EOL⟧
+// 해설 L441: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.List<string> Drilling.File.Parser.CCsvParser.ParseLine(string, string, int)
+L000441 |                     index++; ⟦EOL⟧
+// 해설 L442: 구문 블록 경계입니다 · 소속 ParseLine.
+L000442 |                 } ⟦EOL⟧
+// 해설 L443: 앞 조건이 거짓인 경로입니다: else
+L000443 |                 else ⟦EOL⟧
+// 해설 L444: 구문 블록 경계입니다 · 소속 ParseLine.
+L000444 |                 { ⟦EOL⟧
+// 해설 L445: 값을 대상에 대입합니다: inQuotes = !inQuotes
+L000445 |                     inQuotes = !inQuotes; ⟦EOL⟧
+// 해설 L446: 구문 블록 경계입니다 · 소속 ParseLine.
+L000446 |                 } ⟦EOL⟧
+// 해설 L447: 구문 블록 경계입니다 · 소속 ParseLine.
+L000447 |             } ⟦EOL⟧
+// 해설 L448: 앞 조건이 거짓인 경로입니다: else / 조건에 따라 분기합니다: if (current == ',' && !inQuotes)
+L000448 |             else if (current == ',' && !inQuotes) ⟦EOL⟧
+// 해설 L449: 구문 블록 경계입니다 · 소속 ParseLine.
+L000449 |             { ⟦EOL⟧
+// 해설 L450: 함수·델리게이트 또는 객체 생성자를 호출합니다: fields.Add(value.ToString()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: value.ToString()
+L000450 |                 fields.Add(value.ToString()); ⟦EOL⟧
+// 해설 L451: 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Clear()
+L000451 |                 value.Clear(); ⟦EOL⟧
+// 해설 L452: 구문 블록 경계입니다 · 소속 ParseLine.
+L000452 |             } ⟦EOL⟧
+// 해설 L453: 앞 조건이 거짓인 경로입니다: else
+L000453 |             else ⟦EOL⟧
+// 해설 L454: 구문 블록 경계입니다 · 소속 ParseLine.
+L000454 |             { ⟦EOL⟧
+// 해설 L455: 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Append(current)
+L000455 |                 value.Append(current); ⟦EOL⟧
+// 해설 L456: 구문 블록 경계입니다 · 소속 ParseLine.
+L000456 |             } ⟦EOL⟧
+// 해설 L457: 구문 블록 경계입니다 · 소속 ParseLine.
+L000457 |         } ⟦EOL⟧
+L000458 |  ⟦EOL⟧
+// 해설 L459: 함수·델리게이트 또는 객체 생성자를 호출합니다: fields.Add(value.ToString()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: value.ToString()
+L000459 |         fields.Add(value.ToString()); ⟦EOL⟧
+// 해설 L460: 조건에 따라 분기합니다: if (inQuotes)
+L000460 |         if (inQuotes) ⟦EOL⟧
+// 해설 L461: 구문 블록 경계입니다 · 소속 ParseLine.
+L000461 |         { ⟦EOL⟧
+// 해설 L462: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"CSV validation failed. {Path.GetFileName(path)} row {lineNo} has an unterminated quoted value.") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetFileName(path) / 예외를 발생/전달합니다: throw new InvalidDataException($"CSV validation failed. {Path.GetFileName(path)} row {lineNo} has an unterminated quoted value.");
+L000462 |             throw new InvalidDataException($"CSV validation failed. {Path.GetFileName(path)} row {lineNo} has an unterminated quoted value."); ⟦EOL⟧
+// 해설 L463: 구문 블록 경계입니다 · 소속 ParseLine.
+L000463 |         } ⟦EOL⟧
+L000464 |  ⟦EOL⟧
+// 해설 L465: 호출자에게 값 또는 제어를 반환합니다: return fields;
+L000465 |         return fields; ⟦EOL⟧
+// 해설 L466: 구문 블록 경계입니다 · 소속 ParseLine.
+L000466 |     } ⟦EOL⟧
+L000467 |  ⟦EOL⟧
+// 해설 L468: 선언·서명/매개변수·접근 조건입니다 · void Drilling.File.Parser.CCsvParser.ValidateHeaders(string, System.Collections.Generic.IReadOnlyList<string>)
+L000468 |     private static void ValidateHeaders(string path, IReadOnlyList<string> headers) ⟦EOL⟧
+// 해설 L469: 구문 블록 경계입니다 · 소속 ValidateHeaders.
+L000469 |     { ⟦EOL⟧
+// 해설 L470: 함수·델리게이트 또는 객체 생성자를 호출합니다: headers.Select((header, index) => new { Header = header, Index = index + 1 }).Where(item => string.IsNullOrWhiteSpace(item.Header)).Select(item => item.Index).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: headers.Select((header, index) => new { Header = header, Index = index + 1 }).Where(item => string.IsNullOrWhiteSpace(item.Header)).Select(item => item.Index) / 함수·델리게이트 또는 객체 생성자를 호출합니다: headers.Select((header, index) => new { Header = header, Index = index + 1 }).Where(item => string.IsNullOrWhiteSpace(item.Head
+L000470 |         var emptyIndexes = headers.Select((header, index) => new { Header = header, Index = index + 1 }).Where(item => string.IsNullOrWhiteSpace(item.Header)).Select(item => item.Index).ToArray(); ⟦EOL⟧
+// 해설 L471: 조건에 따라 분기합니다: if (emptyIndexes.Length > 0)
+L000471 |         if (emptyIndexes.Length > 0) ⟦EOL⟧
+// 해설 L472: 구문 블록 경계입니다 · 소속 ValidateHeaders.
+L000472 |         { ⟦EOL⟧
+// 해설 L473: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"CSV validation failed. {Path.GetFileName(path)} header column cannot be empty. Column(s): {string.Join(", ", emptyIndexes)}") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetFileName(path) / 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(", ", emptyIndexes) / 예외를 발생/전달합니다: throw new InvalidDataException($"CSV validation failed. {Path.GetFileName(path)} header column cannot be empty. Column(s): {string.Join(", ", emptyIndexes)}");
+L000473 |             throw new InvalidDataException($"CSV validation failed. {Path.GetFileName(path)} header column cannot be empty. Column(s): {string.Join(", ", emptyIndexes)}"); ⟦EOL⟧
+// 해설 L474: 구문 블록 경계입니다 · 소속 ValidateHeaders.
+L000474 |         } ⟦EOL⟧
+L000475 |  ⟦EOL⟧
+// 해설 L476: 선언·서명/매개변수·접근 조건입니다 · bool ShouldIncludeItem(System.Linq.IGrouping<string, string>)
+L000476 |         bool ShouldIncludeItem(global::System.Linq.IGrouping<string, string> group) ⟦EOL⟧
+// 해설 L477: 구문 블록 경계입니다 · 소속 ShouldIncludeItem.
+L000477 |         { ⟦EOL⟧
+// 해설 L478: 함수·델리게이트 또는 객체 생성자를 호출합니다: group.Count() / 호출자에게 값 또는 제어를 반환합니다: return group.Count() > 1;
+L000478 |             return group.Count() > 1; ⟦EOL⟧
+// 해설 L479: 구문 블록 경계입니다 · 소속 ShouldIncludeItem.
+L000479 |         } ⟦EOL⟧
+L000480 |  ⟦EOL⟧
+// 해설 L481: 선언·서명/매개변수·접근 조건입니다 · string SelectItem(System.Linq.IGrouping<string, string>)
+L000481 |         string SelectItem(global::System.Linq.IGrouping<string, string> group) ⟦EOL⟧
+// 해설 L482: 구문 블록 경계입니다 · 소속 SelectItem.
+L000482 |         { ⟦EOL⟧
+// 해설 L483: 함수·델리게이트 또는 객체 생성자를 호출합니다: group.First() / 호출자에게 값 또는 제어를 반환합니다: return group.First();
+L000483 |             return group.First(); ⟦EOL⟧
+// 해설 L484: 구문 블록 경계입니다 · 소속 SelectItem.
+L000484 |         } ⟦EOL⟧
+L000485 |  ⟦EOL⟧
+// 해설 L486: 함수·델리게이트 또는 객체 생성자를 호출합니다: headers.GroupBy(NormalizeHeader, StringComparer.OrdinalIgnoreCase).Where(ShouldIncludeItem).Select(SelectItem).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: headers.GroupBy(NormalizeHeader, StringComparer.OrdinalIgnoreCase).Where(ShouldIncludeItem).Select(SelectItem) / 함수·델리게이트 또는 객체 생성자를 호출합니다: headers.GroupBy(NormalizeHeader, StringComparer.OrdinalIgnoreCase).Where(ShouldIncludeItem) / 함수·델리게이트 또는 객체 생성자를 호출합니다: headers.GroupBy(NormalizeHeader, StringComparer.OrdinalIgnoreCase) / 지역 변수를 선언합니다: var duplicatedHeade
+L000486 |         var duplicatedHeaders = headers.GroupBy(NormalizeHeader, StringComparer.OrdinalIgnoreCase).Where(ShouldIncludeItem).Select(SelectItem).ToArray(); ⟦EOL⟧
+// 해설 L487: 조건에 따라 분기합니다: if (duplicatedHeaders.Length > 0)
+L000487 |         if (duplicatedHeaders.Length > 0) ⟦EOL⟧
+// 해설 L488: 구문 블록 경계입니다 · 소속 ValidateHeaders.
+L000488 |         { ⟦EOL⟧
+// 해설 L489: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"CSV validation failed. {Path.GetFileName(path)} has duplicated header(s): {string.Join(", ", duplicatedHeaders)}") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetFileName(path) / 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(", ", duplicatedHeaders) / 예외를 발생/전달합니다: throw new InvalidDataException($"CSV validation failed. {Path.GetFileName(path)} has duplicated header(s): {string.Join(", ", duplicatedHeaders)}");
+L000489 |             throw new InvalidDataException($"CSV validation failed. {Path.GetFileName(path)} has duplicated header(s): {string.Join(", ", duplicatedHeaders)}"); ⟦EOL⟧
+// 해설 L490: 구문 블록 경계입니다 · 소속 ValidateHeaders.
+L000490 |         } ⟦EOL⟧
+// 해설 L491: 구문 블록 경계입니다 · 소속 ValidateHeaders.
+L000491 |     } ⟦EOL⟧
+L000492 |  ⟦EOL⟧
+// 해설 L493: 선언·서명/매개변수·접근 조건입니다 · string Drilling.File.Parser.CCsvParser.Escape(string)
+L000493 |     private static string Escape(string value) ⟦EOL⟧
+// 해설 L494: 구문 블록 경계입니다 · 소속 Escape.
+L000494 |     { ⟦EOL⟧
+// 해설 L495: 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Contains(',') / 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Contains('"') / 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Contains('\r') / 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Contains('\n') / 조건에 따라 분기합니다: if (!value.Contains(',') && !value.Contains('"') && !value.Contains('\r') && !value.Contains('\n'))
+L000495 |         if (!value.Contains(',') && !value.Contains('"') && !value.Contains('\r') && !value.Contains('\n')) ⟦EOL⟧
+// 해설 L496: 구문 블록 경계입니다 · 소속 Escape.
+L000496 |         { ⟦EOL⟧
+// 해설 L497: 호출자에게 값 또는 제어를 반환합니다: return value;
+L000497 |             return value; ⟦EOL⟧
+// 해설 L498: 구문 블록 경계입니다 · 소속 Escape.
+L000498 |         } ⟦EOL⟧
+L000499 |  ⟦EOL⟧
+// 해설 L500: 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Replace("\"", "\"\"") / 호출자에게 값 또는 제어를 반환합니다: return $"\"{value.Replace("\"", "\"\"")}\"";
+L000500 |         return $"\"{value.Replace("\"", "\"\"")}\""; ⟦EOL⟧
+// 해설 L501: 구문 블록 경계입니다 · 소속 Escape.
+L000501 |     } ⟦EOL⟧
+L000502 |  ⟦EOL⟧
+// 해설 L503: 선언·서명/매개변수·접근 조건입니다 · string Drilling.File.Parser.CCsvParser.NormalizeHeader(string)
+L000503 |     private static string NormalizeHeader(string value) ⟦EOL⟧
+// 해설 L504: 구문 블록 경계입니다 · 소속 NormalizeHeader.
+L000504 |     { ⟦EOL⟧
+// 해설 L505: 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim().ToUpperInvariant() / 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim() / 호출자에게 값 또는 제어를 반환합니다: return value.Trim().ToUpperInvariant();
+L000505 |         return value.Trim().ToUpperInvariant(); ⟦EOL⟧
+// 해설 L506: 구문 블록 경계입니다 · 소속 NormalizeHeader.
+L000506 |     } ⟦EOL⟧
+L000507 |  ⟦EOL⟧
+// 해설 L508: 선언·서명/매개변수·접근 조건입니다 · string Drilling.File.Parser.CCsvParser.ReadCsvText(string)
+L000508 |     private static string ReadCsvText(string path) ⟦EOL⟧
+// 해설 L509: 구문 블록 경계입니다 · 소속 ReadCsvText.
+L000509 |     { ⟦EOL⟧
+// 해설 L510: 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(path) / 지역 변수를 선언합니다: var bytes = System.IO.File.ReadAllBytes(path); / 변수의 초기값을 지정합니다: bytes = System.IO.File.ReadAllBytes(path)
+L000510 |         var bytes = System.IO.File.ReadAllBytes(path); ⟦EOL⟧
+// 해설 L511: 조건에 따라 분기합니다: if (bytes.Length == 0)
+L000511 |         if (bytes.Length == 0) ⟦EOL⟧
+// 해설 L512: 구문 블록 경계입니다 · 소속 ReadCsvText.
+L000512 |         { ⟦EOL⟧
+// 해설 L513: 호출자에게 값 또는 제어를 반환합니다: return "";
+L000513 |             return ""; ⟦EOL⟧
+// 해설 L514: 구문 블록 경계입니다 · 소속 ReadCsvText.
+L000514 |         } ⟦EOL⟧
+L000515 |  ⟦EOL⟧
+// 해설 L516: 함수·델리게이트 또는 객체 생성자를 호출합니다: HasUtf8Bom(bytes) / 조건에 따라 분기합니다: if (HasUtf8Bom(bytes))
+L000516 |         if (HasUtf8Bom(bytes)) ⟦EOL⟧
+// 해설 L517: 구문 블록 경계입니다 · 소속 ReadCsvText.
+L000517 |         { ⟦EOL⟧
+// 해설 L518: 함수·델리게이트 또는 객체 생성자를 호출합니다: StrictUtf8Encoding.GetString(bytes, Utf8BomLength, bytes.Length - Utf8BomLength) / 호출자에게 값 또는 제어를 반환합니다: return StrictUtf8Encoding.GetString(bytes, Utf8BomLength, bytes.Length - Utf8BomLength);
+L000518 |             return StrictUtf8Encoding.GetString(bytes, Utf8BomLength, bytes.Length - Utf8BomLength); ⟦EOL⟧
+// 해설 L519: 구문 블록 경계입니다 · 소속 ReadCsvText.
+L000519 |         } ⟦EOL⟧
+L000520 |  ⟦EOL⟧
+// 해설 L521: 예외 처리 범위입니다: try
+L000521 |         try ⟦EOL⟧
+// 해설 L522: 구문 블록 경계입니다 · 소속 ReadCsvText.
+L000522 |         { ⟦EOL⟧
+// 해설 L523: 함수·델리게이트 또는 객체 생성자를 호출합니다: StrictUtf8Encoding.GetString(bytes) / 호출자에게 값 또는 제어를 반환합니다: return StrictUtf8Encoding.GetString(bytes);
+L000523 |             return StrictUtf8Encoding.GetString(bytes); ⟦EOL⟧
+// 해설 L524: 구문 블록 경계입니다 · 소속 ReadCsvText.
+L000524 |         } ⟦EOL⟧
+// 해설 L525: 지정 예외를 처리합니다: catch (DecoderFallbackException)
+L000525 |         catch (DecoderFallbackException) ⟦EOL⟧
+// 해설 L526: 구문 블록 경계입니다 · 소속 ReadCsvText.
+L000526 |         { ⟦EOL⟧
+// 해설 L527: 함수·델리게이트 또는 객체 생성자를 호출합니다: KoreanCsvEncoding.Value.GetString(bytes) / 호출자에게 값 또는 제어를 반환합니다: return KoreanCsvEncoding.Value.GetString(bytes);
+L000527 |             return KoreanCsvEncoding.Value.GetString(bytes); ⟦EOL⟧
+// 해설 L528: 구문 블록 경계입니다 · 소속 ReadCsvText.
+L000528 |         } ⟦EOL⟧
+// 해설 L529: 구문 블록 경계입니다 · 소속 ReadCsvText.
+L000529 |     } ⟦EOL⟧
+L000530 |  ⟦EOL⟧
+// 해설 L531: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.File.Parser.CCsvParser.HasUtf8Bom(System.Collections.Generic.IReadOnlyList<byte>)
+L000531 |     private static bool HasUtf8Bom(IReadOnlyList<byte> bytes) ⟦EOL⟧
+// 해설 L532: 구문 블록 경계입니다 · 소속 HasUtf8Bom.
+L000532 |     { ⟦EOL⟧
+// 해설 L533: 호출자에게 값 또는 제어를 반환합니다: return bytes.Count >= Utf8BomLength && bytes[0] == 0xEF && bytes[1] == 0xBB && bytes[2] == 0xBF;
+L000533 |         return bytes.Count >= Utf8BomLength && bytes[0] == 0xEF && bytes[1] == 0xBB && bytes[2] == 0xBF; ⟦EOL⟧
+// 해설 L534: 구문 블록 경계입니다 · 소속 HasUtf8Bom.
+L000534 |     } ⟦EOL⟧
+L000535 |  ⟦EOL⟧
+// 해설 L536: 선언·서명/매개변수·접근 조건입니다 · string[] Drilling.File.Parser.CCsvParser.SplitLines(string)
+L000536 |     private static string[] SplitLines(string text) ⟦EOL⟧
+// 해설 L537: 구문 블록 경계입니다 · 소속 SplitLines.
+L000537 |     { ⟦EOL⟧
+// 해설 L538: 함수·델리게이트 또는 객체 생성자를 호출합니다: new StringReader(text) / 정리할 자원을 선언합니다: using var reader = new StringReader(text); / 변수의 초기값을 지정합니다: reader = new StringReader(text)
+L000538 |         using var reader = new StringReader(text); ⟦EOL⟧
+// 해설 L539: 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<string>() / 지역 변수를 선언합니다: var lines = new List<string>(); / 변수의 초기값을 지정합니다: lines = new List<string>()
+L000539 |         var lines = new List<string>(); ⟦EOL⟧
+// 해설 L540: 함수·델리게이트 또는 객체 생성자를 호출합니다: reader.ReadLine() / 조건을 먼저 확인하며 반복합니다: while (reader.ReadLine() is { } line)
+L000540 |         while (reader.ReadLine() is { } line) ⟦EOL⟧
+// 해설 L541: 구문 블록 경계입니다 · 소속 SplitLines.
+L000541 |         { ⟦EOL⟧
+// 해설 L542: 함수·델리게이트 또는 객체 생성자를 호출합니다: lines.Add(line)
+L000542 |             lines.Add(line); ⟦EOL⟧
+// 해설 L543: 구문 블록 경계입니다 · 소속 SplitLines.
+L000543 |         } ⟦EOL⟧
+L000544 |  ⟦EOL⟧
+// 해설 L545: 함수·델리게이트 또는 객체 생성자를 호출합니다: lines.ToArray() / 호출자에게 값 또는 제어를 반환합니다: return lines.ToArray();
+L000545 |         return lines.ToArray(); ⟦EOL⟧
+// 해설 L546: 구문 블록 경계입니다 · 소속 SplitLines.
+L000546 |     } ⟦EOL⟧
+L000547 |  ⟦EOL⟧
+// 해설 L548: 선언·서명/매개변수·접근 조건입니다 · System.Text.Encoding Drilling.File.Parser.CCsvParser.GetKoreanCsvEncoding()
+L000548 |     private static Encoding GetKoreanCsvEncoding() ⟦EOL⟧
+// 해설 L549: 구문 블록 경계입니다 · 소속 GetKoreanCsvEncoding.
+L000549 |     { ⟦EOL⟧
+// 해설 L550: 함수·델리게이트 또는 객체 생성자를 호출합니다: Encoding.RegisterProvider(CodePagesEncodingProvider.Instance)
+L000550 |         Encoding.RegisterProvider(CodePagesEncodingProvider.Instance); ⟦EOL⟧
+// 해설 L551: 함수·델리게이트 또는 객체 생성자를 호출합니다: Encoding.GetEncoding(949) / 호출자에게 값 또는 제어를 반환합니다: return Encoding.GetEncoding(949);
+L000551 |         return Encoding.GetEncoding(949); ⟦EOL⟧
+// 해설 L552: 구문 블록 경계입니다 · 소속 GetKoreanCsvEncoding.
+L000552 |     } ⟦EOL⟧
+// 해설 L553: 구문 블록 경계입니다.
+L000553 | } ⟦EOL⟧

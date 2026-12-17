@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "a3-visual-refresh-source-protection/1",
+  "sourceCommit": "9864b096b93ac57652014d5b64393d6f3bd50097",
+  "passed": true,
+  "checks": {
+    "protectedSourceRagIDsAndCompleteRecordBytesUnchanged": true,
+    "metadataInputShaUnchanged": true,
+    "allManualPathsRetained": true
+  },
+  "protectedSourceRagRecords": 31325,
+  "earlierManualRagRecords": 0,
+  "currentManualRagRecords": 0,
+  "changedManualInputs": [
+    "architecture/09_Log_PM_큐와_이력추적.md",
+    "architecture/diagram-spec.json",
+    "architecture/diagrams/05-device.svg",
+    "architecture/diagrams/06-thread.svg",
+    "architecture/diagrams/07-change.svg",
+    "architecture/diagrams/11-manual-inspection.svg",
+    "review/08_ManualInspection_최종보정_연결.md",
+    "review/diagram-spec.json",
+    "review/diagrams/review-08.svg",
+    "review/diagrams/review-10.svg"
+  ],
+  "firstSnapshot": "private/pre-visual-fix/staging/A3Ref",
+  "currentSnapshot": "staging/A3Ref",
+  "scope": "Only the source-path RAG identity and full serialized record bytes plus reused metadata SHA are compared across snapshots. Approved manual layout/spec/attribution changes are listed separately; this is not a second full validator or a full output-tree comparison. No output/source edits."
+}

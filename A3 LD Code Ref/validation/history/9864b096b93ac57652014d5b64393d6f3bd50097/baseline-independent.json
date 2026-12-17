@@ -1,0 +1,391 @@
+{
+  "schemaVersion": "a3-independent-baseline-check/1",
+  "checkedAt": "2026-12-11T09:11:12.774161+09:00",
+  "reviewer": "/root/a3_baseline_check_1117",
+  "mode": "read_only_fixed_git_objects",
+  "sharedRepository": "https://github.com/kjuws10-rgb/Shared.git",
+  "sharedBranch": "main",
+  "sharedFixedCommit": "40b4fe64dfec5f0a6f0ace3997627932b1e913f0",
+  "sharedTree": "a895e40a20a65d415b4a2aef4abc02249679f330",
+  "sharedHead": "40b4fe64dfec5f0a6f0ace3997627932b1e913f0",
+  "sharedRemoteCommitAtCheck": "40b4fe64dfec5f0a6f0ace3997627932b1e913f0",
+  "sharedWorkingTreeClean": true,
+  "sourceRemote": {
+    "repository": "https://github.com/kjuws10-rgb/A3Drilling.git",
+    "branch": "master",
+    "commit": "9864b096b93ac57652014d5b64393d6f3bd50097",
+    "evidence": "이번 독립 git ls-remote origin refs/heads/master 실제 응답"
+  },
+  "architecture": {
+    "selectionPolicy": "고정 Shared 전체 재귀 NUL 구분 tree에서 두 timestamp 폴더 형식을 탐색. README 원본 저장소 필드의 A3Drilling URL/master/40hex 원본 Commit을 확인한 뒤 날짜·시간 접두사순 선택",
+    "matchingTimestampFolderCount": 13,
+    "candidateReadmeCount": 13,
+    "newFormatCount": 13,
+    "legacyFormatCount": 0,
+    "eligibleA3DrillingCount": 11,
+    "excludedOtherRepositoryCount": 2,
+    "latest": {
+      "folder": "20261208_090017_SW아키텍쳐분석",
+      "readme": "20261208_090017_SW아키텍쳐분석/README.md",
+      "timestamp": "20261208_090017",
+      "format": "new_suffix",
+      "sourceRepository": "https://github.com/kjuws10-rgb/A3Drilling.git",
+      "sourceBranch": "master",
+      "sourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9",
+      "eligible": true,
+      "readmeSha256": "6a2f3bff2a0688e13930d78b6dfec3a8f30cecde0edbaf3bc129d73715005da4"
+    },
+    "matchesRemoteMaster": false,
+    "candidates": [
+      {
+        "folder": "20261208_090017_SW아키텍쳐분석",
+        "readme": "20261208_090017_SW아키텍쳐분석/README.md",
+        "timestamp": "20261208_090017",
+        "format": "new_suffix",
+        "sourceRepository": "https://github.com/kjuws10-rgb/A3Drilling.git",
+        "sourceBranch": "master",
+        "sourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9",
+        "eligible": true,
+        "readmeSha256": "6a2f3bff2a0688e13930d78b6dfec3a8f30cecde0edbaf3bc129d73715005da4"
+      },
+      {
+        "folder": "20261204_085619_SW아키텍쳐분석",
+        "readme": "20261204_085619_SW아키텍쳐분석/README.md",
+        "timestamp": "20261204_085619",
+        "format": "new_suffix",
+        "sourceRepository": "https://github.com/kjuws10-rgb/A3Drilling.git",
+        "sourceBranch": "master",
+        "sourceCommit": "1ae1e0ec14397888be6f3d084c575f7c210c34af",
+        "eligible": true,
+        "readmeSha256": "15c8a9f347e75979c0032f55707d23ca085f6298506bf659c42e3eb91c6d4357"
+      },
+      {
+        "folder": "20261202_085622_SW아키텍쳐분석",
+        "readme": "20261202_085622_SW아키텍쳐분석/README.md",
+        "timestamp": "20261202_085622",
+        "format": "new_suffix",
+        "sourceRepository": "https://github.com/kjuws10-rgb/A3Drilling.git",
+        "sourceBranch": "master",
+        "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f",
+        "eligible": true,
+        "readmeSha256": "e1e20c9358fd683964b3cd813fe2c51b654149738fccaeb1894d282ab68c1062"
+      },
+      {
+        "folder": "20261125_093610_SW아키텍쳐분석",
+        "readme": "20261125_093610_SW아키텍쳐분석/README.md",
+        "timestamp": "20261125_093610",
+        "format": "new_suffix",
+        "sourceRepository": "https://github.com/kjuws10-rgb/A3Drilling.git",
+        "sourceBranch": "master",
+        "sourceCommit": "0219666f9053b907d96d7e0aa7d0c6c1be3a73d4",
+        "eligible": true,
+        "readmeSha256": "b0ee236c5485f629f593e9f7c2954e28a27ceb37598d62564f36ed20ef187e93"
+      },
+      {
+        "folder": "20261121_085657_SW아키텍쳐분석",
+        "readme": "20261121_085657_SW아키텍쳐분석/README.md",
+        "timestamp": "20261121_085657",
+        "format": "new_suffix",
+        "sourceRepository": "https://github.com/kjuws10-rgb/A3Drilling.git",
+        "sourceBranch": "master",
+        "sourceCommit": "334b3599651b2e8e0181fd4459bafaf3cddafff3",
+        "eligible": true,
+        "readmeSha256": "aff3dab25ae4a48a6c73f644385e833656b05f9aa8c49300f09d504c9ff972ed"
+      },
+      {
+        "folder": "20261120_090030_SW아키텍쳐분석",
+        "readme": "20261120_090030_SW아키텍쳐분석/README.md",
+        "timestamp": "20261120_090030",
+        "format": "new_suffix",
+        "sourceRepository": "https://github.com/kjuws10-rgb/A3Drilling.git",
+        "sourceBranch": "master",
+        "sourceCommit": "28764c91d521777b8ee068dd7aaf2d3902ce9fe2",
+        "eligible": true,
+        "readmeSha256": "25ac678433610fb35a94a2ec1c0ea9afff419236edb1afaf528f0ee053f1abd0"
+      },
+      {
+        "folder": "20261118_090014_SW아키텍쳐분석",
+        "readme": "20261118_090014_SW아키텍쳐분석/README.md",
+        "timestamp": "20261118_090014",
+        "format": "new_suffix",
+        "sourceRepository": "https://github.com/kjuws10-rgb/A3Drilling.git",
+        "sourceBranch": "master",
+        "sourceCommit": "96e22cd027c84bf302b23f2949b98985d7f301bb",
+        "eligible": true,
+        "readmeSha256": "3fe085e59384dec018caa8f334628f7310f0c696f0a1a6ad2ef46b3432b13b78"
+      },
+      {
+        "folder": "20261116_145750_SW아키텍쳐분석",
+        "readme": "20261116_145750_SW아키텍쳐분석/README.md",
+        "timestamp": "20261116_145750",
+        "format": "new_suffix",
+        "sourceRepository": "https://github.com/kjuws10-rgb/A3Drilling.git",
+        "sourceBranch": "master",
+        "sourceCommit": "dfa5920e6301d9ec4b0eab1452ae59521aafc986",
+        "eligible": true,
+        "readmeSha256": "06c761434c48e35d2ed2374dff8c7a8891a9cc339dbc646678003fd3411a95c6"
+      },
+      {
+        "folder": "20261112_085708_SW아키텍쳐분석",
+        "readme": "20261112_085708_SW아키텍쳐분석/README.md",
+        "timestamp": "20261112_085708",
+        "format": "new_suffix",
+        "sourceRepository": "https://github.com/kjuws10-rgb/A3Drilling.git",
+        "sourceBranch": "master",
+        "sourceCommit": "5aee8e58439c9b455cae7c9593c9be986c3e682e",
+        "eligible": true,
+        "readmeSha256": "81ea1692e9e09c32472ae077c72c4e655384b5ed25550a947318752acf1635c9"
+      },
+      {
+        "folder": "20261111_090553_SW아키텍쳐분석",
+        "readme": "20261111_090553_SW아키텍쳐분석/README.md",
+        "timestamp": "20261111_090553",
+        "format": "new_suffix",
+        "sourceRepository": "https://github.com/kjuws10-rgb/A3Drilling.git",
+        "sourceBranch": "master",
+        "sourceCommit": "a1162209220fd31caa68cbf82b5a98db9588af39",
+        "eligible": true,
+        "readmeSha256": "621cbd8420e1fb21f90cccc529c96b67d8ea810a3f89b44e9edca48568c33981"
+      },
+      {
+        "folder": "20261108_090646_SW아키텍쳐분석",
+        "readme": "20261108_090646_SW아키텍쳐분석/README.md",
+        "timestamp": "20261108_090646",
+        "format": "new_suffix",
+        "sourceRepository": "https://github.com/kjuws10-rgb/A3Drilling.git",
+        "sourceBranch": "master",
+        "sourceCommit": "3a6b021af7dad60578e7fb85e3191b43b3b3c183",
+        "eligible": true,
+        "readmeSha256": "62ccbf6da4fa12e4d5b9e083fb916e657f720adcb47575a77b4ba4ddaae72db3"
+      },
+      {
+        "folder": "20261105_213021_SW아키텍쳐분석",
+        "readme": "20261105_213021_SW아키텍쳐분석/README.md",
+        "timestamp": "20261105_213021",
+        "format": "new_suffix",
+        "sourceRepository": null,
+        "sourceBranch": null,
+        "sourceCommit": null,
+        "eligible": false,
+        "readmeSha256": "b778190c736c67ecc800f158743e1f545f23ec7e76a0e468dd77b671ae3cbf65",
+        "detectedRepository": "kjuws10-rgb/A3_LD_Process_SW_IPS",
+        "exclusionReason": "원본 저장소 필드가 A3Drilling이 아니고 실제 분석 대상은 A3_LD_Process_SW_IPS; 본문에 다른 저장소를 언급한 사실만으로 적격 처리하지 않음"
+      },
+      {
+        "folder": "20261102_143906_SW아키텍쳐분석",
+        "readme": "20261102_143906_SW아키텍쳐분석/README.md",
+        "timestamp": "20261102_143906",
+        "format": "new_suffix",
+        "sourceRepository": null,
+        "sourceBranch": null,
+        "sourceCommit": null,
+        "eligible": false,
+        "readmeSha256": "ebe6bf5a461c33680541b1f750f6665849759f14391cbe3650677ac4fb07878f",
+        "detectedRepository": "kjuws10-rgb/A3_LD_Process_SW_IPS",
+        "exclusionReason": "원본 저장소 필드가 A3Drilling이 아니고 실제 분석 대상은 A3_LD_Process_SW_IPS; 본문에 다른 저장소를 언급한 사실만으로 적격 처리하지 않음"
+      }
+    ],
+    "existingPublishedValidation": {
+      "path": "20261208_090017_SW아키텍쳐분석/validation.json",
+      "sha256": "c0bf3ddf414ea3a432d77f693050f6a0d4761c2a22057f7d6bb3ab800527d660",
+      "passed": true,
+      "sourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9"
+    }
+  },
+  "codeReference": {
+    "manifestPath": "A3 LD Code Ref/manifest.json",
+    "manifestSha256": "54f3e056296c492456becb18b2d17316b035fbfe57f5eba763ff326e8a761c23",
+    "tree": "ee3c7723c9ee0d7e649de04d0b46f2047fffa7b2",
+    "sourceRepository": "https://github.com/kjuws10-rgb/A3Drilling.git",
+    "sourceBranch": "master",
+    "sourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9",
+    "documentVersion": "12.08.0",
+    "validationStatus": "passed",
+    "validationScope": "Documentation/source provenance/navigation validation only; static UI candidates and operational validation remain open",
+    "validPriorBaseline": true,
+    "matchesRemoteMaster": false,
+    "architectureBaseline": {
+      "sharedPath": "20261208_090017_SW아키텍쳐분석/README.md",
+      "sourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9",
+      "comparisonBaseCommit": "1ae1e0ec14397888be6f3d084c575f7c210c34af"
+    },
+    "validationReportsReferenced": 14,
+    "missingReferencedReports": [],
+    "readValidationReports": [
+      {
+        "path": "A3 LD Code Ref/validation/static-validation.json",
+        "exists": true,
+        "sha256": "56fd30cab7a7c98fb78680f1df5d6a09b8878a2d69c08b54b2f1444ec6735e70",
+        "passed": true,
+        "status": null,
+        "sourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9"
+      },
+      {
+        "path": "A3 LD Code Ref/validation/browser-validation.json",
+        "exists": true,
+        "sha256": "b1e8af1581237bbced45a77f09a0d3f66113b863e8fc5741c69b880d7c6b653b",
+        "passed": true,
+        "status": null,
+        "sourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9"
+      },
+      {
+        "path": "A3 LD Code Ref/validation/diagram-browser-validation.json",
+        "exists": true,
+        "sha256": "ff91def69fa2862033b8e206ef56727be4976bc7629436a35df071f63b591406",
+        "passed": true,
+        "status": null,
+        "sourceCommit": null
+      },
+      {
+        "path": "A3 LD Code Ref/validation/manual-integrated-validation.json",
+        "exists": true,
+        "sha256": "b58406de970e23dbfbf08db075ffa257b3f20267ef0f8b1fb35eda6064b58d57",
+        "passed": true,
+        "status": null,
+        "sourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9"
+      },
+      {
+        "path": "A3 LD Code Ref/validation/source-preservation.json",
+        "exists": true,
+        "sha256": "1c601430ab7e82f500cb2503e88d5a0e1b7fd0184c841e4e463b72f99a3aebd5",
+        "passed": true,
+        "status": null,
+        "sourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9"
+      },
+      {
+        "path": "A3 LD Code Ref/validation/source-model-extraction.json",
+        "exists": true,
+        "sha256": "1025fddef90bdc0d58bcc22088d9c340df8646f03d96b3162f870f412c730a8e",
+        "passed": true,
+        "status": null,
+        "sourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9"
+      },
+      {
+        "path": "A3 LD Code Ref/validation/extractor-regression-validation.json",
+        "exists": true,
+        "sha256": "cdbef2eeac8c29eb5b9a8181feb78caec3d465c2150f788bd9774b9d2b2a4825",
+        "passed": true,
+        "status": null,
+        "sourceCommit": null
+      },
+      {
+        "path": "A3 LD Code Ref/validation/python-regression-validation.json",
+        "exists": true,
+        "sha256": "e5ddf930c26a35ec995995817b91a6dc561c1951c027e58c2c924c5a7e600f20",
+        "passed": true,
+        "status": null,
+        "sourceCommit": null
+      },
+      {
+        "path": "A3 LD Code Ref/validation/model-source-audit.json",
+        "exists": true,
+        "sha256": "1663a610da470215abed9135401b42f362c38215d787d12892b3532a46eb1e20",
+        "passed": true,
+        "status": null,
+        "sourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9"
+      },
+      {
+        "path": "A3 LD Code Ref/validation/tool-consumption-audit.json",
+        "exists": true,
+        "sha256": "1f6de1394a7ee8ebc48f37ed79e1e8398e9dc57f38115564b2d210707b8ad263",
+        "passed": true,
+        "status": null,
+        "sourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9"
+      },
+      {
+        "path": "A3 LD Code Ref/validation/manual-ui-crosscheck.json",
+        "exists": true,
+        "sha256": "04190d137b0b907fb3f01e922e83d1f751d80233c3cf46ee0e0d05cf95e3c0cc",
+        "passed": null,
+        "status": "frozen_after_mutual_source_crosscheck",
+        "sourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9"
+      },
+      {
+        "path": "A3 LD Code Ref/validation/review-offset-crosscheck.json",
+        "exists": true,
+        "sha256": "94583b06912908e2019c7cfacbda15baa600537800ccc6a0fd619696cedade10",
+        "passed": null,
+        "status": "passed_manual_frozen",
+        "sourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9"
+      },
+      {
+        "path": "A3 LD Code Ref/validation/report-content-independent.json",
+        "exists": true,
+        "sha256": "c9d0eba609016ca377b26283789549519cf9d9c93fe6be6db8b46824c924daa3",
+        "passed": true,
+        "status": "final_coverage_metadata_and_unchanged_report_confirmed",
+        "sourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9"
+      },
+      {
+        "path": "A3 LD Code Ref/validation/review-math-validation.json",
+        "exists": true,
+        "sha256": "fb4afa6a90354d4d434292bde8a163009cf1ef8267f02e4d9622a014cc83f477",
+        "passed": true,
+        "status": null,
+        "sourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9"
+      }
+    ],
+    "publishedEvidenceHashesChecked": 22,
+    "publishedEvidenceHashMismatches": [],
+    "coverage": {
+      "trackedFiles": 860,
+      "filePages": 860,
+      "byKind": {
+        "build_or_reference": 49,
+        "code": 739,
+        "binary_reference": 72
+      },
+      "csharpFiles": 274,
+      "typeCount": 1219,
+      "memberCount": 20330,
+      "callSites": 72979,
+      "sourceLines": 386776,
+      "annotatedFiles": 788,
+      "ragRecords": 31273
+    }
+  },
+  "previousPublishedOutputTrees": {
+    "20261208_090017_SW아키텍쳐분석": {
+      "currentTree": "17b7e77877aec28518508ca49d8f6cf3c39b3c7d",
+      "priorPublishedTree": "17b7e77877aec28518508ca49d8f6cf3c39b3c7d",
+      "unchangedFromPriorPublication": true
+    },
+    "A3 LD Code Ref": {
+      "currentTree": "ee3c7723c9ee0d7e649de04d0b46f2047fffa7b2",
+      "priorPublishedTree": "ee3c7723c9ee0d7e649de04d0b46f2047fffa7b2",
+      "unchangedFromPriorPublication": true
+    }
+  },
+  "readOnlyChecks": {
+    "headBefore": "40b4fe64dfec5f0a6f0ace3997627932b1e913f0",
+    "headAfter": "40b4fe64dfec5f0a6f0ace3997627932b1e913f0",
+    "originMainBefore": "40b4fe64dfec5f0a6f0ace3997627932b1e913f0",
+    "originMainAfter": "40b4fe64dfec5f0a6f0ace3997627932b1e913f0",
+    "indexSha256Before": "d48ce5abcdfde8f579edd28d6e161bf3a67f59321bd2ed0768c87ecf87208ce7",
+    "indexSha256After": "d48ce5abcdfde8f579edd28d6e161bf3a67f59321bd2ed0768c87ecf87208ce7",
+    "statusBefore": "",
+    "statusAfter": "",
+    "sourceReadOnlyCloneHead": "9864b096b93ac57652014d5b64393d6f3bd50097",
+    "sourceReadOnlyCloneStatus": "",
+    "sourcePushUrl": "DISABLED"
+  },
+  "passed": true,
+  "architectureUpdateRequired": true,
+  "codeReferenceUpdateRequired": true,
+  "comparisonRange": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9..9864b096b93ac57652014d5b64393d6f3bd50097",
+  "featureExclusion": "미병합 Power12.7.1/12.9.1/12.9.2/12.11.0 feature 변경·시험·Commit은 master 기준점 및 이번 heartbeat 소스분석에 합치지 않음",
+  "mutations": {
+    "source": 0,
+    "sharedFiles": 0,
+    "gitRefsIndex": 0,
+    "builds": 0,
+    "regeneration": 0,
+    "equipmentOrVendorExecution": 0,
+    "outputOnly": "<private-run>\\baseline-independent.json"
+  },
+  "limits": [
+    "기존 검증 상태·소스 Commit·참조 파일과 공개 SHA를 확인했으며 검증기/브라우저를 이번 기준점 조회에서 재실행하지 않음",
+    "최신 master와 기존 문서 두 기준이 달라 아키텍처 및 코드레퍼런스 갱신이 필요함. 기존 c8 문서 검증완료를9864 검증으로 확대하지 않음",
+    "다른 사용자40b 문서 변경은 기존 output tree를 바꾸지 않았으며 이 조회에서 Shared 파일·ref·index를 변경하지 않음"
+  ]
+}

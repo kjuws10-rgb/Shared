@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
-| 원본 SHA256 | 2574cdc6a4a11ddbd836b57bedb126d2d4c4873e1656108c08378aaa6da5953c |
+| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
+| 원본 SHA256 | 7c163b7d6fb57131f22cdce730cac5ef930b34b8da189e387b26f06f0735c357 |
 | 파일 분류 | code |
-| 원본 크기/행 | 11,567 bytes / 167 physical lines |
+| 원본 크기/행 | 12,153 bytes / 175 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualMofStageView.xaml) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualMofStageView.xaml) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -24,16 +24,16 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | 코드 비하인드 후보 | Drilling.UI/Views/CManualMofStageView.xaml.cs |
 | 이름 있는 요소 | StageReadyPositionTile, StagePositionMatchText, StageReadyMoveButton, StageReadyStopButton |
 | 이벤트 개수 | 0 |
-| Binding 표현 개수 | 29 |
+| Binding 표현 개수 | 31 |
 
 이름 있는 요소는 WPF가 필드를 생성할 수 있는 XAML 선언입니다. 문서 추출기는 WPF 생성 코드를 만들거나 로드하지 않으므로 C# 원문 멤버 수에 합산하지 않습니다.
 
 | 요소 이름 | 원본 범위 |
 | --- | --- |
-| StageReadyPositionTile | L104–104 |
-| StagePositionMatchText | L115–115 |
-| StageReadyMoveButton | L159–159 |
-| StageReadyStopButton | L161–161 |
+| StageReadyPositionTile | L106–106 |
+| StagePositionMatchText | L117–117 |
+| StageReadyMoveButton | L167–167 |
+| StageReadyStopButton | L169–169 |
 
 | 이벤트 | 핸들러 이름 | 원본 범위 | 해석 |
 | --- | --- | --- | --- |
@@ -52,23 +52,25 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | {Binding Text} | L90–90 |
 | {Binding ModeBackground} | L93–93 |
 | {Binding MotionMode} | L94–94 |
-| {Binding CurrentPosition.Text} | L107–107 |
-| {Binding CurrentPosition.Message} | L107–107 |
-| {Binding TargetPosition} | L112–112 |
-| {Binding Foreground, ElementName=StagePositionMatchText} | L112–112 |
-| {Binding PositionComparison} | L115–115 |
-| {Binding IsAtTarget} | L120–120 |
-| {Binding IsAtTarget} | L121–121 |
-| {Binding CurrentSpeed.Text} | L131–131 |
-| {Binding CurrentSpeed.Message} | L131–131 |
-| {Binding TargetSpeedSource} | L133–133 |
-| {Binding TargetSpeed} | L136–136 |
-| {Binding AlarmCode} | L144–144 |
-| {Binding Text} | L147–147 |
-| {Binding WarningCode} | L150–150 |
-| {Binding Text} | L153–153 |
-| {Binding MoveCommand} | L159–159 |
-| {Binding StopCommand} | L161–161 |
+| {Binding CurrentPosition.Text} | L109–109 |
+| {Binding CurrentPosition.Message} | L109–109 |
+| {Binding TargetPosition} | L114–114 |
+| {Binding Foreground, ElementName=StagePositionMatchText} | L114–114 |
+| {Binding PositionComparison} | L117–117 |
+| {Binding IsAtTarget} | L122–122 |
+| {Binding IsAtTarget} | L123–123 |
+| {Binding CurrentFPosition.Text} | L133–133 |
+| {Binding CurrentFPosition.Message} | L133–133 |
+| {Binding CurrentSpeed.Text} | L139–139 |
+| {Binding CurrentSpeed.Message} | L139–139 |
+| {Binding TargetSpeedSource} | L141–141 |
+| {Binding TargetSpeed} | L144–144 |
+| {Binding AlarmCode} | L152–152 |
+| {Binding Text} | L155–155 |
+| {Binding WarningCode} | L158–158 |
+| {Binding Text} | L161–161 |
+| {Binding MoveCommand} | L167–167 |
+| {Binding StopCommand} | L169–169 |
 
 ## 원문 전체 주석 해설본
 

@@ -1,6 +1,6 @@
 A3 LD Code Ref · 문서용 전체 주석 해설본
 원본: Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs
-Commit: 9864b096b93ac57652014d5b64393d6f3bd50097
+Commit: c685e8bb1d4a6561222c2760cabffde8882a1e21
 각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
 
 // 해설 L1: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.UI.Menu.Menus;
@@ -73,8 +73,8 @@ L000036 |         var shift = (X: 0.0, Y: 0.0); ⟦EOL⟧
 L000037 |         if (_stationManager.LastCompletedManualMof is { } completion) ⟦EOL⟧
 // 해설 L38: 구문 블록 경계입니다 · 소속 StartSampleReviewAsync.
 L000038 |         { ⟦EOL⟧
-// 해설 L39: 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewShiftOffsetDialog.Show(completion, detail) / 지역 변수를 선언합니다: var choice = CReviewShiftOffsetDialog.Show(completion, detail); / 변수의 초기값을 지정합니다: choice = CReviewShiftOffsetDialog.Show(completion, detail)
-L000039 |             var choice = CReviewShiftOffsetDialog.Show(completion, detail); ⟦EOL⟧
+// 해설 L39: 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewShiftOffsetDialog.Show(completion, detail, recipeId) / 지역 변수를 선언합니다: var choice = CReviewShiftOffsetDialog.Show(completion, detail, recipeId); / 변수의 초기값을 지정합니다: choice = CReviewShiftOffsetDialog.Show(completion, detail, recipeId)
+L000039 |             var choice = CReviewShiftOffsetDialog.Show(completion, detail, recipeId); ⟦EOL⟧
 // 해설 L40: 조건에 따라 분기합니다: if (choice == EN_REVIEW_SHIFT_OFFSET_CHOICE.Cancel) / 호출자에게 값 또는 제어를 반환합니다: return null;
 L000040 |             if (choice == EN_REVIEW_SHIFT_OFFSET_CHOICE.Cancel) return null; ⟦EOL⟧
 // 해설 L41: 조건에 따라 분기합니다: if (choice == EN_REVIEW_SHIFT_OFFSET_CHOICE.Apply)

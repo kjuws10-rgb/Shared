@@ -1,0 +1,294 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: Drilling.Common/Interface/CPowerMeasureEvidence.cs
+Commit: c685e8bb1d4a6561222c2760cabffde8882a1e21
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.Globalization;
+L000001 | using System.Globalization; ⟦EOL⟧
+// 해설 L2: 네임스페이스 또는 자원 사용 선언입니다: using System.Threading.Channels;
+L000002 | using System.Threading.Channels; ⟦EOL⟧
+L000003 |  ⟦EOL⟧
+// 해설 L4: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.Common.Interface;
+L000004 | namespace Drilling.Common.Interface; ⟦EOL⟧
+L000005 |  ⟦EOL⟧
+// 해설 L6: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000006 | /// <summary>An observed point, not a universal optical transfer coefficient. Attempt is null for a table point.</summary> ⟦EOL⟧
+// 해설 L7: 타입의 구조/상속 선언입니다: public sealed record ST_POWER_MEASURE_REFERENCE(int? Attempt, double Angle, double Power);
+L000007 | public sealed record ST_POWER_MEASURE_REFERENCE(int? Attempt, double Angle, double Power); ⟦EOL⟧
+L000008 |  ⟦EOL⟧
+// 해설 L9: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000009 | /// <summary>The unchanged controller's proposed next position. It does not prove that an ATT move occurred.</summary> ⟦EOL⟧
+// 해설 L10: 타입의 구조/상속 선언입니다: public sealed record ST_POWER_CORRECTION_DECISION(
+L000010 | public sealed record ST_POWER_CORRECTION_DECISION( ⟦EOL⟧
+// 해설 L11: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000011 |     string Method, ST_POWER_MEASURE_REFERENCE Reference1, ST_POWER_MEASURE_REFERENCE? Reference2, ⟦EOL⟧
+// 해설 L12: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000012 |     double? SlopeWPerDegree, double RawNextAngle, double NextAngle, double CurrentAngle, ⟦EOL⟧
+// 해설 L13: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000013 |     double? ProbeStep, string Detail) ⟦EOL⟧
+// 해설 L14: 구문 블록 경계입니다.
+L000014 | { ⟦EOL⟧
+// 해설 L15: 선언·서명/매개변수·접근 조건입니다 · double Drilling.Common.Interface.ST_POWER_CORRECTION_DECISION.RequestedDeltaAngle
+L000015 |     public double RequestedDeltaAngle => NextAngle - CurrentAngle; ⟦EOL⟧
+// 해설 L16: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Interface.ST_POWER_CORRECTION_DECISION.WasClamped
+L000016 |     public bool WasClamped => RawNextAngle != NextAngle; ⟦EOL⟧
+// 해설 L17: 조건에 따라 결과식을 선택합니다: !SlopeWPerDegree.HasValue ? "UNAVAILABLE" : SlopeRoleOverride ?? (Method is "BRACKET" or "SECANT" ? "ANGLE_ESTIMATE" : "OBSERVATION_ONLY")
+L000017 |     public string SlopeRole => !SlopeWPerDegree.HasValue ? "UNAVAILABLE" ⟦EOL⟧
+// 해설 L18: 조건에 따라 결과식을 선택합니다: Method is "BRACKET" or "SECANT" ? "ANGLE_ESTIMATE" : "OBSERVATION_ONLY"
+L000018 |         : SlopeRoleOverride ?? (Method is "BRACKET" or "SECANT" ? "ANGLE_ESTIMATE" : "OBSERVATION_ONLY"); ⟦EOL⟧
+// 해설 L19: 선언·서명/매개변수·접근 조건입니다 · string? Drilling.Common.Interface.ST_POWER_CORRECTION_DECISION.SlopeRoleOverride
+L000019 |     public string? SlopeRoleOverride { get; init; } ⟦EOL⟧
+// 해설 L20: 구문 블록 경계입니다.
+L000020 | } ⟦EOL⟧
+L000021 |  ⟦EOL⟧
+// 해설 L22: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000022 | /// <summary>Immutable evidence captured at a control boundary; actual position is observed before measurement.</summary> ⟦EOL⟧
+// 해설 L23: 타입의 구조/상속 선언입니다: public sealed record ST_POWER_MEASURE_TRACE(
+L000023 | public sealed record ST_POWER_MEASURE_TRACE( ⟦EOL⟧
+// 해설 L24: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000024 |     string RunId, long Sequence, DateTimeOffset AtUtc, double ElapsedMs, string Origin, ⟦EOL⟧
+// 해설 L25: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000025 |     int HeadNo, int PowerMeterNo, int Attempt, string Event, double TargetPower, double Tolerance, string Detail) ⟦EOL⟧
+// 해설 L26: 구문 블록 경계입니다.
+L000026 | { ⟦EOL⟧
+// 해설 L27: 선언·서명/매개변수·접근 조건입니다 · double? Drilling.Common.Interface.ST_POWER_MEASURE_TRACE.RequestedAngle
+L000027 |     public double? RequestedAngle { get; init; } ⟦EOL⟧
+// 해설 L28: 선언·서명/매개변수·접근 조건입니다 · double? Drilling.Common.Interface.ST_POWER_MEASURE_TRACE.ActualAngle
+L000028 |     public double? ActualAngle { get; init; } ⟦EOL⟧
+// 해설 L29: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.ST_POWER_MEASURE_SAMPLE? Drilling.Common.Interface.ST_POWER_MEASURE_TRACE.Measurement
+L000029 |     public ST_POWER_MEASURE_SAMPLE? Measurement { get; init; } ⟦EOL⟧
+// 해설 L30: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.ST_POWER_CORRECTION_DECISION? Drilling.Common.Interface.ST_POWER_MEASURE_TRACE.Decision
+L000030 |     public ST_POWER_CORRECTION_DECISION? Decision { get; init; } ⟦EOL⟧
+// 해설 L31: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.ST_POWER_MEASURE_START? Drilling.Common.Interface.ST_POWER_MEASURE_TRACE.Start
+L000031 |     public ST_POWER_MEASURE_START? Start { get; init; } ⟦EOL⟧
+// 해설 L32: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Interface.ST_POWER_MEASURE_TRACE.ReferenceAngleBasis
+L000032 |     public string ReferenceAngleBasis { get; init; } = "ACTUAL_READBACK"; ⟦EOL⟧
+// 해설 L33: 구문 블록 경계입니다.
+L000033 | } ⟦EOL⟧
+L000034 |  ⟦EOL⟧
+// 해설 L35: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000035 | /// <summary>Shared field values for station diagnostics and the readable power log; no device reads or commands.</summary> ⟦EOL⟧
+// 해설 L36: 타입의 구조/상속 선언입니다: public static class CPowerMeasureEvidence
+L000036 | public static class CPowerMeasureEvidence ⟦EOL⟧
+// 해설 L37: 구문 블록 경계입니다.
+L000037 | { ⟦EOL⟧
+// 해설 L38: 변수의 초기값을 지정합니다: SchemaVersion = "12.11.0"
+L000038 |     public const string SchemaVersion = "12.11.0"; ⟦EOL⟧
+// 해설 L39: 함수·델리게이트 또는 객체 생성자를 호출합니다: Array.AsReadOnly(new[] { "SchemaVersion", "RunId", "Sequence", "TimestampUtc", "Elapsed_ms", "Recipe", "Origin", "Head", "Sensor", "Simulation", "Event", "Attempt", "Target_W", "Tolerance_W", "Requested_ATT_deg", "Actual…
+L000039 |     public static IReadOnlyList<string> FieldNames { get; } = Array.AsReadOnly(new[] ⟦EOL⟧
+// 해설 L40: 구문 블록 경계입니다 · 소속 FieldNames.
+L000040 |     { ⟦EOL⟧
+// 해설 L41: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<string> Drilling.Common.Interface.CPowerMeasureEvidence.FieldNames
+L000041 |         "SchemaVersion", "RunId", "Sequence", "TimestampUtc", "Elapsed_ms", "Recipe", "Origin", "Head", "Sensor", "Simulation", ⟦EOL⟧
+// 해설 L42: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<string> Drilling.Common.Interface.CPowerMeasureEvidence.FieldNames
+L000042 |         "Event", "Attempt", "Target_W", "Tolerance_W", "Requested_ATT_deg", "Actual_ATT_deg", "Power_W", "Diff_W", "Result", "Readings_W", ⟦EOL⟧
+// 해설 L43: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<string> Drilling.Common.Interface.CPowerMeasureEvidence.FieldNames
+L000043 |         "Method", "Ref1_Attempt", "Ref1_ATT_deg", "Ref1_W", "Ref2_Attempt", "Ref2_ATT_deg", "Ref2_W", "Ref_Delta_deg", "Ref_Delta_W", ⟦EOL⟧
+// 해설 L44: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<string> Drilling.Common.Interface.CPowerMeasureEvidence.FieldNames
+L000044 |         "Slope_W_per_deg", "RawNext_ATT_deg", "Next_ATT_deg", "RequestedDelta_ATT_deg", "Clamped", "ProbeStep_deg", "TableSource", "Detail", "LastReadCompletedUtc", "SlopeRole", "ReferenceAngleBasis" ⟦EOL⟧
+// 해설 L45: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<string> Drilling.Common.Interface.CPowerMeasureEvidence.FieldNames
+L000045 |     }); ⟦EOL⟧
+L000046 |  ⟦EOL⟧
+// 해설 L47: 선언·서명/매개변수·접근 조건입니다 · double? Drilling.Common.Interface.CPowerMeasureEvidence.Slope(Drilling.Common.Interface.ST_POWER_MEASURE_REFERENCE, Drilling.Common.Interface.ST_POWER_MEASURE_REFERENCE?)
+L000047 |     public static double? Slope(ST_POWER_MEASURE_REFERENCE first, ST_POWER_MEASURE_REFERENCE? second) ⟦EOL⟧
+// 해설 L48: 구문 블록 경계입니다 · 소속 Slope.
+L000048 |     { ⟦EOL⟧
+// 해설 L49: 조건에 따라 분기합니다: if (second is null || second.Angle == first.Angle) / 호출자에게 값 또는 제어를 반환합니다: return null;
+L000049 |         if (second is null || second.Angle == first.Angle) return null; ⟦EOL⟧
+// 해설 L50: 지역 변수를 선언합니다: var value = (second.Power - first.Power) / (second.Angle - first.Angle); / 변수의 초기값을 지정합니다: value = (second.Power - first.Power) / (second.Angle - first.Angle)
+L000050 |         var value = (second.Power - first.Power) / (second.Angle - first.Angle); ⟦EOL⟧
+// 해설 L51: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(value) / 조건에 따라 결과식을 선택합니다: double.IsFinite(value) ? value : null / 호출자에게 값 또는 제어를 반환합니다: return double.IsFinite(value) ? value : null;
+L000051 |         return double.IsFinite(value) ? value : null; ⟦EOL⟧
+// 해설 L52: 구문 블록 경계입니다 · 소속 Slope.
+L000052 |     } ⟦EOL⟧
+L000053 |  ⟦EOL⟧
+// 해설 L54: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000054 |     // Retain the old field-projection API for callers; neither alias writes a CSV file. ⟦EOL⟧
+// 해설 L55: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<string> Drilling.Common.Interface.CPowerMeasureEvidence.CsvHeaders
+L000055 |     public static IReadOnlyList<string> CsvHeaders => FieldNames; ⟦EOL⟧
+// 해설 L56: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<string> Drilling.Common.Interface.CPowerMeasureEvidence.CsvValues(Drilling.Common.Interface.ST_POWER_MEASURE_TRACE, string, bool)
+L000056 |     public static IReadOnlyList<string> CsvValues(ST_POWER_MEASURE_TRACE trace, string recipeId, bool simulation) ⟦EOL⟧
+// 해설 L57: 함수·델리게이트 또는 객체 생성자를 호출합니다: FieldValues(trace, recipeId, simulation)
+L000057 |         => FieldValues(trace, recipeId, simulation); ⟦EOL⟧
+L000058 |  ⟦EOL⟧
+// 해설 L59: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<string> Drilling.Common.Interface.CPowerMeasureEvidence.FieldValues(Drilling.Common.Interface.ST_POWER_MEASURE_TRACE, string, bool)
+L000059 |     public static IReadOnlyList<string> FieldValues(ST_POWER_MEASURE_TRACE trace, string recipeId, bool simulation) ⟦EOL⟧
+// 해설 L60: 구문 블록 경계입니다 · 소속 FieldValues.
+L000060 |     { ⟦EOL⟧
+// 해설 L61: 지역 변수를 선언합니다: var decision = trace.Decision; / 변수의 초기값을 지정합니다: decision = trace.Decision
+L000061 |         var decision = trace.Decision; ⟦EOL⟧
+// 해설 L62: 지역 변수를 선언합니다: var first = decision?.Reference1 ?? trace.Start?.Reference1; / 변수의 초기값을 지정합니다: first = decision?.Reference1 ?? trace.Start?.Reference1
+L000062 |         var first = decision?.Reference1 ?? trace.Start?.Reference1; ⟦EOL⟧
+// 해설 L63: 지역 변수를 선언합니다: var second = decision?.Reference2 ?? trace.Start?.Reference2; / 변수의 초기값을 지정합니다: second = decision?.Reference2 ?? trace.Start?.Reference2
+L000063 |         var second = decision?.Reference2 ?? trace.Start?.Reference2; ⟦EOL⟧
+// 해설 L64: 지역 변수를 선언합니다: object?[] fields = [ SchemaVersion, trace.RunId, trace.Sequence, trace.AtUtc.ToString("O", CultureInfo.InvariantCulture), trace.ElapsedMs, recipeId, trace.Origin, trace.HeadNo, trace.PowerMeterNo, simulation, trace.Event, trace.At / 변수의 초기값을 지정합니다: fields = [ SchemaVersion, trace.RunId, trace.Sequence, trace.AtUtc.ToString("O", CultureInfo.InvariantCulture), trace.ElapsedMs, recipeId, trace.Origin, trace.HeadNo, trace.PowerMeterNo, simulation, trace.Event, trace.Attempt, tra
+L000064 |         object?[] fields = ⟦EOL⟧
+// 해설 L65: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<string> Drilling.Common.Interface.CPowerMeasureEvidence.FieldValues(Drilling.Common.Interface.ST_POWER_MEASURE_TRACE, string, bool)
+L000065 |         [ ⟦EOL⟧
+// 해설 L66: 함수·델리게이트 또는 객체 생성자를 호출합니다: trace.AtUtc.ToString("O", CultureInfo.InvariantCulture)
+L000066 |             SchemaVersion, trace.RunId, trace.Sequence, trace.AtUtc.ToString("O", CultureInfo.InvariantCulture), trace.ElapsedMs, ⟦EOL⟧
+// 해설 L67: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<string> Drilling.Common.Interface.CPowerMeasureEvidence.FieldValues(Drilling.Common.Interface.ST_POWER_MEASURE_TRACE, string, bool)
+L000067 |             recipeId, trace.Origin, trace.HeadNo, trace.PowerMeterNo, simulation, trace.Event, trace.Attempt, trace.TargetPower, trace.Tolerance, ⟦EOL⟧
+// 해설 L68: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<string> Drilling.Common.Interface.CPowerMeasureEvidence.FieldValues(Drilling.Common.Interface.ST_POWER_MEASURE_TRACE, string, bool)
+L000068 |             trace.RequestedAngle, trace.ActualAngle, trace.Measurement?.Power, trace.Measurement?.Error, trace.Measurement?.Result, ⟦EOL⟧
+// 해설 L69: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join('|', measured.Readings.Select(Number)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: measured.Readings.Select(Number) / 조건에 따라 결과식을 선택합니다: trace.Measurement is { } measured ? string.Join('|', measured.Readings.Select(Number)) : null
+L000069 |             trace.Measurement is { } measured ? string.Join('|', measured.Readings.Select(Number)) : null, ⟦EOL⟧
+// 해설 L70: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<string> Drilling.Common.Interface.CPowerMeasureEvidence.FieldValues(Drilling.Common.Interface.ST_POWER_MEASURE_TRACE, string, bool)
+L000070 |             decision?.Method ?? trace.Start?.Kind, first?.Attempt, first?.Angle, first?.Power, second?.Attempt, second?.Angle, second?.Power, ⟦EOL⟧
+// 해설 L71: 조건에 따라 결과식을 선택합니다: first is not null && second is not null ? second.Angle - first.Angle : null
+L000071 |             first is not null && second is not null ? second.Angle - first.Angle : null, ⟦EOL⟧
+// 해설 L72: 조건에 따라 결과식을 선택합니다: first is not null && second is not null ? second.Power - first.Power : null
+L000072 |             first is not null && second is not null ? second.Power - first.Power : null, ⟦EOL⟧
+// 해설 L73: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<string> Drilling.Common.Interface.CPowerMeasureEvidence.FieldValues(Drilling.Common.Interface.ST_POWER_MEASURE_TRACE, string, bool)
+L000073 |             decision?.SlopeWPerDegree ?? trace.Start?.SlopeWPerDegree, decision?.RawNextAngle, decision?.NextAngle, ⟦EOL⟧
+// 해설 L74: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<string> Drilling.Common.Interface.CPowerMeasureEvidence.FieldValues(Drilling.Common.Interface.ST_POWER_MEASURE_TRACE, string, bool)
+L000074 |             decision?.RequestedDeltaAngle, decision?.WasClamped, decision?.ProbeStep, trace.Start?.SourcePath, trace.Detail, ⟦EOL⟧
+// 해설 L75: 함수·델리게이트 또는 객체 생성자를 호출합니다: .ToString("O", CultureInfo.InvariantCulture)
+L000075 |             trace.Measurement?.MeasuredAtUtc?.ToString("O", CultureInfo.InvariantCulture), ⟦EOL⟧
+// 해설 L76: 조건에 따라 결과식을 선택합니다: trace.Start is { } start ? start.SlopeWPerDegree.HasValue ? "TABLE_INTERPOLATION" : "UNAVAILABLE" : null / 조건에 따라 결과식을 선택합니다: start.SlopeWPerDegree.HasValue ? "TABLE_INTERPOLATION" : "UNAVAILABLE"
+L000076 |             decision?.SlopeRole ?? (trace.Start is { } start ? start.SlopeWPerDegree.HasValue ? "TABLE_INTERPOLATION" : "UNAVAILABLE" : null), ⟦EOL⟧
+// 해설 L77: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<string> Drilling.Common.Interface.CPowerMeasureEvidence.FieldValues(Drilling.Common.Interface.ST_POWER_MEASURE_TRACE, string, bool)
+L000077 |             trace.ReferenceAngleBasis ⟦EOL⟧
+// 해설 L78: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<string> Drilling.Common.Interface.CPowerMeasureEvidence.FieldValues(Drilling.Common.Interface.ST_POWER_MEASURE_TRACE, string, bool)
+L000078 |         ]; ⟦EOL⟧
+// 해설 L79: 함수·델리게이트 또는 객체 생성자를 호출합니다: Array.AsReadOnly(fields.Select(value => value switch { null => "", double number => Number(number), bool flag => flag ? "true" : "false", _ => Convert.ToString(value, CultureInfo.InvariantCulture) ?? "" }).ToArray()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: fields.Select(value => value switch { null => "", double number => Number(number), bool flag => flag ? "true" : "false", _ => Convert.ToString(value, CultureInfo.InvariantCulture) ?? "" }).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: fields.Select(value => value switch { n
+L000079 |         return Array.AsReadOnly(fields.Select(value => value switch ⟦EOL⟧
+// 해설 L80: 구문 블록 경계입니다 · 소속 FieldValues.
+L000080 |         { ⟦EOL⟧
+// 해설 L81: 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(number) / 조건에 따라 결과식을 선택합니다: flag ? "true" : "false"
+L000081 |             null => "", double number => Number(number), bool flag => flag ? "true" : "false", ⟦EOL⟧
+// 해설 L82: 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToString(value, CultureInfo.InvariantCulture)
+L000082 |             _ => Convert.ToString(value, CultureInfo.InvariantCulture) ?? "" ⟦EOL⟧
+// 해설 L83: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<string> Drilling.Common.Interface.CPowerMeasureEvidence.FieldValues(Drilling.Common.Interface.ST_POWER_MEASURE_TRACE, string, bool)
+L000083 |         }).ToArray()); ⟦EOL⟧
+// 해설 L84: 구문 블록 경계입니다 · 소속 FieldValues.
+L000084 |     } ⟦EOL⟧
+L000085 |  ⟦EOL⟧
+// 해설 L86: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Interface.CPowerMeasureEvidence.Format(Drilling.Common.Interface.ST_POWER_MEASURE_TRACE, string, bool)
+L000086 |     public static string Format(ST_POWER_MEASURE_TRACE trace, string recipeId, bool simulation) ⟦EOL⟧
+// 해설 L87: 구문 블록 경계입니다 · 소속 Format.
+L000087 |     { ⟦EOL⟧
+// 해설 L88: 함수·델리게이트 또는 객체 생성자를 호출합니다: FieldValues(trace, recipeId, simulation) / 지역 변수를 선언합니다: var values = FieldValues(trace, recipeId, simulation); / 변수의 초기값을 지정합니다: values = FieldValues(trace, recipeId, simulation)
+L000088 |         var values = FieldValues(trace, recipeId, simulation); ⟦EOL⟧
+// 해설 L89: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000089 |         // Raw readings are held by the snapshot, not exported in the summary. Keep general station messages short. ⟦EOL⟧
+// 해설 L90: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join("; ", FieldNames.Select((name, index) => (name, value: values[index])) .Where(pair => pair.name != "Readings_W" && pair.value.Length > 0) .Select(pair => pair.name + "=" + pair.value.Replace("\r", "\\r").Repl… / 함수·델리게이트 또는 객체 생성자를 호출합니다: FieldNames.Select((name, index) => (name, value: values[index])) .Where(pair => pair.name != "Readings_W" && pair.value.Length > 0) .Select(pair => pair.name + "=" + pair.value.Replace("\r", "\\r").Replace("\n", "\\n")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: FieldNames.Se
+L000090 |         return string.Join("; ", FieldNames.Select((name, index) => (name, value: values[index])) ⟦EOL⟧
+// 해설 L91: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Interface.CPowerMeasureEvidence.Format(Drilling.Common.Interface.ST_POWER_MEASURE_TRACE, string, bool)
+L000091 |             .Where(pair => pair.name != "Readings_W" && pair.value.Length > 0) ⟦EOL⟧
+// 해설 L92: 함수·델리게이트 또는 객체 생성자를 호출합니다: pair.value.Replace("\r", "\\r").Replace("\n", "\\n") / 함수·델리게이트 또는 객체 생성자를 호출합니다: pair.value.Replace("\r", "\\r")
+L000092 |             .Select(pair => pair.name + "=" + pair.value.Replace("\r", "\\r").Replace("\n", "\\n"))); ⟦EOL⟧
+// 해설 L93: 구문 블록 경계입니다 · 소속 Format.
+L000093 |     } ⟦EOL⟧
+L000094 |  ⟦EOL⟧
+// 해설 L95: 함수·델리게이트 또는 객체 생성자를 호출합니다: value.ToString("R", CultureInfo.InvariantCulture)
+L000095 |     private static string Number(double value) => value.ToString("R", CultureInfo.InvariantCulture); ⟦EOL⟧
+// 해설 L96: 구문 블록 경계입니다.
+L000096 | } ⟦EOL⟧
+L000097 |  ⟦EOL⟧
+// 해설 L98: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000098 | /// <summary> ⟦EOL⟧
+// 해설 L99: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000099 | /// Best-effort live delivery. A slow disk must not hold the control/OFF path. ⟦EOL⟧
+// 해설 L100: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000100 | /// The service snapshot keeps the complete trace. ⟦EOL⟧
+// 해설 L101: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000101 | /// </summary> ⟦EOL⟧
+// 해설 L102: 타입의 구조/상속 선언입니다: public sealed class CPowerMeasureEvidenceWriter
+L000102 | public sealed class CPowerMeasureEvidenceWriter ⟦EOL⟧
+// 해설 L103: 구문 블록 경계입니다.
+L000103 | { ⟦EOL⟧
+// 해설 L104: 타입의 구조/상속 선언입니다: private sealed record Delivery(ST_POWER_MEASURE_TRACE? Trace, string? State = null, string? Message = null);
+L000104 |     private sealed record Delivery(ST_POWER_MEASURE_TRACE? Trace, string? State = null, string? Message = null); ⟦EOL⟧
+// 해설 L105: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Channels.Channel<Drilling.Common.Interface.CPowerMeasureEvidenceWriter.Delivery> Drilling.Common.Interface.CPowerMeasureEvidenceWriter._queue
+L000105 |     private readonly Channel<Delivery> _queue; ⟦EOL⟧
+// 해설 L106: 선언·서명/매개변수·접근 조건입니다 · System.Action<string, string>? Drilling.Common.Interface.CPowerMeasureEvidenceWriter._stateSink
+L000106 |     private readonly Action<string, string>? _stateSink; ⟦EOL⟧
+// 해설 L107: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.Common.Interface.CPowerMeasureEvidenceWriter._completion
+L000107 |     private readonly Task _completion; ⟦EOL⟧
+// 해설 L108: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Interface.CPowerMeasureEvidenceWriter._dropped
+L000108 |     private int _dropped, _sinkFailures; ⟦EOL⟧
+// 해설 L109: 함수·델리게이트 또는 객체 생성자를 호출합니다: Volatile.Read(ref _dropped)
+L000109 |     public int DroppedCount => Volatile.Read(ref _dropped); ⟦EOL⟧
+// 해설 L110: 함수·델리게이트 또는 객체 생성자를 호출합니다: Volatile.Read(ref _sinkFailures)
+L000110 |     public int SinkFailureCount => Volatile.Read(ref _sinkFailures); ⟦EOL⟧
+// 해설 L111: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Interface.CPowerMeasureEvidenceWriter.DrainTimedOut
+L000111 |     public bool DrainTimedOut { get; private set; } ⟦EOL⟧
+L000112 |  ⟦EOL⟧
+// 해설 L113: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.CPowerMeasureEvidenceWriter.CPowerMeasureEvidenceWriter(System.Action<Drilling.Common.Interface.ST_POWER_MEASURE_TRACE>, int, System.Action<string, string>?)
+L000113 |     public CPowerMeasureEvidenceWriter(Action<ST_POWER_MEASURE_TRACE> sink, int capacity = 256, Action<string, string>? stateSink = null) ⟦EOL⟧
+// 해설 L114: 구문 블록 경계입니다 · 소속 .ctor.
+L000114 |     { ⟦EOL⟧
+// 해설 L115: 함수·델리게이트 또는 객체 생성자를 호출합니다: ArgumentNullException.ThrowIfNull(sink)
+L000115 |         ArgumentNullException.ThrowIfNull(sink); ⟦EOL⟧
+// 해설 L116: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentOutOfRangeException(nameof(capacity)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(capacity) / 조건에 따라 분기합니다: if (capacity < 1) / 예외를 발생/전달합니다: throw new ArgumentOutOfRangeException(nameof(capacity));
+L000116 |         if (capacity < 1) throw new ArgumentOutOfRangeException(nameof(capacity)); ⟦EOL⟧
+// 해설 L117: 값을 대상에 대입합니다: _stateSink = stateSink
+L000117 |         _stateSink = stateSink; ⟦EOL⟧
+// 해설 L118: 값을 대상에 대입합니다: _queue = Channel.CreateBounded<Delivery>(new BoundedChannelOptions(capacity) { SingleReader = true, SingleWriter = false, FullMode = BoundedChannelFullMode.Wait }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Channel.CreateBounded<Delivery>(new BoundedChannelOptions(capacity) { SingleReader = true, SingleWriter = false, FullMode = BoundedChannelFullMode.Wait }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new BoundedChannelOptions(capacity) { SingleReader = true, SingleWriter = false, FullMode = BoundedChannelFullMode.Wait }
+L000118 |         _queue = Channel.CreateBounded<Delivery>(new BoundedChannelOptions(capacity) ⟦EOL⟧
+// 해설 L119: 값을 대상에 대입합니다: SingleReader = true / 값을 대상에 대입합니다: SingleWriter = false / 값을 대상에 대입합니다: FullMode = BoundedChannelFullMode.Wait
+L000119 |         { SingleReader = true, SingleWriter = false, FullMode = BoundedChannelFullMode.Wait }); ⟦EOL⟧
+// 해설 L120: 값을 대상에 대입합니다: _completion = Task.Run(async () => { await foreach (var entry in _queue.Reader.ReadAllAsync().ConfigureAwait(false)) { try { if (entry.Trace is { } trace) sink(trace); else _stateSink?.Invoke(entry.State!, entry.Message!); } catch / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(async () => { await foreach (var entry in _queue.Reader.ReadAllAsync().ConfigureAwait(false)) { try { if (entry.Trace is { } trace) sink(trace); else _stateSink?.Invoke(entry.State!, entry.Message!); } catch { I…
+L000120 |         _completion = Task.Run(async () => ⟦EOL⟧
+// 해설 L121: 구문 블록 경계입니다 · 소속 .ctor.
+L000121 |         { ⟦EOL⟧
+// 해설 L122: 함수·델리게이트 또는 객체 생성자를 호출합니다: _queue.Reader.ReadAllAsync().ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _queue.Reader.ReadAllAsync() / 컬렉션 요소를 순회합니다: foreach (var entry in _queue.Reader.ReadAllAsync().ConfigureAwait(false))
+L000122 |             await foreach (var entry in _queue.Reader.ReadAllAsync().ConfigureAwait(false)) ⟦EOL⟧
+// 해설 L123: 구문 블록 경계입니다 · 소속 .ctor.
+L000123 |             { ⟦EOL⟧
+// 해설 L124: 예외 처리 범위입니다: try
+L000124 |                 try ⟦EOL⟧
+// 해설 L125: 구문 블록 경계입니다 · 소속 .ctor.
+L000125 |                 { ⟦EOL⟧
+// 해설 L126: 함수·델리게이트 또는 객체 생성자를 호출합니다: sink(trace) / 조건에 따라 분기합니다: if (entry.Trace is { } trace)
+L000126 |                     if (entry.Trace is { } trace) sink(trace); ⟦EOL⟧
+// 해설 L127: 함수·델리게이트 또는 객체 생성자를 호출합니다: .Invoke(entry.State!, entry.Message!) / 앞 조건이 거짓인 경로입니다: else
+L000127 |                     else _stateSink?.Invoke(entry.State!, entry.Message!); ⟦EOL⟧
+// 해설 L128: 구문 블록 경계입니다 · 소속 .ctor.
+L000128 |                 } ⟦EOL⟧
+// 해설 L129: 함수·델리게이트 또는 객체 생성자를 호출합니다: Interlocked.Increment(ref _sinkFailures) / 지정 예외를 처리합니다: catch
+L000129 |                 catch { Interlocked.Increment(ref _sinkFailures); } ⟦EOL⟧
+// 해설 L130: 구문 블록 경계입니다 · 소속 .ctor.
+L000130 |             } ⟦EOL⟧
+// 해설 L131: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.CPowerMeasureEvidenceWriter.CPowerMeasureEvidenceWriter(System.Action<Drilling.Common.Interface.ST_POWER_MEASURE_TRACE>, int, System.Action<string, string>?)
+L000131 |         }); ⟦EOL⟧
+// 해설 L132: 구문 블록 경계입니다 · 소속 .ctor.
+L000132 |     } ⟦EOL⟧
+L000133 |  ⟦EOL⟧
+// 해설 L134: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Interface.CPowerMeasureEvidenceWriter.Enqueue(Drilling.Common.Interface.ST_POWER_MEASURE_TRACE)
+L000134 |     public void Enqueue(ST_POWER_MEASURE_TRACE entry) ⟦EOL⟧
+// 해설 L135: 구문 블록 경계입니다 · 소속 Enqueue.
+L000135 |     { ⟦EOL⟧
+// 해설 L136: 함수·델리게이트 또는 객체 생성자를 호출합니다: _queue.Writer.TryWrite(new(entry)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(entry) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Interlocked.Increment(ref _dropped) / 조건에 따라 분기합니다: if (!_queue.Writer.TryWrite(new(entry)))
+L000136 |         if (!_queue.Writer.TryWrite(new(entry))) Interlocked.Increment(ref _dropped); ⟦EOL⟧
+// 해설 L137: 구문 블록 경계입니다 · 소속 Enqueue.
+L000137 |     } ⟦EOL⟧
+L000138 |  ⟦EOL⟧
+// 해설 L139: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Interface.CPowerMeasureEvidenceWriter.EnqueueState(string, string)
+L000139 |     public void EnqueueState(string state, string message) ⟦EOL⟧
+// 해설 L140: 구문 블록 경계입니다 · 소속 EnqueueState.
+L000140 |     { ⟦EOL⟧
+// 해설 L141: 함수·델리게이트 또는 객체 생성자를 호출합니다: _queue.Writer.TryWrite(new(null, state, message)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(null, state, message) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Interlocked.Increment(ref _dropped) / 조건에 따라 분기합니다: if (!_queue.Writer.TryWrite(new(null, state, message)))
+L000141 |         if (!_queue.Writer.TryWrite(new(null, state, message))) Interlocked.Increment(ref _dropped); ⟦EOL⟧
+// 해설 L142: 구문 블록 경계입니다 · 소속 EnqueueState.
+L000142 |     } ⟦EOL⟧
+L000143 |  ⟦EOL⟧
+// 해설 L144: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000144 |     /// <summary>Called after device cleanup. A stalled sink may continue in the background after the bounded wait.</summary> ⟦EOL⟧
+// 해설 L145: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<bool> Drilling.Common.Interface.CPowerMeasureEvidenceWriter.CompleteAsync(System.TimeSpan)
+L000145 |     public async Task<bool> CompleteAsync(TimeSpan timeout) ⟦EOL⟧
+// 해설 L146: 구문 블록 경계입니다 · 소속 CompleteAsync.
+L000146 |     { ⟦EOL⟧
+// 해설 L147: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentOutOfRangeException(nameof(timeout)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(timeout) / 조건에 따라 분기합니다: if (timeout <= TimeSpan.Zero || timeout == Timeout.InfiniteTimeSpan) / 예외를 발생/전달합니다: throw new ArgumentOutOfRangeException(nameof(timeout));
+L000147 |         if (timeout <= TimeSpan.Zero || timeout == Timeout.InfiniteTimeSpan) throw new ArgumentOutOfRangeException(nameof(timeout)); ⟦EOL⟧
+// 해설 L148: 함수·델리게이트 또는 객체 생성자를 호출합니다: _queue.Writer.TryComplete()
+L000148 |         _queue.Writer.TryComplete(); ⟦EOL⟧
+// 해설 L149: 비동기 완료를 기다립니다: await _completion.WaitAsync(timeout).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _completion.WaitAsync(timeout).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _completion.WaitAsync(timeout) / 호출자에게 값 또는 제어를 반환합니다: return true; / 예외 처리 범위입니다: try
+L000149 |         try { await _completion.WaitAsync(timeout).ConfigureAwait(false); return true; } ⟦EOL⟧
+// 해설 L150: 값을 대상에 대입합니다: DrainTimedOut = true / 지정 예외를 처리합니다: catch (TimeoutException) / 호출자에게 값 또는 제어를 반환합니다: return false;
+L000150 |         catch (TimeoutException) { DrainTimedOut = true; return false; } ⟦EOL⟧
+// 해설 L151: 구문 블록 경계입니다 · 소속 CompleteAsync.
+L000151 |     } ⟦EOL⟧
+// 해설 L152: 구문 블록 경계입니다.
+L000152 | } ⟦EOL⟧

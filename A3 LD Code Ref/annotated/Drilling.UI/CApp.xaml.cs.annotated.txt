@@ -1,6 +1,6 @@
 A3 LD Code Ref · 문서용 전체 주석 해설본
 원본: Drilling.UI/CApp.xaml.cs
-Commit: 9864b096b93ac57652014d5b64393d6f3bd50097
+Commit: c685e8bb1d4a6561222c2760cabffde8882a1e21
 각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
 
 // 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.Runtime.InteropServices;
@@ -15,469 +15,564 @@ L000004 | using System.Windows.Interop; ⟦EOL⟧
 L000005 | using System.Windows.Threading; ⟦EOL⟧
 // 해설 L6: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Log;
 L000006 | using Drilling.Common.Log; ⟦EOL⟧
-L000007 |  ⟦EOL⟧
-// 해설 L8: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.UI;
-L000008 | namespace Drilling.UI; ⟦EOL⟧
-// 해설 L9: 타입의 구조/상속 선언입니다: public partial class CApp : Application
-L000009 | public partial class CApp : Application ⟦EOL⟧
-// 해설 L10: 구문 블록 경계입니다.
-L000010 | { ⟦EOL⟧
-// 해설 L11: 변수의 초기값을 지정합니다: MonitorDefaultToNearest = 0x00000002
-L000011 |     private const uint MonitorDefaultToNearest = 0x00000002; ⟦EOL⟧
-// 해설 L12: 선언·서명/매개변수·접근 조건입니다 · DispatcherTimer Drilling.UI.CApp._monitorFitTimer
-L000012 |     private readonly DispatcherTimer _monitorFitTimer; ⟦EOL⟧
-// 해설 L13: 변수의 초기값을 지정합니다: _focusTrackedWindows = []
-L000013 |     private readonly HashSet<Window> _focusTrackedWindows = []; ⟦EOL⟧
-// 해설 L14: 선언·서명/매개변수·접근 조건입니다 · Window? Drilling.UI.CApp._lastActiveWindow
-L000014 |     private Window? _lastActiveWindow; ⟦EOL⟧
-// 해설 L15: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.CApp._isFittingMainWindow
-L000015 |     private bool _isFittingMainWindow; ⟦EOL⟧
-// 해설 L16: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.CRootView? Drilling.UI.CApp._rootView
-L000016 |     private CRootView? _rootView; ⟦EOL⟧
-// 해설 L17: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.CApp.CApp()
-L000017 |     public CApp() ⟦EOL⟧
-// 해설 L18: 구문 블록 경계입니다 · 소속 .ctor.
-L000018 |     { ⟦EOL⟧
-// 해설 L19: 값을 대상에 대입합니다: _monitorFitTimer = new DispatcherTimer { Interval = TimeSpan.FromMilliseconds(450) } / 함수·델리게이트 또는 객체 생성자를 호출합니다: new DispatcherTimer { Interval = TimeSpan.FromMilliseconds(450) }
-L000019 |         _monitorFitTimer = new DispatcherTimer ⟦EOL⟧
-// 해설 L20: 구문 블록 경계입니다 · 소속 .ctor.
-L000020 |         { ⟦EOL⟧
-// 해설 L21: 값을 대상에 대입합니다: Interval = TimeSpan.FromMilliseconds(450) / 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromMilliseconds(450)
-L000021 |             Interval = TimeSpan.FromMilliseconds(450) ⟦EOL⟧
-// 해설 L22: 구문 블록 경계입니다 · 소속 .ctor.
-L000022 |         }; ⟦EOL⟧
+// 해설 L7: 네임스페이스 또는 자원 사용 선언입니다: using System.IO;
+L000007 | using System.IO; ⟦EOL⟧
+// 해설 L8: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Popup;
+L000008 | using Drilling.UI.Popup; ⟦EOL⟧
+L000009 |  ⟦EOL⟧
+// 해설 L10: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.UI;
+L000010 | namespace Drilling.UI; ⟦EOL⟧
+// 해설 L11: 타입의 구조/상속 선언입니다: public partial class CApp : Application
+L000011 | public partial class CApp : Application ⟦EOL⟧
+// 해설 L12: 구문 블록 경계입니다.
+L000012 | { ⟦EOL⟧
+// 해설 L13: 변수의 초기값을 지정합니다: MonitorDefaultToNearest = 0x00000002
+L000013 |     private const uint MonitorDefaultToNearest = 0x00000002; ⟦EOL⟧
+// 해설 L14: 선언·서명/매개변수·접근 조건입니다 · DispatcherTimer Drilling.UI.CApp._monitorFitTimer
+L000014 |     private readonly DispatcherTimer _monitorFitTimer; ⟦EOL⟧
+// 해설 L15: 변수의 초기값을 지정합니다: _focusTrackedWindows = []
+L000015 |     private readonly HashSet<Window> _focusTrackedWindows = []; ⟦EOL⟧
+// 해설 L16: 선언·서명/매개변수·접근 조건입니다 · Window? Drilling.UI.CApp._lastActiveWindow
+L000016 |     private Window? _lastActiveWindow; ⟦EOL⟧
+// 해설 L17: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.CApp._isFittingMainWindow
+L000017 |     private bool _isFittingMainWindow; ⟦EOL⟧
+// 해설 L18: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.CRootView? Drilling.UI.CApp._rootView
+L000018 |     private CRootView? _rootView; ⟦EOL⟧
+// 해설 L19: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.CStartupProgress? Drilling.UI.CApp._startup
+L000019 |     private CStartupProgress? _startup; ⟦EOL⟧
+// 해설 L20: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.CApp.CApp()
+L000020 |     public CApp() ⟦EOL⟧
+// 해설 L21: 구문 블록 경계입니다 · 소속 .ctor.
+L000021 |     { ⟦EOL⟧
+// 해설 L22: 값을 대상에 대입합니다: _monitorFitTimer = new DispatcherTimer { Interval = TimeSpan.FromMilliseconds(450) } / 함수·델리게이트 또는 객체 생성자를 호출합니다: new DispatcherTimer { Interval = TimeSpan.FromMilliseconds(450) }
+L000022 |         _monitorFitTimer = new DispatcherTimer ⟦EOL⟧
 // 해설 L23: 구문 블록 경계입니다 · 소속 .ctor.
-L000023 |     } ⟦EOL⟧
-L000024 |  ⟦EOL⟧
-// 해설 L25: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CApp.OnStartup(StartupEventArgs)
-L000025 |     protected override void OnStartup(StartupEventArgs e) ⟦EOL⟧
-// 해설 L26: 구문 블록 경계입니다 · 소속 OnStartup.
-L000026 |     { ⟦EOL⟧
-// 해설 L27: 함수·델리게이트 또는 객체 생성자를 호출합니다: RegisterExceptionHandlers()
-L000027 |         RegisterExceptionHandlers(); ⟦EOL⟧
-// 해설 L28: 함수·델리게이트 또는 객체 생성자를 호출합니다: RegisterPopupFocusRestore()
-L000028 |         RegisterPopupFocusRestore(); ⟦EOL⟧
-// 해설 L29: 예외 처리 범위입니다: try
-L000029 |         try ⟦EOL⟧
-// 해설 L30: 구문 블록 경계입니다 · 소속 OnStartup.
-L000030 |         { ⟦EOL⟧
-// 해설 L31: 함수·델리게이트 또는 객체 생성자를 호출합니다: CAppStartup.GetConfigRoot() / 지역 변수를 선언합니다: var configRoot = CAppStartup.GetConfigRoot(); / 변수의 초기값을 지정합니다: configRoot = CAppStartup.GetConfigRoot()
-L000031 |             var configRoot = CAppStartup.GetConfigRoot(); ⟦EOL⟧
-// 해설 L32: 함수·델리게이트 또는 객체 생성자를 호출합니다: CProgramOpenLog.UseConfigRoot(configRoot)
-L000032 |             CProgramOpenLog.UseConfigRoot(configRoot); ⟦EOL⟧
-// 해설 L33: 함수·델리게이트 또는 객체 생성자를 호출합니다: base.OnStartup(e)
-L000033 |             base.OnStartup(e); ⟦EOL⟧
-// 해설 L34: 함수·델리게이트 또는 객체 생성자를 호출합니다: CProgramOpenLog.Write("PROGRAM_OPEN", "Application startup started.")
-L000034 |             CProgramOpenLog.Write("PROGRAM_OPEN", "Application startup started."); ⟦EOL⟧
-// 해설 L35: 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadComponent(new Uri("CRootView.xaml", UriKind.Relative)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Uri("CRootView.xaml", UriKind.Relative) / 지역 변수를 선언합니다: var window = (Window)LoadComponent(new Uri("CRootView.xaml", UriKind.Relative)); / 변수의 초기값을 지정합니다: window = (Window)LoadComponent(new Uri("CRootView.xaml", UriKind.Relative))
-L000035 |             var window = (Window)LoadComponent(new Uri("CRootView.xaml", UriKind.Relative)); ⟦EOL⟧
-// 해설 L36: 값을 대상에 대입합니다: _rootView = CAppStartup.CreateMainViewModel(configRoot) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CAppStartup.CreateMainViewModel(configRoot)
-L000036 |             _rootView = CAppStartup.CreateMainViewModel(configRoot); ⟦EOL⟧
-// 해설 L37: 값을 대상에 대입합니다: window.DataContext = _rootView
-L000037 |             window.DataContext = _rootView; ⟦EOL⟧
-// 해설 L38: 함수·델리게이트 또는 객체 생성자를 호출합니다: ConfigureMainWindowBounds(window)
-L000038 |             ConfigureMainWindowBounds(window); ⟦EOL⟧
-// 해설 L39: 값을 대상에 대입합니다: MainWindow = window
-L000039 |             MainWindow = window; ⟦EOL⟧
-// 해설 L40: 함수·델리게이트 또는 객체 생성자를 호출합니다: window.Show()
-L000040 |             window.Show(); ⟦EOL⟧
-// 해설 L41: 함수·델리게이트 또는 객체 생성자를 호출합니다: _rootView.StartProtectWindowRequestNotice(window)
-L000041 |             _rootView.StartProtectWindowRequestNotice(window); ⟦EOL⟧
-// 해설 L42: 함수·델리게이트 또는 객체 생성자를 호출합니다: CProgramOpenLog.Write("PROGRAM_OPEN", "Main window opened.")
-L000042 |             CProgramOpenLog.Write("PROGRAM_OPEN", "Main window opened."); ⟦EOL⟧
-// 해설 L43: 구문 블록 경계입니다 · 소속 OnStartup.
-L000043 |         } ⟦EOL⟧
-// 해설 L44: 지정 예외를 처리합니다: catch (Exception exception)
-L000044 |         catch (Exception exception) ⟦EOL⟧
-// 해설 L45: 구문 블록 경계입니다 · 소속 OnStartup.
-L000045 |         { ⟦EOL⟧
-// 해설 L46: 함수·델리게이트 또는 객체 생성자를 호출합니다: CProgramOpenLog.Write("PROGRAM_OPEN_FAILED", exception)
-L000046 |             CProgramOpenLog.Write("PROGRAM_OPEN_FAILED", exception); ⟦EOL⟧
-// 해설 L47: 함수·델리게이트 또는 객체 생성자를 호출합니다: MessageBox.Show($"프로그램을 시작하지 못했습니다.{Environment.NewLine}{exception.Message}{Environment.NewLine}{Environment.NewLine}로그: {CProgramOpenLog.LogPath}", "Laser Drilling", MessageBoxButton.OK, MessageBoxImage.Error)
-L000047 |             MessageBox.Show($"프로그램을 시작하지 못했습니다.{Environment.NewLine}{exception.Message}{Environment.NewLine}{Environment.NewLine}로그: {CProgramOpenLog.LogPath}", "Laser Drilling", MessageBoxButton.OK, MessageBoxImage.Error); ⟦EOL⟧
-// 해설 L48: 함수·델리게이트 또는 객체 생성자를 호출합니다: Shutdown(-1)
-L000048 |             Shutdown(-1); ⟦EOL⟧
-// 해설 L49: 구문 블록 경계입니다 · 소속 OnStartup.
-L000049 |         } ⟦EOL⟧
-// 해설 L50: 구문 블록 경계입니다 · 소속 OnStartup.
-L000050 |     } ⟦EOL⟧
-L000051 |  ⟦EOL⟧
-// 해설 L52: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CApp.OnExit(ExitEventArgs)
-L000052 |     protected override void OnExit(ExitEventArgs e) ⟦EOL⟧
-// 해설 L53: 구문 블록 경계입니다 · 소속 OnExit.
-L000053 |     { ⟦EOL⟧
-// 해설 L54: 함수·델리게이트 또는 객체 생성자를 호출합니다: .StopAutomationStatusAcquisition()
-L000054 |         _rootView?.StopAutomationStatusAcquisition(); ⟦EOL⟧
-// 해설 L55: 함수·델리게이트 또는 객체 생성자를 호출합니다: base.OnExit(e)
-L000055 |         base.OnExit(e); ⟦EOL⟧
-// 해설 L56: 구문 블록 경계입니다 · 소속 OnExit.
-L000056 |     } ⟦EOL⟧
-L000057 |  ⟦EOL⟧
-// 해설 L58: 함수·델리게이트 또는 객체 생성자를 호출합니다: EventManager.RegisterClassHandler(typeof(Window), FrameworkElement.LoadedEvent, new RoutedEventHandler((sender, args) => { if (sender is Window window && ReferenceEquals(window, args.OriginalSource)) TrackWindowFocus(win…
-L000058 |     private void RegisterPopupFocusRestore() => EventManager.RegisterClassHandler(typeof(Window), FrameworkElement.LoadedEvent, ⟦EOL⟧
-// 해설 L59: 함수·델리게이트 또는 객체 생성자를 호출합니다: new RoutedEventHandler((sender, args) => { if (sender is Window window && ReferenceEquals(window, args.OriginalSource)) TrackWindowFocus(window); })
-L000059 |         new RoutedEventHandler((sender, args) => ⟦EOL⟧
-// 해설 L60: 구문 블록 경계입니다 · 소속 RegisterPopupFocusRestore.
-L000060 |         { ⟦EOL⟧
-// 해설 L61: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(window, args.OriginalSource) / 조건에 따라 분기합니다: if (sender is Window window && ReferenceEquals(window, args.OriginalSource))
-L000061 |             if (sender is Window window && ReferenceEquals(window, args.OriginalSource)) ⟦EOL⟧
-// 해설 L62: 함수·델리게이트 또는 객체 생성자를 호출합니다: TrackWindowFocus(window)
-L000062 |                 TrackWindowFocus(window); ⟦EOL⟧
-// 해설 L63: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CApp.RegisterPopupFocusRestore()
-L000063 |         })); ⟦EOL⟧
-L000064 |  ⟦EOL⟧
-// 해설 L65: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CApp.TrackWindowFocus(Window)
-L000065 |     private void TrackWindowFocus(Window window) ⟦EOL⟧
-// 해설 L66: 구문 블록 경계입니다 · 소속 TrackWindowFocus.
-L000066 |     { ⟦EOL⟧
-// 해설 L67: 함수·델리게이트 또는 객체 생성자를 호출합니다: _focusTrackedWindows.Add(window) / 조건에 따라 분기합니다: if (!_focusTrackedWindows.Add(window)) / 호출자에게 값 또는 제어를 반환합니다: return;
-L000067 |         if (!_focusTrackedWindows.Add(window)) return; ⟦EOL⟧
-L000068 |  ⟦EOL⟧
-// 해설 L69: 지역 변수를 선언합니다: Window? previous = null; / 변수의 초기값을 지정합니다: previous = null
-L000069 |         Window? previous = null; ⟦EOL⟧
-// 해설 L70: 지역 변수를 선언합니다: Window? owner = null; / 변수의 초기값을 지정합니다: owner = null
-L000070 |         Window? owner = null; ⟦EOL⟧
-// 해설 L71: 지역 변수를 선언합니다: var restore = false; / 변수의 초기값을 지정합니다: restore = false
-L000071 |         var restore = false; ⟦EOL⟧
-// 해설 L72: 선언·서명/매개변수·접근 조건입니다 · void RememberActivation(object?, System.EventArgs)
-L000072 |         void RememberActivation(object? sender, EventArgs args) ⟦EOL⟧
-// 해설 L73: 구문 블록 경계입니다 · 소속 RememberActivation.
-L000073 |         { ⟦EOL⟧
-// 해설 L74: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(_lastActiveWindow, window) / 조건에 따라 분기합니다: if (ReferenceEquals(_lastActiveWindow, window)) / 호출자에게 값 또는 제어를 반환합니다: return;
-L000074 |             if (ReferenceEquals(_lastActiveWindow, window)) return; ⟦EOL⟧
-// 해설 L75: 값을 대상에 대입합니다: previous = _lastActiveWindow
-L000075 |             previous = _lastActiveWindow; ⟦EOL⟧
-// 해설 L76: 값을 대상에 대입합니다: _lastActiveWindow = window
-L000076 |             _lastActiveWindow = window; ⟦EOL⟧
-// 해설 L77: 구문 블록 경계입니다 · 소속 RememberActivation.
-L000077 |         } ⟦EOL⟧
-L000078 |  ⟦EOL⟧
-// 해설 L79: 복합 대입 또는 이벤트 구독/해지 표현입니다: window.Activated += RememberActivation
-L000079 |         window.Activated += RememberActivation; ⟦EOL⟧
-// 해설 L80: 함수·델리게이트 또는 객체 생성자를 호출합니다: RememberActivation(window, EventArgs.Empty) / 조건에 따라 분기합니다: if (window.IsActive)
-L000080 |         if (window.IsActive) RememberActivation(window, EventArgs.Empty); ⟦EOL⟧
-// 해설 L81: 복합 대입 또는 이벤트 구독/해지 표현입니다: window.Closing += (_, _) => { restore = !ReferenceEquals(window, MainWindow) && window.IsActive; owner = window.Owner; }
-L000081 |         window.Closing += (_, _) => ⟦EOL⟧
-// 해설 L82: 구문 블록 경계입니다 · 소속 TrackWindowFocus.
-L000082 |         { ⟦EOL⟧
-// 해설 L83: 값을 대상에 대입합니다: restore = !ReferenceEquals(window, MainWindow) && window.IsActive / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(window, MainWindow)
-L000083 |             restore = !ReferenceEquals(window, MainWindow) && window.IsActive; ⟦EOL⟧
-// 해설 L84: 값을 대상에 대입합니다: owner = window.Owner
-L000084 |             owner = window.Owner; ⟦EOL⟧
-// 해설 L85: 구문 블록 경계입니다 · 소속 TrackWindowFocus.
-L000085 |         }; ⟦EOL⟧
-// 해설 L86: 복합 대입 또는 이벤트 구독/해지 표현입니다: window.Closed += (_, _) => { _focusTrackedWindows.Remove(window); if (ReferenceEquals(_lastActiveWindow, window)) _lastActiveWindow = null; if (!restore || Dispatcher.HasShutdownStarted) return; // ShowDialog releases the native o
-L000086 |         window.Closed += (_, _) => ⟦EOL⟧
-// 해설 L87: 구문 블록 경계입니다 · 소속 TrackWindowFocus.
-L000087 |         { ⟦EOL⟧
-// 해설 L88: 함수·델리게이트 또는 객체 생성자를 호출합니다: _focusTrackedWindows.Remove(window)
-L000088 |             _focusTrackedWindows.Remove(window); ⟦EOL⟧
-// 해설 L89: 값을 대상에 대입합니다: _lastActiveWindow = null / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(_lastActiveWindow, window) / 조건에 따라 분기합니다: if (ReferenceEquals(_lastActiveWindow, window))
-L000089 |             if (ReferenceEquals(_lastActiveWindow, window)) _lastActiveWindow = null; ⟦EOL⟧
-// 해설 L90: 조건에 따라 분기합니다: if (!restore || Dispatcher.HasShutdownStarted) / 호출자에게 값 또는 제어를 반환합니다: return;
-L000090 |             if (!restore || Dispatcher.HasShutdownStarted) return; ⟦EOL⟧
-L000091 |  ⟦EOL⟧
-// 해설 L92: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000092 |             // ShowDialog releases the native owner after its closing sequence. ⟦EOL⟧
-// 해설 L93: 함수·델리게이트 또는 객체 생성자를 호출합니다: Dispatcher.BeginInvoke(DispatcherPriority.Input, () => RestorePopupFocus(previous, owner)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: RestorePopupFocus(previous, owner)
-L000093 |             Dispatcher.BeginInvoke(DispatcherPriority.Input, () => RestorePopupFocus(previous, owner)); ⟦EOL⟧
-// 해설 L94: 구문 블록 경계입니다 · 소속 TrackWindowFocus.
-L000094 |         }; ⟦EOL⟧
-// 해설 L95: 구문 블록 경계입니다 · 소속 TrackWindowFocus.
+L000023 |         { ⟦EOL⟧
+// 해설 L24: 값을 대상에 대입합니다: Interval = TimeSpan.FromMilliseconds(450) / 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromMilliseconds(450)
+L000024 |             Interval = TimeSpan.FromMilliseconds(450) ⟦EOL⟧
+// 해설 L25: 구문 블록 경계입니다 · 소속 .ctor.
+L000025 |         }; ⟦EOL⟧
+// 해설 L26: 구문 블록 경계입니다 · 소속 .ctor.
+L000026 |     } ⟦EOL⟧
+L000027 |  ⟦EOL⟧
+// 해설 L28: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CApp.OnStartup(StartupEventArgs)
+L000028 |     protected override async void OnStartup(StartupEventArgs e) ⟦EOL⟧
+// 해설 L29: 구문 블록 경계입니다 · 소속 OnStartup.
+L000029 |     { ⟦EOL⟧
+// 해설 L30: 함수·델리게이트 또는 객체 생성자를 호출합니다: RegisterExceptionHandlers()
+L000030 |         RegisterExceptionHandlers(); ⟦EOL⟧
+// 해설 L31: 함수·델리게이트 또는 객체 생성자를 호출합니다: RegisterPopupFocusRestore()
+L000031 |         RegisterPopupFocusRestore(); ⟦EOL⟧
+// 해설 L32: 값을 대상에 대입합니다: _startup = new CStartupProgress() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CStartupProgress() / 지역 변수를 선언합니다: var startup = _startup = new CStartupProgress(); / 변수의 초기값을 지정합니다: startup = _startup = new CStartupProgress()
+L000032 |         var startup = _startup = new CStartupProgress(); ⟦EOL⟧
+// 해설 L33: 예외 처리 범위입니다: try
+L000033 |         try ⟦EOL⟧
+// 해설 L34: 구문 블록 경계입니다 · 소속 OnStartup.
+L000034 |         { ⟦EOL⟧
+// 해설 L35: 함수·델리게이트 또는 객체 생성자를 호출합니다: base.OnStartup(e)
+L000035 |             base.OnStartup(e); ⟦EOL⟧
+// 해설 L36: 비동기 완료를 기다립니다: await startup.ShowAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: startup.ShowAsync()
+L000036 |             await startup.ShowAsync(); ⟦EOL⟧
+// 해설 L37: 함수·델리게이트 또는 객체 생성자를 호출합니다: startup.Begin(EN_STARTUP_STAGE.Resources, "실행 경로와 화면 리소스를 확인하고 있습니다.")
+L000037 |             startup.Begin(EN_STARTUP_STAGE.Resources, "실행 경로와 화면 리소스를 확인하고 있습니다."); ⟦EOL⟧
+// 해설 L38: 함수·델리게이트 또는 객체 생성자를 호출합니다: CAppStartup.GetConfigRoot() / 지역 변수를 선언합니다: var configRoot = CAppStartup.GetConfigRoot(); / 변수의 초기값을 지정합니다: configRoot = CAppStartup.GetConfigRoot()
+L000038 |             var configRoot = CAppStartup.GetConfigRoot(); ⟦EOL⟧
+// 해설 L39: 함수·델리게이트 또는 객체 생성자를 호출합니다: CProgramOpenLog.UseConfigRoot(configRoot)
+L000039 |             CProgramOpenLog.UseConfigRoot(configRoot); ⟦EOL⟧
+// 해설 L40: 함수·델리게이트 또는 객체 생성자를 호출합니다: CProgramOpenLog.Write("PROGRAM_OPEN", "Application startup started.")
+L000040 |             CProgramOpenLog.Write("PROGRAM_OPEN", "Application startup started."); ⟦EOL⟧
+// 해설 L41: 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadComponent(new Uri("CRootView.xaml", UriKind.Relative)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Uri("CRootView.xaml", UriKind.Relative) / 지역 변수를 선언합니다: var window = (Window)LoadComponent(new Uri("CRootView.xaml", UriKind.Relative)); / 변수의 초기값을 지정합니다: window = (Window)LoadComponent(new Uri("CRootView.xaml", UriKind.Relative))
+L000041 |             var window = (Window)LoadComponent(new Uri("CRootView.xaml", UriKind.Relative)); ⟦EOL⟧
+// 해설 L42: 함수·델리게이트 또는 객체 생성자를 호출합니다: ConfigureMainWindowBounds(window)
+L000042 |             ConfigureMainWindowBounds(window); ⟦EOL⟧
+// 해설 L43: 값을 대상에 대입합니다: MainWindow = window
+L000043 |             MainWindow = window; ⟦EOL⟧
+// 해설 L44: 함수·델리게이트 또는 객체 생성자를 호출합니다: startup.Complete(EN_STARTUP_STAGE.Resources)
+L000044 |             startup.Complete(EN_STARTUP_STAGE.Resources); ⟦EOL⟧
+// 해설 L45: 값을 대상에 대입합니다: _rootView = CAppStartup.CreateRoot(configRoot, startup) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CAppStartup.CreateRoot(configRoot, startup)
+L000045 |             _rootView = CAppStartup.CreateRoot(configRoot, startup); ⟦EOL⟧
+// 해설 L46: 값을 대상에 대입합니다: window.DataContext = _rootView
+L000046 |             window.DataContext = _rootView; ⟦EOL⟧
+// 해설 L47: 비동기 완료를 기다립니다: await startup.MainPrepared.Task
+L000047 |             await startup.MainPrepared.Task; ⟦EOL⟧
+// 해설 L48: 조건에 따라 분기합니다: if (Dispatcher.HasShutdownStarted) / 호출자에게 값 또는 제어를 반환합니다: return;
+L000048 |             if (Dispatcher.HasShutdownStarted) return; ⟦EOL⟧
+L000049 |  ⟦EOL⟧
+// 해설 L50: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000050 |             // @화면 [시작] 준비된 모델의 첫 레이아웃과 렌더링이 끝난 시점에만 조작을 넘긴다. ⟦EOL⟧
+// 해설 L51: 함수·델리게이트 또는 객체 생성자를 호출합니다: new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously) / 지역 변수를 선언합니다: var rendered = new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously); / 변수의 초기값을 지정합니다: rendered = new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously)
+L000051 |             var rendered = new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously); ⟦EOL⟧
+// 해설 L52: 함수·델리게이트 또는 객체 생성자를 호출합니다: rendered.TrySetResult()
+L000052 |             void OnRendered(object? sender, EventArgs args) => rendered.TrySetResult(); ⟦EOL⟧
+// 해설 L53: 복합 대입 또는 이벤트 구독/해지 표현입니다: window.ContentRendered += OnRendered
+L000053 |             window.ContentRendered += OnRendered; ⟦EOL⟧
+// 해설 L54: 값을 대상에 대입합니다: window.IsHitTestVisible = false
+L000054 |             window.IsHitTestVisible = false; ⟦EOL⟧
+// 해설 L55: 함수·델리게이트 또는 객체 생성자를 호출합니다: window.Show()
+L000055 |             window.Show(); ⟦EOL⟧
+// 해설 L56: 비동기 완료를 기다립니다: await rendered.Task
+L000056 |             await rendered.Task; ⟦EOL⟧
+// 해설 L57: 복합 대입 또는 이벤트 구독/해지 표현입니다: window.ContentRendered -= OnRendered
+L000057 |             window.ContentRendered -= OnRendered; ⟦EOL⟧
+// 해설 L58: 조건에 따라 분기합니다: if (Dispatcher.HasShutdownStarted) / 호출자에게 값 또는 제어를 반환합니다: return;
+L000058 |             if (Dispatcher.HasShutdownStarted) return; ⟦EOL⟧
+// 해설 L59: 함수·델리게이트 또는 객체 생성자를 호출합니다: startup.Complete(EN_STARTUP_STAGE.Main, "Main 화면 준비가 완료되었습니다.")
+L000059 |             startup.Complete(EN_STARTUP_STAGE.Main, "Main 화면 준비가 완료되었습니다."); ⟦EOL⟧
+// 해설 L60: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000060 |             // @화면 [시작] 별도 STA의 시작 창이 닫히기 전에 포커스를 넘긴다. ⟦EOL⟧
+// 해설 L61: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000061 |             // WPF의 IsActive는 각 스레드 기준이라 실제 전경 창과 다를 수 있다. ⟦EOL⟧
+// 해설 L62: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetPopupFocusTarget(window, null, null) / 함수·델리게이트 또는 객체 생성자를 호출합니다: .Activate()
+L000062 |             GetPopupFocusTarget(window, null, null)?.Activate(); ⟦EOL⟧
+// 해설 L63: 비동기 완료를 기다립니다: await startup.FinishAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: startup.FinishAsync()
+L000063 |             await startup.FinishAsync(); ⟦EOL⟧
+// 해설 L64: 조건에 따라 분기합니다: if (Dispatcher.HasShutdownStarted || !window.IsVisible) / 호출자에게 값 또는 제어를 반환합니다: return;
+L000064 |             if (Dispatcher.HasShutdownStarted || !window.IsVisible) return; ⟦EOL⟧
+// 해설 L65: 값을 대상에 대입합니다: _startup = null
+L000065 |             _startup = null; ⟦EOL⟧
+// 해설 L66: 값을 대상에 대입합니다: window.IsHitTestVisible = true
+L000066 |             window.IsHitTestVisible = true; ⟦EOL⟧
+// 해설 L67: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetPopupFocusTarget(window, null, null) / 지역 변수를 선언합니다: var target = GetPopupFocusTarget(window, null, null); / 변수의 초기값을 지정합니다: target = GetPopupFocusTarget(window, null, null)
+L000067 |             var target = GetPopupFocusTarget(window, null, null); ⟦EOL⟧
+// 해설 L68: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetForegroundWindow() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new WindowInteropHelper(target) / 조건에 따라 분기합니다: if (target is not null && GetForegroundWindow() != new WindowInteropHelper(target).Handle)
+L000068 |             if (target is not null && GetForegroundWindow() != new WindowInteropHelper(target).Handle) ⟦EOL⟧
+// 해설 L69: 함수·델리게이트 또는 객체 생성자를 호출합니다: target.Activate()
+L000069 |                 target.Activate(); ⟦EOL⟧
+// 해설 L70: 함수·델리게이트 또는 객체 생성자를 호출합니다: _rootView.AttachStartupAlarm(window)
+L000070 |             _rootView.AttachStartupAlarm(window); ⟦EOL⟧
+// 해설 L71: 함수·델리게이트 또는 객체 생성자를 호출합니다: _rootView.StartProtectWindowRequestNotice(window)
+L000071 |             _rootView.StartProtectWindowRequestNotice(window); ⟦EOL⟧
+// 해설 L72: 함수·델리게이트 또는 객체 생성자를 호출합니다: CProgramOpenLog.Write("PROGRAM_OPEN", "Main window opened.")
+L000072 |             CProgramOpenLog.Write("PROGRAM_OPEN", "Main window opened."); ⟦EOL⟧
+// 해설 L73: 조건에 따라 분기합니다: if (startup.Warnings.Length > 0)
+L000073 |             if (startup.Warnings.Length > 0) ⟦EOL⟧
+// 해설 L74: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowWarning("프로그램 초기화 확인", $"운전 전 다음 항목을 확인해 주세요.\n\n{startup.Warnings}\n\n로그: {CProgramOpenLog.LogPath}", window)
+L000074 |                 CRecipeConfirmDialog.ShowWarning("프로그램 초기화 확인", $"운전 전 다음 항목을 확인해 주세요.\n\n{startup.Warnings}\n\n로그: {CProgramOpenLog.LogPath}", window); ⟦EOL⟧
+// 해설 L75: 구문 블록 경계입니다 · 소속 OnStartup.
+L000075 |         } ⟦EOL⟧
+// 해설 L76: 지정 예외를 처리합니다: catch (Exception exception)
+L000076 |         catch (Exception exception) ⟦EOL⟧
+// 해설 L77: 구문 블록 경계입니다 · 소속 OnStartup.
+L000077 |         { ⟦EOL⟧
+// 해설 L78: 함수·델리게이트 또는 객체 생성자를 호출합니다: .RecordResult(exception)
+L000078 |             _startup?.RecordResult(exception); ⟦EOL⟧
+// 해설 L79: 함수·델리게이트 또는 객체 생성자를 호출합니다: CProgramOpenLog.Write("PROGRAM_OPEN_FAILED", exception)
+L000079 |             CProgramOpenLog.Write("PROGRAM_OPEN_FAILED", exception); ⟦EOL⟧
+// 해설 L80: 조건에 따라 결과식을 선택합니다: exception is IOException && (exception.HResult & 0xFFFF) is 32 or 33 ? $"다른 프로그램이 사용 중인 파일을 닫아 주세요.\n{exception.Message}" : exception.Message / 지역 변수를 선언합니다: var reason = exception is IOException && (exception.HResult & 0xFFFF) is 32 or 33 ? $"다른 프로그램이 사용 중인 파일을 닫아 주세요.\n{exception.Message}" : exception.Message; / 변수의 초기값을 지정합니다: reason = exception is IOException && (exception.HResult & 0xFFFF) is 32 or 33 ? $"다른 프로그램이 사용 중인 파일을 닫아 주세요.\n{exception.Message}" : exception.Message
+L000080 |             var reason = exception is IOException && (exception.HResult & 0xFFFF) is 32 or 33 ⟦EOL⟧
+// 해설 L81: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CApp.OnStartup(StartupEventArgs)
+L000081 |                 ? $"다른 프로그램이 사용 중인 파일을 닫아 주세요.\n{exception.Message}" : exception.Message; ⟦EOL⟧
+// 해설 L82: 지역 변수를 선언합니다: var message = $"{startup.CurrentName} 단계에서 문제가 발생했습니다.\n\n{reason}\n\n문제를 해결한 후 프로그램을 다시 실행해 주세요.\n로그: {CProgramOpenLog.LogPath}"; / 변수의 초기값을 지정합니다: message = $"{startup.CurrentName} 단계에서 문제가 발생했습니다.\n\n{reason}\n\n문제를 해결한 후 프로그램을 다시 실행해 주세요.\n로그: {CProgramOpenLog.LogPath}"
+L000082 |             var message = $"{startup.CurrentName} 단계에서 문제가 발생했습니다.\n\n{reason}\n\n문제를 해결한 후 프로그램을 다시 실행해 주세요.\n로그: {CProgramOpenLog.LogPath}"; ⟦EOL⟧
+// 해설 L83: 예외 처리 범위입니다: try
+L000083 |             try ⟦EOL⟧
+// 해설 L84: 구문 블록 경계입니다 · 소속 OnStartup.
+L000084 |             { ⟦EOL⟧
+// 해설 L85: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowStartupFailure(message, startup.Close)
+L000085 |                 CRecipeConfirmDialog.ShowStartupFailure(message, startup.Close); ⟦EOL⟧
+// 해설 L86: 구문 블록 경계입니다 · 소속 OnStartup.
+L000086 |             } ⟦EOL⟧
+// 해설 L87: 지정 예외를 처리합니다: catch (Exception dialogError)
+L000087 |             catch (Exception dialogError) ⟦EOL⟧
+// 해설 L88: 구문 블록 경계입니다 · 소속 OnStartup.
+L000088 |             { ⟦EOL⟧
+// 해설 L89: 함수·델리게이트 또는 객체 생성자를 호출합니다: startup.Close()
+L000089 |                 startup.Close(); ⟦EOL⟧
+// 해설 L90: 함수·델리게이트 또는 객체 생성자를 호출합니다: CProgramOpenLog.Write("STARTUP_DIALOG_FAILED", dialogError)
+L000090 |                 CProgramOpenLog.Write("STARTUP_DIALOG_FAILED", dialogError); ⟦EOL⟧
+// 해설 L91: 함수·델리게이트 또는 객체 생성자를 호출합니다: MessageBox.Show(message, "프로그램 초기화 실패", MessageBoxButton.OK, MessageBoxImage.Error)
+L000091 |                 MessageBox.Show(message, "프로그램 초기화 실패", MessageBoxButton.OK, MessageBoxImage.Error); ⟦EOL⟧
+// 해설 L92: 구문 블록 경계입니다 · 소속 OnStartup.
+L000092 |             } ⟦EOL⟧
+// 해설 L93: 함수·델리게이트 또는 객체 생성자를 호출합니다: Shutdown(-1)
+L000093 |             Shutdown(-1); ⟦EOL⟧
+// 해설 L94: 구문 블록 경계입니다 · 소속 OnStartup.
+L000094 |         } ⟦EOL⟧
+// 해설 L95: 구문 블록 경계입니다 · 소속 OnStartup.
 L000095 |     } ⟦EOL⟧
 L000096 |  ⟦EOL⟧
-// 해설 L97: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CApp.RestorePopupFocus(Window?, Window?)
-L000097 |     private void RestorePopupFocus(Window? previous, Window? owner) ⟦EOL⟧
-// 해설 L98: 구문 블록 경계입니다 · 소속 RestorePopupFocus.
+// 해설 L97: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CApp.OnExit(ExitEventArgs)
+L000097 |     protected override void OnExit(ExitEventArgs e) ⟦EOL⟧
+// 해설 L98: 구문 블록 경계입니다 · 소속 OnExit.
 L000098 |     { ⟦EOL⟧
-// 해설 L99: 조건에 따라 분기합니다: if (MainWindow is not { IsVisible: true } main || Dispatcher.HasShutdownStarted) / 호출자에게 값 또는 제어를 반환합니다: return;
-L000099 |         if (MainWindow is not { IsVisible: true } main || Dispatcher.HasShutdownStarted) return; ⟦EOL⟧
-L000100 |  ⟦EOL⟧
-// 해설 L101: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetPopupFocusTarget(main, previous, owner) / 함수·델리게이트 또는 객체 생성자를 호출합니다: .Activate()
-L000101 |         GetPopupFocusTarget(main, previous, owner)?.Activate(); ⟦EOL⟧
-// 해설 L102: 구문 블록 경계입니다 · 소속 RestorePopupFocus.
+// 해설 L99: 함수·델리게이트 또는 객체 생성자를 호출합니다: .Close()
+L000099 |         _startup?.Close(); ⟦EOL⟧
+// 해설 L100: 함수·델리게이트 또는 객체 생성자를 호출합니다: .StopAutomationStatusAcquisition()
+L000100 |         _rootView?.StopAutomationStatusAcquisition(); ⟦EOL⟧
+// 해설 L101: 함수·델리게이트 또는 객체 생성자를 호출합니다: base.OnExit(e)
+L000101 |         base.OnExit(e); ⟦EOL⟧
+// 해설 L102: 구문 블록 경계입니다 · 소속 OnExit.
 L000102 |     } ⟦EOL⟧
 L000103 |  ⟦EOL⟧
-// 해설 L104: 선언·서명/매개변수·접근 조건입니다 · Window? Drilling.UI.CApp.GetPopupFocusTarget(Window, Window?, Window?)
-L000104 |     private Window? GetPopupFocusTarget(Window main, Window? previous, Window? owner) ⟦EOL⟧
-// 해설 L105: 구문 블록 경계입니다 · 소속 GetPopupFocusTarget.
-L000105 |     { ⟦EOL⟧
-// 해설 L106: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000106 |         // Keep another dialog in front when Windows has already given it focus. ⟦EOL⟧
-// 해설 L107: 함수·델리게이트 또는 객체 생성자를 호출합니다: Windows.OfType<Window>() .FirstOrDefault(window => !ReferenceEquals(window, main) && window.IsActive && CanReceivePopupFocus(window)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Windows.OfType<Window>() / 지역 변수를 선언합니다: var activePopup = Windows.OfType<Window>() .FirstOrDefault(window => !ReferenceEquals(window, main) && window.IsActive && CanReceivePopupFocus(window)); / 변수의 초기값을 지정합니다: activePopup = Windows.OfType<Window>() .FirstOrDefault(window => !ReferenceEquals(window, main) && window.IsActive && CanReceivePopupFocus
-L000107 |         var activePopup = Windows.OfType<Window>() ⟦EOL⟧
-// 해설 L108: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(window, main) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CanReceivePopupFocus(window)
-L000108 |             .FirstOrDefault(window => !ReferenceEquals(window, main) && window.IsActive && CanReceivePopupFocus(window)); ⟦EOL⟧
-// 해설 L109: 조건에 따라 분기합니다: if (activePopup is not null) / 호출자에게 값 또는 제어를 반환합니다: return activePopup;
-L000109 |         if (activePopup is not null) return activePopup; ⟦EOL⟧
-// 해설 L110: 함수·델리게이트 또는 객체 생성자를 호출합니다: CanReceivePopupFocus(previous) / 조건에 따라 분기합니다: if (CanReceivePopupFocus(previous)) / 호출자에게 값 또는 제어를 반환합니다: return previous;
-L000110 |         if (CanReceivePopupFocus(previous)) return previous; ⟦EOL⟧
-// 해설 L111: 함수·델리게이트 또는 객체 생성자를 호출합니다: CanReceivePopupFocus(owner) / 조건에 따라 분기합니다: if (CanReceivePopupFocus(owner)) / 호출자에게 값 또는 제어를 반환합니다: return owner;
-L000111 |         if (CanReceivePopupFocus(owner)) return owner; ⟦EOL⟧
-// 해설 L112: 함수·델리게이트 또는 객체 생성자를 호출합니다: CanReceivePopupFocus(main) / 조건에 따라 결과식을 선택합니다: CanReceivePopupFocus(main) ? main : null / 호출자에게 값 또는 제어를 반환합니다: return CanReceivePopupFocus(main) ? main : null;
-L000112 |         return CanReceivePopupFocus(main) ? main : null; ⟦EOL⟧
-// 해설 L113: 구문 블록 경계입니다 · 소속 GetPopupFocusTarget.
-L000113 |     } ⟦EOL⟧
+// 해설 L104: 함수·델리게이트 또는 객체 생성자를 호출합니다: EventManager.RegisterClassHandler(typeof(Window), FrameworkElement.LoadedEvent, new RoutedEventHandler((sender, args) => { if (sender is Window window && window.Dispatcher == Dispatcher && ReferenceEquals(window, args.Or…
+L000104 |     private void RegisterPopupFocusRestore() => EventManager.RegisterClassHandler(typeof(Window), FrameworkElement.LoadedEvent, ⟦EOL⟧
+// 해설 L105: 함수·델리게이트 또는 객체 생성자를 호출합니다: new RoutedEventHandler((sender, args) => { if (sender is Window window && window.Dispatcher == Dispatcher && ReferenceEquals(window, args.OriginalSource)) TrackWindowFocus(window); })
+L000105 |         new RoutedEventHandler((sender, args) => ⟦EOL⟧
+// 해설 L106: 구문 블록 경계입니다 · 소속 RegisterPopupFocusRestore.
+L000106 |         { ⟦EOL⟧
+// 해설 L107: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(window, args.OriginalSource) / 조건에 따라 분기합니다: if (sender is Window window && window.Dispatcher == Dispatcher && ReferenceEquals(window, args.OriginalSource))
+L000107 |             if (sender is Window window && window.Dispatcher == Dispatcher && ReferenceEquals(window, args.OriginalSource)) ⟦EOL⟧
+// 해설 L108: 함수·델리게이트 또는 객체 생성자를 호출합니다: TrackWindowFocus(window)
+L000108 |                 TrackWindowFocus(window); ⟦EOL⟧
+// 해설 L109: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CApp.RegisterPopupFocusRestore()
+L000109 |         })); ⟦EOL⟧
+L000110 |  ⟦EOL⟧
+// 해설 L111: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CApp.TrackWindowFocus(Window)
+L000111 |     private void TrackWindowFocus(Window window) ⟦EOL⟧
+// 해설 L112: 구문 블록 경계입니다 · 소속 TrackWindowFocus.
+L000112 |     { ⟦EOL⟧
+// 해설 L113: 함수·델리게이트 또는 객체 생성자를 호출합니다: _focusTrackedWindows.Add(window) / 조건에 따라 분기합니다: if (!_focusTrackedWindows.Add(window)) / 호출자에게 값 또는 제어를 반환합니다: return;
+L000113 |         if (!_focusTrackedWindows.Add(window)) return; ⟦EOL⟧
 L000114 |  ⟦EOL⟧
-// 해설 L115: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.CApp.CanReceivePopupFocus(Window?)
-L000115 |     private static bool CanReceivePopupFocus(Window? window) ⟦EOL⟧
-// 해설 L116: 구문 블록 경계입니다 · 소속 CanReceivePopupFocus.
-L000116 |     { ⟦EOL⟧
-// 해설 L117: 조건에 따라 분기합니다: if (window is not { IsVisible: true, IsEnabled: true } || window.WindowState == WindowState.Minimized)
-L000117 |         if (window is not { IsVisible: true, IsEnabled: true } || window.WindowState == WindowState.Minimized) ⟦EOL⟧
-// 해설 L118: 호출자에게 값 또는 제어를 반환합니다: return false;
-L000118 |             return false; ⟦EOL⟧
-L000119 |  ⟦EOL⟧
-// 해설 L120: 함수·델리게이트 또는 객체 생성자를 호출합니다: new WindowInteropHelper(window) / 지역 변수를 선언합니다: var handle = new WindowInteropHelper(window).Handle; / 변수의 초기값을 지정합니다: handle = new WindowInteropHelper(window).Handle
-L000120 |         var handle = new WindowInteropHelper(window).Handle; ⟦EOL⟧
-// 해설 L121: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsWindowEnabled(handle) / 호출자에게 값 또는 제어를 반환합니다: return handle != IntPtr.Zero && IsWindowEnabled(handle);
-L000121 |         return handle != IntPtr.Zero && IsWindowEnabled(handle); ⟦EOL⟧
-// 해설 L122: 구문 블록 경계입니다 · 소속 CanReceivePopupFocus.
-L000122 |     } ⟦EOL⟧
-L000123 |  ⟦EOL⟧
-// 해설 L124: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CApp.RegisterExceptionHandlers()
-L000124 |     private void RegisterExceptionHandlers() ⟦EOL⟧
-// 해설 L125: 구문 블록 경계입니다 · 소속 RegisterExceptionHandlers.
-L000125 |     { ⟦EOL⟧
-// 해설 L126: 복합 대입 또는 이벤트 구독/해지 표현입니다: DispatcherUnhandledException += (_, args) => { CProgramOpenLog.Write("DISPATCHER_UNHANDLED", args.Exception); }
-L000126 |         DispatcherUnhandledException += (_, args) => ⟦EOL⟧
-// 해설 L127: 구문 블록 경계입니다 · 소속 RegisterExceptionHandlers.
-L000127 |         { ⟦EOL⟧
-// 해설 L128: 함수·델리게이트 또는 객체 생성자를 호출합니다: CProgramOpenLog.Write("DISPATCHER_UNHANDLED", args.Exception)
-L000128 |             CProgramOpenLog.Write("DISPATCHER_UNHANDLED", args.Exception); ⟦EOL⟧
-// 해설 L129: 구문 블록 경계입니다 · 소속 RegisterExceptionHandlers.
-L000129 |         }; ⟦EOL⟧
-// 해설 L130: 선언·서명/매개변수·접근 조건입니다 · void HandleUnhandledException(object, System.UnhandledExceptionEventArgs)
-L000130 |         void HandleUnhandledException(object arg0, global::System.UnhandledExceptionEventArgs args) ⟦EOL⟧
-// 해설 L131: 구문 블록 경계입니다 · 소속 HandleUnhandledException.
-L000131 |         { ⟦EOL⟧
-// 해설 L132: 지역 변수를 선언합니다: var exception = args.ExceptionObject as Exception; / 변수의 초기값을 지정합니다: exception = args.ExceptionObject as Exception
-L000132 |             var exception = args.ExceptionObject as Exception; ⟦EOL⟧
-// 해설 L133: 함수·델리게이트 또는 객체 생성자를 호출합니다: CProgramOpenLog.Write("APPDOMAIN_UNHANDLED", exception?.ToString() ?? args.ExceptionObject?.ToString() ?? "Unknown unhandled exception.") / 함수·델리게이트 또는 객체 생성자를 호출합니다: .ToString()
-L000133 |             CProgramOpenLog.Write("APPDOMAIN_UNHANDLED", exception?.ToString() ?? args.ExceptionObject?.ToString() ?? "Unknown unhandled exception."); ⟦EOL⟧
-// 해설 L134: 구문 블록 경계입니다 · 소속 HandleUnhandledException.
-L000134 |         } ⟦EOL⟧
-L000135 |  ⟦EOL⟧
-// 해설 L136: 복합 대입 또는 이벤트 구독/해지 표현입니다: AppDomain.CurrentDomain.UnhandledException += HandleUnhandledException
-L000136 |         AppDomain.CurrentDomain.UnhandledException += HandleUnhandledException; ⟦EOL⟧
-// 해설 L137: 선언·서명/매개변수·접근 조건입니다 · void HandleUnobservedTaskException(object?, System.Threading.Tasks.UnobservedTaskExceptionEventArgs)
-L000137 |         void HandleUnobservedTaskException(object? arg0, global::System.Threading.Tasks.UnobservedTaskExceptionEventArgs args) ⟦EOL⟧
-// 해설 L138: 구문 블록 경계입니다 · 소속 HandleUnobservedTaskException.
-L000138 |         { ⟦EOL⟧
-// 해설 L139: 함수·델리게이트 또는 객체 생성자를 호출합니다: CProgramOpenLog.Write("TASK_UNOBSERVED", args.Exception)
-L000139 |             CProgramOpenLog.Write("TASK_UNOBSERVED", args.Exception); ⟦EOL⟧
-// 해설 L140: 구문 블록 경계입니다 · 소속 HandleUnobservedTaskException.
-L000140 |         } ⟦EOL⟧
-L000141 |  ⟦EOL⟧
-// 해설 L142: 복합 대입 또는 이벤트 구독/해지 표현입니다: TaskScheduler.UnobservedTaskException += HandleUnobservedTaskException
-L000142 |         TaskScheduler.UnobservedTaskException += HandleUnobservedTaskException; ⟦EOL⟧
-// 해설 L143: 구문 블록 경계입니다 · 소속 RegisterExceptionHandlers.
-L000143 |     } ⟦EOL⟧
-L000144 |  ⟦EOL⟧
-// 해설 L145: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CApp.ConfigureMainWindowBounds(Window)
-L000145 |     private void ConfigureMainWindowBounds(Window window) ⟦EOL⟧
-// 해설 L146: 구문 블록 경계입니다 · 소속 ConfigureMainWindowBounds.
-L000146 |     { ⟦EOL⟧
-// 해설 L147: 값을 대상에 대입합니다: window.ResizeMode = ResizeMode.CanMinimize
-L000147 |         window.ResizeMode = ResizeMode.CanMinimize; ⟦EOL⟧
-// 해설 L148: 값을 대상에 대입합니다: window.WindowStartupLocation = WindowStartupLocation.CenterScreen
-L000148 |         window.WindowStartupLocation = WindowStartupLocation.CenterScreen; ⟦EOL⟧
-// 해설 L149: 값을 대상에 대입합니다: window.WindowState = WindowState.Maximized
-L000149 |         window.WindowState = WindowState.Maximized; ⟦EOL⟧
-// 해설 L150: 복합 대입 또는 이벤트 구독/해지 표현입니다: _monitorFitTimer.Tick += (_, _) => { _monitorFitTimer.Stop(); if (Mouse.LeftButton == MouseButtonState.Pressed) { ScheduleMainWindowFit(window); return; } FitMainWindowToCurrentMonitor(window); }
-L000150 |         _monitorFitTimer.Tick += (_, _) => ⟦EOL⟧
-// 해설 L151: 구문 블록 경계입니다 · 소속 ConfigureMainWindowBounds.
-L000151 |         { ⟦EOL⟧
-// 해설 L152: 함수·델리게이트 또는 객체 생성자를 호출합니다: _monitorFitTimer.Stop()
-L000152 |             _monitorFitTimer.Stop(); ⟦EOL⟧
-// 해설 L153: 조건에 따라 분기합니다: if (Mouse.LeftButton == MouseButtonState.Pressed)
-L000153 |             if (Mouse.LeftButton == MouseButtonState.Pressed) ⟦EOL⟧
-// 해설 L154: 구문 블록 경계입니다 · 소속 ConfigureMainWindowBounds.
-L000154 |             { ⟦EOL⟧
-// 해설 L155: 함수·델리게이트 또는 객체 생성자를 호출합니다: ScheduleMainWindowFit(window)
-L000155 |                 ScheduleMainWindowFit(window); ⟦EOL⟧
-// 해설 L156: 호출자에게 값 또는 제어를 반환합니다: return;
-L000156 |                 return; ⟦EOL⟧
-// 해설 L157: 구문 블록 경계입니다 · 소속 ConfigureMainWindowBounds.
-L000157 |             } ⟦EOL⟧
-L000158 |  ⟦EOL⟧
-// 해설 L159: 함수·델리게이트 또는 객체 생성자를 호출합니다: FitMainWindowToCurrentMonitor(window)
-L000159 |             FitMainWindowToCurrentMonitor(window); ⟦EOL⟧
-// 해설 L160: 구문 블록 경계입니다 · 소속 ConfigureMainWindowBounds.
-L000160 |         }; ⟦EOL⟧
-// 해설 L161: 함수·델리게이트 또는 객체 생성자를 호출합니다: FitMainWindowToCurrentMonitor(window) / 복합 대입 또는 이벤트 구독/해지 표현입니다: window.SourceInitialized += (_, _) => FitMainWindowToCurrentMonitor(window)
-L000161 |         window.SourceInitialized += (_, _) => FitMainWindowToCurrentMonitor(window); ⟦EOL⟧
-// 해설 L162: 함수·델리게이트 또는 객체 생성자를 호출합니다: ScheduleMainWindowFit(window) / 복합 대입 또는 이벤트 구독/해지 표현입니다: window.LocationChanged += (_, _) => ScheduleMainWindowFit(window)
-L000162 |         window.LocationChanged += (_, _) => ScheduleMainWindowFit(window); ⟦EOL⟧
-// 해설 L163: 함수·델리게이트 또는 객체 생성자를 호출합니다: ScheduleMainWindowFit(window) / 복합 대입 또는 이벤트 구독/해지 표현입니다: window.StateChanged += (_, _) => ScheduleMainWindowFit(window)
-L000163 |         window.StateChanged += (_, _) => ScheduleMainWindowFit(window); ⟦EOL⟧
-// 해설 L164: 구문 블록 경계입니다 · 소속 ConfigureMainWindowBounds.
-L000164 |     } ⟦EOL⟧
+// 해설 L115: 지역 변수를 선언합니다: Window? previous = null; / 변수의 초기값을 지정합니다: previous = null
+L000115 |         Window? previous = null; ⟦EOL⟧
+// 해설 L116: 지역 변수를 선언합니다: Window? owner = null; / 변수의 초기값을 지정합니다: owner = null
+L000116 |         Window? owner = null; ⟦EOL⟧
+// 해설 L117: 지역 변수를 선언합니다: var restore = false; / 변수의 초기값을 지정합니다: restore = false
+L000117 |         var restore = false; ⟦EOL⟧
+// 해설 L118: 선언·서명/매개변수·접근 조건입니다 · void RememberActivation(object?, System.EventArgs)
+L000118 |         void RememberActivation(object? sender, EventArgs args) ⟦EOL⟧
+// 해설 L119: 구문 블록 경계입니다 · 소속 RememberActivation.
+L000119 |         { ⟦EOL⟧
+// 해설 L120: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(_lastActiveWindow, window) / 조건에 따라 분기합니다: if (ReferenceEquals(_lastActiveWindow, window)) / 호출자에게 값 또는 제어를 반환합니다: return;
+L000120 |             if (ReferenceEquals(_lastActiveWindow, window)) return; ⟦EOL⟧
+// 해설 L121: 값을 대상에 대입합니다: previous = _lastActiveWindow
+L000121 |             previous = _lastActiveWindow; ⟦EOL⟧
+// 해설 L122: 값을 대상에 대입합니다: _lastActiveWindow = window
+L000122 |             _lastActiveWindow = window; ⟦EOL⟧
+// 해설 L123: 구문 블록 경계입니다 · 소속 RememberActivation.
+L000123 |         } ⟦EOL⟧
+L000124 |  ⟦EOL⟧
+// 해설 L125: 복합 대입 또는 이벤트 구독/해지 표현입니다: window.Activated += RememberActivation
+L000125 |         window.Activated += RememberActivation; ⟦EOL⟧
+// 해설 L126: 함수·델리게이트 또는 객체 생성자를 호출합니다: RememberActivation(window, EventArgs.Empty) / 조건에 따라 분기합니다: if (window.IsActive)
+L000126 |         if (window.IsActive) RememberActivation(window, EventArgs.Empty); ⟦EOL⟧
+// 해설 L127: 복합 대입 또는 이벤트 구독/해지 표현입니다: window.Closing += (_, _) => { restore = !ReferenceEquals(window, MainWindow) && window.IsActive; owner = window.Owner; }
+L000127 |         window.Closing += (_, _) => ⟦EOL⟧
+// 해설 L128: 구문 블록 경계입니다 · 소속 TrackWindowFocus.
+L000128 |         { ⟦EOL⟧
+// 해설 L129: 값을 대상에 대입합니다: restore = !ReferenceEquals(window, MainWindow) && window.IsActive / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(window, MainWindow)
+L000129 |             restore = !ReferenceEquals(window, MainWindow) && window.IsActive; ⟦EOL⟧
+// 해설 L130: 값을 대상에 대입합니다: owner = window.Owner
+L000130 |             owner = window.Owner; ⟦EOL⟧
+// 해설 L131: 구문 블록 경계입니다 · 소속 TrackWindowFocus.
+L000131 |         }; ⟦EOL⟧
+// 해설 L132: 복합 대입 또는 이벤트 구독/해지 표현입니다: window.Closed += (_, _) => { _focusTrackedWindows.Remove(window); if (ReferenceEquals(_lastActiveWindow, window)) _lastActiveWindow = null; if (!restore || Dispatcher.HasShutdownStarted) return; // ShowDialog releases the native o
+L000132 |         window.Closed += (_, _) => ⟦EOL⟧
+// 해설 L133: 구문 블록 경계입니다 · 소속 TrackWindowFocus.
+L000133 |         { ⟦EOL⟧
+// 해설 L134: 함수·델리게이트 또는 객체 생성자를 호출합니다: _focusTrackedWindows.Remove(window)
+L000134 |             _focusTrackedWindows.Remove(window); ⟦EOL⟧
+// 해설 L135: 값을 대상에 대입합니다: _lastActiveWindow = null / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(_lastActiveWindow, window) / 조건에 따라 분기합니다: if (ReferenceEquals(_lastActiveWindow, window))
+L000135 |             if (ReferenceEquals(_lastActiveWindow, window)) _lastActiveWindow = null; ⟦EOL⟧
+// 해설 L136: 조건에 따라 분기합니다: if (!restore || Dispatcher.HasShutdownStarted) / 호출자에게 값 또는 제어를 반환합니다: return;
+L000136 |             if (!restore || Dispatcher.HasShutdownStarted) return; ⟦EOL⟧
+L000137 |  ⟦EOL⟧
+// 해설 L138: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000138 |             // ShowDialog releases the native owner after its closing sequence. ⟦EOL⟧
+// 해설 L139: 함수·델리게이트 또는 객체 생성자를 호출합니다: Dispatcher.BeginInvoke(DispatcherPriority.Input, () => RestorePopupFocus(previous, owner)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: RestorePopupFocus(previous, owner)
+L000139 |             Dispatcher.BeginInvoke(DispatcherPriority.Input, () => RestorePopupFocus(previous, owner)); ⟦EOL⟧
+// 해설 L140: 구문 블록 경계입니다 · 소속 TrackWindowFocus.
+L000140 |         }; ⟦EOL⟧
+// 해설 L141: 구문 블록 경계입니다 · 소속 TrackWindowFocus.
+L000141 |     } ⟦EOL⟧
+L000142 |  ⟦EOL⟧
+// 해설 L143: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CApp.RestorePopupFocus(Window?, Window?)
+L000143 |     private void RestorePopupFocus(Window? previous, Window? owner) ⟦EOL⟧
+// 해설 L144: 구문 블록 경계입니다 · 소속 RestorePopupFocus.
+L000144 |     { ⟦EOL⟧
+// 해설 L145: 조건에 따라 분기합니다: if (MainWindow is not { IsVisible: true } main || Dispatcher.HasShutdownStarted) / 호출자에게 값 또는 제어를 반환합니다: return;
+L000145 |         if (MainWindow is not { IsVisible: true } main || Dispatcher.HasShutdownStarted) return; ⟦EOL⟧
+L000146 |  ⟦EOL⟧
+// 해설 L147: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetPopupFocusTarget(main, previous, owner) / 함수·델리게이트 또는 객체 생성자를 호출합니다: .Activate()
+L000147 |         GetPopupFocusTarget(main, previous, owner)?.Activate(); ⟦EOL⟧
+// 해설 L148: 구문 블록 경계입니다 · 소속 RestorePopupFocus.
+L000148 |     } ⟦EOL⟧
+L000149 |  ⟦EOL⟧
+// 해설 L150: 선언·서명/매개변수·접근 조건입니다 · Window? Drilling.UI.CApp.GetPopupFocusTarget(Window, Window?, Window?)
+L000150 |     private Window? GetPopupFocusTarget(Window main, Window? previous, Window? owner) ⟦EOL⟧
+// 해설 L151: 구문 블록 경계입니다 · 소속 GetPopupFocusTarget.
+L000151 |     { ⟦EOL⟧
+// 해설 L152: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000152 |         // Keep another dialog in front when Windows has already given it focus. ⟦EOL⟧
+// 해설 L153: 함수·델리게이트 또는 객체 생성자를 호출합니다: Windows.OfType<Window>() .FirstOrDefault(window => !ReferenceEquals(window, main) && window.IsActive && CanReceivePopupFocus(window)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Windows.OfType<Window>() / 지역 변수를 선언합니다: var activePopup = Windows.OfType<Window>() .FirstOrDefault(window => !ReferenceEquals(window, main) && window.IsActive && CanReceivePopupFocus(window)); / 변수의 초기값을 지정합니다: activePopup = Windows.OfType<Window>() .FirstOrDefault(window => !ReferenceEquals(window, main) && window.IsActive && CanReceivePopupFocus
+L000153 |         var activePopup = Windows.OfType<Window>() ⟦EOL⟧
+// 해설 L154: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(window, main) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CanReceivePopupFocus(window)
+L000154 |             .FirstOrDefault(window => !ReferenceEquals(window, main) && window.IsActive && CanReceivePopupFocus(window)); ⟦EOL⟧
+// 해설 L155: 조건에 따라 분기합니다: if (activePopup is not null) / 호출자에게 값 또는 제어를 반환합니다: return activePopup;
+L000155 |         if (activePopup is not null) return activePopup; ⟦EOL⟧
+// 해설 L156: 함수·델리게이트 또는 객체 생성자를 호출합니다: CanReceivePopupFocus(previous) / 조건에 따라 분기합니다: if (CanReceivePopupFocus(previous)) / 호출자에게 값 또는 제어를 반환합니다: return previous;
+L000156 |         if (CanReceivePopupFocus(previous)) return previous; ⟦EOL⟧
+// 해설 L157: 함수·델리게이트 또는 객체 생성자를 호출합니다: CanReceivePopupFocus(owner) / 조건에 따라 분기합니다: if (CanReceivePopupFocus(owner)) / 호출자에게 값 또는 제어를 반환합니다: return owner;
+L000157 |         if (CanReceivePopupFocus(owner)) return owner; ⟦EOL⟧
+// 해설 L158: 함수·델리게이트 또는 객체 생성자를 호출합니다: CanReceivePopupFocus(main) / 조건에 따라 결과식을 선택합니다: CanReceivePopupFocus(main) ? main : null / 호출자에게 값 또는 제어를 반환합니다: return CanReceivePopupFocus(main) ? main : null;
+L000158 |         return CanReceivePopupFocus(main) ? main : null; ⟦EOL⟧
+// 해설 L159: 구문 블록 경계입니다 · 소속 GetPopupFocusTarget.
+L000159 |     } ⟦EOL⟧
+L000160 |  ⟦EOL⟧
+// 해설 L161: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.CApp.CanReceivePopupFocus(Window?)
+L000161 |     private static bool CanReceivePopupFocus(Window? window) ⟦EOL⟧
+// 해설 L162: 구문 블록 경계입니다 · 소속 CanReceivePopupFocus.
+L000162 |     { ⟦EOL⟧
+// 해설 L163: 조건에 따라 분기합니다: if (window is not { IsVisible: true, IsEnabled: true } || window.WindowState == WindowState.Minimized)
+L000163 |         if (window is not { IsVisible: true, IsEnabled: true } || window.WindowState == WindowState.Minimized) ⟦EOL⟧
+// 해설 L164: 호출자에게 값 또는 제어를 반환합니다: return false;
+L000164 |             return false; ⟦EOL⟧
 L000165 |  ⟦EOL⟧
-// 해설 L166: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CApp.ScheduleMainWindowFit(Window)
-L000166 |     private void ScheduleMainWindowFit(Window window) ⟦EOL⟧
-// 해설 L167: 구문 블록 경계입니다 · 소속 ScheduleMainWindowFit.
-L000167 |     { ⟦EOL⟧
-// 해설 L168: 조건에 따라 분기합니다: if (_isFittingMainWindow || window.WindowState == WindowState.Minimized)
-L000168 |         if (_isFittingMainWindow || window.WindowState == WindowState.Minimized) ⟦EOL⟧
-// 해설 L169: 구문 블록 경계입니다 · 소속 ScheduleMainWindowFit.
-L000169 |         { ⟦EOL⟧
-// 해설 L170: 호출자에게 값 또는 제어를 반환합니다: return;
-L000170 |             return; ⟦EOL⟧
-// 해설 L171: 구문 블록 경계입니다 · 소속 ScheduleMainWindowFit.
-L000171 |         } ⟦EOL⟧
-L000172 |  ⟦EOL⟧
-// 해설 L173: 함수·델리게이트 또는 객체 생성자를 호출합니다: _monitorFitTimer.Stop()
-L000173 |         _monitorFitTimer.Stop(); ⟦EOL⟧
-// 해설 L174: 함수·델리게이트 또는 객체 생성자를 호출합니다: _monitorFitTimer.Start()
-L000174 |         _monitorFitTimer.Start(); ⟦EOL⟧
-// 해설 L175: 구문 블록 경계입니다 · 소속 ScheduleMainWindowFit.
-L000175 |     } ⟦EOL⟧
-L000176 |  ⟦EOL⟧
-// 해설 L177: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CApp.FitMainWindowToCurrentMonitor(Window)
-L000177 |     private void FitMainWindowToCurrentMonitor(Window window) ⟦EOL⟧
-// 해설 L178: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
-L000178 |     { ⟦EOL⟧
-// 해설 L179: 조건에 따라 분기합니다: if (_isFittingMainWindow || window.WindowState == WindowState.Minimized)
-L000179 |         if (_isFittingMainWindow || window.WindowState == WindowState.Minimized) ⟦EOL⟧
-// 해설 L180: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
-L000180 |         { ⟦EOL⟧
-// 해설 L181: 호출자에게 값 또는 제어를 반환합니다: return;
-L000181 |             return; ⟦EOL⟧
-// 해설 L182: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
-L000182 |         } ⟦EOL⟧
-L000183 |  ⟦EOL⟧
-// 해설 L184: 함수·델리게이트 또는 객체 생성자를 호출합니다: new WindowInteropHelper(window) / 지역 변수를 선언합니다: var handle = new WindowInteropHelper(window).Handle; / 변수의 초기값을 지정합니다: handle = new WindowInteropHelper(window).Handle
-L000184 |         var handle = new WindowInteropHelper(window).Handle; ⟦EOL⟧
-// 해설 L185: 조건에 따라 분기합니다: if (handle == IntPtr.Zero)
-L000185 |         if (handle == IntPtr.Zero) ⟦EOL⟧
-// 해설 L186: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
-L000186 |         { ⟦EOL⟧
-// 해설 L187: 호출자에게 값 또는 제어를 반환합니다: return;
-L000187 |             return; ⟦EOL⟧
-// 해설 L188: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
-L000188 |         } ⟦EOL⟧
-L000189 |  ⟦EOL⟧
-// 해설 L190: 함수·델리게이트 또는 객체 생성자를 호출합니다: MonitorFromWindow(handle, MonitorDefaultToNearest) / 지역 변수를 선언합니다: var monitor = MonitorFromWindow(handle, MonitorDefaultToNearest); / 변수의 초기값을 지정합니다: monitor = MonitorFromWindow(handle, MonitorDefaultToNearest)
-L000190 |         var monitor = MonitorFromWindow(handle, MonitorDefaultToNearest); ⟦EOL⟧
-// 해설 L191: 조건에 따라 분기합니다: if (monitor == IntPtr.Zero)
-L000191 |         if (monitor == IntPtr.Zero) ⟦EOL⟧
-// 해설 L192: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
-L000192 |         { ⟦EOL⟧
-// 해설 L193: 호출자에게 값 또는 제어를 반환합니다: return;
-L000193 |             return; ⟦EOL⟧
-// 해설 L194: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
-L000194 |         } ⟦EOL⟧
-L000195 |  ⟦EOL⟧
-// 해설 L196: 함수·델리게이트 또는 객체 생성자를 호출합니다: new MONITORINFO { cbSize = Marshal.SizeOf<MONITORINFO>() } / 지역 변수를 선언합니다: var monitorInfo = new MONITORINFO { cbSize = Marshal.SizeOf<MONITORINFO>() }; / 변수의 초기값을 지정합니다: monitorInfo = new MONITORINFO { cbSize = Marshal.SizeOf<MONITORINFO>() }
-L000196 |         var monitorInfo = new MONITORINFO ⟦EOL⟧
-// 해설 L197: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
+// 해설 L166: 함수·델리게이트 또는 객체 생성자를 호출합니다: new WindowInteropHelper(window) / 지역 변수를 선언합니다: var handle = new WindowInteropHelper(window).Handle; / 변수의 초기값을 지정합니다: handle = new WindowInteropHelper(window).Handle
+L000166 |         var handle = new WindowInteropHelper(window).Handle; ⟦EOL⟧
+// 해설 L167: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsWindowEnabled(handle) / 호출자에게 값 또는 제어를 반환합니다: return handle != IntPtr.Zero && IsWindowEnabled(handle);
+L000167 |         return handle != IntPtr.Zero && IsWindowEnabled(handle); ⟦EOL⟧
+// 해설 L168: 구문 블록 경계입니다 · 소속 CanReceivePopupFocus.
+L000168 |     } ⟦EOL⟧
+L000169 |  ⟦EOL⟧
+// 해설 L170: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CApp.RegisterExceptionHandlers()
+L000170 |     private void RegisterExceptionHandlers() ⟦EOL⟧
+// 해설 L171: 구문 블록 경계입니다 · 소속 RegisterExceptionHandlers.
+L000171 |     { ⟦EOL⟧
+// 해설 L172: 복합 대입 또는 이벤트 구독/해지 표현입니다: DispatcherUnhandledException += (_, args) => { CProgramOpenLog.Write("DISPATCHER_UNHANDLED", args.Exception); }
+L000172 |         DispatcherUnhandledException += (_, args) => ⟦EOL⟧
+// 해설 L173: 구문 블록 경계입니다 · 소속 RegisterExceptionHandlers.
+L000173 |         { ⟦EOL⟧
+// 해설 L174: 함수·델리게이트 또는 객체 생성자를 호출합니다: CProgramOpenLog.Write("DISPATCHER_UNHANDLED", args.Exception)
+L000174 |             CProgramOpenLog.Write("DISPATCHER_UNHANDLED", args.Exception); ⟦EOL⟧
+// 해설 L175: 구문 블록 경계입니다 · 소속 RegisterExceptionHandlers.
+L000175 |         }; ⟦EOL⟧
+// 해설 L176: 선언·서명/매개변수·접근 조건입니다 · void HandleUnhandledException(object, System.UnhandledExceptionEventArgs)
+L000176 |         void HandleUnhandledException(object arg0, global::System.UnhandledExceptionEventArgs args) ⟦EOL⟧
+// 해설 L177: 구문 블록 경계입니다 · 소속 HandleUnhandledException.
+L000177 |         { ⟦EOL⟧
+// 해설 L178: 지역 변수를 선언합니다: var exception = args.ExceptionObject as Exception; / 변수의 초기값을 지정합니다: exception = args.ExceptionObject as Exception
+L000178 |             var exception = args.ExceptionObject as Exception; ⟦EOL⟧
+// 해설 L179: 함수·델리게이트 또는 객체 생성자를 호출합니다: CProgramOpenLog.Write("APPDOMAIN_UNHANDLED", exception?.ToString() ?? args.ExceptionObject?.ToString() ?? "Unknown unhandled exception.") / 함수·델리게이트 또는 객체 생성자를 호출합니다: .ToString()
+L000179 |             CProgramOpenLog.Write("APPDOMAIN_UNHANDLED", exception?.ToString() ?? args.ExceptionObject?.ToString() ?? "Unknown unhandled exception."); ⟦EOL⟧
+// 해설 L180: 구문 블록 경계입니다 · 소속 HandleUnhandledException.
+L000180 |         } ⟦EOL⟧
+L000181 |  ⟦EOL⟧
+// 해설 L182: 복합 대입 또는 이벤트 구독/해지 표현입니다: AppDomain.CurrentDomain.UnhandledException += HandleUnhandledException
+L000182 |         AppDomain.CurrentDomain.UnhandledException += HandleUnhandledException; ⟦EOL⟧
+// 해설 L183: 선언·서명/매개변수·접근 조건입니다 · void HandleUnobservedTaskException(object?, System.Threading.Tasks.UnobservedTaskExceptionEventArgs)
+L000183 |         void HandleUnobservedTaskException(object? arg0, global::System.Threading.Tasks.UnobservedTaskExceptionEventArgs args) ⟦EOL⟧
+// 해설 L184: 구문 블록 경계입니다 · 소속 HandleUnobservedTaskException.
+L000184 |         { ⟦EOL⟧
+// 해설 L185: 함수·델리게이트 또는 객체 생성자를 호출합니다: CProgramOpenLog.Write("TASK_UNOBSERVED", args.Exception)
+L000185 |             CProgramOpenLog.Write("TASK_UNOBSERVED", args.Exception); ⟦EOL⟧
+// 해설 L186: 구문 블록 경계입니다 · 소속 HandleUnobservedTaskException.
+L000186 |         } ⟦EOL⟧
+L000187 |  ⟦EOL⟧
+// 해설 L188: 복합 대입 또는 이벤트 구독/해지 표현입니다: TaskScheduler.UnobservedTaskException += HandleUnobservedTaskException
+L000188 |         TaskScheduler.UnobservedTaskException += HandleUnobservedTaskException; ⟦EOL⟧
+// 해설 L189: 구문 블록 경계입니다 · 소속 RegisterExceptionHandlers.
+L000189 |     } ⟦EOL⟧
+L000190 |  ⟦EOL⟧
+// 해설 L191: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CApp.ConfigureMainWindowBounds(Window)
+L000191 |     private void ConfigureMainWindowBounds(Window window) ⟦EOL⟧
+// 해설 L192: 구문 블록 경계입니다 · 소속 ConfigureMainWindowBounds.
+L000192 |     { ⟦EOL⟧
+// 해설 L193: 값을 대상에 대입합니다: window.ResizeMode = ResizeMode.CanMinimize
+L000193 |         window.ResizeMode = ResizeMode.CanMinimize; ⟦EOL⟧
+// 해설 L194: 값을 대상에 대입합니다: window.WindowStartupLocation = WindowStartupLocation.CenterScreen
+L000194 |         window.WindowStartupLocation = WindowStartupLocation.CenterScreen; ⟦EOL⟧
+// 해설 L195: 값을 대상에 대입합니다: window.WindowState = WindowState.Maximized
+L000195 |         window.WindowState = WindowState.Maximized; ⟦EOL⟧
+// 해설 L196: 복합 대입 또는 이벤트 구독/해지 표현입니다: _monitorFitTimer.Tick += (_, _) => { _monitorFitTimer.Stop(); if (Mouse.LeftButton == MouseButtonState.Pressed) { ScheduleMainWindowFit(window); return; } FitMainWindowToCurrentMonitor(window); }
+L000196 |         _monitorFitTimer.Tick += (_, _) => ⟦EOL⟧
+// 해설 L197: 구문 블록 경계입니다 · 소속 ConfigureMainWindowBounds.
 L000197 |         { ⟦EOL⟧
-// 해설 L198: 값을 대상에 대입합니다: cbSize = Marshal.SizeOf<MONITORINFO>() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Marshal.SizeOf<MONITORINFO>()
-L000198 |             cbSize = Marshal.SizeOf<MONITORINFO>() ⟦EOL⟧
-// 해설 L199: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
-L000199 |         }; ⟦EOL⟧
-// 해설 L200: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetMonitorInfo(monitor, ref monitorInfo) / 조건에 따라 분기합니다: if (!GetMonitorInfo(monitor, ref monitorInfo))
-L000200 |         if (!GetMonitorInfo(monitor, ref monitorInfo)) ⟦EOL⟧
-// 해설 L201: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
-L000201 |         { ⟦EOL⟧
+// 해설 L198: 함수·델리게이트 또는 객체 생성자를 호출합니다: _monitorFitTimer.Stop()
+L000198 |             _monitorFitTimer.Stop(); ⟦EOL⟧
+// 해설 L199: 조건에 따라 분기합니다: if (Mouse.LeftButton == MouseButtonState.Pressed)
+L000199 |             if (Mouse.LeftButton == MouseButtonState.Pressed) ⟦EOL⟧
+// 해설 L200: 구문 블록 경계입니다 · 소속 ConfigureMainWindowBounds.
+L000200 |             { ⟦EOL⟧
+// 해설 L201: 함수·델리게이트 또는 객체 생성자를 호출합니다: ScheduleMainWindowFit(window)
+L000201 |                 ScheduleMainWindowFit(window); ⟦EOL⟧
 // 해설 L202: 호출자에게 값 또는 제어를 반환합니다: return;
-L000202 |             return; ⟦EOL⟧
-// 해설 L203: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
-L000203 |         } ⟦EOL⟧
+L000202 |                 return; ⟦EOL⟧
+// 해설 L203: 구문 블록 경계입니다 · 소속 ConfigureMainWindowBounds.
+L000203 |             } ⟦EOL⟧
 L000204 |  ⟦EOL⟧
-// 해설 L205: 함수·델리게이트 또는 객체 생성자를 호출합니다: PresentationSource.FromVisual(window) / 지역 변수를 선언합니다: var source = PresentationSource.FromVisual(window); / 변수의 초기값을 지정합니다: source = PresentationSource.FromVisual(window)
-L000205 |         var source = PresentationSource.FromVisual(window); ⟦EOL⟧
-// 해설 L206: 지역 변수를 선언합니다: var transform = source?.CompositionTarget?.TransformFromDevice; / 변수의 초기값을 지정합니다: transform = source?.CompositionTarget?.TransformFromDevice
-L000206 |         var transform = source?.CompositionTarget?.TransformFromDevice; ⟦EOL⟧
-// 해설 L207: 조건에 따라 분기합니다: if (transform is null)
-L000207 |         if (transform is null) ⟦EOL⟧
-// 해설 L208: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
-L000208 |         { ⟦EOL⟧
-// 해설 L209: 호출자에게 값 또는 제어를 반환합니다: return;
-L000209 |             return; ⟦EOL⟧
-// 해설 L210: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
-L000210 |         } ⟦EOL⟧
+// 해설 L205: 함수·델리게이트 또는 객체 생성자를 호출합니다: FitMainWindowToCurrentMonitor(window)
+L000205 |             FitMainWindowToCurrentMonitor(window); ⟦EOL⟧
+// 해설 L206: 구문 블록 경계입니다 · 소속 ConfigureMainWindowBounds.
+L000206 |         }; ⟦EOL⟧
+// 해설 L207: 함수·델리게이트 또는 객체 생성자를 호출합니다: FitMainWindowToCurrentMonitor(window) / 복합 대입 또는 이벤트 구독/해지 표현입니다: window.SourceInitialized += (_, _) => FitMainWindowToCurrentMonitor(window)
+L000207 |         window.SourceInitialized += (_, _) => FitMainWindowToCurrentMonitor(window); ⟦EOL⟧
+// 해설 L208: 함수·델리게이트 또는 객체 생성자를 호출합니다: ScheduleMainWindowFit(window) / 복합 대입 또는 이벤트 구독/해지 표현입니다: window.LocationChanged += (_, _) => ScheduleMainWindowFit(window)
+L000208 |         window.LocationChanged += (_, _) => ScheduleMainWindowFit(window); ⟦EOL⟧
+// 해설 L209: 함수·델리게이트 또는 객체 생성자를 호출합니다: ScheduleMainWindowFit(window) / 복합 대입 또는 이벤트 구독/해지 표현입니다: window.StateChanged += (_, _) => ScheduleMainWindowFit(window)
+L000209 |         window.StateChanged += (_, _) => ScheduleMainWindowFit(window); ⟦EOL⟧
+// 해설 L210: 구문 블록 경계입니다 · 소속 ConfigureMainWindowBounds.
+L000210 |     } ⟦EOL⟧
 L000211 |  ⟦EOL⟧
-// 해설 L212: 함수·델리게이트 또는 객체 생성자를 호출합니다: transform.Value.Transform(new Point(monitorInfo.rcWork.Left, monitorInfo.rcWork.Top)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(monitorInfo.rcWork.Left, monitorInfo.rcWork.Top) / 지역 변수를 선언합니다: var topLeft = transform.Value.Transform(new Point(monitorInfo.rcWork.Left, monitorInfo.rcWork.Top)); / 변수의 초기값을 지정합니다: topLeft = transform.Value.Transform(new Point(monitorInfo.rcWork.Left, monitorInfo.rcWork.Top))
-L000212 |         var topLeft = transform.Value.Transform(new Point(monitorInfo.rcWork.Left, monitorInfo.rcWork.Top)); ⟦EOL⟧
-// 해설 L213: 함수·델리게이트 또는 객체 생성자를 호출합니다: transform.Value.Transform(new Point(monitorInfo.rcWork.Right, monitorInfo.rcWork.Bottom)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(monitorInfo.rcWork.Right, monitorInfo.rcWork.Bottom) / 지역 변수를 선언합니다: var bottomRight = transform.Value.Transform(new Point(monitorInfo.rcWork.Right, monitorInfo.rcWork.Bottom)); / 변수의 초기값을 지정합니다: bottomRight = transform.Value.Transform(new Point(monitorInfo.rcWork.Right, monitorInfo.rcWork.Bottom))
-L000213 |         var bottomRight = transform.Value.Transform(new Point(monitorInfo.rcWork.Right, monitorInfo.rcWork.Bottom)); ⟦EOL⟧
-// 해설 L214: 예외 처리 범위입니다: try
-L000214 |         try ⟦EOL⟧
-// 해설 L215: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
+// 해설 L212: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CApp.ScheduleMainWindowFit(Window)
+L000212 |     private void ScheduleMainWindowFit(Window window) ⟦EOL⟧
+// 해설 L213: 구문 블록 경계입니다 · 소속 ScheduleMainWindowFit.
+L000213 |     { ⟦EOL⟧
+// 해설 L214: 조건에 따라 분기합니다: if (_isFittingMainWindow || window.WindowState == WindowState.Minimized)
+L000214 |         if (_isFittingMainWindow || window.WindowState == WindowState.Minimized) ⟦EOL⟧
+// 해설 L215: 구문 블록 경계입니다 · 소속 ScheduleMainWindowFit.
 L000215 |         { ⟦EOL⟧
-// 해설 L216: 값을 대상에 대입합니다: _isFittingMainWindow = true
-L000216 |             _isFittingMainWindow = true; ⟦EOL⟧
-// 해설 L217: 값을 대상에 대입합니다: window.WindowState = WindowState.Normal
-L000217 |             window.WindowState = WindowState.Normal; ⟦EOL⟧
-// 해설 L218: 값을 대상에 대입합니다: window.Left = topLeft.X
-L000218 |             window.Left = topLeft.X; ⟦EOL⟧
-// 해설 L219: 값을 대상에 대입합니다: window.Top = topLeft.Y
-L000219 |             window.Top = topLeft.Y; ⟦EOL⟧
-// 해설 L220: 값을 대상에 대입합니다: window.Width = Math.Max(1, bottomRight.X - topLeft.X) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(1, bottomRight.X - topLeft.X)
-L000220 |             window.Width = Math.Max(1, bottomRight.X - topLeft.X); ⟦EOL⟧
-// 해설 L221: 값을 대상에 대입합니다: window.Height = Math.Max(1, bottomRight.Y - topLeft.Y) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(1, bottomRight.Y - topLeft.Y)
-L000221 |             window.Height = Math.Max(1, bottomRight.Y - topLeft.Y); ⟦EOL⟧
-// 해설 L222: 값을 대상에 대입합니다: window.WindowState = WindowState.Maximized
-L000222 |             window.WindowState = WindowState.Maximized; ⟦EOL⟧
-// 해설 L223: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
-L000223 |         } ⟦EOL⟧
-// 해설 L224: 종료 정리 구간입니다: finally
-L000224 |         finally ⟦EOL⟧
-// 해설 L225: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
-L000225 |         { ⟦EOL⟧
-// 해설 L226: 값을 대상에 대입합니다: _isFittingMainWindow = false
-L000226 |             _isFittingMainWindow = false; ⟦EOL⟧
-// 해설 L227: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
-L000227 |         } ⟦EOL⟧
+// 해설 L216: 호출자에게 값 또는 제어를 반환합니다: return;
+L000216 |             return; ⟦EOL⟧
+// 해설 L217: 구문 블록 경계입니다 · 소속 ScheduleMainWindowFit.
+L000217 |         } ⟦EOL⟧
+L000218 |  ⟦EOL⟧
+// 해설 L219: 함수·델리게이트 또는 객체 생성자를 호출합니다: _monitorFitTimer.Stop()
+L000219 |         _monitorFitTimer.Stop(); ⟦EOL⟧
+// 해설 L220: 함수·델리게이트 또는 객체 생성자를 호출합니다: _monitorFitTimer.Start()
+L000220 |         _monitorFitTimer.Start(); ⟦EOL⟧
+// 해설 L221: 구문 블록 경계입니다 · 소속 ScheduleMainWindowFit.
+L000221 |     } ⟦EOL⟧
+L000222 |  ⟦EOL⟧
+// 해설 L223: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CApp.FitMainWindowToCurrentMonitor(Window)
+L000223 |     private void FitMainWindowToCurrentMonitor(Window window) ⟦EOL⟧
+// 해설 L224: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
+L000224 |     { ⟦EOL⟧
+// 해설 L225: 조건에 따라 분기합니다: if (_isFittingMainWindow || window.WindowState == WindowState.Minimized)
+L000225 |         if (_isFittingMainWindow || window.WindowState == WindowState.Minimized) ⟦EOL⟧
+// 해설 L226: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
+L000226 |         { ⟦EOL⟧
+// 해설 L227: 호출자에게 값 또는 제어를 반환합니다: return;
+L000227 |             return; ⟦EOL⟧
 // 해설 L228: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
-L000228 |     } ⟦EOL⟧
+L000228 |         } ⟦EOL⟧
 L000229 |  ⟦EOL⟧
-// 해설 L230: 선언·서명/매개변수·접근 조건입니다 · nint Drilling.UI.CApp.MonitorFromWindow(nint, uint)
-L000230 |     [DllImport("user32.dll")] ⟦EOL⟧
-// 해설 L231: 선언·서명/매개변수·접근 조건입니다 · nint Drilling.UI.CApp.MonitorFromWindow(nint, uint)
-L000231 |     private static extern IntPtr MonitorFromWindow(IntPtr hwnd, uint dwFlags); ⟦EOL⟧
-// 해설 L232: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.CApp.GetMonitorInfo(nint, ref Drilling.UI.CApp.MONITORINFO)
-L000232 |     [DllImport("user32.dll", SetLastError = true)] ⟦EOL⟧
-// 해설 L233: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.CApp.GetMonitorInfo(nint, ref Drilling.UI.CApp.MONITORINFO)
-L000233 |     private static extern bool GetMonitorInfo(IntPtr hMonitor, ref MONITORINFO lpmi); ⟦EOL⟧
-// 해설 L234: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.CApp.IsWindowEnabled(nint)
-L000234 |     [DllImport("user32.dll")] ⟦EOL⟧
-// 해설 L235: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.CApp.IsWindowEnabled(nint)
-L000235 |     private static extern bool IsWindowEnabled(IntPtr hwnd); ⟦EOL⟧
-// 해설 L236: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000236 |     [StructLayout(LayoutKind.Sequential)] ⟦EOL⟧
-// 해설 L237: 타입의 구조/상속 선언입니다: private struct MONITORINFO
-L000237 |     private struct MONITORINFO ⟦EOL⟧
-// 해설 L238: 구문 블록 경계입니다.
-L000238 |     { ⟦EOL⟧
-// 해설 L239: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.CApp.MONITORINFO.cbSize
-L000239 |         public int cbSize; ⟦EOL⟧
-// 해설 L240: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.CApp.RECT Drilling.UI.CApp.MONITORINFO.rcMonitor
-L000240 |         public RECT rcMonitor; ⟦EOL⟧
-// 해설 L241: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.CApp.RECT Drilling.UI.CApp.MONITORINFO.rcWork
-L000241 |         public RECT rcWork; ⟦EOL⟧
-// 해설 L242: 선언·서명/매개변수·접근 조건입니다 · uint Drilling.UI.CApp.MONITORINFO.dwFlags
-L000242 |         public uint dwFlags; ⟦EOL⟧
-// 해설 L243: 구문 블록 경계입니다.
-L000243 |     } ⟦EOL⟧
-L000244 |  ⟦EOL⟧
-// 해설 L245: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000245 |     [StructLayout(LayoutKind.Sequential)] ⟦EOL⟧
-// 해설 L246: 타입의 구조/상속 선언입니다: private struct RECT
-L000246 |     private struct RECT ⟦EOL⟧
-// 해설 L247: 구문 블록 경계입니다.
-L000247 |     { ⟦EOL⟧
-// 해설 L248: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.CApp.RECT.Left
-L000248 |         public int Left; ⟦EOL⟧
-// 해설 L249: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.CApp.RECT.Top
-L000249 |         public int Top; ⟦EOL⟧
-// 해설 L250: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.CApp.RECT.Right
-L000250 |         public int Right; ⟦EOL⟧
-// 해설 L251: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.CApp.RECT.Bottom
-L000251 |         public int Bottom; ⟦EOL⟧
-// 해설 L252: 구문 블록 경계입니다.
-L000252 |     } ⟦EOL⟧
-// 해설 L253: 구문 블록 경계입니다.
-L000253 | } ⟦EOL⟧
+// 해설 L230: 함수·델리게이트 또는 객체 생성자를 호출합니다: new WindowInteropHelper(window) / 지역 변수를 선언합니다: var handle = new WindowInteropHelper(window).Handle; / 변수의 초기값을 지정합니다: handle = new WindowInteropHelper(window).Handle
+L000230 |         var handle = new WindowInteropHelper(window).Handle; ⟦EOL⟧
+// 해설 L231: 조건에 따라 분기합니다: if (handle == IntPtr.Zero)
+L000231 |         if (handle == IntPtr.Zero) ⟦EOL⟧
+// 해설 L232: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
+L000232 |         { ⟦EOL⟧
+// 해설 L233: 호출자에게 값 또는 제어를 반환합니다: return;
+L000233 |             return; ⟦EOL⟧
+// 해설 L234: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
+L000234 |         } ⟦EOL⟧
+L000235 |  ⟦EOL⟧
+// 해설 L236: 함수·델리게이트 또는 객체 생성자를 호출합니다: MonitorFromWindow(handle, MonitorDefaultToNearest) / 지역 변수를 선언합니다: var monitor = MonitorFromWindow(handle, MonitorDefaultToNearest); / 변수의 초기값을 지정합니다: monitor = MonitorFromWindow(handle, MonitorDefaultToNearest)
+L000236 |         var monitor = MonitorFromWindow(handle, MonitorDefaultToNearest); ⟦EOL⟧
+// 해설 L237: 조건에 따라 분기합니다: if (monitor == IntPtr.Zero)
+L000237 |         if (monitor == IntPtr.Zero) ⟦EOL⟧
+// 해설 L238: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
+L000238 |         { ⟦EOL⟧
+// 해설 L239: 호출자에게 값 또는 제어를 반환합니다: return;
+L000239 |             return; ⟦EOL⟧
+// 해설 L240: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
+L000240 |         } ⟦EOL⟧
+L000241 |  ⟦EOL⟧
+// 해설 L242: 함수·델리게이트 또는 객체 생성자를 호출합니다: new MONITORINFO { cbSize = Marshal.SizeOf<MONITORINFO>() } / 지역 변수를 선언합니다: var monitorInfo = new MONITORINFO { cbSize = Marshal.SizeOf<MONITORINFO>() }; / 변수의 초기값을 지정합니다: monitorInfo = new MONITORINFO { cbSize = Marshal.SizeOf<MONITORINFO>() }
+L000242 |         var monitorInfo = new MONITORINFO ⟦EOL⟧
+// 해설 L243: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
+L000243 |         { ⟦EOL⟧
+// 해설 L244: 값을 대상에 대입합니다: cbSize = Marshal.SizeOf<MONITORINFO>() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Marshal.SizeOf<MONITORINFO>()
+L000244 |             cbSize = Marshal.SizeOf<MONITORINFO>() ⟦EOL⟧
+// 해설 L245: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
+L000245 |         }; ⟦EOL⟧
+// 해설 L246: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetMonitorInfo(monitor, ref monitorInfo) / 조건에 따라 분기합니다: if (!GetMonitorInfo(monitor, ref monitorInfo))
+L000246 |         if (!GetMonitorInfo(monitor, ref monitorInfo)) ⟦EOL⟧
+// 해설 L247: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
+L000247 |         { ⟦EOL⟧
+// 해설 L248: 호출자에게 값 또는 제어를 반환합니다: return;
+L000248 |             return; ⟦EOL⟧
+// 해설 L249: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
+L000249 |         } ⟦EOL⟧
+L000250 |  ⟦EOL⟧
+// 해설 L251: 함수·델리게이트 또는 객체 생성자를 호출합니다: PresentationSource.FromVisual(window) / 지역 변수를 선언합니다: var source = PresentationSource.FromVisual(window); / 변수의 초기값을 지정합니다: source = PresentationSource.FromVisual(window)
+L000251 |         var source = PresentationSource.FromVisual(window); ⟦EOL⟧
+// 해설 L252: 지역 변수를 선언합니다: var transform = source?.CompositionTarget?.TransformFromDevice; / 변수의 초기값을 지정합니다: transform = source?.CompositionTarget?.TransformFromDevice
+L000252 |         var transform = source?.CompositionTarget?.TransformFromDevice; ⟦EOL⟧
+// 해설 L253: 조건에 따라 분기합니다: if (transform is null)
+L000253 |         if (transform is null) ⟦EOL⟧
+// 해설 L254: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
+L000254 |         { ⟦EOL⟧
+// 해설 L255: 호출자에게 값 또는 제어를 반환합니다: return;
+L000255 |             return; ⟦EOL⟧
+// 해설 L256: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
+L000256 |         } ⟦EOL⟧
+L000257 |  ⟦EOL⟧
+// 해설 L258: 함수·델리게이트 또는 객체 생성자를 호출합니다: transform.Value.Transform(new Point(monitorInfo.rcWork.Left, monitorInfo.rcWork.Top)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(monitorInfo.rcWork.Left, monitorInfo.rcWork.Top) / 지역 변수를 선언합니다: var topLeft = transform.Value.Transform(new Point(monitorInfo.rcWork.Left, monitorInfo.rcWork.Top)); / 변수의 초기값을 지정합니다: topLeft = transform.Value.Transform(new Point(monitorInfo.rcWork.Left, monitorInfo.rcWork.Top))
+L000258 |         var topLeft = transform.Value.Transform(new Point(monitorInfo.rcWork.Left, monitorInfo.rcWork.Top)); ⟦EOL⟧
+// 해설 L259: 함수·델리게이트 또는 객체 생성자를 호출합니다: transform.Value.Transform(new Point(monitorInfo.rcWork.Right, monitorInfo.rcWork.Bottom)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(monitorInfo.rcWork.Right, monitorInfo.rcWork.Bottom) / 지역 변수를 선언합니다: var bottomRight = transform.Value.Transform(new Point(monitorInfo.rcWork.Right, monitorInfo.rcWork.Bottom)); / 변수의 초기값을 지정합니다: bottomRight = transform.Value.Transform(new Point(monitorInfo.rcWork.Right, monitorInfo.rcWork.Bottom))
+L000259 |         var bottomRight = transform.Value.Transform(new Point(monitorInfo.rcWork.Right, monitorInfo.rcWork.Bottom)); ⟦EOL⟧
+// 해설 L260: 예외 처리 범위입니다: try
+L000260 |         try ⟦EOL⟧
+// 해설 L261: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
+L000261 |         { ⟦EOL⟧
+// 해설 L262: 값을 대상에 대입합니다: _isFittingMainWindow = true
+L000262 |             _isFittingMainWindow = true; ⟦EOL⟧
+// 해설 L263: 값을 대상에 대입합니다: window.WindowState = WindowState.Normal
+L000263 |             window.WindowState = WindowState.Normal; ⟦EOL⟧
+// 해설 L264: 값을 대상에 대입합니다: window.Left = topLeft.X
+L000264 |             window.Left = topLeft.X; ⟦EOL⟧
+// 해설 L265: 값을 대상에 대입합니다: window.Top = topLeft.Y
+L000265 |             window.Top = topLeft.Y; ⟦EOL⟧
+// 해설 L266: 값을 대상에 대입합니다: window.Width = Math.Max(1, bottomRight.X - topLeft.X) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(1, bottomRight.X - topLeft.X)
+L000266 |             window.Width = Math.Max(1, bottomRight.X - topLeft.X); ⟦EOL⟧
+// 해설 L267: 값을 대상에 대입합니다: window.Height = Math.Max(1, bottomRight.Y - topLeft.Y) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(1, bottomRight.Y - topLeft.Y)
+L000267 |             window.Height = Math.Max(1, bottomRight.Y - topLeft.Y); ⟦EOL⟧
+// 해설 L268: 값을 대상에 대입합니다: window.WindowState = WindowState.Maximized
+L000268 |             window.WindowState = WindowState.Maximized; ⟦EOL⟧
+// 해설 L269: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
+L000269 |         } ⟦EOL⟧
+// 해설 L270: 종료 정리 구간입니다: finally
+L000270 |         finally ⟦EOL⟧
+// 해설 L271: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
+L000271 |         { ⟦EOL⟧
+// 해설 L272: 값을 대상에 대입합니다: _isFittingMainWindow = false
+L000272 |             _isFittingMainWindow = false; ⟦EOL⟧
+// 해설 L273: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
+L000273 |         } ⟦EOL⟧
+// 해설 L274: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
+L000274 |     } ⟦EOL⟧
+L000275 |  ⟦EOL⟧
+// 해설 L276: 선언·서명/매개변수·접근 조건입니다 · nint Drilling.UI.CApp.GetForegroundWindow()
+L000276 |     [DllImport("user32.dll")] ⟦EOL⟧
+// 해설 L277: 선언·서명/매개변수·접근 조건입니다 · nint Drilling.UI.CApp.GetForegroundWindow()
+L000277 |     private static extern IntPtr GetForegroundWindow(); ⟦EOL⟧
+// 해설 L278: 선언·서명/매개변수·접근 조건입니다 · nint Drilling.UI.CApp.MonitorFromWindow(nint, uint)
+L000278 |     [DllImport("user32.dll")] ⟦EOL⟧
+// 해설 L279: 선언·서명/매개변수·접근 조건입니다 · nint Drilling.UI.CApp.MonitorFromWindow(nint, uint)
+L000279 |     private static extern IntPtr MonitorFromWindow(IntPtr hwnd, uint dwFlags); ⟦EOL⟧
+// 해설 L280: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.CApp.GetMonitorInfo(nint, ref Drilling.UI.CApp.MONITORINFO)
+L000280 |     [DllImport("user32.dll", SetLastError = true)] ⟦EOL⟧
+// 해설 L281: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.CApp.GetMonitorInfo(nint, ref Drilling.UI.CApp.MONITORINFO)
+L000281 |     private static extern bool GetMonitorInfo(IntPtr hMonitor, ref MONITORINFO lpmi); ⟦EOL⟧
+// 해설 L282: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.CApp.IsWindowEnabled(nint)
+L000282 |     [DllImport("user32.dll")] ⟦EOL⟧
+// 해설 L283: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.CApp.IsWindowEnabled(nint)
+L000283 |     private static extern bool IsWindowEnabled(IntPtr hwnd); ⟦EOL⟧
+// 해설 L284: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000284 |     [StructLayout(LayoutKind.Sequential)] ⟦EOL⟧
+// 해설 L285: 타입의 구조/상속 선언입니다: private struct MONITORINFO
+L000285 |     private struct MONITORINFO ⟦EOL⟧
+// 해설 L286: 구문 블록 경계입니다.
+L000286 |     { ⟦EOL⟧
+// 해설 L287: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.CApp.MONITORINFO.cbSize
+L000287 |         public int cbSize; ⟦EOL⟧
+// 해설 L288: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.CApp.RECT Drilling.UI.CApp.MONITORINFO.rcMonitor
+L000288 |         public RECT rcMonitor; ⟦EOL⟧
+// 해설 L289: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.CApp.RECT Drilling.UI.CApp.MONITORINFO.rcWork
+L000289 |         public RECT rcWork; ⟦EOL⟧
+// 해설 L290: 선언·서명/매개변수·접근 조건입니다 · uint Drilling.UI.CApp.MONITORINFO.dwFlags
+L000290 |         public uint dwFlags; ⟦EOL⟧
+// 해설 L291: 구문 블록 경계입니다.
+L000291 |     } ⟦EOL⟧
+L000292 |  ⟦EOL⟧
+// 해설 L293: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000293 |     [StructLayout(LayoutKind.Sequential)] ⟦EOL⟧
+// 해설 L294: 타입의 구조/상속 선언입니다: private struct RECT
+L000294 |     private struct RECT ⟦EOL⟧
+// 해설 L295: 구문 블록 경계입니다.
+L000295 |     { ⟦EOL⟧
+// 해설 L296: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.CApp.RECT.Left
+L000296 |         public int Left; ⟦EOL⟧
+// 해설 L297: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.CApp.RECT.Top
+L000297 |         public int Top; ⟦EOL⟧
+// 해설 L298: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.CApp.RECT.Right
+L000298 |         public int Right; ⟦EOL⟧
+// 해설 L299: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.CApp.RECT.Bottom
+L000299 |         public int Bottom; ⟦EOL⟧
+// 해설 L300: 구문 블록 경계입니다.
+L000300 |     } ⟦EOL⟧
+// 해설 L301: 구문 블록 경계입니다.
+L000301 | } ⟦EOL⟧

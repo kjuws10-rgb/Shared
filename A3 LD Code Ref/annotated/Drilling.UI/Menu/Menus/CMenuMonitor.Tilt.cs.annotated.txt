@@ -1,0 +1,268 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs
+Commit: c685e8bb1d4a6561222c2760cabffde8882a1e21
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows;
+L000001 | using System.Windows; ⟦EOL⟧
+// 해설 L2: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Managers;
+L000002 | using Drilling.Common.Managers; ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Popup;
+L000003 | using Drilling.UI.Popup; ⟦EOL⟧
+L000004 |  ⟦EOL⟧
+// 해설 L5: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.UI.Menu.Menus;
+L000005 | namespace Drilling.UI.Menu.Menus; ⟦EOL⟧
+L000006 |  ⟦EOL⟧
+// 해설 L7: 타입의 구조/상속 선언입니다: public sealed partial class CMenuMonitor
+L000007 | public sealed partial class CMenuMonitor ⟦EOL⟧
+// 해설 L8: 구문 블록 경계입니다.
+L000008 | { ⟦EOL⟧
+// 해설 L9: 변수의 초기값을 지정합니다: TiltLockedMessage = "조작이 잠겨 있습니다. OPERATION LOGIN 후 사용해 주세요."
+L000009 |     private const string TiltLockedMessage = "조작이 잠겨 있습니다. OPERATION LOGIN 후 사용해 주세요."; ⟦EOL⟧
+// 해설 L10: 선언·서명/매개변수·접근 조건입니다 · string? Drilling.UI.Menu.Menus.CMenuMonitor._unlockedTilt
+L000010 |     private string? _unlockedTilt; ⟦EOL⟧
+// 해설 L11: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.Menu.Menus.CMenuMonitor._tiltSession
+L000011 |     private int _tiltSession; ⟦EOL⟧
+L000012 |  ⟦EOL⟧
+// 해설 L13: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Menu.Menus.CMenuMonitor.IsXpsOperationUnlocked
+L000013 |     public bool IsXpsOperationUnlocked => _unlockedTilt == "XPS"; ⟦EOL⟧
+// 해설 L14: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Menu.Menus.CMenuMonitor.IsDoeOperationUnlocked
+L000014 |     public bool IsDoeOperationUnlocked => _unlockedTilt == "PICO MOTOR"; ⟦EOL⟧
+// 해설 L15: 조건에 따라 결과식을 선택합니다: _unlockedTilt is null ? "OPERATION LOGIN" : "OPERATION LOCK"
+L000015 |     public string TiltLockText => _unlockedTilt is null ? "OPERATION LOGIN" : "OPERATION LOCK"; ⟦EOL⟧
+// 해설 L16: 선언·서명/매개변수·접근 조건입니다 · System.EventHandler? Drilling.UI.Menu.Menus.CMenuMonitor.IsXpsOperationUnlockedChanged
+L000016 |     public event EventHandler? IsXpsOperationUnlockedChanged; ⟦EOL⟧
+// 해설 L17: 선언·서명/매개변수·접근 조건입니다 · System.EventHandler? Drilling.UI.Menu.Menus.CMenuMonitor.IsDoeOperationUnlockedChanged
+L000017 |     public event EventHandler? IsDoeOperationUnlockedChanged; ⟦EOL⟧
+// 해설 L18: 선언·서명/매개변수·접근 조건입니다 · System.EventHandler? Drilling.UI.Menu.Menus.CMenuMonitor.TiltLockTextChanged
+L000018 |     public event EventHandler? TiltLockTextChanged; ⟦EOL⟧
+L000019 |  ⟦EOL⟧
+// 해설 L20: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CMenuMonitor.NotifyTiltLock()
+L000020 |     private void NotifyTiltLock() ⟦EOL⟧
+// 해설 L21: 구문 블록 경계입니다 · 소속 NotifyTiltLock.
+L000021 |     { ⟦EOL⟧
+// 해설 L22: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CMenuMonitor.NotifyTiltLock()
+L000022 |         ++_tiltSession; ⟦EOL⟧
+// 해설 L23: 함수·델리게이트 또는 객체 생성자를 호출합니다: .Invoke(this, EventArgs.Empty)
+L000023 |         IsXpsOperationUnlockedChanged?.Invoke(this, EventArgs.Empty); ⟦EOL⟧
+// 해설 L24: 함수·델리게이트 또는 객체 생성자를 호출합니다: .Invoke(this, EventArgs.Empty)
+L000024 |         IsDoeOperationUnlockedChanged?.Invoke(this, EventArgs.Empty); ⟦EOL⟧
+// 해설 L25: 함수·델리게이트 또는 객체 생성자를 호출합니다: .Invoke(this, EventArgs.Empty)
+L000025 |         TiltLockTextChanged?.Invoke(this, EventArgs.Empty); ⟦EOL⟧
+// 해설 L26: 구문 블록 경계입니다 · 소속 NotifyTiltLock.
+L000026 |     } ⟦EOL⟧
+L000027 |  ⟦EOL⟧
+// 해설 L28: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CMenuMonitor.ToggleTiltLock(Window)
+L000028 |     public void ToggleTiltLock(Window owner) ⟦EOL⟧
+// 해설 L29: 구문 블록 경계입니다 · 소속 ToggleTiltLock.
+L000029 |     { ⟦EOL⟧
+// 해설 L30: 지역 변수를 선언합니다: var tab = SelectedTab; / 변수의 초기값을 지정합니다: tab = SelectedTab
+L000030 |         var tab = SelectedTab; ⟦EOL⟧
+// 해설 L31: 조건에 따라 분기합니다: if (tab is not ("XPS" or "PICO MOTOR"))
+L000031 |         if (tab is not ("XPS" or "PICO MOTOR")) ⟦EOL⟧
+// 해설 L32: 호출자에게 값 또는 제어를 반환합니다: return;
+L000032 |             return; ⟦EOL⟧
+// 해설 L33: 조건에 따라 분기합니다: if (_unlockedTilt != null)
+L000033 |         if (_unlockedTilt != null) ⟦EOL⟧
+// 해설 L34: 구문 블록 경계입니다 · 소속 ToggleTiltLock.
+L000034 |         { ⟦EOL⟧
+// 해설 L35: 함수·델리게이트 또는 객체 생성자를 호출합니다: LockTiltOperation()
+L000035 |             LockTiltOperation(); ⟦EOL⟧
+// 해설 L36: 호출자에게 값 또는 제어를 반환합니다: return;
+L000036 |             return; ⟦EOL⟧
+// 해설 L37: 구문 블록 경계입니다 · 소속 ToggleTiltLock.
+L000037 |         } ⟦EOL⟧
+L000038 |  ⟦EOL⟧
+// 해설 L39: 지역 변수를 선언합니다: var session = _tiltSession; / 변수의 초기값을 지정합니다: session = _tiltSession
+L000039 |         var session = _tiltSession; ⟦EOL⟧
+// 해설 L40: 조건에 따라 결과식을 선택합니다: tab == "XPS" ? "SCANNER TILT" : "DOE TILT" / 지역 변수를 선언합니다: var heading = tab == "XPS" ? "SCANNER TILT" : "DOE TILT"; / 변수의 초기값을 지정합니다: heading = tab == "XPS" ? "SCANNER TILT" : "DOE TILT"
+L000040 |         var heading = tab == "XPS" ? "SCANNER TILT" : "DOE TILT"; ⟦EOL⟧
+// 해설 L41: 값을 대상에 대입합니다: Owner = owner / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CPasswordInputDialog(heading: heading + " Password") { Owner = owner } / 지역 변수를 선언합니다: var dialog = new CPasswordInputDialog(heading: heading + " Password") { Owner = owner }; / 변수의 초기값을 지정합니다: dialog = new CPasswordInputDialog(heading: heading + " Password") { Owner = owner }
+L000041 |         var dialog = new CPasswordInputDialog(heading: heading + " Password") { Owner = owner }; ⟦EOL⟧
+// 해설 L42: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 조건에 따라 분기합니다: if (dialog.ShowDialog() != true || SelectedTab != tab || session != _tiltSession)
+L000042 |         if (dialog.ShowDialog() != true || SelectedTab != tab || session != _tiltSession) ⟦EOL⟧
+// 해설 L43: 호출자에게 값 또는 제어를 반환합니다: return;
+L000043 |             return; ⟦EOL⟧
+L000044 |  ⟦EOL⟧
+// 해설 L45: 조건에 따라 결과식을 선택합니다: tab == "XPS" ? CTiltOperationPassword.XpsKey : CTiltOperationPassword.DoeKey / 지역 변수를 선언합니다: var key = tab == "XPS" ? CTiltOperationPassword.XpsKey : CTiltOperationPassword.DoeKey; / 변수의 초기값을 지정합니다: key = tab == "XPS" ? CTiltOperationPassword.XpsKey : CTiltOperationPassword.DoeKey
+L000045 |         var key = tab == "XPS" ? CTiltOperationPassword.XpsKey : CTiltOperationPassword.DoeKey; ⟦EOL⟧
+// 해설 L46: 함수·델리게이트 또는 객체 생성자를 호출합니다: _settingManager.GetValue(EN_SETTING_TAB.Option, key) / 지역 변수를 선언합니다: var expected = _settingManager.GetValue(EN_SETTING_TAB.Option, key); / 변수의 초기값을 지정합니다: expected = _settingManager.GetValue(EN_SETTING_TAB.Option, key)
+L000046 |         var expected = _settingManager.GetValue(EN_SETTING_TAB.Option, key); ⟦EOL⟧
+// 해설 L47: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(expected) / 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Equals(expected, dialog.ResultPassword, StringComparison.Ordinal) / 조건에 따라 분기합니다: if (string.IsNullOrWhiteSpace(expected) || !string.Equals(expected, dialog.ResultPassword, StringComparison.Ordinal))
+L000047 |         if (string.IsNullOrWhiteSpace(expected) || !string.Equals(expected, dialog.ResultPassword, StringComparison.Ordinal)) ⟦EOL⟧
+// 해설 L48: 구문 블록 경계입니다 · 소속 ToggleTiltLock.
+L000048 |         { ⟦EOL⟧
+// 해설 L49: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowWarning(heading, string.IsNullOrWhiteSpace(expected) ? "SETTING → COMMON → PM에서 조작 비밀번호를 확인해 주세요." : "비밀번호가 일치하지 않습니다.", owner) / 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(expected) / 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(expected) ? "SETTING → COMMON → PM에서 조작 비밀번호를 확인해 주세요." : "비밀번호가 일치하지 않습니다."
+L000049 |             CRecipeConfirmDialog.ShowWarning(heading, string.IsNullOrWhiteSpace(expected) ⟦EOL⟧
+// 해설 L50: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CMenuMonitor.ToggleTiltLock(Window)
+L000050 |                 ? "SETTING → COMMON → PM에서 조작 비밀번호를 확인해 주세요." ⟦EOL⟧
+// 해설 L51: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CMenuMonitor.ToggleTiltLock(Window)
+L000051 |                 : "비밀번호가 일치하지 않습니다.", owner); ⟦EOL⟧
+// 해설 L52: 호출자에게 값 또는 제어를 반환합니다: return;
+L000052 |             return; ⟦EOL⟧
+// 해설 L53: 구문 블록 경계입니다 · 소속 ToggleTiltLock.
+L000053 |         } ⟦EOL⟧
+L000054 |  ⟦EOL⟧
+// 해설 L55: 값을 대상에 대입합니다: _unlockedTilt = tab
+L000055 |         _unlockedTilt = tab; ⟦EOL⟧
+// 해설 L56: 함수·델리게이트 또는 객체 생성자를 호출합니다: NotifyTiltLock()
+L000056 |         NotifyTiltLock(); ⟦EOL⟧
+// 해설 L57: 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage($"{heading} OPERATION unlocked.")
+L000057 |         _setStatusMessage($"{heading} OPERATION unlocked."); ⟦EOL⟧
+// 해설 L58: 구문 블록 경계입니다 · 소속 ToggleTiltLock.
+L000058 |     } ⟦EOL⟧
+L000059 |  ⟦EOL⟧
+// 해설 L60: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CMenuMonitor.OnDeactivated()
+L000060 |     public override void OnDeactivated() ⟦EOL⟧
+// 해설 L61: 구문 블록 경계입니다 · 소속 OnDeactivated.
+L000061 |     { ⟦EOL⟧
+// 해설 L62: 함수·델리게이트 또는 객체 생성자를 호출합니다: LockTiltOperation()
+L000062 |         LockTiltOperation(); ⟦EOL⟧
+// 해설 L63: 함수·델리게이트 또는 객체 생성자를 호출합니다: base.OnDeactivated()
+L000063 |         base.OnDeactivated(); ⟦EOL⟧
+// 해설 L64: 구문 블록 경계입니다 · 소속 OnDeactivated.
+L000064 |     } ⟦EOL⟧
+L000065 |  ⟦EOL⟧
+// 해설 L66: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CMenuMonitor.LockTiltOperation()
+L000066 |     public void LockTiltOperation() ⟦EOL⟧
+// 해설 L67: 구문 블록 경계입니다 · 소속 LockTiltOperation.
+L000067 |     { ⟦EOL⟧
+// 해설 L68: 지역 변수를 선언합니다: var previous = _unlockedTilt; / 변수의 초기값을 지정합니다: previous = _unlockedTilt
+L000068 |         var previous = _unlockedTilt; ⟦EOL⟧
+// 해설 L69: 조건에 따라 분기합니다: if (previous is null)
+L000069 |         if (previous is null) ⟦EOL⟧
+// 해설 L70: 호출자에게 값 또는 제어를 반환합니다: return;
+L000070 |             return; ⟦EOL⟧
+// 해설 L71: 값을 대상에 대입합니다: _unlockedTilt = null
+L000071 |         _unlockedTilt = null; ⟦EOL⟧
+// 해설 L72: 함수·델리게이트 또는 객체 생성자를 호출합니다: NotifyTiltLock()
+L000072 |         NotifyTiltLock(); ⟦EOL⟧
+// 해설 L73: 값을 대상에 대입합니다: _ = StopJogOnLock(previous) / 함수·델리게이트 또는 객체 생성자를 호출합니다: StopJogOnLock(previous)
+L000073 |         _ = StopJogOnLock(previous); ⟦EOL⟧
+// 해설 L74: 구문 블록 경계입니다 · 소속 LockTiltOperation.
+L000074 |     } ⟦EOL⟧
+L000075 |  ⟦EOL⟧
+// 해설 L76: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.StopJogOnLock(string)
+L000076 |     private async Task StopJogOnLock(string previous) ⟦EOL⟧
+// 해설 L77: 구문 블록 경계입니다 · 소속 StopJogOnLock.
+L000077 |     { ⟦EOL⟧
+// 해설 L78: 예외 처리 범위입니다: try
+L000078 |         try ⟦EOL⟧
+// 해설 L79: 구문 블록 경계입니다 · 소속 StopJogOnLock.
+L000079 |         { ⟦EOL⟧
+// 해설 L80: 조건에 따라 분기합니다: if (previous == "XPS")
+L000080 |             if (previous == "XPS") ⟦EOL⟧
+// 해설 L81: 비동기 완료를 기다립니다: await StopXpsJog() / 함수·델리게이트 또는 객체 생성자를 호출합니다: StopXpsJog()
+L000081 |                 await StopXpsJog(); ⟦EOL⟧
+// 해설 L82: 앞 조건이 거짓인 경로입니다: else
+L000082 |             else ⟦EOL⟧
+// 해설 L83: 비동기 완료를 기다립니다: await StopPicoJog() / 함수·델리게이트 또는 객체 생성자를 호출합니다: StopPicoJog()
+L000083 |                 await StopPicoJog(); ⟦EOL⟧
+// 해설 L84: 구문 블록 경계입니다 · 소속 StopJogOnLock.
+L000084 |         } ⟦EOL⟧
+// 해설 L85: 지정 예외를 처리합니다: catch (Exception ex)
+L000085 |         catch (Exception ex) ⟦EOL⟧
+// 해설 L86: 구문 블록 경계입니다 · 소속 StopJogOnLock.
+L000086 |         { ⟦EOL⟧
+// 해설 L87: 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage($"{previous} JOG STOP failed. {ex.Message}")
+L000087 |             _setStatusMessage($"{previous} JOG STOP failed. {ex.Message}"); ⟦EOL⟧
+// 해설 L88: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowWarning($"{previous} JOG STOP", ex.Message)
+L000088 |             CRecipeConfirmDialog.ShowWarning($"{previous} JOG STOP", ex.Message); ⟦EOL⟧
+// 해설 L89: 구문 블록 경계입니다 · 소속 StopJogOnLock.
+L000089 |         } ⟦EOL⟧
+// 해설 L90: 구문 블록 경계입니다 · 소속 StopJogOnLock.
+L000090 |     } ⟦EOL⟧
+L000091 |  ⟦EOL⟧
+// 해설 L92: 값별 결과식을 선택합니다: tab switch { "XPS" => IsXpsOperationUnlocked || key is "STOP" or "REFRESH", "PICO MOTOR" => IsDoeOperationUnlocked || key is "CONNECT" or "DISCONNECT" or "MOTOR1" or "MOTOR2" or "MOTOR3" or "MOTOR4", _ => true }
+L000092 |     private bool CanOperateTilt(string tab, string key) => tab switch ⟦EOL⟧
+// 해설 L93: 구문 블록 경계입니다 · 소속 CanOperateTilt.
+L000093 |     { ⟦EOL⟧
+// 해설 L94: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Menu.Menus.CMenuMonitor.CanOperateTilt(string, string)
+L000094 |         "XPS" => IsXpsOperationUnlocked || key is "STOP" or "REFRESH", ⟦EOL⟧
+// 해설 L95: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Menu.Menus.CMenuMonitor.CanOperateTilt(string, string)
+L000095 |         "PICO MOTOR" => IsDoeOperationUnlocked || key is "CONNECT" or "DISCONNECT" or "MOTOR1" or "MOTOR2" or "MOTOR3" or "MOTOR4", ⟦EOL⟧
+// 해설 L96: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Menu.Menus.CMenuMonitor.CanOperateTilt(string, string)
+L000096 |         _ => true ⟦EOL⟧
+// 해설 L97: 구문 블록 경계입니다 · 소속 CanOperateTilt.
+L000097 |     }; ⟦EOL⟧
+L000098 |  ⟦EOL⟧
+// 해설 L99: 선언·서명/매개변수·접근 조건입니다 · (double Speed, double Acceleration) Drilling.UI.Menu.Menus.CMenuMonitor.XpsLimits(string)
+L000099 |     private (double Speed, double Acceleration) XpsLimits(string profile) ⟦EOL⟧
+// 해설 L100: 구문 블록 경계입니다 · 소속 XpsLimits.
+L000100 |     { ⟦EOL⟧
+// 해설 L101: 조건에 따라 분기합니다: if (profile == "Multi")
+L000101 |         if (profile == "Multi") ⟦EOL⟧
+// 해설 L102: 구문 블록 경계입니다 · 소속 XpsLimits.
+L000102 |         { ⟦EOL⟧
+// 해설 L103: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000103 |             // The limiting speed and acceleration can belong to different axes. ⟦EOL⟧
+// 해설 L104: 지역 변수를 선언합니다: var speed = double.PositiveInfinity; / 변수의 초기값을 지정합니다: speed = double.PositiveInfinity
+L000104 |             var speed = double.PositiveInfinity; ⟦EOL⟧
+// 해설 L105: 지역 변수를 선언합니다: var acceleration = double.PositiveInfinity; / 변수의 초기값을 지정합니다: acceleration = double.PositiveInfinity
+L000105 |             var acceleration = double.PositiveInfinity; ⟦EOL⟧
+// 해설 L106: 컬렉션 요소를 순회합니다: foreach (var row in MultiMoveAxisRows)
+L000106 |             foreach (var row in MultiMoveAxisRows) ⟦EOL⟧
+// 해설 L107: 구문 블록 경계입니다 · 소속 XpsLimits.
+L000107 |             { ⟦EOL⟧
+// 해설 L108: 다음 반복으로 진행합니다: continue; / 조건에 따라 분기합니다: if (!row.IsSelected)
+L000108 |                 if (!row.IsSelected) continue; ⟦EOL⟧
+// 해설 L109: 함수·델리게이트 또는 객체 생성자를 호출합니다: _motionManager.GetXpsProfileLimits(row.AxisId) / 지역 변수를 선언합니다: var axis = _motionManager.GetXpsProfileLimits(row.AxisId); / 변수의 초기값을 지정합니다: axis = _motionManager.GetXpsProfileLimits(row.AxisId)
+L000109 |                 var axis = _motionManager.GetXpsProfileLimits(row.AxisId); ⟦EOL⟧
+// 해설 L110: 값을 대상에 대입합니다: speed = Math.Min(speed, axis.Speed) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Min(speed, axis.Speed)
+L000110 |                 speed = Math.Min(speed, axis.Speed); ⟦EOL⟧
+// 해설 L111: 값을 대상에 대입합니다: acceleration = Math.Min(acceleration, axis.Acceleration) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Min(acceleration, axis.Acceleration)
+L000111 |                 acceleration = Math.Min(acceleration, axis.Acceleration); ⟦EOL⟧
+// 해설 L112: 구문 블록 경계입니다 · 소속 XpsLimits.
+L000112 |             } ⟦EOL⟧
+// 해설 L113: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(speed) / 조건에 따라 분기합니다: if (double.IsFinite(speed))
+L000113 |             if (double.IsFinite(speed)) ⟦EOL⟧
+// 해설 L114: 호출자에게 값 또는 제어를 반환합니다: return (speed, acceleration);
+L000114 |                 return (speed, acceleration); ⟦EOL⟧
+// 해설 L115: 구문 블록 경계입니다 · 소속 XpsLimits.
+L000115 |         } ⟦EOL⟧
+L000116 |  ⟦EOL⟧
+// 해설 L117: 함수·델리게이트 또는 객체 생성자를 호출합니다: _motionManager.GetXpsProfileLimits(_selectedAxisId) / 호출자에게 값 또는 제어를 반환합니다: return _motionManager.GetXpsProfileLimits(_selectedAxisId);
+L000117 |         return _motionManager.GetXpsProfileLimits(_selectedAxisId); ⟦EOL⟧
+// 해설 L118: 구문 블록 경계입니다 · 소속 XpsLimits.
+L000118 |     } ⟦EOL⟧
+L000119 |  ⟦EOL⟧
+// 해설 L120: 선언·서명/매개변수·접근 조건입니다 · double Drilling.UI.Menu.Menus.CMenuMonitor.XpsInputMaximum(string)
+L000120 |     internal double XpsInputMaximum(string parameter) ⟦EOL⟧
+// 해설 L121: 구문 블록 경계입니다 · 소속 XpsInputMaximum.
+L000121 |     { ⟦EOL⟧
+// 해설 L122: 값을 대상에 대입합니다: var (speed, acceleration) = XpsLimits(parameter.StartsWith("Multi ", StringComparison.Ordinal) ? "Multi" : "") / 함수·델리게이트 또는 객체 생성자를 호출합니다: XpsLimits(parameter.StartsWith("Multi ", StringComparison.Ordinal) ? "Multi" : "") / 함수·델리게이트 또는 객체 생성자를 호출합니다: parameter.StartsWith("Multi ", StringComparison.Ordinal) / 조건에 따라 결과식을 선택합니다: parameter.StartsWith("Multi ", StringComparison.Ordinal) ? "Multi" : ""
+L000122 |         var (speed, acceleration) = XpsLimits(parameter.StartsWith("Multi ", StringComparison.Ordinal) ? "Multi" : ""); ⟦EOL⟧
+// 해설 L123: 함수·델리게이트 또는 객체 생성자를 호출합니다: parameter.EndsWith(" Speed", StringComparison.Ordinal) / 조건에 따라 결과식을 선택합니다: parameter.EndsWith(" Speed", StringComparison.Ordinal) ? speed : parameter.EndsWith(" Acceleration", StringComparison.Ordinal) ? acceleration : 0 / 호출자에게 값 또는 제어를 반환합니다: return parameter.EndsWith(" Speed", StringComparison.Ordinal) ? speed : parameter.EndsWith(" Acceleration", StringComparison.Ordinal) ? acceleration : 0;
+L000123 |         return parameter.EndsWith(" Speed", StringComparison.Ordinal) ? speed ⟦EOL⟧
+// 해설 L124: 함수·델리게이트 또는 객체 생성자를 호출합니다: parameter.EndsWith(" Acceleration", StringComparison.Ordinal) / 조건에 따라 결과식을 선택합니다: parameter.EndsWith(" Acceleration", StringComparison.Ordinal) ? acceleration : 0
+L000124 |             : parameter.EndsWith(" Acceleration", StringComparison.Ordinal) ? acceleration : 0; ⟦EOL⟧
+// 해설 L125: 구문 블록 경계입니다 · 소속 XpsInputMaximum.
+L000125 |     } ⟦EOL⟧
+L000126 |  ⟦EOL⟧
+// 해설 L127: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Menu.Menus.CMenuMonitor.XpsProfileLimitMessage(string)
+L000127 |     private string XpsProfileLimitMessage(string profile) ⟦EOL⟧
+// 해설 L128: 구문 블록 경계입니다 · 소속 XpsProfileLimitMessage.
+L000128 |     { ⟦EOL⟧
+// 해설 L129: 함수·델리게이트 또는 객체 생성자를 호출합니다: XpsLimits(profile) / 지역 변수를 선언합니다: var limits = XpsLimits(profile); / 변수의 초기값을 지정합니다: limits = XpsLimits(profile)
+L000129 |         var limits = XpsLimits(profile); ⟦EOL⟧
+// 해설 L130: 호출자에게 값 또는 제어를 반환합니다: return $"{profile} 속도는 0 초과 {limits.Speed} mm/s 이하, 가속도는 0 초과 {limits.Acceleration} mm/s² 이하로 입력해 주세요. (JHMI_MOTOR.csv)";
+L000130 |         return $"{profile} 속도는 0 초과 {limits.Speed} mm/s 이하, 가속도는 0 초과 {limits.Acceleration} mm/s² 이하로 입력해 주세요. (JHMI_MOTOR.csv)"; ⟦EOL⟧
+// 해설 L131: 구문 블록 경계입니다 · 소속 XpsProfileLimitMessage.
+L000131 |     } ⟦EOL⟧
+L000132 |  ⟦EOL⟧
+// 해설 L133: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Menu.Menus.CMenuMonitor.TryReadXpsProfile(string, out double, out double)
+L000133 |     private bool TryReadXpsProfile(string profile, out double velocity, out double acceleration) ⟦EOL⟧
+// 해설 L134: 구문 블록 경계입니다 · 소속 TryReadXpsProfile.
+L000134 |     { ⟦EOL⟧
+// 해설 L135: 함수·델리게이트 또는 객체 생성자를 호출합니다: TryReadPositiveOperationField(profile + " Speed", out velocity) / 지역 변수를 선언합니다: var speedValid = TryReadPositiveOperationField(profile + " Speed", out velocity); / 변수의 초기값을 지정합니다: speedValid = TryReadPositiveOperationField(profile + " Speed", out velocity)
+L000135 |         var speedValid = TryReadPositiveOperationField(profile + " Speed", out velocity); ⟦EOL⟧
+// 해설 L136: 함수·델리게이트 또는 객체 생성자를 호출합니다: TryReadPositiveOperationField(profile + " Acceleration", out acceleration) / 지역 변수를 선언합니다: var accelValid = TryReadPositiveOperationField(profile + " Acceleration", out acceleration); / 변수의 초기값을 지정합니다: accelValid = TryReadPositiveOperationField(profile + " Acceleration", out acceleration)
+L000136 |         var accelValid = TryReadPositiveOperationField(profile + " Acceleration", out acceleration); ⟦EOL⟧
+// 해설 L137: 함수·델리게이트 또는 객체 생성자를 호출합니다: XpsLimits(profile) / 지역 변수를 선언합니다: var limits = XpsLimits(profile); / 변수의 초기값을 지정합니다: limits = XpsLimits(profile)
+L000137 |         var limits = XpsLimits(profile); ⟦EOL⟧
+// 해설 L138: 호출자에게 값 또는 제어를 반환합니다: return speedValid && accelValid && velocity <= limits.Speed && acceleration <= limits.Acceleration;
+L000138 |         return speedValid && accelValid && velocity <= limits.Speed && acceleration <= limits.Acceleration; ⟦EOL⟧
+// 해설 L139: 구문 블록 경계입니다 · 소속 TryReadXpsProfile.
+L000139 |     } ⟦EOL⟧
+// 해설 L140: 구문 블록 경계입니다.
+L000140 | } ⟦EOL⟧

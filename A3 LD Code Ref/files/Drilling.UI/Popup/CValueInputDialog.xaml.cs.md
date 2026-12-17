@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
-| 원본 SHA256 | e1b2795f94c03a68a562aef8512a76b23cea6de951bac69f605695c2fa3353b2 |
+| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
+| 원본 SHA256 | 991dad9e6616b98db1f86be943c0aae412912ee02946f0cc45903a4f3e4c6324 |
 | 파일 분류 | code |
-| 원본 크기/행 | 9,191 bytes / 260 physical lines |
+| 원본 크기/행 | 9,519 bytes / 268 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CValueInputDialog.xaml.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -21,7 +21,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 타입 | 구분 | 원본 범위 | 선언/상속 |
 | --- | --- | --- | --- |
-| CValueInputDialog | ClassDeclaration | 8–260 | CValueInputDialog: Window |
+| CValueInputDialog | ClassDeclaration | 8–268 | CValueInputDialog: Window |
 
 ## 멤버 빠른 목록
 
@@ -33,33 +33,33 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | _pairedCoordinates | FieldDeclaration | L13–13 | bool Drilling.UI.Popup.CValueInputDialog._pairedCoordinates |
 | _keypadInput | FieldDeclaration | L14–14 | TextBox? Drilling.UI.Popup.CValueInputDialog._keypadInput |
 | KeypadInput | PropertyDeclaration | L16–16 | TextBox Drilling.UI.Popup.CValueInputDialog.KeypadInput |
-| .ctor | ConstructorDeclaration | L18–34 | Drilling.UI.Popup.CValueInputDialog.CValueInputDialog(string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, double, double) |
-| .ctor | ConstructorDeclaration | L36–51 | Drilling.UI.Popup.CValueInputDialog.CValueInputDialog(string, string, string) |
-| XResultMm | PropertyDeclaration | L53–53 | double Drilling.UI.Popup.CValueInputDialog.XResultMm |
-| YResultMm | PropertyDeclaration | L54–54 | double Drilling.UI.Popup.CValueInputDialog.YResultMm |
-| ResultValue | PropertyDeclaration | L56–62 | string Drilling.UI.Popup.CValueInputDialog.ResultValue |
-| get_ResultValue | GetAccessorDeclaration | L58–61 | string Drilling.UI.Popup.CValueInputDialog.ResultValue.get |
-| BuildKeys | MethodDeclaration | L64–83 | void Drilling.UI.Popup.CValueInputDialog.BuildKeys() |
-| KeyClick | MethodDeclaration | L85–103 | void Drilling.UI.Popup.CValueInputDialog.KeyClick(object, RoutedEventArgs) |
-| SpaceClick | MethodDeclaration | L105–113 | void Drilling.UI.Popup.CValueInputDialog.SpaceClick(object, RoutedEventArgs) |
-| BackClick | MethodDeclaration | L115–128 | void Drilling.UI.Popup.CValueInputDialog.BackClick(object, RoutedEventArgs) |
-| ClearClick | MethodDeclaration | L130–133 | void Drilling.UI.Popup.CValueInputDialog.ClearClick(object, RoutedEventArgs) |
-| ValueTextBoxPreviewTextInput | MethodDeclaration | L135–140 | void Drilling.UI.Popup.CValueInputDialog.ValueTextBoxPreviewTextInput(object, TextCompositionEventArgs) |
-| ValueTextBoxPasting | MethodDeclaration | L142–151 | void Drilling.UI.Popup.CValueInputDialog.ValueTextBoxPasting(object, DataObjectPastingEventArgs) |
-| CreateProspectiveValue | MethodDeclaration | L153–159 | string Drilling.UI.Popup.CValueInputDialog.CreateProspectiveValue(TextBox, string) |
-| IsValidNumericInput | MethodDeclaration | L161–182 | bool Drilling.UI.Popup.CValueInputDialog.IsValidNumericInput(string) |
-| CancelClick | MethodDeclaration | L184–187 | void Drilling.UI.Popup.CValueInputDialog.CancelClick(object, RoutedEventArgs) |
-| WindowKeyDown | MethodDeclaration | L189–201 | void Drilling.UI.Popup.CValueInputDialog.WindowKeyDown(object, KeyEventArgs) |
-| OkClick | MethodDeclaration | L203–208 | void Drilling.UI.Popup.CValueInputDialog.OkClick(object, RoutedEventArgs) |
-| ValidateField | MethodDeclaration | L210–223 | bool Drilling.UI.Popup.CValueInputDialog.ValidateField(TextBox, string?) |
-| Validate | MethodDeclaration | L225–248 | bool Drilling.UI.Popup.CValueInputDialog.Validate(string, out string) |
-| ValidateRange | MethodDeclaration | L250–259 | bool Drilling.UI.Popup.CValueInputDialog.ValidateRange(double, out string) |
+| .ctor | ConstructorDeclaration | L18–40 | Drilling.UI.Popup.CValueInputDialog.CValueInputDialog(string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, double, double) |
+| .ctor | ConstructorDeclaration | L42–57 | Drilling.UI.Popup.CValueInputDialog.CValueInputDialog(string, string, string) |
+| XResultMm | PropertyDeclaration | L59–59 | double Drilling.UI.Popup.CValueInputDialog.XResultMm |
+| YResultMm | PropertyDeclaration | L60–60 | double Drilling.UI.Popup.CValueInputDialog.YResultMm |
+| ResultValue | PropertyDeclaration | L62–68 | string Drilling.UI.Popup.CValueInputDialog.ResultValue |
+| get_ResultValue | GetAccessorDeclaration | L64–67 | string Drilling.UI.Popup.CValueInputDialog.ResultValue.get |
+| BuildKeys | MethodDeclaration | L70–89 | void Drilling.UI.Popup.CValueInputDialog.BuildKeys() |
+| KeyClick | MethodDeclaration | L91–109 | void Drilling.UI.Popup.CValueInputDialog.KeyClick(object, RoutedEventArgs) |
+| SpaceClick | MethodDeclaration | L111–119 | void Drilling.UI.Popup.CValueInputDialog.SpaceClick(object, RoutedEventArgs) |
+| BackClick | MethodDeclaration | L121–134 | void Drilling.UI.Popup.CValueInputDialog.BackClick(object, RoutedEventArgs) |
+| ClearClick | MethodDeclaration | L136–139 | void Drilling.UI.Popup.CValueInputDialog.ClearClick(object, RoutedEventArgs) |
+| ValueTextBoxPreviewTextInput | MethodDeclaration | L141–146 | void Drilling.UI.Popup.CValueInputDialog.ValueTextBoxPreviewTextInput(object, TextCompositionEventArgs) |
+| ValueTextBoxPasting | MethodDeclaration | L148–157 | void Drilling.UI.Popup.CValueInputDialog.ValueTextBoxPasting(object, DataObjectPastingEventArgs) |
+| CreateProspectiveValue | MethodDeclaration | L159–165 | string Drilling.UI.Popup.CValueInputDialog.CreateProspectiveValue(TextBox, string) |
+| IsValidNumericInput | MethodDeclaration | L167–188 | bool Drilling.UI.Popup.CValueInputDialog.IsValidNumericInput(string) |
+| CancelClick | MethodDeclaration | L190–193 | void Drilling.UI.Popup.CValueInputDialog.CancelClick(object, RoutedEventArgs) |
+| WindowKeyDown | MethodDeclaration | L195–207 | void Drilling.UI.Popup.CValueInputDialog.WindowKeyDown(object, KeyEventArgs) |
+| OkClick | MethodDeclaration | L209–214 | void Drilling.UI.Popup.CValueInputDialog.OkClick(object, RoutedEventArgs) |
+| ValidateField | MethodDeclaration | L216–229 | bool Drilling.UI.Popup.CValueInputDialog.ValidateField(TextBox, string?) |
+| Validate | MethodDeclaration | L231–254 | bool Drilling.UI.Popup.CValueInputDialog.Validate(string, out string) |
+| ValidateRange | MethodDeclaration | L256–267 | bool Drilling.UI.Popup.CValueInputDialog.ValidateRange(double, out string) |
 
 ## 멤버별 상세 계약·호출·처리 해설
 
 ### FieldDeclaration `_dataType` · L10–10
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L10-L10)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L10-L10)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -74,7 +74,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_min` · L11–11
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L11-L11)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L11-L11)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -89,7 +89,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_max` · L12–12
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L12-L12)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L12-L12)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -104,7 +104,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_pairedCoordinates` · L13–13
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L13-L13)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -119,7 +119,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_keypadInput` · L14–14
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L14-L14)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L14-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -134,7 +134,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `KeypadInput` · L16–16
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L16-L16)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -147,9 +147,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### ConstructorDeclaration `.ctor` · L18–34
+### ConstructorDeclaration `.ctor` · L18–40
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:18–34](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L18-L34)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:18–40](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L18-L40)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -172,22 +172,23 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualView.xaml.cs:107–110](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualView.xaml.cs#L107-L110) | new CValueInputDialog | False |
-| [Drilling.UI/Views/CMonitorView.xaml.cs:275–278](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L275-L278) | new CValueInputDialog | False |
-| [Drilling.UI/Views/CMonitorView.xaml.cs:563–566](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L563-L566) | new CValueInputDialog | False |
-| [Drilling.UI/Views/CRecipeView.xaml.cs:335–338](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CRecipeView.xaml.cs#L335-L338) | new CValueInputDialog | False |
-| [Drilling.UI/Views/CSettingView.xaml.cs:69–72](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CSettingView.xaml.cs#L69-L72) | new CValueInputDialog | False |
+| [Drilling.UI/Views/CManualView.xaml.cs:107–110](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualView.xaml.cs#L107-L110) | new CValueInputDialog | False |
+| [Drilling.UI/Views/CMonitorView.xaml.cs:276–279](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L276-L279) | new CValueInputDialog | False |
+| [Drilling.UI/Views/CMonitorView.xaml.cs:575–578](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L575-L578) | new CValueInputDialog | False |
+| [Drilling.UI/Views/CRecipeView.xaml.cs:335–338](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CRecipeView.xaml.cs#L335-L338) | new CValueInputDialog | False |
+| [Drilling.UI/Views/CSettingView.xaml.cs:69–72](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CSettingView.xaml.cs#L69-L72) | new CValueInputDialog | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
 | 20 | InitializeComponent | unresolved | None |
-| 26 | min.ToString | resolved | string double.ToString(System.IFormatProvider?) |
-| 26 | max.ToString | resolved | string double.ToString(System.IFormatProvider?) |
-| 27 | DataObject.AddPastingHandler | unresolved | None |
-| 28 | BuildKeys | resolved | void Drilling.UI.Popup.CValueInputDialog.BuildKeys() · Drilling.UI/Popup/CValueInputDialog.xaml.cs:64 |
-| 31 | ValueTextBox.Focus | unresolved | None |
+| 29 | min.ToString | resolved | string double.ToString(System.IFormatProvider?) |
+| 30 | min.ToString | resolved | string double.ToString(System.IFormatProvider?) |
+| 30 | max.ToString | resolved | string double.ToString(System.IFormatProvider?) |
+| 33 | DataObject.AddPastingHandler | unresolved | None |
+| 34 | BuildKeys | resolved | void Drilling.UI.Popup.CValueInputDialog.BuildKeys() · Drilling.UI/Popup/CValueInputDialog.xaml.cs:70 |
+| 37 | ValueTextBox.Focus | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -199,22 +200,31 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | 23 | assignment | 값을 대상에 대입합니다: _max = max |
 | 24 | assignment | 값을 대상에 대입합니다: PromptText.Text = parameter |
 | 25 | assignment | 값을 대상에 대입합니다: ValueTextBox.Text = value |
-| 26 | assignment | 값을 대상에 대입합니다: RangeText.Text = dataType is EN_RECIPE_DATA_TYPE.Int or EN_RECIPE_DATA_TYPE.Double && max > min ? $"Range: {min.ToString(CultureInfo.InvariantCulture)} ~ {max.ToString(CultureInfo.InvariantCulture)}" : dataType == EN_RECIPE_DATA_T |
-| 26 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: min.ToString(CultureInfo.InvariantCulture) |
-| 26 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: max.ToString(CultureInfo.InvariantCulture) |
-| 26 | conditional-expression | 조건에 따라 결과식을 선택합니다: dataType is EN_RECIPE_DATA_TYPE.Int or EN_RECIPE_DATA_TYPE.Double && max > min ? $"Range: {min.ToString(CultureInfo.InvariantCulture)} ~ {max.ToString(CultureInfo.InvariantCulture)}" : dataType == EN_RECIPE_DATA_TYPE.String ? "Str |
-| 26 | conditional-expression | 조건에 따라 결과식을 선택합니다: dataType == EN_RECIPE_DATA_TYPE.String ? "String input" : "Numeric input" |
-| 27 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: DataObject.AddPastingHandler(ValueTextBox, ValueTextBoxPasting) |
-| 28 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildKeys() |
-| 29 | compound-assignment-or-event-subscription | 복합 대입 또는 이벤트 구독/해지 표현입니다: Loaded += (_, _) => { ValueTextBox.Focus(); ValueTextBox.CaretIndex = ValueTextBox.Text.Length; } |
-| 31 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ValueTextBox.Focus() |
-| 32 | assignment | 값을 대상에 대입합니다: ValueTextBox.CaretIndex = ValueTextBox.Text.Length |
+| 26 | assignment | 값을 대상에 대입합니다: RangeText.Text = dataType switch { EN_RECIPE_DATA_TYPE.String => "String input", EN_RECIPE_DATA_TYPE.Double when max == double.MaxValue => $"{min.ToString(CultureInfo.InvariantCulture)} 이상", EN_RECIPE_DATA_TYPE.Int or EN_RECIPE_DA |
+| 26 | switch-expression | 값별 결과식을 선택합니다: dataType switch { EN_RECIPE_DATA_TYPE.String => "String input", EN_RECIPE_DATA_TYPE.Double when max == double.MaxValue => $"{min.ToString(CultureInfo.InvariantCulture)} 이상", EN_RECIPE_DATA_TYPE.Int or EN_RECIPE_DATA_TYPE.Double wh |
+| 29 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: min.ToString(CultureInfo.InvariantCulture) |
+| 30 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: min.ToString(CultureInfo.InvariantCulture) |
+| 30 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: max.ToString(CultureInfo.InvariantCulture) |
+| 33 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: DataObject.AddPastingHandler(ValueTextBox, ValueTextBoxPasting) |
+| 34 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildKeys() |
+| 35 | compound-assignment-or-event-subscription | 복합 대입 또는 이벤트 구독/해지 표현입니다: Loaded += (_, _) => { ValueTextBox.Focus(); ValueTextBox.CaretIndex = ValueTextBox.Text.Length; } |
+| 37 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ValueTextBox.Focus() |
+| 38 | assignment | 값을 대상에 대입합니다: ValueTextBox.CaretIndex = ValueTextBox.Text.Length |
+
+제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
+
+```mermaid
+flowchart TD
+ M[".ctor"]
+ N0["L26 switch-expression"]
+ M -->|포함| N0
+```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### ConstructorDeclaration `.ctor` · L36–51
+### ConstructorDeclaration `.ctor` · L42–57
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:36–51](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L36-L51)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:42–57](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L42-L57)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -235,44 +245,44 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:189–192](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L189-L192) | new CValueInputDialog | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:189–192](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L189-L192) | new CValueInputDialog | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 42 | new Thickness | unresolved | None |
-| 43 | new Thickness | unresolved | None |
-| 44 | new GridLength | unresolved | None |
-| 48 | DataObject.AddPastingHandler | unresolved | None |
+| 48 | new Thickness | unresolved | None |
+| 49 | new Thickness | unresolved | None |
+| 50 | new GridLength | unresolved | None |
+| 54 | DataObject.AddPastingHandler | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 39 | assignment | 값을 대상에 대입합니다: _pairedCoordinates = true |
-| 40 | assignment | 값을 대상에 대입합니다: Title = "결과값 수기 입력" |
-| 41 | assignment | 값을 대상에 대입합니다: XLabel.Visibility = Visibility.Visible |
-| 42 | assignment | 값을 대상에 대입합니다: ValueTextBox.Margin = new Thickness(0, 4, 0, 8) |
-| 42 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Thickness(0, 4, 0, 8) |
-| 43 | assignment | 값을 대상에 대입합니다: FirstInputPanel.Margin = new Thickness(0, 0, 6, 0) |
-| 43 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Thickness(0, 0, 6, 0) |
-| 44 | assignment | 값을 대상에 대입합니다: SecondInputColumn.Width = new GridLength(1, GridUnitType.Star) |
-| 44 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new GridLength(1, GridUnitType.Star) |
-| 45 | assignment | 값을 대상에 대입합니다: SecondInputPanel.Visibility = Visibility.Visible |
-| 46 | assignment | 값을 대상에 대입합니다: YValueTextBox.Text = y |
-| 47 | assignment | 값을 대상에 대입합니다: RangeText.Visibility = Visibility.Collapsed |
-| 48 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: DataObject.AddPastingHandler(YValueTextBox, ValueTextBoxPasting) |
-| 49 | assignment | 값을 대상에 대입합니다: _keypadInput = ValueTextBox |
-| 49 | compound-assignment-or-event-subscription | 복합 대입 또는 이벤트 구독/해지 표현입니다: ValueTextBox.GotKeyboardFocus += (_, _) => _keypadInput = ValueTextBox |
-| 50 | assignment | 값을 대상에 대입합니다: _keypadInput = YValueTextBox |
-| 50 | compound-assignment-or-event-subscription | 복합 대입 또는 이벤트 구독/해지 표현입니다: YValueTextBox.GotKeyboardFocus += (_, _) => _keypadInput = YValueTextBox |
+| 45 | assignment | 값을 대상에 대입합니다: _pairedCoordinates = true |
+| 46 | assignment | 값을 대상에 대입합니다: Title = "결과값 수기 입력" |
+| 47 | assignment | 값을 대상에 대입합니다: XLabel.Visibility = Visibility.Visible |
+| 48 | assignment | 값을 대상에 대입합니다: ValueTextBox.Margin = new Thickness(0, 4, 0, 8) |
+| 48 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Thickness(0, 4, 0, 8) |
+| 49 | assignment | 값을 대상에 대입합니다: FirstInputPanel.Margin = new Thickness(0, 0, 6, 0) |
+| 49 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Thickness(0, 0, 6, 0) |
+| 50 | assignment | 값을 대상에 대입합니다: SecondInputColumn.Width = new GridLength(1, GridUnitType.Star) |
+| 50 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new GridLength(1, GridUnitType.Star) |
+| 51 | assignment | 값을 대상에 대입합니다: SecondInputPanel.Visibility = Visibility.Visible |
+| 52 | assignment | 값을 대상에 대입합니다: YValueTextBox.Text = y |
+| 53 | assignment | 값을 대상에 대입합니다: RangeText.Visibility = Visibility.Collapsed |
+| 54 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: DataObject.AddPastingHandler(YValueTextBox, ValueTextBoxPasting) |
+| 55 | assignment | 값을 대상에 대입합니다: _keypadInput = ValueTextBox |
+| 55 | compound-assignment-or-event-subscription | 복합 대입 또는 이벤트 구독/해지 표현입니다: ValueTextBox.GotKeyboardFocus += (_, _) => _keypadInput = ValueTextBox |
+| 56 | assignment | 값을 대상에 대입합니다: _keypadInput = YValueTextBox |
+| 56 | compound-assignment-or-event-subscription | 복합 대입 또는 이벤트 구독/해지 표현입니다: YValueTextBox.GotKeyboardFocus += (_, _) => _keypadInput = YValueTextBox |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `XResultMm` · L53–53
+### PropertyDeclaration `XResultMm` · L59–59
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L53-L53)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L59-L59)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -287,19 +297,19 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 53 | double.Parse | candidate | OverloadResolutionFailure |
+| 59 | double.Parse | candidate | OverloadResolutionFailure |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 53 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.Parse(ValueTextBox.Text, CultureInfo.InvariantCulture) |
+| 59 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.Parse(ValueTextBox.Text, CultureInfo.InvariantCulture) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `YResultMm` · L54–54
+### PropertyDeclaration `YResultMm` · L60–60
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:54–54](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L54-L54)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:60–60](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L60-L60)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -314,19 +324,19 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 54 | double.Parse | candidate | OverloadResolutionFailure |
+| 60 | double.Parse | candidate | OverloadResolutionFailure |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 54 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.Parse(YValueTextBox.Text, CultureInfo.InvariantCulture) |
+| 60 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.Parse(YValueTextBox.Text, CultureInfo.InvariantCulture) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `ResultValue` · L56–62
+### PropertyDeclaration `ResultValue` · L62–68
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:56–62](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L56-L62)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:62–68](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L62-L68)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -339,9 +349,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_ResultValue` · L58–61
+### GetAccessorDeclaration `get_ResultValue` · L64–67
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:58–61](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L58-L61)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:64–67](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L64-L67)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -356,13 +366,13 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 60 | return | 호출자에게 값 또는 제어를 반환합니다: return ValueTextBox.Text; |
+| 66 | return | 호출자에게 값 또는 제어를 반환합니다: return ValueTextBox.Text; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `BuildKeys` · L64–83
+### MethodDeclaration `BuildKeys` · L70–89
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:64–83](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L64-L83)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:70–89](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L70-L89)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -375,58 +385,58 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CValueInputDialog.xaml.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L28-L28) | BuildKeys | False |
+| [Drilling.UI/Popup/CValueInputDialog.xaml.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L34-L34) | BuildKeys | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 70 | "1234567890QWERTYUIOPASDFGHJKLZXCVBNM_-./:".Select(value => value.ToString()).ToArray | resolved | string[] System.Collections.Generic.IEnumerable<string>.ToArray<string>() |
-| 70 | "1234567890QWERTYUIOPASDFGHJKLZXCVBNM_-./:".Select | resolved | System.Collections.Generic.IEnumerable<string> System.Collections.Generic.IEnumerable<char>.Select<char, string>(System.Func<char, string>) |
-| 70 | value.ToString | resolved · 동적 구현 선택 가능 | string char.ToString() |
-| 74 | new Button | unresolved | None |
-| 78 | FindResource | unresolved | None |
-| 81 | KeyGrid.Children.Add | unresolved | None |
+| 76 | "1234567890QWERTYUIOPASDFGHJKLZXCVBNM_-./:".Select(value => value.ToString()).ToArray | resolved | string[] System.Collections.Generic.IEnumerable<string>.ToArray<string>() |
+| 76 | "1234567890QWERTYUIOPASDFGHJKLZXCVBNM_-./:".Select | resolved | System.Collections.Generic.IEnumerable<string> System.Collections.Generic.IEnumerable<char>.Select<char, string>(System.Func<char, string>) |
+| 76 | value.ToString | resolved · 동적 구현 선택 가능 | string char.ToString() |
+| 80 | new Button | unresolved | None |
+| 84 | FindResource | unresolved | None |
+| 87 | KeyGrid.Children.Add | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 66 | local-declaration | 지역 변수를 선언합니다: var keys = _dataType switch { EN_RECIPE_DATA_TYPE.Int => ["7", "8", "9", "4", "5", "6", "1", "2", "3", "0", "-"], EN_RECIPE_DATA_TYPE.Double => ["7", "8", "9", "4", "5", "6", "1", "2", "3", "0", ".", "-"], _ => "1234567890QWERTYUI |
-| 66 | switch-expression | 값별 결과식을 선택합니다: _dataType switch { EN_RECIPE_DATA_TYPE.Int => ["7", "8", "9", "4", "5", "6", "1", "2", "3", "0", "-"], EN_RECIPE_DATA_TYPE.Double => ["7", "8", "9", "4", "5", "6", "1", "2", "3", "0", ".", "-"], _ => "1234567890QWERTYUIOPASDFGHJKL |
-| 66 | variable-initializer | 변수의 초기값을 지정합니다: keys = _dataType switch { EN_RECIPE_DATA_TYPE.Int => ["7", "8", "9", "4", "5", "6", "1", "2", "3", "0", "-"], EN_RECIPE_DATA_TYPE.Double => ["7", "8", "9", "4", "5", "6", "1", "2", "3", "0", ".", "-"], _ => "1234567890QWERTYUIOPAS |
-| 70 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: "1234567890QWERTYUIOPASDFGHJKLZXCVBNM_-./:".Select(value => value.ToString()).ToArray() |
-| 70 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: "1234567890QWERTYUIOPASDFGHJKLZXCVBNM_-./:".Select(value => value.ToString()) |
-| 70 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.ToString() |
-| 71 | assignment | 값을 대상에 대입합니다: KeyGrid.Columns = _dataType == EN_RECIPE_DATA_TYPE.String ? 10 : 3 |
-| 71 | conditional-expression | 조건에 따라 결과식을 선택합니다: _dataType == EN_RECIPE_DATA_TYPE.String ? 10 : 3 |
-| 72 | foreach | 컬렉션 요소를 순회합니다: foreach (var key in keys) |
-| 74 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Button { Content = key, Tag = key, Style = (Style)FindResource("KeyButton") } |
-| 74 | local-declaration | 지역 변수를 선언합니다: var button = new Button { Content = key, Tag = key, Style = (Style)FindResource("KeyButton") }; |
-| 74 | variable-initializer | 변수의 초기값을 지정합니다: button = new Button { Content = key, Tag = key, Style = (Style)FindResource("KeyButton") } |
-| 76 | assignment | 값을 대상에 대입합니다: Content = key |
-| 77 | assignment | 값을 대상에 대입합니다: Tag = key |
-| 78 | assignment | 값을 대상에 대입합니다: Style = (Style)FindResource("KeyButton") |
-| 78 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: FindResource("KeyButton") |
-| 80 | compound-assignment-or-event-subscription | 복합 대입 또는 이벤트 구독/해지 표현입니다: button.Click += KeyClick |
-| 81 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: KeyGrid.Children.Add(button) |
+| 72 | local-declaration | 지역 변수를 선언합니다: var keys = _dataType switch { EN_RECIPE_DATA_TYPE.Int => ["7", "8", "9", "4", "5", "6", "1", "2", "3", "0", "-"], EN_RECIPE_DATA_TYPE.Double => ["7", "8", "9", "4", "5", "6", "1", "2", "3", "0", ".", "-"], _ => "1234567890QWERTYUI |
+| 72 | switch-expression | 값별 결과식을 선택합니다: _dataType switch { EN_RECIPE_DATA_TYPE.Int => ["7", "8", "9", "4", "5", "6", "1", "2", "3", "0", "-"], EN_RECIPE_DATA_TYPE.Double => ["7", "8", "9", "4", "5", "6", "1", "2", "3", "0", ".", "-"], _ => "1234567890QWERTYUIOPASDFGHJKL |
+| 72 | variable-initializer | 변수의 초기값을 지정합니다: keys = _dataType switch { EN_RECIPE_DATA_TYPE.Int => ["7", "8", "9", "4", "5", "6", "1", "2", "3", "0", "-"], EN_RECIPE_DATA_TYPE.Double => ["7", "8", "9", "4", "5", "6", "1", "2", "3", "0", ".", "-"], _ => "1234567890QWERTYUIOPAS |
+| 76 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: "1234567890QWERTYUIOPASDFGHJKLZXCVBNM_-./:".Select(value => value.ToString()).ToArray() |
+| 76 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: "1234567890QWERTYUIOPASDFGHJKLZXCVBNM_-./:".Select(value => value.ToString()) |
+| 76 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.ToString() |
+| 77 | assignment | 값을 대상에 대입합니다: KeyGrid.Columns = _dataType == EN_RECIPE_DATA_TYPE.String ? 10 : 3 |
+| 77 | conditional-expression | 조건에 따라 결과식을 선택합니다: _dataType == EN_RECIPE_DATA_TYPE.String ? 10 : 3 |
+| 78 | foreach | 컬렉션 요소를 순회합니다: foreach (var key in keys) |
+| 80 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Button { Content = key, Tag = key, Style = (Style)FindResource("KeyButton") } |
+| 80 | local-declaration | 지역 변수를 선언합니다: var button = new Button { Content = key, Tag = key, Style = (Style)FindResource("KeyButton") }; |
+| 80 | variable-initializer | 변수의 초기값을 지정합니다: button = new Button { Content = key, Tag = key, Style = (Style)FindResource("KeyButton") } |
+| 82 | assignment | 값을 대상에 대입합니다: Content = key |
+| 83 | assignment | 값을 대상에 대입합니다: Tag = key |
+| 84 | assignment | 값을 대상에 대입합니다: Style = (Style)FindResource("KeyButton") |
+| 84 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: FindResource("KeyButton") |
+| 86 | compound-assignment-or-event-subscription | 복합 대입 또는 이벤트 구독/해지 표현입니다: button.Click += KeyClick |
+| 87 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: KeyGrid.Children.Add(button) |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["BuildKeys"]
- N0["L66 switch-expression"]
+ N0["L72 switch-expression"]
  M -->|포함| N0
- N1["L72 foreach"]
+ N1["L78 foreach"]
  M -->|포함| N1
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `KeyClick` · L85–103
+### MethodDeclaration `KeyClick` · L91–109
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:85–103](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L85-L103)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:91–109](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L91-L109)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -448,50 +458,50 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 92 | input.Text.StartsWith | unresolved | None |
-| 97 | input.Text.Contains | unresolved | None |
+| 98 | input.Text.StartsWith | unresolved | None |
+| 103 | input.Text.Contains | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 87 | if | 조건에 따라 분기합니다: if (sender is not Button { Tag: string key }) |
-| 88 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 89 | local-declaration | 지역 변수를 선언합니다: var input = KeypadInput; |
-| 89 | variable-initializer | 변수의 초기값을 지정합니다: input = KeypadInput |
-| 90 | if | 조건에 따라 분기합니다: if (key == "-") |
-| 92 | assignment | 값을 대상에 대입합니다: input.Text = input.Text.StartsWith('-') ? input.Text[1..] : $"-{input.Text}" |
-| 92 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: input.Text.StartsWith('-') |
-| 92 | conditional-expression | 조건에 따라 결과식을 선택합니다: input.Text.StartsWith('-') ? input.Text[1..] : $"-{input.Text}" |
-| 93 | assignment | 값을 대상에 대입합니다: input.CaretIndex = input.Text.Length |
+| 93 | if | 조건에 따라 분기합니다: if (sender is not Button { Tag: string key }) |
 | 94 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 97 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: input.Text.Contains('.') |
-| 97 | if | 조건에 따라 분기합니다: if (key == "." && input.Text.Contains('.')) |
-| 98 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 99 | local-declaration | 지역 변수를 선언합니다: var insertionStart = input.SelectionStart; |
-| 99 | variable-initializer | 변수의 초기값을 지정합니다: insertionStart = input.SelectionStart |
-| 100 | assignment | 값을 대상에 대입합니다: input.SelectedText = key |
-| 101 | assignment | 값을 대상에 대입합니다: input.CaretIndex = insertionStart + key.Length |
-| 102 | assignment | 값을 대상에 대입합니다: input.SelectionLength = 0 |
+| 95 | local-declaration | 지역 변수를 선언합니다: var input = KeypadInput; |
+| 95 | variable-initializer | 변수의 초기값을 지정합니다: input = KeypadInput |
+| 96 | if | 조건에 따라 분기합니다: if (key == "-") |
+| 98 | assignment | 값을 대상에 대입합니다: input.Text = input.Text.StartsWith('-') ? input.Text[1..] : $"-{input.Text}" |
+| 98 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: input.Text.StartsWith('-') |
+| 98 | conditional-expression | 조건에 따라 결과식을 선택합니다: input.Text.StartsWith('-') ? input.Text[1..] : $"-{input.Text}" |
+| 99 | assignment | 값을 대상에 대입합니다: input.CaretIndex = input.Text.Length |
+| 100 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 103 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: input.Text.Contains('.') |
+| 103 | if | 조건에 따라 분기합니다: if (key == "." && input.Text.Contains('.')) |
+| 104 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 105 | local-declaration | 지역 변수를 선언합니다: var insertionStart = input.SelectionStart; |
+| 105 | variable-initializer | 변수의 초기값을 지정합니다: insertionStart = input.SelectionStart |
+| 106 | assignment | 값을 대상에 대입합니다: input.SelectedText = key |
+| 107 | assignment | 값을 대상에 대입합니다: input.CaretIndex = insertionStart + key.Length |
+| 108 | assignment | 값을 대상에 대입합니다: input.SelectionLength = 0 |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["KeyClick"]
- N0["L87 if"]
+ N0["L93 if"]
  M -->|포함| N0
- N1["L90 if"]
+ N1["L96 if"]
  M -->|포함| N1
- N2["L97 if"]
+ N2["L103 if"]
  M -->|포함| N2
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `SpaceClick` · L105–113
+### MethodDeclaration `SpaceClick` · L111–119
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:105–113](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L105-L113)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:111–119](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L111-L119)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -513,28 +523,28 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 107 | if | 조건에 따라 분기합니다: if (_dataType != EN_RECIPE_DATA_TYPE.String) |
-| 108 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 109 | local-declaration | 지역 변수를 선언합니다: var insertionStart = ValueTextBox.SelectionStart; |
-| 109 | variable-initializer | 변수의 초기값을 지정합니다: insertionStart = ValueTextBox.SelectionStart |
-| 110 | assignment | 값을 대상에 대입합니다: ValueTextBox.SelectedText = " " |
-| 111 | assignment | 값을 대상에 대입합니다: ValueTextBox.CaretIndex = insertionStart + 1 |
-| 112 | assignment | 값을 대상에 대입합니다: ValueTextBox.SelectionLength = 0 |
+| 113 | if | 조건에 따라 분기합니다: if (_dataType != EN_RECIPE_DATA_TYPE.String) |
+| 114 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 115 | local-declaration | 지역 변수를 선언합니다: var insertionStart = ValueTextBox.SelectionStart; |
+| 115 | variable-initializer | 변수의 초기값을 지정합니다: insertionStart = ValueTextBox.SelectionStart |
+| 116 | assignment | 값을 대상에 대입합니다: ValueTextBox.SelectedText = " " |
+| 117 | assignment | 값을 대상에 대입합니다: ValueTextBox.CaretIndex = insertionStart + 1 |
+| 118 | assignment | 값을 대상에 대입합니다: ValueTextBox.SelectionLength = 0 |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["SpaceClick"]
- N0["L107 if"]
+ N0["L113 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `BackClick` · L115–128
+### MethodDeclaration `BackClick` · L121–134
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:115–128](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L115-L128)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:121–134](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L121-L134)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -556,42 +566,42 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 125 | input.Text.Remove | unresolved | None |
+| 131 | input.Text.Remove | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 117 | local-declaration | 지역 변수를 선언합니다: var input = KeypadInput; |
-| 117 | variable-initializer | 변수의 초기값을 지정합니다: input = KeypadInput |
-| 118 | if | 조건에 따라 분기합니다: if (input.SelectionLength > 0) |
-| 120 | assignment | 값을 대상에 대입합니다: input.SelectedText = "" |
-| 122 | else | 앞 조건이 거짓인 경로입니다: else |
-| 122 | if | 조건에 따라 분기합니다: if (input.CaretIndex > 0) |
-| 124 | local-declaration | 지역 변수를 선언합니다: var caretIndex = input.CaretIndex; |
-| 124 | variable-initializer | 변수의 초기값을 지정합니다: caretIndex = input.CaretIndex |
-| 125 | assignment | 값을 대상에 대입합니다: input.Text = input.Text.Remove(caretIndex - 1, 1) |
-| 125 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: input.Text.Remove(caretIndex - 1, 1) |
-| 126 | assignment | 값을 대상에 대입합니다: input.CaretIndex = caretIndex - 1 |
+| 123 | local-declaration | 지역 변수를 선언합니다: var input = KeypadInput; |
+| 123 | variable-initializer | 변수의 초기값을 지정합니다: input = KeypadInput |
+| 124 | if | 조건에 따라 분기합니다: if (input.SelectionLength > 0) |
+| 126 | assignment | 값을 대상에 대입합니다: input.SelectedText = "" |
+| 128 | else | 앞 조건이 거짓인 경로입니다: else |
+| 128 | if | 조건에 따라 분기합니다: if (input.CaretIndex > 0) |
+| 130 | local-declaration | 지역 변수를 선언합니다: var caretIndex = input.CaretIndex; |
+| 130 | variable-initializer | 변수의 초기값을 지정합니다: caretIndex = input.CaretIndex |
+| 131 | assignment | 값을 대상에 대입합니다: input.Text = input.Text.Remove(caretIndex - 1, 1) |
+| 131 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: input.Text.Remove(caretIndex - 1, 1) |
+| 132 | assignment | 값을 대상에 대입합니다: input.CaretIndex = caretIndex - 1 |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["BackClick"]
- N0["L118 if"]
+ N0["L124 if"]
  M -->|포함| N0
- N1["L122 else"]
+ N1["L128 else"]
  N0 -->|포함| N1
- N2["L122 if"]
+ N2["L128 if"]
  N0 -->|포함| N2
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ClearClick` · L130–133
+### MethodDeclaration `ClearClick` · L136–139
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:130–133](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L130-L133)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:136–139](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L136-L139)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -613,19 +623,19 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 132 | KeypadInput.Clear | unresolved | None |
+| 138 | KeypadInput.Clear | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 132 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: KeypadInput.Clear() |
+| 138 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: KeypadInput.Clear() |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ValueTextBoxPreviewTextInput` · L135–140
+### MethodDeclaration `ValueTextBoxPreviewTextInput` · L141–146
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:135–140](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L135-L140)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:141–146](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L141-L146)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -647,33 +657,33 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 139 | IsValidNumericInput | resolved | bool Drilling.UI.Popup.CValueInputDialog.IsValidNumericInput(string) · Drilling.UI/Popup/CValueInputDialog.xaml.cs:161 |
-| 139 | CreateProspectiveValue | candidate | OverloadResolutionFailure |
+| 145 | IsValidNumericInput | resolved | bool Drilling.UI.Popup.CValueInputDialog.IsValidNumericInput(string) · Drilling.UI/Popup/CValueInputDialog.xaml.cs:167 |
+| 145 | CreateProspectiveValue | candidate | OverloadResolutionFailure |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 137 | if | 조건에 따라 분기합니다: if (_dataType == EN_RECIPE_DATA_TYPE.String) |
-| 138 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 139 | assignment | 값을 대상에 대입합니다: e.Handled = !IsValidNumericInput(CreateProspectiveValue((TextBox)sender, e.Text)) |
-| 139 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsValidNumericInput(CreateProspectiveValue((TextBox)sender, e.Text)) |
-| 139 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateProspectiveValue((TextBox)sender, e.Text) |
+| 143 | if | 조건에 따라 분기합니다: if (_dataType == EN_RECIPE_DATA_TYPE.String) |
+| 144 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 145 | assignment | 값을 대상에 대입합니다: e.Handled = !IsValidNumericInput(CreateProspectiveValue((TextBox)sender, e.Text)) |
+| 145 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsValidNumericInput(CreateProspectiveValue((TextBox)sender, e.Text)) |
+| 145 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateProspectiveValue((TextBox)sender, e.Text) |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ValueTextBoxPreviewTextInput"]
- N0["L137 if"]
+ N0["L143 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ValueTextBoxPasting` · L142–151
+### MethodDeclaration `ValueTextBoxPasting` · L148–157
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:142–151](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L142-L151)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:148–157](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L148-L157)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -695,41 +705,41 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 146 | e.DataObject.GetDataPresent | unresolved | None |
-| 146 | e.DataObject.GetData | unresolved | None |
-| 147 | IsValidNumericInput | resolved | bool Drilling.UI.Popup.CValueInputDialog.IsValidNumericInput(string) · Drilling.UI/Popup/CValueInputDialog.xaml.cs:161 |
-| 147 | CreateProspectiveValue | resolved | string Drilling.UI.Popup.CValueInputDialog.CreateProspectiveValue(TextBox, string) · Drilling.UI/Popup/CValueInputDialog.xaml.cs:153 |
-| 149 | e.CancelCommand | unresolved | None |
+| 152 | e.DataObject.GetDataPresent | unresolved | None |
+| 152 | e.DataObject.GetData | unresolved | None |
+| 153 | IsValidNumericInput | resolved | bool Drilling.UI.Popup.CValueInputDialog.IsValidNumericInput(string) · Drilling.UI/Popup/CValueInputDialog.xaml.cs:167 |
+| 153 | CreateProspectiveValue | resolved | string Drilling.UI.Popup.CValueInputDialog.CreateProspectiveValue(TextBox, string) · Drilling.UI/Popup/CValueInputDialog.xaml.cs:159 |
+| 155 | e.CancelCommand | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 144 | if | 조건에 따라 분기합니다: if (_dataType == EN_RECIPE_DATA_TYPE.String) |
-| 145 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 146 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: e.DataObject.GetDataPresent(DataFormats.UnicodeText) |
-| 146 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: e.DataObject.GetData(DataFormats.UnicodeText) |
-| 146 | if | 조건에 따라 분기합니다: if (!e.DataObject.GetDataPresent(DataFormats.UnicodeText) &#124;&#124; e.DataObject.GetData(DataFormats.UnicodeText)is not string pastedText &#124;&#124; !IsValidNumericInput(CreateProspectiveValue((TextBox)sender, pastedText))) |
-| 147 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsValidNumericInput(CreateProspectiveValue((TextBox)sender, pastedText)) |
-| 147 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateProspectiveValue((TextBox)sender, pastedText) |
-| 149 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: e.CancelCommand() |
+| 150 | if | 조건에 따라 분기합니다: if (_dataType == EN_RECIPE_DATA_TYPE.String) |
+| 151 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 152 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: e.DataObject.GetDataPresent(DataFormats.UnicodeText) |
+| 152 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: e.DataObject.GetData(DataFormats.UnicodeText) |
+| 152 | if | 조건에 따라 분기합니다: if (!e.DataObject.GetDataPresent(DataFormats.UnicodeText) &#124;&#124; e.DataObject.GetData(DataFormats.UnicodeText)is not string pastedText &#124;&#124; !IsValidNumericInput(CreateProspectiveValue((TextBox)sender, pastedText))) |
+| 153 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsValidNumericInput(CreateProspectiveValue((TextBox)sender, pastedText)) |
+| 153 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateProspectiveValue((TextBox)sender, pastedText) |
+| 155 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: e.CancelCommand() |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ValueTextBoxPasting"]
- N0["L144 if"]
+ N0["L150 if"]
  M -->|포함| N0
- N1["L146 if"]
+ N1["L152 if"]
  M -->|포함| N1
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `CreateProspectiveValue` · L153–159
+### MethodDeclaration `CreateProspectiveValue` · L159–165
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:153–159](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L153-L159)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:159–165](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L159-L165)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -749,38 +759,38 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CValueInputDialog.xaml.cs:147–147](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L147-L147) | CreateProspectiveValue | False |
+| [Drilling.UI/Popup/CValueInputDialog.xaml.cs:153–153](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L153-L153) | CreateProspectiveValue | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 156 | Math.Clamp | candidate | OverloadResolutionFailure |
-| 157 | Math.Clamp | candidate | OverloadResolutionFailure |
-| 158 | text.Remove(start, length).Insert | unresolved | None |
-| 158 | text.Remove | unresolved | None |
+| 162 | Math.Clamp | candidate | OverloadResolutionFailure |
+| 163 | Math.Clamp | candidate | OverloadResolutionFailure |
+| 164 | text.Remove(start, length).Insert | unresolved | None |
+| 164 | text.Remove | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 155 | local-declaration | 지역 변수를 선언합니다: var text = field.Text ?? ""; |
-| 155 | variable-initializer | 변수의 초기값을 지정합니다: text = field.Text ?? "" |
-| 156 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp(field.SelectionStart, 0, text.Length) |
-| 156 | local-declaration | 지역 변수를 선언합니다: var start = Math.Clamp(field.SelectionStart, 0, text.Length); |
-| 156 | variable-initializer | 변수의 초기값을 지정합니다: start = Math.Clamp(field.SelectionStart, 0, text.Length) |
-| 157 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp(field.SelectionLength, 0, text.Length - start) |
-| 157 | local-declaration | 지역 변수를 선언합니다: var length = Math.Clamp(field.SelectionLength, 0, text.Length - start); |
-| 157 | variable-initializer | 변수의 초기값을 지정합니다: length = Math.Clamp(field.SelectionLength, 0, text.Length - start) |
-| 158 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: text.Remove(start, length).Insert(start, input) |
-| 158 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: text.Remove(start, length) |
-| 158 | return | 호출자에게 값 또는 제어를 반환합니다: return text.Remove(start, length).Insert(start, input); |
+| 161 | local-declaration | 지역 변수를 선언합니다: var text = field.Text ?? ""; |
+| 161 | variable-initializer | 변수의 초기값을 지정합니다: text = field.Text ?? "" |
+| 162 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp(field.SelectionStart, 0, text.Length) |
+| 162 | local-declaration | 지역 변수를 선언합니다: var start = Math.Clamp(field.SelectionStart, 0, text.Length); |
+| 162 | variable-initializer | 변수의 초기값을 지정합니다: start = Math.Clamp(field.SelectionStart, 0, text.Length) |
+| 163 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp(field.SelectionLength, 0, text.Length - start) |
+| 163 | local-declaration | 지역 변수를 선언합니다: var length = Math.Clamp(field.SelectionLength, 0, text.Length - start); |
+| 163 | variable-initializer | 변수의 초기값을 지정합니다: length = Math.Clamp(field.SelectionLength, 0, text.Length - start) |
+| 164 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: text.Remove(start, length).Insert(start, input) |
+| 164 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: text.Remove(start, length) |
+| 164 | return | 호출자에게 값 또는 제어를 반환합니다: return text.Remove(start, length).Insert(start, input); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `IsValidNumericInput` · L161–182
+### MethodDeclaration `IsValidNumericInput` · L167–188
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:161–182](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L161-L182)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:167–188](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L167-L188)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -799,61 +809,61 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CValueInputDialog.xaml.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L139-L139) | IsValidNumericInput | False |
-| [Drilling.UI/Popup/CValueInputDialog.xaml.cs:147–147](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L147-L147) | IsValidNumericInput | False |
+| [Drilling.UI/Popup/CValueInputDialog.xaml.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L145-L145) | IsValidNumericInput | False |
+| [Drilling.UI/Popup/CValueInputDialog.xaml.cs:153–153](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L153-L153) | IsValidNumericInput | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 168 | unsigned.All | resolved | bool System.Collections.Generic.IEnumerable<char>.All<char>(System.Func<char, bool>) |
-| 174 | char.IsDigit | resolved | bool char.IsDigit(char) |
+| 174 | unsigned.All | resolved | bool System.Collections.Generic.IEnumerable<char>.All<char>(System.Func<char, bool>) |
+| 180 | char.IsDigit | resolved | bool char.IsDigit(char) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 163 | if | 조건에 따라 분기합니다: if (value.Length == 0 &#124;&#124; value == "-") |
-| 164 | return | 호출자에게 값 또는 제어를 반환합니다: return true; |
-| 165 | conditional-expression | 조건에 따라 결과식을 선택합니다: value[0] == '-' ? value[1..] : value |
-| 165 | local-declaration | 지역 변수를 선언합니다: var unsigned = value[0] == '-' ? value[1..] : value; |
-| 165 | variable-initializer | 변수의 초기값을 지정합니다: unsigned = value[0] == '-' ? value[1..] : value |
-| 166 | if | 조건에 따라 분기합니다: if (_dataType == EN_RECIPE_DATA_TYPE.Int) |
-| 168 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: unsigned.All(char.IsDigit) |
-| 168 | return | 호출자에게 값 또는 제어를 반환합니다: return unsigned.Length > 0 && unsigned.All(char.IsDigit); |
-| 171 | local-declaration | 지역 변수를 선언합니다: var decimalPointCount = 0; |
-| 171 | variable-initializer | 변수의 초기값을 지정합니다: decimalPointCount = 0 |
-| 172 | foreach | 컬렉션 요소를 순회합니다: foreach (var character in unsigned) |
-| 174 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: char.IsDigit(character) |
-| 174 | if | 조건에 따라 분기합니다: if (char.IsDigit(character)) |
-| 175 | continue | 다음 반복으로 진행합니다: continue; |
-| 176 | if | 조건에 따라 분기합니다: if (character == '.' && ++decimalPointCount == 1) |
-| 177 | continue | 다음 반복으로 진행합니다: continue; |
-| 178 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
-| 181 | return | 호출자에게 값 또는 제어를 반환합니다: return true; |
+| 169 | if | 조건에 따라 분기합니다: if (value.Length == 0 &#124;&#124; value == "-") |
+| 170 | return | 호출자에게 값 또는 제어를 반환합니다: return true; |
+| 171 | conditional-expression | 조건에 따라 결과식을 선택합니다: value[0] == '-' ? value[1..] : value |
+| 171 | local-declaration | 지역 변수를 선언합니다: var unsigned = value[0] == '-' ? value[1..] : value; |
+| 171 | variable-initializer | 변수의 초기값을 지정합니다: unsigned = value[0] == '-' ? value[1..] : value |
+| 172 | if | 조건에 따라 분기합니다: if (_dataType == EN_RECIPE_DATA_TYPE.Int) |
+| 174 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: unsigned.All(char.IsDigit) |
+| 174 | return | 호출자에게 값 또는 제어를 반환합니다: return unsigned.Length > 0 && unsigned.All(char.IsDigit); |
+| 177 | local-declaration | 지역 변수를 선언합니다: var decimalPointCount = 0; |
+| 177 | variable-initializer | 변수의 초기값을 지정합니다: decimalPointCount = 0 |
+| 178 | foreach | 컬렉션 요소를 순회합니다: foreach (var character in unsigned) |
+| 180 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: char.IsDigit(character) |
+| 180 | if | 조건에 따라 분기합니다: if (char.IsDigit(character)) |
+| 181 | continue | 다음 반복으로 진행합니다: continue; |
+| 182 | if | 조건에 따라 분기합니다: if (character == '.' && ++decimalPointCount == 1) |
+| 183 | continue | 다음 반복으로 진행합니다: continue; |
+| 184 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
+| 187 | return | 호출자에게 값 또는 제어를 반환합니다: return true; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["IsValidNumericInput"]
- N0["L163 if"]
+ N0["L169 if"]
  M -->|포함| N0
- N1["L166 if"]
+ N1["L172 if"]
  M -->|포함| N1
- N2["L172 foreach"]
+ N2["L178 foreach"]
  M -->|포함| N2
- N3["L174 if"]
+ N3["L180 if"]
  N2 -->|포함| N3
- N4["L176 if"]
+ N4["L182 if"]
  N2 -->|포함| N4
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `CancelClick` · L184–187
+### MethodDeclaration `CancelClick` · L190–193
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:184–187](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L184-L187)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:190–193](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L190-L193)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -875,13 +885,13 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 186 | assignment | 값을 대상에 대입합니다: DialogResult = false |
+| 192 | assignment | 값을 대상에 대입합니다: DialogResult = false |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `WindowKeyDown` · L189–201
+### MethodDeclaration `WindowKeyDown` · L195–207
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:189–201](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L189-L201)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:195–207](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L195-L207)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -903,38 +913,38 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 194 | OkClick | candidate | OverloadResolutionFailure |
+| 200 | OkClick | candidate | OverloadResolutionFailure |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 191 | if | 조건에 따라 분기합니다: if (e.Key == Key.Enter) |
-| 193 | assignment | 값을 대상에 대입합니다: e.Handled = true |
-| 194 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: OkClick(sender, e) |
-| 196 | else | 앞 조건이 거짓인 경로입니다: else |
-| 196 | if | 조건에 따라 분기합니다: if (e.Key == Key.Escape) |
-| 198 | assignment | 값을 대상에 대입합니다: e.Handled = true |
-| 199 | assignment | 값을 대상에 대입합니다: DialogResult = false |
+| 197 | if | 조건에 따라 분기합니다: if (e.Key == Key.Enter) |
+| 199 | assignment | 값을 대상에 대입합니다: e.Handled = true |
+| 200 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: OkClick(sender, e) |
+| 202 | else | 앞 조건이 거짓인 경로입니다: else |
+| 202 | if | 조건에 따라 분기합니다: if (e.Key == Key.Escape) |
+| 204 | assignment | 값을 대상에 대입합니다: e.Handled = true |
+| 205 | assignment | 값을 대상에 대입합니다: DialogResult = false |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["WindowKeyDown"]
- N0["L191 if"]
+ N0["L197 if"]
  M -->|포함| N0
- N1["L196 else"]
+ N1["L202 else"]
  N0 -->|포함| N1
- N2["L196 if"]
+ N2["L202 if"]
  N0 -->|포함| N2
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `OkClick` · L203–208
+### MethodDeclaration `OkClick` · L209–214
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:203–208](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L203-L208)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:209–214](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L209-L214)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -956,34 +966,34 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 205 | ValidateField | candidate | OverloadResolutionFailure |
-| 206 | ValidateField | candidate | OverloadResolutionFailure |
+| 211 | ValidateField | candidate | OverloadResolutionFailure |
+| 212 | ValidateField | candidate | OverloadResolutionFailure |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 205 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateField(ValueTextBox, _pairedCoordinates ? "X" : null) |
-| 205 | conditional-expression | 조건에 따라 결과식을 선택합니다: _pairedCoordinates ? "X" : null |
-| 205 | if | 조건에 따라 분기합니다: if (!ValidateField(ValueTextBox, _pairedCoordinates ? "X" : null) &#124;&#124; (_pairedCoordinates && !ValidateField(YValueTextBox, "Y"))) |
-| 206 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateField(YValueTextBox, "Y") |
-| 206 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 207 | assignment | 값을 대상에 대입합니다: DialogResult = true |
+| 211 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateField(ValueTextBox, _pairedCoordinates ? "X" : null) |
+| 211 | conditional-expression | 조건에 따라 결과식을 선택합니다: _pairedCoordinates ? "X" : null |
+| 211 | if | 조건에 따라 분기합니다: if (!ValidateField(ValueTextBox, _pairedCoordinates ? "X" : null) &#124;&#124; (_pairedCoordinates && !ValidateField(YValueTextBox, "Y"))) |
+| 212 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateField(YValueTextBox, "Y") |
+| 212 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 213 | assignment | 값을 대상에 대입합니다: DialogResult = true |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["OkClick"]
- N0["L205 if"]
+ N0["L211 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ValidateField` · L210–223
+### MethodDeclaration `ValidateField` · L216–229
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:210–223](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L210-L223)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:216–229](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L216-L229)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1005,44 +1015,44 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 212 | field.Text.Trim | unresolved | None |
-| 213 | Validate | candidate | OverloadResolutionFailure |
-| 215 | MessageBox.Show | unresolved | None |
-| 217 | field.Focus | unresolved | None |
+| 218 | field.Text.Trim | unresolved | None |
+| 219 | Validate | candidate | OverloadResolutionFailure |
+| 221 | MessageBox.Show | unresolved | None |
+| 223 | field.Focus | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 212 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: field.Text.Trim() |
-| 212 | local-declaration | 지역 변수를 선언합니다: var value = field.Text.Trim(); |
-| 212 | variable-initializer | 변수의 초기값을 지정합니다: value = field.Text.Trim() |
-| 213 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Validate(value, out var error) |
-| 213 | if | 조건에 따라 분기합니다: if (!Validate(value, out var error)) |
-| 215 | conditional-expression | 조건에 따라 결과식을 선택합니다: axis is null ? error : $"{axis} (mm)에 유효한 숫자를 입력해 주세요." |
-| 215 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: MessageBox.Show(this, axis is null ? error : $"{axis} (mm)에 유효한 숫자를 입력해 주세요.", "입력값 오류", MessageBoxButton.OK, MessageBoxImage.Warning) |
-| 217 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: field.Focus() |
-| 217 | if | 조건에 따라 분기합니다: if (axis is not null) |
-| 218 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
-| 221 | assignment | 값을 대상에 대입합니다: field.Text = value |
-| 222 | return | 호출자에게 값 또는 제어를 반환합니다: return true; |
+| 218 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: field.Text.Trim() |
+| 218 | local-declaration | 지역 변수를 선언합니다: var value = field.Text.Trim(); |
+| 218 | variable-initializer | 변수의 초기값을 지정합니다: value = field.Text.Trim() |
+| 219 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Validate(value, out var error) |
+| 219 | if | 조건에 따라 분기합니다: if (!Validate(value, out var error)) |
+| 221 | conditional-expression | 조건에 따라 결과식을 선택합니다: axis is null ? error : $"{axis} (mm)에 유효한 숫자를 입력해 주세요." |
+| 221 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: MessageBox.Show(this, axis is null ? error : $"{axis} (mm)에 유효한 숫자를 입력해 주세요.", "입력값 오류", MessageBoxButton.OK, MessageBoxImage.Warning) |
+| 223 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: field.Focus() |
+| 223 | if | 조건에 따라 분기합니다: if (axis is not null) |
+| 224 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
+| 227 | assignment | 값을 대상에 대입합니다: field.Text = value |
+| 228 | return | 호출자에게 값 또는 제어를 반환합니다: return true; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ValidateField"]
- N0["L213 if"]
+ N0["L219 if"]
  M -->|포함| N0
- N1["L217 if"]
+ N1["L223 if"]
  N0 -->|포함| N1
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `Validate` · L225–248
+### MethodDeclaration `Validate` · L231–254
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:225–248](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L225-L248)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:231–254](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L231-L254)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1064,54 +1074,54 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 232 | long.TryParse | resolved | bool long.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out long) |
-| 238 | ValidateRange | resolved | bool Drilling.UI.Popup.CValueInputDialog.ValidateRange(double, out string) · Drilling.UI/Popup/CValueInputDialog.xaml.cs:250 |
-| 241 | double.TryParse | resolved | bool double.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out double) |
-| 241 | double.IsFinite | resolved | bool double.IsFinite(double) |
-| 247 | ValidateRange | resolved | bool Drilling.UI.Popup.CValueInputDialog.ValidateRange(double, out string) · Drilling.UI/Popup/CValueInputDialog.xaml.cs:250 |
+| 238 | long.TryParse | resolved | bool long.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out long) |
+| 244 | ValidateRange | resolved | bool Drilling.UI.Popup.CValueInputDialog.ValidateRange(double, out string) · Drilling.UI/Popup/CValueInputDialog.xaml.cs:256 |
+| 247 | double.TryParse | resolved | bool double.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out double) |
+| 247 | double.IsFinite | resolved | bool double.IsFinite(double) |
+| 253 | ValidateRange | resolved | bool Drilling.UI.Popup.CValueInputDialog.ValidateRange(double, out string) · Drilling.UI/Popup/CValueInputDialog.xaml.cs:256 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 227 | assignment | 값을 대상에 대입합니다: error = "" |
-| 228 | if | 조건에 따라 분기합니다: if (_dataType == EN_RECIPE_DATA_TYPE.String) |
-| 229 | return | 호출자에게 값 또는 제어를 반환합니다: return true; |
-| 230 | if | 조건에 따라 분기합니다: if (_dataType == EN_RECIPE_DATA_TYPE.Int) |
-| 232 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: long.TryParse(value, NumberStyles.Integer, CultureInfo.InvariantCulture, out var parsed) |
-| 232 | if | 조건에 따라 분기합니다: if (!long.TryParse(value, NumberStyles.Integer, CultureInfo.InvariantCulture, out var parsed)) |
-| 234 | assignment | 값을 대상에 대입합니다: error = "Enter a valid integer." |
-| 235 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
-| 238 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateRange(parsed, out error) |
-| 238 | return | 호출자에게 값 또는 제어를 반환합니다: return ValidateRange(parsed, out error); |
-| 241 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(value, NumberStyles.Float, CultureInfo.InvariantCulture, out var number) |
-| 241 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(number) |
-| 241 | if | 조건에 따라 분기합니다: if (!double.TryParse(value, NumberStyles.Float, CultureInfo.InvariantCulture, out var number) &#124;&#124; !double.IsFinite(number)) |
-| 243 | assignment | 값을 대상에 대입합니다: error = "Enter a valid number." |
-| 244 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
-| 247 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateRange(number, out error) |
-| 247 | return | 호출자에게 값 또는 제어를 반환합니다: return ValidateRange(number, out error); |
+| 233 | assignment | 값을 대상에 대입합니다: error = "" |
+| 234 | if | 조건에 따라 분기합니다: if (_dataType == EN_RECIPE_DATA_TYPE.String) |
+| 235 | return | 호출자에게 값 또는 제어를 반환합니다: return true; |
+| 236 | if | 조건에 따라 분기합니다: if (_dataType == EN_RECIPE_DATA_TYPE.Int) |
+| 238 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: long.TryParse(value, NumberStyles.Integer, CultureInfo.InvariantCulture, out var parsed) |
+| 238 | if | 조건에 따라 분기합니다: if (!long.TryParse(value, NumberStyles.Integer, CultureInfo.InvariantCulture, out var parsed)) |
+| 240 | assignment | 값을 대상에 대입합니다: error = "Enter a valid integer." |
+| 241 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
+| 244 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateRange(parsed, out error) |
+| 244 | return | 호출자에게 값 또는 제어를 반환합니다: return ValidateRange(parsed, out error); |
+| 247 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(value, NumberStyles.Float, CultureInfo.InvariantCulture, out var number) |
+| 247 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(number) |
+| 247 | if | 조건에 따라 분기합니다: if (!double.TryParse(value, NumberStyles.Float, CultureInfo.InvariantCulture, out var number) &#124;&#124; !double.IsFinite(number)) |
+| 249 | assignment | 값을 대상에 대입합니다: error = "Enter a valid number." |
+| 250 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
+| 253 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateRange(number, out error) |
+| 253 | return | 호출자에게 값 또는 제어를 반환합니다: return ValidateRange(number, out error); |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["Validate"]
- N0["L228 if"]
+ N0["L234 if"]
  M -->|포함| N0
- N1["L230 if"]
+ N1["L236 if"]
  M -->|포함| N1
- N2["L232 if"]
+ N2["L238 if"]
  N1 -->|포함| N2
- N3["L241 if"]
+ N3["L247 if"]
  M -->|포함| N3
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ValidateRange` · L250–259
+### MethodDeclaration `ValidateRange` · L256–267
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:250–259](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L250-L259)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:256–267](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L256-L267)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1131,34 +1141,37 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CValueInputDialog.xaml.cs:238–238](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L238-L238) | ValidateRange | False |
-| [Drilling.UI/Popup/CValueInputDialog.xaml.cs:247–247](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L247-L247) | ValidateRange | False |
+| [Drilling.UI/Popup/CValueInputDialog.xaml.cs:244–244](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L244-L244) | ValidateRange | False |
+| [Drilling.UI/Popup/CValueInputDialog.xaml.cs:253–253](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L253-L253) | ValidateRange | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 257 | _min.ToString | resolved | string double.ToString(System.IFormatProvider?) |
-| 257 | _max.ToString | resolved | string double.ToString(System.IFormatProvider?) |
+| 264 | _min.ToString | resolved | string double.ToString(System.IFormatProvider?) |
+| 265 | _min.ToString | resolved | string double.ToString(System.IFormatProvider?) |
+| 265 | _max.ToString | resolved | string double.ToString(System.IFormatProvider?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 252 | assignment | 값을 대상에 대입합니다: error = "" |
-| 255 | if | 조건에 따라 분기합니다: if (_max <= _min &#124;&#124; value >= _min && value <= _max) |
-| 256 | return | 호출자에게 값 또는 제어를 반환합니다: return true; |
-| 257 | assignment | 값을 대상에 대입합니다: error = $"Value must be between {_min.ToString(CultureInfo.InvariantCulture)} and {_max.ToString(CultureInfo.InvariantCulture)}." |
-| 257 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _min.ToString(CultureInfo.InvariantCulture) |
-| 257 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _max.ToString(CultureInfo.InvariantCulture) |
-| 258 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
+| 258 | assignment | 값을 대상에 대입합니다: error = "" |
+| 261 | if | 조건에 따라 분기합니다: if (_max <= _min &#124;&#124; value >= _min && value <= _max) |
+| 262 | return | 호출자에게 값 또는 제어를 반환합니다: return true; |
+| 263 | assignment | 값을 대상에 대입합니다: error = _max == double.MaxValue ? $"{_min.ToString(CultureInfo.InvariantCulture)} 이상의 값을 입력해 주세요." : $"Value must be between {_min.ToString(CultureInfo.InvariantCulture)} and {_max.ToString(CultureInfo.InvariantCulture)}." |
+| 263 | conditional-expression | 조건에 따라 결과식을 선택합니다: _max == double.MaxValue ? $"{_min.ToString(CultureInfo.InvariantCulture)} 이상의 값을 입력해 주세요." : $"Value must be between {_min.ToString(CultureInfo.InvariantCulture)} and {_max.ToString(CultureInfo.InvariantCulture)}." |
+| 264 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _min.ToString(CultureInfo.InvariantCulture) |
+| 265 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _min.ToString(CultureInfo.InvariantCulture) |
+| 265 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _max.ToString(CultureInfo.InvariantCulture) |
+| 266 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ValidateRange"]
- N0["L255 if"]
+ N0["L261 if"]
  M -->|포함| N0
 ```
 

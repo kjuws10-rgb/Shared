@@ -1,6 +1,6 @@
 A3 LD Code Ref · 문서용 전체 주석 해설본
 원본: Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs
-Commit: 9864b096b93ac57652014d5b64393d6f3bd50097
+Commit: c685e8bb1d4a6561222c2760cabffde8882a1e21
 각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
 
 // 해설 L1: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.UI.Menu.Menus
@@ -449,8 +449,8 @@ L000233 |                     var saved = await Task.Run(() => _reviewOffsetFile
 L000234 |                     EnsureLoadedResultUnchanged(sourcePath, recipe.Id); ⟦EOL⟧
 // 해설 L235: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<string, string>(_loadedParameters, StringComparer.OrdinalIgnoreCase) / 지역 변수를 선언합니다: var parameters = new Dictionary<string, string>(_loadedParameters, StringComparer.OrdinalIgnoreCase); / 변수의 초기값을 지정합니다: parameters = new Dictionary<string, string>(_loadedParameters, StringComparer.OrdinalIgnoreCase)
 L000235 |                     var parameters = new Dictionary<string, string>(_loadedParameters, StringComparer.OrdinalIgnoreCase); ⟦EOL⟧
-// 해설 L236: 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewOffsetData.ApplyToParameters(parameters, saved)
-L000236 |                     CReviewOffsetData.ApplyToParameters(parameters, saved); ⟦EOL⟧
+// 해설 L236: 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewOffsetData.RemoveFromParameters(parameters)
+L000236 |                     CReviewOffsetData.RemoveFromParameters(parameters); ⟦EOL⟧
 // 해설 L237: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadOutputViewerInt(parameters, 0, "MAX_CELL_NUMBER") / 지역 변수를 선언합니다: var cellCount = ReadOutputViewerInt(parameters, 0, "MAX_CELL_NUMBER"); / 변수의 초기값을 지정합니다: cellCount = ReadOutputViewerInt(parameters, 0, "MAX_CELL_NUMBER")
 L000237 |                     var cellCount = ReadOutputViewerInt(parameters, 0, "MAX_CELL_NUMBER"); ⟦EOL⟧
 // 해설 L238: 조건에 따라 분기합니다: if (cellCount <= 0)
@@ -462,7 +462,7 @@ L000240 |                         throw new InvalidDataException("현재 레시�
 // 해설 L241: 구문 블록 경계입니다 · 소속 ShowCurrentReviewOffsets.
 L000241 |                     } ⟦EOL⟧
 L000242 |  ⟦EOL⟧
-// 해설 L243: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CAlignOffsetViewerPanel( recipe, parameters, cellNo => BuildOutputViewerGlassPreview(parameters, cellCount, cellNo), reviewOffsets: true) / 지역 변수를 선언합니다: var viewer = new CAlignOffsetViewerPanel( recipe, parameters, cellNo => BuildOutputViewerGlassPreview(parameters, cellCount, cellNo), reviewOffsets: true); / 변수의 초기값을 지정합니다: viewer = new CAlignOffsetViewerPanel( recipe, parameters, cellNo => BuildOutputViewerGlassPreview(parameters, cellCount, cellNo), reviewOffsets: true)
+// 해설 L243: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CAlignOffsetViewerPanel( recipe, parameters, cellNo => BuildOutputViewerGlassPreview(parameters, cellCount, cellNo), reviewOffsets: true, saved: saved) / 지역 변수를 선언합니다: var viewer = new CAlignOffsetViewerPanel( recipe, parameters, cellNo => BuildOutputViewerGlassPreview(parameters, cellCount, cellNo), reviewOffsets: true, saved: saved); / 변수의 초기값을 지정합니다: viewer = new CAlignOffsetViewerPanel( recipe, parameters, cellNo => BuildOutputViewerGlassPreview(parameters, cellCount, cellNo), reviewOffsets: true, sa
 L000243 |                     var viewer = new CAlignOffsetViewerPanel( ⟦EOL⟧
 // 해설 L244: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuCorrection.CReviewDataPanel.ShowCurrentReviewOffsets()
 L000244 |                         recipe, ⟦EOL⟧
@@ -471,7 +471,7 @@ L000245 |                         parameters, ⟦EOL⟧
 // 해설 L246: 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildOutputViewerGlassPreview(parameters, cellCount, cellNo)
 L000246 |                         cellNo => BuildOutputViewerGlassPreview(parameters, cellCount, cellNo), ⟦EOL⟧
 // 해설 L247: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuCorrection.CReviewDataPanel.ShowCurrentReviewOffsets()
-L000247 |                         reviewOffsets: true); ⟦EOL⟧
+L000247 |                         reviewOffsets: true, saved: saved); ⟦EOL⟧
 // 해설 L248: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CAlignOffsetViewerDialog(viewer) { Owner = Application.Current?.MainWindow }.ShowDialog() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CAlignOffsetViewerDialog(viewer) { Owner = Application.Current?.MainWindow }
 L000248 |                     new CAlignOffsetViewerDialog(viewer) ⟦EOL⟧
 // 해설 L249: 구문 블록 경계입니다 · 소속 ShowCurrentReviewOffsets.

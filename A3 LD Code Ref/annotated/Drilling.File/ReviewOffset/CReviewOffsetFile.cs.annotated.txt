@@ -1,6 +1,6 @@
 A3 LD Code Ref · 문서용 전체 주석 해설본
 원본: Drilling.File/ReviewOffset/CReviewOffsetFile.cs
-Commit: 9864b096b93ac57652014d5b64393d6f3bd50097
+Commit: c685e8bb1d4a6561222c2760cabffde8882a1e21
 각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
 
 // 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.Globalization;
@@ -1808,285 +1808,318 @@ L000939 |         return Load(recipeId, full, token); ⟦EOL⟧
 // 해설 L940: 구문 블록 경계입니다 · 소속 ReadSnapshotFile.
 L000940 |     } ⟦EOL⟧
 L000941 |  ⟦EOL⟧
-// 해설 L942: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA Drilling.File.ReviewOffset.CReviewOffsetFile.Load(string, string, System.Threading.CancellationToken)
-L000942 |     private static ST_REVIEW_OFFSET_FILE_DATA Load(string recipeId, string path, CancellationToken token) ⟦EOL⟧
-// 해설 L943: 구문 블록 경계입니다 · 소속 Load.
-L000943 |     { ⟦EOL⟧
-// 해설 L944: 예외 처리 범위입니다: try
-L000944 |         try ⟦EOL⟧
+// 해설 L942: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA? Drilling.File.ReviewOffset.CReviewOffsetFile._lastParsed
+L000942 |     private static ST_REVIEW_OFFSET_FILE_DATA? _lastParsed; ⟦EOL⟧
+L000943 |  ⟦EOL⟧
+// 해설 L944: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA Drilling.File.ReviewOffset.CReviewOffsetFile.Load(string, string, System.Threading.CancellationToken)
+L000944 |     private static ST_REVIEW_OFFSET_FILE_DATA Load(string recipeId, string path, CancellationToken token) ⟦EOL⟧
 // 해설 L945: 구문 블록 경계입니다 · 소속 Load.
-L000945 |         { ⟦EOL⟧
-// 해설 L946: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000946 |             // Hold a read-only, non-delete-sharing handle across parsing so returned rows and SHA ⟦EOL⟧
-// 해설 L947: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000947 |             // describe exactly the same file even if another program attempts an in-place edit. ⟦EOL⟧
-// 해설 L948: 함수·델리게이트 또는 객체 생성자를 호출합니다: OpenStableRead(path) / 정리할 자원을 선언합니다: using var immutable = OpenStableRead(path); / 변수의 초기값을 지정합니다: immutable = OpenStableRead(path)
-L000948 |             using var immutable = OpenStableRead(path); ⟦EOL⟧
-// 해설 L949: 함수·델리게이트 또는 객체 생성자를 호출합니다: Digest(immutable) / 지역 변수를 선언합니다: var contentSha256 = Digest(immutable); / 변수의 초기값을 지정합니다: contentSha256 = Digest(immutable)
-L000949 |             var contentSha256 = Digest(immutable); ⟦EOL⟧
-// 해설 L950: 함수·델리게이트 또는 객체 생성자를 호출합니다: CCsvParser.ValidateRequiredHeaders( path, "Review Offset", RequiredHeaderGroups)
-L000950 |             CCsvParser.ValidateRequiredHeaders( ⟦EOL⟧
-// 해설 L951: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA Drilling.File.ReviewOffset.CReviewOffsetFile.Load(string, string, System.Threading.CancellationToken)
-L000951 |                 path, ⟦EOL⟧
-// 해설 L952: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA Drilling.File.ReviewOffset.CReviewOffsetFile.Load(string, string, System.Threading.CancellationToken)
-L000952 |                 "Review Offset", ⟦EOL⟧
-// 해설 L953: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA Drilling.File.ReviewOffset.CReviewOffsetFile.Load(string, string, System.Threading.CancellationToken)
-L000953 |                 RequiredHeaderGroups); ⟦EOL⟧
-L000954 |  ⟦EOL⟧
-// 해설 L955: 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<int>() / 지역 변수를 선언합니다: var lineNumbers = new List<int>(); / 변수의 초기값을 지정합니다: lineNumbers = new List<int>()
-L000955 |             var lineNumbers = new List<int>(); ⟦EOL⟧
-// 해설 L956: 함수·델리게이트 또는 객체 생성자를 호출합니다: CCsvParser.ReadHeaders(path) .Any(header => string.Equals(header.Trim(), "MEASUREMENT_STATE", StringComparison.OrdinalIgnoreCase)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CCsvParser.ReadHeaders(path) / 지역 변수를 선언합니다: var hasMeasurementState = CCsvParser.ReadHeaders(path) .Any(header => string.Equals(header.Trim(), "MEASUREMENT_STATE", StringComparison.OrdinalIgnoreCase)); / 변수의 초기값을 지정합니다: hasMeasurementState = CCsvParser.ReadHeaders(path) .Any(header => string.Equals(header.Trim(), "MEASUREMENT_STATE", StringComparison
-L000956 |             var hasMeasurementState = CCsvParser.ReadHeaders(path) ⟦EOL⟧
-// 해설 L957: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Equals(header.Trim(), "MEASUREMENT_STATE", StringComparison.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: header.Trim()
-L000957 |                 .Any(header => string.Equals(header.Trim(), "MEASUREMENT_STATE", StringComparison.OrdinalIgnoreCase)); ⟦EOL⟧
-// 해설 L958: 함수·델리게이트 또는 객체 생성자를 호출합니다: CCsvParser.Read(path, lineNumbers) / 지역 변수를 선언합니다: var sourceRows = CCsvParser.Read(path, lineNumbers); / 변수의 초기값을 지정합니다: sourceRows = CCsvParser.Read(path, lineNumbers)
-L000958 |             var sourceRows = CCsvParser.Read(path, lineNumbers); ⟦EOL⟧
-// 해설 L959: 지역 변수를 선언합니다: var parsed = new ST_REVIEW_OFFSET_ROW[sourceRows.Count]; / 변수의 초기값을 지정합니다: parsed = new ST_REVIEW_OFFSET_ROW[sourceRows.Count]
-L000959 |             var parsed = new ST_REVIEW_OFFSET_ROW[sourceRows.Count]; ⟦EOL⟧
-// 해설 L960: 초기화·조건·증감이 있는 반복입니다: for (var index = 0; index < sourceRows.Count; index++) / 변수의 초기값을 지정합니다: index = 0
-L000960 |             for (var index = 0; index < sourceRows.Count; index++) ⟦EOL⟧
-// 해설 L961: 구문 블록 경계입니다 · 소속 Load.
-L000961 |             { ⟦EOL⟧
-// 해설 L962: 함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested()
-L000962 |                 token.ThrowIfCancellationRequested(); ⟦EOL⟧
-// 해설 L963: 값을 대상에 대입합니다: parsed[index] = ToOffsetRow(sourceRows[index], lineNumbers[index]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ToOffsetRow(sourceRows[index], lineNumbers[index]) / 예외 처리 범위입니다: try
-L000963 |                 try { parsed[index] = ToOffsetRow(sourceRows[index], lineNumbers[index]); } ⟦EOL⟧
-// 해설 L964: 지정 예외를 처리합니다: catch (InvalidDataException error)
-L000964 |                 catch (InvalidDataException error) ⟦EOL⟧
-// 해설 L965: 구문 블록 경계입니다 · 소속 Load.
-L000965 |                 { ⟦EOL⟧
-// 해설 L966: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewOffsetValidationException(path, lineNumbers[index], error.Message) / 예외를 발생/전달합니다: throw new CReviewOffsetValidationException(path, lineNumbers[index], error.Message);
-L000966 |                     throw new CReviewOffsetValidationException(path, lineNumbers[index], error.Message); ⟦EOL⟧
+L000945 |     { ⟦EOL⟧
+// 해설 L946: 예외 처리 범위입니다: try
+L000946 |         try ⟦EOL⟧
+// 해설 L947: 구문 블록 경계입니다 · 소속 Load.
+L000947 |         { ⟦EOL⟧
+// 해설 L948: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000948 |             // Hold a read-only, non-delete-sharing handle across parsing so returned rows and SHA ⟦EOL⟧
+// 해설 L949: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000949 |             // describe exactly the same file even if another program attempts an in-place edit. ⟦EOL⟧
+// 해설 L950: 함수·델리게이트 또는 객체 생성자를 호출합니다: OpenStableRead(path) / 정리할 자원을 선언합니다: using var immutable = OpenStableRead(path); / 변수의 초기값을 지정합니다: immutable = OpenStableRead(path)
+L000950 |             using var immutable = OpenStableRead(path); ⟦EOL⟧
+// 해설 L951: 함수·델리게이트 또는 객체 생성자를 호출합니다: Digest(immutable) / 지역 변수를 선언합니다: var contentSha256 = Digest(immutable); / 변수의 초기값을 지정합니다: contentSha256 = Digest(immutable)
+L000951 |             var contentSha256 = Digest(immutable); ⟦EOL⟧
+// 해설 L952: 함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested()
+L000952 |             token.ThrowIfCancellationRequested(); ⟦EOL⟧
+// 해설 L953: 함수·델리게이트 또는 객체 생성자를 호출합니다: new FileInfo(path) / 지역 변수를 선언합니다: var fileInfo = new FileInfo(path); / 변수의 초기값을 지정합니다: fileInfo = new FileInfo(path)
+L000953 |             var fileInfo = new FileInfo(path); ⟦EOL⟧
+// 해설 L954: 함수·델리게이트 또는 객체 생성자를 호출합니다: TryParseSavedAt(fileInfo.Name) / 지역 변수를 선언합니다: var savedAt = TryParseSavedAt(fileInfo.Name) ?? fileInfo.LastWriteTime; / 변수의 초기값을 지정합니다: savedAt = TryParseSavedAt(fileInfo.Name) ?? fileInfo.LastWriteTime
+L000954 |             var savedAt = TryParseSavedAt(fileInfo.Name) ?? fileInfo.LastWriteTime; ⟦EOL⟧
+// 해설 L955: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000955 |             // Always verify persisted bytes, including when an editor has preserved the timestamp. ⟦EOL⟧
+// 해설 L956: 함수·델리게이트 또는 객체 생성자를 호출합니다: Volatile.Read(ref _lastParsed) / 지역 변수를 선언합니다: var cached = Volatile.Read(ref _lastParsed); / 변수의 초기값을 지정합니다: cached = Volatile.Read(ref _lastParsed)
+L000956 |             var cached = Volatile.Read(ref _lastParsed); ⟦EOL⟧
+// 해설 L957: 조건에 따라 분기합니다: if (cached is not null && cached.FilePath == fileInfo.FullName && cached.RecipeId == recipeId && cached.SavedAt.EqualsExact(savedAt) && cached.ContentSha256 == contentSha256)
+L000957 |             if (cached is not null && cached.FilePath == fileInfo.FullName && cached.RecipeId == recipeId && ⟦EOL⟧
+// 해설 L958: 함수·델리게이트 또는 객체 생성자를 호출합니다: cached.SavedAt.EqualsExact(savedAt)
+L000958 |                 cached.SavedAt.EqualsExact(savedAt) && cached.ContentSha256 == contentSha256) ⟦EOL⟧
+// 해설 L959: 호출자에게 값 또는 제어를 반환합니다: return cached;
+L000959 |                 return cached; ⟦EOL⟧
+// 해설 L960: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CCsvParser.CsvCursor(path, "Review Offset", RequiredHeaderGroups) / 지역 변수를 선언합니다: var csv = new CCsvParser.CsvCursor(path, "Review Offset", RequiredHeaderGroups); / 변수의 초기값을 지정합니다: csv = new CCsvParser.CsvCursor(path, "Review Offset", RequiredHeaderGroups)
+L000960 |             var csv = new CCsvParser.CsvCursor(path, "Review Offset", RequiredHeaderGroups); ⟦EOL⟧
+// 해설 L961: 함수·델리게이트 또는 객체 생성자를 호출합니다: new OffsetColumns(csv) / 지역 변수를 선언합니다: var columns = new OffsetColumns(csv); / 변수의 초기값을 지정합니다: columns = new OffsetColumns(csv)
+L000961 |             var columns = new OffsetColumns(csv); ⟦EOL⟧
+// 해설 L962: 지역 변수를 선언합니다: var hasMeasurementState = columns.State >= 0; / 변수의 초기값을 지정합니다: hasMeasurementState = columns.State >= 0
+L000962 |             var hasMeasurementState = columns.State >= 0; ⟦EOL⟧
+// 해설 L963: 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<int>() / 지역 변수를 선언합니다: var lineNumbers = new List<int>(); / 변수의 초기값을 지정합니다: lineNumbers = new List<int>()
+L000963 |             var lineNumbers = new List<int>(); ⟦EOL⟧
+// 해설 L964: 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<ST_REVIEW_OFFSET_ROW>() / 지역 변수를 선언합니다: var parsed = new List<ST_REVIEW_OFFSET_ROW>(); / 변수의 초기값을 지정합니다: parsed = new List<ST_REVIEW_OFFSET_ROW>()
+L000964 |             var parsed = new List<ST_REVIEW_OFFSET_ROW>(); ⟦EOL⟧
+// 해설 L965: 지역 변수를 선언합니다: CReviewOffsetValidationException? invalid = null; / 변수의 초기값을 지정합니다: invalid = null
+L000965 |             CReviewOffsetValidationException? invalid = null; ⟦EOL⟧
+// 해설 L966: 함수·델리게이트 또는 객체 생성자를 호출합니다: csv.Read() / 조건을 먼저 확인하며 반복합니다: while (csv.Read())
+L000966 |             while (csv.Read()) ⟦EOL⟧
 // 해설 L967: 구문 블록 경계입니다 · 소속 Load.
-L000967 |                 } ⟦EOL⟧
-// 해설 L968: 구문 블록 경계입니다 · 소속 Load.
-L000968 |             } ⟦EOL⟧
-// 해설 L969: 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewOffsetData.ValidateRows(parsed, path, lineNumbers, token) / 지역 변수를 선언합니다: var rows = CReviewOffsetData.ValidateRows(parsed, path, lineNumbers, token); / 변수의 초기값을 지정합니다: rows = CReviewOffsetData.ValidateRows(parsed, path, lineNumbers, token)
-L000969 |             var rows = CReviewOffsetData.ValidateRows(parsed, path, lineNumbers, token); ⟦EOL⟧
-// 해설 L970: 함수·델리게이트 또는 객체 생성자를 호출합니다: new FileInfo(path) / 지역 변수를 선언합니다: var fileInfo = new FileInfo(path); / 변수의 초기값을 지정합니다: fileInfo = new FileInfo(path)
-L000970 |             var fileInfo = new FileInfo(path); ⟦EOL⟧
-// 해설 L971: 함수·델리게이트 또는 객체 생성자를 호출합니다: TryParseSavedAt(fileInfo.Name) / 지역 변수를 선언합니다: var savedAt = TryParseSavedAt(fileInfo.Name) ?? fileInfo.LastWriteTime; / 변수의 초기값을 지정합니다: savedAt = TryParseSavedAt(fileInfo.Name) ?? fileInfo.LastWriteTime
-L000971 |             var savedAt = TryParseSavedAt(fileInfo.Name) ?? fileInfo.LastWriteTime; ⟦EOL⟧
-// 해설 L972: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000972 |             // Freeze the legacy state-column fallback once, so an unrelated later save cannot ⟦EOL⟧
-// 해설 L973: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000973 |             // move this row's reset boundary and hide measurements acquired in the meantime. ⟦EOL⟧
-// 해설 L974: 값을 대상에 대입합니다: rows = rows.Select(row => row.IsMeasurementOffsetInitialized && !row.MeasurementInitializedAt.HasValue ? row with { MeasurementInitializedAt = savedAt } : row).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Select(row => row.IsMeasurementOffsetInitialized && !row.MeasurementInitializedAt.HasValue ? row with { MeasurementInitializedAt = savedAt } : row).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Select(row => row.IsMeasurementOffsetInitialized && !row.MeasurementInitializedAt.HasValue ? row with { MeasurementInitializedAt =
-L000974 |             rows = rows.Select(row => row.IsMeasurementOffsetInitialized && !row.MeasurementInitializedAt.HasValue ⟦EOL⟧
-// 해설 L975: 값을 대상에 대입합니다: MeasurementInitializedAt = savedAt
-L000975 |                 ? row with { MeasurementInitializedAt = savedAt } : row).ToArray(); ⟦EOL⟧
-// 해설 L976: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_REVIEW_OFFSET_FILE_DATA( recipeId, fileInfo.FullName, fileInfo.Name, savedAt, rows) { ContentSha256 = contentSha256, HasMeasurementStateMetadata = hasMeasurementState } / 호출자에게 값 또는 제어를 반환합니다: return new ST_REVIEW_OFFSET_FILE_DATA( recipeId, fileInfo.FullName, fileInfo.Name, savedAt, rows) { ContentSha256 = contentSha256, HasMeasurementStateMetadata = hasMeasurementState };
-L000976 |             return new ST_REVIEW_OFFSET_FILE_DATA( ⟦EOL⟧
-// 해설 L977: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA Drilling.File.ReviewOffset.CReviewOffsetFile.Load(string, string, System.Threading.CancellationToken)
-L000977 |                 recipeId, ⟦EOL⟧
-// 해설 L978: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA Drilling.File.ReviewOffset.CReviewOffsetFile.Load(string, string, System.Threading.CancellationToken)
-L000978 |                 fileInfo.FullName, ⟦EOL⟧
-// 해설 L979: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA Drilling.File.ReviewOffset.CReviewOffsetFile.Load(string, string, System.Threading.CancellationToken)
-L000979 |                 fileInfo.Name, ⟦EOL⟧
-// 해설 L980: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA Drilling.File.ReviewOffset.CReviewOffsetFile.Load(string, string, System.Threading.CancellationToken)
-L000980 |                 savedAt, ⟦EOL⟧
-// 해설 L981: 값을 대상에 대입합니다: ContentSha256 = contentSha256 / 값을 대상에 대입합니다: HasMeasurementStateMetadata = hasMeasurementState
-L000981 |                 rows) { ContentSha256 = contentSha256, HasMeasurementStateMetadata = hasMeasurementState }; ⟦EOL⟧
-// 해설 L982: 구문 블록 경계입니다 · 소속 Load.
-L000982 |         } ⟦EOL⟧
-// 해설 L983: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewOffsetValidationException(path, 0, error.Message) / 지정 예외를 처리합니다: catch (InvalidDataException error) / 예외를 발생/전달합니다: throw new CReviewOffsetValidationException(path, 0, error.Message);
-L000983 |         catch (InvalidDataException error) { throw new CReviewOffsetValidationException(path, 0, error.Message); } ⟦EOL⟧
-// 해설 L984: 구문 블록 경계입니다 · 소속 Load.
-L000984 |     } ⟦EOL⟧
-L000985 |  ⟦EOL⟧
-// 해설 L986: 선언·서명/매개변수·접근 조건입니다 · string Drilling.File.ReviewOffset.CReviewOffsetFile.GetRecipeOffsetDirectory(string)
-L000986 |     private string GetRecipeOffsetDirectory(string recipeId) ⟦EOL⟧
-// 해설 L987: 구문 블록 경계입니다 · 소속 GetRecipeOffsetDirectory.
-L000987 |     { ⟦EOL⟧
-// 해설 L988: 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(_recipeRoot, $"{SanitizeFileName(recipeId)}_reviewoffset") / 함수·델리게이트 또는 객체 생성자를 호출합니다: SanitizeFileName(recipeId) / 호출자에게 값 또는 제어를 반환합니다: return Path.Combine(_recipeRoot, $"{SanitizeFileName(recipeId)}_reviewoffset");
-L000988 |         return Path.Combine(_recipeRoot, $"{SanitizeFileName(recipeId)}_reviewoffset"); ⟦EOL⟧
-// 해설 L989: 구문 블록 경계입니다 · 소속 GetRecipeOffsetDirectory.
-L000989 |     } ⟦EOL⟧
-L000990 |  ⟦EOL⟧
-// 해설 L991: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_OFFSET_ROW Drilling.File.ReviewOffset.CReviewOffsetFile.ToOffsetRow(System.Collections.Generic.IReadOnlyDictionary<string, string>, int)
-L000991 |     private static ST_REVIEW_OFFSET_ROW ToOffsetRow( ⟦EOL⟧
-// 해설 L992: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_OFFSET_ROW Drilling.File.ReviewOffset.CReviewOffsetFile.ToOffsetRow(System.Collections.Generic.IReadOnlyDictionary<string, string>, int)
-L000992 |         IReadOnlyDictionary<string, string> row, ⟦EOL⟧
-// 해설 L993: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_OFFSET_ROW Drilling.File.ReviewOffset.CReviewOffsetFile.ToOffsetRow(System.Collections.Generic.IReadOnlyDictionary<string, string>, int)
-L000993 |         int rowNo) ⟦EOL⟧
-// 해설 L994: 구문 블록 경계입니다 · 소속 ToOffsetRow.
-L000994 |     { ⟦EOL⟧
-// 해설 L995: 함수·델리게이트 또는 객체 생성자를 호출합니다: CCsvParser.ReadRequiredInt( CCsvParser.Get(row, "CELLID"), "Review Offset", rowNo, "CELLID") / 지역 변수를 선언합니다: var cellId = CCsvParser.ReadRequiredInt( CCsvParser.Get(row, "CELLID"), "Review Offset", rowNo, "CELLID"); / 변수의 초기값을 지정합니다: cellId = CCsvParser.ReadRequiredInt( CCsvParser.Get(row, "CELLID"), "Review Offset", rowNo, "CELLID")
-L000995 |         var cellId = CCsvParser.ReadRequiredInt( ⟦EOL⟧
-// 해설 L996: 함수·델리게이트 또는 객체 생성자를 호출합니다: CCsvParser.Get(row, "CELLID")
-L000996 |             CCsvParser.Get(row, "CELLID"), ⟦EOL⟧
-// 해설 L997: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_OFFSET_ROW Drilling.File.ReviewOffset.CReviewOffsetFile.ToOffsetRow(System.Collections.Generic.IReadOnlyDictionary<string, string>, int)
-L000997 |             "Review Offset", ⟦EOL⟧
-// 해설 L998: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_OFFSET_ROW Drilling.File.ReviewOffset.CReviewOffsetFile.ToOffsetRow(System.Collections.Generic.IReadOnlyDictionary<string, string>, int)
-L000998 |             rowNo, ⟦EOL⟧
-// 해설 L999: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_OFFSET_ROW Drilling.File.ReviewOffset.CReviewOffsetFile.ToOffsetRow(System.Collections.Generic.IReadOnlyDictionary<string, string>, int)
-L000999 |             "CELLID"); ⟦EOL⟧
-// 해설 L1000: 함수·델리게이트 또는 객체 생성자를 호출합니다: CCsvParser.RequireText( row, "Review Offset", rowNo, "SHOTID").Trim().ToUpperInvariant() / 함수·델리게이트 또는 객체 생성자를 호출합니다: CCsvParser.RequireText( row, "Review Offset", rowNo, "SHOTID").Trim() / 함수·델리게이트 또는 객체 생성자를 호출합니다: CCsvParser.RequireText( row, "Review Offset", rowNo, "SHOTID") / 지역 변수를 선언합니다: var shotId = CCsvParser.RequireText( row, "Review Offset", rowNo, "SHOTID").Trim().ToUpperInvariant(); / 변수의 초기값을 지정합니다: shotId = CCsvParser.RequireText( row, "Review Offset", rowNo, "SHOTID").Trim().ToUpperInvariant(
-L001000 |         var shotId = CCsvParser.RequireText( ⟦EOL⟧
-// 해설 L1001: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_OFFSET_ROW Drilling.File.ReviewOffset.CReviewOffsetFile.ToOffsetRow(System.Collections.Generic.IReadOnlyDictionary<string, string>, int)
-L001001 |             row, ⟦EOL⟧
-// 해설 L1002: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_OFFSET_ROW Drilling.File.ReviewOffset.CReviewOffsetFile.ToOffsetRow(System.Collections.Generic.IReadOnlyDictionary<string, string>, int)
-L001002 |             "Review Offset", ⟦EOL⟧
-// 해설 L1003: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_OFFSET_ROW Drilling.File.ReviewOffset.CReviewOffsetFile.ToOffsetRow(System.Collections.Generic.IReadOnlyDictionary<string, string>, int)
-L001003 |             rowNo, ⟦EOL⟧
-// 해설 L1004: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_OFFSET_ROW Drilling.File.ReviewOffset.CReviewOffsetFile.ToOffsetRow(System.Collections.Generic.IReadOnlyDictionary<string, string>, int)
-L001004 |             "SHOTID").Trim().ToUpperInvariant(); ⟦EOL⟧
-// 해설 L1005: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(CCsvParser.Get(row, name), NumberStyles.Float, CultureInfo.InvariantCulture, out var value) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CCsvParser.Get(row, name) / 조건에 따라 결과식을 선택합니다: double.TryParse(CCsvParser.Get(row, name), NumberStyles.Float, CultureInfo.InvariantCulture, out var value) ? value : throw new InvalidDataException($"{name} 값이 숫자가 아닙니다: '{CCsvParser.Get(row, name)}'.")
-L001005 |         double Number(string name) => double.TryParse(CCsvParser.Get(row, name), NumberStyles.Float, ⟦EOL⟧
-// 해설 L1006: 선언·서명/매개변수·접근 조건입니다 · double Number(string)
-L001006 |             CultureInfo.InvariantCulture, out var value) ? value ⟦EOL⟧
-// 해설 L1007: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"{name} 값이 숫자가 아닙니다: '{CCsvParser.Get(row, name)}'.") / 함수·델리게이트 또는 객체 생성자를 호출합니다: CCsvParser.Get(row, name) / 예외를 발생/전달합니다: throw new InvalidDataException($"{name} 값이 숫자가 아닙니다: '{CCsvParser.Get(row, name)}'.")
-L001007 |             : throw new InvalidDataException($"{name} 값이 숫자가 아닙니다: '{CCsvParser.Get(row, name)}'."); ⟦EOL⟧
-// 해설 L1008: 함수·델리게이트 또는 객체 생성자를 호출합니다: Number("REVIEWOFFSETX") / 지역 변수를 선언합니다: var offsetX = Number("REVIEWOFFSETX"); / 변수의 초기값을 지정합니다: offsetX = Number("REVIEWOFFSETX")
-L001008 |         var offsetX = Number("REVIEWOFFSETX"); ⟦EOL⟧
-// 해설 L1009: 함수·델리게이트 또는 객체 생성자를 호출합니다: Number("REVIEWOFFSETY") / 지역 변수를 선언합니다: var offsetY = Number("REVIEWOFFSETY"); / 변수의 초기값을 지정합니다: offsetY = Number("REVIEWOFFSETY")
-L001009 |         var offsetY = Number("REVIEWOFFSETY"); ⟦EOL⟧
-// 해설 L1010: 함수·델리게이트 또는 객체 생성자를 호출합니다: CCsvParser.Get(row, "COORDINATE_SPACE").Trim().ToUpperInvariant() / 함수·델리게이트 또는 객체 생성자를 호출합니다: CCsvParser.Get(row, "COORDINATE_SPACE").Trim() / 함수·델리게이트 또는 객체 생성자를 호출합니다: CCsvParser.Get(row, "COORDINATE_SPACE") / 지역 변수를 선언합니다: var space = CCsvParser.Get(row, "COORDINATE_SPACE").Trim().ToUpperInvariant(); / 변수의 초기값을 지정합니다: space = CCsvParser.Get(row, "COORDINATE_SPACE").Trim().ToUpperInvariant()
-L001010 |         var space = CCsvParser.Get(row, "COORDINATE_SPACE").Trim().ToUpperInvariant(); ⟦EOL⟧
-// 해설 L1011: 조건에 따라 분기합니다: if (space is not ("" or "SCANNER" or "DESIGN"))
-L001011 |         if (space is not ("" or "SCANNER" or "DESIGN")) ⟦EOL⟧
-// 해설 L1012: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"Review Offset row {rowNo}: invalid COORDINATE_SPACE {space}.") / 예외를 발생/전달합니다: throw new InvalidDataException($"Review Offset row {rowNo}: invalid COORDINATE_SPACE {space}.");
-L001012 |             throw new InvalidDataException($"Review Offset row {rowNo}: invalid COORDINATE_SPACE {space}."); ⟦EOL⟧
-// 해설 L1013: 함수·델리게이트 또는 객체 생성자를 호출합니다: CCsvParser.Get(row, "MEASUREMENT_STATE").Trim().ToUpperInvariant() / 함수·델리게이트 또는 객체 생성자를 호출합니다: CCsvParser.Get(row, "MEASUREMENT_STATE").Trim() / 함수·델리게이트 또는 객체 생성자를 호출합니다: CCsvParser.Get(row, "MEASUREMENT_STATE") / 지역 변수를 선언합니다: var state = CCsvParser.Get(row, "MEASUREMENT_STATE").Trim().ToUpperInvariant(); / 변수의 초기값을 지정합니다: state = CCsvParser.Get(row, "MEASUREMENT_STATE").Trim().ToUpperInvariant()
-L001013 |         var state = CCsvParser.Get(row, "MEASUREMENT_STATE").Trim().ToUpperInvariant(); ⟦EOL⟧
-// 해설 L1014: 조건에 따라 분기합니다: if (state is not ("" or "MEASURED" or "INITIALIZED"))
-L001014 |         if (state is not ("" or "MEASURED" or "INITIALIZED")) ⟦EOL⟧
-// 해설 L1015: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"Review Offset row {rowNo}: invalid MEASUREMENT_STATE {state}.") / 예외를 발생/전달합니다: throw new InvalidDataException($"Review Offset row {rowNo}: invalid MEASUREMENT_STATE {state}.");
-L001015 |             throw new InvalidDataException($"Review Offset row {rowNo}: invalid MEASUREMENT_STATE {state}."); ⟦EOL⟧
-// 해설 L1016: 조건에 따라 분기합니다: if (state == "INITIALIZED" && (offsetX != 0 || offsetY != 0))
-L001016 |         if (state == "INITIALIZED" && (offsetX != 0 || offsetY != 0)) ⟦EOL⟧
-// 해설 L1017: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"Review Offset row {rowNo}: 초기화된 측정 Offset은 X/Y 모두 0이어야 합니다.") / 예외를 발생/전달합니다: throw new InvalidDataException($"Review Offset row {rowNo}: 초기화된 측정 Offset은 X/Y 모두 0이어야 합니다.");
-L001017 |             throw new InvalidDataException($"Review Offset row {rowNo}: 초기화된 측정 Offset은 X/Y 모두 0이어야 합니다."); ⟦EOL⟧
-// 해설 L1018: 함수·델리게이트 또는 객체 생성자를 호출합니다: CCsvParser.Get(row, "MEASUREMENT_INITIALIZED_AT").Trim() / 함수·델리게이트 또는 객체 생성자를 호출합니다: CCsvParser.Get(row, "MEASUREMENT_INITIALIZED_AT") / 지역 변수를 선언합니다: var initializedAtText = CCsvParser.Get(row, "MEASUREMENT_INITIALIZED_AT").Trim(); / 변수의 초기값을 지정합니다: initializedAtText = CCsvParser.Get(row, "MEASUREMENT_INITIALIZED_AT").Trim()
-L001018 |         var initializedAtText = CCsvParser.Get(row, "MEASUREMENT_INITIALIZED_AT").Trim(); ⟦EOL⟧
-// 해설 L1019: 지역 변수를 선언합니다: DateTimeOffset? initializedAt = null; / 변수의 초기값을 지정합니다: initializedAt = null
-L001019 |         DateTimeOffset? initializedAt = null; ⟦EOL⟧
-// 해설 L1020: 조건에 따라 분기합니다: if (initializedAtText.Length > 0)
-L001020 |         if (initializedAtText.Length > 0) ⟦EOL⟧
-// 해설 L1021: 구문 블록 경계입니다 · 소속 ToOffsetRow.
-L001021 |         { ⟦EOL⟧
-// 해설 L1022: 함수·델리게이트 또는 객체 생성자를 호출합니다: DateTimeOffset.TryParseExact(initializedAtText, "O", CultureInfo.InvariantCulture, DateTimeStyles.None, out var parsedAt) / 조건에 따라 분기합니다: if (state != "INITIALIZED" || !DateTimeOffset.TryParseExact(initializedAtText, "O", CultureInfo.InvariantCulture, DateTimeStyles.None, out var parsedAt))
-L001022 |             if (state != "INITIALIZED" || !DateTimeOffset.TryParseExact(initializedAtText, "O", CultureInfo.InvariantCulture, ⟦EOL⟧
-// 해설 L1023: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_OFFSET_ROW Drilling.File.ReviewOffset.CReviewOffsetFile.ToOffsetRow(System.Collections.Generic.IReadOnlyDictionary<string, string>, int)
-L001023 |                 DateTimeStyles.None, out var parsedAt)) ⟦EOL⟧
-// 해설 L1024: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"Review Offset row {rowNo}: invalid MEASUREMENT_INITIALIZED_AT.") / 예외를 발생/전달합니다: throw new InvalidDataException($"Review Offset row {rowNo}: invalid MEASUREMENT_INITIALIZED_AT.");
-L001024 |                 throw new InvalidDataException($"Review Offset row {rowNo}: invalid MEASUREMENT_INITIALIZED_AT."); ⟦EOL⟧
-// 해설 L1025: 값을 대상에 대입합니다: initializedAt = parsedAt
-L001025 |             initializedAt = parsedAt; ⟦EOL⟧
-// 해설 L1026: 구문 블록 경계입니다 · 소속 ToOffsetRow.
-L001026 |         } ⟦EOL⟧
-// 해설 L1027: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_REVIEW_OFFSET_ROW(cellId, shotId, offsetX, offsetY) { IsDesignCoordinate = space == "DESIGN", IsMeasurementOffsetInitialized = state == "INITIALIZED", MeasurementInitializedAt = initializedAt } / 호출자에게 값 또는 제어를 반환합니다: return new ST_REVIEW_OFFSET_ROW(cellId, shotId, offsetX, offsetY) { IsDesignCoordinate = space == "DESIGN", IsMeasurementOffsetInitialized = state == "INITIALIZED", MeasurementInitializedAt = initializedAt };
-L001027 |         return new ST_REVIEW_OFFSET_ROW(cellId, shotId, offsetX, offsetY) ⟦EOL⟧
-// 해설 L1028: 구문 블록 경계입니다 · 소속 ToOffsetRow.
-L001028 |         { ⟦EOL⟧
-// 해설 L1029: 값을 대상에 대입합니다: IsDesignCoordinate = space == "DESIGN"
-L001029 |             IsDesignCoordinate = space == "DESIGN", ⟦EOL⟧
-// 해설 L1030: 값을 대상에 대입합니다: IsMeasurementOffsetInitialized = state == "INITIALIZED"
-L001030 |             IsMeasurementOffsetInitialized = state == "INITIALIZED", ⟦EOL⟧
-// 해설 L1031: 값을 대상에 대입합니다: MeasurementInitializedAt = initializedAt
-L001031 |             MeasurementInitializedAt = initializedAt ⟦EOL⟧
-// 해설 L1032: 구문 블록 경계입니다 · 소속 ToOffsetRow.
-L001032 |         }; ⟦EOL⟧
-// 해설 L1033: 구문 블록 경계입니다 · 소속 ToOffsetRow.
-L001033 |     } ⟦EOL⟧
-L001034 |  ⟦EOL⟧
-// 해설 L1035: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyDictionary<string, string> Drilling.File.ReviewOffset.CReviewOffsetFile.ToCsvRow(Drilling.Common.Review.ST_REVIEW_OFFSET_ROW)
-L001035 |     private static IReadOnlyDictionary<string, string> ToCsvRow(ST_REVIEW_OFFSET_ROW row) ⟦EOL⟧
-// 해설 L1036: 구문 블록 경계입니다 · 소속 ToCsvRow.
-L001036 |     { ⟦EOL⟧
-// 해설 L1037: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase) { ["CELLID"] = row.CellId.ToString(CultureInfo.InvariantCulture), ["SHOTID"] = row.ShotId, ["REVIEWOFFSETX"] = FormatDouble(row.ReviewOffsetX), ["REVIEWOFF… / 호출자에게 값 또는 제어를 반환합니다: return new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase) { ["CELLID"] = row.CellId.ToString(CultureInfo.InvariantCulture), ["SHOTID"] = row.ShotId, ["REVIEWOFFSETX"] = FormatDouble(row.ReviewOffsetX), ["REVIEWOFFSET
-L001037 |         return new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase) ⟦EOL⟧
-// 해설 L1038: 구문 블록 경계입니다 · 소속 ToCsvRow.
+L000967 |             { ⟦EOL⟧
+// 해설 L968: 함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested()
+L000968 |                 token.ThrowIfCancellationRequested(); ⟦EOL⟧
+// 해설 L969: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000969 |                 // Parsing the complete CSV used to precede all row-level validation. ⟦EOL⟧
+// 해설 L970: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000970 |                 // Keep scanning for malformed quotes before reporting a bad field. ⟦EOL⟧
+// 해설 L971: 다음 반복으로 진행합니다: continue; / 조건에 따라 분기합니다: if (invalid is not null)
+L000971 |                 if (invalid is not null) continue; ⟦EOL⟧
+// 해설 L972: 예외 처리 범위입니다: try
+L000972 |                 try ⟦EOL⟧
+// 해설 L973: 구문 블록 경계입니다 · 소속 Load.
+L000973 |                 { ⟦EOL⟧
+// 해설 L974: 함수·델리게이트 또는 객체 생성자를 호출합니다: parsed.Add(ToOffsetRow(csv, columns, savedAt)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ToOffsetRow(csv, columns, savedAt)
+L000974 |                     parsed.Add(ToOffsetRow(csv, columns, savedAt)); ⟦EOL⟧
+// 해설 L975: 함수·델리게이트 또는 객체 생성자를 호출합니다: lineNumbers.Add(csv.LineNumber)
+L000975 |                     lineNumbers.Add(csv.LineNumber); ⟦EOL⟧
+// 해설 L976: 구문 블록 경계입니다 · 소속 Load.
+L000976 |                 } ⟦EOL⟧
+// 해설 L977: 지정 예외를 처리합니다: catch (InvalidDataException error)
+L000977 |                 catch (InvalidDataException error) ⟦EOL⟧
+// 해설 L978: 구문 블록 경계입니다 · 소속 Load.
+L000978 |                 { ⟦EOL⟧
+// 해설 L979: 값을 대상에 대입합니다: invalid = new CReviewOffsetValidationException(path, csv.LineNumber, error.Message) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewOffsetValidationException(path, csv.LineNumber, error.Message)
+L000979 |                     invalid = new CReviewOffsetValidationException(path, csv.LineNumber, error.Message); ⟦EOL⟧
+// 해설 L980: 구문 블록 경계입니다 · 소속 Load.
+L000980 |                 } ⟦EOL⟧
+// 해설 L981: 구문 블록 경계입니다 · 소속 Load.
+L000981 |             } ⟦EOL⟧
+// 해설 L982: 조건에 따라 분기합니다: if (invalid is not null) / 예외를 발생/전달합니다: throw invalid;
+L000982 |             if (invalid is not null) throw invalid; ⟦EOL⟧
+// 해설 L983: 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewOffsetData.FreezeRows(parsed, path, lineNumbers, token) / 지역 변수를 선언합니다: var rows = CReviewOffsetData.FreezeRows(parsed, path, lineNumbers, token); / 변수의 초기값을 지정합니다: rows = CReviewOffsetData.FreezeRows(parsed, path, lineNumbers, token)
+L000983 |             var rows = CReviewOffsetData.FreezeRows(parsed, path, lineNumbers, token); ⟦EOL⟧
+// 해설 L984: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_REVIEW_OFFSET_FILE_DATA( recipeId, fileInfo.FullName, fileInfo.Name, savedAt, rows) { ContentSha256 = contentSha256, HasMeasurementStateMetadata = hasMeasurementState } / 지역 변수를 선언합니다: var result = new ST_REVIEW_OFFSET_FILE_DATA( recipeId, fileInfo.FullName, fileInfo.Name, savedAt, rows) { ContentSha256 = contentSha256, HasMeasurementStateMetadata = hasMeasurementState }; / 변수의 초기값을 지정합니다: result = new ST_REVIEW_OFFSET_FILE_DATA( recipeId, fileInfo.FullName, fileInfo.Name, savedAt, rows) { ContentSha2
+L000984 |             var result = new ST_REVIEW_OFFSET_FILE_DATA( ⟦EOL⟧
+// 해설 L985: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA Drilling.File.ReviewOffset.CReviewOffsetFile.Load(string, string, System.Threading.CancellationToken)
+L000985 |                 recipeId, ⟦EOL⟧
+// 해설 L986: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA Drilling.File.ReviewOffset.CReviewOffsetFile.Load(string, string, System.Threading.CancellationToken)
+L000986 |                 fileInfo.FullName, ⟦EOL⟧
+// 해설 L987: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA Drilling.File.ReviewOffset.CReviewOffsetFile.Load(string, string, System.Threading.CancellationToken)
+L000987 |                 fileInfo.Name, ⟦EOL⟧
+// 해설 L988: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA Drilling.File.ReviewOffset.CReviewOffsetFile.Load(string, string, System.Threading.CancellationToken)
+L000988 |                 savedAt, ⟦EOL⟧
+// 해설 L989: 값을 대상에 대입합니다: ContentSha256 = contentSha256 / 값을 대상에 대입합니다: HasMeasurementStateMetadata = hasMeasurementState
+L000989 |                 rows) { ContentSha256 = contentSha256, HasMeasurementStateMetadata = hasMeasurementState }; ⟦EOL⟧
+// 해설 L990: 함수·델리게이트 또는 객체 생성자를 호출합니다: Volatile.Write(ref _lastParsed, result)
+L000990 |             Volatile.Write(ref _lastParsed, result); ⟦EOL⟧
+// 해설 L991: 호출자에게 값 또는 제어를 반환합니다: return result;
+L000991 |             return result; ⟦EOL⟧
+// 해설 L992: 구문 블록 경계입니다 · 소속 Load.
+L000992 |         } ⟦EOL⟧
+// 해설 L993: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewOffsetValidationException(path, 0, error.Message) / 지정 예외를 처리합니다: catch (InvalidDataException error) / 예외를 발생/전달합니다: throw new CReviewOffsetValidationException(path, 0, error.Message);
+L000993 |         catch (InvalidDataException error) { throw new CReviewOffsetValidationException(path, 0, error.Message); } ⟦EOL⟧
+// 해설 L994: 구문 블록 경계입니다 · 소속 Load.
+L000994 |     } ⟦EOL⟧
+L000995 |  ⟦EOL⟧
+// 해설 L996: 선언·서명/매개변수·접근 조건입니다 · string Drilling.File.ReviewOffset.CReviewOffsetFile.GetRecipeOffsetDirectory(string)
+L000996 |     private string GetRecipeOffsetDirectory(string recipeId) ⟦EOL⟧
+// 해설 L997: 구문 블록 경계입니다 · 소속 GetRecipeOffsetDirectory.
+L000997 |     { ⟦EOL⟧
+// 해설 L998: 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(_recipeRoot, $"{SanitizeFileName(recipeId)}_reviewoffset") / 함수·델리게이트 또는 객체 생성자를 호출합니다: SanitizeFileName(recipeId) / 호출자에게 값 또는 제어를 반환합니다: return Path.Combine(_recipeRoot, $"{SanitizeFileName(recipeId)}_reviewoffset");
+L000998 |         return Path.Combine(_recipeRoot, $"{SanitizeFileName(recipeId)}_reviewoffset"); ⟦EOL⟧
+// 해설 L999: 구문 블록 경계입니다 · 소속 GetRecipeOffsetDirectory.
+L000999 |     } ⟦EOL⟧
+L001000 |  ⟦EOL⟧
+// 해설 L1001: 타입의 구조/상속 선언입니다: private sealed class OffsetColumns(CCsvParser.CsvCursor csv)
+L001001 |     private sealed class OffsetColumns(CCsvParser.CsvCursor csv) ⟦EOL⟧
+// 해설 L1002: 구문 블록 경계입니다.
+L001002 |     { ⟦EOL⟧
+// 해설 L1003: 함수·델리게이트 또는 객체 생성자를 호출합니다: csv.Column("CELLID") / 변수의 초기값을 지정합니다: Cell = csv.Column("CELLID")
+L001003 |         public readonly int Cell = csv.Column("CELLID"); ⟦EOL⟧
+// 해설 L1004: 함수·델리게이트 또는 객체 생성자를 호출합니다: csv.Column("SHOTID") / 변수의 초기값을 지정합니다: Shot = csv.Column("SHOTID")
+L001004 |         public readonly int Shot = csv.Column("SHOTID"); ⟦EOL⟧
+// 해설 L1005: 함수·델리게이트 또는 객체 생성자를 호출합니다: csv.Column("REVIEWOFFSETX") / 변수의 초기값을 지정합니다: X = csv.Column("REVIEWOFFSETX")
+L001005 |         public readonly int X = csv.Column("REVIEWOFFSETX"); ⟦EOL⟧
+// 해설 L1006: 함수·델리게이트 또는 객체 생성자를 호출합니다: csv.Column("REVIEWOFFSETY") / 변수의 초기값을 지정합니다: Y = csv.Column("REVIEWOFFSETY")
+L001006 |         public readonly int Y = csv.Column("REVIEWOFFSETY"); ⟦EOL⟧
+// 해설 L1007: 함수·델리게이트 또는 객체 생성자를 호출합니다: csv.Column("COORDINATE_SPACE") / 변수의 초기값을 지정합니다: Space = csv.Column("COORDINATE_SPACE")
+L001007 |         public readonly int Space = csv.Column("COORDINATE_SPACE"); ⟦EOL⟧
+// 해설 L1008: 함수·델리게이트 또는 객체 생성자를 호출합니다: csv.Column("MEASUREMENT_STATE") / 변수의 초기값을 지정합니다: State = csv.Column("MEASUREMENT_STATE")
+L001008 |         public readonly int State = csv.Column("MEASUREMENT_STATE"); ⟦EOL⟧
+// 해설 L1009: 함수·델리게이트 또는 객체 생성자를 호출합니다: csv.Column("MEASUREMENT_INITIALIZED_AT") / 변수의 초기값을 지정합니다: InitializedAt = csv.Column("MEASUREMENT_INITIALIZED_AT")
+L001009 |         public readonly int InitializedAt = csv.Column("MEASUREMENT_INITIALIZED_AT"); ⟦EOL⟧
+// 해설 L1010: 구문 블록 경계입니다.
+L001010 |     } ⟦EOL⟧
+L001011 |  ⟦EOL⟧
+// 해설 L1012: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_OFFSET_ROW Drilling.File.ReviewOffset.CReviewOffsetFile.ToOffsetRow(Drilling.File.Parser.CCsvParser.CsvCursor, Drilling.File.ReviewOffset.CReviewOffsetFile.OffsetColumns, System
+L001012 |     private static ST_REVIEW_OFFSET_ROW ToOffsetRow( ⟦EOL⟧
+// 해설 L1013: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_OFFSET_ROW Drilling.File.ReviewOffset.CReviewOffsetFile.ToOffsetRow(Drilling.File.Parser.CCsvParser.CsvCursor, Drilling.File.ReviewOffset.CReviewOffsetFile.OffsetColumns, System
+L001013 |         CCsvParser.CsvCursor row, OffsetColumns columns, DateTimeOffset savedAt) ⟦EOL⟧
+// 해설 L1014: 구문 블록 경계입니다 · 소속 ToOffsetRow.
+L001014 |     { ⟦EOL⟧
+// 해설 L1015: 지역 변수를 선언합니다: var rowNo = row.LineNumber; / 변수의 초기값을 지정합니다: rowNo = row.LineNumber
+L001015 |         var rowNo = row.LineNumber; ⟦EOL⟧
+// 해설 L1016: 함수·델리게이트 또는 객체 생성자를 호출합니다: CCsvParser.ReadRequiredInt(row.Field(columns.Cell).ToString(), "Review Offset", rowNo, "CELLID") / 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Field(columns.Cell).ToString() / 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Field(columns.Cell) / 지역 변수를 선언합니다: var cellId = CCsvParser.ReadRequiredInt(row.Field(columns.Cell).ToString(), "Review Offset", rowNo, "CELLID"); / 변수의 초기값을 지정합니다: cellId = CCsvParser.ReadRequiredInt(row.Field(columns.Cell).ToString(), "Review Offset", rowNo, "CELLID")
+L001016 |         var cellId = CCsvParser.ReadRequiredInt(row.Field(columns.Cell).ToString(), "Review Offset", rowNo, "CELLID"); ⟦EOL⟧
+// 해설 L1017: 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Field(columns.Shot).Trim().ToString().ToUpperInvariant() / 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Field(columns.Shot).Trim().ToString() / 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Field(columns.Shot).Trim() / 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Field(columns.Shot) / 지역 변수를 선언합니다: var shotId = row.Field(columns.Shot).Trim().ToString().ToUpperInvariant(); / 변수의 초기값을 지정합니다: shotId = row.Field(columns.Shot).Trim().ToString().ToUpperInvariant()
+L001017 |         var shotId = row.Field(columns.Shot).Trim().ToString().ToUpperInvariant(); ⟦EOL⟧
+// 해설 L1018: 조건에 따라 분기합니다: if (shotId.Length == 0)
+L001018 |         if (shotId.Length == 0) ⟦EOL⟧
+// 해설 L1019: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"Review Offset validation failed. Row {rowNo} / SHOTID cannot be empty.") / 예외를 발생/전달합니다: throw new InvalidDataException($"Review Offset validation failed. Row {rowNo} / SHOTID cannot be empty.");
+L001019 |             throw new InvalidDataException($"Review Offset validation failed. Row {rowNo} / SHOTID cannot be empty."); ⟦EOL⟧
+// 해설 L1020: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(field, NumberStyles.Float, CultureInfo.InvariantCulture, out var value) / 조건에 따라 결과식을 선택합니다: double.TryParse(field, NumberStyles.Float, CultureInfo.InvariantCulture, out var value) ? value : throw new InvalidDataException($"{name} 값이 숫자가 아닙니다: '{field.ToString()}'.")
+L001020 |         static double Number(ReadOnlySpan<char> field, string name) => double.TryParse(field, NumberStyles.Float, ⟦EOL⟧
+// 해설 L1021: 선언·서명/매개변수·접근 조건입니다 · double Number(System.ReadOnlySpan<char>, string)
+L001021 |             CultureInfo.InvariantCulture, out var value) ? value ⟦EOL⟧
+// 해설 L1022: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"{name} 값이 숫자가 아닙니다: '{field.ToString()}'.") / 함수·델리게이트 또는 객체 생성자를 호출합니다: field.ToString() / 예외를 발생/전달합니다: throw new InvalidDataException($"{name} 값이 숫자가 아닙니다: '{field.ToString()}'.")
+L001022 |             : throw new InvalidDataException($"{name} 값이 숫자가 아닙니다: '{field.ToString()}'."); ⟦EOL⟧
+// 해설 L1023: 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(row.Field(columns.X), "REVIEWOFFSETX") / 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Field(columns.X) / 지역 변수를 선언합니다: var offsetX = Number(row.Field(columns.X), "REVIEWOFFSETX"); / 변수의 초기값을 지정합니다: offsetX = Number(row.Field(columns.X), "REVIEWOFFSETX")
+L001023 |         var offsetX = Number(row.Field(columns.X), "REVIEWOFFSETX"); ⟦EOL⟧
+// 해설 L1024: 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(row.Field(columns.Y), "REVIEWOFFSETY") / 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Field(columns.Y) / 지역 변수를 선언합니다: var offsetY = Number(row.Field(columns.Y), "REVIEWOFFSETY"); / 변수의 초기값을 지정합니다: offsetY = Number(row.Field(columns.Y), "REVIEWOFFSETY")
+L001024 |         var offsetY = Number(row.Field(columns.Y), "REVIEWOFFSETY"); ⟦EOL⟧
+// 해설 L1025: 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Field(columns.Space).Trim() / 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Field(columns.Space) / 지역 변수를 선언합니다: var spaceText = row.Field(columns.Space).Trim(); / 변수의 초기값을 지정합니다: spaceText = row.Field(columns.Space).Trim()
+L001025 |         var spaceText = row.Field(columns.Space).Trim(); ⟦EOL⟧
+// 해설 L1026: 함수·델리게이트 또는 객체 생성자를 호출합니다: spaceText.ToString().ToUpperInvariant() / 함수·델리게이트 또는 객체 생성자를 호출합니다: spaceText.ToString() / 지역 변수를 선언합니다: var space = spaceText switch { "SCANNER" => "SCANNER", "DESIGN" => "DESIGN", _ => spaceText.ToString().ToUpperInvariant() }; / 값별 결과식을 선택합니다: spaceText switch { "SCANNER" => "SCANNER", "DESIGN" => "DESIGN", _ => spaceText.ToString().ToUpperInvariant() } / 변수의 초기값을 지정합니다: space = spaceText switch { "SCANNER" => "SCANNER", "DESIGN" => "DESIGN", _ => spaceText.ToString().ToUpperInvariant() }
+L001026 |         var space = spaceText switch { "SCANNER" => "SCANNER", "DESIGN" => "DESIGN", _ => spaceText.ToString().ToUpperInvariant() }; ⟦EOL⟧
+// 해설 L1027: 조건에 따라 분기합니다: if (space is not ("" or "SCANNER" or "DESIGN"))
+L001027 |         if (space is not ("" or "SCANNER" or "DESIGN")) ⟦EOL⟧
+// 해설 L1028: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"Review Offset row {rowNo}: invalid COORDINATE_SPACE {space}.") / 예외를 발생/전달합니다: throw new InvalidDataException($"Review Offset row {rowNo}: invalid COORDINATE_SPACE {space}.");
+L001028 |             throw new InvalidDataException($"Review Offset row {rowNo}: invalid COORDINATE_SPACE {space}."); ⟦EOL⟧
+// 해설 L1029: 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Field(columns.State).Trim() / 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Field(columns.State) / 지역 변수를 선언합니다: var stateText = row.Field(columns.State).Trim(); / 변수의 초기값을 지정합니다: stateText = row.Field(columns.State).Trim()
+L001029 |         var stateText = row.Field(columns.State).Trim(); ⟦EOL⟧
+// 해설 L1030: 함수·델리게이트 또는 객체 생성자를 호출합니다: stateText.ToString().ToUpperInvariant() / 함수·델리게이트 또는 객체 생성자를 호출합니다: stateText.ToString() / 지역 변수를 선언합니다: var state = stateText switch { "MEASURED" => "MEASURED", "INITIALIZED" => "INITIALIZED", _ => stateText.ToString().ToUpperInvariant() }; / 값별 결과식을 선택합니다: stateText switch { "MEASURED" => "MEASURED", "INITIALIZED" => "INITIALIZED", _ => stateText.ToString().ToUpperInvariant() } / 변수의 초기값을 지정합니다: state = stateText switch { "MEASURED" => "MEASURED", "INITIALIZED" => "INITIALIZED", _ => stateText.ToString().
+L001030 |         var state = stateText switch { "MEASURED" => "MEASURED", "INITIALIZED" => "INITIALIZED", _ => stateText.ToString().ToUpperInvariant() }; ⟦EOL⟧
+// 해설 L1031: 조건에 따라 분기합니다: if (state is not ("" or "MEASURED" or "INITIALIZED"))
+L001031 |         if (state is not ("" or "MEASURED" or "INITIALIZED")) ⟦EOL⟧
+// 해설 L1032: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"Review Offset row {rowNo}: invalid MEASUREMENT_STATE {state}.") / 예외를 발생/전달합니다: throw new InvalidDataException($"Review Offset row {rowNo}: invalid MEASUREMENT_STATE {state}.");
+L001032 |             throw new InvalidDataException($"Review Offset row {rowNo}: invalid MEASUREMENT_STATE {state}."); ⟦EOL⟧
+// 해설 L1033: 조건에 따라 분기합니다: if (state == "INITIALIZED" && (offsetX != 0 || offsetY != 0))
+L001033 |         if (state == "INITIALIZED" && (offsetX != 0 || offsetY != 0)) ⟦EOL⟧
+// 해설 L1034: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"Review Offset row {rowNo}: 초기화된 측정 Offset은 X/Y 모두 0이어야 합니다.") / 예외를 발생/전달합니다: throw new InvalidDataException($"Review Offset row {rowNo}: 초기화된 측정 Offset은 X/Y 모두 0이어야 합니다.");
+L001034 |             throw new InvalidDataException($"Review Offset row {rowNo}: 초기화된 측정 Offset은 X/Y 모두 0이어야 합니다."); ⟦EOL⟧
+// 해설 L1035: 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Field(columns.InitializedAt).Trim() / 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Field(columns.InitializedAt) / 지역 변수를 선언합니다: var initializedAtText = row.Field(columns.InitializedAt).Trim(); / 변수의 초기값을 지정합니다: initializedAtText = row.Field(columns.InitializedAt).Trim()
+L001035 |         var initializedAtText = row.Field(columns.InitializedAt).Trim(); ⟦EOL⟧
+// 해설 L1036: 지역 변수를 선언합니다: DateTimeOffset? initializedAt = null; / 변수의 초기값을 지정합니다: initializedAt = null
+L001036 |         DateTimeOffset? initializedAt = null; ⟦EOL⟧
+// 해설 L1037: 조건에 따라 분기합니다: if (initializedAtText.Length > 0)
+L001037 |         if (initializedAtText.Length > 0) ⟦EOL⟧
+// 해설 L1038: 구문 블록 경계입니다 · 소속 ToOffsetRow.
 L001038 |         { ⟦EOL⟧
-// 해설 L1039: 값을 대상에 대입합니다: ["CELLID"] = row.CellId.ToString(CultureInfo.InvariantCulture) / 함수·델리게이트 또는 객체 생성자를 호출합니다: row.CellId.ToString(CultureInfo.InvariantCulture)
-L001039 |             ["CELLID"] = row.CellId.ToString(CultureInfo.InvariantCulture), ⟦EOL⟧
-// 해설 L1040: 값을 대상에 대입합니다: ["SHOTID"] = row.ShotId
-L001040 |             ["SHOTID"] = row.ShotId, ⟦EOL⟧
-// 해설 L1041: 값을 대상에 대입합니다: ["REVIEWOFFSETX"] = FormatDouble(row.ReviewOffsetX) / 함수·델리게이트 또는 객체 생성자를 호출합니다: FormatDouble(row.ReviewOffsetX)
-L001041 |             ["REVIEWOFFSETX"] = FormatDouble(row.ReviewOffsetX), ⟦EOL⟧
-// 해설 L1042: 값을 대상에 대입합니다: ["REVIEWOFFSETY"] = FormatDouble(row.ReviewOffsetY) / 함수·델리게이트 또는 객체 생성자를 호출합니다: FormatDouble(row.ReviewOffsetY)
-L001042 |             ["REVIEWOFFSETY"] = FormatDouble(row.ReviewOffsetY), ⟦EOL⟧
-// 해설 L1043: 값을 대상에 대입합니다: ["COORDINATE_SPACE"] = row.IsDesignCoordinate ? "DESIGN" : "SCANNER" / 조건에 따라 결과식을 선택합니다: row.IsDesignCoordinate ? "DESIGN" : "SCANNER"
-L001043 |             ["COORDINATE_SPACE"] = row.IsDesignCoordinate ? "DESIGN" : "SCANNER", ⟦EOL⟧
-// 해설 L1044: 값을 대상에 대입합니다: ["MEASUREMENT_STATE"] = row.IsMeasurementOffsetInitialized ? "INITIALIZED" : "MEASURED" / 조건에 따라 결과식을 선택합니다: row.IsMeasurementOffsetInitialized ? "INITIALIZED" : "MEASURED"
-L001044 |             ["MEASUREMENT_STATE"] = row.IsMeasurementOffsetInitialized ? "INITIALIZED" : "MEASURED", ⟦EOL⟧
-// 해설 L1045: 값을 대상에 대입합니다: ["MEASUREMENT_INITIALIZED_AT"] = row.IsMeasurementOffsetInitialized ? row.MeasurementInitializedAt?.ToString("O", CultureInfo.InvariantCulture) ?? "" : "" / 함수·델리게이트 또는 객체 생성자를 호출합니다: .ToString("O", CultureInfo.InvariantCulture) / 조건에 따라 결과식을 선택합니다: row.IsMeasurementOffsetInitialized ? row.MeasurementInitializedAt?.ToString("O", CultureInfo.InvariantCulture) ?? "" : ""
-L001045 |             ["MEASUREMENT_INITIALIZED_AT"] = row.IsMeasurementOffsetInitialized ? row.MeasurementInitializedAt?.ToString("O", CultureInfo.InvariantCulture) ?? "" : "" ⟦EOL⟧
-// 해설 L1046: 구문 블록 경계입니다 · 소속 ToCsvRow.
-L001046 |         }; ⟦EOL⟧
-// 해설 L1047: 구문 블록 경계입니다 · 소속 ToCsvRow.
-L001047 |     } ⟦EOL⟧
-L001048 |  ⟦EOL⟧
-// 해설 L1049: 선언·서명/매개변수·접근 조건입니다 · System.DateTimeOffset? Drilling.File.ReviewOffset.CReviewOffsetFile.TryParseSavedAt(string)
-L001049 |     private static DateTimeOffset? TryParseSavedAt(string fileName) ⟦EOL⟧
-// 해설 L1050: 구문 블록 경계입니다 · 소속 TryParseSavedAt.
-L001050 |     { ⟦EOL⟧
-// 해설 L1051: 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetFileNameWithoutExtension(fileName) / 지역 변수를 선언합니다: var name = Path.GetFileNameWithoutExtension(fileName); / 변수의 초기값을 지정합니다: name = Path.GetFileNameWithoutExtension(fileName)
-L001051 |         var name = Path.GetFileNameWithoutExtension(fileName); ⟦EOL⟧
-// 해설 L1052: 지역 변수를 선언합니다: var marker = "_reviewoffset"; / 변수의 초기값을 지정합니다: marker = "_reviewoffset"
-L001052 |         var marker = "_reviewoffset"; ⟦EOL⟧
-// 해설 L1053: 함수·델리게이트 또는 객체 생성자를 호출합니다: name.EndsWith(marker, StringComparison.OrdinalIgnoreCase) / 조건에 따라 분기합니다: if (name.EndsWith(marker, StringComparison.OrdinalIgnoreCase))
-L001053 |         if (name.EndsWith(marker, StringComparison.OrdinalIgnoreCase)) ⟦EOL⟧
-// 해설 L1054: 구문 블록 경계입니다 · 소속 TryParseSavedAt.
-L001054 |         { ⟦EOL⟧
-// 해설 L1055: 값을 대상에 대입합니다: name = name[..^marker.Length]
-L001055 |             name = name[..^marker.Length]; ⟦EOL⟧
-// 해설 L1056: 구문 블록 경계입니다 · 소속 TryParseSavedAt.
-L001056 |         } ⟦EOL⟧
-L001057 |  ⟦EOL⟧
-// 해설 L1058: 함수·델리게이트 또는 객체 생성자를 호출합니다: DateTimeOffset.TryParseExact( name, "yyyyMMdd_HHmmss_fff", CultureInfo.InvariantCulture, DateTimeStyles.AssumeLocal, out var savedAt) / 조건에 따라 결과식을 선택합니다: DateTimeOffset.TryParseExact( name, "yyyyMMdd_HHmmss_fff", CultureInfo.InvariantCulture, DateTimeStyles.AssumeLocal, out var savedAt) ? savedAt : null / 호출자에게 값 또는 제어를 반환합니다: return DateTimeOffset.TryParseExact( name, "yyyyMMdd_HHmmss_fff", CultureInfo.InvariantCulture, DateTimeStyles.AssumeLocal, out var savedAt) ? savedAt : null;
-L001058 |         return DateTimeOffset.TryParseExact( ⟦EOL⟧
-// 해설 L1059: 선언·서명/매개변수·접근 조건입니다 · System.DateTimeOffset? Drilling.File.ReviewOffset.CReviewOffsetFile.TryParseSavedAt(string)
-L001059 |             name, ⟦EOL⟧
-// 해설 L1060: 선언·서명/매개변수·접근 조건입니다 · System.DateTimeOffset? Drilling.File.ReviewOffset.CReviewOffsetFile.TryParseSavedAt(string)
-L001060 |             "yyyyMMdd_HHmmss_fff", ⟦EOL⟧
-// 해설 L1061: 선언·서명/매개변수·접근 조건입니다 · System.DateTimeOffset? Drilling.File.ReviewOffset.CReviewOffsetFile.TryParseSavedAt(string)
-L001061 |             CultureInfo.InvariantCulture, ⟦EOL⟧
-// 해설 L1062: 선언·서명/매개변수·접근 조건입니다 · System.DateTimeOffset? Drilling.File.ReviewOffset.CReviewOffsetFile.TryParseSavedAt(string)
-L001062 |             DateTimeStyles.AssumeLocal, ⟦EOL⟧
-// 해설 L1063: 선언·서명/매개변수·접근 조건입니다 · System.DateTimeOffset? Drilling.File.ReviewOffset.CReviewOffsetFile.TryParseSavedAt(string)
-L001063 |             out var savedAt) ⟦EOL⟧
-// 해설 L1064: 선언·서명/매개변수·접근 조건입니다 · System.DateTimeOffset? Drilling.File.ReviewOffset.CReviewOffsetFile.TryParseSavedAt(string)
-L001064 |                 ? savedAt ⟦EOL⟧
-// 해설 L1065: 선언·서명/매개변수·접근 조건입니다 · System.DateTimeOffset? Drilling.File.ReviewOffset.CReviewOffsetFile.TryParseSavedAt(string)
-L001065 |                 : null; ⟦EOL⟧
-// 해설 L1066: 구문 블록 경계입니다 · 소속 TryParseSavedAt.
-L001066 |     } ⟦EOL⟧
-L001067 |  ⟦EOL⟧
-// 해설 L1068: 선언·서명/매개변수·접근 조건입니다 · string Drilling.File.ReviewOffset.CReviewOffsetFile.NormalizeRecipeId(string)
-L001068 |     private static string NormalizeRecipeId(string value) ⟦EOL⟧
-// 해설 L1069: 구문 블록 경계입니다 · 소속 NormalizeRecipeId.
-L001069 |     { ⟦EOL⟧
-// 해설 L1070: 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetFileNameWithoutExtension(value?.Trim() ?? "") / 함수·델리게이트 또는 객체 생성자를 호출합니다: .Trim() / 호출자에게 값 또는 제어를 반환합니다: return Path.GetFileNameWithoutExtension(value?.Trim() ?? "");
-L001070 |         return Path.GetFileNameWithoutExtension(value?.Trim() ?? ""); ⟦EOL⟧
-// 해설 L1071: 구문 블록 경계입니다 · 소속 NormalizeRecipeId.
-L001071 |     } ⟦EOL⟧
-L001072 |  ⟦EOL⟧
-// 해설 L1073: 선언·서명/매개변수·접근 조건입니다 · string Drilling.File.ReviewOffset.CReviewOffsetFile.FormatDouble(double)
-L001073 |     private static string FormatDouble(double value) ⟦EOL⟧
-// 해설 L1074: 구문 블록 경계입니다 · 소속 FormatDouble.
-L001074 |     { ⟦EOL⟧
-// 해설 L1075: 함수·델리게이트 또는 객체 생성자를 호출합니다: value.ToString("0.000000", CultureInfo.InvariantCulture) / 호출자에게 값 또는 제어를 반환합니다: return value.ToString("0.000000", CultureInfo.InvariantCulture);
-L001075 |         return value.ToString("0.000000", CultureInfo.InvariantCulture); ⟦EOL⟧
-// 해설 L1076: 구문 블록 경계입니다 · 소속 FormatDouble.
-L001076 |     } ⟦EOL⟧
-L001077 |  ⟦EOL⟧
-// 해설 L1078: 선언·서명/매개변수·접근 조건입니다 · string Drilling.File.ReviewOffset.CReviewOffsetFile.SanitizeFileName(string)
-L001078 |     private static string SanitizeFileName(string value) ⟦EOL⟧
-// 해설 L1079: 구문 블록 경계입니다 · 소속 SanitizeFileName.
-L001079 |     { ⟦EOL⟧
-// 해설 L1080: 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetInvalidFileNameChars() / 지역 변수를 선언합니다: var invalidChars = Path.GetInvalidFileNameChars(); / 변수의 초기값을 지정합니다: invalidChars = Path.GetInvalidFileNameChars()
-L001080 |         var invalidChars = Path.GetInvalidFileNameChars(); ⟦EOL⟧
-// 해설 L1081: 함수·델리게이트 또는 객체 생성자를 호출합니다: new string(value .Select(character => invalidChars.Contains(character) ? '_' : character) .ToArray()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: value .Select(character => invalidChars.Contains(character) ? '_' : character) .ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: value .Select(character => invalidChars.Contains(character) ? '_' : character) / 지역 변수를 선언합니다: var sanitized = new string(value .Select(character => invalidChars.Contains(character) ? '_' : character) .ToArray()); / 변수의 초기값을 지정합니다: sanitized = new string(value .S
-L001081 |         var sanitized = new string(value ⟦EOL⟧
-// 해설 L1082: 함수·델리게이트 또는 객체 생성자를 호출합니다: invalidChars.Contains(character) / 조건에 따라 결과식을 선택합니다: invalidChars.Contains(character) ? '_' : character
-L001082 |             .Select(character => invalidChars.Contains(character) ? '_' : character) ⟦EOL⟧
-// 해설 L1083: 선언·서명/매개변수·접근 조건입니다 · string Drilling.File.ReviewOffset.CReviewOffsetFile.SanitizeFileName(string)
-L001083 |             .ToArray()); ⟦EOL⟧
+// 해설 L1039: 함수·델리게이트 또는 객체 생성자를 호출합니다: DateTimeOffset.TryParseExact(initializedAtText, "O", CultureInfo.InvariantCulture, DateTimeStyles.None, out var parsedAt) / 조건에 따라 분기합니다: if (state != "INITIALIZED" || !DateTimeOffset.TryParseExact(initializedAtText, "O", CultureInfo.InvariantCulture, DateTimeStyles.None, out var parsedAt))
+L001039 |             if (state != "INITIALIZED" || !DateTimeOffset.TryParseExact(initializedAtText, "O", CultureInfo.InvariantCulture, ⟦EOL⟧
+// 해설 L1040: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_OFFSET_ROW Drilling.File.ReviewOffset.CReviewOffsetFile.ToOffsetRow(Drilling.File.Parser.CCsvParser.CsvCursor, Drilling.File.ReviewOffset.CReviewOffsetFile.OffsetColumns, System
+L001040 |                 DateTimeStyles.None, out var parsedAt)) ⟦EOL⟧
+// 해설 L1041: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"Review Offset row {rowNo}: invalid MEASUREMENT_INITIALIZED_AT.") / 예외를 발생/전달합니다: throw new InvalidDataException($"Review Offset row {rowNo}: invalid MEASUREMENT_INITIALIZED_AT.");
+L001041 |                 throw new InvalidDataException($"Review Offset row {rowNo}: invalid MEASUREMENT_INITIALIZED_AT."); ⟦EOL⟧
+// 해설 L1042: 값을 대상에 대입합니다: initializedAt = parsedAt
+L001042 |             initializedAt = parsedAt; ⟦EOL⟧
+// 해설 L1043: 구문 블록 경계입니다 · 소속 ToOffsetRow.
+L001043 |         } ⟦EOL⟧
+// 해설 L1044: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_REVIEW_OFFSET_ROW(cellId, shotId, offsetX, offsetY) { IsDesignCoordinate = space == "DESIGN", IsMeasurementOffsetInitialized = state == "INITIALIZED", MeasurementInitializedAt = state == "INITIALIZED" ? initialize… / 호출자에게 값 또는 제어를 반환합니다: return new ST_REVIEW_OFFSET_ROW(cellId, shotId, offsetX, offsetY) { IsDesignCoordinate = space == "DESIGN", IsMeasurementOffsetInitialized = state == "INITIALIZED", MeasurementInitializedAt = state == "INITIALIZED" ? initializedAt
+L001044 |         return new ST_REVIEW_OFFSET_ROW(cellId, shotId, offsetX, offsetY) ⟦EOL⟧
+// 해설 L1045: 구문 블록 경계입니다 · 소속 ToOffsetRow.
+L001045 |         { ⟦EOL⟧
+// 해설 L1046: 값을 대상에 대입합니다: IsDesignCoordinate = space == "DESIGN"
+L001046 |             IsDesignCoordinate = space == "DESIGN", ⟦EOL⟧
+// 해설 L1047: 값을 대상에 대입합니다: IsMeasurementOffsetInitialized = state == "INITIALIZED"
+L001047 |             IsMeasurementOffsetInitialized = state == "INITIALIZED", ⟦EOL⟧
+// 해설 L1048: 값을 대상에 대입합니다: MeasurementInitializedAt = state == "INITIALIZED" ? initializedAt ?? savedAt : null / 조건에 따라 결과식을 선택합니다: state == "INITIALIZED" ? initializedAt ?? savedAt : null
+L001048 |             MeasurementInitializedAt = state == "INITIALIZED" ? initializedAt ?? savedAt : null ⟦EOL⟧
+// 해설 L1049: 구문 블록 경계입니다 · 소속 ToOffsetRow.
+L001049 |         }; ⟦EOL⟧
+// 해설 L1050: 구문 블록 경계입니다 · 소속 ToOffsetRow.
+L001050 |     } ⟦EOL⟧
+L001051 |  ⟦EOL⟧
+// 해설 L1052: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyDictionary<string, string> Drilling.File.ReviewOffset.CReviewOffsetFile.ToCsvRow(Drilling.Common.Review.ST_REVIEW_OFFSET_ROW)
+L001052 |     private static IReadOnlyDictionary<string, string> ToCsvRow(ST_REVIEW_OFFSET_ROW row) ⟦EOL⟧
+// 해설 L1053: 구문 블록 경계입니다 · 소속 ToCsvRow.
+L001053 |     { ⟦EOL⟧
+// 해설 L1054: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase) { ["CELLID"] = row.CellId.ToString(CultureInfo.InvariantCulture), ["SHOTID"] = row.ShotId, ["REVIEWOFFSETX"] = FormatDouble(row.ReviewOffsetX), ["REVIEWOFF… / 호출자에게 값 또는 제어를 반환합니다: return new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase) { ["CELLID"] = row.CellId.ToString(CultureInfo.InvariantCulture), ["SHOTID"] = row.ShotId, ["REVIEWOFFSETX"] = FormatDouble(row.ReviewOffsetX), ["REVIEWOFFSET
+L001054 |         return new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase) ⟦EOL⟧
+// 해설 L1055: 구문 블록 경계입니다 · 소속 ToCsvRow.
+L001055 |         { ⟦EOL⟧
+// 해설 L1056: 값을 대상에 대입합니다: ["CELLID"] = row.CellId.ToString(CultureInfo.InvariantCulture) / 함수·델리게이트 또는 객체 생성자를 호출합니다: row.CellId.ToString(CultureInfo.InvariantCulture)
+L001056 |             ["CELLID"] = row.CellId.ToString(CultureInfo.InvariantCulture), ⟦EOL⟧
+// 해설 L1057: 값을 대상에 대입합니다: ["SHOTID"] = row.ShotId
+L001057 |             ["SHOTID"] = row.ShotId, ⟦EOL⟧
+// 해설 L1058: 값을 대상에 대입합니다: ["REVIEWOFFSETX"] = FormatDouble(row.ReviewOffsetX) / 함수·델리게이트 또는 객체 생성자를 호출합니다: FormatDouble(row.ReviewOffsetX)
+L001058 |             ["REVIEWOFFSETX"] = FormatDouble(row.ReviewOffsetX), ⟦EOL⟧
+// 해설 L1059: 값을 대상에 대입합니다: ["REVIEWOFFSETY"] = FormatDouble(row.ReviewOffsetY) / 함수·델리게이트 또는 객체 생성자를 호출합니다: FormatDouble(row.ReviewOffsetY)
+L001059 |             ["REVIEWOFFSETY"] = FormatDouble(row.ReviewOffsetY), ⟦EOL⟧
+// 해설 L1060: 값을 대상에 대입합니다: ["COORDINATE_SPACE"] = row.IsDesignCoordinate ? "DESIGN" : "SCANNER" / 조건에 따라 결과식을 선택합니다: row.IsDesignCoordinate ? "DESIGN" : "SCANNER"
+L001060 |             ["COORDINATE_SPACE"] = row.IsDesignCoordinate ? "DESIGN" : "SCANNER", ⟦EOL⟧
+// 해설 L1061: 값을 대상에 대입합니다: ["MEASUREMENT_STATE"] = row.IsMeasurementOffsetInitialized ? "INITIALIZED" : "MEASURED" / 조건에 따라 결과식을 선택합니다: row.IsMeasurementOffsetInitialized ? "INITIALIZED" : "MEASURED"
+L001061 |             ["MEASUREMENT_STATE"] = row.IsMeasurementOffsetInitialized ? "INITIALIZED" : "MEASURED", ⟦EOL⟧
+// 해설 L1062: 값을 대상에 대입합니다: ["MEASUREMENT_INITIALIZED_AT"] = row.IsMeasurementOffsetInitialized ? row.MeasurementInitializedAt?.ToString("O", CultureInfo.InvariantCulture) ?? "" : "" / 함수·델리게이트 또는 객체 생성자를 호출합니다: .ToString("O", CultureInfo.InvariantCulture) / 조건에 따라 결과식을 선택합니다: row.IsMeasurementOffsetInitialized ? row.MeasurementInitializedAt?.ToString("O", CultureInfo.InvariantCulture) ?? "" : ""
+L001062 |             ["MEASUREMENT_INITIALIZED_AT"] = row.IsMeasurementOffsetInitialized ? row.MeasurementInitializedAt?.ToString("O", CultureInfo.InvariantCulture) ?? "" : "" ⟦EOL⟧
+// 해설 L1063: 구문 블록 경계입니다 · 소속 ToCsvRow.
+L001063 |         }; ⟦EOL⟧
+// 해설 L1064: 구문 블록 경계입니다 · 소속 ToCsvRow.
+L001064 |     } ⟦EOL⟧
+L001065 |  ⟦EOL⟧
+// 해설 L1066: 선언·서명/매개변수·접근 조건입니다 · System.DateTimeOffset? Drilling.File.ReviewOffset.CReviewOffsetFile.TryParseSavedAt(string)
+L001066 |     private static DateTimeOffset? TryParseSavedAt(string fileName) ⟦EOL⟧
+// 해설 L1067: 구문 블록 경계입니다 · 소속 TryParseSavedAt.
+L001067 |     { ⟦EOL⟧
+// 해설 L1068: 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetFileNameWithoutExtension(fileName) / 지역 변수를 선언합니다: var name = Path.GetFileNameWithoutExtension(fileName); / 변수의 초기값을 지정합니다: name = Path.GetFileNameWithoutExtension(fileName)
+L001068 |         var name = Path.GetFileNameWithoutExtension(fileName); ⟦EOL⟧
+// 해설 L1069: 지역 변수를 선언합니다: var marker = "_reviewoffset"; / 변수의 초기값을 지정합니다: marker = "_reviewoffset"
+L001069 |         var marker = "_reviewoffset"; ⟦EOL⟧
+// 해설 L1070: 함수·델리게이트 또는 객체 생성자를 호출합니다: name.EndsWith(marker, StringComparison.OrdinalIgnoreCase) / 조건에 따라 분기합니다: if (name.EndsWith(marker, StringComparison.OrdinalIgnoreCase))
+L001070 |         if (name.EndsWith(marker, StringComparison.OrdinalIgnoreCase)) ⟦EOL⟧
+// 해설 L1071: 구문 블록 경계입니다 · 소속 TryParseSavedAt.
+L001071 |         { ⟦EOL⟧
+// 해설 L1072: 값을 대상에 대입합니다: name = name[..^marker.Length]
+L001072 |             name = name[..^marker.Length]; ⟦EOL⟧
+// 해설 L1073: 구문 블록 경계입니다 · 소속 TryParseSavedAt.
+L001073 |         } ⟦EOL⟧
+L001074 |  ⟦EOL⟧
+// 해설 L1075: 함수·델리게이트 또는 객체 생성자를 호출합니다: DateTimeOffset.TryParseExact( name, "yyyyMMdd_HHmmss_fff", CultureInfo.InvariantCulture, DateTimeStyles.AssumeLocal, out var savedAt) / 조건에 따라 결과식을 선택합니다: DateTimeOffset.TryParseExact( name, "yyyyMMdd_HHmmss_fff", CultureInfo.InvariantCulture, DateTimeStyles.AssumeLocal, out var savedAt) ? savedAt : null / 호출자에게 값 또는 제어를 반환합니다: return DateTimeOffset.TryParseExact( name, "yyyyMMdd_HHmmss_fff", CultureInfo.InvariantCulture, DateTimeStyles.AssumeLocal, out var savedAt) ? savedAt : null;
+L001075 |         return DateTimeOffset.TryParseExact( ⟦EOL⟧
+// 해설 L1076: 선언·서명/매개변수·접근 조건입니다 · System.DateTimeOffset? Drilling.File.ReviewOffset.CReviewOffsetFile.TryParseSavedAt(string)
+L001076 |             name, ⟦EOL⟧
+// 해설 L1077: 선언·서명/매개변수·접근 조건입니다 · System.DateTimeOffset? Drilling.File.ReviewOffset.CReviewOffsetFile.TryParseSavedAt(string)
+L001077 |             "yyyyMMdd_HHmmss_fff", ⟦EOL⟧
+// 해설 L1078: 선언·서명/매개변수·접근 조건입니다 · System.DateTimeOffset? Drilling.File.ReviewOffset.CReviewOffsetFile.TryParseSavedAt(string)
+L001078 |             CultureInfo.InvariantCulture, ⟦EOL⟧
+// 해설 L1079: 선언·서명/매개변수·접근 조건입니다 · System.DateTimeOffset? Drilling.File.ReviewOffset.CReviewOffsetFile.TryParseSavedAt(string)
+L001079 |             DateTimeStyles.AssumeLocal, ⟦EOL⟧
+// 해설 L1080: 선언·서명/매개변수·접근 조건입니다 · System.DateTimeOffset? Drilling.File.ReviewOffset.CReviewOffsetFile.TryParseSavedAt(string)
+L001080 |             out var savedAt) ⟦EOL⟧
+// 해설 L1081: 선언·서명/매개변수·접근 조건입니다 · System.DateTimeOffset? Drilling.File.ReviewOffset.CReviewOffsetFile.TryParseSavedAt(string)
+L001081 |                 ? savedAt ⟦EOL⟧
+// 해설 L1082: 선언·서명/매개변수·접근 조건입니다 · System.DateTimeOffset? Drilling.File.ReviewOffset.CReviewOffsetFile.TryParseSavedAt(string)
+L001082 |                 : null; ⟦EOL⟧
+// 해설 L1083: 구문 블록 경계입니다 · 소속 TryParseSavedAt.
+L001083 |     } ⟦EOL⟧
 L001084 |  ⟦EOL⟧
-// 해설 L1085: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(sanitized) / 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(sanitized) ? "UNLINKED" : sanitized / 호출자에게 값 또는 제어를 반환합니다: return string.IsNullOrWhiteSpace(sanitized) ? "UNLINKED" : sanitized;
-L001085 |         return string.IsNullOrWhiteSpace(sanitized) ? "UNLINKED" : sanitized; ⟦EOL⟧
-// 해설 L1086: 구문 블록 경계입니다 · 소속 SanitizeFileName.
-L001086 |     } ⟦EOL⟧
-// 해설 L1087: 구문 블록 경계입니다.
-L001087 | } ⟦EOL⟧
+// 해설 L1085: 선언·서명/매개변수·접근 조건입니다 · string Drilling.File.ReviewOffset.CReviewOffsetFile.NormalizeRecipeId(string)
+L001085 |     private static string NormalizeRecipeId(string value) ⟦EOL⟧
+// 해설 L1086: 구문 블록 경계입니다 · 소속 NormalizeRecipeId.
+L001086 |     { ⟦EOL⟧
+// 해설 L1087: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeId.FromName(value) / 호출자에게 값 또는 제어를 반환합니다: return CRecipeId.FromName(value);
+L001087 |         return CRecipeId.FromName(value); ⟦EOL⟧
+// 해설 L1088: 구문 블록 경계입니다 · 소속 NormalizeRecipeId.
+L001088 |     } ⟦EOL⟧
+L001089 |  ⟦EOL⟧
+// 해설 L1090: 선언·서명/매개변수·접근 조건입니다 · string Drilling.File.ReviewOffset.CReviewOffsetFile.FormatDouble(double)
+L001090 |     private static string FormatDouble(double value) ⟦EOL⟧
+// 해설 L1091: 구문 블록 경계입니다 · 소속 FormatDouble.
+L001091 |     { ⟦EOL⟧
+// 해설 L1092: 함수·델리게이트 또는 객체 생성자를 호출합니다: value.ToString("0.000000", CultureInfo.InvariantCulture) / 호출자에게 값 또는 제어를 반환합니다: return value.ToString("0.000000", CultureInfo.InvariantCulture);
+L001092 |         return value.ToString("0.000000", CultureInfo.InvariantCulture); ⟦EOL⟧
+// 해설 L1093: 구문 블록 경계입니다 · 소속 FormatDouble.
+L001093 |     } ⟦EOL⟧
+L001094 |  ⟦EOL⟧
+// 해설 L1095: 선언·서명/매개변수·접근 조건입니다 · string Drilling.File.ReviewOffset.CReviewOffsetFile.SanitizeFileName(string)
+L001095 |     private static string SanitizeFileName(string value) ⟦EOL⟧
+// 해설 L1096: 구문 블록 경계입니다 · 소속 SanitizeFileName.
+L001096 |     { ⟦EOL⟧
+// 해설 L1097: 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetInvalidFileNameChars() / 지역 변수를 선언합니다: var invalidChars = Path.GetInvalidFileNameChars(); / 변수의 초기값을 지정합니다: invalidChars = Path.GetInvalidFileNameChars()
+L001097 |         var invalidChars = Path.GetInvalidFileNameChars(); ⟦EOL⟧
+// 해설 L1098: 함수·델리게이트 또는 객체 생성자를 호출합니다: new string(value .Select(character => invalidChars.Contains(character) ? '_' : character) .ToArray()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: value .Select(character => invalidChars.Contains(character) ? '_' : character) .ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: value .Select(character => invalidChars.Contains(character) ? '_' : character) / 지역 변수를 선언합니다: var sanitized = new string(value .Select(character => invalidChars.Contains(character) ? '_' : character) .ToArray()); / 변수의 초기값을 지정합니다: sanitized = new string(value .S
+L001098 |         var sanitized = new string(value ⟦EOL⟧
+// 해설 L1099: 함수·델리게이트 또는 객체 생성자를 호출합니다: invalidChars.Contains(character) / 조건에 따라 결과식을 선택합니다: invalidChars.Contains(character) ? '_' : character
+L001099 |             .Select(character => invalidChars.Contains(character) ? '_' : character) ⟦EOL⟧
+// 해설 L1100: 선언·서명/매개변수·접근 조건입니다 · string Drilling.File.ReviewOffset.CReviewOffsetFile.SanitizeFileName(string)
+L001100 |             .ToArray()); ⟦EOL⟧
+L001101 |  ⟦EOL⟧
+// 해설 L1102: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(sanitized) / 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(sanitized) ? "UNLINKED" : sanitized / 호출자에게 값 또는 제어를 반환합니다: return string.IsNullOrWhiteSpace(sanitized) ? "UNLINKED" : sanitized;
+L001102 |         return string.IsNullOrWhiteSpace(sanitized) ? "UNLINKED" : sanitized; ⟦EOL⟧
+// 해설 L1103: 구문 블록 경계입니다 · 소속 SanitizeFileName.
+L001103 |     } ⟦EOL⟧
+// 해설 L1104: 구문 블록 경계입니다.
+L001104 | } ⟦EOL⟧

@@ -1,0 +1,189 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: Drilling.UI/Popup/CStartupProgressWindow.xaml
+Commit: c685e8bb1d4a6561222c2760cabffde8882a1e21
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: XAML UI 구조·속성·리소스 선언입니다: <Window x:Class="Drilling.UI.Popup.CStartupProgressWindow"
+L000001 | <Window x:Class="Drilling.UI.Popup.CStartupProgressWindow" ⟦EOL⟧
+// 해설 L2: XAML UI 구조·속성·리소스 선언입니다: xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+L000002 |         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" ⟦EOL⟧
+// 해설 L3: XAML UI 구조·속성·리소스 선언입니다: xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+L000003 |         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" ⟦EOL⟧
+// 해설 L4: XAML UI 구조·속성·리소스 선언입니다: Title="Laser Drilling 시작" Width="492" SizeToContent="Height"
+L000004 |         Title="Laser Drilling 시작" Width="492" SizeToContent="Height" ⟦EOL⟧
+// 해설 L5: XAML UI 구조·속성·리소스 선언입니다: WindowStyle="None" ResizeMode="NoResize" WindowStartupLocation="CenterScreen"
+L000005 |         WindowStyle="None" ResizeMode="NoResize" WindowStartupLocation="CenterScreen" ⟦EOL⟧
+// 해설 L6: XAML UI 구조·속성·리소스 선언입니다: Background="White" Foreground="#193650" UseLayoutRounding="True"
+L000006 |         Background="White" Foreground="#193650" UseLayoutRounding="True" ⟦EOL⟧
+// 해설 L7: XAML UI 구조·속성·리소스 선언입니다: FontFamily="Segoe UI, Malgun Gothic" FontSize="14">
+L000007 |         FontFamily="Segoe UI, Malgun Gothic" FontSize="14"> ⟦EOL⟧
+// 해설 L8: XAML UI 구조·속성·리소스 선언입니다: <Window.Resources>
+L000008 |     <Window.Resources> ⟦EOL⟧
+// 해설 L9: XAML UI 구조·속성·리소스 선언입니다: <Style TargetType="TextBlock">
+L000009 |         <Style TargetType="TextBlock"> ⟦EOL⟧
+// 해설 L10: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="VerticalAlignment" Value="Center" />
+L000010 |             <Setter Property="VerticalAlignment" Value="Center" /> ⟦EOL⟧
+// 해설 L11: XAML 요소 범위를 닫습니다.
+L000011 |         </Style> ⟦EOL⟧
+// 해설 L12: XAML 요소 범위를 닫습니다.
+L000012 |     </Window.Resources> ⟦EOL⟧
+// 해설 L13: XAML UI 구조·속성·리소스 선언입니다: <Border BorderThickness="1" BorderBrush="#4C6F91">
+L000013 |     <Border BorderThickness="1" BorderBrush="#4C6F91"> ⟦EOL⟧
+// 해설 L14: XAML UI 구조·속성·리소스 선언입니다: <StackPanel>
+L000014 |         <StackPanel> ⟦EOL⟧
+// 해설 L15: XAML UI 구조·속성·리소스 선언입니다: <Border BorderThickness="0,4,0,0" BorderBrush="#4682B4" Padding="24,16,24,14">
+L000015 |             <Border BorderThickness="0,4,0,0" BorderBrush="#4682B4" Padding="24,16,24,14"> ⟦EOL⟧
+// 해설 L16: XAML UI 구조·속성·리소스 선언입니다: <DockPanel>
+L000016 |                 <DockPanel> ⟦EOL⟧
+// 해설 L17: XAML UI 구조·속성·리소스 선언입니다: <TextBlock x:Name="VersionText" DockPanel.Dock="Right" FontSize="13" Foreground="#526B80" />
+L000017 |                     <TextBlock x:Name="VersionText" DockPanel.Dock="Right" FontSize="13" Foreground="#526B80" /> ⟦EOL⟧
+// 해설 L18: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="A3 LASER DRILLING" FontSize="22" FontWeight="Bold" />
+L000018 |                     <TextBlock Text="A3 LASER DRILLING" FontSize="22" FontWeight="Bold" /> ⟦EOL⟧
+// 해설 L19: XAML 요소 범위를 닫습니다.
+L000019 |                 </DockPanel> ⟦EOL⟧
+// 해설 L20: XAML 요소 범위를 닫습니다.
+L000020 |             </Border> ⟦EOL⟧
+// 해설 L21: XAML UI 구조·속성·리소스 선언입니다: <ItemsControl x:Name="StageList" Margin="16,0">
+L000021 |             <ItemsControl x:Name="StageList" Margin="16,0"> ⟦EOL⟧
+// 해설 L22: XAML UI 구조·속성·리소스 선언입니다: <ItemsControl.ItemTemplate>
+L000022 |                 <ItemsControl.ItemTemplate> ⟦EOL⟧
+// 해설 L23: XAML UI 구조·속성·리소스 선언입니다: <DataTemplate>
+L000023 |                     <DataTemplate> ⟦EOL⟧
+// 해설 L24: XAML UI 구조·속성·리소스 선언입니다: <Border x:Name="Row" Padding="10,0" MinHeight="32" CornerRadius="4">
+L000024 |                         <Border x:Name="Row" Padding="10,0" MinHeight="32" CornerRadius="4"> ⟦EOL⟧
+// 해설 L25: XAML UI 구조·속성·리소스 선언입니다: <DockPanel>
+L000025 |                             <DockPanel> ⟦EOL⟧
+// 해설 L26: XAML UI 구조·속성·리소스 선언입니다: <Grid Width="16" Height="16" Margin="0,0,12,0">
+L000026 |                                 <Grid Width="16" Height="16" Margin="0,0,12,0"> ⟦EOL⟧
+// 해설 L27: XAML UI 구조·속성·리소스 선언입니다: <Ellipse x:Name="Ring" Stroke="#A0B3C4" StrokeThickness="1.5" />
+L000027 |                                     <Ellipse x:Name="Ring" Stroke="#A0B3C4" StrokeThickness="1.5" /> ⟦EOL⟧
+// 해설 L28: XAML UI 구조·속성·리소스 선언입니다: <Ellipse x:Name="Dot" Fill="#17629F" Margin="4" Visibility="Collapsed" />
+L000028 |                                     <Ellipse x:Name="Dot" Fill="#17629F" Margin="4" Visibility="Collapsed" /> ⟦EOL⟧
+// 해설 L29: XAML UI 구조·속성·리소스 선언입니다: <Path x:Name="Check" Data="M 3.5,8 L 7,11.5 12.5,5" Stroke="White"
+L000029 |                                     <Path x:Name="Check" Data="M 3.5,8 L 7,11.5 12.5,5" Stroke="White" ⟦EOL⟧
+// 해설 L30: XAML UI 구조·속성·리소스 선언입니다: StrokeThickness="1.8" StrokeLineJoin="Round" Visibility="Collapsed" />
+L000030 |                                           StrokeThickness="1.8" StrokeLineJoin="Round" Visibility="Collapsed" /> ⟦EOL⟧
+// 해설 L31: XAML UI 구조·속성·리소스 선언입니다: <TextBlock x:Name="Alert" Text="!" FontWeight="Bold" Foreground="White"
+L000031 |                                     <TextBlock x:Name="Alert" Text="!" FontWeight="Bold" Foreground="White" ⟦EOL⟧
+// 해설 L32: XAML UI 구조·속성·리소스 선언입니다: FontSize="12" HorizontalAlignment="Center" Visibility="Collapsed" />
+L000032 |                                                FontSize="12" HorizontalAlignment="Center" Visibility="Collapsed" /> ⟦EOL⟧
+// 해설 L33: XAML 요소 범위를 닫습니다.
+L000033 |                                 </Grid> ⟦EOL⟧
+// 해설 L34: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock x:Name="StateText" DockPanel.Dock="Right" Text="{Binding Status}"
+L000034 |                                 <TextBlock x:Name="StateText" DockPanel.Dock="Right" Text="{Binding Status}" ⟦EOL⟧
+// 해설 L35: XAML UI 구조·속성·리소스 선언입니다: FontSize="13" Margin="12,0,0,0" Foreground="#667A8B" />
+L000035 |                                            FontSize="13" Margin="12,0,0,0" Foreground="#667A8B" /> ⟦EOL⟧
+// 해설 L36: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock x:Name="NameText" Text="{Binding Name}" Foreground="#536B80"
+L000036 |                                 <TextBlock x:Name="NameText" Text="{Binding Name}" Foreground="#536B80" ⟦EOL⟧
+// 해설 L37: XAML UI 구조·속성·리소스 선언입니다: TextWrapping="Wrap" />
+L000037 |                                            TextWrapping="Wrap" /> ⟦EOL⟧
+// 해설 L38: XAML 요소 범위를 닫습니다.
+L000038 |                             </DockPanel> ⟦EOL⟧
+// 해설 L39: XAML 요소 범위를 닫습니다.
+L000039 |                         </Border> ⟦EOL⟧
+// 해설 L40: XAML UI 구조·속성·리소스 선언입니다: <DataTemplate.Triggers>
+L000040 |                         <DataTemplate.Triggers> ⟦EOL⟧
+// 해설 L41: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataTrigger Binding="{Binding Running}" Value="True">
+L000041 |                             <DataTrigger Binding="{Binding Running}" Value="True"> ⟦EOL⟧
+// 해설 L42: XAML UI 구조·속성·리소스 선언입니다: <Setter TargetName="Row" Property="Background" Value="#E6F1FB" />
+L000042 |                                 <Setter TargetName="Row" Property="Background" Value="#E6F1FB" /> ⟦EOL⟧
+// 해설 L43: XAML UI 구조·속성·리소스 선언입니다: <Setter TargetName="Ring" Property="Stroke" Value="#17629F" />
+L000043 |                                 <Setter TargetName="Ring" Property="Stroke" Value="#17629F" /> ⟦EOL⟧
+// 해설 L44: XAML UI 구조·속성·리소스 선언입니다: <Setter TargetName="Dot" Property="Visibility" Value="Visible" />
+L000044 |                                 <Setter TargetName="Dot" Property="Visibility" Value="Visible" /> ⟦EOL⟧
+// 해설 L45: XAML UI 구조·속성·리소스 선언입니다: <Setter TargetName="NameText" Property="Foreground" Value="#134D7E" />
+L000045 |                                 <Setter TargetName="NameText" Property="Foreground" Value="#134D7E" /> ⟦EOL⟧
+// 해설 L46: XAML UI 구조·속성·리소스 선언입니다: <Setter TargetName="NameText" Property="FontWeight" Value="Bold" />
+L000046 |                                 <Setter TargetName="NameText" Property="FontWeight" Value="Bold" /> ⟦EOL⟧
+// 해설 L47: XAML UI 구조·속성·리소스 선언입니다: <Setter TargetName="StateText" Property="Foreground" Value="#17629F" />
+L000047 |                                 <Setter TargetName="StateText" Property="Foreground" Value="#17629F" /> ⟦EOL⟧
+// 해설 L48: XAML 요소 범위를 닫습니다.
+L000048 |                             </DataTrigger> ⟦EOL⟧
+// 해설 L49: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataTrigger Binding="{Binding Completed}" Value="True">
+L000049 |                             <DataTrigger Binding="{Binding Completed}" Value="True"> ⟦EOL⟧
+// 해설 L50: XAML UI 구조·속성·리소스 선언입니다: <Setter TargetName="Ring" Property="Stroke" Value="#2E8B57" />
+L000050 |                                 <Setter TargetName="Ring" Property="Stroke" Value="#2E8B57" /> ⟦EOL⟧
+// 해설 L51: XAML UI 구조·속성·리소스 선언입니다: <Setter TargetName="Ring" Property="Fill" Value="#2E8B57" />
+L000051 |                                 <Setter TargetName="Ring" Property="Fill" Value="#2E8B57" /> ⟦EOL⟧
+// 해설 L52: XAML UI 구조·속성·리소스 선언입니다: <Setter TargetName="Check" Property="Visibility" Value="Visible" />
+L000052 |                                 <Setter TargetName="Check" Property="Visibility" Value="Visible" /> ⟦EOL⟧
+// 해설 L53: XAML UI 구조·속성·리소스 선언입니다: <Setter TargetName="NameText" Property="Foreground" Value="#193650" />
+L000053 |                                 <Setter TargetName="NameText" Property="Foreground" Value="#193650" /> ⟦EOL⟧
+// 해설 L54: XAML UI 구조·속성·리소스 선언입니다: <Setter TargetName="StateText" Property="Foreground" Value="#1F6E42" />
+L000054 |                                 <Setter TargetName="StateText" Property="Foreground" Value="#1F6E42" /> ⟦EOL⟧
+// 해설 L55: XAML 요소 범위를 닫습니다.
+L000055 |                             </DataTrigger> ⟦EOL⟧
+// 해설 L56: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataTrigger Binding="{Binding Warning}" Value="True">
+L000056 |                             <DataTrigger Binding="{Binding Warning}" Value="True"> ⟦EOL⟧
+// 해설 L57: XAML UI 구조·속성·리소스 선언입니다: <Setter TargetName="Ring" Property="Stroke" Value="#A96000" />
+L000057 |                                 <Setter TargetName="Ring" Property="Stroke" Value="#A96000" /> ⟦EOL⟧
+// 해설 L58: XAML UI 구조·속성·리소스 선언입니다: <Setter TargetName="Ring" Property="Fill" Value="#A96000" />
+L000058 |                                 <Setter TargetName="Ring" Property="Fill" Value="#A96000" /> ⟦EOL⟧
+// 해설 L59: XAML UI 구조·속성·리소스 선언입니다: <Setter TargetName="Check" Property="Visibility" Value="Collapsed" />
+L000059 |                                 <Setter TargetName="Check" Property="Visibility" Value="Collapsed" /> ⟦EOL⟧
+// 해설 L60: XAML UI 구조·속성·리소스 선언입니다: <Setter TargetName="Alert" Property="Visibility" Value="Visible" />
+L000060 |                                 <Setter TargetName="Alert" Property="Visibility" Value="Visible" /> ⟦EOL⟧
+// 해설 L61: XAML UI 구조·속성·리소스 선언입니다: <Setter TargetName="StateText" Property="Foreground" Value="#914A00" />
+L000061 |                                 <Setter TargetName="StateText" Property="Foreground" Value="#914A00" /> ⟦EOL⟧
+// 해설 L62: XAML UI 구조·속성·리소스 선언입니다: <Setter TargetName="Row" Property="Background" Value="#FFF5DE" />
+L000062 |                                 <Setter TargetName="Row" Property="Background" Value="#FFF5DE" /> ⟦EOL⟧
+// 해설 L63: XAML 요소 범위를 닫습니다.
+L000063 |                             </DataTrigger> ⟦EOL⟧
+// 해설 L64: XAML 요소 범위를 닫습니다.
+L000064 |                         </DataTemplate.Triggers> ⟦EOL⟧
+// 해설 L65: XAML 요소 범위를 닫습니다.
+L000065 |                     </DataTemplate> ⟦EOL⟧
+// 해설 L66: XAML 요소 범위를 닫습니다.
+L000066 |                 </ItemsControl.ItemTemplate> ⟦EOL⟧
+// 해설 L67: XAML 요소 범위를 닫습니다.
+L000067 |             </ItemsControl> ⟦EOL⟧
+// 해설 L68: XAML UI 구조·속성·리소스 선언입니다: <StackPanel Margin="24,16,24,18">
+L000068 |             <StackPanel Margin="24,16,24,18"> ⟦EOL⟧
+// 해설 L69: XAML UI 구조·속성·리소스 선언입니다: <DockPanel Margin="0,0,0,7">
+L000069 |                 <DockPanel Margin="0,0,0,7"> ⟦EOL⟧
+// 해설 L70: XAML UI 구조·속성·리소스 선언입니다: <TextBlock x:Name="PercentText" DockPanel.Dock="Right" Margin="12,0,0,0" Text="0%"
+L000070 |                     <TextBlock x:Name="PercentText" DockPanel.Dock="Right" Margin="12,0,0,0" Text="0%" ⟦EOL⟧
+// 해설 L71: XAML UI 구조·속성·리소스 선언입니다: Foreground="#17629F" FontWeight="Bold" FontSize="17" />
+L000071 |                                Foreground="#17629F" FontWeight="Bold" FontSize="17" /> ⟦EOL⟧
+// 해설 L72: XAML UI 구조·속성·리소스 선언입니다: <TextBlock x:Name="DetailText" Text="프로그램을 시작하고 있습니다."
+L000072 |                     <TextBlock x:Name="DetailText" Text="프로그램을 시작하고 있습니다." ⟦EOL⟧
+// 해설 L73: XAML UI 구조·속성·리소스 선언입니다: FontWeight="SemiBold" TextWrapping="Wrap" />
+L000073 |                                FontWeight="SemiBold" TextWrapping="Wrap" /> ⟦EOL⟧
+// 해설 L74: XAML 요소 범위를 닫습니다.
+L000074 |                 </DockPanel> ⟦EOL⟧
+// 해설 L75: XAML UI 구조·속성·리소스 선언입니다: <ProgressBar x:Name="StageProgress" Height="8" Background="#E0EAF2" Foreground="#4682B4"
+L000075 |                 <ProgressBar x:Name="StageProgress" Height="8" Background="#E0EAF2" Foreground="#4682B4" ⟦EOL⟧
+// 해설 L76: XAML UI 구조·속성·리소스 선언입니다: AutomationProperties.Name="시작 진행률">
+L000076 |                              AutomationProperties.Name="시작 진행률"> ⟦EOL⟧
+// 해설 L77: XAML UI 구조·속성·리소스 선언입니다: <ProgressBar.Template>
+L000077 |                     <ProgressBar.Template> ⟦EOL⟧
+// 해설 L78: XAML UI 구조·속성·리소스 선언입니다: <ControlTemplate TargetType="ProgressBar">
+L000078 |                         <ControlTemplate TargetType="ProgressBar"> ⟦EOL⟧
+// 해설 L79: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Grid x:Name="PART_Track" Background="{TemplateBinding Background}">
+L000079 |                             <Grid x:Name="PART_Track" Background="{TemplateBinding Background}"> ⟦EOL⟧
+// 해설 L80: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Border x:Name="PART_Indicator" HorizontalAlignment="Left" Background="{TemplateBinding Foreground}" />
+L000080 |                                 <Border x:Name="PART_Indicator" HorizontalAlignment="Left" Background="{TemplateBinding Foreground}" /> ⟦EOL⟧
+// 해설 L81: XAML 요소 범위를 닫습니다.
+L000081 |                             </Grid> ⟦EOL⟧
+// 해설 L82: XAML 요소 범위를 닫습니다.
+L000082 |                         </ControlTemplate> ⟦EOL⟧
+// 해설 L83: XAML 요소 범위를 닫습니다.
+L000083 |                     </ProgressBar.Template> ⟦EOL⟧
+// 해설 L84: XAML 요소 범위를 닫습니다.
+L000084 |                 </ProgressBar> ⟦EOL⟧
+// 해설 L85: XAML UI 구조·속성·리소스 선언입니다: <DockPanel Margin="0,8,0,0" TextElement.Foreground="#526B80" TextElement.FontSize="13">
+L000085 |                 <DockPanel Margin="0,8,0,0" TextElement.Foreground="#526B80" TextElement.FontSize="13"> ⟦EOL⟧
+// 해설 L86: XAML UI 구조·속성·리소스 선언입니다: <TextBlock x:Name="ElapsedText" DockPanel.Dock="Right" Text="경과 시간  00:00:00" />
+L000086 |                     <TextBlock x:Name="ElapsedText" DockPanel.Dock="Right" Text="경과 시간  00:00:00" /> ⟦EOL⟧
+// 해설 L87: XAML UI 구조·속성·리소스 선언입니다: <TextBlock x:Name="CountText" />
+L000087 |                     <TextBlock x:Name="CountText" /> ⟦EOL⟧
+// 해설 L88: XAML 요소 범위를 닫습니다.
+L000088 |                 </DockPanel> ⟦EOL⟧
+// 해설 L89: XAML 요소 범위를 닫습니다.
+L000089 |             </StackPanel> ⟦EOL⟧
+// 해설 L90: XAML 요소 범위를 닫습니다.
+L000090 |         </StackPanel> ⟦EOL⟧
+// 해설 L91: XAML 요소 범위를 닫습니다.
+L000091 |     </Border> ⟦EOL⟧
+// 해설 L92: XAML 요소 범위를 닫습니다.
+L000092 | </Window> ⟦EOL⟧

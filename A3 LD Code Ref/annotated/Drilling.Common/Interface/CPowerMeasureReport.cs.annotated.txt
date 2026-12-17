@@ -1,0 +1,60 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: Drilling.Common/Interface/CPowerMeasureReport.cs
+Commit: c685e8bb1d4a6561222c2760cabffde8882a1e21
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.Common.Interface;
+L000001 | namespace Drilling.Common.Interface; ⟦EOL⟧
+L000002 |  ⟦EOL⟧
+// 해설 L3: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000003 | /// <summary>Run-level event. Sequence is local to lifecycle rows, separate from per-head evidence.</summary> ⟦EOL⟧
+// 해설 L4: 타입의 구조/상속 선언입니다: public sealed record ST_POWER_MEASURE_LIFECYCLE(long Sequence, DateTimeOffset AtUtc, string Event, string Detail);
+L000004 | public sealed record ST_POWER_MEASURE_LIFECYCLE(long Sequence, DateTimeOffset AtUtc, string Event, string Detail); ⟦EOL⟧
+L000005 |  ⟦EOL⟧
+// 해설 L6: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000006 | /// <summary>Measurement snapshot, with lifecycle information for the unified log.</summary> ⟦EOL⟧
+// 해설 L7: 타입의 구조/상속 선언입니다: public sealed record ST_POWER_MEASURE_REPORT(string RecipeId, string Origin, DateTimeOffset StartedAt,
+L000007 | public sealed record ST_POWER_MEASURE_REPORT(string RecipeId, string Origin, DateTimeOffset StartedAt, ⟦EOL⟧
+// 해설 L8: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000008 |     DateTimeOffset FinishedAt, ST_POWER_MEASURE_SNAPSHOT Snapshot, IReadOnlyDictionary<int, bool> Simulation) ⟦EOL⟧
+// 해설 L9: 구문 블록 경계입니다.
+L000009 | { ⟦EOL⟧
+// 해설 L10: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Interface.ST_POWER_MEASURE_REPORT.Source
+L000010 |     public string Source { get; init; } = "POWER_MEASURE_RUN"; ⟦EOL⟧
+// 해설 L11: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Interface.ST_POWER_MEASURE_REPORT.ExecutionMode
+L000011 |     public string ExecutionMode { get; init; } = ""; ⟦EOL⟧
+// 해설 L12: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Interface.ST_POWER_MEASURE_REPORT.Trigger
+L000012 |     public string Trigger { get; init; } = ""; ⟦EOL⟧
+// 해설 L13: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Interface.ST_POWER_MEASURE_REPORT.IncludeHeadResults
+L000013 |     public bool IncludeHeadResults { get; init; } = true; ⟦EOL⟧
+// 해설 L14: 함수·델리게이트 또는 객체 생성자를 호출합니다: Array.Empty<ST_POWER_MEASURE_LIFECYCLE>()
+L000014 |     public IReadOnlyList<ST_POWER_MEASURE_LIFECYCLE> Lifecycle { get; init; } = Array.Empty<ST_POWER_MEASURE_LIFECYCLE>(); ⟦EOL⟧
+// 해설 L15: 구문 블록 경계입니다.
+L000015 | } ⟦EOL⟧
+L000016 |  ⟦EOL⟧
+// 해설 L17: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000017 | /// <summary>One best-effort, nonblocking notification after a power operation.</summary> ⟦EOL⟧
+// 해설 L18: 타입의 구조/상속 선언입니다: public static class CPowerLogWarning
+L000018 | public static class CPowerLogWarning ⟦EOL⟧
+// 해설 L19: 구문 블록 경계입니다.
+L000019 | { ⟦EOL⟧
+// 해설 L20: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Interface.CPowerLogWarning.Notify(System.Action<string>?, string)
+L000020 |     public static void Notify(Action<string>? callback, string reason) ⟦EOL⟧
+// 해설 L21: 구문 블록 경계입니다 · 소속 Notify.
+L000021 |     { ⟦EOL⟧
+// 해설 L22: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(reason) / 조건에 따라 분기합니다: if (callback is null || string.IsNullOrWhiteSpace(reason)) / 호출자에게 값 또는 제어를 반환합니다: return;
+L000022 |         if (callback is null || string.IsNullOrWhiteSpace(reason)) return; ⟦EOL⟧
+// 해설 L23: 값을 대상에 대입합니다: _ = Task.Run(() => { try { callback("파워 측정 로그 저장에 실패했습니다." + Environment.NewLine + reason); } catch (Exception error) { System.Diagnostics.Debug.WriteLine(error); } }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(() => { try { callback("파워 측정 로그 저장에 실패했습니다." + Environment.NewLine + reason); } catch (Exception error) { System.Diagnostics.Debug.WriteLine(error); } })
+L000023 |         _ = Task.Run(() => ⟦EOL⟧
+// 해설 L24: 구문 블록 경계입니다 · 소속 Notify.
+L000024 |         { ⟦EOL⟧
+// 해설 L25: 함수·델리게이트 또는 객체 생성자를 호출합니다: callback("파워 측정 로그 저장에 실패했습니다." + Environment.NewLine + reason) / 예외 처리 범위입니다: try
+L000025 |             try { callback("파워 측정 로그 저장에 실패했습니다." + Environment.NewLine + reason); } ⟦EOL⟧
+// 해설 L26: 함수·델리게이트 또는 객체 생성자를 호출합니다: System.Diagnostics.Debug.WriteLine(error) / 지정 예외를 처리합니다: catch (Exception error)
+L000026 |             catch (Exception error) { System.Diagnostics.Debug.WriteLine(error); } ⟦EOL⟧
+// 해설 L27: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Interface.CPowerLogWarning.Notify(System.Action<string>?, string)
+L000027 |         }); ⟦EOL⟧
+// 해설 L28: 구문 블록 경계입니다 · 소속 Notify.
+L000028 |     } ⟦EOL⟧
+// 해설 L29: 구문 블록 경계입니다.
+L000029 | } ⟦EOL⟧

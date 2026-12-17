@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
-| 원본 SHA256 | 2111bf6dc218d2bc16afe6552a490c1cf0e7ce729633e8ecc7ff8cf70647a154 |
+| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
+| 원본 SHA256 | eef5ad92c461d212fae8334354410f3deecd719f7005721c6b54754072c14124 |
 | 파일 분류 | code |
-| 원본 크기/행 | 58,480 bytes / 1,690 physical lines |
+| 원본 크기/행 | 60,449 bytes / 1,727 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -21,14 +21,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 타입 | 구분 | 원본 범위 | 선언/상속 |
 | --- | --- | --- | --- |
-| CMenuSetting | ClassDeclaration | 16–1114 | CMenuSetting: CMenuBase |
-| ST_SETTING_TAB | RecordDeclaration | 1116–1119 | ST_SETTING_TAB |
-| ST_SETTING_GROUP | RecordDeclaration | 1120–1120 | ST_SETTING_GROUP |
-| ST_SETTING_HEAD_FILTER | RecordDeclaration | 1121–1121 | ST_SETTING_HEAD_FILTER |
-| ST_SYSTEM_PARAMETER_ROW | ClassDeclaration | 1122–1351 | ST_SYSTEM_PARAMETER_ROW: CBindingBase |
-| ST_SETTING_HISTORY_ROW | RecordDeclaration | 1353–1366 | ST_SETTING_HISTORY_ROW |
-| ST_SETTING_SUMMARY_ROW | RecordDeclaration | 1368–1383 | ST_SETTING_SUMMARY_ROW |
-| ST_SETTING_INTERFACE_ROW | ClassDeclaration | 1385–1690 | ST_SETTING_INTERFACE_ROW: CBindingBase |
+| CMenuSetting | ClassDeclaration | 16–1151 | CMenuSetting: CMenuBase |
+| ST_SETTING_TAB | RecordDeclaration | 1153–1156 | ST_SETTING_TAB |
+| ST_SETTING_GROUP | RecordDeclaration | 1157–1157 | ST_SETTING_GROUP |
+| ST_SETTING_HEAD_FILTER | RecordDeclaration | 1158–1158 | ST_SETTING_HEAD_FILTER |
+| ST_SYSTEM_PARAMETER_ROW | ClassDeclaration | 1159–1388 | ST_SYSTEM_PARAMETER_ROW: CBindingBase |
+| ST_SETTING_HISTORY_ROW | RecordDeclaration | 1390–1403 | ST_SETTING_HISTORY_ROW |
+| ST_SETTING_SUMMARY_ROW | RecordDeclaration | 1405–1420 | ST_SETTING_SUMMARY_ROW |
+| ST_SETTING_INTERFACE_ROW | ClassDeclaration | 1422–1727 | ST_SETTING_INTERFACE_ROW: CBindingBase |
 
 ## 멤버 빠른 목록
 
@@ -46,329 +46,330 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | _refreshCurrentScreen | FieldDeclaration | L27–27 | System.Func<System.Threading.Tasks.Task> Drilling.UI.Menu.Menus.CMenuSetting._refreshCurrentScreen |
 | _selectedInterfaceRow | FieldDeclaration | L28–28 | Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW? Drilling.UI.Menu.Menus.CMenuSetting._selectedInterfaceRow |
 | _selectedHeadFilter | FieldDeclaration | L29–29 | string Drilling.UI.Menu.Menus.CMenuSetting._selectedHeadFilter |
-| Sections | FieldDeclaration | L30–30 | Drilling.Common.Managers.EN_SETTING_TAB[] Drilling.UI.Menu.Menus.CMenuSetting.Sections |
-| .ctor | ConstructorDeclaration | L31–113 | Drilling.UI.Menu.Menus.CMenuSetting.CMenuSetting(Drilling.Common.Managers.CSettingManager, System.Func<string>, System.Action<string>, System.Func<string>, System.Action<string>, System.Func<Drilling.UI.Menu.Menus.CMenuSetting?>, System.Action<string>, System.Action<Drilling.UI.Menu.Menus.EN_MENU, string>, System.Action, System.Func<System.Threading.Tasks.Task>) |
-| SelectTabCallback | LocalFunctionStatement | L54–57 | void SelectTabCallback(object?) |
-| SelectGroupCallback | LocalFunctionStatement | L60–63 | void SelectGroupCallback(object?) |
-| SelectHeadCallback | LocalFunctionStatement | L66–69 | void SelectHeadCallback(object?) |
-| ConnectInterfaceCallback | LocalFunctionStatement | L72–75 | void ConnectInterfaceCallback(object?) |
-| IsCanOperateSelectedInterface | LocalFunctionStatement | L77–80 | bool IsCanOperateSelectedInterface(object?) |
-| DisconnectInterfaceCallback | LocalFunctionStatement | L84–87 | void DisconnectInterfaceCallback(object?) |
-| IsCanOperateSelectedInterface2 | LocalFunctionStatement | L89–92 | bool IsCanOperateSelectedInterface2(object?) |
-| SaveCallback | LocalFunctionStatement | L95–98 | void SaveCallback(object?) |
-| CancelCallback | LocalFunctionStatement | L101–104 | void CancelCallback(object?) |
-| ReloadCallback | LocalFunctionStatement | L107–110 | void ReloadCallback(object?) |
-| Menu | PropertyDeclaration | L115–121 | Drilling.UI.Menu.Menus.EN_MENU Drilling.UI.Menu.Menus.CMenuSetting.Menu |
-| get_Menu | GetAccessorDeclaration | L117–120 | Drilling.UI.Menu.Menus.EN_MENU Drilling.UI.Menu.Menus.CMenuSetting.Menu.get |
-| Tabs | PropertyDeclaration | L123–123 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SCREEN_SECTION> Drilling.UI.Menu.Menus.CMenuSetting.Tabs |
-| get_Tabs | GetAccessorDeclaration | L123–123 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SCREEN_SECTION> Drilling.UI.Menu.Menus.CMenuSetting.Tabs.get |
-| set_Tabs | SetAccessorDeclaration | L123–123 | void Drilling.UI.Menu.Menus.CMenuSetting.Tabs.set |
-| History | PropertyDeclaration | L124–124 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM> Drilling.UI.Menu.Menus.CMenuSetting.History |
-| get_History | GetAccessorDeclaration | L124–124 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM> Drilling.UI.Menu.Menus.CMenuSetting.History.get |
-| set_History | SetAccessorDeclaration | L124–124 | void Drilling.UI.Menu.Menus.CMenuSetting.History.set |
-| SelectedTab | PropertyDeclaration | L125–125 | string Drilling.UI.Menu.Menus.CMenuSetting.SelectedTab |
-| get_SelectedTab | GetAccessorDeclaration | L125–125 | string Drilling.UI.Menu.Menus.CMenuSetting.SelectedTab.get |
-| set_SelectedTab | SetAccessorDeclaration | L125–125 | void Drilling.UI.Menu.Menus.CMenuSetting.SelectedTab.set |
-| SelectedGroup | PropertyDeclaration | L126–126 | string Drilling.UI.Menu.Menus.CMenuSetting.SelectedGroup |
-| get_SelectedGroup | GetAccessorDeclaration | L126–126 | string Drilling.UI.Menu.Menus.CMenuSetting.SelectedGroup.get |
-| set_SelectedGroup | SetAccessorDeclaration | L126–126 | void Drilling.UI.Menu.Menus.CMenuSetting.SelectedGroup.set |
-| SelectedHeadFilter | PropertyDeclaration | L127–127 | string Drilling.UI.Menu.Menus.CMenuSetting.SelectedHeadFilter |
-| get_SelectedHeadFilter | GetAccessorDeclaration | L127–127 | string Drilling.UI.Menu.Menus.CMenuSetting.SelectedHeadFilter.get |
-| set_SelectedHeadFilter | SetAccessorDeclaration | L127–127 | void Drilling.UI.Menu.Menus.CMenuSetting.SelectedHeadFilter.set |
-| TabItems | PropertyDeclaration | L128–128 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_TAB> Drilling.UI.Menu.Menus.CMenuSetting.TabItems |
-| get_TabItems | GetAccessorDeclaration | L128–128 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_TAB> Drilling.UI.Menu.Menus.CMenuSetting.TabItems.get |
-| set_TabItems | SetAccessorDeclaration | L128–128 | void Drilling.UI.Menu.Menus.CMenuSetting.TabItems.set |
-| GroupItems | PropertyDeclaration | L129–129 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_GROUP> Drilling.UI.Menu.Menus.CMenuSetting.GroupItems |
-| get_GroupItems | GetAccessorDeclaration | L129–129 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_GROUP> Drilling.UI.Menu.Menus.CMenuSetting.GroupItems.get |
-| set_GroupItems | SetAccessorDeclaration | L129–129 | void Drilling.UI.Menu.Menus.CMenuSetting.GroupItems.set |
-| HeadFilterItems | PropertyDeclaration | L130–130 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER> Drilling.UI.Menu.Menus.CMenuSetting.HeadFilterItems |
-| get_HeadFilterItems | GetAccessorDeclaration | L130–130 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER> Drilling.UI.Menu.Menus.CMenuSetting.HeadFilterItems.get |
-| set_HeadFilterItems | SetAccessorDeclaration | L130–130 | void Drilling.UI.Menu.Menus.CMenuSetting.HeadFilterItems.set |
-| AllParameterRows | PropertyDeclaration | L131–131 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW> Drilling.UI.Menu.Menus.CMenuSetting.AllParameterRows |
-| get_AllParameterRows | GetAccessorDeclaration | L131–131 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW> Drilling.UI.Menu.Menus.CMenuSetting.AllParameterRows.get |
-| set_AllParameterRows | SetAccessorDeclaration | L131–131 | void Drilling.UI.Menu.Menus.CMenuSetting.AllParameterRows.set |
-| ParameterRows | PropertyDeclaration | L132–132 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW> Drilling.UI.Menu.Menus.CMenuSetting.ParameterRows |
-| get_ParameterRows | GetAccessorDeclaration | L132–132 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW> Drilling.UI.Menu.Menus.CMenuSetting.ParameterRows.get |
-| set_ParameterRows | SetAccessorDeclaration | L132–132 | void Drilling.UI.Menu.Menus.CMenuSetting.ParameterRows.set |
-| AllInterfaceRows | PropertyDeclaration | L133–133 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW> Drilling.UI.Menu.Menus.CMenuSetting.AllInterfaceRows |
-| get_AllInterfaceRows | GetAccessorDeclaration | L133–133 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW> Drilling.UI.Menu.Menus.CMenuSetting.AllInterfaceRows.get |
-| set_AllInterfaceRows | SetAccessorDeclaration | L133–133 | void Drilling.UI.Menu.Menus.CMenuSetting.AllInterfaceRows.set |
-| InterfaceRows | PropertyDeclaration | L134–134 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW> Drilling.UI.Menu.Menus.CMenuSetting.InterfaceRows |
-| get_InterfaceRows | GetAccessorDeclaration | L134–134 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW> Drilling.UI.Menu.Menus.CMenuSetting.InterfaceRows.get |
-| set_InterfaceRows | SetAccessorDeclaration | L134–134 | void Drilling.UI.Menu.Menus.CMenuSetting.InterfaceRows.set |
-| ChangeHistory | PropertyDeclaration | L135–135 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_HISTORY_ROW> Drilling.UI.Menu.Menus.CMenuSetting.ChangeHistory |
-| get_ChangeHistory | GetAccessorDeclaration | L135–135 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_HISTORY_ROW> Drilling.UI.Menu.Menus.CMenuSetting.ChangeHistory.get |
-| set_ChangeHistory | SetAccessorDeclaration | L135–135 | void Drilling.UI.Menu.Menus.CMenuSetting.ChangeHistory.set |
-| SummaryRows | PropertyDeclaration | L136–136 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_SUMMARY_ROW> Drilling.UI.Menu.Menus.CMenuSetting.SummaryRows |
-| get_SummaryRows | GetAccessorDeclaration | L136–136 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_SUMMARY_ROW> Drilling.UI.Menu.Menus.CMenuSetting.SummaryRows.get |
-| set_SummaryRows | SetAccessorDeclaration | L136–136 | void Drilling.UI.Menu.Menus.CMenuSetting.SummaryRows.set |
-| SelectTabCommand | PropertyDeclaration | L137–137 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CMenuSetting.SelectTabCommand |
-| get_SelectTabCommand | GetAccessorDeclaration | L137–137 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CMenuSetting.SelectTabCommand.get |
-| SelectGroupCommand | PropertyDeclaration | L138–138 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CMenuSetting.SelectGroupCommand |
-| get_SelectGroupCommand | GetAccessorDeclaration | L138–138 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CMenuSetting.SelectGroupCommand.get |
-| SelectHeadCommand | PropertyDeclaration | L139–139 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CMenuSetting.SelectHeadCommand |
-| get_SelectHeadCommand | GetAccessorDeclaration | L139–139 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CMenuSetting.SelectHeadCommand.get |
-| ConnectInterfaceCommand | PropertyDeclaration | L140–140 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CMenuSetting.ConnectInterfaceCommand |
-| get_ConnectInterfaceCommand | GetAccessorDeclaration | L140–140 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CMenuSetting.ConnectInterfaceCommand.get |
-| ConnectAllInterfacesCommand | PropertyDeclaration | L141–141 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CMenuSetting.ConnectAllInterfacesCommand |
-| get_ConnectAllInterfacesCommand | GetAccessorDeclaration | L141–141 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CMenuSetting.ConnectAllInterfacesCommand.get |
-| DisconnectInterfaceCommand | PropertyDeclaration | L142–142 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CMenuSetting.DisconnectInterfaceCommand |
-| get_DisconnectInterfaceCommand | GetAccessorDeclaration | L142–142 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CMenuSetting.DisconnectInterfaceCommand.get |
-| SaveCommand | PropertyDeclaration | L143–143 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CMenuSetting.SaveCommand |
-| get_SaveCommand | GetAccessorDeclaration | L143–143 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CMenuSetting.SaveCommand.get |
-| CancelCommand | PropertyDeclaration | L144–144 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CMenuSetting.CancelCommand |
-| get_CancelCommand | GetAccessorDeclaration | L144–144 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CMenuSetting.CancelCommand.get |
-| ReloadCommand | PropertyDeclaration | L145–145 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CMenuSetting.ReloadCommand |
-| get_ReloadCommand | GetAccessorDeclaration | L145–145 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CMenuSetting.ReloadCommand.get |
-| IsInterfaceTab | PropertyDeclaration | L147–153 | bool Drilling.UI.Menu.Menus.CMenuSetting.IsInterfaceTab |
-| get_IsInterfaceTab | GetAccessorDeclaration | L149–152 | bool Drilling.UI.Menu.Menus.CMenuSetting.IsInterfaceTab.get |
-| IsParameterTab | PropertyDeclaration | L155–161 | bool Drilling.UI.Menu.Menus.CMenuSetting.IsParameterTab |
-| get_IsParameterTab | GetAccessorDeclaration | L157–160 | bool Drilling.UI.Menu.Menus.CMenuSetting.IsParameterTab.get |
-| IsHeadFilterVisible | PropertyDeclaration | L163–169 | bool Drilling.UI.Menu.Menus.CMenuSetting.IsHeadFilterVisible |
-| get_IsHeadFilterVisible | GetAccessorDeclaration | L165–168 | bool Drilling.UI.Menu.Menus.CMenuSetting.IsHeadFilterVisible.get |
-| SelectedInterfaceRow | PropertyDeclaration | L171–208 | Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW? Drilling.UI.Menu.Menus.CMenuSetting.SelectedInterfaceRow |
-| get_SelectedInterfaceRow | GetAccessorDeclaration | L173–176 | Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW? Drilling.UI.Menu.Menus.CMenuSetting.SelectedInterfaceRow.get |
-| set_SelectedInterfaceRow | SetAccessorDeclaration | L178–207 | void Drilling.UI.Menu.Menus.CMenuSetting.SelectedInterfaceRow.set |
-| CanOperateSelectedInterface | PropertyDeclaration | L210–216 | bool Drilling.UI.Menu.Menus.CMenuSetting.CanOperateSelectedInterface |
-| get_CanOperateSelectedInterface | GetAccessorDeclaration | L212–215 | bool Drilling.UI.Menu.Menus.CMenuSetting.CanOperateSelectedInterface.get |
-| Build | MethodDeclaration | L218–289 | System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CScreenViewModel> Drilling.UI.Menu.Menus.CMenuSetting.Build(System.Threading.CancellationToken) |
-| BuildDisplay | LocalFunctionStatement | L221–224 | Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM BuildDisplay(Drilling.Common.Managers.ST_SYSTEM_PARAMETER) |
-| ShouldIncludeItem | LocalFunctionStatement | L242–245 | bool ShouldIncludeItem(Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW) |
-| MatchesType | LocalFunctionStatement | L253–256 | bool MatchesType(Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW) |
-| BuildSetting | LocalFunctionStatement | L260–263 | Drilling.UI.Menu.Menus.ST_SETTING_GROUP BuildSetting(string) |
-| SelectTab | MethodDeclaration | L291–305 | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuSetting.SelectTab(object?) |
-| SelectGroup | MethodDeclaration | L307–320 | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuSetting.SelectGroup(object?) |
-| ConnectInterface | MethodDeclaration | L322–375 | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuSetting.ConnectInterface() |
-| DisconnectInterface | MethodDeclaration | L377–417 | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuSetting.DisconnectInterface() |
-| ConnectAllInterfaces | MethodDeclaration | L419–434 | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuSetting.ConnectAllInterfaces() |
-| Save | MethodDeclaration | L436–499 | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuSetting.Save() |
-| BuildSystem | LocalFunctionStatement | L470–473 | Drilling.Common.Managers.ST_SYSTEM_PARAMETER BuildSystem(Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW) |
-| Cancel | MethodDeclaration | L501–518 | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuSetting.Cancel() |
-| Reload | MethodDeclaration | L520–537 | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuSetting.Reload() |
-| TryReloadSelectedTabFromCsv | MethodDeclaration | L539–562 | bool Drilling.UI.Menu.Menus.CMenuSetting.TryReloadSelectedTabFromCsv() |
-| SelectHeadFilter | MethodDeclaration | L564–575 | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuSetting.SelectHeadFilter(object?) |
-| Apply | MethodDeclaration | L577–609 | void Drilling.UI.Menu.Menus.CMenuSetting.Apply(System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SCREEN_SECTION>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM>, string, string, string, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_TAB>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_GROUP>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_HISTORY_ROW>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_SUMMARY_ROW>) |
-| GetEditRows | MethodDeclaration | L611–614 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW> Drilling.UI.Menu.Menus.CMenuSetting.GetEditRows(System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>, Drilling.UI.Menu.Menus.CMenuSetting?, string) |
-| GetEditInterfaceRows | MethodDeclaration | L616–619 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW> Drilling.UI.Menu.Menus.CMenuSetting.GetEditInterfaceRows(System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>, Drilling.UI.Menu.Menus.CMenuSetting?, string) |
-| GetSelectedInterfaceRow | MethodDeclaration | L621–644 | Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW? Drilling.UI.Menu.Menus.CMenuSetting.GetSelectedInterfaceRow(System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>, Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW?) |
-| MatchesItem | LocalFunctionStatement | L633–636 | bool MatchesItem(Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW) |
-| MatchesItem2 | LocalFunctionStatement | L638–641 | bool MatchesItem2(Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW) |
-| IsSameInterfaceKey | MethodDeclaration | L646–649 | bool Drilling.UI.Menu.Menus.CMenuSetting.IsSameInterfaceKey(Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW, Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW) |
-| OnSelectedInterfaceRowStateChanged | MethodDeclaration | L651–654 | void Drilling.UI.Menu.Menus.CMenuSetting.OnSelectedInterfaceRowStateChanged(object?, System.EventArgs) |
-| RefreshInterfaceCommandState | MethodDeclaration | L656–661 | void Drilling.UI.Menu.Menus.CMenuSetting.RefreshInterfaceCommandState() |
-| BuildTabs | MethodDeclaration | L663–676 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_TAB> Drilling.UI.Menu.Menus.CMenuSetting.BuildTabs(string) |
-| SelectItem | LocalFunctionStatement | L665–668 | string SelectItem(Drilling.Common.Managers.EN_SETTING_TAB) |
-| BuildSetting | LocalFunctionStatement | L670–673 | Drilling.UI.Menu.Menus.ST_SETTING_TAB BuildSetting(string) |
-| BuildParameterRows | MethodDeclaration | L678–704 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW> Drilling.UI.Menu.Menus.CMenuSetting.BuildParameterRows(System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>) |
-| ShouldIncludeItem | LocalFunctionStatement | L680–683 | bool ShouldIncludeItem(Drilling.Common.Managers.ST_SYSTEM_PARAMETER) |
-| BuildSystem | LocalFunctionStatement | L685–701 | Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW BuildSystem(Drilling.Common.Managers.ST_SYSTEM_PARAMETER) |
-| BuildGroups | MethodDeclaration | L706–723 | System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Menu.Menus.CMenuSetting.BuildGroups(System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>) |
-| SelectGroup | LocalFunctionStatement | L708–711 | string SelectGroup(Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW) |
-| ShouldIncludeItem | LocalFunctionStatement | L713–716 | bool ShouldIncludeItem(string) |
-| BuildHeadFilters | MethodDeclaration | L725–759 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER> Drilling.UI.Menu.Menus.CMenuSetting.BuildHeadFilters(System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>) |
-| HasHead | LocalFunctionStatement | L727–730 | bool HasHead(Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW) |
-| ReadHeadNo | LocalFunctionStatement | L732–735 | int ReadHeadNo(Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW) |
-| CreateHeadFilter | LocalFunctionStatement | L737–740 | Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER CreateHeadFilter(int) |
-| SortHeadNo | LocalFunctionStatement | L742–745 | int SortHeadNo(int) |
-| ApplyHeadFilter | MethodDeclaration | L761–774 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW> Drilling.UI.Menu.Menus.CMenuSetting.ApplyHeadFilter(System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>, string) |
-| MatchesHead | LocalFunctionStatement | L768–771 | bool MatchesHead(Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW) |
-| MarkSelectedHeadFilter | MethodDeclaration | L776–787 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER> Drilling.UI.Menu.Menus.CMenuSetting.MarkSelectedHeadFilter(System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER>, string) |
-| MarkSelected | LocalFunctionStatement | L778–784 | Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER MarkSelected(Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER) |
-| NormalizeHeadFilter | MethodDeclaration | L789–805 | string Drilling.UI.Menu.Menus.CMenuSetting.NormalizeHeadFilter(string, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER>) |
-| BuildInterfaceGroups | MethodDeclaration | L807–824 | System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Menu.Menus.CMenuSetting.BuildInterfaceGroups(System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>) |
-| SelectType | LocalFunctionStatement | L809–812 | string SelectType(Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW) |
-| ShouldIncludeItem | LocalFunctionStatement | L814–817 | bool ShouldIncludeItem(string) |
-| BuildHistoryItems | MethodDeclaration | L826–834 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM> Drilling.UI.Menu.Menus.CMenuSetting.BuildHistoryItems(System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SETTING_HISTORY>) |
-| BuildDisplay | LocalFunctionStatement | L828–831 | Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM BuildDisplay(Drilling.Common.Managers.ST_SETTING_HISTORY) |
-| BuildHistoryRows | MethodDeclaration | L836–849 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_HISTORY_ROW> Drilling.UI.Menu.Menus.CMenuSetting.BuildHistoryRows(System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SETTING_HISTORY>) |
-| ShouldIncludeItem | LocalFunctionStatement | L838–841 | bool ShouldIncludeItem(Drilling.Common.Managers.ST_SETTING_HISTORY) |
-| BuildSetting | LocalFunctionStatement | L843–846 | Drilling.UI.Menu.Menus.ST_SETTING_HISTORY_ROW BuildSetting(Drilling.Common.Managers.ST_SETTING_HISTORY) |
-| BuildSummaryRows | MethodDeclaration | L851–876 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_SUMMARY_ROW> Drilling.UI.Menu.Menus.CMenuSetting.BuildSummaryRows(string, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>, System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SETTING_HISTORY>) |
-| IsIsModified | LocalFunctionStatement | L858–861 | bool IsIsModified(Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW) |
-| IsIsModified2 | LocalFunctionStatement | L863–866 | bool IsIsModified2(Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW) |
-| MatchesItem | LocalFunctionStatement | L869–872 | bool MatchesItem(Drilling.Common.Managers.ST_SETTING_HISTORY) |
-| BuildInterfaceRows | MethodDeclaration | L878–917 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW> Drilling.UI.Menu.Menus.CMenuSetting.BuildInterfaceRows(System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA>) |
-| SelectDevice | LocalFunctionStatement | L880–883 | Drilling.Common.Interface.EN_EQP_MODULE SelectDevice(Drilling.Common.Interface.ST_INTERFACE_DATA) |
-| SelectNumber | LocalFunctionStatement | L885–888 | int SelectNumber(Drilling.Common.Interface.ST_INTERFACE_DATA) |
-| SelectNickName | LocalFunctionStatement | L890–893 | string SelectNickName(Drilling.Common.Interface.ST_INTERFACE_DATA) |
-| BuildSetting | LocalFunctionStatement | L895–914 | Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW BuildSetting(Drilling.Common.Interface.ST_INTERFACE_DATA, int) |
-| ToInterfaceData | MethodDeclaration | L919–937 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA> Drilling.UI.Menu.Menus.CMenuSetting.ToInterfaceData(System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>) |
-| BuildInterface | LocalFunctionStatement | L921–934 | Drilling.Common.Interface.ST_INTERFACE_DATA BuildInterface(Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW) |
-| ParseInterfaceType | MethodDeclaration | L939–957 | Drilling.Common.Interface.EN_INTERFACE_TYPE Drilling.UI.Menu.Menus.CMenuSetting.ParseInterfaceType(string) |
-| ParseDevice | MethodDeclaration | L959–974 | Drilling.Common.Interface.EN_EQP_MODULE Drilling.UI.Menu.Menus.CMenuSetting.ParseDevice(string) |
-| InterfaceTypeText | MethodDeclaration | L976–994 | string Drilling.UI.Menu.Menus.CMenuSetting.InterfaceTypeText(Drilling.Common.Interface.EN_INTERFACE_TYPE) |
-| DeviceText | MethodDeclaration | L996–1011 | string Drilling.UI.Menu.Menus.CMenuSetting.DeviceText(Drilling.Common.Interface.EN_EQP_MODULE) |
-| InterfaceRowLabel | MethodDeclaration | L1013–1016 | string Drilling.UI.Menu.Menus.CMenuSetting.InterfaceRowLabel(Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW) |
-| RequireText | MethodDeclaration | L1018–1026 | string Drilling.UI.Menu.Menus.CMenuSetting.RequireText(string, string) |
-| ReadBool | MethodDeclaration | L1028–1035 | bool Drilling.UI.Menu.Menus.CMenuSetting.ReadBool(string, string, string) |
-| ReadInt | MethodDeclaration | L1037–1045 | int Drilling.UI.Menu.Menus.CMenuSetting.ReadInt(string, string, string) |
-| NormalizeTab | MethodDeclaration | L1047–1056 | string Drilling.UI.Menu.Menus.CMenuSetting.NormalizeTab(string) |
-| NormalizeGroup | MethodDeclaration | L1058–1067 | string Drilling.UI.Menu.Menus.CMenuSetting.NormalizeGroup(string, System.Collections.Generic.IReadOnlyList<string>) |
-| MatchesItem | LocalFunctionStatement | L1061–1064 | bool MatchesItem(string) |
-| NormalizeSettingText | MethodDeclaration | L1069–1072 | string Drilling.UI.Menu.Menus.CMenuSetting.NormalizeSettingText(string, string) |
-| NormalizeUnit | MethodDeclaration | L1074–1077 | string Drilling.UI.Menu.Menus.CMenuSetting.NormalizeUnit(string) |
-| NormalizeSettingUnit | MethodDeclaration | L1079–1082 | string Drilling.UI.Menu.Menus.CMenuSetting.NormalizeSettingUnit(string) |
-| GetValueState | MethodDeclaration | L1084–1088 | string Drilling.UI.Menu.Menus.CMenuSetting.GetValueState(string) |
-| ToSection | MethodDeclaration | L1090–1100 | Drilling.Common.Managers.EN_SETTING_TAB Drilling.UI.Menu.Menus.CMenuSetting.ToSection(string) |
-| ToTabText | MethodDeclaration | L1102–1108 | string Drilling.UI.Menu.Menus.CMenuSetting.ToTabText(Drilling.Common.Managers.EN_SETTING_TAB) |
-| GetDefaultGroup | MethodDeclaration | L1110–1113 | string Drilling.UI.Menu.Menus.CMenuSetting.GetDefaultGroup() |
-| DisplayName | PropertyDeclaration | L1118–1118 | string Drilling.UI.Menu.Menus.ST_SETTING_TAB.DisplayName |
-| VisionFlipOptions | FieldDeclaration | L1124–1124 | System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.VisionFlipOptions |
-| SignOptions | FieldDeclaration | L1125–1125 | System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.SignOptions |
-| NumericBooleanOptions | FieldDeclaration | L1126–1126 | System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.NumericBooleanOptions |
-| _originalValue | FieldDeclaration | L1127–1127 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW._originalValue |
-| _originalValueState | FieldDeclaration | L1128–1128 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW._originalValueState |
-| _value | FieldDeclaration | L1129–1129 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW._value |
-| _valueState | FieldDeclaration | L1130–1130 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW._valueState |
-| .ctor | ConstructorDeclaration | L1131–1162 | Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ST_SYSTEM_PARAMETER_ROW(string, string, string, string, string, bool, string, string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, double, double) |
-| Group | PropertyDeclaration | L1164–1164 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Group |
-| get_Group | GetAccessorDeclaration | L1164–1164 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Group.get |
-| Parameter | PropertyDeclaration | L1165–1165 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Parameter |
-| get_Parameter | GetAccessorDeclaration | L1165–1165 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Parameter.get |
-| Value | PropertyDeclaration | L1167–1187 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Value |
-| get_Value | GetAccessorDeclaration | L1169–1172 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Value.get |
-| set_Value | SetAccessorDeclaration | L1174–1186 | void Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Value.set |
-| Unit | PropertyDeclaration | L1189–1189 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Unit |
-| get_Unit | GetAccessorDeclaration | L1189–1189 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Unit.get |
-| Description | PropertyDeclaration | L1190–1190 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Description |
-| get_Description | GetAccessorDeclaration | L1190–1190 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Description.get |
-| Key | PropertyDeclaration | L1191–1191 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Key |
-| get_Key | GetAccessorDeclaration | L1191–1191 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Key.get |
-| HeadNo | PropertyDeclaration | L1192–1192 | int Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.HeadNo |
-| get_HeadNo | GetAccessorDeclaration | L1192–1192 | int Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.HeadNo.get |
-| HeadFilter | PropertyDeclaration | L1193–1193 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.HeadFilter |
-| get_HeadFilter | GetAccessorDeclaration | L1193–1193 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.HeadFilter.get |
-| DefaultValue | PropertyDeclaration | L1194–1194 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.DefaultValue |
-| get_DefaultValue | GetAccessorDeclaration | L1194–1194 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.DefaultValue.get |
-| DataType | PropertyDeclaration | L1195–1195 | Drilling.Common.Managers.EN_RECIPE_DATA_TYPE Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.DataType |
-| get_DataType | GetAccessorDeclaration | L1195–1195 | Drilling.Common.Managers.EN_RECIPE_DATA_TYPE Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.DataType.get |
-| IsVisionFlipOption | PropertyDeclaration | L1197–1203 | bool Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.IsVisionFlipOption |
-| get_IsVisionFlipOption | GetAccessorDeclaration | L1199–1202 | bool Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.IsVisionFlipOption.get |
-| IsBoolean | PropertyDeclaration | L1205–1211 | bool Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.IsBoolean |
-| get_IsBoolean | GetAccessorDeclaration | L1207–1210 | bool Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.IsBoolean.get |
-| IsColorSetting | PropertyDeclaration | L1213–1213 | bool Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.IsColorSetting |
-| ColorBrush | PropertyDeclaration | L1215–1236 | Brush Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ColorBrush |
-| get_ColorBrush | GetAccessorDeclaration | L1217–1235 | Brush Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ColorBrush.get |
-| IsSign | PropertyDeclaration | L1238–1244 | bool Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.IsSign |
-| get_IsSign | GetAccessorDeclaration | L1240–1243 | bool Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.IsSign.get |
-| UsesSelectionEditor | PropertyDeclaration | L1246–1252 | bool Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.UsesSelectionEditor |
-| get_UsesSelectionEditor | GetAccessorDeclaration | L1248–1251 | bool Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.UsesSelectionEditor.get |
-| ValueOptions | PropertyDeclaration | L1254–1260 | System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ValueOptions |
-| get_ValueOptions | GetAccessorDeclaration | L1256–1259 | System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ValueOptions.get |
-| Min | PropertyDeclaration | L1262–1262 | double Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Min |
-| get_Min | GetAccessorDeclaration | L1262–1262 | double Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Min.get |
-| Max | PropertyDeclaration | L1263–1263 | double Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Max |
-| get_Max | GetAccessorDeclaration | L1263–1263 | double Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Max.get |
-| OriginalValue | PropertyDeclaration | L1265–1271 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.OriginalValue |
-| get_OriginalValue | GetAccessorDeclaration | L1267–1270 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.OriginalValue.get |
-| IsModified | PropertyDeclaration | L1273–1279 | bool Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.IsModified |
-| get_IsModified | GetAccessorDeclaration | L1275–1278 | bool Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.IsModified.get |
-| ModifiedText | PropertyDeclaration | L1281–1287 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ModifiedText |
-| get_ModifiedText | GetAccessorDeclaration | L1283–1286 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ModifiedText.get |
-| ValueState | PropertyDeclaration | L1289–1303 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ValueState |
-| get_ValueState | GetAccessorDeclaration | L1291–1294 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ValueState.get |
-| set_ValueState | SetAccessorDeclaration | L1296–1302 | void Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ValueState.set |
-| ValueBrush | PropertyDeclaration | L1305–1316 | Brush Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ValueBrush |
-| get_ValueBrush | GetAccessorDeclaration | L1307–1315 | Brush Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ValueBrush.get |
-| ModifiedBrush | PropertyDeclaration | L1318–1324 | Brush Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ModifiedBrush |
-| get_ModifiedBrush | GetAccessorDeclaration | L1320–1323 | Brush Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ModifiedBrush.get |
-| NormalizeValue | MethodDeclaration | L1326–1329 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.NormalizeValue(string) |
-| NormalizeVisionFlipDisplay | MethodDeclaration | L1331–1334 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.NormalizeVisionFlipDisplay(string) |
-| ParseHeadNo | MethodDeclaration | L1336–1350 | int Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ParseHeadNo(string) |
-| AfterBrush | PropertyDeclaration | L1355–1365 | Brush Drilling.UI.Menu.Menus.ST_SETTING_HISTORY_ROW.AfterBrush |
-| get_AfterBrush | GetAccessorDeclaration | L1357–1364 | Brush Drilling.UI.Menu.Menus.ST_SETTING_HISTORY_ROW.AfterBrush.get |
-| ValueBrush | PropertyDeclaration | L1370–1382 | Brush Drilling.UI.Menu.Menus.ST_SETTING_SUMMARY_ROW.ValueBrush |
-| get_ValueBrush | GetAccessorDeclaration | L1372–1381 | Brush Drilling.UI.Menu.Menus.ST_SETTING_SUMMARY_ROW.ValueBrush.get |
-| TypeOptions | PropertyDeclaration | L1387–1387 | System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.TypeOptions |
-| get_TypeOptions | GetAccessorDeclaration | L1387–1387 | System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.TypeOptions.get |
-| DeviceOptions | PropertyDeclaration | L1388–1388 | System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.DeviceOptions |
-| get_DeviceOptions | GetAccessorDeclaration | L1388–1388 | System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.DeviceOptions.get |
-| AutoConnectionOptions | PropertyDeclaration | L1389–1389 | System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.AutoConnectionOptions |
-| get_AutoConnectionOptions | GetAccessorDeclaration | L1389–1389 | System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.AutoConnectionOptions.get |
-| _originalType | FieldDeclaration | L1391–1391 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._originalType |
-| _originalDevice | FieldDeclaration | L1392–1392 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._originalDevice |
-| _originalNumber | FieldDeclaration | L1393–1393 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._originalNumber |
-| _originalNickName | FieldDeclaration | L1394–1394 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._originalNickName |
-| _originalSystemSection | FieldDeclaration | L1395–1395 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._originalSystemSection |
-| _originalAutoConnection | FieldDeclaration | L1396–1396 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._originalAutoConnection |
-| _originalSimul | FieldDeclaration | L1397–1397 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._originalSimul |
-| _originalArg1 | FieldDeclaration | L1398–1398 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._originalArg1 |
-| _originalArg2 | FieldDeclaration | L1399–1399 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._originalArg2 |
-| _originalArg3 | FieldDeclaration | L1400–1400 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._originalArg3 |
-| _originalArg4 | FieldDeclaration | L1401–1401 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._originalArg4 |
-| _originalArg5 | FieldDeclaration | L1402–1402 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._originalArg5 |
-| _type | FieldDeclaration | L1403–1403 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._type |
-| _device | FieldDeclaration | L1404–1404 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._device |
-| _number | FieldDeclaration | L1405–1405 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._number |
-| _nickName | FieldDeclaration | L1406–1406 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._nickName |
-| _systemSection | FieldDeclaration | L1407–1407 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._systemSection |
-| _autoConnection | FieldDeclaration | L1408–1408 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._autoConnection |
-| _simul | FieldDeclaration | L1409–1409 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._simul |
-| _arg1 | FieldDeclaration | L1410–1410 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._arg1 |
-| _arg2 | FieldDeclaration | L1411–1411 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._arg2 |
-| _arg3 | FieldDeclaration | L1412–1412 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._arg3 |
-| _arg4 | FieldDeclaration | L1413–1413 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._arg4 |
-| _arg5 | FieldDeclaration | L1414–1414 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._arg5 |
-| .ctor | ConstructorDeclaration | L1415–1458 | Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.ST_SETTING_INTERFACE_ROW(string, string, string, string, string, string, string, string, string, string, string, string, string, System.Collections.Generic.IReadOnlyDictionary<string, string>?) |
-| No | PropertyDeclaration | L1460–1460 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.No |
-| get_No | GetAccessorDeclaration | L1460–1460 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.No.get |
-| Extra | PropertyDeclaration | L1461–1461 | System.Collections.Generic.IReadOnlyDictionary<string, string>? Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Extra |
-| get_Extra | GetAccessorDeclaration | L1461–1461 | System.Collections.Generic.IReadOnlyDictionary<string, string>? Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Extra.get |
-| Type | PropertyDeclaration | L1463–1474 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Type |
-| get_Type | GetAccessorDeclaration | L1465–1468 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Type.get |
-| set_Type | SetAccessorDeclaration | L1470–1473 | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Type.set |
-| Device | PropertyDeclaration | L1476–1487 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Device |
-| get_Device | GetAccessorDeclaration | L1478–1481 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Device.get |
-| set_Device | SetAccessorDeclaration | L1483–1486 | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Device.set |
-| Number | PropertyDeclaration | L1489–1500 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Number |
-| get_Number | GetAccessorDeclaration | L1491–1494 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Number.get |
-| set_Number | SetAccessorDeclaration | L1496–1499 | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Number.set |
-| NickName | PropertyDeclaration | L1502–1513 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.NickName |
-| get_NickName | GetAccessorDeclaration | L1504–1507 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.NickName.get |
-| set_NickName | SetAccessorDeclaration | L1509–1512 | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.NickName.set |
-| SystemSection | PropertyDeclaration | L1515–1526 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.SystemSection |
-| get_SystemSection | GetAccessorDeclaration | L1517–1520 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.SystemSection.get |
-| set_SystemSection | SetAccessorDeclaration | L1522–1525 | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.SystemSection.set |
-| AutoConnection | PropertyDeclaration | L1528–1539 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.AutoConnection |
-| get_AutoConnection | GetAccessorDeclaration | L1530–1533 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.AutoConnection.get |
-| set_AutoConnection | SetAccessorDeclaration | L1535–1538 | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.AutoConnection.set |
-| Simul | PropertyDeclaration | L1541–1552 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Simul |
-| get_Simul | GetAccessorDeclaration | L1543–1546 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Simul.get |
-| set_Simul | SetAccessorDeclaration | L1548–1551 | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Simul.set |
-| Arg1 | PropertyDeclaration | L1554–1565 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Arg1 |
-| get_Arg1 | GetAccessorDeclaration | L1556–1559 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Arg1.get |
-| set_Arg1 | SetAccessorDeclaration | L1561–1564 | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Arg1.set |
-| Arg2 | PropertyDeclaration | L1567–1578 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Arg2 |
-| get_Arg2 | GetAccessorDeclaration | L1569–1572 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Arg2.get |
-| set_Arg2 | SetAccessorDeclaration | L1574–1577 | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Arg2.set |
-| Arg3 | PropertyDeclaration | L1580–1591 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Arg3 |
-| get_Arg3 | GetAccessorDeclaration | L1582–1585 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Arg3.get |
-| set_Arg3 | SetAccessorDeclaration | L1587–1590 | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Arg3.set |
-| Arg4 | PropertyDeclaration | L1593–1604 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Arg4 |
-| get_Arg4 | GetAccessorDeclaration | L1595–1598 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Arg4.get |
-| set_Arg4 | SetAccessorDeclaration | L1600–1603 | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Arg4.set |
-| Arg5 | PropertyDeclaration | L1606–1617 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Arg5 |
-| get_Arg5 | GetAccessorDeclaration | L1608–1611 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Arg5.get |
-| set_Arg5 | SetAccessorDeclaration | L1613–1616 | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Arg5.set |
-| IsModified | PropertyDeclaration | L1619–1625 | bool Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.IsModified |
-| get_IsModified | GetAccessorDeclaration | L1621–1624 | bool Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.IsModified.get |
-| IsSimulation | PropertyDeclaration | L1627–1637 | bool Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.IsSimulation |
-| get_IsSimulation | GetAccessorDeclaration | L1629–1636 | bool Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.IsSimulation.get |
-| ModifiedText | PropertyDeclaration | L1639–1645 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.ModifiedText |
-| get_ModifiedText | GetAccessorDeclaration | L1641–1644 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.ModifiedText.get |
-| ModifiedBrush | PropertyDeclaration | L1647–1653 | Brush Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.ModifiedBrush |
-| get_ModifiedBrush | GetAccessorDeclaration | L1649–1652 | Brush Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.ModifiedBrush.get |
-| SimulBrush | PropertyDeclaration | L1655–1665 | Brush Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.SimulBrush |
-| get_SimulBrush | GetAccessorDeclaration | L1657–1664 | Brush Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.SimulBrush.get |
-| SetEditable | MethodDeclaration | L1667–1679 | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.SetEditable(ref string, string) |
-| IsChanged | MethodDeclaration | L1681–1684 | bool Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.IsChanged(string, string) |
-| Normalize | MethodDeclaration | L1686–1689 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Normalize(string) |
+| _sectionHistory | FieldDeclaration | L30–30 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SETTING_HISTORY> Drilling.UI.Menu.Menus.CMenuSetting._sectionHistory |
+| _displaySections | FieldDeclaration | L31–31 | System.Collections.Generic.Dictionary<Drilling.Common.Managers.EN_SETTING_TAB, (System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER> Source, Drilling.UI.Menu.Menus.ST_SCREEN_SECTION Section)> Drilling.UI.Menu.Menus.CMenuSetting._displaySections |
+| Sections | FieldDeclaration | L32–32 | Drilling.Common.Managers.EN_SETTING_TAB[] Drilling.UI.Menu.Menus.CMenuSetting.Sections |
+| .ctor | ConstructorDeclaration | L33–115 | Drilling.UI.Menu.Menus.CMenuSetting.CMenuSetting(Drilling.Common.Managers.CSettingManager, System.Func<string>, System.Action<string>, System.Func<string>, System.Action<string>, System.Func<Drilling.UI.Menu.Menus.CMenuSetting?>, System.Action<string>, System.Action<Drilling.UI.Menu.Menus.EN_MENU, string>, System.Action, System.Func<System.Threading.Tasks.Task>) |
+| SelectTabCallback | LocalFunctionStatement | L56–59 | void SelectTabCallback(object?) |
+| SelectGroupCallback | LocalFunctionStatement | L62–65 | void SelectGroupCallback(object?) |
+| SelectHeadCallback | LocalFunctionStatement | L68–71 | void SelectHeadCallback(object?) |
+| ConnectInterfaceCallback | LocalFunctionStatement | L74–77 | void ConnectInterfaceCallback(object?) |
+| IsCanOperateSelectedInterface | LocalFunctionStatement | L79–82 | bool IsCanOperateSelectedInterface(object?) |
+| DisconnectInterfaceCallback | LocalFunctionStatement | L86–89 | void DisconnectInterfaceCallback(object?) |
+| IsCanOperateSelectedInterface2 | LocalFunctionStatement | L91–94 | bool IsCanOperateSelectedInterface2(object?) |
+| SaveCallback | LocalFunctionStatement | L97–100 | void SaveCallback(object?) |
+| CancelCallback | LocalFunctionStatement | L103–106 | void CancelCallback(object?) |
+| ReloadCallback | LocalFunctionStatement | L109–112 | void ReloadCallback(object?) |
+| Menu | PropertyDeclaration | L117–123 | Drilling.UI.Menu.Menus.EN_MENU Drilling.UI.Menu.Menus.CMenuSetting.Menu |
+| get_Menu | GetAccessorDeclaration | L119–122 | Drilling.UI.Menu.Menus.EN_MENU Drilling.UI.Menu.Menus.CMenuSetting.Menu.get |
+| Tabs | PropertyDeclaration | L125–125 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SCREEN_SECTION> Drilling.UI.Menu.Menus.CMenuSetting.Tabs |
+| get_Tabs | GetAccessorDeclaration | L125–125 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SCREEN_SECTION> Drilling.UI.Menu.Menus.CMenuSetting.Tabs.get |
+| set_Tabs | SetAccessorDeclaration | L125–125 | void Drilling.UI.Menu.Menus.CMenuSetting.Tabs.set |
+| History | PropertyDeclaration | L126–126 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM> Drilling.UI.Menu.Menus.CMenuSetting.History |
+| get_History | GetAccessorDeclaration | L126–126 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM> Drilling.UI.Menu.Menus.CMenuSetting.History.get |
+| set_History | SetAccessorDeclaration | L126–126 | void Drilling.UI.Menu.Menus.CMenuSetting.History.set |
+| SelectedTab | PropertyDeclaration | L127–127 | string Drilling.UI.Menu.Menus.CMenuSetting.SelectedTab |
+| get_SelectedTab | GetAccessorDeclaration | L127–127 | string Drilling.UI.Menu.Menus.CMenuSetting.SelectedTab.get |
+| set_SelectedTab | SetAccessorDeclaration | L127–127 | void Drilling.UI.Menu.Menus.CMenuSetting.SelectedTab.set |
+| SelectedGroup | PropertyDeclaration | L128–128 | string Drilling.UI.Menu.Menus.CMenuSetting.SelectedGroup |
+| get_SelectedGroup | GetAccessorDeclaration | L128–128 | string Drilling.UI.Menu.Menus.CMenuSetting.SelectedGroup.get |
+| set_SelectedGroup | SetAccessorDeclaration | L128–128 | void Drilling.UI.Menu.Menus.CMenuSetting.SelectedGroup.set |
+| SelectedHeadFilter | PropertyDeclaration | L129–129 | string Drilling.UI.Menu.Menus.CMenuSetting.SelectedHeadFilter |
+| get_SelectedHeadFilter | GetAccessorDeclaration | L129–129 | string Drilling.UI.Menu.Menus.CMenuSetting.SelectedHeadFilter.get |
+| set_SelectedHeadFilter | SetAccessorDeclaration | L129–129 | void Drilling.UI.Menu.Menus.CMenuSetting.SelectedHeadFilter.set |
+| SelectedHeadFilterChanged | EventFieldDeclaration | L130–130 | System.EventHandler? Drilling.UI.Menu.Menus.CMenuSetting.SelectedHeadFilterChanged |
+| HeadFilterItemsChanged | EventFieldDeclaration | L131–131 | System.EventHandler? Drilling.UI.Menu.Menus.CMenuSetting.HeadFilterItemsChanged |
+| IsHeadFilterVisibleChanged | EventFieldDeclaration | L132–132 | System.EventHandler? Drilling.UI.Menu.Menus.CMenuSetting.IsHeadFilterVisibleChanged |
+| TabItems | PropertyDeclaration | L133–133 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_TAB> Drilling.UI.Menu.Menus.CMenuSetting.TabItems |
+| get_TabItems | GetAccessorDeclaration | L133–133 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_TAB> Drilling.UI.Menu.Menus.CMenuSetting.TabItems.get |
+| set_TabItems | SetAccessorDeclaration | L133–133 | void Drilling.UI.Menu.Menus.CMenuSetting.TabItems.set |
+| GroupItems | PropertyDeclaration | L134–134 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_GROUP> Drilling.UI.Menu.Menus.CMenuSetting.GroupItems |
+| get_GroupItems | GetAccessorDeclaration | L134–134 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_GROUP> Drilling.UI.Menu.Menus.CMenuSetting.GroupItems.get |
+| set_GroupItems | SetAccessorDeclaration | L134–134 | void Drilling.UI.Menu.Menus.CMenuSetting.GroupItems.set |
+| HeadFilterItems | PropertyDeclaration | L135–135 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER> Drilling.UI.Menu.Menus.CMenuSetting.HeadFilterItems |
+| get_HeadFilterItems | GetAccessorDeclaration | L135–135 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER> Drilling.UI.Menu.Menus.CMenuSetting.HeadFilterItems.get |
+| set_HeadFilterItems | SetAccessorDeclaration | L135–135 | void Drilling.UI.Menu.Menus.CMenuSetting.HeadFilterItems.set |
+| AllParameterRows | PropertyDeclaration | L136–136 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW> Drilling.UI.Menu.Menus.CMenuSetting.AllParameterRows |
+| get_AllParameterRows | GetAccessorDeclaration | L136–136 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW> Drilling.UI.Menu.Menus.CMenuSetting.AllParameterRows.get |
+| set_AllParameterRows | SetAccessorDeclaration | L136–136 | void Drilling.UI.Menu.Menus.CMenuSetting.AllParameterRows.set |
+| ParameterRows | PropertyDeclaration | L137–137 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW> Drilling.UI.Menu.Menus.CMenuSetting.ParameterRows |
+| get_ParameterRows | GetAccessorDeclaration | L137–137 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW> Drilling.UI.Menu.Menus.CMenuSetting.ParameterRows.get |
+| set_ParameterRows | SetAccessorDeclaration | L137–137 | void Drilling.UI.Menu.Menus.CMenuSetting.ParameterRows.set |
+| AllInterfaceRows | PropertyDeclaration | L138–138 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW> Drilling.UI.Menu.Menus.CMenuSetting.AllInterfaceRows |
+| get_AllInterfaceRows | GetAccessorDeclaration | L138–138 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW> Drilling.UI.Menu.Menus.CMenuSetting.AllInterfaceRows.get |
+| set_AllInterfaceRows | SetAccessorDeclaration | L138–138 | void Drilling.UI.Menu.Menus.CMenuSetting.AllInterfaceRows.set |
+| InterfaceRows | PropertyDeclaration | L139–139 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW> Drilling.UI.Menu.Menus.CMenuSetting.InterfaceRows |
+| get_InterfaceRows | GetAccessorDeclaration | L139–139 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW> Drilling.UI.Menu.Menus.CMenuSetting.InterfaceRows.get |
+| set_InterfaceRows | SetAccessorDeclaration | L139–139 | void Drilling.UI.Menu.Menus.CMenuSetting.InterfaceRows.set |
+| ChangeHistory | PropertyDeclaration | L140–140 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_HISTORY_ROW> Drilling.UI.Menu.Menus.CMenuSetting.ChangeHistory |
+| get_ChangeHistory | GetAccessorDeclaration | L140–140 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_HISTORY_ROW> Drilling.UI.Menu.Menus.CMenuSetting.ChangeHistory.get |
+| set_ChangeHistory | SetAccessorDeclaration | L140–140 | void Drilling.UI.Menu.Menus.CMenuSetting.ChangeHistory.set |
+| SummaryRows | PropertyDeclaration | L141–141 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_SUMMARY_ROW> Drilling.UI.Menu.Menus.CMenuSetting.SummaryRows |
+| get_SummaryRows | GetAccessorDeclaration | L141–141 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_SUMMARY_ROW> Drilling.UI.Menu.Menus.CMenuSetting.SummaryRows.get |
+| set_SummaryRows | SetAccessorDeclaration | L141–141 | void Drilling.UI.Menu.Menus.CMenuSetting.SummaryRows.set |
+| SelectTabCommand | PropertyDeclaration | L142–142 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CMenuSetting.SelectTabCommand |
+| get_SelectTabCommand | GetAccessorDeclaration | L142–142 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CMenuSetting.SelectTabCommand.get |
+| SelectGroupCommand | PropertyDeclaration | L143–143 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CMenuSetting.SelectGroupCommand |
+| get_SelectGroupCommand | GetAccessorDeclaration | L143–143 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CMenuSetting.SelectGroupCommand.get |
+| SelectHeadCommand | PropertyDeclaration | L144–144 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CMenuSetting.SelectHeadCommand |
+| get_SelectHeadCommand | GetAccessorDeclaration | L144–144 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CMenuSetting.SelectHeadCommand.get |
+| ConnectInterfaceCommand | PropertyDeclaration | L145–145 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CMenuSetting.ConnectInterfaceCommand |
+| get_ConnectInterfaceCommand | GetAccessorDeclaration | L145–145 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CMenuSetting.ConnectInterfaceCommand.get |
+| ConnectAllInterfacesCommand | PropertyDeclaration | L146–146 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CMenuSetting.ConnectAllInterfacesCommand |
+| get_ConnectAllInterfacesCommand | GetAccessorDeclaration | L146–146 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CMenuSetting.ConnectAllInterfacesCommand.get |
+| DisconnectInterfaceCommand | PropertyDeclaration | L147–147 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CMenuSetting.DisconnectInterfaceCommand |
+| get_DisconnectInterfaceCommand | GetAccessorDeclaration | L147–147 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CMenuSetting.DisconnectInterfaceCommand.get |
+| SaveCommand | PropertyDeclaration | L148–148 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CMenuSetting.SaveCommand |
+| get_SaveCommand | GetAccessorDeclaration | L148–148 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CMenuSetting.SaveCommand.get |
+| CancelCommand | PropertyDeclaration | L149–149 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CMenuSetting.CancelCommand |
+| get_CancelCommand | GetAccessorDeclaration | L149–149 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CMenuSetting.CancelCommand.get |
+| ReloadCommand | PropertyDeclaration | L150–150 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CMenuSetting.ReloadCommand |
+| get_ReloadCommand | GetAccessorDeclaration | L150–150 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CMenuSetting.ReloadCommand.get |
+| IsInterfaceTab | PropertyDeclaration | L152–158 | bool Drilling.UI.Menu.Menus.CMenuSetting.IsInterfaceTab |
+| get_IsInterfaceTab | GetAccessorDeclaration | L154–157 | bool Drilling.UI.Menu.Menus.CMenuSetting.IsInterfaceTab.get |
+| IsParameterTab | PropertyDeclaration | L160–166 | bool Drilling.UI.Menu.Menus.CMenuSetting.IsParameterTab |
+| get_IsParameterTab | GetAccessorDeclaration | L162–165 | bool Drilling.UI.Menu.Menus.CMenuSetting.IsParameterTab.get |
+| IsHeadFilterVisible | PropertyDeclaration | L168–174 | bool Drilling.UI.Menu.Menus.CMenuSetting.IsHeadFilterVisible |
+| get_IsHeadFilterVisible | GetAccessorDeclaration | L170–173 | bool Drilling.UI.Menu.Menus.CMenuSetting.IsHeadFilterVisible.get |
+| SelectedInterfaceRow | PropertyDeclaration | L176–213 | Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW? Drilling.UI.Menu.Menus.CMenuSetting.SelectedInterfaceRow |
+| get_SelectedInterfaceRow | GetAccessorDeclaration | L178–181 | Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW? Drilling.UI.Menu.Menus.CMenuSetting.SelectedInterfaceRow.get |
+| set_SelectedInterfaceRow | SetAccessorDeclaration | L183–212 | void Drilling.UI.Menu.Menus.CMenuSetting.SelectedInterfaceRow.set |
+| CanOperateSelectedInterface | PropertyDeclaration | L215–221 | bool Drilling.UI.Menu.Menus.CMenuSetting.CanOperateSelectedInterface |
+| get_CanOperateSelectedInterface | GetAccessorDeclaration | L217–220 | bool Drilling.UI.Menu.Menus.CMenuSetting.CanOperateSelectedInterface.get |
+| Build | MethodDeclaration | L223–268 | System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CScreenViewModel> Drilling.UI.Menu.Menus.CMenuSetting.Build(System.Threading.CancellationToken) |
+| SelectTab | MethodDeclaration | L270–284 | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuSetting.SelectTab(object?) |
+| SelectGroup | MethodDeclaration | L286–299 | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuSetting.SelectGroup(object?) |
+| ConnectInterface | MethodDeclaration | L301–354 | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuSetting.ConnectInterface() |
+| DisconnectInterface | MethodDeclaration | L356–396 | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuSetting.DisconnectInterface() |
+| ConnectAllInterfaces | MethodDeclaration | L398–413 | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuSetting.ConnectAllInterfaces() |
+| Save | MethodDeclaration | L415–478 | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuSetting.Save() |
+| BuildSystem | LocalFunctionStatement | L449–452 | Drilling.Common.Managers.ST_SYSTEM_PARAMETER BuildSystem(Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW) |
+| Cancel | MethodDeclaration | L480–497 | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuSetting.Cancel() |
+| Reload | MethodDeclaration | L499–516 | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuSetting.Reload() |
+| TryReloadSelectedTabFromCsv | MethodDeclaration | L518–541 | bool Drilling.UI.Menu.Menus.CMenuSetting.TryReloadSelectedTabFromCsv() |
+| SelectHeadFilter | MethodDeclaration | L543–554 | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuSetting.SelectHeadFilter(object?) |
+| Apply | MethodDeclaration | L556–588 | void Drilling.UI.Menu.Menus.CMenuSetting.Apply(System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SCREEN_SECTION>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM>, string, string, string, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_TAB>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_GROUP>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_HISTORY_ROW>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_SUMMARY_ROW>) |
+| FilterRows | MethodDeclaration | L590–603 | (string Group, string Head, Drilling.UI.Menu.Menus.ST_SETTING_GROUP[] Groups, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER> Heads, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW> Rows, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW> Interfaces) Drilling.UI.Menu.Menus.CMenuSetting.FilterRows(string, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>) |
+| RefreshFilters | MethodDeclaration | L607–656 | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuSetting.RefreshFilters() |
+| GetSelectedInterfaceRow | MethodDeclaration | L658–681 | Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW? Drilling.UI.Menu.Menus.CMenuSetting.GetSelectedInterfaceRow(System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>, Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW?) |
+| MatchesItem | LocalFunctionStatement | L670–673 | bool MatchesItem(Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW) |
+| MatchesItem2 | LocalFunctionStatement | L675–678 | bool MatchesItem2(Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW) |
+| IsSameInterfaceKey | MethodDeclaration | L683–686 | bool Drilling.UI.Menu.Menus.CMenuSetting.IsSameInterfaceKey(Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW, Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW) |
+| OnSelectedInterfaceRowStateChanged | MethodDeclaration | L688–691 | void Drilling.UI.Menu.Menus.CMenuSetting.OnSelectedInterfaceRowStateChanged(object?, System.EventArgs) |
+| RefreshInterfaceCommandState | MethodDeclaration | L693–698 | void Drilling.UI.Menu.Menus.CMenuSetting.RefreshInterfaceCommandState() |
+| BuildTabs | MethodDeclaration | L700–713 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_TAB> Drilling.UI.Menu.Menus.CMenuSetting.BuildTabs(string) |
+| SelectItem | LocalFunctionStatement | L702–705 | string SelectItem(Drilling.Common.Managers.EN_SETTING_TAB) |
+| BuildSetting | LocalFunctionStatement | L707–710 | Drilling.UI.Menu.Menus.ST_SETTING_TAB BuildSetting(string) |
+| BuildParameterRows | MethodDeclaration | L715–741 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW> Drilling.UI.Menu.Menus.CMenuSetting.BuildParameterRows(System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>) |
+| ShouldIncludeItem | LocalFunctionStatement | L717–720 | bool ShouldIncludeItem(Drilling.Common.Managers.ST_SYSTEM_PARAMETER) |
+| BuildSystem | LocalFunctionStatement | L722–738 | Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW BuildSystem(Drilling.Common.Managers.ST_SYSTEM_PARAMETER) |
+| BuildGroups | MethodDeclaration | L743–760 | System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Menu.Menus.CMenuSetting.BuildGroups(System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>) |
+| SelectGroup | LocalFunctionStatement | L745–748 | string SelectGroup(Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW) |
+| ShouldIncludeItem | LocalFunctionStatement | L750–753 | bool ShouldIncludeItem(string) |
+| BuildHeadFilters | MethodDeclaration | L762–796 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER> Drilling.UI.Menu.Menus.CMenuSetting.BuildHeadFilters(System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>) |
+| HasHead | LocalFunctionStatement | L764–767 | bool HasHead(Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW) |
+| ReadHeadNo | LocalFunctionStatement | L769–772 | int ReadHeadNo(Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW) |
+| CreateHeadFilter | LocalFunctionStatement | L774–777 | Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER CreateHeadFilter(int) |
+| SortHeadNo | LocalFunctionStatement | L779–782 | int SortHeadNo(int) |
+| ApplyHeadFilter | MethodDeclaration | L798–811 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW> Drilling.UI.Menu.Menus.CMenuSetting.ApplyHeadFilter(System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>, string) |
+| MatchesHead | LocalFunctionStatement | L805–808 | bool MatchesHead(Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW) |
+| MarkSelectedHeadFilter | MethodDeclaration | L813–824 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER> Drilling.UI.Menu.Menus.CMenuSetting.MarkSelectedHeadFilter(System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER>, string) |
+| MarkSelected | LocalFunctionStatement | L815–821 | Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER MarkSelected(Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER) |
+| NormalizeHeadFilter | MethodDeclaration | L826–842 | string Drilling.UI.Menu.Menus.CMenuSetting.NormalizeHeadFilter(string, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER>) |
+| BuildInterfaceGroups | MethodDeclaration | L844–861 | System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Menu.Menus.CMenuSetting.BuildInterfaceGroups(System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>) |
+| SelectType | LocalFunctionStatement | L846–849 | string SelectType(Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW) |
+| ShouldIncludeItem | LocalFunctionStatement | L851–854 | bool ShouldIncludeItem(string) |
+| BuildHistoryItems | MethodDeclaration | L863–871 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM> Drilling.UI.Menu.Menus.CMenuSetting.BuildHistoryItems(System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SETTING_HISTORY>) |
+| BuildDisplay | LocalFunctionStatement | L865–868 | Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM BuildDisplay(Drilling.Common.Managers.ST_SETTING_HISTORY) |
+| BuildHistoryRows | MethodDeclaration | L873–886 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_HISTORY_ROW> Drilling.UI.Menu.Menus.CMenuSetting.BuildHistoryRows(System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SETTING_HISTORY>) |
+| ShouldIncludeItem | LocalFunctionStatement | L875–878 | bool ShouldIncludeItem(Drilling.Common.Managers.ST_SETTING_HISTORY) |
+| BuildSetting | LocalFunctionStatement | L880–883 | Drilling.UI.Menu.Menus.ST_SETTING_HISTORY_ROW BuildSetting(Drilling.Common.Managers.ST_SETTING_HISTORY) |
+| BuildSummaryRows | MethodDeclaration | L888–913 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_SUMMARY_ROW> Drilling.UI.Menu.Menus.CMenuSetting.BuildSummaryRows(string, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>, System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SETTING_HISTORY>) |
+| IsIsModified | LocalFunctionStatement | L895–898 | bool IsIsModified(Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW) |
+| IsIsModified2 | LocalFunctionStatement | L900–903 | bool IsIsModified2(Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW) |
+| MatchesItem | LocalFunctionStatement | L906–909 | bool MatchesItem(Drilling.Common.Managers.ST_SETTING_HISTORY) |
+| BuildInterfaceRows | MethodDeclaration | L915–954 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW> Drilling.UI.Menu.Menus.CMenuSetting.BuildInterfaceRows(System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA>) |
+| SelectDevice | LocalFunctionStatement | L917–920 | Drilling.Common.Interface.EN_EQP_MODULE SelectDevice(Drilling.Common.Interface.ST_INTERFACE_DATA) |
+| SelectNumber | LocalFunctionStatement | L922–925 | int SelectNumber(Drilling.Common.Interface.ST_INTERFACE_DATA) |
+| SelectNickName | LocalFunctionStatement | L927–930 | string SelectNickName(Drilling.Common.Interface.ST_INTERFACE_DATA) |
+| BuildSetting | LocalFunctionStatement | L932–951 | Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW BuildSetting(Drilling.Common.Interface.ST_INTERFACE_DATA, int) |
+| ToInterfaceData | MethodDeclaration | L956–974 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA> Drilling.UI.Menu.Menus.CMenuSetting.ToInterfaceData(System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>) |
+| BuildInterface | LocalFunctionStatement | L958–971 | Drilling.Common.Interface.ST_INTERFACE_DATA BuildInterface(Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW) |
+| ParseInterfaceType | MethodDeclaration | L976–994 | Drilling.Common.Interface.EN_INTERFACE_TYPE Drilling.UI.Menu.Menus.CMenuSetting.ParseInterfaceType(string) |
+| ParseDevice | MethodDeclaration | L996–1011 | Drilling.Common.Interface.EN_EQP_MODULE Drilling.UI.Menu.Menus.CMenuSetting.ParseDevice(string) |
+| InterfaceTypeText | MethodDeclaration | L1013–1031 | string Drilling.UI.Menu.Menus.CMenuSetting.InterfaceTypeText(Drilling.Common.Interface.EN_INTERFACE_TYPE) |
+| DeviceText | MethodDeclaration | L1033–1048 | string Drilling.UI.Menu.Menus.CMenuSetting.DeviceText(Drilling.Common.Interface.EN_EQP_MODULE) |
+| InterfaceRowLabel | MethodDeclaration | L1050–1053 | string Drilling.UI.Menu.Menus.CMenuSetting.InterfaceRowLabel(Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW) |
+| RequireText | MethodDeclaration | L1055–1063 | string Drilling.UI.Menu.Menus.CMenuSetting.RequireText(string, string) |
+| ReadBool | MethodDeclaration | L1065–1072 | bool Drilling.UI.Menu.Menus.CMenuSetting.ReadBool(string, string, string) |
+| ReadInt | MethodDeclaration | L1074–1082 | int Drilling.UI.Menu.Menus.CMenuSetting.ReadInt(string, string, string) |
+| NormalizeTab | MethodDeclaration | L1084–1093 | string Drilling.UI.Menu.Menus.CMenuSetting.NormalizeTab(string) |
+| NormalizeGroup | MethodDeclaration | L1095–1104 | string Drilling.UI.Menu.Menus.CMenuSetting.NormalizeGroup(string, System.Collections.Generic.IReadOnlyList<string>) |
+| MatchesItem | LocalFunctionStatement | L1098–1101 | bool MatchesItem(string) |
+| NormalizeSettingText | MethodDeclaration | L1106–1109 | string Drilling.UI.Menu.Menus.CMenuSetting.NormalizeSettingText(string, string) |
+| NormalizeUnit | MethodDeclaration | L1111–1114 | string Drilling.UI.Menu.Menus.CMenuSetting.NormalizeUnit(string) |
+| NormalizeSettingUnit | MethodDeclaration | L1116–1119 | string Drilling.UI.Menu.Menus.CMenuSetting.NormalizeSettingUnit(string) |
+| GetValueState | MethodDeclaration | L1121–1125 | string Drilling.UI.Menu.Menus.CMenuSetting.GetValueState(string) |
+| ToSection | MethodDeclaration | L1127–1137 | Drilling.Common.Managers.EN_SETTING_TAB Drilling.UI.Menu.Menus.CMenuSetting.ToSection(string) |
+| ToTabText | MethodDeclaration | L1139–1145 | string Drilling.UI.Menu.Menus.CMenuSetting.ToTabText(Drilling.Common.Managers.EN_SETTING_TAB) |
+| GetDefaultGroup | MethodDeclaration | L1147–1150 | string Drilling.UI.Menu.Menus.CMenuSetting.GetDefaultGroup() |
+| DisplayName | PropertyDeclaration | L1155–1155 | string Drilling.UI.Menu.Menus.ST_SETTING_TAB.DisplayName |
+| VisionFlipOptions | FieldDeclaration | L1161–1161 | System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.VisionFlipOptions |
+| SignOptions | FieldDeclaration | L1162–1162 | System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.SignOptions |
+| NumericBooleanOptions | FieldDeclaration | L1163–1163 | System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.NumericBooleanOptions |
+| _originalValue | FieldDeclaration | L1164–1164 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW._originalValue |
+| _originalValueState | FieldDeclaration | L1165–1165 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW._originalValueState |
+| _value | FieldDeclaration | L1166–1166 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW._value |
+| _valueState | FieldDeclaration | L1167–1167 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW._valueState |
+| .ctor | ConstructorDeclaration | L1168–1199 | Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ST_SYSTEM_PARAMETER_ROW(string, string, string, string, string, bool, string, string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, double, double) |
+| Group | PropertyDeclaration | L1201–1201 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Group |
+| get_Group | GetAccessorDeclaration | L1201–1201 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Group.get |
+| Parameter | PropertyDeclaration | L1202–1202 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Parameter |
+| get_Parameter | GetAccessorDeclaration | L1202–1202 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Parameter.get |
+| Value | PropertyDeclaration | L1204–1224 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Value |
+| get_Value | GetAccessorDeclaration | L1206–1209 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Value.get |
+| set_Value | SetAccessorDeclaration | L1211–1223 | void Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Value.set |
+| Unit | PropertyDeclaration | L1226–1226 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Unit |
+| get_Unit | GetAccessorDeclaration | L1226–1226 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Unit.get |
+| Description | PropertyDeclaration | L1227–1227 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Description |
+| get_Description | GetAccessorDeclaration | L1227–1227 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Description.get |
+| Key | PropertyDeclaration | L1228–1228 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Key |
+| get_Key | GetAccessorDeclaration | L1228–1228 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Key.get |
+| HeadNo | PropertyDeclaration | L1229–1229 | int Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.HeadNo |
+| get_HeadNo | GetAccessorDeclaration | L1229–1229 | int Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.HeadNo.get |
+| HeadFilter | PropertyDeclaration | L1230–1230 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.HeadFilter |
+| get_HeadFilter | GetAccessorDeclaration | L1230–1230 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.HeadFilter.get |
+| DefaultValue | PropertyDeclaration | L1231–1231 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.DefaultValue |
+| get_DefaultValue | GetAccessorDeclaration | L1231–1231 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.DefaultValue.get |
+| DataType | PropertyDeclaration | L1232–1232 | Drilling.Common.Managers.EN_RECIPE_DATA_TYPE Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.DataType |
+| get_DataType | GetAccessorDeclaration | L1232–1232 | Drilling.Common.Managers.EN_RECIPE_DATA_TYPE Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.DataType.get |
+| IsVisionFlipOption | PropertyDeclaration | L1234–1240 | bool Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.IsVisionFlipOption |
+| get_IsVisionFlipOption | GetAccessorDeclaration | L1236–1239 | bool Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.IsVisionFlipOption.get |
+| IsBoolean | PropertyDeclaration | L1242–1248 | bool Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.IsBoolean |
+| get_IsBoolean | GetAccessorDeclaration | L1244–1247 | bool Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.IsBoolean.get |
+| IsColorSetting | PropertyDeclaration | L1250–1250 | bool Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.IsColorSetting |
+| ColorBrush | PropertyDeclaration | L1252–1273 | Brush Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ColorBrush |
+| get_ColorBrush | GetAccessorDeclaration | L1254–1272 | Brush Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ColorBrush.get |
+| IsSign | PropertyDeclaration | L1275–1281 | bool Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.IsSign |
+| get_IsSign | GetAccessorDeclaration | L1277–1280 | bool Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.IsSign.get |
+| UsesSelectionEditor | PropertyDeclaration | L1283–1289 | bool Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.UsesSelectionEditor |
+| get_UsesSelectionEditor | GetAccessorDeclaration | L1285–1288 | bool Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.UsesSelectionEditor.get |
+| ValueOptions | PropertyDeclaration | L1291–1297 | System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ValueOptions |
+| get_ValueOptions | GetAccessorDeclaration | L1293–1296 | System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ValueOptions.get |
+| Min | PropertyDeclaration | L1299–1299 | double Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Min |
+| get_Min | GetAccessorDeclaration | L1299–1299 | double Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Min.get |
+| Max | PropertyDeclaration | L1300–1300 | double Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Max |
+| get_Max | GetAccessorDeclaration | L1300–1300 | double Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Max.get |
+| OriginalValue | PropertyDeclaration | L1302–1308 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.OriginalValue |
+| get_OriginalValue | GetAccessorDeclaration | L1304–1307 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.OriginalValue.get |
+| IsModified | PropertyDeclaration | L1310–1316 | bool Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.IsModified |
+| get_IsModified | GetAccessorDeclaration | L1312–1315 | bool Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.IsModified.get |
+| ModifiedText | PropertyDeclaration | L1318–1324 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ModifiedText |
+| get_ModifiedText | GetAccessorDeclaration | L1320–1323 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ModifiedText.get |
+| ValueState | PropertyDeclaration | L1326–1340 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ValueState |
+| get_ValueState | GetAccessorDeclaration | L1328–1331 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ValueState.get |
+| set_ValueState | SetAccessorDeclaration | L1333–1339 | void Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ValueState.set |
+| ValueBrush | PropertyDeclaration | L1342–1353 | Brush Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ValueBrush |
+| get_ValueBrush | GetAccessorDeclaration | L1344–1352 | Brush Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ValueBrush.get |
+| ModifiedBrush | PropertyDeclaration | L1355–1361 | Brush Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ModifiedBrush |
+| get_ModifiedBrush | GetAccessorDeclaration | L1357–1360 | Brush Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ModifiedBrush.get |
+| NormalizeValue | MethodDeclaration | L1363–1366 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.NormalizeValue(string) |
+| NormalizeVisionFlipDisplay | MethodDeclaration | L1368–1371 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.NormalizeVisionFlipDisplay(string) |
+| ParseHeadNo | MethodDeclaration | L1373–1387 | int Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ParseHeadNo(string) |
+| AfterBrush | PropertyDeclaration | L1392–1402 | Brush Drilling.UI.Menu.Menus.ST_SETTING_HISTORY_ROW.AfterBrush |
+| get_AfterBrush | GetAccessorDeclaration | L1394–1401 | Brush Drilling.UI.Menu.Menus.ST_SETTING_HISTORY_ROW.AfterBrush.get |
+| ValueBrush | PropertyDeclaration | L1407–1419 | Brush Drilling.UI.Menu.Menus.ST_SETTING_SUMMARY_ROW.ValueBrush |
+| get_ValueBrush | GetAccessorDeclaration | L1409–1418 | Brush Drilling.UI.Menu.Menus.ST_SETTING_SUMMARY_ROW.ValueBrush.get |
+| TypeOptions | PropertyDeclaration | L1424–1424 | System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.TypeOptions |
+| get_TypeOptions | GetAccessorDeclaration | L1424–1424 | System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.TypeOptions.get |
+| DeviceOptions | PropertyDeclaration | L1425–1425 | System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.DeviceOptions |
+| get_DeviceOptions | GetAccessorDeclaration | L1425–1425 | System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.DeviceOptions.get |
+| AutoConnectionOptions | PropertyDeclaration | L1426–1426 | System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.AutoConnectionOptions |
+| get_AutoConnectionOptions | GetAccessorDeclaration | L1426–1426 | System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.AutoConnectionOptions.get |
+| _originalType | FieldDeclaration | L1428–1428 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._originalType |
+| _originalDevice | FieldDeclaration | L1429–1429 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._originalDevice |
+| _originalNumber | FieldDeclaration | L1430–1430 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._originalNumber |
+| _originalNickName | FieldDeclaration | L1431–1431 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._originalNickName |
+| _originalSystemSection | FieldDeclaration | L1432–1432 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._originalSystemSection |
+| _originalAutoConnection | FieldDeclaration | L1433–1433 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._originalAutoConnection |
+| _originalSimul | FieldDeclaration | L1434–1434 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._originalSimul |
+| _originalArg1 | FieldDeclaration | L1435–1435 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._originalArg1 |
+| _originalArg2 | FieldDeclaration | L1436–1436 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._originalArg2 |
+| _originalArg3 | FieldDeclaration | L1437–1437 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._originalArg3 |
+| _originalArg4 | FieldDeclaration | L1438–1438 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._originalArg4 |
+| _originalArg5 | FieldDeclaration | L1439–1439 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._originalArg5 |
+| _type | FieldDeclaration | L1440–1440 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._type |
+| _device | FieldDeclaration | L1441–1441 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._device |
+| _number | FieldDeclaration | L1442–1442 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._number |
+| _nickName | FieldDeclaration | L1443–1443 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._nickName |
+| _systemSection | FieldDeclaration | L1444–1444 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._systemSection |
+| _autoConnection | FieldDeclaration | L1445–1445 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._autoConnection |
+| _simul | FieldDeclaration | L1446–1446 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._simul |
+| _arg1 | FieldDeclaration | L1447–1447 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._arg1 |
+| _arg2 | FieldDeclaration | L1448–1448 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._arg2 |
+| _arg3 | FieldDeclaration | L1449–1449 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._arg3 |
+| _arg4 | FieldDeclaration | L1450–1450 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._arg4 |
+| _arg5 | FieldDeclaration | L1451–1451 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._arg5 |
+| .ctor | ConstructorDeclaration | L1452–1495 | Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.ST_SETTING_INTERFACE_ROW(string, string, string, string, string, string, string, string, string, string, string, string, string, System.Collections.Generic.IReadOnlyDictionary<string, string>?) |
+| No | PropertyDeclaration | L1497–1497 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.No |
+| get_No | GetAccessorDeclaration | L1497–1497 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.No.get |
+| Extra | PropertyDeclaration | L1498–1498 | System.Collections.Generic.IReadOnlyDictionary<string, string>? Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Extra |
+| get_Extra | GetAccessorDeclaration | L1498–1498 | System.Collections.Generic.IReadOnlyDictionary<string, string>? Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Extra.get |
+| Type | PropertyDeclaration | L1500–1511 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Type |
+| get_Type | GetAccessorDeclaration | L1502–1505 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Type.get |
+| set_Type | SetAccessorDeclaration | L1507–1510 | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Type.set |
+| Device | PropertyDeclaration | L1513–1524 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Device |
+| get_Device | GetAccessorDeclaration | L1515–1518 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Device.get |
+| set_Device | SetAccessorDeclaration | L1520–1523 | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Device.set |
+| Number | PropertyDeclaration | L1526–1537 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Number |
+| get_Number | GetAccessorDeclaration | L1528–1531 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Number.get |
+| set_Number | SetAccessorDeclaration | L1533–1536 | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Number.set |
+| NickName | PropertyDeclaration | L1539–1550 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.NickName |
+| get_NickName | GetAccessorDeclaration | L1541–1544 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.NickName.get |
+| set_NickName | SetAccessorDeclaration | L1546–1549 | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.NickName.set |
+| SystemSection | PropertyDeclaration | L1552–1563 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.SystemSection |
+| get_SystemSection | GetAccessorDeclaration | L1554–1557 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.SystemSection.get |
+| set_SystemSection | SetAccessorDeclaration | L1559–1562 | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.SystemSection.set |
+| AutoConnection | PropertyDeclaration | L1565–1576 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.AutoConnection |
+| get_AutoConnection | GetAccessorDeclaration | L1567–1570 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.AutoConnection.get |
+| set_AutoConnection | SetAccessorDeclaration | L1572–1575 | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.AutoConnection.set |
+| Simul | PropertyDeclaration | L1578–1589 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Simul |
+| get_Simul | GetAccessorDeclaration | L1580–1583 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Simul.get |
+| set_Simul | SetAccessorDeclaration | L1585–1588 | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Simul.set |
+| Arg1 | PropertyDeclaration | L1591–1602 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Arg1 |
+| get_Arg1 | GetAccessorDeclaration | L1593–1596 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Arg1.get |
+| set_Arg1 | SetAccessorDeclaration | L1598–1601 | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Arg1.set |
+| Arg2 | PropertyDeclaration | L1604–1615 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Arg2 |
+| get_Arg2 | GetAccessorDeclaration | L1606–1609 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Arg2.get |
+| set_Arg2 | SetAccessorDeclaration | L1611–1614 | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Arg2.set |
+| Arg3 | PropertyDeclaration | L1617–1628 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Arg3 |
+| get_Arg3 | GetAccessorDeclaration | L1619–1622 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Arg3.get |
+| set_Arg3 | SetAccessorDeclaration | L1624–1627 | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Arg3.set |
+| Arg4 | PropertyDeclaration | L1630–1641 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Arg4 |
+| get_Arg4 | GetAccessorDeclaration | L1632–1635 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Arg4.get |
+| set_Arg4 | SetAccessorDeclaration | L1637–1640 | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Arg4.set |
+| Arg5 | PropertyDeclaration | L1643–1654 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Arg5 |
+| get_Arg5 | GetAccessorDeclaration | L1645–1648 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Arg5.get |
+| set_Arg5 | SetAccessorDeclaration | L1650–1653 | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Arg5.set |
+| IsModified | PropertyDeclaration | L1656–1662 | bool Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.IsModified |
+| get_IsModified | GetAccessorDeclaration | L1658–1661 | bool Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.IsModified.get |
+| IsSimulation | PropertyDeclaration | L1664–1674 | bool Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.IsSimulation |
+| get_IsSimulation | GetAccessorDeclaration | L1666–1673 | bool Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.IsSimulation.get |
+| ModifiedText | PropertyDeclaration | L1676–1682 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.ModifiedText |
+| get_ModifiedText | GetAccessorDeclaration | L1678–1681 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.ModifiedText.get |
+| ModifiedBrush | PropertyDeclaration | L1684–1690 | Brush Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.ModifiedBrush |
+| get_ModifiedBrush | GetAccessorDeclaration | L1686–1689 | Brush Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.ModifiedBrush.get |
+| SimulBrush | PropertyDeclaration | L1692–1702 | Brush Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.SimulBrush |
+| get_SimulBrush | GetAccessorDeclaration | L1694–1701 | Brush Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.SimulBrush.get |
+| SetEditable | MethodDeclaration | L1704–1716 | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.SetEditable(ref string, string) |
+| IsChanged | MethodDeclaration | L1718–1721 | bool Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.IsChanged(string, string) |
+| Normalize | MethodDeclaration | L1723–1726 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Normalize(string) |
 
 ## 멤버별 상세 계약·호출·처리 해설
 
 ### FieldDeclaration `_settingManager` · L18–18
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L18-L18)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L18-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -383,7 +384,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_selectedTabProvider` · L19–19
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L19-L19)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L19-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -398,7 +399,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_selectedTabSetter` · L20–20
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L20-L20)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L20-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -413,7 +414,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_selectedGroupProvider` · L21–21
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L21-L21)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L21-L21)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -428,7 +429,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_selectedGroupSetter` · L22–22
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L22-L22)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L22-L22)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -443,7 +444,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_editScreenProvider` · L23–23
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L23-L23)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L23-L23)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -458,7 +459,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_setStatusMessage` · L24–24
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L24-L24)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L24-L24)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -473,7 +474,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_showLoadingScreen` · L25–25
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L25-L25)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L25-L25)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -488,7 +489,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_refreshShellStatus` · L26–26
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L26-L26)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L26-L26)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -503,7 +504,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_refreshCurrentScreen` · L27–27
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L27-L27)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L27-L27)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -518,7 +519,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_selectedInterfaceRow` · L28–28
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L28-L28)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L28-L28)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -533,7 +534,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_selectedHeadFilter` · L29–29
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L29-L29)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L29-L29)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -552,9 +553,58 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `Sections` · L30–30
+### FieldDeclaration `_sectionHistory` · L30–30
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L30-L30)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L30-L30)
+
+| 항목 | 실제 추출 값 |
+| --- | --- |
+| 서명 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SETTING_HISTORY> Drilling.UI.Menu.Menus.CMenuSetting._sectionHistory |
+| 접근/수식자 | Private / private |
+| 반환/값 타입 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SETTING_HISTORY> |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:429:ClassDeclaration |
+
+현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
+
+본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
+
+| 원본 행 | 종류 | 주석 해설 |
+| --- | --- | --- |
+| 30 | variable-initializer | 변수의 초기값을 지정합니다: _sectionHistory = [] |
+
+변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
+
+### FieldDeclaration `_displaySections` · L31–31
+
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L31-L31)
+
+| 항목 | 실제 추출 값 |
+| --- | --- |
+| 서명 | System.Collections.Generic.Dictionary<Drilling.Common.Managers.EN_SETTING_TAB, (System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER> Source, Drilling.UI.Menu.Menus.ST_SCREEN_SECTION Section)> Drilling.UI.Menu.Menus.CMenuSetting._displaySections |
+| 접근/수식자 | Private / private, readonly |
+| 반환/값 타입 | System.Collections.Generic.Dictionary<Drilling.Common.Managers.EN_SETTING_TAB, (System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER> Source, Drilling.UI.Menu.Menus.ST_SCREEN_SECTION Section)> |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:429:ClassDeclaration |
+
+현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
+
+호출하는 대상과 해석 범위:
+
+| 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
+| --- | --- | --- | --- |
+| 31 | new | resolved | System.Collections.Generic.Dictionary<Drilling.Common.Managers.EN_SETTING_TAB, (System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER> Source, Drilling.UI.Menu.Menus.ST_SCREEN_SECTION Section)>.Dictionary() |
+
+본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
+
+| 원본 행 | 종류 | 주석 해설 |
+| --- | --- | --- |
+| 31 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new() |
+| 31 | variable-initializer | 변수의 초기값을 지정합니다: _displaySections = new() |
+
+변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
+
+### FieldDeclaration `Sections` · L32–32
+
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L32-L32)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -569,13 +619,13 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 30 | variable-initializer | 변수의 초기값을 지정합니다: Sections = [EN_SETTING_TAB.Option, EN_SETTING_TAB.Interface, EN_SETTING_TAB.Io, EN_SETTING_TAB.Motor, EN_SETTING_TAB.Alarm] |
+| 32 | variable-initializer | 변수의 초기값을 지정합니다: Sections = [EN_SETTING_TAB.Option, EN_SETTING_TAB.Interface, EN_SETTING_TAB.Io, EN_SETTING_TAB.Motor, EN_SETTING_TAB.Alarm] |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### ConstructorDeclaration `.ctor` · L31–113
+### ConstructorDeclaration `.ctor` · L33–115
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:31–113](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L31-L113)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:33–115](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L33-L115)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -603,63 +653,63 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:2651–2662](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CRootView.cs#L2651-L2662) | new CMenuSetting | False |
+| [Drilling.UI/CRootView.cs:2755–2766](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/CRootView.cs#L2755-L2766) | new CMenuSetting | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 59 | new CButtonCommand | resolved | Drilling.UI.Menu.CButtonCommand.CButtonCommand(System.Action<object?>, System.Predicate<object?>?) · Drilling.UI/Menu/CButtonCommand.cs:9 |
-| 65 | new CButtonCommand | resolved | Drilling.UI.Menu.CButtonCommand.CButtonCommand(System.Action<object?>, System.Predicate<object?>?) · Drilling.UI/Menu/CButtonCommand.cs:9 |
-| 71 | new CButtonCommand | resolved | Drilling.UI.Menu.CButtonCommand.CButtonCommand(System.Action<object?>, System.Predicate<object?>?) · Drilling.UI/Menu/CButtonCommand.cs:9 |
-| 82 | new CButtonCommand | resolved | Drilling.UI.Menu.CButtonCommand.CButtonCommand(System.Action<object?>, System.Predicate<object?>?) · Drilling.UI/Menu/CButtonCommand.cs:9 |
-| 83 | new CButtonCommand | resolved | Drilling.UI.Menu.CButtonCommand.CButtonCommand(System.Action<object?>, System.Predicate<object?>?) · Drilling.UI/Menu/CButtonCommand.cs:9 |
-| 83 | ConnectAllInterfaces | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuSetting.ConnectAllInterfaces() · Drilling.UI/Menu/Menus/CMenuSetting.cs:419 |
-| 94 | new CButtonCommand | resolved | Drilling.UI.Menu.CButtonCommand.CButtonCommand(System.Action<object?>, System.Predicate<object?>?) · Drilling.UI/Menu/CButtonCommand.cs:9 |
-| 100 | new CButtonCommand | resolved | Drilling.UI.Menu.CButtonCommand.CButtonCommand(System.Action<object?>, System.Predicate<object?>?) · Drilling.UI/Menu/CButtonCommand.cs:9 |
-| 106 | new CButtonCommand | resolved | Drilling.UI.Menu.CButtonCommand.CButtonCommand(System.Action<object?>, System.Predicate<object?>?) · Drilling.UI/Menu/CButtonCommand.cs:9 |
-| 112 | new CButtonCommand | resolved | Drilling.UI.Menu.CButtonCommand.CButtonCommand(System.Action<object?>, System.Predicate<object?>?) · Drilling.UI/Menu/CButtonCommand.cs:9 |
+| 61 | new CButtonCommand | resolved | Drilling.UI.Menu.CButtonCommand.CButtonCommand(System.Action<object?>, System.Predicate<object?>?) · Drilling.UI/Menu/CButtonCommand.cs:9 |
+| 67 | new CButtonCommand | resolved | Drilling.UI.Menu.CButtonCommand.CButtonCommand(System.Action<object?>, System.Predicate<object?>?) · Drilling.UI/Menu/CButtonCommand.cs:9 |
+| 73 | new CButtonCommand | resolved | Drilling.UI.Menu.CButtonCommand.CButtonCommand(System.Action<object?>, System.Predicate<object?>?) · Drilling.UI/Menu/CButtonCommand.cs:9 |
+| 84 | new CButtonCommand | resolved | Drilling.UI.Menu.CButtonCommand.CButtonCommand(System.Action<object?>, System.Predicate<object?>?) · Drilling.UI/Menu/CButtonCommand.cs:9 |
+| 85 | new CButtonCommand | resolved | Drilling.UI.Menu.CButtonCommand.CButtonCommand(System.Action<object?>, System.Predicate<object?>?) · Drilling.UI/Menu/CButtonCommand.cs:9 |
+| 85 | ConnectAllInterfaces | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuSetting.ConnectAllInterfaces() · Drilling.UI/Menu/Menus/CMenuSetting.cs:398 |
+| 96 | new CButtonCommand | resolved | Drilling.UI.Menu.CButtonCommand.CButtonCommand(System.Action<object?>, System.Predicate<object?>?) · Drilling.UI/Menu/CButtonCommand.cs:9 |
+| 102 | new CButtonCommand | resolved | Drilling.UI.Menu.CButtonCommand.CButtonCommand(System.Action<object?>, System.Predicate<object?>?) · Drilling.UI/Menu/CButtonCommand.cs:9 |
+| 108 | new CButtonCommand | resolved | Drilling.UI.Menu.CButtonCommand.CButtonCommand(System.Action<object?>, System.Predicate<object?>?) · Drilling.UI/Menu/CButtonCommand.cs:9 |
+| 114 | new CButtonCommand | resolved | Drilling.UI.Menu.CButtonCommand.CButtonCommand(System.Action<object?>, System.Predicate<object?>?) · Drilling.UI/Menu/CButtonCommand.cs:9 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 44 | assignment | 값을 대상에 대입합니다: _settingManager = settingManager |
-| 45 | assignment | 값을 대상에 대입합니다: _selectedTabProvider = selectedTabProvider |
-| 46 | assignment | 값을 대상에 대입합니다: _selectedTabSetter = selectedTabSetter |
-| 47 | assignment | 값을 대상에 대입합니다: _selectedGroupProvider = selectedGroupProvider |
-| 48 | assignment | 값을 대상에 대입합니다: _selectedGroupSetter = selectedGroupSetter |
-| 49 | assignment | 값을 대상에 대입합니다: _editScreenProvider = editScreenProvider |
-| 50 | assignment | 값을 대상에 대입합니다: _setStatusMessage = setStatusMessage |
-| 51 | assignment | 값을 대상에 대입합니다: _showLoadingScreen = showLoadingScreen |
-| 52 | assignment | 값을 대상에 대입합니다: _refreshShellStatus = refreshShellStatus |
-| 53 | assignment | 값을 대상에 대입합니다: _refreshCurrentScreen = refreshCurrentScreen |
-| 59 | assignment | 값을 대상에 대입합니다: SelectTabCommand = new CButtonCommand(SelectTabCallback) |
-| 59 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CButtonCommand(SelectTabCallback) |
-| 65 | assignment | 값을 대상에 대입합니다: SelectGroupCommand = new CButtonCommand(SelectGroupCallback) |
-| 65 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CButtonCommand(SelectGroupCallback) |
-| 71 | assignment | 값을 대상에 대입합니다: SelectHeadCommand = new CButtonCommand(SelectHeadCallback) |
-| 71 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CButtonCommand(SelectHeadCallback) |
-| 82 | assignment | 값을 대상에 대입합니다: ConnectInterfaceCommand = new CButtonCommand(ConnectInterfaceCallback, IsCanOperateSelectedInterface) |
-| 82 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CButtonCommand(ConnectInterfaceCallback, IsCanOperateSelectedInterface) |
-| 83 | assignment | 값을 대상에 대입합니다: ConnectAllInterfacesCommand = new CButtonCommand(async _ => await ConnectAllInterfaces()) |
-| 83 | await | 비동기 완료를 기다립니다: await ConnectAllInterfaces() |
-| 83 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CButtonCommand(async _ => await ConnectAllInterfaces()) |
-| 83 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ConnectAllInterfaces() |
-| 94 | assignment | 값을 대상에 대입합니다: DisconnectInterfaceCommand = new CButtonCommand(DisconnectInterfaceCallback, IsCanOperateSelectedInterface2) |
-| 94 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CButtonCommand(DisconnectInterfaceCallback, IsCanOperateSelectedInterface2) |
-| 100 | assignment | 값을 대상에 대입합니다: SaveCommand = new CButtonCommand(SaveCallback) |
-| 100 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CButtonCommand(SaveCallback) |
-| 106 | assignment | 값을 대상에 대입합니다: CancelCommand = new CButtonCommand(CancelCallback) |
-| 106 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CButtonCommand(CancelCallback) |
-| 112 | assignment | 값을 대상에 대입합니다: ReloadCommand = new CButtonCommand(ReloadCallback) |
-| 112 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CButtonCommand(ReloadCallback) |
+| 46 | assignment | 값을 대상에 대입합니다: _settingManager = settingManager |
+| 47 | assignment | 값을 대상에 대입합니다: _selectedTabProvider = selectedTabProvider |
+| 48 | assignment | 값을 대상에 대입합니다: _selectedTabSetter = selectedTabSetter |
+| 49 | assignment | 값을 대상에 대입합니다: _selectedGroupProvider = selectedGroupProvider |
+| 50 | assignment | 값을 대상에 대입합니다: _selectedGroupSetter = selectedGroupSetter |
+| 51 | assignment | 값을 대상에 대입합니다: _editScreenProvider = editScreenProvider |
+| 52 | assignment | 값을 대상에 대입합니다: _setStatusMessage = setStatusMessage |
+| 53 | assignment | 값을 대상에 대입합니다: _showLoadingScreen = showLoadingScreen |
+| 54 | assignment | 값을 대상에 대입합니다: _refreshShellStatus = refreshShellStatus |
+| 55 | assignment | 값을 대상에 대입합니다: _refreshCurrentScreen = refreshCurrentScreen |
+| 61 | assignment | 값을 대상에 대입합니다: SelectTabCommand = new CButtonCommand(SelectTabCallback) |
+| 61 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CButtonCommand(SelectTabCallback) |
+| 67 | assignment | 값을 대상에 대입합니다: SelectGroupCommand = new CButtonCommand(SelectGroupCallback) |
+| 67 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CButtonCommand(SelectGroupCallback) |
+| 73 | assignment | 값을 대상에 대입합니다: SelectHeadCommand = new CButtonCommand(SelectHeadCallback) |
+| 73 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CButtonCommand(SelectHeadCallback) |
+| 84 | assignment | 값을 대상에 대입합니다: ConnectInterfaceCommand = new CButtonCommand(ConnectInterfaceCallback, IsCanOperateSelectedInterface) |
+| 84 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CButtonCommand(ConnectInterfaceCallback, IsCanOperateSelectedInterface) |
+| 85 | assignment | 값을 대상에 대입합니다: ConnectAllInterfacesCommand = new CButtonCommand(async _ => await ConnectAllInterfaces()) |
+| 85 | await | 비동기 완료를 기다립니다: await ConnectAllInterfaces() |
+| 85 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CButtonCommand(async _ => await ConnectAllInterfaces()) |
+| 85 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ConnectAllInterfaces() |
+| 96 | assignment | 값을 대상에 대입합니다: DisconnectInterfaceCommand = new CButtonCommand(DisconnectInterfaceCallback, IsCanOperateSelectedInterface2) |
+| 96 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CButtonCommand(DisconnectInterfaceCallback, IsCanOperateSelectedInterface2) |
+| 102 | assignment | 값을 대상에 대입합니다: SaveCommand = new CButtonCommand(SaveCallback) |
+| 102 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CButtonCommand(SaveCallback) |
+| 108 | assignment | 값을 대상에 대입합니다: CancelCommand = new CButtonCommand(CancelCallback) |
+| 108 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CButtonCommand(CancelCallback) |
+| 114 | assignment | 값을 대상에 대입합니다: ReloadCommand = new CButtonCommand(ReloadCallback) |
+| 114 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CButtonCommand(ReloadCallback) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `SelectTabCallback` · L54–57
+### LocalFunctionStatement `SelectTabCallback` · L56–59
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:54–57](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L54-L57)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:56–59](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L56-L59)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -680,20 +730,20 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 56 | SelectTab | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuSetting.SelectTab(object?) · Drilling.UI/Menu/Menus/CMenuSetting.cs:291 |
+| 58 | SelectTab | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuSetting.SelectTab(object?) · Drilling.UI/Menu/Menus/CMenuSetting.cs:270 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 56 | await | 비동기 완료를 기다립니다: await SelectTab(parameter) |
-| 56 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SelectTab(parameter) |
+| 58 | await | 비동기 완료를 기다립니다: await SelectTab(parameter) |
+| 58 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SelectTab(parameter) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `SelectGroupCallback` · L60–63
+### LocalFunctionStatement `SelectGroupCallback` · L62–65
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:60–63](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L60-L63)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:62–65](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L62-L65)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -714,20 +764,20 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 62 | SelectGroup | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuSetting.SelectGroup(object?) · Drilling.UI/Menu/Menus/CMenuSetting.cs:307 |
+| 64 | SelectGroup | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuSetting.SelectGroup(object?) · Drilling.UI/Menu/Menus/CMenuSetting.cs:286 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 62 | await | 비동기 완료를 기다립니다: await SelectGroup(parameter) |
-| 62 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SelectGroup(parameter) |
+| 64 | await | 비동기 완료를 기다립니다: await SelectGroup(parameter) |
+| 64 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SelectGroup(parameter) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `SelectHeadCallback` · L66–69
+### LocalFunctionStatement `SelectHeadCallback` · L68–71
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:66–69](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L66-L69)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:68–71](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L68-L71)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -748,20 +798,20 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 68 | SelectHeadFilter | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuSetting.SelectHeadFilter(object?) · Drilling.UI/Menu/Menus/CMenuSetting.cs:564 |
+| 70 | SelectHeadFilter | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuSetting.SelectHeadFilter(object?) · Drilling.UI/Menu/Menus/CMenuSetting.cs:543 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 68 | await | 비동기 완료를 기다립니다: await SelectHeadFilter(parameter) |
-| 68 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SelectHeadFilter(parameter) |
+| 70 | await | 비동기 완료를 기다립니다: await SelectHeadFilter(parameter) |
+| 70 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SelectHeadFilter(parameter) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `ConnectInterfaceCallback` · L72–75
+### LocalFunctionStatement `ConnectInterfaceCallback` · L74–77
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:72–75](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L72-L75)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:74–77](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L74-L77)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -782,20 +832,20 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 74 | ConnectInterface | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuSetting.ConnectInterface() · Drilling.UI/Menu/Menus/CMenuSetting.cs:322 |
+| 76 | ConnectInterface | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuSetting.ConnectInterface() · Drilling.UI/Menu/Menus/CMenuSetting.cs:301 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 74 | await | 비동기 완료를 기다립니다: await ConnectInterface() |
-| 74 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ConnectInterface() |
+| 76 | await | 비동기 완료를 기다립니다: await ConnectInterface() |
+| 76 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ConnectInterface() |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `IsCanOperateSelectedInterface` · L77–80
+### LocalFunctionStatement `IsCanOperateSelectedInterface` · L79–82
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:77–80](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L77-L80)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:79–82](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L79-L82)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -816,13 +866,13 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 79 | return | 호출자에게 값 또는 제어를 반환합니다: return CanOperateSelectedInterface; |
+| 81 | return | 호출자에게 값 또는 제어를 반환합니다: return CanOperateSelectedInterface; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `DisconnectInterfaceCallback` · L84–87
+### LocalFunctionStatement `DisconnectInterfaceCallback` · L86–89
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:84–87](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L84-L87)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:86–89](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L86-L89)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -843,20 +893,20 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 86 | DisconnectInterface | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuSetting.DisconnectInterface() · Drilling.UI/Menu/Menus/CMenuSetting.cs:377 |
+| 88 | DisconnectInterface | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuSetting.DisconnectInterface() · Drilling.UI/Menu/Menus/CMenuSetting.cs:356 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 86 | await | 비동기 완료를 기다립니다: await DisconnectInterface() |
-| 86 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: DisconnectInterface() |
+| 88 | await | 비동기 완료를 기다립니다: await DisconnectInterface() |
+| 88 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: DisconnectInterface() |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `IsCanOperateSelectedInterface2` · L89–92
+### LocalFunctionStatement `IsCanOperateSelectedInterface2` · L91–94
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:89–92](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L89-L92)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:91–94](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L91-L94)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -877,13 +927,13 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 91 | return | 호출자에게 값 또는 제어를 반환합니다: return CanOperateSelectedInterface; |
+| 93 | return | 호출자에게 값 또는 제어를 반환합니다: return CanOperateSelectedInterface; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `SaveCallback` · L95–98
+### LocalFunctionStatement `SaveCallback` · L97–100
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:95–98](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L95-L98)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:97–100](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L97-L100)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -904,20 +954,20 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 97 | Save | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuSetting.Save() · Drilling.UI/Menu/Menus/CMenuSetting.cs:436 |
+| 99 | Save | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuSetting.Save() · Drilling.UI/Menu/Menus/CMenuSetting.cs:415 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 97 | await | 비동기 완료를 기다립니다: await Save() |
-| 97 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Save() |
+| 99 | await | 비동기 완료를 기다립니다: await Save() |
+| 99 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Save() |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `CancelCallback` · L101–104
+### LocalFunctionStatement `CancelCallback` · L103–106
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:101–104](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L101-L104)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:103–106](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L103-L106)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -938,20 +988,20 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 103 | Cancel | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuSetting.Cancel() · Drilling.UI/Menu/Menus/CMenuSetting.cs:501 |
+| 105 | Cancel | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuSetting.Cancel() · Drilling.UI/Menu/Menus/CMenuSetting.cs:480 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 103 | await | 비동기 완료를 기다립니다: await Cancel() |
-| 103 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Cancel() |
+| 105 | await | 비동기 완료를 기다립니다: await Cancel() |
+| 105 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Cancel() |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `ReloadCallback` · L107–110
+### LocalFunctionStatement `ReloadCallback` · L109–112
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:107–110](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L107-L110)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:109–112](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L109-L112)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -972,20 +1022,20 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 109 | Reload | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuSetting.Reload() · Drilling.UI/Menu/Menus/CMenuSetting.cs:520 |
+| 111 | Reload | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuSetting.Reload() · Drilling.UI/Menu/Menus/CMenuSetting.cs:499 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 109 | await | 비동기 완료를 기다립니다: await Reload() |
-| 109 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Reload() |
+| 111 | await | 비동기 완료를 기다립니다: await Reload() |
+| 111 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Reload() |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `Menu` · L115–121
+### PropertyDeclaration `Menu` · L117–123
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:115–121](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L115-L121)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:117–123](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L117-L123)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -998,9 +1048,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_Menu` · L117–120
+### GetAccessorDeclaration `get_Menu` · L119–122
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:117–120](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L117-L120)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:119–122](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L119-L122)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1015,13 +1065,13 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 119 | return | 호출자에게 값 또는 제어를 반환합니다: return EN_MENU.Setting; |
+| 121 | return | 호출자에게 값 또는 제어를 반환합니다: return EN_MENU.Setting; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `Tabs` · L123–123
+### PropertyDeclaration `Tabs` · L125–125
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:123–123](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L123-L123)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L125-L125)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1034,9 +1084,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_Tabs` · L123–123
+### GetAccessorDeclaration `get_Tabs` · L125–125
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:123–123](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L123-L123)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L125-L125)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1049,9 +1099,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### SetAccessorDeclaration `set_Tabs` · L123–123
+### SetAccessorDeclaration `set_Tabs` · L125–125
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:123–123](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L123-L123)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L125-L125)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1070,9 +1120,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `History` · L124–124
+### PropertyDeclaration `History` · L126–126
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:124–124](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L124-L124)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L126-L126)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1085,9 +1135,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_History` · L124–124
+### GetAccessorDeclaration `get_History` · L126–126
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:124–124](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L124-L124)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L126-L126)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1100,9 +1150,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### SetAccessorDeclaration `set_History` · L124–124
+### SetAccessorDeclaration `set_History` · L126–126
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:124–124](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L124-L124)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L126-L126)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1121,9 +1171,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `SelectedTab` · L125–125
+### PropertyDeclaration `SelectedTab` · L127–127
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L125-L125)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L127-L127)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1136,9 +1186,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_SelectedTab` · L125–125
+### GetAccessorDeclaration `get_SelectedTab` · L127–127
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L125-L125)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L127-L127)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1151,9 +1201,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### SetAccessorDeclaration `set_SelectedTab` · L125–125
+### SetAccessorDeclaration `set_SelectedTab` · L127–127
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L125-L125)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L127-L127)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1172,9 +1222,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `SelectedGroup` · L126–126
+### PropertyDeclaration `SelectedGroup` · L128–128
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L126-L126)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:128–128](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L128-L128)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1187,9 +1237,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_SelectedGroup` · L126–126
+### GetAccessorDeclaration `get_SelectedGroup` · L128–128
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L126-L126)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:128–128](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L128-L128)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1202,9 +1252,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### SetAccessorDeclaration `set_SelectedGroup` · L126–126
+### SetAccessorDeclaration `set_SelectedGroup` · L128–128
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L126-L126)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:128–128](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L128-L128)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1223,9 +1273,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `SelectedHeadFilter` · L127–127
+### PropertyDeclaration `SelectedHeadFilter` · L129–129
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L127-L127)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L129-L129)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1238,9 +1288,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_SelectedHeadFilter` · L127–127
+### GetAccessorDeclaration `get_SelectedHeadFilter` · L129–129
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L127-L127)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L129-L129)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1253,9 +1303,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### SetAccessorDeclaration `set_SelectedHeadFilter` · L127–127
+### SetAccessorDeclaration `set_SelectedHeadFilter` · L129–129
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L127-L127)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L129-L129)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1274,9 +1324,54 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `TabItems` · L128–128
+### EventFieldDeclaration `SelectedHeadFilterChanged` · L130–130
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:128–128](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L128-L128)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:130–130](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L130-L130)
+
+| 항목 | 실제 추출 값 |
+| --- | --- |
+| 서명 | System.EventHandler? Drilling.UI.Menu.Menus.CMenuSetting.SelectedHeadFilterChanged |
+| 접근/수식자 | Public / public, event |
+| 반환/값 타입 | System.EventHandler? |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:429:ClassDeclaration |
+
+현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
+
+변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
+
+### EventFieldDeclaration `HeadFilterItemsChanged` · L131–131
+
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:131–131](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L131-L131)
+
+| 항목 | 실제 추출 값 |
+| --- | --- |
+| 서명 | System.EventHandler? Drilling.UI.Menu.Menus.CMenuSetting.HeadFilterItemsChanged |
+| 접근/수식자 | Public / public, event |
+| 반환/값 타입 | System.EventHandler? |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:429:ClassDeclaration |
+
+현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
+
+변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
+
+### EventFieldDeclaration `IsHeadFilterVisibleChanged` · L132–132
+
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:132–132](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L132-L132)
+
+| 항목 | 실제 추출 값 |
+| --- | --- |
+| 서명 | System.EventHandler? Drilling.UI.Menu.Menus.CMenuSetting.IsHeadFilterVisibleChanged |
+| 접근/수식자 | Public / public, event |
+| 반환/값 타입 | System.EventHandler? |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:429:ClassDeclaration |
+
+현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
+
+변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
+
+### PropertyDeclaration `TabItems` · L133–133
+
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:133–133](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L133-L133)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1289,9 +1384,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_TabItems` · L128–128
+### GetAccessorDeclaration `get_TabItems` · L133–133
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:128–128](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L128-L128)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:133–133](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L133-L133)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1304,9 +1399,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### SetAccessorDeclaration `set_TabItems` · L128–128
+### SetAccessorDeclaration `set_TabItems` · L133–133
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:128–128](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L128-L128)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:133–133](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L133-L133)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1325,9 +1420,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `GroupItems` · L129–129
+### PropertyDeclaration `GroupItems` · L134–134
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L129-L129)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:134–134](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L134-L134)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1340,9 +1435,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_GroupItems` · L129–129
+### GetAccessorDeclaration `get_GroupItems` · L134–134
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L129-L129)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:134–134](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L134-L134)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1355,9 +1450,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### SetAccessorDeclaration `set_GroupItems` · L129–129
+### SetAccessorDeclaration `set_GroupItems` · L134–134
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L129-L129)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:134–134](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L134-L134)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1376,9 +1471,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `HeadFilterItems` · L130–130
+### PropertyDeclaration `HeadFilterItems` · L135–135
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:130–130](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L130-L130)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:135–135](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L135-L135)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1391,9 +1486,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_HeadFilterItems` · L130–130
+### GetAccessorDeclaration `get_HeadFilterItems` · L135–135
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:130–130](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L130-L130)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:135–135](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L135-L135)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1406,9 +1501,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### SetAccessorDeclaration `set_HeadFilterItems` · L130–130
+### SetAccessorDeclaration `set_HeadFilterItems` · L135–135
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:130–130](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L130-L130)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:135–135](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L135-L135)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1427,9 +1522,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `AllParameterRows` · L131–131
+### PropertyDeclaration `AllParameterRows` · L136–136
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:131–131](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L131-L131)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:136–136](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L136-L136)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1442,9 +1537,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_AllParameterRows` · L131–131
+### GetAccessorDeclaration `get_AllParameterRows` · L136–136
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:131–131](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L131-L131)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:136–136](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L136-L136)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1457,9 +1552,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### SetAccessorDeclaration `set_AllParameterRows` · L131–131
+### SetAccessorDeclaration `set_AllParameterRows` · L136–136
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:131–131](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L131-L131)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:136–136](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L136-L136)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1478,9 +1573,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `ParameterRows` · L132–132
+### PropertyDeclaration `ParameterRows` · L137–137
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:132–132](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L132-L132)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:137–137](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L137-L137)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1493,9 +1588,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_ParameterRows` · L132–132
+### GetAccessorDeclaration `get_ParameterRows` · L137–137
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:132–132](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L132-L132)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:137–137](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L137-L137)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1508,9 +1603,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### SetAccessorDeclaration `set_ParameterRows` · L132–132
+### SetAccessorDeclaration `set_ParameterRows` · L137–137
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:132–132](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L132-L132)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:137–137](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L137-L137)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1529,9 +1624,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `AllInterfaceRows` · L133–133
+### PropertyDeclaration `AllInterfaceRows` · L138–138
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:133–133](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L133-L133)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:138–138](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L138-L138)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1544,9 +1639,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_AllInterfaceRows` · L133–133
+### GetAccessorDeclaration `get_AllInterfaceRows` · L138–138
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:133–133](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L133-L133)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:138–138](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L138-L138)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1559,9 +1654,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### SetAccessorDeclaration `set_AllInterfaceRows` · L133–133
+### SetAccessorDeclaration `set_AllInterfaceRows` · L138–138
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:133–133](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L133-L133)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:138–138](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L138-L138)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1580,9 +1675,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `InterfaceRows` · L134–134
+### PropertyDeclaration `InterfaceRows` · L139–139
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:134–134](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L134-L134)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L139-L139)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1595,9 +1690,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_InterfaceRows` · L134–134
+### GetAccessorDeclaration `get_InterfaceRows` · L139–139
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:134–134](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L134-L134)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L139-L139)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1610,9 +1705,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### SetAccessorDeclaration `set_InterfaceRows` · L134–134
+### SetAccessorDeclaration `set_InterfaceRows` · L139–139
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:134–134](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L134-L134)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L139-L139)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1631,9 +1726,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `ChangeHistory` · L135–135
+### PropertyDeclaration `ChangeHistory` · L140–140
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:135–135](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L135-L135)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L140-L140)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1646,9 +1741,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_ChangeHistory` · L135–135
+### GetAccessorDeclaration `get_ChangeHistory` · L140–140
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:135–135](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L135-L135)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L140-L140)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1661,9 +1756,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### SetAccessorDeclaration `set_ChangeHistory` · L135–135
+### SetAccessorDeclaration `set_ChangeHistory` · L140–140
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:135–135](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L135-L135)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L140-L140)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1682,9 +1777,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `SummaryRows` · L136–136
+### PropertyDeclaration `SummaryRows` · L141–141
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:136–136](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L136-L136)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:141–141](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L141-L141)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1697,9 +1792,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_SummaryRows` · L136–136
+### GetAccessorDeclaration `get_SummaryRows` · L141–141
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:136–136](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L136-L136)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:141–141](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L141-L141)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1712,9 +1807,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### SetAccessorDeclaration `set_SummaryRows` · L136–136
+### SetAccessorDeclaration `set_SummaryRows` · L141–141
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:136–136](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L136-L136)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:141–141](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L141-L141)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1733,9 +1828,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `SelectTabCommand` · L137–137
+### PropertyDeclaration `SelectTabCommand` · L142–142
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:137–137](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L137-L137)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:142–142](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L142-L142)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1748,9 +1843,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_SelectTabCommand` · L137–137
+### GetAccessorDeclaration `get_SelectTabCommand` · L142–142
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:137–137](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L137-L137)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:142–142](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L142-L142)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1763,9 +1858,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `SelectGroupCommand` · L138–138
+### PropertyDeclaration `SelectGroupCommand` · L143–143
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:138–138](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L138-L138)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L143-L143)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1778,9 +1873,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_SelectGroupCommand` · L138–138
+### GetAccessorDeclaration `get_SelectGroupCommand` · L143–143
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:138–138](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L138-L138)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L143-L143)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1793,9 +1888,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `SelectHeadCommand` · L139–139
+### PropertyDeclaration `SelectHeadCommand` · L144–144
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L139-L139)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:144–144](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L144-L144)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1808,9 +1903,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_SelectHeadCommand` · L139–139
+### GetAccessorDeclaration `get_SelectHeadCommand` · L144–144
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L139-L139)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:144–144](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L144-L144)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1823,9 +1918,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `ConnectInterfaceCommand` · L140–140
+### PropertyDeclaration `ConnectInterfaceCommand` · L145–145
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L140-L140)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L145-L145)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1838,9 +1933,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_ConnectInterfaceCommand` · L140–140
+### GetAccessorDeclaration `get_ConnectInterfaceCommand` · L145–145
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L140-L140)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L145-L145)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1853,9 +1948,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `ConnectAllInterfacesCommand` · L141–141
+### PropertyDeclaration `ConnectAllInterfacesCommand` · L146–146
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:141–141](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L141-L141)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:146–146](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L146-L146)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1868,9 +1963,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_ConnectAllInterfacesCommand` · L141–141
+### GetAccessorDeclaration `get_ConnectAllInterfacesCommand` · L146–146
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:141–141](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L141-L141)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:146–146](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L146-L146)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1883,9 +1978,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `DisconnectInterfaceCommand` · L142–142
+### PropertyDeclaration `DisconnectInterfaceCommand` · L147–147
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:142–142](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L142-L142)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:147–147](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L147-L147)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1898,9 +1993,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_DisconnectInterfaceCommand` · L142–142
+### GetAccessorDeclaration `get_DisconnectInterfaceCommand` · L147–147
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:142–142](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L142-L142)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:147–147](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L147-L147)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1913,9 +2008,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `SaveCommand` · L143–143
+### PropertyDeclaration `SaveCommand` · L148–148
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L143-L143)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:148–148](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L148-L148)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1928,9 +2023,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_SaveCommand` · L143–143
+### GetAccessorDeclaration `get_SaveCommand` · L148–148
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L143-L143)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:148–148](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L148-L148)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1943,9 +2038,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `CancelCommand` · L144–144
+### PropertyDeclaration `CancelCommand` · L149–149
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:144–144](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L144-L144)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:149–149](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L149-L149)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1958,9 +2053,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_CancelCommand` · L144–144
+### GetAccessorDeclaration `get_CancelCommand` · L149–149
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:144–144](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L144-L144)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:149–149](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L149-L149)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1973,9 +2068,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `ReloadCommand` · L145–145
+### PropertyDeclaration `ReloadCommand` · L150–150
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L145-L145)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:150–150](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L150-L150)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1988,9 +2083,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_ReloadCommand` · L145–145
+### GetAccessorDeclaration `get_ReloadCommand` · L150–150
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L145-L145)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:150–150](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L150-L150)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2003,9 +2098,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `IsInterfaceTab` · L147–153
+### PropertyDeclaration `IsInterfaceTab` · L152–158
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:147–153](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L147-L153)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:152–158](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L152-L158)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2018,9 +2113,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_IsInterfaceTab` · L149–152
+### GetAccessorDeclaration `get_IsInterfaceTab` · L154–157
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:149–152](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L149-L152)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:154–157](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L154-L157)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2035,13 +2130,13 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 151 | return | 호출자에게 값 또는 제어를 반환합니다: return SelectedTab == "INTERFACE"; |
+| 156 | return | 호출자에게 값 또는 제어를 반환합니다: return SelectedTab == "INTERFACE"; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `IsParameterTab` · L155–161
+### PropertyDeclaration `IsParameterTab` · L160–166
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:155–161](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L155-L161)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:160–166](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L160-L166)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2054,9 +2149,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_IsParameterTab` · L157–160
+### GetAccessorDeclaration `get_IsParameterTab` · L162–165
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:157–160](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L157-L160)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:162–165](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L162-L165)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2071,13 +2166,13 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 159 | return | 호출자에게 값 또는 제어를 반환합니다: return !IsInterfaceTab; |
+| 164 | return | 호출자에게 값 또는 제어를 반환합니다: return !IsInterfaceTab; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `IsHeadFilterVisible` · L163–169
+### PropertyDeclaration `IsHeadFilterVisible` · L168–174
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:163–169](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L163-L169)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:168–174](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L168-L174)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2090,9 +2185,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_IsHeadFilterVisible` · L165–168
+### GetAccessorDeclaration `get_IsHeadFilterVisible` · L170–173
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:165–168](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L165-L168)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:170–173](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L170-L173)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2107,13 +2202,13 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 167 | return | 호출자에게 값 또는 제어를 반환합니다: return IsParameterTab && HeadFilterItems.Count > 0; |
+| 172 | return | 호출자에게 값 또는 제어를 반환합니다: return IsParameterTab && HeadFilterItems.Count > 0; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `SelectedInterfaceRow` · L171–208
+### PropertyDeclaration `SelectedInterfaceRow` · L176–213
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:171–208](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L171-L208)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:176–213](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L176-L213)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2126,9 +2221,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_SelectedInterfaceRow` · L173–176
+### GetAccessorDeclaration `get_SelectedInterfaceRow` · L178–181
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:173–176](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L173-L176)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:178–181](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L178-L181)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2143,13 +2238,13 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 175 | return | 호출자에게 값 또는 제어를 반환합니다: return _selectedInterfaceRow; |
+| 180 | return | 호출자에게 값 또는 제어를 반환합니다: return _selectedInterfaceRow; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### SetAccessorDeclaration `set_SelectedInterfaceRow` · L178–207
+### SetAccessorDeclaration `set_SelectedInterfaceRow` · L183–212
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:178–207](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L178-L207)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:183–212](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L183-L212)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2170,50 +2265,50 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 187 | SetProperty | resolved | bool Drilling.UI.Menu.CBindingBase.SetProperty<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW?>(ref Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW?, Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW?, string?) · Drilling.UI/Menu/CBindingBase.cs:791 |
-| 206 | RefreshInterfaceCommandState | resolved | void Drilling.UI.Menu.Menus.CMenuSetting.RefreshInterfaceCommandState() · Drilling.UI/Menu/Menus/CMenuSetting.cs:656 |
+| 192 | SetProperty | resolved | bool Drilling.UI.Menu.CBindingBase.SetProperty<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW?>(ref Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW?, Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW?, string?) · Drilling.UI/Menu/CBindingBase.cs:795 |
+| 211 | RefreshInterfaceCommandState | resolved | void Drilling.UI.Menu.Menus.CMenuSetting.RefreshInterfaceCommandState() · Drilling.UI/Menu/Menus/CMenuSetting.cs:693 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 180 | if | 조건에 따라 분기합니다: if (_selectedInterfaceRow is not null) |
-| 182 | compound-assignment-or-event-subscription | 복합 대입 또는 이벤트 구독/해지 표현입니다: _selectedInterfaceRow.SimulChanged -= OnSelectedInterfaceRowStateChanged |
-| 183 | compound-assignment-or-event-subscription | 복합 대입 또는 이벤트 구독/해지 표현입니다: _selectedInterfaceRow.IsSimulationChanged -= OnSelectedInterfaceRowStateChanged |
-| 184 | compound-assignment-or-event-subscription | 복합 대입 또는 이벤트 구독/해지 표현입니다: _selectedInterfaceRow.IsModifiedChanged -= OnSelectedInterfaceRowStateChanged |
-| 187 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetProperty(ref _selectedInterfaceRow, value) |
-| 187 | if | 조건에 따라 분기합니다: if (!SetProperty(ref _selectedInterfaceRow, value)) |
-| 189 | if | 조건에 따라 분기합니다: if (_selectedInterfaceRow is not null) |
-| 191 | compound-assignment-or-event-subscription | 복합 대입 또는 이벤트 구독/해지 표현입니다: _selectedInterfaceRow.SimulChanged += OnSelectedInterfaceRowStateChanged |
-| 192 | compound-assignment-or-event-subscription | 복합 대입 또는 이벤트 구독/해지 표현입니다: _selectedInterfaceRow.IsSimulationChanged += OnSelectedInterfaceRowStateChanged |
-| 193 | compound-assignment-or-event-subscription | 복합 대입 또는 이벤트 구독/해지 표현입니다: _selectedInterfaceRow.IsModifiedChanged += OnSelectedInterfaceRowStateChanged |
-| 196 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 199 | if | 조건에 따라 분기합니다: if (_selectedInterfaceRow is not null) |
-| 201 | compound-assignment-or-event-subscription | 복합 대입 또는 이벤트 구독/해지 표현입니다: _selectedInterfaceRow.SimulChanged += OnSelectedInterfaceRowStateChanged |
-| 202 | compound-assignment-or-event-subscription | 복합 대입 또는 이벤트 구독/해지 표현입니다: _selectedInterfaceRow.IsSimulationChanged += OnSelectedInterfaceRowStateChanged |
-| 203 | compound-assignment-or-event-subscription | 복합 대입 또는 이벤트 구독/해지 표현입니다: _selectedInterfaceRow.IsModifiedChanged += OnSelectedInterfaceRowStateChanged |
-| 206 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshInterfaceCommandState() |
+| 185 | if | 조건에 따라 분기합니다: if (_selectedInterfaceRow is not null) |
+| 187 | compound-assignment-or-event-subscription | 복합 대입 또는 이벤트 구독/해지 표현입니다: _selectedInterfaceRow.SimulChanged -= OnSelectedInterfaceRowStateChanged |
+| 188 | compound-assignment-or-event-subscription | 복합 대입 또는 이벤트 구독/해지 표현입니다: _selectedInterfaceRow.IsSimulationChanged -= OnSelectedInterfaceRowStateChanged |
+| 189 | compound-assignment-or-event-subscription | 복합 대입 또는 이벤트 구독/해지 표현입니다: _selectedInterfaceRow.IsModifiedChanged -= OnSelectedInterfaceRowStateChanged |
+| 192 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetProperty(ref _selectedInterfaceRow, value) |
+| 192 | if | 조건에 따라 분기합니다: if (!SetProperty(ref _selectedInterfaceRow, value)) |
+| 194 | if | 조건에 따라 분기합니다: if (_selectedInterfaceRow is not null) |
+| 196 | compound-assignment-or-event-subscription | 복합 대입 또는 이벤트 구독/해지 표현입니다: _selectedInterfaceRow.SimulChanged += OnSelectedInterfaceRowStateChanged |
+| 197 | compound-assignment-or-event-subscription | 복합 대입 또는 이벤트 구독/해지 표현입니다: _selectedInterfaceRow.IsSimulationChanged += OnSelectedInterfaceRowStateChanged |
+| 198 | compound-assignment-or-event-subscription | 복합 대입 또는 이벤트 구독/해지 표현입니다: _selectedInterfaceRow.IsModifiedChanged += OnSelectedInterfaceRowStateChanged |
+| 201 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 204 | if | 조건에 따라 분기합니다: if (_selectedInterfaceRow is not null) |
+| 206 | compound-assignment-or-event-subscription | 복합 대입 또는 이벤트 구독/해지 표현입니다: _selectedInterfaceRow.SimulChanged += OnSelectedInterfaceRowStateChanged |
+| 207 | compound-assignment-or-event-subscription | 복합 대입 또는 이벤트 구독/해지 표현입니다: _selectedInterfaceRow.IsSimulationChanged += OnSelectedInterfaceRowStateChanged |
+| 208 | compound-assignment-or-event-subscription | 복합 대입 또는 이벤트 구독/해지 표현입니다: _selectedInterfaceRow.IsModifiedChanged += OnSelectedInterfaceRowStateChanged |
+| 211 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshInterfaceCommandState() |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["set_SelectedInterfaceRow"]
- N0["L180 if"]
+ N0["L185 if"]
  M -->|포함| N0
- N1["L187 if"]
+ N1["L192 if"]
  M -->|포함| N1
- N2["L189 if"]
+ N2["L194 if"]
  N1 -->|포함| N2
- N3["L199 if"]
+ N3["L204 if"]
  M -->|포함| N3
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `CanOperateSelectedInterface` · L210–216
+### PropertyDeclaration `CanOperateSelectedInterface` · L215–221
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:210–216](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L210-L216)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:215–221](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L215-L221)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2226,9 +2321,9 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_CanOperateSelectedInterface` · L212–215
+### GetAccessorDeclaration `get_CanOperateSelectedInterface` · L217–220
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:212–215](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L212-L215)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:217–220](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L217-L220)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2243,13 +2338,13 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 214 | return | 호출자에게 값 또는 제어를 반환합니다: return IsInterfaceTab && SelectedInterfaceRow is not null && !SelectedInterfaceRow.IsSimulation; |
+| 219 | return | 호출자에게 값 또는 제어를 반환합니다: return IsInterfaceTab && SelectedInterfaceRow is not null && !SelectedInterfaceRow.IsSimulation; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `Build` · L218–289
+### MethodDeclaration `Build` · L223–268
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:218–289](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L218-L289)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:223–268](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L223-L268)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2270,294 +2365,129 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 220 | new List<ST_SCREEN_SECTION> | resolved | System.Collections.Generic.List<Drilling.UI.Menu.Menus.ST_SCREEN_SECTION>.List() |
-| 228 | _settingManager.LoadSection | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER> Drilling.Common.Managers.CSettingManager.LoadSection(Drilling.Common.Managers.EN_SETTING_TAB, System.Threading.CancellationToken) · Drilling.Common/Managers/CSettingManager.cs:26 |
-| 229 | displaySections.Add | resolved | void System.Collections.Generic.List<Drilling.UI.Menu.Menus.ST_SCREEN_SECTION>.Add(Drilling.UI.Menu.Menus.ST_SCREEN_SECTION) |
-| 229 | new ST_SCREEN_SECTION | resolved | Drilling.UI.Menu.Menus.ST_SCREEN_SECTION.ST_SCREEN_SECTION(string, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM>) · Drilling.UI/Menu/Menus/CMenuBase.cs:403 |
-| 229 | ToTabText | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.ToTabText(Drilling.Common.Managers.EN_SETTING_TAB) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1102 |
-| 229 | sectionParameters.Select(BuildDisplay).ToArray | resolved | Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM[] System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM>.ToArray<Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM>() |
-| 229 | sectionParameters.Select | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM> System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>.Select<Drilling.Common.Managers.ST_SYSTEM_PARAMETER, Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM>(System.Func<Drilling.Common.Managers.ST_SYSTEM_PARAMETER, Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM>) |
-| 232 | NormalizeTab | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.NormalizeTab(string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1047 |
-| 232 | _selectedTabProvider | resolved · 동적 구현 선택 가능 | string System.Func<string>.Invoke() |
-| 233 | ToSection | resolved | Drilling.Common.Managers.EN_SETTING_TAB Drilling.UI.Menu.Menus.CMenuSetting.ToSection(string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1090 |
-| 234 | _settingManager.LoadSection | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER> Drilling.Common.Managers.CSettingManager.LoadSection(Drilling.Common.Managers.EN_SETTING_TAB, System.Threading.CancellationToken) · Drilling.Common/Managers/CSettingManager.cs:26 |
-| 235 | BuildParameterRows | resolved | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW> Drilling.UI.Menu.Menus.CMenuSetting.BuildParameterRows(System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>) · Drilling.UI/Menu/Menus/CMenuSetting.cs:678 |
-| 236 | BuildInterfaceRows | resolved | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW> Drilling.UI.Menu.Menus.CMenuSetting.BuildInterfaceRows(System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA>) · Drilling.UI/Menu/Menus/CMenuSetting.cs:878 |
-| 236 | _settingManager.LoadInterfaceList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA> Drilling.Common.Managers.CSettingManager.LoadInterfaceList(System.Threading.CancellationToken) · Drilling.Common/Managers/CSettingManager.cs:163 |
-| 237 | _editScreenProvider | resolved · 동적 구현 선택 가능 | Drilling.UI.Menu.Menus.CMenuSetting? System.Func<Drilling.UI.Menu.Menus.CMenuSetting?>.Invoke() |
-| 238 | GetEditRows | resolved | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW> Drilling.UI.Menu.Menus.CMenuSetting.GetEditRows(System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>, Drilling.UI.Menu.Menus.CMenuSetting?, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:611 |
-| 239 | GetEditInterfaceRows | resolved | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW> Drilling.UI.Menu.Menus.CMenuSetting.GetEditInterfaceRows(System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>, Drilling.UI.Menu.Menus.CMenuSetting?, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:616 |
-| 240 | BuildInterfaceGroups | resolved | System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Menu.Menus.CMenuSetting.BuildInterfaceGroups(System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>) · Drilling.UI/Menu/Menus/CMenuSetting.cs:807 |
-| 240 | BuildGroups | resolved | System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Menu.Menus.CMenuSetting.BuildGroups(System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>) · Drilling.UI/Menu/Menus/CMenuSetting.cs:706 |
-| 241 | NormalizeGroup | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.NormalizeGroup(string, System.Collections.Generic.IReadOnlyList<string>) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1058 |
-| 241 | _selectedGroupProvider | resolved · 동적 구현 선택 가능 | string System.Func<string>.Invoke() |
-| 247 | allRows.Where(ShouldIncludeItem).ToArray | resolved | Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW[] System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>.ToArray<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>() |
-| 247 | allRows.Where | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW> System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>.Where<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>(System.Func<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW, bool>) |
-| 248 | BuildHeadFilters | resolved | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER> Drilling.UI.Menu.Menus.CMenuSetting.BuildHeadFilters(System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>) · Drilling.UI/Menu/Menus/CMenuSetting.cs:725 |
-| 249 | NormalizeHeadFilter | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.NormalizeHeadFilter(string, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER>) · Drilling.UI/Menu/Menus/CMenuSetting.cs:789 |
-| 250 | MarkSelectedHeadFilter | resolved | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER> Drilling.UI.Menu.Menus.CMenuSetting.MarkSelectedHeadFilter(System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER>, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:776 |
-| 252 | ApplyHeadFilter | resolved | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW> Drilling.UI.Menu.Menus.CMenuSetting.ApplyHeadFilter(System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:761 |
-| 258 | allInterfaceRows.Where(MatchesType).ToArray | resolved | Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW[] System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>.ToArray<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>() |
-| 258 | allInterfaceRows.Where | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW> System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>.Where<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>(System.Func<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW, bool>) |
-| 259 | _settingManager.LoadHistory | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SETTING_HISTORY> Drilling.Common.Managers.CSettingManager.LoadHistory(Drilling.Common.Managers.EN_SETTING_TAB, System.Threading.CancellationToken) · Drilling.Common/Managers/CSettingManager.cs:158 |
-| 265 | Apply | resolved | void Drilling.UI.Menu.Menus.CMenuSetting.Apply(System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SCREEN_SECTION>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM>, string, string, string, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_TAB>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_GROUP>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_HISTORY_ROW>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_SUMMARY_ROW>) · Drilling.UI/Menu/Menus/CMenuSetting.cs:577 |
-| 267 | BuildHistoryItems | resolved | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM> Drilling.UI.Menu.Menus.CMenuSetting.BuildHistoryItems(System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SETTING_HISTORY>) · Drilling.UI/Menu/Menus/CMenuSetting.cs:826 |
-| 271 | BuildTabs | resolved | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_TAB> Drilling.UI.Menu.Menus.CMenuSetting.BuildTabs(string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:663 |
-| 272 | groups.Select(BuildSetting).ToArray | resolved | Drilling.UI.Menu.Menus.ST_SETTING_GROUP[] System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_GROUP>.ToArray<Drilling.UI.Menu.Menus.ST_SETTING_GROUP>() |
-| 272 | groups.Select | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_GROUP> System.Collections.Generic.IEnumerable<string>.Select<string, Drilling.UI.Menu.Menus.ST_SETTING_GROUP>(System.Func<string, Drilling.UI.Menu.Menus.ST_SETTING_GROUP>) |
-| 278 | BuildHistoryRows | resolved | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_HISTORY_ROW> Drilling.UI.Menu.Menus.CMenuSetting.BuildHistoryRows(System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SETTING_HISTORY>) · Drilling.UI/Menu/Menus/CMenuSetting.cs:836 |
-| 279 | BuildSummaryRows | resolved | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_SUMMARY_ROW> Drilling.UI.Menu.Menus.CMenuSetting.BuildSummaryRows(string, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>, System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SETTING_HISTORY>) · Drilling.UI/Menu/Menus/CMenuSetting.cs:851 |
-| 281 | Task.FromResult | resolved | System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CScreenViewModel> System.Threading.Tasks.Task.FromResult<Drilling.UI.Menu.Menus.CScreenViewModel>(Drilling.UI.Menu.Menus.CScreenViewModel) |
-| 281 | new CScreenViewModel | resolved | Drilling.UI.Menu.Menus.CScreenViewModel.CScreenViewModel(Drilling.UI.Menu.Menus.EN_MENU, string, string, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SCREEN_SECTION>, bool, Drilling.UI.Menu.Menus.CMenuMain?, Drilling.UI.Menu.Menus.CMenuManual?, Drilling.UI.Menu.Menus.CMenuRecipe?, Drilling.UI.Menu.Menus.CMenuSetting?, Drilling.UI.Menu.Menus.CMenuAlarm?, Drilling.UI.Menu.Menus.CMenuMonitor?, Drilling.UI.Menu.Menus.CMenuReview?, Drilling.UI.Menu.Menus.CMenuCorrection?, Drilling.UI.Menu.Menus.CMenuPm?) · Drilling.UI/Menu/Menus/CMenuBase.cs:404 |
-| 285 | new | resolved | Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM.ST_DISPLAY_ITEM(string, string, string) · Drilling.UI/Menu/Menus/CMenuBase.cs:43 |
-| 285 | new | resolved | Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM.ST_DISPLAY_ITEM(string, string, string) · Drilling.UI/Menu/Menus/CMenuBase.cs:43 |
+| 225 | cancellationToken.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
+| 226 | NormalizeTab | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.NormalizeTab(string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1084 |
+| 226 | _selectedTabProvider | resolved · 동적 구현 선택 가능 | string System.Func<string>.Invoke() |
+| 227 | ToSection | resolved | Drilling.Common.Managers.EN_SETTING_TAB Drilling.UI.Menu.Menus.CMenuSetting.ToSection(string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1127 |
+| 228 | new List<ST_SCREEN_SECTION> | resolved | System.Collections.Generic.List<Drilling.UI.Menu.Menus.ST_SCREEN_SECTION>.List(int) |
+| 232 | _settingManager.LoadSection | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER> Drilling.Common.Managers.CSettingManager.LoadSection(Drilling.Common.Managers.EN_SETTING_TAB, System.Threading.CancellationToken) · Drilling.Common/Managers/CSettingManager.cs:28 |
+| 235 | _displaySections.TryGetValue | resolved | bool System.Collections.Generic.Dictionary<Drilling.Common.Managers.EN_SETTING_TAB, (System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER> Source, Drilling.UI.Menu.Menus.ST_SCREEN_SECTION Section)>.TryGetValue(Drilling.Common.Managers.EN_SETTING_TAB, out (System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER> Source, Drilling.UI.Menu.Menus.ST_SCREEN_SECTION Section)) |
+| 235 | ReferenceEquals | resolved | bool object.ReferenceEquals(object?, object?) |
+| 237 | source.Select(p => new ST_DISPLAY_ITEM(p.Name, $"{p.Value} {p.Unit}".Trim(), p.Description)).ToArray | resolved | Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM[] System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM>.ToArray<Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM>() |
+| 237 | source.Select | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM> System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>.Select<Drilling.Common.Managers.ST_SYSTEM_PARAMETER, Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM>(System.Func<Drilling.Common.Managers.ST_SYSTEM_PARAMETER, Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM>) |
+| 237 | new ST_DISPLAY_ITEM | resolved | Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM.ST_DISPLAY_ITEM(string, string, string) · Drilling.UI/Menu/Menus/CMenuBase.cs:43 |
+| 237 | $"{p.Value} {p.Unit}".Trim | resolved | string string.Trim() |
+| 238 | new ST_SCREEN_SECTION | resolved | Drilling.UI.Menu.Menus.ST_SCREEN_SECTION.ST_SCREEN_SECTION(string, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM>) · Drilling.UI/Menu/Menus/CMenuBase.cs:403 |
+| 238 | ToTabText | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.ToTabText(Drilling.Common.Managers.EN_SETTING_TAB) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1139 |
+| 240 | displaySections.Add | resolved | void System.Collections.Generic.List<Drilling.UI.Menu.Menus.ST_SCREEN_SECTION>.Add(Drilling.UI.Menu.Menus.ST_SCREEN_SECTION) |
+| 243 | _editScreenProvider | resolved · 동적 구현 선택 가능 | Drilling.UI.Menu.Menus.CMenuSetting? System.Func<Drilling.UI.Menu.Menus.CMenuSetting?>.Invoke() |
+| 244 | edit.SelectedTab.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 246 | BuildParameterRows | resolved | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW> Drilling.UI.Menu.Menus.CMenuSetting.BuildParameterRows(System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>) · Drilling.UI/Menu/Menus/CMenuSetting.cs:715 |
+| 249 | BuildInterfaceRows | resolved | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW> Drilling.UI.Menu.Menus.CMenuSetting.BuildInterfaceRows(System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA>) · Drilling.UI/Menu/Menus/CMenuSetting.cs:915 |
+| 249 | _settingManager.LoadInterfaceList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA> Drilling.Common.Managers.CSettingManager.LoadInterfaceList(System.Threading.CancellationToken) · Drilling.Common/Managers/CSettingManager.cs:158 |
+| 250 | FilterRows | resolved | (string Group, string Head, Drilling.UI.Menu.Menus.ST_SETTING_GROUP[] Groups, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER> Heads, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW> Rows, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW> Interfaces) Drilling.UI.Menu.Menus.CMenuSetting.FilterRows(string, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>) · Drilling.UI/Menu/Menus/CMenuSetting.cs:590 |
+| 251 | _settingManager.LoadHistory | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SETTING_HISTORY> Drilling.Common.Managers.CSettingManager.LoadHistory(Drilling.Common.Managers.EN_SETTING_TAB, System.Threading.CancellationToken) · Drilling.Common/Managers/CSettingManager.cs:153 |
+| 254 | Apply | resolved | void Drilling.UI.Menu.Menus.CMenuSetting.Apply(System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SCREEN_SECTION>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM>, string, string, string, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_TAB>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_GROUP>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_HISTORY_ROW>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_SUMMARY_ROW>) · Drilling.UI/Menu/Menus/CMenuSetting.cs:556 |
+| 255 | BuildHistoryItems | resolved | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM> Drilling.UI.Menu.Menus.CMenuSetting.BuildHistoryItems(System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SETTING_HISTORY>) · Drilling.UI/Menu/Menus/CMenuSetting.cs:863 |
+| 256 | BuildTabs | resolved | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_TAB> Drilling.UI.Menu.Menus.CMenuSetting.BuildTabs(string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:700 |
+| 257 | BuildHistoryRows | resolved | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_HISTORY_ROW> Drilling.UI.Menu.Menus.CMenuSetting.BuildHistoryRows(System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SETTING_HISTORY>) · Drilling.UI/Menu/Menus/CMenuSetting.cs:873 |
+| 258 | BuildSummaryRows | resolved | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_SUMMARY_ROW> Drilling.UI.Menu.Menus.CMenuSetting.BuildSummaryRows(string, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>, System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SETTING_HISTORY>) · Drilling.UI/Menu/Menus/CMenuSetting.cs:888 |
+| 260 | Task.FromResult | resolved | System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CScreenViewModel> System.Threading.Tasks.Task.FromResult<Drilling.UI.Menu.Menus.CScreenViewModel>(Drilling.UI.Menu.Menus.CScreenViewModel) |
+| 260 | new CScreenViewModel | resolved | Drilling.UI.Menu.Menus.CScreenViewModel.CScreenViewModel(Drilling.UI.Menu.Menus.EN_MENU, string, string, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SCREEN_SECTION>, bool, Drilling.UI.Menu.Menus.CMenuMain?, Drilling.UI.Menu.Menus.CMenuManual?, Drilling.UI.Menu.Menus.CMenuRecipe?, Drilling.UI.Menu.Menus.CMenuSetting?, Drilling.UI.Menu.Menus.CMenuAlarm?, Drilling.UI.Menu.Menus.CMenuMonitor?, Drilling.UI.Menu.Menus.CMenuReview?, Drilling.UI.Menu.Menus.CMenuCorrection?, Drilling.UI.Menu.Menus.CMenuPm?) · Drilling.UI/Menu/Menus/CMenuBase.cs:404 |
+| 264 | new | resolved | Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM.ST_DISPLAY_ITEM(string, string, string) · Drilling.UI/Menu/Menus/CMenuBase.cs:43 |
+| 264 | new | resolved | Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM.ST_DISPLAY_ITEM(string, string, string) · Drilling.UI/Menu/Menus/CMenuBase.cs:43 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 220 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<ST_SCREEN_SECTION>() |
-| 220 | local-declaration | 지역 변수를 선언합니다: var displaySections = new List<ST_SCREEN_SECTION>(); |
-| 220 | variable-initializer | 변수의 초기값을 지정합니다: displaySections = new List<ST_SCREEN_SECTION>() |
-| 226 | foreach | 컬렉션 요소를 순회합니다: foreach (var section in Sections) |
-| 228 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _settingManager.LoadSection(section, cancellationToken) |
-| 228 | local-declaration | 지역 변수를 선언합니다: var sectionParameters = _settingManager.LoadSection(section, cancellationToken); |
-| 228 | variable-initializer | 변수의 초기값을 지정합니다: sectionParameters = _settingManager.LoadSection(section, cancellationToken) |
-| 229 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: displaySections.Add(new ST_SCREEN_SECTION(ToTabText(section), sectionParameters.Select(BuildDisplay).ToArray())) |
-| 229 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_SCREEN_SECTION(ToTabText(section), sectionParameters.Select(BuildDisplay).ToArray()) |
-| 229 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ToTabText(section) |
-| 229 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: sectionParameters.Select(BuildDisplay).ToArray() |
-| 229 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: sectionParameters.Select(BuildDisplay) |
-| 232 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeTab(_selectedTabProvider()) |
-| 232 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _selectedTabProvider() |
-| 232 | local-declaration | 지역 변수를 선언합니다: var selectedTab = NormalizeTab(_selectedTabProvider()); |
-| 232 | variable-initializer | 변수의 초기값을 지정합니다: selectedTab = NormalizeTab(_selectedTabProvider()) |
-| 233 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ToSection(selectedTab) |
-| 233 | local-declaration | 지역 변수를 선언합니다: var selectedSection = ToSection(selectedTab); |
-| 233 | variable-initializer | 변수의 초기값을 지정합니다: selectedSection = ToSection(selectedTab) |
-| 234 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _settingManager.LoadSection(selectedSection, cancellationToken) |
-| 234 | conditional-expression | 조건에 따라 결과식을 선택합니다: selectedTab == "INTERFACE" ? [] : _settingManager.LoadSection(selectedSection, cancellationToken) |
-| 234 | local-declaration | 지역 변수를 선언합니다: IReadOnlyList<ST_SYSTEM_PARAMETER> loadedParameters = selectedTab == "INTERFACE" ? [] : _settingManager.LoadSection(selectedSection, cancellationToken); |
-| 234 | variable-initializer | 변수의 초기값을 지정합니다: loadedParameters = selectedTab == "INTERFACE" ? [] : _settingManager.LoadSection(selectedSection, cancellationToken) |
-| 235 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildParameterRows(loadedParameters) |
-| 235 | local-declaration | 지역 변수를 선언합니다: var loadedRows = BuildParameterRows(loadedParameters); |
-| 235 | variable-initializer | 변수의 초기값을 지정합니다: loadedRows = BuildParameterRows(loadedParameters) |
-| 236 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildInterfaceRows(_settingManager.LoadInterfaceList(cancellationToken)) |
-| 236 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _settingManager.LoadInterfaceList(cancellationToken) |
-| 236 | conditional-expression | 조건에 따라 결과식을 선택합니다: selectedTab == "INTERFACE" ? BuildInterfaceRows(_settingManager.LoadInterfaceList(cancellationToken)) : [] |
-| 236 | local-declaration | 지역 변수를 선언합니다: IReadOnlyList<ST_SETTING_INTERFACE_ROW> loadedInterfaceRows = selectedTab == "INTERFACE" ? BuildInterfaceRows(_settingManager.LoadInterfaceList(cancellationToken)) : []; |
-| 236 | variable-initializer | 변수의 초기값을 지정합니다: loadedInterfaceRows = selectedTab == "INTERFACE" ? BuildInterfaceRows(_settingManager.LoadInterfaceList(cancellationToken)) : [] |
-| 237 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _editScreenProvider() |
-| 237 | local-declaration | 지역 변수를 선언합니다: var editScreen = _editScreenProvider(); |
-| 237 | variable-initializer | 변수의 초기값을 지정합니다: editScreen = _editScreenProvider() |
-| 238 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetEditRows(loadedRows, editScreen, selectedTab) |
-| 238 | local-declaration | 지역 변수를 선언합니다: var allRows = GetEditRows(loadedRows, editScreen, selectedTab); |
-| 238 | variable-initializer | 변수의 초기값을 지정합니다: allRows = GetEditRows(loadedRows, editScreen, selectedTab) |
-| 239 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetEditInterfaceRows(loadedInterfaceRows, editScreen, selectedTab) |
-| 239 | local-declaration | 지역 변수를 선언합니다: var allInterfaceRows = GetEditInterfaceRows(loadedInterfaceRows, editScreen, selectedTab); |
-| 239 | variable-initializer | 변수의 초기값을 지정합니다: allInterfaceRows = GetEditInterfaceRows(loadedInterfaceRows, editScreen, selectedTab) |
-| 240 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildInterfaceGroups(allInterfaceRows) |
-| 240 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildGroups(allRows) |
-| 240 | conditional-expression | 조건에 따라 결과식을 선택합니다: selectedTab == "INTERFACE" ? BuildInterfaceGroups(allInterfaceRows) : BuildGroups(allRows) |
-| 240 | local-declaration | 지역 변수를 선언합니다: var groups = selectedTab == "INTERFACE" ? BuildInterfaceGroups(allInterfaceRows) : BuildGroups(allRows); |
-| 240 | variable-initializer | 변수의 초기값을 지정합니다: groups = selectedTab == "INTERFACE" ? BuildInterfaceGroups(allInterfaceRows) : BuildGroups(allRows) |
-| 241 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeGroup(_selectedGroupProvider(), groups) |
-| 241 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _selectedGroupProvider() |
-| 241 | local-declaration | 지역 변수를 선언합니다: var selectedGroup = NormalizeGroup(_selectedGroupProvider(), groups); |
-| 241 | variable-initializer | 변수의 초기값을 지정합니다: selectedGroup = NormalizeGroup(_selectedGroupProvider(), groups) |
-| 247 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: allRows.Where(ShouldIncludeItem).ToArray() |
-| 247 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: allRows.Where(ShouldIncludeItem) |
-| 247 | conditional-expression | 조건에 따라 결과식을 선택합니다: selectedGroup == "ALL" ? allRows : allRows.Where(ShouldIncludeItem).ToArray() |
-| 247 | local-declaration | 지역 변수를 선언합니다: var groupFilteredRows = selectedGroup == "ALL" ? allRows : allRows.Where(ShouldIncludeItem).ToArray(); |
-| 247 | variable-initializer | 변수의 초기값을 지정합니다: groupFilteredRows = selectedGroup == "ALL" ? allRows : allRows.Where(ShouldIncludeItem).ToArray() |
-| 248 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildHeadFilters(groupFilteredRows) |
-| 248 | local-declaration | 지역 변수를 선언합니다: var availableHeadFilters = BuildHeadFilters(groupFilteredRows); |
-| 248 | variable-initializer | 변수의 초기값을 지정합니다: availableHeadFilters = BuildHeadFilters(groupFilteredRows) |
-| 249 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeHeadFilter(_selectedHeadFilter, availableHeadFilters) |
-| 249 | local-declaration | 지역 변수를 선언합니다: var selectedHeadFilter = NormalizeHeadFilter(_selectedHeadFilter, availableHeadFilters); |
-| 249 | variable-initializer | 변수의 초기값을 지정합니다: selectedHeadFilter = NormalizeHeadFilter(_selectedHeadFilter, availableHeadFilters) |
-| 250 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: MarkSelectedHeadFilter(availableHeadFilters, selectedHeadFilter) |
-| 250 | local-declaration | 지역 변수를 선언합니다: var headFilterItems = MarkSelectedHeadFilter(availableHeadFilters, selectedHeadFilter); |
-| 250 | variable-initializer | 변수의 초기값을 지정합니다: headFilterItems = MarkSelectedHeadFilter(availableHeadFilters, selectedHeadFilter) |
-| 251 | assignment | 값을 대상에 대입합니다: _selectedHeadFilter = selectedHeadFilter |
-| 252 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ApplyHeadFilter(groupFilteredRows, selectedHeadFilter) |
-| 252 | local-declaration | 지역 변수를 선언합니다: var filteredRows = ApplyHeadFilter(groupFilteredRows, selectedHeadFilter); |
-| 252 | variable-initializer | 변수의 초기값을 지정합니다: filteredRows = ApplyHeadFilter(groupFilteredRows, selectedHeadFilter) |
-| 258 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: allInterfaceRows.Where(MatchesType).ToArray() |
-| 258 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: allInterfaceRows.Where(MatchesType) |
-| 258 | conditional-expression | 조건에 따라 결과식을 선택합니다: selectedGroup == "ALL" ? allInterfaceRows : allInterfaceRows.Where(MatchesType).ToArray() |
-| 258 | local-declaration | 지역 변수를 선언합니다: var filteredInterfaceRows = selectedGroup == "ALL" ? allInterfaceRows : allInterfaceRows.Where(MatchesType).ToArray(); |
-| 258 | variable-initializer | 변수의 초기값을 지정합니다: filteredInterfaceRows = selectedGroup == "ALL" ? allInterfaceRows : allInterfaceRows.Where(MatchesType).ToArray() |
-| 259 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _settingManager.LoadHistory(selectedSection, cancellationToken) |
-| 259 | local-declaration | 지역 변수를 선언합니다: var history = _settingManager.LoadHistory(selectedSection, cancellationToken); |
-| 259 | variable-initializer | 변수의 초기값을 지정합니다: history = _settingManager.LoadHistory(selectedSection, cancellationToken) |
-| 265 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Apply( displaySections, BuildHistoryItems(history), selectedTab, selectedGroup, selectedHeadFilter, BuildTabs(selectedTab), groups.Select(BuildSetting).ToArray(), headFilterItems, allRows, filteredRows, allInterfaceRows,… |
-| 267 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildHistoryItems(history) |
-| 271 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildTabs(selectedTab) |
-| 272 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: groups.Select(BuildSetting).ToArray() |
-| 272 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: groups.Select(BuildSetting) |
-| 278 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildHistoryRows(history) |
-| 279 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildSummaryRows(selectedTab, allRows, allInterfaceRows, history) |
-| 281 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.FromResult(new CScreenViewModel( EN_MENU.Setting, "SETTING / PARAMETER CONFIG", "Direct grid edit for option, interface, IO and motor parameters.", [new("Source", "CSV"), new("History", "Setting trace log")], displa… |
-| 281 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CScreenViewModel( EN_MENU.Setting, "SETTING / PARAMETER CONFIG", "Direct grid edit for option, interface, IO and motor parameters.", [new("Source", "CSV"), new("History", "Setting trace log")], displaySections, setti… |
-| 281 | return | 호출자에게 값 또는 제어를 반환합니다: return Task.FromResult(new CScreenViewModel( EN_MENU.Setting, "SETTING / PARAMETER CONFIG", "Direct grid edit for option, interface, IO and motor parameters.", [new("Source", "CSV"), new("History", "Setting trace log")], displaySe |
-| 285 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new("Source", "CSV") |
-| 285 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new("History", "Setting trace log") |
+| 225 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cancellationToken.ThrowIfCancellationRequested() |
+| 226 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeTab(_selectedTabProvider()) |
+| 226 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _selectedTabProvider() |
+| 226 | local-declaration | 지역 변수를 선언합니다: var selectedTab = NormalizeTab(_selectedTabProvider()); |
+| 226 | variable-initializer | 변수의 초기값을 지정합니다: selectedTab = NormalizeTab(_selectedTabProvider()) |
+| 227 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ToSection(selectedTab) |
+| 227 | local-declaration | 지역 변수를 선언합니다: var selectedSection = ToSection(selectedTab); |
+| 227 | variable-initializer | 변수의 초기값을 지정합니다: selectedSection = ToSection(selectedTab) |
+| 228 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<ST_SCREEN_SECTION>(Sections.Length) |
+| 228 | local-declaration | 지역 변수를 선언합니다: var displaySections = new List<ST_SCREEN_SECTION>(Sections.Length); |
+| 228 | variable-initializer | 변수의 초기값을 지정합니다: displaySections = new List<ST_SCREEN_SECTION>(Sections.Length) |
+| 229 | local-declaration | 지역 변수를 선언합니다: IReadOnlyList<ST_SYSTEM_PARAMETER> loadedParameters = []; |
+| 229 | variable-initializer | 변수의 초기값을 지정합니다: loadedParameters = [] |
+| 230 | foreach | 컬렉션 요소를 순회합니다: foreach (var section in Sections) |
+| 232 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _settingManager.LoadSection(section, cancellationToken) |
+| 232 | local-declaration | 지역 변수를 선언합니다: var source = _settingManager.LoadSection(section, cancellationToken); |
+| 232 | variable-initializer | 변수의 초기값을 지정합니다: source = _settingManager.LoadSection(section, cancellationToken) |
+| 233 | assignment | 값을 대상에 대입합니다: loadedParameters = source |
+| 233 | if | 조건에 따라 분기합니다: if (section == selectedSection) |
+| 235 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _displaySections.TryGetValue(section, out var cached) |
+| 235 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(cached.Source, source) |
+| 235 | if | 조건에 따라 분기합니다: if (!_displaySections.TryGetValue(section, out var cached) &#124;&#124; !ReferenceEquals(cached.Source, source)) |
+| 237 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: source.Select(p => new ST_DISPLAY_ITEM(p.Name, $"{p.Value} {p.Unit}".Trim(), p.Description)).ToArray() |
+| 237 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: source.Select(p => new ST_DISPLAY_ITEM(p.Name, $"{p.Value} {p.Unit}".Trim(), p.Description)) |
+| 237 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_DISPLAY_ITEM(p.Name, $"{p.Value} {p.Unit}".Trim(), p.Description) |
+| 237 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: $"{p.Value} {p.Unit}".Trim() |
+| 237 | local-declaration | 지역 변수를 선언합니다: var items = source.Select(p => new ST_DISPLAY_ITEM(p.Name, $"{p.Value} {p.Unit}".Trim(), p.Description)).ToArray(); |
+| 237 | variable-initializer | 변수의 초기값을 지정합니다: items = source.Select(p => new ST_DISPLAY_ITEM(p.Name, $"{p.Value} {p.Unit}".Trim(), p.Description)).ToArray() |
+| 238 | assignment | 값을 대상에 대입합니다: _displaySections[section] = cached = (source, new ST_SCREEN_SECTION(ToTabText(section), items)) |
+| 238 | assignment | 값을 대상에 대입합니다: cached = (source, new ST_SCREEN_SECTION(ToTabText(section), items)) |
+| 238 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_SCREEN_SECTION(ToTabText(section), items) |
+| 238 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ToTabText(section) |
+| 240 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: displaySections.Add(cached.Section) |
+| 243 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _editScreenProvider() |
+| 243 | local-declaration | 지역 변수를 선언합니다: var edit = _editScreenProvider(); |
+| 243 | variable-initializer | 변수의 초기값을 지정합니다: edit = _editScreenProvider() |
+| 244 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: edit.SelectedTab.Equals(selectedTab, StringComparison.OrdinalIgnoreCase) |
+| 244 | local-declaration | 지역 변수를 선언합니다: var sameTab = edit is not null && edit.SelectedTab.Equals(selectedTab, StringComparison.OrdinalIgnoreCase); |
+| 244 | variable-initializer | 변수의 초기값을 지정합니다: sameTab = edit is not null && edit.SelectedTab.Equals(selectedTab, StringComparison.OrdinalIgnoreCase) |
+| 245 | conditional-expression | 조건에 따라 결과식을 선택합니다: selectedTab == "INTERFACE" ? [] : sameTab && edit!.AllParameterRows.Count > 0 ? edit.AllParameterRows : BuildParameterRows(loadedParameters) |
+| 245 | local-declaration | 지역 변수를 선언합니다: IReadOnlyList<ST_SYSTEM_PARAMETER_ROW> rows = selectedTab == "INTERFACE" ? [] : sameTab && edit!.AllParameterRows.Count > 0 ? edit.AllParameterRows : BuildParameterRows(loadedParameters); |
+| 245 | variable-initializer | 변수의 초기값을 지정합니다: rows = selectedTab == "INTERFACE" ? [] : sameTab && edit!.AllParameterRows.Count > 0 ? edit.AllParameterRows : BuildParameterRows(loadedParameters) |
+| 246 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildParameterRows(loadedParameters) |
+| 246 | conditional-expression | 조건에 따라 결과식을 선택합니다: sameTab && edit!.AllParameterRows.Count > 0 ? edit.AllParameterRows : BuildParameterRows(loadedParameters) |
+| 247 | conditional-expression | 조건에 따라 결과식을 선택합니다: selectedTab != "INTERFACE" ? [] : sameTab && edit!.AllInterfaceRows.Count > 0 ? edit.AllInterfaceRows : BuildInterfaceRows(_settingManager.LoadInterfaceList(cancellationToken)) |
+| 247 | local-declaration | 지역 변수를 선언합니다: IReadOnlyList<ST_SETTING_INTERFACE_ROW> interfaces = selectedTab != "INTERFACE" ? [] : sameTab && edit!.AllInterfaceRows.Count > 0 ? edit.AllInterfaceRows : BuildInterfaceRows(_settingManager.LoadInterfaceList(cancellationToken)); |
+| 247 | variable-initializer | 변수의 초기값을 지정합니다: interfaces = selectedTab != "INTERFACE" ? [] : sameTab && edit!.AllInterfaceRows.Count > 0 ? edit.AllInterfaceRows : BuildInterfaceRows(_settingManager.LoadInterfaceList(cancellationToken)) |
+| 248 | conditional-expression | 조건에 따라 결과식을 선택합니다: sameTab && edit!.AllInterfaceRows.Count > 0 ? edit.AllInterfaceRows : BuildInterfaceRows(_settingManager.LoadInterfaceList(cancellationToken)) |
+| 249 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildInterfaceRows(_settingManager.LoadInterfaceList(cancellationToken)) |
+| 249 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _settingManager.LoadInterfaceList(cancellationToken) |
+| 250 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: FilterRows(selectedTab, rows, interfaces) |
+| 250 | local-declaration | 지역 변수를 선언합니다: var filtered = FilterRows(selectedTab, rows, interfaces); |
+| 250 | variable-initializer | 변수의 초기값을 지정합니다: filtered = FilterRows(selectedTab, rows, interfaces) |
+| 251 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _settingManager.LoadHistory(selectedSection, cancellationToken) |
+| 251 | local-declaration | 지역 변수를 선언합니다: var history = _settingManager.LoadHistory(selectedSection, cancellationToken); |
+| 251 | variable-initializer | 변수의 초기값을 지정합니다: history = _settingManager.LoadHistory(selectedSection, cancellationToken) |
+| 252 | assignment | 값을 대상에 대입합니다: _sectionHistory = history |
+| 253 | assignment | 값을 대상에 대입합니다: _selectedHeadFilter = filtered.Head |
+| 254 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Apply( displaySections, BuildHistoryItems(history), selectedTab, filtered.Group, filtered.Head, BuildTabs(selectedTab), filtered.Groups, filtered.Heads, rows, filtered.Rows, interfaces, filtered.Interfaces, BuildHistoryR… |
+| 255 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildHistoryItems(history) |
+| 256 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildTabs(selectedTab) |
+| 257 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildHistoryRows(history) |
+| 258 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildSummaryRows(selectedTab, rows, interfaces, history) |
+| 260 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.FromResult(new CScreenViewModel( EN_MENU.Setting, "SETTING / PARAMETER CONFIG", "Direct grid edit for option, interface, IO and motor parameters.", [new("Source", "CSV"), new("History", "Setting trace log")], displa… |
+| 260 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CScreenViewModel( EN_MENU.Setting, "SETTING / PARAMETER CONFIG", "Direct grid edit for option, interface, IO and motor parameters.", [new("Source", "CSV"), new("History", "Setting trace log")], displaySections, setti… |
+| 260 | return | 호출자에게 값 또는 제어를 반환합니다: return Task.FromResult(new CScreenViewModel( EN_MENU.Setting, "SETTING / PARAMETER CONFIG", "Direct grid edit for option, interface, IO and motor parameters.", [new("Source", "CSV"), new("History", "Setting trace log")], displaySe |
+| 264 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new("Source", "CSV") |
+| 264 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new("History", "Setting trace log") |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["Build"]
- N0["L226 foreach"]
+ N0["L230 foreach"]
  M -->|포함| N0
+ N1["L233 if"]
+ N0 -->|포함| N1
+ N2["L235 if"]
+ N0 -->|포함| N2
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `BuildDisplay` · L221–224
+### MethodDeclaration `SelectTab` · L270–284
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:221–224](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L221-L224)
-
-| 항목 | 실제 추출 값 |
-| --- | --- |
-| 서명 | Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM BuildDisplay(Drilling.Common.Managers.ST_SYSTEM_PARAMETER) |
-| 접근/수식자 | Private /  |
-| 반환/값 타입 | Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:429:ClassDeclaration |
-
-입력 계약:
-
-| 이름 | 타입 | 전달 | 선택/기본값 |
-| --- | --- | --- | --- |
-| item | Drilling.Common.Managers.ST_SYSTEM_PARAMETER | None | False /  |
-
-현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
-
-호출하는 대상과 해석 범위:
-
-| 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
-| --- | --- | --- | --- |
-| 223 | new ST_DISPLAY_ITEM | resolved | Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM.ST_DISPLAY_ITEM(string, string, string) · Drilling.UI/Menu/Menus/CMenuBase.cs:43 |
-| 223 | $"{item.Value} {item.Unit}".Trim | resolved | string string.Trim() |
-
-본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
-
-| 원본 행 | 종류 | 주석 해설 |
-| --- | --- | --- |
-| 223 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_DISPLAY_ITEM(item.Name, $"{item.Value} {item.Unit}".Trim(), item.Description) |
-| 223 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: $"{item.Value} {item.Unit}".Trim() |
-| 223 | return | 호출자에게 값 또는 제어를 반환합니다: return new ST_DISPLAY_ITEM(item.Name, $"{item.Value} {item.Unit}".Trim(), item.Description); |
-
-변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
-
-### LocalFunctionStatement `ShouldIncludeItem` · L242–245
-
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:242–245](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L242-L245)
-
-| 항목 | 실제 추출 값 |
-| --- | --- |
-| 서명 | bool ShouldIncludeItem(Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW) |
-| 접근/수식자 | Private /  |
-| 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:429:ClassDeclaration |
-
-입력 계약:
-
-| 이름 | 타입 | 전달 | 선택/기본값 |
-| --- | --- | --- | --- |
-| row | Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW | None | False /  |
-
-현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
-
-호출하는 대상과 해석 범위:
-
-| 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
-| --- | --- | --- | --- |
-| 244 | row.Group.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-
-본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
-
-| 원본 행 | 종류 | 주석 해설 |
-| --- | --- | --- |
-| 244 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Group.Equals(selectedGroup, StringComparison.OrdinalIgnoreCase) |
-| 244 | return | 호출자에게 값 또는 제어를 반환합니다: return row.Group.Equals(selectedGroup, StringComparison.OrdinalIgnoreCase); |
-
-변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
-
-### LocalFunctionStatement `MatchesType` · L253–256
-
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:253–256](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L253-L256)
-
-| 항목 | 실제 추출 값 |
-| --- | --- |
-| 서명 | bool MatchesType(Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW) |
-| 접근/수식자 | Private /  |
-| 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:429:ClassDeclaration |
-
-입력 계약:
-
-| 이름 | 타입 | 전달 | 선택/기본값 |
-| --- | --- | --- | --- |
-| row | Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW | None | False /  |
-
-현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
-
-호출하는 대상과 해석 범위:
-
-| 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
-| --- | --- | --- | --- |
-| 255 | row.Type.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-
-본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
-
-| 원본 행 | 종류 | 주석 해설 |
-| --- | --- | --- |
-| 255 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Type.Equals(selectedGroup, StringComparison.OrdinalIgnoreCase) |
-| 255 | return | 호출자에게 값 또는 제어를 반환합니다: return row.Type.Equals(selectedGroup, StringComparison.OrdinalIgnoreCase); |
-
-변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
-
-### LocalFunctionStatement `BuildSetting` · L260–263
-
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:260–263](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L260-L263)
-
-| 항목 | 실제 추출 값 |
-| --- | --- |
-| 서명 | Drilling.UI.Menu.Menus.ST_SETTING_GROUP BuildSetting(string) |
-| 접근/수식자 | Private /  |
-| 반환/값 타입 | Drilling.UI.Menu.Menus.ST_SETTING_GROUP |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:429:ClassDeclaration |
-
-입력 계약:
-
-| 이름 | 타입 | 전달 | 선택/기본값 |
-| --- | --- | --- | --- |
-| group | string | None | False /  |
-
-현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
-
-호출하는 대상과 해석 범위:
-
-| 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
-| --- | --- | --- | --- |
-| 262 | new ST_SETTING_GROUP | resolved | Drilling.UI.Menu.Menus.ST_SETTING_GROUP.ST_SETTING_GROUP(string, bool) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1120 |
-| 262 | group.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-
-본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
-
-| 원본 행 | 종류 | 주석 해설 |
-| --- | --- | --- |
-| 262 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_SETTING_GROUP(group, group.Equals(selectedGroup, StringComparison.OrdinalIgnoreCase)) |
-| 262 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: group.Equals(selectedGroup, StringComparison.OrdinalIgnoreCase) |
-| 262 | return | 호출자에게 값 또는 제어를 반환합니다: return new ST_SETTING_GROUP(group, group.Equals(selectedGroup, StringComparison.OrdinalIgnoreCase)); |
-
-변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
-
-### MethodDeclaration `SelectTab` · L291–305
-
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:291–305](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L291-L305)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:270–284](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L270-L284)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2576,54 +2506,54 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:56–56](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L56-L56) | SelectTab | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L58-L58) | SelectTab | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 293 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
-| 298 | NormalizeTab | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.NormalizeTab(string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1047 |
-| 299 | _selectedTabSetter | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
-| 300 | _selectedGroupSetter | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
-| 300 | GetDefaultGroup | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.GetDefaultGroup() · Drilling.UI/Menu/Menus/CMenuSetting.cs:1110 |
-| 302 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
-| 303 | _refreshShellStatus | resolved · 동적 구현 선택 가능 | void System.Action.Invoke() |
-| 304 | _refreshCurrentScreen | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task System.Func<System.Threading.Tasks.Task>.Invoke() |
+| 272 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
+| 277 | NormalizeTab | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.NormalizeTab(string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1084 |
+| 278 | _selectedTabSetter | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
+| 279 | _selectedGroupSetter | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
+| 279 | GetDefaultGroup | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.GetDefaultGroup() · Drilling.UI/Menu/Menus/CMenuSetting.cs:1147 |
+| 281 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
+| 282 | _refreshShellStatus | resolved · 동적 구현 선택 가능 | void System.Action.Invoke() |
+| 283 | RefreshFilters | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuSetting.RefreshFilters() · Drilling.UI/Menu/Menus/CMenuSetting.cs:607 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 293 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(tab) |
-| 293 | if | 조건에 따라 분기합니다: if (parameter is not string tab &#124;&#124; string.IsNullOrWhiteSpace(tab)) |
-| 295 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 298 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeTab(tab) |
-| 298 | local-declaration | 지역 변수를 선언합니다: var selectedTab = NormalizeTab(tab); |
-| 298 | variable-initializer | 변수의 초기값을 지정합니다: selectedTab = NormalizeTab(tab) |
-| 299 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _selectedTabSetter(selectedTab) |
-| 300 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _selectedGroupSetter(GetDefaultGroup()) |
-| 300 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetDefaultGroup() |
-| 301 | assignment | 값을 대상에 대입합니다: _selectedHeadFilter = "ALL" |
-| 302 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage($"Setting tab {selectedTab} selected.") |
-| 303 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _refreshShellStatus() |
-| 304 | await | 비동기 완료를 기다립니다: await _refreshCurrentScreen() |
-| 304 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _refreshCurrentScreen() |
+| 272 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(tab) |
+| 272 | if | 조건에 따라 분기합니다: if (parameter is not string tab &#124;&#124; string.IsNullOrWhiteSpace(tab)) |
+| 274 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 277 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeTab(tab) |
+| 277 | local-declaration | 지역 변수를 선언합니다: var selectedTab = NormalizeTab(tab); |
+| 277 | variable-initializer | 변수의 초기값을 지정합니다: selectedTab = NormalizeTab(tab) |
+| 278 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _selectedTabSetter(selectedTab) |
+| 279 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _selectedGroupSetter(GetDefaultGroup()) |
+| 279 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetDefaultGroup() |
+| 280 | assignment | 값을 대상에 대입합니다: _selectedHeadFilter = "ALL" |
+| 281 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage($"Setting tab {selectedTab} selected.") |
+| 282 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _refreshShellStatus() |
+| 283 | await | 비동기 완료를 기다립니다: await RefreshFilters() |
+| 283 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshFilters() |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["SelectTab"]
- N0["L293 if"]
+ N0["L272 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `SelectGroup` · L307–320
+### MethodDeclaration `SelectGroup` · L286–299
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:307–320](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L307-L320)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:286–299](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L286-L299)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2642,52 +2572,52 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L62-L62) | SelectGroup | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L64-L64) | SelectGroup | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 309 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
-| 314 | group.Trim().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
-| 314 | group.Trim | resolved | string string.Trim() |
-| 315 | _selectedGroupSetter | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
-| 317 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
-| 318 | _refreshShellStatus | resolved · 동적 구현 선택 가능 | void System.Action.Invoke() |
-| 319 | _refreshCurrentScreen | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task System.Func<System.Threading.Tasks.Task>.Invoke() |
+| 288 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
+| 293 | group.Trim().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
+| 293 | group.Trim | resolved | string string.Trim() |
+| 294 | _selectedGroupSetter | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
+| 296 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
+| 297 | _refreshShellStatus | resolved · 동적 구현 선택 가능 | void System.Action.Invoke() |
+| 298 | RefreshFilters | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuSetting.RefreshFilters() · Drilling.UI/Menu/Menus/CMenuSetting.cs:607 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 309 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(group) |
-| 309 | if | 조건에 따라 분기합니다: if (parameter is not string group &#124;&#124; string.IsNullOrWhiteSpace(group)) |
-| 311 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 314 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: group.Trim().ToUpperInvariant() |
-| 314 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: group.Trim() |
-| 314 | local-declaration | 지역 변수를 선언합니다: var selectedGroup = group.Trim().ToUpperInvariant(); |
-| 314 | variable-initializer | 변수의 초기값을 지정합니다: selectedGroup = group.Trim().ToUpperInvariant() |
-| 315 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _selectedGroupSetter(selectedGroup) |
-| 316 | assignment | 값을 대상에 대입합니다: _selectedHeadFilter = "ALL" |
-| 317 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage($"Setting group {SelectedTab} / {selectedGroup} selected.") |
-| 318 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _refreshShellStatus() |
-| 319 | await | 비동기 완료를 기다립니다: await _refreshCurrentScreen() |
-| 319 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _refreshCurrentScreen() |
+| 288 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(group) |
+| 288 | if | 조건에 따라 분기합니다: if (parameter is not string group &#124;&#124; string.IsNullOrWhiteSpace(group)) |
+| 290 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 293 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: group.Trim().ToUpperInvariant() |
+| 293 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: group.Trim() |
+| 293 | local-declaration | 지역 변수를 선언합니다: var selectedGroup = group.Trim().ToUpperInvariant(); |
+| 293 | variable-initializer | 변수의 초기값을 지정합니다: selectedGroup = group.Trim().ToUpperInvariant() |
+| 294 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _selectedGroupSetter(selectedGroup) |
+| 295 | assignment | 값을 대상에 대입합니다: _selectedHeadFilter = "ALL" |
+| 296 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage($"Setting group {SelectedTab} / {selectedGroup} selected.") |
+| 297 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _refreshShellStatus() |
+| 298 | await | 비동기 완료를 기다립니다: await RefreshFilters() |
+| 298 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshFilters() |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["SelectGroup"]
- N0["L309 if"]
+ N0["L288 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ConnectInterface` · L322–375
+### MethodDeclaration `ConnectInterface` · L301–354
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:322–375](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L322-L375)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:301–354](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L301-L354)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2700,112 +2630,112 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L74-L74) | ConnectInterface | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L76-L76) | ConnectInterface | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 327 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
-| 333 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
-| 333 | InterfaceRowLabel | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.InterfaceRowLabel(Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1013 |
-| 339 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
-| 343 | CRecipeConfirmDialog.ShowConfirmation | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 350 | _settingManager.ConnectInterface | resolved | System.Threading.Tasks.Task<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> Drilling.Common.Managers.CSettingManager.ConnectInterface(Drilling.Common.Interface.EN_EQP_MODULE, int, System.Threading.CancellationToken) · Drilling.Common/Managers/CSettingManager.cs:174 |
-| 351 | ParseDevice | resolved | Drilling.Common.Interface.EN_EQP_MODULE Drilling.UI.Menu.Menus.CMenuSetting.ParseDevice(string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:959 |
-| 352 | ReadInt | resolved | int Drilling.UI.Menu.Menus.CMenuSetting.ReadInt(string, string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1037 |
-| 355 | CScannerAxisConfiguration.ControllerAxisMismatchTitle | resolved | string Drilling.Common.Automation.CScannerAxisConfiguration.ControllerAxisMismatchTitle(int) · Drilling.Common/Automation/CScannerAxisConfiguration.cs:8 |
-| 356 | status.LastError.StartsWith | resolved | bool string.StartsWith(string, System.StringComparison) |
-| 358 | status.LastError[title.Length..].TrimStart | resolved | string string.TrimStart() |
-| 359 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
-| 360 | _refreshShellStatus | resolved · 동적 구현 선택 가능 | void System.Action.Invoke() |
-| 361 | CRecipeConfirmDialog.ShowWarning | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 361 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
-| 365 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
-| 365 | InterfaceRowLabel | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.InterfaceRowLabel(Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1013 |
-| 369 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
-| 370 | CRecipeConfirmDialog.ShowWarning | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 374 | _refreshCurrentScreen | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task System.Func<System.Threading.Tasks.Task>.Invoke() |
+| 306 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
+| 312 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
+| 312 | InterfaceRowLabel | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.InterfaceRowLabel(Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1050 |
+| 318 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
+| 322 | CRecipeConfirmDialog.ShowConfirmation | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
+| 329 | _settingManager.ConnectInterface | resolved | System.Threading.Tasks.Task<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> Drilling.Common.Managers.CSettingManager.ConnectInterface(Drilling.Common.Interface.EN_EQP_MODULE, int, System.Threading.CancellationToken) · Drilling.Common/Managers/CSettingManager.cs:169 |
+| 330 | ParseDevice | resolved | Drilling.Common.Interface.EN_EQP_MODULE Drilling.UI.Menu.Menus.CMenuSetting.ParseDevice(string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:996 |
+| 331 | ReadInt | resolved | int Drilling.UI.Menu.Menus.CMenuSetting.ReadInt(string, string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1074 |
+| 334 | CScannerAxisConfiguration.ControllerAxisMismatchTitle | resolved | string Drilling.Common.Automation.CScannerAxisConfiguration.ControllerAxisMismatchTitle(int) · Drilling.Common/Automation/CScannerAxisConfiguration.cs:8 |
+| 335 | status.LastError.StartsWith | resolved | bool string.StartsWith(string, System.StringComparison) |
+| 337 | status.LastError[title.Length..].TrimStart | resolved | string string.TrimStart() |
+| 338 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
+| 339 | _refreshShellStatus | resolved · 동적 구현 선택 가능 | void System.Action.Invoke() |
+| 340 | CRecipeConfirmDialog.ShowWarning | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
+| 340 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
+| 344 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
+| 344 | InterfaceRowLabel | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.InterfaceRowLabel(Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1050 |
+| 348 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
+| 349 | CRecipeConfirmDialog.ShowWarning | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
+| 353 | _refreshCurrentScreen | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task System.Func<System.Threading.Tasks.Task>.Invoke() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 324 | local-declaration | 지역 변수를 선언합니다: var row = SelectedInterfaceRow; |
-| 324 | variable-initializer | 변수의 초기값을 지정합니다: row = SelectedInterfaceRow |
-| 325 | if | 조건에 따라 분기합니다: if (row is null) |
-| 327 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage("Select an interface row before connect.") |
-| 328 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 331 | if | 조건에 따라 분기합니다: if (row.IsSimulation) |
-| 333 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage($"{InterfaceRowLabel(row)} is SIMUL mode. Connect is disabled.") |
-| 333 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: InterfaceRowLabel(row) |
-| 334 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 337 | if | 조건에 따라 분기합니다: if (row.IsModified) |
-| 339 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage("Save JHMI_INTERFACE.csv before connect.") |
-| 340 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 343 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowConfirmation("인터페이스 연결", $"{row.NickName} 장비에 연결하시겠습니까?") |
-| 343 | if | 조건에 따라 분기합니다: if (!CRecipeConfirmDialog.ShowConfirmation("인터페이스 연결", $"{row.NickName} 장비에 연결하시겠습니까?")) |
-| 345 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 348 | try | 예외 처리 범위입니다: try |
-| 350 | await | 비동기 완료를 기다립니다: await _settingManager.ConnectInterface( ParseDevice(row.Device), ReadInt(row.Number, row.NickName, "NUMBER")) |
-| 350 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _settingManager.ConnectInterface( ParseDevice(row.Device), ReadInt(row.Number, row.NickName, "NUMBER")) |
-| 350 | local-declaration | 지역 변수를 선언합니다: var status = await _settingManager.ConnectInterface( ParseDevice(row.Device), ReadInt(row.Number, row.NickName, "NUMBER")); |
-| 350 | variable-initializer | 변수의 초기값을 지정합니다: status = await _settingManager.ConnectInterface( ParseDevice(row.Device), ReadInt(row.Number, row.NickName, "NUMBER")) |
-| 351 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ParseDevice(row.Device) |
-| 352 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(row.Number, row.NickName, "NUMBER") |
-| 353 | if | 조건에 따라 분기합니다: if (status.Module == EN_EQP_MODULE.Automation1 && status.ConnectionState == EN_COMM_STATE.Offline) |
-| 355 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CScannerAxisConfiguration.ControllerAxisMismatchTitle(status.Number) |
-| 355 | local-declaration | 지역 변수를 선언합니다: var mismatchTitle = CScannerAxisConfiguration.ControllerAxisMismatchTitle(status.Number); |
-| 355 | variable-initializer | 변수의 초기값을 지정합니다: mismatchTitle = CScannerAxisConfiguration.ControllerAxisMismatchTitle(status.Number) |
-| 356 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: status.LastError.StartsWith(mismatchTitle + "\n", StringComparison.Ordinal) |
-| 356 | conditional-expression | 조건에 따라 결과식을 선택합니다: status.LastError.StartsWith(mismatchTitle + "\n", StringComparison.Ordinal) ? mismatchTitle : $"컨트롤러 {status.Number + 1}: Automation1 연결 실패" |
-| 356 | local-declaration | 지역 변수를 선언합니다: var title = status.LastError.StartsWith(mismatchTitle + "\n", StringComparison.Ordinal) ? mismatchTitle : $"컨트롤러 {status.Number + 1}: Automation1 연결 실패"; |
-| 356 | variable-initializer | 변수의 초기값을 지정합니다: title = status.LastError.StartsWith(mismatchTitle + "\n", StringComparison.Ordinal) ? mismatchTitle : $"컨트롤러 {status.Number + 1}: Automation1 연결 실패" |
-| 358 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: status.LastError[title.Length..].TrimStart() |
-| 358 | conditional-expression | 조건에 따라 결과식을 선택합니다: title == mismatchTitle ? status.LastError[title.Length..].TrimStart() : status.LastError |
-| 358 | local-declaration | 지역 변수를 선언합니다: var detail = title == mismatchTitle ? status.LastError[title.Length..].TrimStart() : status.LastError; |
-| 358 | variable-initializer | 변수의 초기값을 지정합니다: detail = title == mismatchTitle ? status.LastError[title.Length..].TrimStart() : status.LastError |
-| 359 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage(title) |
-| 360 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _refreshShellStatus() |
-| 361 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowWarning(title, string.IsNullOrWhiteSpace(detail) ? "Automation1이 연결되어 있지 않습니다." : detail) |
-| 361 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(detail) |
-| 361 | conditional-expression | 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(detail) ? "Automation1이 연결되어 있지 않습니다." : detail |
-| 362 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 365 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage($"{InterfaceRowLabel(row)} connect command sent.") |
-| 365 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: InterfaceRowLabel(row) |
-| 367 | catch | 지정 예외를 처리합니다: catch (Exception exception) when (exception is InvalidOperationException or InvalidDataException or KeyNotFoundException or IOException or TimeoutException) |
-| 369 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage($"Connect blocked. {exception.Message}") |
-| 370 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowWarning("인터페이스 연결 실패", exception.Message) |
-| 371 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 374 | await | 비동기 완료를 기다립니다: await _refreshCurrentScreen() |
-| 374 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _refreshCurrentScreen() |
+| 303 | local-declaration | 지역 변수를 선언합니다: var row = SelectedInterfaceRow; |
+| 303 | variable-initializer | 변수의 초기값을 지정합니다: row = SelectedInterfaceRow |
+| 304 | if | 조건에 따라 분기합니다: if (row is null) |
+| 306 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage("Select an interface row before connect.") |
+| 307 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 310 | if | 조건에 따라 분기합니다: if (row.IsSimulation) |
+| 312 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage($"{InterfaceRowLabel(row)} is SIMUL mode. Connect is disabled.") |
+| 312 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: InterfaceRowLabel(row) |
+| 313 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 316 | if | 조건에 따라 분기합니다: if (row.IsModified) |
+| 318 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage("Save JHMI_INTERFACE.csv before connect.") |
+| 319 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 322 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowConfirmation("인터페이스 연결", $"{row.NickName} 장비에 연결하시겠습니까?") |
+| 322 | if | 조건에 따라 분기합니다: if (!CRecipeConfirmDialog.ShowConfirmation("인터페이스 연결", $"{row.NickName} 장비에 연결하시겠습니까?")) |
+| 324 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 327 | try | 예외 처리 범위입니다: try |
+| 329 | await | 비동기 완료를 기다립니다: await _settingManager.ConnectInterface( ParseDevice(row.Device), ReadInt(row.Number, row.NickName, "NUMBER")) |
+| 329 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _settingManager.ConnectInterface( ParseDevice(row.Device), ReadInt(row.Number, row.NickName, "NUMBER")) |
+| 329 | local-declaration | 지역 변수를 선언합니다: var status = await _settingManager.ConnectInterface( ParseDevice(row.Device), ReadInt(row.Number, row.NickName, "NUMBER")); |
+| 329 | variable-initializer | 변수의 초기값을 지정합니다: status = await _settingManager.ConnectInterface( ParseDevice(row.Device), ReadInt(row.Number, row.NickName, "NUMBER")) |
+| 330 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ParseDevice(row.Device) |
+| 331 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(row.Number, row.NickName, "NUMBER") |
+| 332 | if | 조건에 따라 분기합니다: if (status.Module == EN_EQP_MODULE.Automation1 && status.ConnectionState == EN_COMM_STATE.Offline) |
+| 334 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CScannerAxisConfiguration.ControllerAxisMismatchTitle(status.Number) |
+| 334 | local-declaration | 지역 변수를 선언합니다: var mismatchTitle = CScannerAxisConfiguration.ControllerAxisMismatchTitle(status.Number); |
+| 334 | variable-initializer | 변수의 초기값을 지정합니다: mismatchTitle = CScannerAxisConfiguration.ControllerAxisMismatchTitle(status.Number) |
+| 335 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: status.LastError.StartsWith(mismatchTitle + "\n", StringComparison.Ordinal) |
+| 335 | conditional-expression | 조건에 따라 결과식을 선택합니다: status.LastError.StartsWith(mismatchTitle + "\n", StringComparison.Ordinal) ? mismatchTitle : $"컨트롤러 {status.Number + 1}: Automation1 연결 실패" |
+| 335 | local-declaration | 지역 변수를 선언합니다: var title = status.LastError.StartsWith(mismatchTitle + "\n", StringComparison.Ordinal) ? mismatchTitle : $"컨트롤러 {status.Number + 1}: Automation1 연결 실패"; |
+| 335 | variable-initializer | 변수의 초기값을 지정합니다: title = status.LastError.StartsWith(mismatchTitle + "\n", StringComparison.Ordinal) ? mismatchTitle : $"컨트롤러 {status.Number + 1}: Automation1 연결 실패" |
+| 337 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: status.LastError[title.Length..].TrimStart() |
+| 337 | conditional-expression | 조건에 따라 결과식을 선택합니다: title == mismatchTitle ? status.LastError[title.Length..].TrimStart() : status.LastError |
+| 337 | local-declaration | 지역 변수를 선언합니다: var detail = title == mismatchTitle ? status.LastError[title.Length..].TrimStart() : status.LastError; |
+| 337 | variable-initializer | 변수의 초기값을 지정합니다: detail = title == mismatchTitle ? status.LastError[title.Length..].TrimStart() : status.LastError |
+| 338 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage(title) |
+| 339 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _refreshShellStatus() |
+| 340 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowWarning(title, string.IsNullOrWhiteSpace(detail) ? "Automation1이 연결되어 있지 않습니다." : detail) |
+| 340 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(detail) |
+| 340 | conditional-expression | 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(detail) ? "Automation1이 연결되어 있지 않습니다." : detail |
+| 341 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 344 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage($"{InterfaceRowLabel(row)} connect command sent.") |
+| 344 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: InterfaceRowLabel(row) |
+| 346 | catch | 지정 예외를 처리합니다: catch (Exception exception) when (exception is InvalidOperationException or InvalidDataException or KeyNotFoundException or IOException or TimeoutException) |
+| 348 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage($"Connect blocked. {exception.Message}") |
+| 349 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowWarning("인터페이스 연결 실패", exception.Message) |
+| 350 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 353 | await | 비동기 완료를 기다립니다: await _refreshCurrentScreen() |
+| 353 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _refreshCurrentScreen() |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ConnectInterface"]
- N0["L325 if"]
+ N0["L304 if"]
  M -->|포함| N0
- N1["L331 if"]
+ N1["L310 if"]
  M -->|포함| N1
- N2["L337 if"]
+ N2["L316 if"]
  M -->|포함| N2
- N3["L343 if"]
+ N3["L322 if"]
  M -->|포함| N3
- N4["L348 try"]
+ N4["L327 try"]
  M -->|포함| N4
- N5["L353 if"]
+ N5["L332 if"]
  N4 -->|포함| N5
- N6["L367 catch"]
+ N6["L346 catch"]
  N4 -->|포함| N6
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `DisconnectInterface` · L377–417
+### MethodDeclaration `DisconnectInterface` · L356–396
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:377–417](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L377-L417)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:356–396](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L356-L396)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2818,81 +2748,81 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L86-L86) | DisconnectInterface | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L88-L88) | DisconnectInterface | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 382 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
-| 388 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
-| 388 | InterfaceRowLabel | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.InterfaceRowLabel(Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1013 |
-| 394 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
-| 398 | CRecipeConfirmDialog.ShowConfirmation | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 405 | _settingManager.DisconnectInterface | resolved | System.Threading.Tasks.Task Drilling.Common.Managers.CSettingManager.DisconnectInterface(Drilling.Common.Interface.EN_EQP_MODULE, int, System.Threading.CancellationToken) · Drilling.Common/Managers/CSettingManager.cs:183 |
-| 406 | ParseDevice | resolved | Drilling.Common.Interface.EN_EQP_MODULE Drilling.UI.Menu.Menus.CMenuSetting.ParseDevice(string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:959 |
-| 407 | ReadInt | resolved | int Drilling.UI.Menu.Menus.CMenuSetting.ReadInt(string, string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1037 |
-| 408 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
-| 408 | InterfaceRowLabel | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.InterfaceRowLabel(Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1013 |
-| 412 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
-| 416 | _refreshCurrentScreen | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task System.Func<System.Threading.Tasks.Task>.Invoke() |
+| 361 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
+| 367 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
+| 367 | InterfaceRowLabel | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.InterfaceRowLabel(Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1050 |
+| 373 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
+| 377 | CRecipeConfirmDialog.ShowConfirmation | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
+| 384 | _settingManager.DisconnectInterface | resolved | System.Threading.Tasks.Task Drilling.Common.Managers.CSettingManager.DisconnectInterface(Drilling.Common.Interface.EN_EQP_MODULE, int, System.Threading.CancellationToken) · Drilling.Common/Managers/CSettingManager.cs:178 |
+| 385 | ParseDevice | resolved | Drilling.Common.Interface.EN_EQP_MODULE Drilling.UI.Menu.Menus.CMenuSetting.ParseDevice(string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:996 |
+| 386 | ReadInt | resolved | int Drilling.UI.Menu.Menus.CMenuSetting.ReadInt(string, string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1074 |
+| 387 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
+| 387 | InterfaceRowLabel | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.InterfaceRowLabel(Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1050 |
+| 391 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
+| 395 | _refreshCurrentScreen | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task System.Func<System.Threading.Tasks.Task>.Invoke() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 379 | local-declaration | 지역 변수를 선언합니다: var row = SelectedInterfaceRow; |
-| 379 | variable-initializer | 변수의 초기값을 지정합니다: row = SelectedInterfaceRow |
-| 380 | if | 조건에 따라 분기합니다: if (row is null) |
-| 382 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage("Select an interface row before disconnect.") |
-| 383 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 386 | if | 조건에 따라 분기합니다: if (row.IsSimulation) |
-| 388 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage($"{InterfaceRowLabel(row)} is SIMUL mode. Disconnect is disabled.") |
-| 388 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: InterfaceRowLabel(row) |
-| 389 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 392 | if | 조건에 따라 분기합니다: if (row.IsModified) |
-| 394 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage("Save JHMI_INTERFACE.csv before disconnect.") |
-| 395 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 398 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowConfirmation("인터페이스 연결 해제", $"{row.NickName} 장비의 연결을 해제하시겠습니까?") |
-| 398 | if | 조건에 따라 분기합니다: if (!CRecipeConfirmDialog.ShowConfirmation("인터페이스 연결 해제", $"{row.NickName} 장비의 연결을 해제하시겠습니까?")) |
-| 400 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 403 | try | 예외 처리 범위입니다: try |
-| 405 | await | 비동기 완료를 기다립니다: await _settingManager.DisconnectInterface( ParseDevice(row.Device), ReadInt(row.Number, row.NickName, "NUMBER")) |
-| 405 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _settingManager.DisconnectInterface( ParseDevice(row.Device), ReadInt(row.Number, row.NickName, "NUMBER")) |
-| 406 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ParseDevice(row.Device) |
-| 407 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(row.Number, row.NickName, "NUMBER") |
-| 408 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage($"{InterfaceRowLabel(row)} disconnected.") |
-| 408 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: InterfaceRowLabel(row) |
-| 410 | catch | 지정 예외를 처리합니다: catch (Exception exception) when (exception is InvalidOperationException or InvalidDataException or KeyNotFoundException or IOException) |
-| 412 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage($"Disconnect blocked. {exception.Message}") |
-| 413 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 416 | await | 비동기 완료를 기다립니다: await _refreshCurrentScreen() |
-| 416 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _refreshCurrentScreen() |
+| 358 | local-declaration | 지역 변수를 선언합니다: var row = SelectedInterfaceRow; |
+| 358 | variable-initializer | 변수의 초기값을 지정합니다: row = SelectedInterfaceRow |
+| 359 | if | 조건에 따라 분기합니다: if (row is null) |
+| 361 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage("Select an interface row before disconnect.") |
+| 362 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 365 | if | 조건에 따라 분기합니다: if (row.IsSimulation) |
+| 367 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage($"{InterfaceRowLabel(row)} is SIMUL mode. Disconnect is disabled.") |
+| 367 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: InterfaceRowLabel(row) |
+| 368 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 371 | if | 조건에 따라 분기합니다: if (row.IsModified) |
+| 373 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage("Save JHMI_INTERFACE.csv before disconnect.") |
+| 374 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 377 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowConfirmation("인터페이스 연결 해제", $"{row.NickName} 장비의 연결을 해제하시겠습니까?") |
+| 377 | if | 조건에 따라 분기합니다: if (!CRecipeConfirmDialog.ShowConfirmation("인터페이스 연결 해제", $"{row.NickName} 장비의 연결을 해제하시겠습니까?")) |
+| 379 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 382 | try | 예외 처리 범위입니다: try |
+| 384 | await | 비동기 완료를 기다립니다: await _settingManager.DisconnectInterface( ParseDevice(row.Device), ReadInt(row.Number, row.NickName, "NUMBER")) |
+| 384 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _settingManager.DisconnectInterface( ParseDevice(row.Device), ReadInt(row.Number, row.NickName, "NUMBER")) |
+| 385 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ParseDevice(row.Device) |
+| 386 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(row.Number, row.NickName, "NUMBER") |
+| 387 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage($"{InterfaceRowLabel(row)} disconnected.") |
+| 387 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: InterfaceRowLabel(row) |
+| 389 | catch | 지정 예외를 처리합니다: catch (Exception exception) when (exception is InvalidOperationException or InvalidDataException or KeyNotFoundException or IOException) |
+| 391 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage($"Disconnect blocked. {exception.Message}") |
+| 392 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 395 | await | 비동기 완료를 기다립니다: await _refreshCurrentScreen() |
+| 395 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _refreshCurrentScreen() |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["DisconnectInterface"]
- N0["L380 if"]
+ N0["L359 if"]
  M -->|포함| N0
- N1["L386 if"]
+ N1["L365 if"]
  M -->|포함| N1
- N2["L392 if"]
+ N2["L371 if"]
  M -->|포함| N2
- N3["L398 if"]
+ N3["L377 if"]
  M -->|포함| N3
- N4["L403 try"]
+ N4["L382 try"]
  M -->|포함| N4
- N5["L410 catch"]
+ N5["L389 catch"]
  N4 -->|포함| N5
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ConnectAllInterfaces` · L419–434
+### MethodDeclaration `ConnectAllInterfaces` · L398–413
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:419–434](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L419-L434)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:398–413](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L398-L413)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2905,58 +2835,58 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L83-L83) | ConnectAllInterfaces | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L85-L85) | ConnectAllInterfaces | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 423 | AllInterfaceRows.Any | resolved | bool System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>.Any<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>(System.Func<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW, bool>) |
-| 425 | CRecipeConfirmDialog.ShowWarning | candidate | OverloadResolutionFailure |
-| 429 | new CInterfaceConnectProgressDialog | resolved | Drilling.UI.Popup.CInterfaceConnectProgressDialog.CInterfaceConnectProgressDialog(System.Func<System.IProgress<Drilling.Common.Interface.ST_INTERFACE_CONNECT_PROGRESS>, System.Threading.CancellationToken, System.Threading.Tasks.Task<Drilling.Common.Interface.ST_INTERFACE_CONNECT_RESULT>>) · Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs:13 |
-| 430 | dialog.ShowDialog | unresolved | None |
-| 431 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
-| 432 | _refreshShellStatus | resolved · 동적 구현 선택 가능 | void System.Action.Invoke() |
-| 433 | _refreshCurrentScreen | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task System.Func<System.Threading.Tasks.Task>.Invoke() |
+| 402 | AllInterfaceRows.Any | resolved | bool System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>.Any<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>(System.Func<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW, bool>) |
+| 404 | CRecipeConfirmDialog.ShowWarning | candidate | OverloadResolutionFailure |
+| 408 | new CInterfaceConnectProgressDialog | resolved | Drilling.UI.Popup.CInterfaceConnectProgressDialog.CInterfaceConnectProgressDialog(System.Func<System.IProgress<Drilling.Common.Interface.ST_INTERFACE_CONNECT_PROGRESS>, System.Threading.CancellationToken, System.Threading.Tasks.Task<Drilling.Common.Interface.ST_INTERFACE_CONNECT_RESULT>>) · Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs:13 |
+| 409 | dialog.ShowDialog | unresolved | None |
+| 410 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
+| 411 | _refreshShellStatus | resolved · 동적 구현 선택 가능 | void System.Action.Invoke() |
+| 412 | _refreshCurrentScreen | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task System.Func<System.Threading.Tasks.Task>.Invoke() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 421 | if | 조건에 따라 분기합니다: if (!IsInterfaceTab) |
-| 421 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 422 | local-declaration | 지역 변수를 선언합니다: var owner = System.Windows.Application.Current?.MainWindow; |
-| 422 | variable-initializer | 변수의 초기값을 지정합니다: owner = System.Windows.Application.Current?.MainWindow |
-| 423 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: AllInterfaceRows.Any(row => row.IsModified) |
-| 423 | if | 조건에 따라 분기합니다: if (AllInterfaceRows.Any(row => row.IsModified)) |
-| 425 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowWarning("ALL CONNECT", "변경된 인터페이스 설정을 먼저 저장해 주세요.", owner) |
-| 426 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 429 | assignment | 값을 대상에 대입합니다: Owner = owner |
-| 429 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CInterfaceConnectProgressDialog(_settingManager.ConnectOfflineInterfaces) { Owner = owner } |
-| 429 | local-declaration | 지역 변수를 선언합니다: var dialog = new CInterfaceConnectProgressDialog(_settingManager.ConnectOfflineInterfaces) { Owner = owner }; |
-| 429 | variable-initializer | 변수의 초기값을 지정합니다: dialog = new CInterfaceConnectProgressDialog(_settingManager.ConnectOfflineInterfaces) { Owner = owner } |
-| 430 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() |
-| 431 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage(dialog.Outcome) |
-| 432 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _refreshShellStatus() |
-| 433 | await | 비동기 완료를 기다립니다: await _refreshCurrentScreen() |
-| 433 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _refreshCurrentScreen() |
+| 400 | if | 조건에 따라 분기합니다: if (!IsInterfaceTab) |
+| 400 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 401 | local-declaration | 지역 변수를 선언합니다: var owner = System.Windows.Application.Current?.MainWindow; |
+| 401 | variable-initializer | 변수의 초기값을 지정합니다: owner = System.Windows.Application.Current?.MainWindow |
+| 402 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: AllInterfaceRows.Any(row => row.IsModified) |
+| 402 | if | 조건에 따라 분기합니다: if (AllInterfaceRows.Any(row => row.IsModified)) |
+| 404 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowWarning("ALL CONNECT", "변경된 인터페이스 설정을 먼저 저장해 주세요.", owner) |
+| 405 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 408 | assignment | 값을 대상에 대입합니다: Owner = owner |
+| 408 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CInterfaceConnectProgressDialog(_settingManager.ConnectOfflineInterfaces) { Owner = owner } |
+| 408 | local-declaration | 지역 변수를 선언합니다: var dialog = new CInterfaceConnectProgressDialog(_settingManager.ConnectOfflineInterfaces) { Owner = owner }; |
+| 408 | variable-initializer | 변수의 초기값을 지정합니다: dialog = new CInterfaceConnectProgressDialog(_settingManager.ConnectOfflineInterfaces) { Owner = owner } |
+| 409 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() |
+| 410 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage(dialog.Outcome) |
+| 411 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _refreshShellStatus() |
+| 412 | await | 비동기 완료를 기다립니다: await _refreshCurrentScreen() |
+| 412 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _refreshCurrentScreen() |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ConnectAllInterfaces"]
- N0["L421 if"]
+ N0["L400 if"]
  M -->|포함| N0
- N1["L423 if"]
+ N1["L402 if"]
  M -->|포함| N1
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `Save` · L436–499
+### MethodDeclaration `Save` · L415–478
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:436–499](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L436-L499)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:415–478](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L415-L478)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2969,114 +2899,114 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L97-L97) | Save | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L99-L99) | Save | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 439 | CRecipeConfirmDialog.ShowConfirmation | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 448 | _settingManager.SaveInterfaceList | resolved | System.Threading.Tasks.Task Drilling.Common.Managers.CSettingManager.SaveInterfaceList(System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA>, System.Threading.CancellationToken) · Drilling.Common/Managers/CSettingManager.cs:168 |
-| 448 | ToInterfaceData | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA> Drilling.UI.Menu.Menus.CMenuSetting.ToInterfaceData(System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>) · Drilling.UI/Menu/Menus/CMenuSetting.cs:919 |
-| 452 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
-| 457 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
+| 418 | CRecipeConfirmDialog.ShowConfirmation | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
+| 427 | _settingManager.SaveInterfaceList | resolved | System.Threading.Tasks.Task Drilling.Common.Managers.CSettingManager.SaveInterfaceList(System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA>, System.Threading.CancellationToken) · Drilling.Common/Managers/CSettingManager.cs:163 |
+| 427 | ToInterfaceData | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA> Drilling.UI.Menu.Menus.CMenuSetting.ToInterfaceData(System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>) · Drilling.UI/Menu/Menus/CMenuSetting.cs:956 |
+| 431 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
+| 436 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
+| 440 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
+| 441 | _showLoadingScreen | resolved · 동적 구현 선택 가능 | void System.Action<Drilling.UI.Menu.Menus.EN_MENU, string>.Invoke(Drilling.UI.Menu.Menus.EN_MENU, string) |
+| 442 | _refreshShellStatus | resolved · 동적 구현 선택 가능 | void System.Action.Invoke() |
+| 443 | _refreshCurrentScreen | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task System.Func<System.Threading.Tasks.Task>.Invoke() |
+| 444 | CRecipeConfirmDialog.ShowCompletion | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
+| 448 | ToSection | resolved | Drilling.Common.Managers.EN_SETTING_TAB Drilling.UI.Menu.Menus.CMenuSetting.ToSection(string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1127 |
+| 454 | AllParameterRows.Select(BuildSystem).ToArray | resolved | Drilling.Common.Managers.ST_SYSTEM_PARAMETER[] System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>.ToArray<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>() |
+| 454 | AllParameterRows.Select | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SYSTEM_PARAMETER> System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>.Select<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW, Drilling.Common.Managers.ST_SYSTEM_PARAMETER>(System.Func<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW, Drilling.Common.Managers.ST_SYSTEM_PARAMETER>) |
+| 457 | _settingManager.SaveSection | resolved | void Drilling.Common.Managers.CSettingManager.SaveSection(Drilling.Common.Managers.EN_SETTING_TAB, System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>, System.Threading.CancellationToken) · Drilling.Common/Managers/CSettingManager.cs:113 |
 | 461 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
-| 462 | _showLoadingScreen | resolved · 동적 구현 선택 가능 | void System.Action<Drilling.UI.Menu.Menus.EN_MENU, string>.Invoke(Drilling.UI.Menu.Menus.EN_MENU, string) |
-| 463 | _refreshShellStatus | resolved · 동적 구현 선택 가능 | void System.Action.Invoke() |
-| 464 | _refreshCurrentScreen | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task System.Func<System.Threading.Tasks.Task>.Invoke() |
-| 465 | CRecipeConfirmDialog.ShowCompletion | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 469 | ToSection | resolved | Drilling.Common.Managers.EN_SETTING_TAB Drilling.UI.Menu.Menus.CMenuSetting.ToSection(string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1090 |
-| 475 | AllParameterRows.Select(BuildSystem).ToArray | resolved | Drilling.Common.Managers.ST_SYSTEM_PARAMETER[] System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>.ToArray<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>() |
-| 475 | AllParameterRows.Select | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SYSTEM_PARAMETER> System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>.Select<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW, Drilling.Common.Managers.ST_SYSTEM_PARAMETER>(System.Func<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW, Drilling.Common.Managers.ST_SYSTEM_PARAMETER>) |
-| 478 | _settingManager.SaveSection | resolved | void Drilling.Common.Managers.CSettingManager.SaveSection(Drilling.Common.Managers.EN_SETTING_TAB, System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>, System.Threading.CancellationToken) · Drilling.Common/Managers/CSettingManager.cs:126 |
-| 482 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
-| 483 | CRecipeConfirmDialog.ShowWarning | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 490 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
-| 494 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
-| 495 | _showLoadingScreen | resolved · 동적 구현 선택 가능 | void System.Action<Drilling.UI.Menu.Menus.EN_MENU, string>.Invoke(Drilling.UI.Menu.Menus.EN_MENU, string) |
-| 496 | _refreshShellStatus | resolved · 동적 구현 선택 가능 | void System.Action.Invoke() |
-| 497 | _refreshCurrentScreen | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task System.Func<System.Threading.Tasks.Task>.Invoke() |
-| 498 | CRecipeConfirmDialog.ShowCompletion | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
+| 462 | CRecipeConfirmDialog.ShowWarning | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
+| 469 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
+| 473 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
+| 474 | _showLoadingScreen | resolved · 동적 구현 선택 가능 | void System.Action<Drilling.UI.Menu.Menus.EN_MENU, string>.Invoke(Drilling.UI.Menu.Menus.EN_MENU, string) |
+| 475 | _refreshShellStatus | resolved · 동적 구현 선택 가능 | void System.Action.Invoke() |
+| 476 | _refreshCurrentScreen | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task System.Func<System.Threading.Tasks.Task>.Invoke() |
+| 477 | CRecipeConfirmDialog.ShowCompletion | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 438 | conditional-expression | 조건에 따라 결과식을 선택합니다: SelectedTab == "INTERFACE" ? "인터페이스 설정" : $"{SelectedTab} / {SelectedGroup} 설정" |
-| 438 | local-declaration | 지역 변수를 선언합니다: var target = SelectedTab == "INTERFACE" ? "인터페이스 설정" : $"{SelectedTab} / {SelectedGroup} 설정"; |
-| 438 | variable-initializer | 변수의 초기값을 지정합니다: target = SelectedTab == "INTERFACE" ? "인터페이스 설정" : $"{SelectedTab} / {SelectedGroup} 설정" |
-| 439 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowConfirmation("설정 저장", $"{target}을 저장하시겠습니까?") |
-| 439 | if | 조건에 따라 분기합니다: if (!CRecipeConfirmDialog.ShowConfirmation("설정 저장", $"{target}을 저장하시겠습니까?")) |
-| 441 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 444 | if | 조건에 따라 분기합니다: if (SelectedTab == "INTERFACE") |
-| 446 | try | 예외 처리 범위입니다: try |
-| 448 | await | 비동기 완료를 기다립니다: await _settingManager.SaveInterfaceList(ToInterfaceData(AllInterfaceRows)) |
-| 448 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _settingManager.SaveInterfaceList(ToInterfaceData(AllInterfaceRows)) |
-| 448 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ToInterfaceData(AllInterfaceRows) |
-| 450 | catch | 지정 예외를 처리합니다: catch (InvalidDataException exception) |
-| 452 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage(exception.Message) |
-| 453 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 455 | catch | 지정 예외를 처리합니다: catch (IOException exception) |
-| 457 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage($"JHMI_INTERFACE save blocked. {exception.Message}") |
-| 458 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 461 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage("JHMI_INTERFACE.csv saved, verified, and reloaded to InterfaceManager.") |
-| 462 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _showLoadingScreen(EN_MENU.Setting, "SETTING") |
-| 463 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _refreshShellStatus() |
-| 464 | await | 비동기 완료를 기다립니다: await _refreshCurrentScreen() |
-| 464 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _refreshCurrentScreen() |
-| 465 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowCompletion("설정 저장 완료", "인터페이스 설정을 저장하였습니다.") |
-| 466 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 469 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ToSection(SelectedTab) |
-| 469 | local-declaration | 지역 변수를 선언합니다: var section = ToSection(SelectedTab); |
-| 469 | variable-initializer | 변수의 초기값을 지정합니다: section = ToSection(SelectedTab) |
-| 475 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: AllParameterRows.Select(BuildSystem).ToArray() |
-| 475 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: AllParameterRows.Select(BuildSystem) |
-| 475 | local-declaration | 지역 변수를 선언합니다: var parameters = AllParameterRows.Select(BuildSystem).ToArray(); |
-| 475 | variable-initializer | 변수의 초기값을 지정합니다: parameters = AllParameterRows.Select(BuildSystem).ToArray() |
-| 476 | try | 예외 처리 범위입니다: try |
-| 478 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _settingManager.SaveSection(section, parameters) |
-| 480 | catch | 지정 예외를 처리합니다: catch (InvalidDataException exception) |
-| 482 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage(exception.Message) |
-| 483 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowWarning( "설정 저장 불가", $"입력값이 올바르지 않아 설정을 저장하지 않았습니다.\n\n{exception.Message}") |
-| 486 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 488 | catch | 지정 예외를 처리합니다: catch (IOException exception) |
-| 490 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage($"Setting save blocked. {exception.Message}") |
-| 491 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 494 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage($"Setting.csv saved for {SelectedTab} and CSV verified.") |
-| 495 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _showLoadingScreen(EN_MENU.Setting, "SETTING") |
-| 496 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _refreshShellStatus() |
-| 497 | await | 비동기 완료를 기다립니다: await _refreshCurrentScreen() |
-| 497 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _refreshCurrentScreen() |
-| 498 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowCompletion("설정 저장 완료", $"{SelectedTab} 설정을 저장하였습니다.") |
+| 417 | conditional-expression | 조건에 따라 결과식을 선택합니다: SelectedTab == "INTERFACE" ? "인터페이스 설정" : $"{SelectedTab} / {SelectedGroup} 설정" |
+| 417 | local-declaration | 지역 변수를 선언합니다: var target = SelectedTab == "INTERFACE" ? "인터페이스 설정" : $"{SelectedTab} / {SelectedGroup} 설정"; |
+| 417 | variable-initializer | 변수의 초기값을 지정합니다: target = SelectedTab == "INTERFACE" ? "인터페이스 설정" : $"{SelectedTab} / {SelectedGroup} 설정" |
+| 418 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowConfirmation("설정 저장", $"{target}을 저장하시겠습니까?") |
+| 418 | if | 조건에 따라 분기합니다: if (!CRecipeConfirmDialog.ShowConfirmation("설정 저장", $"{target}을 저장하시겠습니까?")) |
+| 420 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 423 | if | 조건에 따라 분기합니다: if (SelectedTab == "INTERFACE") |
+| 425 | try | 예외 처리 범위입니다: try |
+| 427 | await | 비동기 완료를 기다립니다: await _settingManager.SaveInterfaceList(ToInterfaceData(AllInterfaceRows)) |
+| 427 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _settingManager.SaveInterfaceList(ToInterfaceData(AllInterfaceRows)) |
+| 427 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ToInterfaceData(AllInterfaceRows) |
+| 429 | catch | 지정 예외를 처리합니다: catch (InvalidDataException exception) |
+| 431 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage(exception.Message) |
+| 432 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 434 | catch | 지정 예외를 처리합니다: catch (IOException exception) |
+| 436 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage($"JHMI_INTERFACE save blocked. {exception.Message}") |
+| 437 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 440 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage("JHMI_INTERFACE.csv saved, verified, and reloaded to InterfaceManager.") |
+| 441 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _showLoadingScreen(EN_MENU.Setting, "SETTING") |
+| 442 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _refreshShellStatus() |
+| 443 | await | 비동기 완료를 기다립니다: await _refreshCurrentScreen() |
+| 443 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _refreshCurrentScreen() |
+| 444 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowCompletion("설정 저장 완료", "인터페이스 설정을 저장하였습니다.") |
+| 445 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 448 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ToSection(SelectedTab) |
+| 448 | local-declaration | 지역 변수를 선언합니다: var section = ToSection(SelectedTab); |
+| 448 | variable-initializer | 변수의 초기값을 지정합니다: section = ToSection(SelectedTab) |
+| 454 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: AllParameterRows.Select(BuildSystem).ToArray() |
+| 454 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: AllParameterRows.Select(BuildSystem) |
+| 454 | local-declaration | 지역 변수를 선언합니다: var parameters = AllParameterRows.Select(BuildSystem).ToArray(); |
+| 454 | variable-initializer | 변수의 초기값을 지정합니다: parameters = AllParameterRows.Select(BuildSystem).ToArray() |
+| 455 | try | 예외 처리 범위입니다: try |
+| 457 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _settingManager.SaveSection(section, parameters) |
+| 459 | catch | 지정 예외를 처리합니다: catch (InvalidDataException exception) |
+| 461 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage(exception.Message) |
+| 462 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowWarning( "설정 저장 불가", $"입력값이 올바르지 않아 설정을 저장하지 않았습니다.\n\n{exception.Message}") |
+| 465 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 467 | catch | 지정 예외를 처리합니다: catch (IOException exception) |
+| 469 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage($"Setting save blocked. {exception.Message}") |
+| 470 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 473 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage($"Setting.csv saved for {SelectedTab} and CSV verified.") |
+| 474 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _showLoadingScreen(EN_MENU.Setting, "SETTING") |
+| 475 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _refreshShellStatus() |
+| 476 | await | 비동기 완료를 기다립니다: await _refreshCurrentScreen() |
+| 476 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _refreshCurrentScreen() |
+| 477 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowCompletion("설정 저장 완료", $"{SelectedTab} 설정을 저장하였습니다.") |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["Save"]
- N0["L439 if"]
+ N0["L418 if"]
  M -->|포함| N0
- N1["L444 if"]
+ N1["L423 if"]
  M -->|포함| N1
- N2["L446 try"]
+ N2["L425 try"]
  N1 -->|포함| N2
- N3["L450 catch"]
+ N3["L429 catch"]
  N2 -->|포함| N3
- N4["L455 catch"]
+ N4["L434 catch"]
  N2 -->|포함| N4
- N5["L476 try"]
+ N5["L455 try"]
  M -->|포함| N5
- N6["L480 catch"]
+ N6["L459 catch"]
  N5 -->|포함| N6
- N7["L488 catch"]
+ N7["L467 catch"]
  N5 -->|포함| N7
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `BuildSystem` · L470–473
+### LocalFunctionStatement `BuildSystem` · L449–452
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:470–473](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L470-L473)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:449–452](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L449-L452)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3097,22 +3027,22 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 472 | new ST_SYSTEM_PARAMETER | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 472 | NormalizeSettingUnit | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.NormalizeSettingUnit(string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1079 |
+| 451 | new ST_SYSTEM_PARAMETER | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
+| 451 | NormalizeSettingUnit | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.NormalizeSettingUnit(string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1116 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 472 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_SYSTEM_PARAMETER(section, row.Parameter, row.Value, NormalizeSettingUnit(row.Unit), row.Description, row.Group, row.Key, row.DefaultValue, row.DataType, row.Min, row.Max) |
-| 472 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeSettingUnit(row.Unit) |
-| 472 | return | 호출자에게 값 또는 제어를 반환합니다: return new ST_SYSTEM_PARAMETER(section, row.Parameter, row.Value, NormalizeSettingUnit(row.Unit), row.Description, row.Group, row.Key, row.DefaultValue, row.DataType, row.Min, row.Max); |
+| 451 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_SYSTEM_PARAMETER(section, row.Parameter, row.Value, NormalizeSettingUnit(row.Unit), row.Description, row.Group, row.Key, row.DefaultValue, row.DataType, row.Min, row.Max) |
+| 451 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeSettingUnit(row.Unit) |
+| 451 | return | 호출자에게 값 또는 제어를 반환합니다: return new ST_SYSTEM_PARAMETER(section, row.Parameter, row.Value, NormalizeSettingUnit(row.Unit), row.Description, row.Group, row.Key, row.DefaultValue, row.DataType, row.Min, row.Max); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `Cancel` · L501–518
+### MethodDeclaration `Cancel` · L480–497
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:501–518](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L501-L518)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:480–497](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L480-L497)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3125,54 +3055,54 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L103-L103) | Cancel | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L105-L105) | Cancel | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 503 | CRecipeConfirmDialog.ShowConfirmation | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 508 | _showLoadingScreen | resolved · 동적 구현 선택 가능 | void System.Action<Drilling.UI.Menu.Menus.EN_MENU, string>.Invoke(Drilling.UI.Menu.Menus.EN_MENU, string) |
-| 509 | TryReloadSelectedTabFromCsv | resolved | bool Drilling.UI.Menu.Menus.CMenuSetting.TryReloadSelectedTabFromCsv() · Drilling.UI/Menu/Menus/CMenuSetting.cs:539 |
-| 511 | _refreshCurrentScreen | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task System.Func<System.Threading.Tasks.Task>.Invoke() |
-| 515 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
-| 516 | _refreshShellStatus | resolved · 동적 구현 선택 가능 | void System.Action.Invoke() |
-| 517 | _refreshCurrentScreen | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task System.Func<System.Threading.Tasks.Task>.Invoke() |
+| 482 | CRecipeConfirmDialog.ShowConfirmation | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
+| 487 | _showLoadingScreen | resolved · 동적 구현 선택 가능 | void System.Action<Drilling.UI.Menu.Menus.EN_MENU, string>.Invoke(Drilling.UI.Menu.Menus.EN_MENU, string) |
+| 488 | TryReloadSelectedTabFromCsv | resolved | bool Drilling.UI.Menu.Menus.CMenuSetting.TryReloadSelectedTabFromCsv() · Drilling.UI/Menu/Menus/CMenuSetting.cs:518 |
+| 490 | _refreshCurrentScreen | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task System.Func<System.Threading.Tasks.Task>.Invoke() |
+| 494 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
+| 495 | _refreshShellStatus | resolved · 동적 구현 선택 가능 | void System.Action.Invoke() |
+| 496 | _refreshCurrentScreen | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task System.Func<System.Threading.Tasks.Task>.Invoke() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 503 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowConfirmation("인터페이스 변경 취소", "저장하지 않은 인터페이스 변경 내용을 취소하시겠습니까?") |
-| 503 | if | 조건에 따라 분기합니다: if (IsInterfaceTab && !CRecipeConfirmDialog.ShowConfirmation("인터페이스 변경 취소", "저장하지 않은 인터페이스 변경 내용을 취소하시겠습니까?")) |
-| 505 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 508 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _showLoadingScreen(EN_MENU.Setting, "SETTING") |
-| 509 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryReloadSelectedTabFromCsv() |
-| 509 | if | 조건에 따라 분기합니다: if (!TryReloadSelectedTabFromCsv()) |
-| 511 | await | 비동기 완료를 기다립니다: await _refreshCurrentScreen() |
-| 511 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _refreshCurrentScreen() |
-| 512 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 515 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage($"Setting edits canceled. Reloaded {SelectedTab} / {SelectedGroup} from CSV.") |
-| 516 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _refreshShellStatus() |
-| 517 | await | 비동기 완료를 기다립니다: await _refreshCurrentScreen() |
-| 517 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _refreshCurrentScreen() |
+| 482 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowConfirmation("인터페이스 변경 취소", "저장하지 않은 인터페이스 변경 내용을 취소하시겠습니까?") |
+| 482 | if | 조건에 따라 분기합니다: if (IsInterfaceTab && !CRecipeConfirmDialog.ShowConfirmation("인터페이스 변경 취소", "저장하지 않은 인터페이스 변경 내용을 취소하시겠습니까?")) |
+| 484 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 487 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _showLoadingScreen(EN_MENU.Setting, "SETTING") |
+| 488 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryReloadSelectedTabFromCsv() |
+| 488 | if | 조건에 따라 분기합니다: if (!TryReloadSelectedTabFromCsv()) |
+| 490 | await | 비동기 완료를 기다립니다: await _refreshCurrentScreen() |
+| 490 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _refreshCurrentScreen() |
+| 491 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 494 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage($"Setting edits canceled. Reloaded {SelectedTab} / {SelectedGroup} from CSV.") |
+| 495 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _refreshShellStatus() |
+| 496 | await | 비동기 완료를 기다립니다: await _refreshCurrentScreen() |
+| 496 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _refreshCurrentScreen() |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["Cancel"]
- N0["L503 if"]
+ N0["L482 if"]
  M -->|포함| N0
- N1["L509 if"]
+ N1["L488 if"]
  M -->|포함| N1
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `Reload` · L520–537
+### MethodDeclaration `Reload` · L499–516
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:520–537](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L520-L537)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:499–516](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L499-L516)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3185,54 +3115,54 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:109–109](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L109-L109) | Reload | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L111-L111) | Reload | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 522 | CRecipeConfirmDialog.ShowConfirmation | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 527 | _showLoadingScreen | resolved · 동적 구현 선택 가능 | void System.Action<Drilling.UI.Menu.Menus.EN_MENU, string>.Invoke(Drilling.UI.Menu.Menus.EN_MENU, string) |
-| 528 | TryReloadSelectedTabFromCsv | resolved | bool Drilling.UI.Menu.Menus.CMenuSetting.TryReloadSelectedTabFromCsv() · Drilling.UI/Menu/Menus/CMenuSetting.cs:539 |
-| 530 | _refreshCurrentScreen | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task System.Func<System.Threading.Tasks.Task>.Invoke() |
-| 534 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
-| 535 | _refreshShellStatus | resolved · 동적 구현 선택 가능 | void System.Action.Invoke() |
-| 536 | _refreshCurrentScreen | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task System.Func<System.Threading.Tasks.Task>.Invoke() |
+| 501 | CRecipeConfirmDialog.ShowConfirmation | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
+| 506 | _showLoadingScreen | resolved · 동적 구현 선택 가능 | void System.Action<Drilling.UI.Menu.Menus.EN_MENU, string>.Invoke(Drilling.UI.Menu.Menus.EN_MENU, string) |
+| 507 | TryReloadSelectedTabFromCsv | resolved | bool Drilling.UI.Menu.Menus.CMenuSetting.TryReloadSelectedTabFromCsv() · Drilling.UI/Menu/Menus/CMenuSetting.cs:518 |
+| 509 | _refreshCurrentScreen | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task System.Func<System.Threading.Tasks.Task>.Invoke() |
+| 513 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
+| 514 | _refreshShellStatus | resolved · 동적 구현 선택 가능 | void System.Action.Invoke() |
+| 515 | _refreshCurrentScreen | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task System.Func<System.Threading.Tasks.Task>.Invoke() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 522 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowConfirmation("설정 다시 불러오기", "저장하지 않은 변경 내용은 사라집니다. CSV 설정을 다시 불러오시겠습니까?") |
-| 522 | if | 조건에 따라 분기합니다: if (!CRecipeConfirmDialog.ShowConfirmation("설정 다시 불러오기", "저장하지 않은 변경 내용은 사라집니다. CSV 설정을 다시 불러오시겠습니까?")) |
-| 524 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 527 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _showLoadingScreen(EN_MENU.Setting, "SETTING") |
-| 528 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryReloadSelectedTabFromCsv() |
-| 528 | if | 조건에 따라 분기합니다: if (!TryReloadSelectedTabFromCsv()) |
-| 530 | await | 비동기 완료를 기다립니다: await _refreshCurrentScreen() |
-| 530 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _refreshCurrentScreen() |
-| 531 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 534 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage($"Setting {SelectedTab} / {SelectedGroup} reloaded from CSV.") |
-| 535 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _refreshShellStatus() |
-| 536 | await | 비동기 완료를 기다립니다: await _refreshCurrentScreen() |
-| 536 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _refreshCurrentScreen() |
+| 501 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowConfirmation("설정 다시 불러오기", "저장하지 않은 변경 내용은 사라집니다. CSV 설정을 다시 불러오시겠습니까?") |
+| 501 | if | 조건에 따라 분기합니다: if (!CRecipeConfirmDialog.ShowConfirmation("설정 다시 불러오기", "저장하지 않은 변경 내용은 사라집니다. CSV 설정을 다시 불러오시겠습니까?")) |
+| 503 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 506 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _showLoadingScreen(EN_MENU.Setting, "SETTING") |
+| 507 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryReloadSelectedTabFromCsv() |
+| 507 | if | 조건에 따라 분기합니다: if (!TryReloadSelectedTabFromCsv()) |
+| 509 | await | 비동기 완료를 기다립니다: await _refreshCurrentScreen() |
+| 509 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _refreshCurrentScreen() |
+| 510 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 513 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage($"Setting {SelectedTab} / {SelectedGroup} reloaded from CSV.") |
+| 514 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _refreshShellStatus() |
+| 515 | await | 비동기 완료를 기다립니다: await _refreshCurrentScreen() |
+| 515 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _refreshCurrentScreen() |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["Reload"]
- N0["L522 if"]
+ N0["L501 if"]
  M -->|포함| N0
- N1["L528 if"]
+ N1["L507 if"]
  M -->|포함| N1
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `TryReloadSelectedTabFromCsv` · L539–562
+### MethodDeclaration `TryReloadSelectedTabFromCsv` · L518–541
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:539–562](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L539-L562)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:518–541](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L518-L541)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3245,59 +3175,59 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:509–509](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L509-L509) | TryReloadSelectedTabFromCsv | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:528–528](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L528-L528) | TryReloadSelectedTabFromCsv | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:488–488](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L488-L488) | TryReloadSelectedTabFromCsv | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:507–507](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L507-L507) | TryReloadSelectedTabFromCsv | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 541 | SelectedTab.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 546 | ToSection | resolved | Drilling.Common.Managers.EN_SETTING_TAB Drilling.UI.Menu.Menus.CMenuSetting.ToSection(string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1090 |
-| 549 | _settingManager.ReloadSection | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER> Drilling.Common.Managers.CSettingManager.ReloadSection(Drilling.Common.Managers.EN_SETTING_TAB, System.Threading.CancellationToken) · Drilling.Common/Managers/CSettingManager.cs:40 |
-| 554 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
-| 559 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
+| 520 | SelectedTab.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 525 | ToSection | resolved | Drilling.Common.Managers.EN_SETTING_TAB Drilling.UI.Menu.Menus.CMenuSetting.ToSection(string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1127 |
+| 528 | _settingManager.ReloadSection | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER> Drilling.Common.Managers.CSettingManager.ReloadSection(Drilling.Common.Managers.EN_SETTING_TAB, System.Threading.CancellationToken) · Drilling.Common/Managers/CSettingManager.cs:42 |
+| 533 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
+| 538 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 541 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SelectedTab.Equals("INTERFACE", StringComparison.OrdinalIgnoreCase) |
-| 541 | if | 조건에 따라 분기합니다: if (SelectedTab.Equals("INTERFACE", StringComparison.OrdinalIgnoreCase)) |
-| 543 | return | 호출자에게 값 또는 제어를 반환합니다: return true; |
-| 546 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ToSection(SelectedTab) |
-| 546 | local-declaration | 지역 변수를 선언합니다: var section = ToSection(SelectedTab); |
-| 546 | variable-initializer | 변수의 초기값을 지정합니다: section = ToSection(SelectedTab) |
-| 547 | try | 예외 처리 범위입니다: try |
-| 549 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _settingManager.ReloadSection(section) |
-| 550 | return | 호출자에게 값 또는 제어를 반환합니다: return true; |
-| 552 | catch | 지정 예외를 처리합니다: catch (InvalidDataException exception) |
-| 554 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage($"Setting reload blocked. {exception.Message}") |
-| 555 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
-| 557 | catch | 지정 예외를 처리합니다: catch (IOException exception) |
-| 559 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage($"Setting reload blocked. {exception.Message}") |
-| 560 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
+| 520 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SelectedTab.Equals("INTERFACE", StringComparison.OrdinalIgnoreCase) |
+| 520 | if | 조건에 따라 분기합니다: if (SelectedTab.Equals("INTERFACE", StringComparison.OrdinalIgnoreCase)) |
+| 522 | return | 호출자에게 값 또는 제어를 반환합니다: return true; |
+| 525 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ToSection(SelectedTab) |
+| 525 | local-declaration | 지역 변수를 선언합니다: var section = ToSection(SelectedTab); |
+| 525 | variable-initializer | 변수의 초기값을 지정합니다: section = ToSection(SelectedTab) |
+| 526 | try | 예외 처리 범위입니다: try |
+| 528 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _settingManager.ReloadSection(section) |
+| 529 | return | 호출자에게 값 또는 제어를 반환합니다: return true; |
+| 531 | catch | 지정 예외를 처리합니다: catch (InvalidDataException exception) |
+| 533 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage($"Setting reload blocked. {exception.Message}") |
+| 534 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
+| 536 | catch | 지정 예외를 처리합니다: catch (IOException exception) |
+| 538 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage($"Setting reload blocked. {exception.Message}") |
+| 539 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["TryReloadSelectedTabFromCsv"]
- N0["L541 if"]
+ N0["L520 if"]
  M -->|포함| N0
- N1["L547 try"]
+ N1["L526 try"]
  M -->|포함| N1
- N2["L552 catch"]
+ N2["L531 catch"]
  N1 -->|포함| N2
- N3["L557 catch"]
+ N3["L536 catch"]
  N1 -->|포함| N3
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `SelectHeadFilter` · L564–575
+### MethodDeclaration `SelectHeadFilter` · L543–554
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:564–575](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L564-L575)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:543–554](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L543-L554)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3316,48 +3246,48 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L68-L68) | SelectHeadFilter | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L70-L70) | SelectHeadFilter | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 566 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
-| 571 | headFilter.Trim().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
-| 571 | headFilter.Trim | resolved | string string.Trim() |
-| 572 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
-| 573 | _refreshShellStatus | resolved · 동적 구현 선택 가능 | void System.Action.Invoke() |
-| 574 | _refreshCurrentScreen | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task System.Func<System.Threading.Tasks.Task>.Invoke() |
+| 545 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
+| 550 | headFilter.Trim().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
+| 550 | headFilter.Trim | resolved | string string.Trim() |
+| 551 | _setStatusMessage | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
+| 552 | _refreshShellStatus | resolved · 동적 구현 선택 가능 | void System.Action.Invoke() |
+| 553 | RefreshFilters | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuSetting.RefreshFilters() · Drilling.UI/Menu/Menus/CMenuSetting.cs:607 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 566 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(headFilter) |
-| 566 | if | 조건에 따라 분기합니다: if (parameter is not string headFilter &#124;&#124; string.IsNullOrWhiteSpace(headFilter)) |
-| 568 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 571 | assignment | 값을 대상에 대입합니다: _selectedHeadFilter = headFilter.Trim().ToUpperInvariant() |
-| 571 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: headFilter.Trim().ToUpperInvariant() |
-| 571 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: headFilter.Trim() |
-| 572 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage($"Setting head filter {SelectedTab} / {SelectedGroup} / {_selectedHeadFilter} selected.") |
-| 573 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _refreshShellStatus() |
-| 574 | await | 비동기 완료를 기다립니다: await _refreshCurrentScreen() |
-| 574 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _refreshCurrentScreen() |
+| 545 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(headFilter) |
+| 545 | if | 조건에 따라 분기합니다: if (parameter is not string headFilter &#124;&#124; string.IsNullOrWhiteSpace(headFilter)) |
+| 547 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 550 | assignment | 값을 대상에 대입합니다: _selectedHeadFilter = headFilter.Trim().ToUpperInvariant() |
+| 550 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: headFilter.Trim().ToUpperInvariant() |
+| 550 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: headFilter.Trim() |
+| 551 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage($"Setting head filter {SelectedTab} / {SelectedGroup} / {_selectedHeadFilter} selected.") |
+| 552 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _refreshShellStatus() |
+| 553 | await | 비동기 완료를 기다립니다: await RefreshFilters() |
+| 553 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshFilters() |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["SelectHeadFilter"]
- N0["L566 if"]
+ N0["L545 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `Apply` · L577–609
+### MethodDeclaration `Apply` · L556–588
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:577–609](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L577-L609)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:556–588](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L556-L588)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3389,122 +3319,271 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:265–280](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L265-L280) | Apply | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:254–259](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L254-L259) | Apply | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 606 | GetSelectedInterfaceRow | resolved | Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW? Drilling.UI.Menu.Menus.CMenuSetting.GetSelectedInterfaceRow(System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>, Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW?) · Drilling.UI/Menu/Menus/CMenuSetting.cs:621 |
+| 585 | GetSelectedInterfaceRow | resolved | Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW? Drilling.UI.Menu.Menus.CMenuSetting.GetSelectedInterfaceRow(System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>, Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW?) · Drilling.UI/Menu/Menus/CMenuSetting.cs:658 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 594 | assignment | 값을 대상에 대입합니다: Tabs = tabs |
-| 595 | assignment | 값을 대상에 대입합니다: History = history |
-| 596 | assignment | 값을 대상에 대입합니다: SelectedTab = selectedTab |
-| 597 | assignment | 값을 대상에 대입합니다: SelectedGroup = selectedGroup |
-| 598 | assignment | 값을 대상에 대입합니다: SelectedHeadFilter = selectedHeadFilter |
-| 599 | assignment | 값을 대상에 대입합니다: TabItems = tabItems |
-| 600 | assignment | 값을 대상에 대입합니다: GroupItems = groupItems |
-| 601 | assignment | 값을 대상에 대입합니다: HeadFilterItems = headFilterItems |
-| 602 | assignment | 값을 대상에 대입합니다: AllParameterRows = allParameterRows |
-| 603 | assignment | 값을 대상에 대입합니다: ParameterRows = parameterRows |
-| 604 | assignment | 값을 대상에 대입합니다: AllInterfaceRows = allInterfaceRows |
-| 605 | assignment | 값을 대상에 대입합니다: InterfaceRows = interfaceRows |
-| 606 | assignment | 값을 대상에 대입합니다: SelectedInterfaceRow = GetSelectedInterfaceRow(interfaceRows, SelectedInterfaceRow) |
-| 606 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetSelectedInterfaceRow(interfaceRows, SelectedInterfaceRow) |
-| 607 | assignment | 값을 대상에 대입합니다: ChangeHistory = changeHistory |
-| 608 | assignment | 값을 대상에 대입합니다: SummaryRows = summaryRows |
+| 573 | assignment | 값을 대상에 대입합니다: Tabs = tabs |
+| 574 | assignment | 값을 대상에 대입합니다: History = history |
+| 575 | assignment | 값을 대상에 대입합니다: SelectedTab = selectedTab |
+| 576 | assignment | 값을 대상에 대입합니다: SelectedGroup = selectedGroup |
+| 577 | assignment | 값을 대상에 대입합니다: SelectedHeadFilter = selectedHeadFilter |
+| 578 | assignment | 값을 대상에 대입합니다: TabItems = tabItems |
+| 579 | assignment | 값을 대상에 대입합니다: GroupItems = groupItems |
+| 580 | assignment | 값을 대상에 대입합니다: HeadFilterItems = headFilterItems |
+| 581 | assignment | 값을 대상에 대입합니다: AllParameterRows = allParameterRows |
+| 582 | assignment | 값을 대상에 대입합니다: ParameterRows = parameterRows |
+| 583 | assignment | 값을 대상에 대입합니다: AllInterfaceRows = allInterfaceRows |
+| 584 | assignment | 값을 대상에 대입합니다: InterfaceRows = interfaceRows |
+| 585 | assignment | 값을 대상에 대입합니다: SelectedInterfaceRow = GetSelectedInterfaceRow(interfaceRows, SelectedInterfaceRow) |
+| 585 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetSelectedInterfaceRow(interfaceRows, SelectedInterfaceRow) |
+| 586 | assignment | 값을 대상에 대입합니다: ChangeHistory = changeHistory |
+| 587 | assignment | 값을 대상에 대입합니다: SummaryRows = summaryRows |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `GetEditRows` · L611–614
+### MethodDeclaration `FilterRows` · L590–603
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:611–614](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L611-L614)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:590–603](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L590-L603)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
-| 서명 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW> Drilling.UI.Menu.Menus.CMenuSetting.GetEditRows(System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>, Drilling.UI.Menu.Menus.CMenuSetting?, string) |
-| 접근/수식자 | Private / private, static |
-| 반환/값 타입 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW> |
+| 서명 | (string Group, string Head, Drilling.UI.Menu.Menus.ST_SETTING_GROUP[] Groups, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER> Heads, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW> Rows, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW> Interfaces) Drilling.UI.Menu.Menus.CMenuSetting.FilterRows(string, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>) |
+| 접근/수식자 | Private / private |
+| 반환/값 타입 | (string Group, string Head, Drilling.UI.Menu.Menus.ST_SETTING_GROUP[] Groups, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER> Heads, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW> Rows, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW> Interfaces) |
 | 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:429:ClassDeclaration |
 
 입력 계약:
 
 | 이름 | 타입 | 전달 | 선택/기본값 |
 | --- | --- | --- | --- |
-| loadedRows | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW> | None | False /  |
-| editScreen | Drilling.UI.Menu.Menus.CMenuSetting? | None | False /  |
-| selectedTab | string | None | False /  |
+| tab | string | None | False /  |
+| rows | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW> | None | False /  |
+| interfaces | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW> | None | False /  |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:238–238](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L238-L238) | GetEditRows | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:250–250](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L250-L250) | FilterRows | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:612–612](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L612-L612) | FilterRows | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 613 | editScreen.SelectedTab.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 594 | BuildInterfaceGroups | resolved | System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Menu.Menus.CMenuSetting.BuildInterfaceGroups(System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>) · Drilling.UI/Menu/Menus/CMenuSetting.cs:844 |
+| 594 | BuildGroups | resolved | System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Menu.Menus.CMenuSetting.BuildGroups(System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>) · Drilling.UI/Menu/Menus/CMenuSetting.cs:743 |
+| 595 | NormalizeGroup | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.NormalizeGroup(string, System.Collections.Generic.IReadOnlyList<string>) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1095 |
+| 595 | _selectedGroupProvider | resolved · 동적 구현 선택 가능 | string System.Func<string>.Invoke() |
+| 596 | rows.Where(row => row.Group.Equals(group, StringComparison.OrdinalIgnoreCase)).ToArray | resolved | Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW[] System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>.ToArray<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>() |
+| 596 | rows.Where | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW> System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>.Where<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>(System.Func<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW, bool>) |
+| 596 | row.Group.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 597 | BuildHeadFilters | resolved | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER> Drilling.UI.Menu.Menus.CMenuSetting.BuildHeadFilters(System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>) · Drilling.UI/Menu/Menus/CMenuSetting.cs:762 |
+| 598 | NormalizeHeadFilter | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.NormalizeHeadFilter(string, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER>) · Drilling.UI/Menu/Menus/CMenuSetting.cs:826 |
+| 600 | groups.Select(name => new ST_SETTING_GROUP(name, name.Equals(group, StringComparison.OrdinalIgnoreCase))).ToArray | resolved | Drilling.UI.Menu.Menus.ST_SETTING_GROUP[] System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_GROUP>.ToArray<Drilling.UI.Menu.Menus.ST_SETTING_GROUP>() |
+| 600 | groups.Select | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_GROUP> System.Collections.Generic.IEnumerable<string>.Select<string, Drilling.UI.Menu.Menus.ST_SETTING_GROUP>(System.Func<string, Drilling.UI.Menu.Menus.ST_SETTING_GROUP>) |
+| 600 | new ST_SETTING_GROUP | resolved | Drilling.UI.Menu.Menus.ST_SETTING_GROUP.ST_SETTING_GROUP(string, bool) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1157 |
+| 600 | name.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 601 | MarkSelectedHeadFilter | resolved | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER> Drilling.UI.Menu.Menus.CMenuSetting.MarkSelectedHeadFilter(System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER>, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:813 |
+| 601 | ApplyHeadFilter | resolved | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW> Drilling.UI.Menu.Menus.CMenuSetting.ApplyHeadFilter(System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:798 |
+| 602 | interfaces.Where(row => row.Type.Equals(group, StringComparison.OrdinalIgnoreCase)).ToArray | resolved | Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW[] System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>.ToArray<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>() |
+| 602 | interfaces.Where | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW> System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>.Where<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>(System.Func<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW, bool>) |
+| 602 | row.Type.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 613 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: editScreen.SelectedTab.Equals(selectedTab, StringComparison.OrdinalIgnoreCase) |
-| 613 | conditional-expression | 조건에 따라 결과식을 선택합니다: editScreen is not null && editScreen.SelectedTab.Equals(selectedTab, StringComparison.OrdinalIgnoreCase) && editScreen.AllParameterRows.Count > 0 ? editScreen.AllParameterRows : loadedRows |
-| 613 | return | 호출자에게 값 또는 제어를 반환합니다: return editScreen is not null && editScreen.SelectedTab.Equals(selectedTab, StringComparison.OrdinalIgnoreCase) && editScreen.AllParameterRows.Count > 0 ? editScreen.AllParameterRows : loadedRows; |
+| 594 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildInterfaceGroups(interfaces) |
+| 594 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildGroups(rows) |
+| 594 | conditional-expression | 조건에 따라 결과식을 선택합니다: tab == "INTERFACE" ? BuildInterfaceGroups(interfaces) : BuildGroups(rows) |
+| 594 | local-declaration | 지역 변수를 선언합니다: var groups = tab == "INTERFACE" ? BuildInterfaceGroups(interfaces) : BuildGroups(rows); |
+| 594 | variable-initializer | 변수의 초기값을 지정합니다: groups = tab == "INTERFACE" ? BuildInterfaceGroups(interfaces) : BuildGroups(rows) |
+| 595 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeGroup(_selectedGroupProvider(), groups) |
+| 595 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _selectedGroupProvider() |
+| 595 | local-declaration | 지역 변수를 선언합니다: var group = NormalizeGroup(_selectedGroupProvider(), groups); |
+| 595 | variable-initializer | 변수의 초기값을 지정합니다: group = NormalizeGroup(_selectedGroupProvider(), groups) |
+| 596 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Where(row => row.Group.Equals(group, StringComparison.OrdinalIgnoreCase)).ToArray() |
+| 596 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Where(row => row.Group.Equals(group, StringComparison.OrdinalIgnoreCase)) |
+| 596 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Group.Equals(group, StringComparison.OrdinalIgnoreCase) |
+| 596 | conditional-expression | 조건에 따라 결과식을 선택합니다: group == "ALL" ? rows : rows.Where(row => row.Group.Equals(group, StringComparison.OrdinalIgnoreCase)).ToArray() |
+| 596 | local-declaration | 지역 변수를 선언합니다: var groupRows = group == "ALL" ? rows : rows.Where(row => row.Group.Equals(group, StringComparison.OrdinalIgnoreCase)).ToArray(); |
+| 596 | variable-initializer | 변수의 초기값을 지정합니다: groupRows = group == "ALL" ? rows : rows.Where(row => row.Group.Equals(group, StringComparison.OrdinalIgnoreCase)).ToArray() |
+| 597 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildHeadFilters(groupRows) |
+| 597 | local-declaration | 지역 변수를 선언합니다: var filters = BuildHeadFilters(groupRows); |
+| 597 | variable-initializer | 변수의 초기값을 지정합니다: filters = BuildHeadFilters(groupRows) |
+| 598 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeHeadFilter(_selectedHeadFilter, filters) |
+| 598 | local-declaration | 지역 변수를 선언합니다: var head = NormalizeHeadFilter(_selectedHeadFilter, filters); |
+| 598 | variable-initializer | 변수의 초기값을 지정합니다: head = NormalizeHeadFilter(_selectedHeadFilter, filters) |
+| 599 | return | 호출자에게 값 또는 제어를 반환합니다: return (group, head, groups.Select(name => new ST_SETTING_GROUP(name, name.Equals(group, StringComparison.OrdinalIgnoreCase))).ToArray(), MarkSelectedHeadFilter(filters, head), ApplyHeadFilter(groupRows, head), group == "ALL" ? in |
+| 600 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: groups.Select(name => new ST_SETTING_GROUP(name, name.Equals(group, StringComparison.OrdinalIgnoreCase))).ToArray() |
+| 600 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: groups.Select(name => new ST_SETTING_GROUP(name, name.Equals(group, StringComparison.OrdinalIgnoreCase))) |
+| 600 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_SETTING_GROUP(name, name.Equals(group, StringComparison.OrdinalIgnoreCase)) |
+| 600 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: name.Equals(group, StringComparison.OrdinalIgnoreCase) |
+| 601 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: MarkSelectedHeadFilter(filters, head) |
+| 601 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ApplyHeadFilter(groupRows, head) |
+| 602 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: interfaces.Where(row => row.Type.Equals(group, StringComparison.OrdinalIgnoreCase)).ToArray() |
+| 602 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: interfaces.Where(row => row.Type.Equals(group, StringComparison.OrdinalIgnoreCase)) |
+| 602 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Type.Equals(group, StringComparison.OrdinalIgnoreCase) |
+| 602 | conditional-expression | 조건에 따라 결과식을 선택합니다: group == "ALL" ? interfaces : interfaces.Where(row => row.Type.Equals(group, StringComparison.OrdinalIgnoreCase)).ToArray() |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `GetEditInterfaceRows` · L616–619
+### MethodDeclaration `RefreshFilters` · L607–656
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:616–619](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L616-L619)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:607–656](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L607-L656)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
-| 서명 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW> Drilling.UI.Menu.Menus.CMenuSetting.GetEditInterfaceRows(System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>, Drilling.UI.Menu.Menus.CMenuSetting?, string) |
-| 접근/수식자 | Private / private, static |
-| 반환/값 타입 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW> |
+| 서명 | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuSetting.RefreshFilters() |
+| 접근/수식자 | Private / private |
+| 반환/값 타입 | System.Threading.Tasks.Task |
 | 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:429:ClassDeclaration |
-
-입력 계약:
-
-| 이름 | 타입 | 전달 | 선택/기본값 |
-| --- | --- | --- | --- |
-| loadedRows | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW> | None | False /  |
-| editScreen | Drilling.UI.Menu.Menus.CMenuSetting? | None | False /  |
-| selectedTab | string | None | False /  |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:239–239](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L239-L239) | GetEditInterfaceRows | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:283–283](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L283-L283) | RefreshFilters | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:298–298](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L298-L298) | RefreshFilters | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:553–553](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L553-L553) | RefreshFilters | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 618 | editScreen.SelectedTab.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 609 | ReferenceEquals | resolved | bool object.ReferenceEquals(object?, object?) |
+| 609 | _editScreenProvider | resolved · 동적 구현 선택 가능 | Drilling.UI.Menu.Menus.CMenuSetting? System.Func<Drilling.UI.Menu.Menus.CMenuSetting?>.Invoke() |
+| 609 | NormalizeTab | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.NormalizeTab(string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1084 |
+| 609 | _selectedTabProvider | resolved · 동적 구현 선택 가능 | string System.Func<string>.Invoke() |
+| 610 | _refreshCurrentScreen | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task System.Func<System.Threading.Tasks.Task>.Invoke() |
+| 612 | FilterRows | resolved | (string Group, string Head, Drilling.UI.Menu.Menus.ST_SETTING_GROUP[] Groups, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER> Heads, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW> Rows, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW> Interfaces) Drilling.UI.Menu.Menus.CMenuSetting.FilterRows(string, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>) · Drilling.UI/Menu/Menus/CMenuSetting.cs:590 |
+| 613 | GetSelectedInterfaceRow | resolved | Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW? Drilling.UI.Menu.Menus.CMenuSetting.GetSelectedInterfaceRow(System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>, Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW?) · Drilling.UI/Menu/Menus/CMenuSetting.cs:658 |
+| 615 | _selectedGroupProvider | resolved · 동적 구현 선택 가능 | string System.Func<string>.Invoke() |
+| 615 | _selectedGroupSetter | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
+| 619 | OnPropertyChanged | resolved | void Drilling.UI.Menu.CBindingBase.OnPropertyChanged(string?) · Drilling.UI/Menu/CBindingBase.cs:819 |
+| 619 | nameof | unresolved | None |
+| 624 | .Invoke | resolved · 동적 구현 선택 가능 | void System.EventHandler.Invoke(object?, System.EventArgs) |
+| 626 | GroupItems.SequenceEqual | resolved | bool System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_GROUP>.SequenceEqual<Drilling.UI.Menu.Menus.ST_SETTING_GROUP>(System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_GROUP>) |
+| 629 | OnPropertyChanged | resolved | void Drilling.UI.Menu.CBindingBase.OnPropertyChanged(string?) · Drilling.UI/Menu/CBindingBase.cs:819 |
+| 629 | nameof | unresolved | None |
+| 631 | HeadFilterItems.SequenceEqual | resolved | bool System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER>.SequenceEqual<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER>(System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER>) |
+| 634 | .Invoke | resolved · 동적 구현 선택 가능 | void System.EventHandler.Invoke(object?, System.EventArgs) |
+| 635 | .Invoke | resolved · 동적 구현 선택 가능 | void System.EventHandler.Invoke(object?, System.EventArgs) |
+| 637 | ParameterRows.SequenceEqual | resolved | bool System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>.SequenceEqual<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>(System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>) |
+| 640 | OnPropertyChanged | resolved | void Drilling.UI.Menu.CBindingBase.OnPropertyChanged(string?) · Drilling.UI/Menu/CBindingBase.cs:819 |
+| 640 | nameof | unresolved | None |
+| 642 | InterfaceRows.SequenceEqual | resolved | bool System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>.SequenceEqual<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>(System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>) |
+| 645 | OnPropertyChanged | resolved | void Drilling.UI.Menu.CBindingBase.OnPropertyChanged(string?) · Drilling.UI/Menu/CBindingBase.cs:819 |
+| 645 | nameof | unresolved | None |
+| 648 | ReferenceEquals | resolved | bool object.ReferenceEquals(object?, object?) |
+| 649 | BuildSummaryRows | resolved | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_SUMMARY_ROW> Drilling.UI.Menu.Menus.CMenuSetting.BuildSummaryRows(string, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>, System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SETTING_HISTORY>) · Drilling.UI/Menu/Menus/CMenuSetting.cs:888 |
+| 650 | SummaryRows.SequenceEqual | resolved | bool System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_SUMMARY_ROW>.SequenceEqual<Drilling.UI.Menu.Menus.ST_SETTING_SUMMARY_ROW>(System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_SUMMARY_ROW>) |
+| 653 | OnPropertyChanged | resolved | void Drilling.UI.Menu.CBindingBase.OnPropertyChanged(string?) · Drilling.UI/Menu/CBindingBase.cs:819 |
+| 653 | nameof | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 618 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: editScreen.SelectedTab.Equals(selectedTab, StringComparison.OrdinalIgnoreCase) |
-| 618 | conditional-expression | 조건에 따라 결과식을 선택합니다: editScreen is not null && editScreen.SelectedTab.Equals(selectedTab, StringComparison.OrdinalIgnoreCase) && editScreen.AllInterfaceRows.Count > 0 ? editScreen.AllInterfaceRows : loadedRows |
-| 618 | return | 호출자에게 값 또는 제어를 반환합니다: return editScreen is not null && editScreen.SelectedTab.Equals(selectedTab, StringComparison.OrdinalIgnoreCase) && editScreen.AllInterfaceRows.Count > 0 ? editScreen.AllInterfaceRows : loadedRows; |
+| 609 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(_editScreenProvider(), this) |
+| 609 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _editScreenProvider() |
+| 609 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeTab(_selectedTabProvider()) |
+| 609 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _selectedTabProvider() |
+| 609 | if | 조건에 따라 분기합니다: if (!ReferenceEquals(_editScreenProvider(), this) &#124;&#124; NormalizeTab(_selectedTabProvider()) != SelectedTab) |
+| 610 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _refreshCurrentScreen() |
+| 610 | return | 호출자에게 값 또는 제어를 반환합니다: return _refreshCurrentScreen(); |
+| 612 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: FilterRows(SelectedTab, AllParameterRows, AllInterfaceRows) |
+| 612 | local-declaration | 지역 변수를 선언합니다: var filtered = FilterRows(SelectedTab, AllParameterRows, AllInterfaceRows); |
+| 612 | variable-initializer | 변수의 초기값을 지정합니다: filtered = FilterRows(SelectedTab, AllParameterRows, AllInterfaceRows) |
+| 613 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetSelectedInterfaceRow(filtered.Interfaces, SelectedInterfaceRow) |
+| 613 | local-declaration | 지역 변수를 선언합니다: var selected = GetSelectedInterfaceRow(filtered.Interfaces, SelectedInterfaceRow); |
+| 613 | variable-initializer | 변수의 초기값을 지정합니다: selected = GetSelectedInterfaceRow(filtered.Interfaces, SelectedInterfaceRow) |
+| 614 | assignment | 값을 대상에 대입합니다: _selectedHeadFilter = filtered.Head |
+| 615 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _selectedGroupProvider() |
+| 615 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _selectedGroupSetter(filtered.Group) |
+| 615 | if | 조건에 따라 분기합니다: if (_selectedGroupProvider() != filtered.Group) |
+| 616 | if | 조건에 따라 분기합니다: if (SelectedGroup != filtered.Group) |
+| 618 | assignment | 값을 대상에 대입합니다: SelectedGroup = filtered.Group |
+| 619 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: OnPropertyChanged(nameof(SelectedGroup)) |
+| 619 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(SelectedGroup) |
+| 621 | if | 조건에 따라 분기합니다: if (SelectedHeadFilter != filtered.Head) |
+| 623 | assignment | 값을 대상에 대입합니다: SelectedHeadFilter = filtered.Head |
+| 624 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .Invoke(this, EventArgs.Empty) |
+| 626 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GroupItems.SequenceEqual(filtered.Groups) |
+| 626 | if | 조건에 따라 분기합니다: if (!GroupItems.SequenceEqual(filtered.Groups)) |
+| 628 | assignment | 값을 대상에 대입합니다: GroupItems = filtered.Groups |
+| 629 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: OnPropertyChanged(nameof(GroupItems)) |
+| 629 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(GroupItems) |
+| 631 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: HeadFilterItems.SequenceEqual(filtered.Heads) |
+| 631 | if | 조건에 따라 분기합니다: if (!HeadFilterItems.SequenceEqual(filtered.Heads)) |
+| 633 | assignment | 값을 대상에 대입합니다: HeadFilterItems = filtered.Heads |
+| 634 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .Invoke(this, EventArgs.Empty) |
+| 635 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .Invoke(this, EventArgs.Empty) |
+| 637 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ParameterRows.SequenceEqual(filtered.Rows) |
+| 637 | if | 조건에 따라 분기합니다: if (!ParameterRows.SequenceEqual(filtered.Rows)) |
+| 639 | assignment | 값을 대상에 대입합니다: ParameterRows = filtered.Rows |
+| 640 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: OnPropertyChanged(nameof(ParameterRows)) |
+| 640 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(ParameterRows) |
+| 642 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: InterfaceRows.SequenceEqual(filtered.Interfaces) |
+| 642 | if | 조건에 따라 분기합니다: if (!InterfaceRows.SequenceEqual(filtered.Interfaces)) |
+| 644 | assignment | 값을 대상에 대입합니다: InterfaceRows = filtered.Interfaces |
+| 645 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: OnPropertyChanged(nameof(InterfaceRows)) |
+| 645 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(InterfaceRows) |
+| 648 | assignment | 값을 대상에 대입합니다: SelectedInterfaceRow = selected |
+| 648 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(SelectedInterfaceRow, selected) |
+| 648 | if | 조건에 따라 분기합니다: if (!ReferenceEquals(SelectedInterfaceRow, selected)) |
+| 649 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildSummaryRows(SelectedTab, AllParameterRows, AllInterfaceRows, _sectionHistory) |
+| 649 | local-declaration | 지역 변수를 선언합니다: var summary = BuildSummaryRows(SelectedTab, AllParameterRows, AllInterfaceRows, _sectionHistory); |
+| 649 | variable-initializer | 변수의 초기값을 지정합니다: summary = BuildSummaryRows(SelectedTab, AllParameterRows, AllInterfaceRows, _sectionHistory) |
+| 650 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SummaryRows.SequenceEqual(summary) |
+| 650 | if | 조건에 따라 분기합니다: if (!SummaryRows.SequenceEqual(summary)) |
+| 652 | assignment | 값을 대상에 대입합니다: SummaryRows = summary |
+| 653 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: OnPropertyChanged(nameof(SummaryRows)) |
+| 653 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(SummaryRows) |
+| 655 | return | 호출자에게 값 또는 제어를 반환합니다: return Task.CompletedTask; |
+
+제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
+
+```mermaid
+flowchart TD
+ M["RefreshFilters"]
+ N0["L609 if"]
+ M -->|포함| N0
+ N1["L615 if"]
+ M -->|포함| N1
+ N2["L616 if"]
+ M -->|포함| N2
+ N3["L621 if"]
+ M -->|포함| N3
+ N4["L626 if"]
+ M -->|포함| N4
+ N5["L631 if"]
+ M -->|포함| N5
+ N6["L637 if"]
+ M -->|포함| N6
+ N7["L642 if"]
+ M -->|포함| N7
+ N8["L648 if"]
+ M -->|포함| N8
+ N9["L650 if"]
+ M -->|포함| N9
+```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `GetSelectedInterfaceRow` · L621–644
+### MethodDeclaration `GetSelectedInterfaceRow` · L658–681
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:621–644](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L621-L644)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:658–681](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L658-L681)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3524,43 +3603,44 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:606–606](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L606-L606) | GetSelectedInterfaceRow | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:585–585](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L585-L585) | GetSelectedInterfaceRow | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:613–613](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L613-L613) | GetSelectedInterfaceRow | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 643 | rows.FirstOrDefault | resolved | Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW? System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>.FirstOrDefault<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>(System.Func<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW, bool>) |
-| 643 | rows.FirstOrDefault | resolved | Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW? System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>.FirstOrDefault<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>(System.Func<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW, bool>) |
+| 680 | rows.FirstOrDefault | resolved | Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW? System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>.FirstOrDefault<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>(System.Func<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW, bool>) |
+| 680 | rows.FirstOrDefault | resolved | Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW? System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>.FirstOrDefault<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>(System.Func<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW, bool>) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 623 | if | 조건에 따라 분기합니다: if (rows.Count == 0) |
-| 625 | return | 호출자에게 값 또는 제어를 반환합니다: return null; |
-| 628 | if | 조건에 따라 분기합니다: if (current is null) |
-| 630 | return | 호출자에게 값 또는 제어를 반환합니다: return rows[0]; |
-| 643 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.FirstOrDefault(MatchesItem) |
-| 643 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.FirstOrDefault(MatchesItem2) |
-| 643 | return | 호출자에게 값 또는 제어를 반환합니다: return rows.FirstOrDefault(MatchesItem) ?? rows.FirstOrDefault(MatchesItem2) ?? rows[0]; |
+| 660 | if | 조건에 따라 분기합니다: if (rows.Count == 0) |
+| 662 | return | 호출자에게 값 또는 제어를 반환합니다: return null; |
+| 665 | if | 조건에 따라 분기합니다: if (current is null) |
+| 667 | return | 호출자에게 값 또는 제어를 반환합니다: return rows[0]; |
+| 680 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.FirstOrDefault(MatchesItem) |
+| 680 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.FirstOrDefault(MatchesItem2) |
+| 680 | return | 호출자에게 값 또는 제어를 반환합니다: return rows.FirstOrDefault(MatchesItem) ?? rows.FirstOrDefault(MatchesItem2) ?? rows[0]; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["GetSelectedInterfaceRow"]
- N0["L623 if"]
+ N0["L660 if"]
  M -->|포함| N0
- N1["L628 if"]
+ N1["L665 if"]
  M -->|포함| N1
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `MatchesItem` · L633–636
+### LocalFunctionStatement `MatchesItem` · L670–673
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:633–636](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L633-L636)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:670–673](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L670-L673)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3581,20 +3661,20 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 635 | IsSameInterfaceKey | resolved | bool Drilling.UI.Menu.Menus.CMenuSetting.IsSameInterfaceKey(Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW, Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW) · Drilling.UI/Menu/Menus/CMenuSetting.cs:646 |
+| 672 | IsSameInterfaceKey | resolved | bool Drilling.UI.Menu.Menus.CMenuSetting.IsSameInterfaceKey(Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW, Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW) · Drilling.UI/Menu/Menus/CMenuSetting.cs:683 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 635 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsSameInterfaceKey(row, current) |
-| 635 | return | 호출자에게 값 또는 제어를 반환합니다: return IsSameInterfaceKey(row, current); |
+| 672 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsSameInterfaceKey(row, current) |
+| 672 | return | 호출자에게 값 또는 제어를 반환합니다: return IsSameInterfaceKey(row, current); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `MatchesItem2` · L638–641
+### LocalFunctionStatement `MatchesItem2` · L675–678
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:638–641](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L638-L641)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:675–678](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L675-L678)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3615,20 +3695,20 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 640 | row.NickName.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 677 | row.NickName.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 640 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: row.NickName.Equals(current.NickName, StringComparison.OrdinalIgnoreCase) |
-| 640 | return | 호출자에게 값 또는 제어를 반환합니다: return row.NickName.Equals(current.NickName, StringComparison.OrdinalIgnoreCase); |
+| 677 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: row.NickName.Equals(current.NickName, StringComparison.OrdinalIgnoreCase) |
+| 677 | return | 호출자에게 값 또는 제어를 반환합니다: return row.NickName.Equals(current.NickName, StringComparison.OrdinalIgnoreCase); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `IsSameInterfaceKey` · L646–649
+### MethodDeclaration `IsSameInterfaceKey` · L683–686
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:646–649](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L646-L649)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:683–686](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L683-L686)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3648,36 +3728,36 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:635–635](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L635-L635) | IsSameInterfaceKey | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:672–672](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L672-L672) | IsSameInterfaceKey | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 648 | NormalizeSettingText(left.Device, "").Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 648 | NormalizeSettingText | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.NormalizeSettingText(string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1069 |
-| 648 | NormalizeSettingText | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.NormalizeSettingText(string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1069 |
-| 648 | left.Number.Trim().Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 648 | left.Number.Trim | resolved | string string.Trim() |
-| 648 | right.Number.Trim | resolved | string string.Trim() |
+| 685 | NormalizeSettingText(left.Device, "").Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 685 | NormalizeSettingText | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.NormalizeSettingText(string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1106 |
+| 685 | NormalizeSettingText | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.NormalizeSettingText(string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1106 |
+| 685 | left.Number.Trim().Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 685 | left.Number.Trim | resolved | string string.Trim() |
+| 685 | right.Number.Trim | resolved | string string.Trim() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 648 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeSettingText(left.Device, "").Equals(NormalizeSettingText(right.Device, ""), StringComparison.OrdinalIgnoreCase) |
-| 648 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeSettingText(left.Device, "") |
-| 648 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeSettingText(right.Device, "") |
-| 648 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: left.Number.Trim().Equals(right.Number.Trim(), StringComparison.OrdinalIgnoreCase) |
-| 648 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: left.Number.Trim() |
-| 648 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: right.Number.Trim() |
-| 648 | return | 호출자에게 값 또는 제어를 반환합니다: return NormalizeSettingText(left.Device, "").Equals(NormalizeSettingText(right.Device, ""), StringComparison.OrdinalIgnoreCase) && left.Number.Trim().Equals(right.Number.Trim(), StringComparison.OrdinalIgnoreCase); |
+| 685 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeSettingText(left.Device, "").Equals(NormalizeSettingText(right.Device, ""), StringComparison.OrdinalIgnoreCase) |
+| 685 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeSettingText(left.Device, "") |
+| 685 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeSettingText(right.Device, "") |
+| 685 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: left.Number.Trim().Equals(right.Number.Trim(), StringComparison.OrdinalIgnoreCase) |
+| 685 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: left.Number.Trim() |
+| 685 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: right.Number.Trim() |
+| 685 | return | 호출자에게 값 또는 제어를 반환합니다: return NormalizeSettingText(left.Device, "").Equals(NormalizeSettingText(right.Device, ""), StringComparison.OrdinalIgnoreCase) && left.Number.Trim().Equals(right.Number.Trim(), StringComparison.OrdinalIgnoreCase); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `OnSelectedInterfaceRowStateChanged` · L651–654
+### MethodDeclaration `OnSelectedInterfaceRowStateChanged` · L688–691
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:651–654](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L651-L654)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:688–691](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L688-L691)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3699,19 +3779,19 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 653 | RefreshInterfaceCommandState | resolved | void Drilling.UI.Menu.Menus.CMenuSetting.RefreshInterfaceCommandState() · Drilling.UI/Menu/Menus/CMenuSetting.cs:656 |
+| 690 | RefreshInterfaceCommandState | resolved | void Drilling.UI.Menu.Menus.CMenuSetting.RefreshInterfaceCommandState() · Drilling.UI/Menu/Menus/CMenuSetting.cs:693 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 653 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshInterfaceCommandState() |
+| 690 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshInterfaceCommandState() |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `RefreshInterfaceCommandState` · L656–661
+### MethodDeclaration `RefreshInterfaceCommandState` · L693–698
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:656–661](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L656-L661)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:693–698](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L693-L698)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3724,32 +3804,32 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:206–206](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L206-L206) | RefreshInterfaceCommandState | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:653–653](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L653-L653) | RefreshInterfaceCommandState | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:211–211](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L211-L211) | RefreshInterfaceCommandState | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:690–690](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L690-L690) | RefreshInterfaceCommandState | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 658 | OnPropertyChanged | resolved | void Drilling.UI.Menu.CBindingBase.OnPropertyChanged(string?) · Drilling.UI/Menu/CBindingBase.cs:815 |
-| 658 | nameof | unresolved | None |
-| 659 | ConnectInterfaceCommand.NotifyCanExecuteChanged | resolved | void Drilling.UI.Menu.CButtonCommand.NotifyCanExecuteChanged() · Drilling.UI/Menu/CButtonCommand.cs:24 |
-| 660 | DisconnectInterfaceCommand.NotifyCanExecuteChanged | resolved | void Drilling.UI.Menu.CButtonCommand.NotifyCanExecuteChanged() · Drilling.UI/Menu/CButtonCommand.cs:24 |
+| 695 | OnPropertyChanged | resolved | void Drilling.UI.Menu.CBindingBase.OnPropertyChanged(string?) · Drilling.UI/Menu/CBindingBase.cs:819 |
+| 695 | nameof | unresolved | None |
+| 696 | ConnectInterfaceCommand.NotifyCanExecuteChanged | resolved | void Drilling.UI.Menu.CButtonCommand.NotifyCanExecuteChanged() · Drilling.UI/Menu/CButtonCommand.cs:24 |
+| 697 | DisconnectInterfaceCommand.NotifyCanExecuteChanged | resolved | void Drilling.UI.Menu.CButtonCommand.NotifyCanExecuteChanged() · Drilling.UI/Menu/CButtonCommand.cs:24 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 658 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: OnPropertyChanged(nameof(CanOperateSelectedInterface)) |
-| 658 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(CanOperateSelectedInterface) |
-| 659 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ConnectInterfaceCommand.NotifyCanExecuteChanged() |
-| 660 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: DisconnectInterfaceCommand.NotifyCanExecuteChanged() |
+| 695 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: OnPropertyChanged(nameof(CanOperateSelectedInterface)) |
+| 695 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(CanOperateSelectedInterface) |
+| 696 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ConnectInterfaceCommand.NotifyCanExecuteChanged() |
+| 697 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: DisconnectInterfaceCommand.NotifyCanExecuteChanged() |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `BuildTabs` · L663–676
+### MethodDeclaration `BuildTabs` · L700–713
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:663–676](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L663-L676)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:700–713](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L700-L713)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3768,30 +3848,30 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:271–271](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L271-L271) | BuildTabs | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:256–256](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L256-L256) | BuildTabs | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 675 | Sections.Select(SelectItem).Select(BuildSetting).ToArray | resolved | Drilling.UI.Menu.Menus.ST_SETTING_TAB[] System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_TAB>.ToArray<Drilling.UI.Menu.Menus.ST_SETTING_TAB>() |
-| 675 | Sections.Select(SelectItem).Select | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_TAB> System.Collections.Generic.IEnumerable<string>.Select<string, Drilling.UI.Menu.Menus.ST_SETTING_TAB>(System.Func<string, Drilling.UI.Menu.Menus.ST_SETTING_TAB>) |
-| 675 | Sections.Select | resolved | System.Collections.Generic.IEnumerable<string> System.Collections.Generic.IEnumerable<Drilling.Common.Managers.EN_SETTING_TAB>.Select<Drilling.Common.Managers.EN_SETTING_TAB, string>(System.Func<Drilling.Common.Managers.EN_SETTING_TAB, string>) |
+| 712 | Sections.Select(SelectItem).Select(BuildSetting).ToArray | resolved | Drilling.UI.Menu.Menus.ST_SETTING_TAB[] System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_TAB>.ToArray<Drilling.UI.Menu.Menus.ST_SETTING_TAB>() |
+| 712 | Sections.Select(SelectItem).Select | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_TAB> System.Collections.Generic.IEnumerable<string>.Select<string, Drilling.UI.Menu.Menus.ST_SETTING_TAB>(System.Func<string, Drilling.UI.Menu.Menus.ST_SETTING_TAB>) |
+| 712 | Sections.Select | resolved | System.Collections.Generic.IEnumerable<string> System.Collections.Generic.IEnumerable<Drilling.Common.Managers.EN_SETTING_TAB>.Select<Drilling.Common.Managers.EN_SETTING_TAB, string>(System.Func<Drilling.Common.Managers.EN_SETTING_TAB, string>) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 675 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sections.Select(SelectItem).Select(BuildSetting).ToArray() |
-| 675 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sections.Select(SelectItem).Select(BuildSetting) |
-| 675 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sections.Select(SelectItem) |
-| 675 | return | 호출자에게 값 또는 제어를 반환합니다: return Sections.Select(SelectItem).Select(BuildSetting).ToArray(); |
+| 712 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sections.Select(SelectItem).Select(BuildSetting).ToArray() |
+| 712 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sections.Select(SelectItem).Select(BuildSetting) |
+| 712 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sections.Select(SelectItem) |
+| 712 | return | 호출자에게 값 또는 제어를 반환합니다: return Sections.Select(SelectItem).Select(BuildSetting).ToArray(); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `SelectItem` · L665–668
+### LocalFunctionStatement `SelectItem` · L702–705
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:665–668](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L665-L668)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:702–705](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L702-L705)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3812,20 +3892,20 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 667 | ToTabText | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.ToTabText(Drilling.Common.Managers.EN_SETTING_TAB) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1102 |
+| 704 | ToTabText | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.ToTabText(Drilling.Common.Managers.EN_SETTING_TAB) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1139 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 667 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ToTabText(section) |
-| 667 | return | 호출자에게 값 또는 제어를 반환합니다: return ToTabText(section); |
+| 704 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ToTabText(section) |
+| 704 | return | 호출자에게 값 또는 제어를 반환합니다: return ToTabText(section); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `BuildSetting` · L670–673
+### LocalFunctionStatement `BuildSetting` · L707–710
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:670–673](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L670-L673)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:707–710](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L707-L710)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3846,22 +3926,22 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 672 | new ST_SETTING_TAB | resolved | Drilling.UI.Menu.Menus.ST_SETTING_TAB.ST_SETTING_TAB(string, bool) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1116 |
-| 672 | tab.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 709 | new ST_SETTING_TAB | resolved | Drilling.UI.Menu.Menus.ST_SETTING_TAB.ST_SETTING_TAB(string, bool) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1153 |
+| 709 | tab.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 672 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_SETTING_TAB(tab, tab.Equals(selectedTab, StringComparison.OrdinalIgnoreCase)) |
-| 672 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tab.Equals(selectedTab, StringComparison.OrdinalIgnoreCase) |
-| 672 | return | 호출자에게 값 또는 제어를 반환합니다: return new ST_SETTING_TAB(tab, tab.Equals(selectedTab, StringComparison.OrdinalIgnoreCase)); |
+| 709 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_SETTING_TAB(tab, tab.Equals(selectedTab, StringComparison.OrdinalIgnoreCase)) |
+| 709 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tab.Equals(selectedTab, StringComparison.OrdinalIgnoreCase) |
+| 709 | return | 호출자에게 값 또는 제어를 반환합니다: return new ST_SETTING_TAB(tab, tab.Equals(selectedTab, StringComparison.OrdinalIgnoreCase)); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `BuildParameterRows` · L678–704
+### MethodDeclaration `BuildParameterRows` · L715–741
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:678–704](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L678-L704)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:715–741](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L715-L741)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3880,30 +3960,30 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:235–235](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L235-L235) | BuildParameterRows | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:246–246](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L246-L246) | BuildParameterRows | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 703 | parameters.Where(ShouldIncludeItem).Select(BuildSystem).ToArray | resolved | Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW[] System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>.ToArray<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>() |
-| 703 | parameters.Where(ShouldIncludeItem).Select | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW> System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>.Select<Drilling.Common.Managers.ST_SYSTEM_PARAMETER, Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>(System.Func<Drilling.Common.Managers.ST_SYSTEM_PARAMETER, Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>) |
-| 703 | parameters.Where | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SYSTEM_PARAMETER> System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>.Where<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>(System.Func<Drilling.Common.Managers.ST_SYSTEM_PARAMETER, bool>) |
+| 740 | parameters.Where(ShouldIncludeItem).Select(BuildSystem).ToArray | resolved | Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW[] System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>.ToArray<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>() |
+| 740 | parameters.Where(ShouldIncludeItem).Select | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW> System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>.Select<Drilling.Common.Managers.ST_SYSTEM_PARAMETER, Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>(System.Func<Drilling.Common.Managers.ST_SYSTEM_PARAMETER, Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>) |
+| 740 | parameters.Where | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SYSTEM_PARAMETER> System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>.Where<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>(System.Func<Drilling.Common.Managers.ST_SYSTEM_PARAMETER, bool>) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 703 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: parameters.Where(ShouldIncludeItem).Select(BuildSystem).ToArray() |
-| 703 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: parameters.Where(ShouldIncludeItem).Select(BuildSystem) |
-| 703 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: parameters.Where(ShouldIncludeItem) |
-| 703 | return | 호출자에게 값 또는 제어를 반환합니다: return parameters.Where(ShouldIncludeItem).Select(BuildSystem).ToArray(); |
+| 740 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: parameters.Where(ShouldIncludeItem).Select(BuildSystem).ToArray() |
+| 740 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: parameters.Where(ShouldIncludeItem).Select(BuildSystem) |
+| 740 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: parameters.Where(ShouldIncludeItem) |
+| 740 | return | 호출자에게 값 또는 제어를 반환합니다: return parameters.Where(ShouldIncludeItem).Select(BuildSystem).ToArray(); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `ShouldIncludeItem` · L680–683
+### LocalFunctionStatement `ShouldIncludeItem` · L717–720
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:680–683](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L680-L683)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:717–720](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L717-L720)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3924,13 +4004,13 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 682 | return | 호출자에게 값 또는 제어를 반환합니다: return parameter.Show && parameter.Use; |
+| 719 | return | 호출자에게 값 또는 제어를 반환합니다: return parameter.Show && parameter.Use; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `BuildSystem` · L685–701
+### LocalFunctionStatement `BuildSystem` · L722–738
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:685–701](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L685-L701)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:722–738](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L722-L738)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3951,26 +4031,26 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 687 | new ST_SYSTEM_PARAMETER_ROW | resolved | Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ST_SYSTEM_PARAMETER_ROW(string, string, string, string, string, bool, string, string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, double, double) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1131 |
-| 688 | NormalizeSettingText | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.NormalizeSettingText(string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1069 |
-| 691 | NormalizeUnit | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.NormalizeUnit(string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1074 |
-| 694 | GetValueState | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.GetValueState(string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1084 |
+| 724 | new ST_SYSTEM_PARAMETER_ROW | resolved | Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ST_SYSTEM_PARAMETER_ROW(string, string, string, string, string, bool, string, string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, double, double) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1168 |
+| 725 | NormalizeSettingText | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.NormalizeSettingText(string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1106 |
+| 728 | NormalizeUnit | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.NormalizeUnit(string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1111 |
+| 731 | GetValueState | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.GetValueState(string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1121 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 687 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_SYSTEM_PARAMETER_ROW( NormalizeSettingText(parameter.Group, "COMMON"), parameter.Name, parameter.Value, NormalizeUnit(parameter.Unit), parameter.Description, false, GetValueState(parameter.Value), parameter.Key, p… |
-| 687 | return | 호출자에게 값 또는 제어를 반환합니다: return new ST_SYSTEM_PARAMETER_ROW( NormalizeSettingText(parameter.Group, "COMMON"), parameter.Name, parameter.Value, NormalizeUnit(parameter.Unit), parameter.Description, false, GetValueState(parameter.Value), parameter.Key, para |
-| 688 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeSettingText(parameter.Group, "COMMON") |
-| 691 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeUnit(parameter.Unit) |
-| 694 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetValueState(parameter.Value) |
+| 724 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_SYSTEM_PARAMETER_ROW( NormalizeSettingText(parameter.Group, "COMMON"), parameter.Name, parameter.Value, NormalizeUnit(parameter.Unit), parameter.Description, false, GetValueState(parameter.Value), parameter.Key, p… |
+| 724 | return | 호출자에게 값 또는 제어를 반환합니다: return new ST_SYSTEM_PARAMETER_ROW( NormalizeSettingText(parameter.Group, "COMMON"), parameter.Name, parameter.Value, NormalizeUnit(parameter.Unit), parameter.Description, false, GetValueState(parameter.Value), parameter.Key, para |
+| 725 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeSettingText(parameter.Group, "COMMON") |
+| 728 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeUnit(parameter.Unit) |
+| 731 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetValueState(parameter.Value) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `BuildGroups` · L706–723
+### MethodDeclaration `BuildGroups` · L743–760
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:706–723](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L706-L723)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:743–760](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L743-L760)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3989,38 +4069,38 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:240–240](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L240-L240) | BuildGroups | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:594–594](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L594-L594) | BuildGroups | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 718 | rows.Select(SelectGroup).Where(ShouldIncludeItem).Distinct(StringComparer.OrdinalIgnoreCase).ToArray | resolved | string[] System.Collections.Generic.IEnumerable<string>.ToArray<string>() |
-| 718 | rows.Select(SelectGroup).Where(ShouldIncludeItem).Distinct | resolved | System.Collections.Generic.IEnumerable<string> System.Collections.Generic.IEnumerable<string>.Distinct<string>(System.Collections.Generic.IEqualityComparer<string>?) |
-| 718 | rows.Select(SelectGroup).Where | resolved | System.Collections.Generic.IEnumerable<string> System.Collections.Generic.IEnumerable<string>.Where<string>(System.Func<string, bool>) |
-| 718 | rows.Select | resolved | System.Collections.Generic.IEnumerable<string> System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>.Select<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW, string>(System.Func<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW, string>) |
-| 719 | new[] { "ALL" }.Concat(groups).ToArray | resolved | string[] System.Collections.Generic.IEnumerable<string>.ToArray<string>() |
-| 719 | new[] { "ALL" }.Concat | resolved | System.Collections.Generic.IEnumerable<string> System.Collections.Generic.IEnumerable<string>.Concat<string>(System.Collections.Generic.IEnumerable<string>) |
+| 755 | rows.Select(SelectGroup).Where(ShouldIncludeItem).Distinct(StringComparer.OrdinalIgnoreCase).ToArray | resolved | string[] System.Collections.Generic.IEnumerable<string>.ToArray<string>() |
+| 755 | rows.Select(SelectGroup).Where(ShouldIncludeItem).Distinct | resolved | System.Collections.Generic.IEnumerable<string> System.Collections.Generic.IEnumerable<string>.Distinct<string>(System.Collections.Generic.IEqualityComparer<string>?) |
+| 755 | rows.Select(SelectGroup).Where | resolved | System.Collections.Generic.IEnumerable<string> System.Collections.Generic.IEnumerable<string>.Where<string>(System.Func<string, bool>) |
+| 755 | rows.Select | resolved | System.Collections.Generic.IEnumerable<string> System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>.Select<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW, string>(System.Func<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW, string>) |
+| 756 | new[] { "ALL" }.Concat(groups).ToArray | resolved | string[] System.Collections.Generic.IEnumerable<string>.ToArray<string>() |
+| 756 | new[] { "ALL" }.Concat | resolved | System.Collections.Generic.IEnumerable<string> System.Collections.Generic.IEnumerable<string>.Concat<string>(System.Collections.Generic.IEnumerable<string>) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 718 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Select(SelectGroup).Where(ShouldIncludeItem).Distinct(StringComparer.OrdinalIgnoreCase).ToArray() |
-| 718 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Select(SelectGroup).Where(ShouldIncludeItem).Distinct(StringComparer.OrdinalIgnoreCase) |
-| 718 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Select(SelectGroup).Where(ShouldIncludeItem) |
-| 718 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Select(SelectGroup) |
-| 718 | local-declaration | 지역 변수를 선언합니다: var groups = rows.Select(SelectGroup).Where(ShouldIncludeItem).Distinct(StringComparer.OrdinalIgnoreCase).ToArray(); |
-| 718 | variable-initializer | 변수의 초기값을 지정합니다: groups = rows.Select(SelectGroup).Where(ShouldIncludeItem).Distinct(StringComparer.OrdinalIgnoreCase).ToArray() |
-| 719 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new[] { "ALL" }.Concat(groups).ToArray() |
-| 719 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new[] { "ALL" }.Concat(groups) |
-| 719 | return | 호출자에게 값 또는 제어를 반환합니다: return new[] { "ALL" }.Concat(groups).ToArray(); |
+| 755 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Select(SelectGroup).Where(ShouldIncludeItem).Distinct(StringComparer.OrdinalIgnoreCase).ToArray() |
+| 755 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Select(SelectGroup).Where(ShouldIncludeItem).Distinct(StringComparer.OrdinalIgnoreCase) |
+| 755 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Select(SelectGroup).Where(ShouldIncludeItem) |
+| 755 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Select(SelectGroup) |
+| 755 | local-declaration | 지역 변수를 선언합니다: var groups = rows.Select(SelectGroup).Where(ShouldIncludeItem).Distinct(StringComparer.OrdinalIgnoreCase).ToArray(); |
+| 755 | variable-initializer | 변수의 초기값을 지정합니다: groups = rows.Select(SelectGroup).Where(ShouldIncludeItem).Distinct(StringComparer.OrdinalIgnoreCase).ToArray() |
+| 756 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new[] { "ALL" }.Concat(groups).ToArray() |
+| 756 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new[] { "ALL" }.Concat(groups) |
+| 756 | return | 호출자에게 값 또는 제어를 반환합니다: return new[] { "ALL" }.Concat(groups).ToArray(); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `SelectGroup` · L708–711
+### LocalFunctionStatement `SelectGroup` · L745–748
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:708–711](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L708-L711)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:745–748](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L745-L748)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4041,13 +4121,13 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 710 | return | 호출자에게 값 또는 제어를 반환합니다: return row.Group; |
+| 747 | return | 호출자에게 값 또는 제어를 반환합니다: return row.Group; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `ShouldIncludeItem` · L713–716
+### LocalFunctionStatement `ShouldIncludeItem` · L750–753
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:713–716](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L713-L716)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:750–753](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L750-L753)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4068,20 +4148,20 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 715 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
+| 752 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 715 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(group) |
-| 715 | return | 호출자에게 값 또는 제어를 반환합니다: return !string.IsNullOrWhiteSpace(group); |
+| 752 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(group) |
+| 752 | return | 호출자에게 값 또는 제어를 반환합니다: return !string.IsNullOrWhiteSpace(group); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `BuildHeadFilters` · L725–759
+### MethodDeclaration `BuildHeadFilters` · L762–796
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:725–759](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L725-L759)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:762–796](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L762-L796)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4100,57 +4180,57 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:248–248](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L248-L248) | BuildHeadFilters | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:597–597](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L597-L597) | BuildHeadFilters | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 747 | rows.Where(HasHead).Select(ReadHeadNo).Distinct().OrderBy(SortHeadNo).ToArray | resolved | int[] System.Collections.Generic.IEnumerable<int>.ToArray<int>() |
-| 747 | rows.Where(HasHead).Select(ReadHeadNo).Distinct().OrderBy | resolved | System.Linq.IOrderedEnumerable<int> System.Collections.Generic.IEnumerable<int>.OrderBy<int, int>(System.Func<int, int>) |
-| 747 | rows.Where(HasHead).Select(ReadHeadNo).Distinct | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<int>.Distinct<int>() |
-| 747 | rows.Where(HasHead).Select | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>.Select<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW, int>(System.Func<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW, int>) |
-| 747 | rows.Where | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW> System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>.Where<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>(System.Func<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW, bool>) |
-| 753 | new List<ST_SETTING_HEAD_FILTER> | resolved | System.Collections.Generic.List<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER>.List() |
-| 755 | new | resolved | Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER.ST_SETTING_HEAD_FILTER(string, bool) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1121 |
-| 757 | filters.AddRange | resolved | void System.Collections.Generic.List<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER>.AddRange(System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER>) |
-| 757 | headNos.Select | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER> System.Collections.Generic.IEnumerable<int>.Select<int, Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER>(System.Func<int, Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER>) |
+| 784 | rows.Where(HasHead).Select(ReadHeadNo).Distinct().OrderBy(SortHeadNo).ToArray | resolved | int[] System.Collections.Generic.IEnumerable<int>.ToArray<int>() |
+| 784 | rows.Where(HasHead).Select(ReadHeadNo).Distinct().OrderBy | resolved | System.Linq.IOrderedEnumerable<int> System.Collections.Generic.IEnumerable<int>.OrderBy<int, int>(System.Func<int, int>) |
+| 784 | rows.Where(HasHead).Select(ReadHeadNo).Distinct | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<int>.Distinct<int>() |
+| 784 | rows.Where(HasHead).Select | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>.Select<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW, int>(System.Func<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW, int>) |
+| 784 | rows.Where | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW> System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>.Where<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>(System.Func<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW, bool>) |
+| 790 | new List<ST_SETTING_HEAD_FILTER> | resolved | System.Collections.Generic.List<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER>.List() |
+| 792 | new | resolved | Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER.ST_SETTING_HEAD_FILTER(string, bool) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1158 |
+| 794 | filters.AddRange | resolved | void System.Collections.Generic.List<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER>.AddRange(System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER>) |
+| 794 | headNos.Select | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER> System.Collections.Generic.IEnumerable<int>.Select<int, Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER>(System.Func<int, Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER>) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 747 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Where(HasHead).Select(ReadHeadNo).Distinct().OrderBy(SortHeadNo).ToArray() |
-| 747 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Where(HasHead).Select(ReadHeadNo).Distinct().OrderBy(SortHeadNo) |
-| 747 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Where(HasHead).Select(ReadHeadNo).Distinct() |
-| 747 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Where(HasHead).Select(ReadHeadNo) |
-| 747 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Where(HasHead) |
-| 747 | local-declaration | 지역 변수를 선언합니다: var headNos = rows.Where(HasHead).Select(ReadHeadNo).Distinct().OrderBy(SortHeadNo).ToArray(); |
-| 747 | variable-initializer | 변수의 초기값을 지정합니다: headNos = rows.Where(HasHead).Select(ReadHeadNo).Distinct().OrderBy(SortHeadNo).ToArray() |
-| 748 | if | 조건에 따라 분기합니다: if (headNos.Length == 0) |
-| 750 | return | 호출자에게 값 또는 제어를 반환합니다: return []; |
-| 753 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<ST_SETTING_HEAD_FILTER> { new("ALL", true) } |
-| 753 | local-declaration | 지역 변수를 선언합니다: var filters = new List<ST_SETTING_HEAD_FILTER> { new("ALL", true) }; |
-| 753 | variable-initializer | 변수의 초기값을 지정합니다: filters = new List<ST_SETTING_HEAD_FILTER> { new("ALL", true) } |
-| 755 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new("ALL", true) |
-| 757 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: filters.AddRange(headNos.Select(CreateHeadFilter)) |
-| 757 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: headNos.Select(CreateHeadFilter) |
-| 758 | return | 호출자에게 값 또는 제어를 반환합니다: return filters; |
+| 784 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Where(HasHead).Select(ReadHeadNo).Distinct().OrderBy(SortHeadNo).ToArray() |
+| 784 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Where(HasHead).Select(ReadHeadNo).Distinct().OrderBy(SortHeadNo) |
+| 784 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Where(HasHead).Select(ReadHeadNo).Distinct() |
+| 784 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Where(HasHead).Select(ReadHeadNo) |
+| 784 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Where(HasHead) |
+| 784 | local-declaration | 지역 변수를 선언합니다: var headNos = rows.Where(HasHead).Select(ReadHeadNo).Distinct().OrderBy(SortHeadNo).ToArray(); |
+| 784 | variable-initializer | 변수의 초기값을 지정합니다: headNos = rows.Where(HasHead).Select(ReadHeadNo).Distinct().OrderBy(SortHeadNo).ToArray() |
+| 785 | if | 조건에 따라 분기합니다: if (headNos.Length == 0) |
+| 787 | return | 호출자에게 값 또는 제어를 반환합니다: return []; |
+| 790 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<ST_SETTING_HEAD_FILTER> { new("ALL", true) } |
+| 790 | local-declaration | 지역 변수를 선언합니다: var filters = new List<ST_SETTING_HEAD_FILTER> { new("ALL", true) }; |
+| 790 | variable-initializer | 변수의 초기값을 지정합니다: filters = new List<ST_SETTING_HEAD_FILTER> { new("ALL", true) } |
+| 792 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new("ALL", true) |
+| 794 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: filters.AddRange(headNos.Select(CreateHeadFilter)) |
+| 794 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: headNos.Select(CreateHeadFilter) |
+| 795 | return | 호출자에게 값 또는 제어를 반환합니다: return filters; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["BuildHeadFilters"]
- N0["L748 if"]
+ N0["L785 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `HasHead` · L727–730
+### LocalFunctionStatement `HasHead` · L764–767
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:727–730](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L727-L730)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:764–767](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L764-L767)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4171,13 +4251,13 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 729 | return | 호출자에게 값 또는 제어를 반환합니다: return row.HeadNo > 0; |
+| 766 | return | 호출자에게 값 또는 제어를 반환합니다: return row.HeadNo > 0; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `ReadHeadNo` · L732–735
+### LocalFunctionStatement `ReadHeadNo` · L769–772
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:732–735](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L732-L735)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:769–772](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L769-L772)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4198,13 +4278,13 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 734 | return | 호출자에게 값 또는 제어를 반환합니다: return row.HeadNo; |
+| 771 | return | 호출자에게 값 또는 제어를 반환합니다: return row.HeadNo; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `CreateHeadFilter` · L737–740
+### LocalFunctionStatement `CreateHeadFilter` · L774–777
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:737–740](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L737-L740)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:774–777](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L774-L777)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4225,20 +4305,20 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 739 | new ST_SETTING_HEAD_FILTER | resolved | Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER.ST_SETTING_HEAD_FILTER(string, bool) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1121 |
+| 776 | new ST_SETTING_HEAD_FILTER | resolved | Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER.ST_SETTING_HEAD_FILTER(string, bool) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1158 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 739 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_SETTING_HEAD_FILTER($"H{headNo:00}", false) |
-| 739 | return | 호출자에게 값 또는 제어를 반환합니다: return new ST_SETTING_HEAD_FILTER($"H{headNo:00}", false); |
+| 776 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_SETTING_HEAD_FILTER($"H{headNo:00}", false) |
+| 776 | return | 호출자에게 값 또는 제어를 반환합니다: return new ST_SETTING_HEAD_FILTER($"H{headNo:00}", false); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `SortHeadNo` · L742–745
+### LocalFunctionStatement `SortHeadNo` · L779–782
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:742–745](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L742-L745)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:779–782](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L779-L782)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4259,13 +4339,13 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 744 | return | 호출자에게 값 또는 제어를 반환합니다: return headNo; |
+| 781 | return | 호출자에게 값 또는 제어를 반환합니다: return headNo; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ApplyHeadFilter` · L761–774
+### MethodDeclaration `ApplyHeadFilter` · L798–811
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:761–774](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L761-L774)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:798–811](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L798-L811)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4285,41 +4365,41 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:252–252](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L252-L252) | ApplyHeadFilter | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:601–601](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L601-L601) | ApplyHeadFilter | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 763 | selectedHeadFilter.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 773 | rows.Where(MatchesHead).ToArray | resolved | Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW[] System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>.ToArray<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>() |
-| 773 | rows.Where | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW> System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>.Where<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>(System.Func<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW, bool>) |
+| 800 | selectedHeadFilter.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 810 | rows.Where(MatchesHead).ToArray | resolved | Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW[] System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>.ToArray<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>() |
+| 810 | rows.Where | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW> System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>.Where<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>(System.Func<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW, bool>) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 763 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: selectedHeadFilter.Equals("ALL", StringComparison.OrdinalIgnoreCase) |
-| 763 | if | 조건에 따라 분기합니다: if (selectedHeadFilter.Equals("ALL", StringComparison.OrdinalIgnoreCase)) |
-| 765 | return | 호출자에게 값 또는 제어를 반환합니다: return rows; |
-| 773 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Where(MatchesHead).ToArray() |
-| 773 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Where(MatchesHead) |
-| 773 | return | 호출자에게 값 또는 제어를 반환합니다: return rows.Where(MatchesHead).ToArray(); |
+| 800 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: selectedHeadFilter.Equals("ALL", StringComparison.OrdinalIgnoreCase) |
+| 800 | if | 조건에 따라 분기합니다: if (selectedHeadFilter.Equals("ALL", StringComparison.OrdinalIgnoreCase)) |
+| 802 | return | 호출자에게 값 또는 제어를 반환합니다: return rows; |
+| 810 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Where(MatchesHead).ToArray() |
+| 810 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Where(MatchesHead) |
+| 810 | return | 호출자에게 값 또는 제어를 반환합니다: return rows.Where(MatchesHead).ToArray(); |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ApplyHeadFilter"]
- N0["L763 if"]
+ N0["L800 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `MatchesHead` · L768–771
+### LocalFunctionStatement `MatchesHead` · L805–808
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:768–771](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L768-L771)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:805–808](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L805-L808)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4340,20 +4420,20 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 770 | row.HeadFilter.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 807 | row.HeadFilter.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 770 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: row.HeadFilter.Equals(selectedHeadFilter, StringComparison.OrdinalIgnoreCase) |
-| 770 | return | 호출자에게 값 또는 제어를 반환합니다: return row.HeadFilter.Equals(selectedHeadFilter, StringComparison.OrdinalIgnoreCase); |
+| 807 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: row.HeadFilter.Equals(selectedHeadFilter, StringComparison.OrdinalIgnoreCase) |
+| 807 | return | 호출자에게 값 또는 제어를 반환합니다: return row.HeadFilter.Equals(selectedHeadFilter, StringComparison.OrdinalIgnoreCase); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `MarkSelectedHeadFilter` · L776–787
+### MethodDeclaration `MarkSelectedHeadFilter` · L813–824
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:776–787](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L776-L787)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:813–824](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L813-L824)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4373,28 +4453,28 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:250–250](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L250-L250) | MarkSelectedHeadFilter | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:601–601](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L601-L601) | MarkSelectedHeadFilter | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 786 | filters.Select(MarkSelected).ToArray | resolved | Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER[] System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER>.ToArray<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER>() |
-| 786 | filters.Select | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER> System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER>.Select<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER, Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER>(System.Func<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER, Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER>) |
+| 823 | filters.Select(MarkSelected).ToArray | resolved | Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER[] System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER>.ToArray<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER>() |
+| 823 | filters.Select | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER> System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER>.Select<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER, Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER>(System.Func<Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER, Drilling.UI.Menu.Menus.ST_SETTING_HEAD_FILTER>) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 786 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: filters.Select(MarkSelected).ToArray() |
-| 786 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: filters.Select(MarkSelected) |
-| 786 | return | 호출자에게 값 또는 제어를 반환합니다: return filters.Select(MarkSelected).ToArray(); |
+| 823 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: filters.Select(MarkSelected).ToArray() |
+| 823 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: filters.Select(MarkSelected) |
+| 823 | return | 호출자에게 값 또는 제어를 반환합니다: return filters.Select(MarkSelected).ToArray(); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `MarkSelected` · L778–784
+### LocalFunctionStatement `MarkSelected` · L815–821
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:778–784](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L778-L784)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:815–821](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L815-L821)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4415,21 +4495,21 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 782 | item.Name.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 819 | item.Name.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 780 | return | 호출자에게 값 또는 제어를 반환합니다: return item with { IsSelected = item.Name.Equals(selectedHeadFilter, StringComparison.OrdinalIgnoreCase) }; |
-| 782 | assignment | 값을 대상에 대입합니다: IsSelected = item.Name.Equals(selectedHeadFilter, StringComparison.OrdinalIgnoreCase) |
-| 782 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: item.Name.Equals(selectedHeadFilter, StringComparison.OrdinalIgnoreCase) |
+| 817 | return | 호출자에게 값 또는 제어를 반환합니다: return item with { IsSelected = item.Name.Equals(selectedHeadFilter, StringComparison.OrdinalIgnoreCase) }; |
+| 819 | assignment | 값을 대상에 대입합니다: IsSelected = item.Name.Equals(selectedHeadFilter, StringComparison.OrdinalIgnoreCase) |
+| 819 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: item.Name.Equals(selectedHeadFilter, StringComparison.OrdinalIgnoreCase) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `NormalizeHeadFilter` · L789–805
+### MethodDeclaration `NormalizeHeadFilter` · L826–842
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:789–805](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L789-L805)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:826–842](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L826-L842)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4449,44 +4529,44 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:249–249](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L249-L249) | NormalizeHeadFilter | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:598–598](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L598-L598) | NormalizeHeadFilter | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 798 | filter.Name.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 835 | filter.Name.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 791 | if | 조건에 따라 분기합니다: if (filters.Count == 0) |
-| 793 | return | 호출자에게 값 또는 제어를 반환합니다: return "ALL"; |
-| 796 | foreach | 컬렉션 요소를 순회합니다: foreach (var filter in filters) |
-| 798 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: filter.Name.Equals(selectedHeadFilter, StringComparison.OrdinalIgnoreCase) |
-| 798 | if | 조건에 따라 분기합니다: if (filter.Name.Equals(selectedHeadFilter, StringComparison.OrdinalIgnoreCase)) |
-| 800 | return | 호출자에게 값 또는 제어를 반환합니다: return filter.Name; |
-| 804 | return | 호출자에게 값 또는 제어를 반환합니다: return "ALL"; |
+| 828 | if | 조건에 따라 분기합니다: if (filters.Count == 0) |
+| 830 | return | 호출자에게 값 또는 제어를 반환합니다: return "ALL"; |
+| 833 | foreach | 컬렉션 요소를 순회합니다: foreach (var filter in filters) |
+| 835 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: filter.Name.Equals(selectedHeadFilter, StringComparison.OrdinalIgnoreCase) |
+| 835 | if | 조건에 따라 분기합니다: if (filter.Name.Equals(selectedHeadFilter, StringComparison.OrdinalIgnoreCase)) |
+| 837 | return | 호출자에게 값 또는 제어를 반환합니다: return filter.Name; |
+| 841 | return | 호출자에게 값 또는 제어를 반환합니다: return "ALL"; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["NormalizeHeadFilter"]
- N0["L791 if"]
+ N0["L828 if"]
  M -->|포함| N0
- N1["L796 foreach"]
+ N1["L833 foreach"]
  M -->|포함| N1
- N2["L798 if"]
+ N2["L835 if"]
  N1 -->|포함| N2
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `BuildInterfaceGroups` · L807–824
+### MethodDeclaration `BuildInterfaceGroups` · L844–861
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:807–824](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L807-L824)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:844–861](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L844-L861)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4505,38 +4585,38 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:240–240](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L240-L240) | BuildInterfaceGroups | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:594–594](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L594-L594) | BuildInterfaceGroups | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 819 | rows.Select(SelectType).Where(ShouldIncludeItem).Distinct(StringComparer.OrdinalIgnoreCase).ToArray | resolved | string[] System.Collections.Generic.IEnumerable<string>.ToArray<string>() |
-| 819 | rows.Select(SelectType).Where(ShouldIncludeItem).Distinct | resolved | System.Collections.Generic.IEnumerable<string> System.Collections.Generic.IEnumerable<string>.Distinct<string>(System.Collections.Generic.IEqualityComparer<string>?) |
-| 819 | rows.Select(SelectType).Where | resolved | System.Collections.Generic.IEnumerable<string> System.Collections.Generic.IEnumerable<string>.Where<string>(System.Func<string, bool>) |
-| 819 | rows.Select | resolved | System.Collections.Generic.IEnumerable<string> System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>.Select<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW, string>(System.Func<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW, string>) |
-| 820 | new[] { "ALL" }.Concat(groups).ToArray | resolved | string[] System.Collections.Generic.IEnumerable<string>.ToArray<string>() |
-| 820 | new[] { "ALL" }.Concat | resolved | System.Collections.Generic.IEnumerable<string> System.Collections.Generic.IEnumerable<string>.Concat<string>(System.Collections.Generic.IEnumerable<string>) |
+| 856 | rows.Select(SelectType).Where(ShouldIncludeItem).Distinct(StringComparer.OrdinalIgnoreCase).ToArray | resolved | string[] System.Collections.Generic.IEnumerable<string>.ToArray<string>() |
+| 856 | rows.Select(SelectType).Where(ShouldIncludeItem).Distinct | resolved | System.Collections.Generic.IEnumerable<string> System.Collections.Generic.IEnumerable<string>.Distinct<string>(System.Collections.Generic.IEqualityComparer<string>?) |
+| 856 | rows.Select(SelectType).Where | resolved | System.Collections.Generic.IEnumerable<string> System.Collections.Generic.IEnumerable<string>.Where<string>(System.Func<string, bool>) |
+| 856 | rows.Select | resolved | System.Collections.Generic.IEnumerable<string> System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>.Select<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW, string>(System.Func<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW, string>) |
+| 857 | new[] { "ALL" }.Concat(groups).ToArray | resolved | string[] System.Collections.Generic.IEnumerable<string>.ToArray<string>() |
+| 857 | new[] { "ALL" }.Concat | resolved | System.Collections.Generic.IEnumerable<string> System.Collections.Generic.IEnumerable<string>.Concat<string>(System.Collections.Generic.IEnumerable<string>) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 819 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Select(SelectType).Where(ShouldIncludeItem).Distinct(StringComparer.OrdinalIgnoreCase).ToArray() |
-| 819 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Select(SelectType).Where(ShouldIncludeItem).Distinct(StringComparer.OrdinalIgnoreCase) |
-| 819 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Select(SelectType).Where(ShouldIncludeItem) |
-| 819 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Select(SelectType) |
-| 819 | local-declaration | 지역 변수를 선언합니다: var groups = rows.Select(SelectType).Where(ShouldIncludeItem).Distinct(StringComparer.OrdinalIgnoreCase).ToArray(); |
-| 819 | variable-initializer | 변수의 초기값을 지정합니다: groups = rows.Select(SelectType).Where(ShouldIncludeItem).Distinct(StringComparer.OrdinalIgnoreCase).ToArray() |
-| 820 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new[] { "ALL" }.Concat(groups).ToArray() |
-| 820 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new[] { "ALL" }.Concat(groups) |
-| 820 | return | 호출자에게 값 또는 제어를 반환합니다: return new[] { "ALL" }.Concat(groups).ToArray(); |
+| 856 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Select(SelectType).Where(ShouldIncludeItem).Distinct(StringComparer.OrdinalIgnoreCase).ToArray() |
+| 856 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Select(SelectType).Where(ShouldIncludeItem).Distinct(StringComparer.OrdinalIgnoreCase) |
+| 856 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Select(SelectType).Where(ShouldIncludeItem) |
+| 856 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Select(SelectType) |
+| 856 | local-declaration | 지역 변수를 선언합니다: var groups = rows.Select(SelectType).Where(ShouldIncludeItem).Distinct(StringComparer.OrdinalIgnoreCase).ToArray(); |
+| 856 | variable-initializer | 변수의 초기값을 지정합니다: groups = rows.Select(SelectType).Where(ShouldIncludeItem).Distinct(StringComparer.OrdinalIgnoreCase).ToArray() |
+| 857 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new[] { "ALL" }.Concat(groups).ToArray() |
+| 857 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new[] { "ALL" }.Concat(groups) |
+| 857 | return | 호출자에게 값 또는 제어를 반환합니다: return new[] { "ALL" }.Concat(groups).ToArray(); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `SelectType` · L809–812
+### LocalFunctionStatement `SelectType` · L846–849
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:809–812](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L809-L812)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:846–849](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L846-L849)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4557,13 +4637,13 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 811 | return | 호출자에게 값 또는 제어를 반환합니다: return row.Type; |
+| 848 | return | 호출자에게 값 또는 제어를 반환합니다: return row.Type; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `ShouldIncludeItem` · L814–817
+### LocalFunctionStatement `ShouldIncludeItem` · L851–854
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:814–817](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L814-L817)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:851–854](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L851-L854)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4584,20 +4664,20 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 816 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
+| 853 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 816 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(group) |
-| 816 | return | 호출자에게 값 또는 제어를 반환합니다: return !string.IsNullOrWhiteSpace(group); |
+| 853 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(group) |
+| 853 | return | 호출자에게 값 또는 제어를 반환합니다: return !string.IsNullOrWhiteSpace(group); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `BuildHistoryItems` · L826–834
+### MethodDeclaration `BuildHistoryItems` · L863–871
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:826–834](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L826-L834)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:863–871](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L863-L871)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4616,28 +4696,28 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:267–267](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L267-L267) | BuildHistoryItems | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:255–255](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L255-L255) | BuildHistoryItems | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 833 | history.Select(BuildDisplay).ToArray | resolved | Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM[] System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM>.ToArray<Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM>() |
-| 833 | history.Select | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM> System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SETTING_HISTORY>.Select<Drilling.Common.Managers.ST_SETTING_HISTORY, Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM>(System.Func<Drilling.Common.Managers.ST_SETTING_HISTORY, Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM>) |
+| 870 | history.Select(BuildDisplay).ToArray | resolved | Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM[] System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM>.ToArray<Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM>() |
+| 870 | history.Select | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM> System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SETTING_HISTORY>.Select<Drilling.Common.Managers.ST_SETTING_HISTORY, Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM>(System.Func<Drilling.Common.Managers.ST_SETTING_HISTORY, Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM>) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 833 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: history.Select(BuildDisplay).ToArray() |
-| 833 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: history.Select(BuildDisplay) |
-| 833 | return | 호출자에게 값 또는 제어를 반환합니다: return history.Select(BuildDisplay).ToArray(); |
+| 870 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: history.Select(BuildDisplay).ToArray() |
+| 870 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: history.Select(BuildDisplay) |
+| 870 | return | 호출자에게 값 또는 제어를 반환합니다: return history.Select(BuildDisplay).ToArray(); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `BuildDisplay` · L828–831
+### LocalFunctionStatement `BuildDisplay` · L865–868
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:828–831](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L828-L831)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:865–868](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L865-L868)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4658,22 +4738,22 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 830 | new ST_DISPLAY_ITEM | resolved | Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM.ST_DISPLAY_ITEM(string, string, string) · Drilling.UI/Menu/Menus/CMenuBase.cs:43 |
-| 830 | item.ChangedAt.ToString | resolved | string System.DateTimeOffset.ToString(string?) |
+| 867 | new ST_DISPLAY_ITEM | resolved | Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM.ST_DISPLAY_ITEM(string, string, string) · Drilling.UI/Menu/Menus/CMenuBase.cs:43 |
+| 867 | item.ChangedAt.ToString | resolved | string System.DateTimeOffset.ToString(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 830 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_DISPLAY_ITEM(item.ChangedAt.ToString("HH:mm:ss"), $"{item.Action} / {item.ParameterName}", $"{item.OldValue} -> {item.NewValue}") |
-| 830 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: item.ChangedAt.ToString("HH:mm:ss") |
-| 830 | return | 호출자에게 값 또는 제어를 반환합니다: return new ST_DISPLAY_ITEM(item.ChangedAt.ToString("HH:mm:ss"), $"{item.Action} / {item.ParameterName}", $"{item.OldValue} -> {item.NewValue}"); |
+| 867 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_DISPLAY_ITEM(item.ChangedAt.ToString("HH:mm:ss"), $"{item.Action} / {item.ParameterName}", $"{item.OldValue} -> {item.NewValue}") |
+| 867 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: item.ChangedAt.ToString("HH:mm:ss") |
+| 867 | return | 호출자에게 값 또는 제어를 반환합니다: return new ST_DISPLAY_ITEM(item.ChangedAt.ToString("HH:mm:ss"), $"{item.Action} / {item.ParameterName}", $"{item.OldValue} -> {item.NewValue}"); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `BuildHistoryRows` · L836–849
+### MethodDeclaration `BuildHistoryRows` · L873–886
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:836–849](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L836-L849)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:873–886](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L873-L886)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4692,30 +4772,30 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:278–278](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L278-L278) | BuildHistoryRows | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:257–257](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L257-L257) | BuildHistoryRows | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 848 | history.Where(ShouldIncludeItem).Select(BuildSetting).ToArray | resolved | Drilling.UI.Menu.Menus.ST_SETTING_HISTORY_ROW[] System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_HISTORY_ROW>.ToArray<Drilling.UI.Menu.Menus.ST_SETTING_HISTORY_ROW>() |
-| 848 | history.Where(ShouldIncludeItem).Select | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_HISTORY_ROW> System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SETTING_HISTORY>.Select<Drilling.Common.Managers.ST_SETTING_HISTORY, Drilling.UI.Menu.Menus.ST_SETTING_HISTORY_ROW>(System.Func<Drilling.Common.Managers.ST_SETTING_HISTORY, Drilling.UI.Menu.Menus.ST_SETTING_HISTORY_ROW>) |
-| 848 | history.Where | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SETTING_HISTORY> System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SETTING_HISTORY>.Where<Drilling.Common.Managers.ST_SETTING_HISTORY>(System.Func<Drilling.Common.Managers.ST_SETTING_HISTORY, bool>) |
+| 885 | history.Where(ShouldIncludeItem).Select(BuildSetting).ToArray | resolved | Drilling.UI.Menu.Menus.ST_SETTING_HISTORY_ROW[] System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_HISTORY_ROW>.ToArray<Drilling.UI.Menu.Menus.ST_SETTING_HISTORY_ROW>() |
+| 885 | history.Where(ShouldIncludeItem).Select | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_HISTORY_ROW> System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SETTING_HISTORY>.Select<Drilling.Common.Managers.ST_SETTING_HISTORY, Drilling.UI.Menu.Menus.ST_SETTING_HISTORY_ROW>(System.Func<Drilling.Common.Managers.ST_SETTING_HISTORY, Drilling.UI.Menu.Menus.ST_SETTING_HISTORY_ROW>) |
+| 885 | history.Where | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SETTING_HISTORY> System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SETTING_HISTORY>.Where<Drilling.Common.Managers.ST_SETTING_HISTORY>(System.Func<Drilling.Common.Managers.ST_SETTING_HISTORY, bool>) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 848 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: history.Where(ShouldIncludeItem).Select(BuildSetting).ToArray() |
-| 848 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: history.Where(ShouldIncludeItem).Select(BuildSetting) |
-| 848 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: history.Where(ShouldIncludeItem) |
-| 848 | return | 호출자에게 값 또는 제어를 반환합니다: return history.Where(ShouldIncludeItem).Select(BuildSetting).ToArray(); |
+| 885 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: history.Where(ShouldIncludeItem).Select(BuildSetting).ToArray() |
+| 885 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: history.Where(ShouldIncludeItem).Select(BuildSetting) |
+| 885 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: history.Where(ShouldIncludeItem) |
+| 885 | return | 호출자에게 값 또는 제어를 반환합니다: return history.Where(ShouldIncludeItem).Select(BuildSetting).ToArray(); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `ShouldIncludeItem` · L838–841
+### LocalFunctionStatement `ShouldIncludeItem` · L875–878
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:838–841](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L838-L841)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:875–878](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L875-L878)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4736,20 +4816,20 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 840 | item.Action.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 877 | item.Action.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 840 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: item.Action.Equals("SAVE", StringComparison.OrdinalIgnoreCase) |
-| 840 | return | 호출자에게 값 또는 제어를 반환합니다: return !item.Action.Equals("SAVE", StringComparison.OrdinalIgnoreCase); |
+| 877 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: item.Action.Equals("SAVE", StringComparison.OrdinalIgnoreCase) |
+| 877 | return | 호출자에게 값 또는 제어를 반환합니다: return !item.Action.Equals("SAVE", StringComparison.OrdinalIgnoreCase); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `BuildSetting` · L843–846
+### LocalFunctionStatement `BuildSetting` · L880–883
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:843–846](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L843-L846)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:880–883](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L880-L883)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4770,24 +4850,24 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 845 | new ST_SETTING_HISTORY_ROW | resolved | Drilling.UI.Menu.Menus.ST_SETTING_HISTORY_ROW.ST_SETTING_HISTORY_ROW(string, string, string, string, string, string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1353 |
-| 845 | item.ChangedAt.ToString | resolved | string System.DateTimeOffset.ToString(string?) |
-| 845 | ToTabText | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.ToTabText(Drilling.Common.Managers.EN_SETTING_TAB) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1102 |
+| 882 | new ST_SETTING_HISTORY_ROW | resolved | Drilling.UI.Menu.Menus.ST_SETTING_HISTORY_ROW.ST_SETTING_HISTORY_ROW(string, string, string, string, string, string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1390 |
+| 882 | item.ChangedAt.ToString | resolved | string System.DateTimeOffset.ToString(string?) |
+| 882 | ToTabText | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.ToTabText(Drilling.Common.Managers.EN_SETTING_TAB) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1139 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 845 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_SETTING_HISTORY_ROW(item.ChangedAt.ToString("HH:mm:ss"), item.OperatorId, ToTabText(item.Section), item.ParameterName, item.OldValue, item.NewValue, "Warn") |
-| 845 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: item.ChangedAt.ToString("HH:mm:ss") |
-| 845 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ToTabText(item.Section) |
-| 845 | return | 호출자에게 값 또는 제어를 반환합니다: return new ST_SETTING_HISTORY_ROW(item.ChangedAt.ToString("HH:mm:ss"), item.OperatorId, ToTabText(item.Section), item.ParameterName, item.OldValue, item.NewValue, "Warn"); |
+| 882 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_SETTING_HISTORY_ROW(item.ChangedAt.ToString("HH:mm:ss"), item.OperatorId, ToTabText(item.Section), item.ParameterName, item.OldValue, item.NewValue, "Warn") |
+| 882 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: item.ChangedAt.ToString("HH:mm:ss") |
+| 882 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ToTabText(item.Section) |
+| 882 | return | 호출자에게 값 또는 제어를 반환합니다: return new ST_SETTING_HISTORY_ROW(item.ChangedAt.ToString("HH:mm:ss"), item.OperatorId, ToTabText(item.Section), item.ParameterName, item.OldValue, item.NewValue, "Warn"); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `BuildSummaryRows` · L851–876
+### MethodDeclaration `BuildSummaryRows` · L888–913
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:851–876](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L851-L876)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:888–913](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L888-L913)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4809,44 +4889,45 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:279–279](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L279-L279) | BuildSummaryRows | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:258–258](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L258-L258) | BuildSummaryRows | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:649–649](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L649-L649) | BuildSummaryRows | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 868 | interfaceRows.Count | resolved | int System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>.Count<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>(System.Func<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW, bool>) |
-| 868 | rows.Count | resolved | int System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>.Count<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>(System.Func<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW, bool>) |
-| 874 | history.FirstOrDefault | resolved | Drilling.Common.Managers.ST_SETTING_HISTORY? System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SETTING_HISTORY>.FirstOrDefault<Drilling.Common.Managers.ST_SETTING_HISTORY>(System.Func<Drilling.Common.Managers.ST_SETTING_HISTORY, bool>) |
-| 875 | new | resolved | Drilling.UI.Menu.Menus.ST_SETTING_SUMMARY_ROW.ST_SETTING_SUMMARY_ROW(string, string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1368 |
-| 875 | modifiedCount.ToString | resolved · 동적 구현 선택 가능 | string int.ToString() |
-| 875 | new | resolved | Drilling.UI.Menu.Menus.ST_SETTING_SUMMARY_ROW.ST_SETTING_SUMMARY_ROW(string, string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1368 |
-| 875 | .ToString | resolved | string System.DateTimeOffset.ToString(string?) |
+| 905 | interfaceRows.Count | resolved | int System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>.Count<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>(System.Func<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW, bool>) |
+| 905 | rows.Count | resolved | int System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>.Count<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW>(System.Func<Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW, bool>) |
+| 911 | history.FirstOrDefault | resolved | Drilling.Common.Managers.ST_SETTING_HISTORY? System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SETTING_HISTORY>.FirstOrDefault<Drilling.Common.Managers.ST_SETTING_HISTORY>(System.Func<Drilling.Common.Managers.ST_SETTING_HISTORY, bool>) |
+| 912 | new | resolved | Drilling.UI.Menu.Menus.ST_SETTING_SUMMARY_ROW.ST_SETTING_SUMMARY_ROW(string, string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1405 |
+| 912 | modifiedCount.ToString | resolved · 동적 구현 선택 가능 | string int.ToString() |
+| 912 | new | resolved | Drilling.UI.Menu.Menus.ST_SETTING_SUMMARY_ROW.ST_SETTING_SUMMARY_ROW(string, string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1405 |
+| 912 | .ToString | resolved | string System.DateTimeOffset.ToString(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 868 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: interfaceRows.Count(IsIsModified) |
-| 868 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Count(IsIsModified2) |
-| 868 | conditional-expression | 조건에 따라 결과식을 선택합니다: selectedTab == "INTERFACE" ? interfaceRows.Count(IsIsModified) : rows.Count(IsIsModified2) |
-| 868 | local-declaration | 지역 변수를 선언합니다: var modifiedCount = selectedTab == "INTERFACE" ? interfaceRows.Count(IsIsModified) : rows.Count(IsIsModified2); |
-| 868 | variable-initializer | 변수의 초기값을 지정합니다: modifiedCount = selectedTab == "INTERFACE" ? interfaceRows.Count(IsIsModified) : rows.Count(IsIsModified2) |
-| 874 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: history.FirstOrDefault(MatchesItem) |
-| 874 | local-declaration | 지역 변수를 선언합니다: var lastSavedTime = history.FirstOrDefault(MatchesItem)?.ChangedAt; |
-| 874 | variable-initializer | 변수의 초기값을 지정합니다: lastSavedTime = history.FirstOrDefault(MatchesItem)?.ChangedAt |
-| 875 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new("Modified Items", modifiedCount.ToString(), modifiedCount > 0 ? "Warn" : "Ok") |
-| 875 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: modifiedCount.ToString() |
-| 875 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new("Last Saved Time", lastSavedTime?.ToString("yyyy-MM-dd HH:mm:ss") ?? "-") |
-| 875 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .ToString("yyyy-MM-dd HH:mm:ss") |
-| 875 | conditional-expression | 조건에 따라 결과식을 선택합니다: modifiedCount > 0 ? "Warn" : "Ok" |
-| 875 | return | 호출자에게 값 또는 제어를 반환합니다: return[new("Modified Items", modifiedCount.ToString(), modifiedCount > 0 ? "Warn" : "Ok"), new("Last Saved Time", lastSavedTime?.ToString("yyyy-MM-dd HH:mm:ss") ?? "-")]; |
+| 905 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: interfaceRows.Count(IsIsModified) |
+| 905 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Count(IsIsModified2) |
+| 905 | conditional-expression | 조건에 따라 결과식을 선택합니다: selectedTab == "INTERFACE" ? interfaceRows.Count(IsIsModified) : rows.Count(IsIsModified2) |
+| 905 | local-declaration | 지역 변수를 선언합니다: var modifiedCount = selectedTab == "INTERFACE" ? interfaceRows.Count(IsIsModified) : rows.Count(IsIsModified2); |
+| 905 | variable-initializer | 변수의 초기값을 지정합니다: modifiedCount = selectedTab == "INTERFACE" ? interfaceRows.Count(IsIsModified) : rows.Count(IsIsModified2) |
+| 911 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: history.FirstOrDefault(MatchesItem) |
+| 911 | local-declaration | 지역 변수를 선언합니다: var lastSavedTime = history.FirstOrDefault(MatchesItem)?.ChangedAt; |
+| 911 | variable-initializer | 변수의 초기값을 지정합니다: lastSavedTime = history.FirstOrDefault(MatchesItem)?.ChangedAt |
+| 912 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new("Modified Items", modifiedCount.ToString(), modifiedCount > 0 ? "Warn" : "Ok") |
+| 912 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: modifiedCount.ToString() |
+| 912 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new("Last Saved Time", lastSavedTime?.ToString("yyyy-MM-dd HH:mm:ss") ?? "-") |
+| 912 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .ToString("yyyy-MM-dd HH:mm:ss") |
+| 912 | conditional-expression | 조건에 따라 결과식을 선택합니다: modifiedCount > 0 ? "Warn" : "Ok" |
+| 912 | return | 호출자에게 값 또는 제어를 반환합니다: return[new("Modified Items", modifiedCount.ToString(), modifiedCount > 0 ? "Warn" : "Ok"), new("Last Saved Time", lastSavedTime?.ToString("yyyy-MM-dd HH:mm:ss") ?? "-")]; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `IsIsModified` · L858–861
+### LocalFunctionStatement `IsIsModified` · L895–898
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:858–861](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L858-L861)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:895–898](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L895-L898)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4867,13 +4948,13 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 860 | return | 호출자에게 값 또는 제어를 반환합니다: return row.IsModified; |
+| 897 | return | 호출자에게 값 또는 제어를 반환합니다: return row.IsModified; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `IsIsModified2` · L863–866
+### LocalFunctionStatement `IsIsModified2` · L900–903
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:863–866](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L863-L866)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:900–903](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L900-L903)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4894,13 +4975,13 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 865 | return | 호출자에게 값 또는 제어를 반환합니다: return row.IsModified; |
+| 902 | return | 호출자에게 값 또는 제어를 반환합니다: return row.IsModified; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `MatchesItem` · L869–872
+### LocalFunctionStatement `MatchesItem` · L906–909
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:869–872](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L869-L872)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:906–909](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L906-L909)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4921,20 +5002,20 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 871 | item.Action.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 908 | item.Action.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 871 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: item.Action.Equals("SAVE", StringComparison.OrdinalIgnoreCase) |
-| 871 | return | 호출자에게 값 또는 제어를 반환합니다: return item.Action.Equals("SAVE", StringComparison.OrdinalIgnoreCase); |
+| 908 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: item.Action.Equals("SAVE", StringComparison.OrdinalIgnoreCase) |
+| 908 | return | 호출자에게 값 또는 제어를 반환합니다: return item.Action.Equals("SAVE", StringComparison.OrdinalIgnoreCase); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `BuildInterfaceRows` · L878–917
+### MethodDeclaration `BuildInterfaceRows` · L915–954
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:878–917](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L878-L917)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:915–954](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L915-L954)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4953,34 +5034,34 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:236–236](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L236-L236) | BuildInterfaceRows | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:249–249](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L249-L249) | BuildInterfaceRows | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 916 | interfaces.OrderBy(SelectDevice).ThenBy(SelectNumber).ThenBy(SelectNickName, StringComparer.OrdinalIgnoreCase).Select(BuildSetting).ToArray | resolved | Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW[] System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>.ToArray<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>() |
-| 916 | interfaces.OrderBy(SelectDevice).ThenBy(SelectNumber).ThenBy(SelectNickName, StringComparer.OrdinalIgnoreCase).Select | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW> System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_INTERFACE_DATA>.Select<Drilling.Common.Interface.ST_INTERFACE_DATA, Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>(System.Func<Drilling.Common.Interface.ST_INTERFACE_DATA, int, Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>) |
-| 916 | interfaces.OrderBy(SelectDevice).ThenBy(SelectNumber).ThenBy | resolved | System.Linq.IOrderedEnumerable<Drilling.Common.Interface.ST_INTERFACE_DATA> System.Linq.IOrderedEnumerable<Drilling.Common.Interface.ST_INTERFACE_DATA>.ThenBy<Drilling.Common.Interface.ST_INTERFACE_DATA, string>(System.Func<Drilling.Common.Interface.ST_INTERFACE_DATA, string>, System.Collections.Generic.IComparer<string>?) |
-| 916 | interfaces.OrderBy(SelectDevice).ThenBy | resolved | System.Linq.IOrderedEnumerable<Drilling.Common.Interface.ST_INTERFACE_DATA> System.Linq.IOrderedEnumerable<Drilling.Common.Interface.ST_INTERFACE_DATA>.ThenBy<Drilling.Common.Interface.ST_INTERFACE_DATA, int>(System.Func<Drilling.Common.Interface.ST_INTERFACE_DATA, int>) |
-| 916 | interfaces.OrderBy | resolved | System.Linq.IOrderedEnumerable<Drilling.Common.Interface.ST_INTERFACE_DATA> System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_INTERFACE_DATA>.OrderBy<Drilling.Common.Interface.ST_INTERFACE_DATA, Drilling.Common.Interface.EN_EQP_MODULE>(System.Func<Drilling.Common.Interface.ST_INTERFACE_DATA, Drilling.Common.Interface.EN_EQP_MODULE>) |
+| 953 | interfaces.OrderBy(SelectDevice).ThenBy(SelectNumber).ThenBy(SelectNickName, StringComparer.OrdinalIgnoreCase).Select(BuildSetting).ToArray | resolved | Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW[] System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>.ToArray<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>() |
+| 953 | interfaces.OrderBy(SelectDevice).ThenBy(SelectNumber).ThenBy(SelectNickName, StringComparer.OrdinalIgnoreCase).Select | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW> System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_INTERFACE_DATA>.Select<Drilling.Common.Interface.ST_INTERFACE_DATA, Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>(System.Func<Drilling.Common.Interface.ST_INTERFACE_DATA, int, Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>) |
+| 953 | interfaces.OrderBy(SelectDevice).ThenBy(SelectNumber).ThenBy | resolved | System.Linq.IOrderedEnumerable<Drilling.Common.Interface.ST_INTERFACE_DATA> System.Linq.IOrderedEnumerable<Drilling.Common.Interface.ST_INTERFACE_DATA>.ThenBy<Drilling.Common.Interface.ST_INTERFACE_DATA, string>(System.Func<Drilling.Common.Interface.ST_INTERFACE_DATA, string>, System.Collections.Generic.IComparer<string>?) |
+| 953 | interfaces.OrderBy(SelectDevice).ThenBy | resolved | System.Linq.IOrderedEnumerable<Drilling.Common.Interface.ST_INTERFACE_DATA> System.Linq.IOrderedEnumerable<Drilling.Common.Interface.ST_INTERFACE_DATA>.ThenBy<Drilling.Common.Interface.ST_INTERFACE_DATA, int>(System.Func<Drilling.Common.Interface.ST_INTERFACE_DATA, int>) |
+| 953 | interfaces.OrderBy | resolved | System.Linq.IOrderedEnumerable<Drilling.Common.Interface.ST_INTERFACE_DATA> System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_INTERFACE_DATA>.OrderBy<Drilling.Common.Interface.ST_INTERFACE_DATA, Drilling.Common.Interface.EN_EQP_MODULE>(System.Func<Drilling.Common.Interface.ST_INTERFACE_DATA, Drilling.Common.Interface.EN_EQP_MODULE>) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 916 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: interfaces.OrderBy(SelectDevice).ThenBy(SelectNumber).ThenBy(SelectNickName, StringComparer.OrdinalIgnoreCase).Select(BuildSetting).ToArray() |
-| 916 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: interfaces.OrderBy(SelectDevice).ThenBy(SelectNumber).ThenBy(SelectNickName, StringComparer.OrdinalIgnoreCase).Select(BuildSetting) |
-| 916 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: interfaces.OrderBy(SelectDevice).ThenBy(SelectNumber).ThenBy(SelectNickName, StringComparer.OrdinalIgnoreCase) |
-| 916 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: interfaces.OrderBy(SelectDevice).ThenBy(SelectNumber) |
-| 916 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: interfaces.OrderBy(SelectDevice) |
-| 916 | return | 호출자에게 값 또는 제어를 반환합니다: return interfaces.OrderBy(SelectDevice).ThenBy(SelectNumber).ThenBy(SelectNickName, StringComparer.OrdinalIgnoreCase).Select(BuildSetting).ToArray(); |
+| 953 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: interfaces.OrderBy(SelectDevice).ThenBy(SelectNumber).ThenBy(SelectNickName, StringComparer.OrdinalIgnoreCase).Select(BuildSetting).ToArray() |
+| 953 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: interfaces.OrderBy(SelectDevice).ThenBy(SelectNumber).ThenBy(SelectNickName, StringComparer.OrdinalIgnoreCase).Select(BuildSetting) |
+| 953 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: interfaces.OrderBy(SelectDevice).ThenBy(SelectNumber).ThenBy(SelectNickName, StringComparer.OrdinalIgnoreCase) |
+| 953 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: interfaces.OrderBy(SelectDevice).ThenBy(SelectNumber) |
+| 953 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: interfaces.OrderBy(SelectDevice) |
+| 953 | return | 호출자에게 값 또는 제어를 반환합니다: return interfaces.OrderBy(SelectDevice).ThenBy(SelectNumber).ThenBy(SelectNickName, StringComparer.OrdinalIgnoreCase).Select(BuildSetting).ToArray(); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `SelectDevice` · L880–883
+### LocalFunctionStatement `SelectDevice` · L917–920
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:880–883](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L880-L883)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:917–920](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L917-L920)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5001,13 +5082,13 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 882 | return | 호출자에게 값 또는 제어를 반환합니다: return item.Device; |
+| 919 | return | 호출자에게 값 또는 제어를 반환합니다: return item.Device; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `SelectNumber` · L885–888
+### LocalFunctionStatement `SelectNumber` · L922–925
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:885–888](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L885-L888)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:922–925](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L922-L925)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5028,13 +5109,13 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 887 | return | 호출자에게 값 또는 제어를 반환합니다: return item.Number; |
+| 924 | return | 호출자에게 값 또는 제어를 반환합니다: return item.Number; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `SelectNickName` · L890–893
+### LocalFunctionStatement `SelectNickName` · L927–930
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:890–893](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L890-L893)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:927–930](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L927-L930)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5055,13 +5136,13 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 892 | return | 호출자에게 값 또는 제어를 반환합니다: return item.NickName; |
+| 929 | return | 호출자에게 값 또는 제어를 반환합니다: return item.NickName; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `BuildSetting` · L895–914
+### LocalFunctionStatement `BuildSetting` · L932–951
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:895–914](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L895-L914)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:932–951](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L932-L951)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5083,40 +5164,40 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 897 | item.Arguments.Concat(Enumerable.Repeat("", 5)).Take(5).ToArray | resolved | string[] System.Collections.Generic.IEnumerable<string>.ToArray<string>() |
-| 897 | item.Arguments.Concat(Enumerable.Repeat("", 5)).Take | resolved | System.Collections.Generic.IEnumerable<string> System.Collections.Generic.IEnumerable<string>.Take<string>(int) |
-| 897 | item.Arguments.Concat | resolved | System.Collections.Generic.IEnumerable<string> System.Collections.Generic.IEnumerable<string>.Concat<string>(System.Collections.Generic.IEnumerable<string>) |
-| 897 | Enumerable.Repeat | resolved | System.Collections.Generic.IEnumerable<string> System.Linq.Enumerable.Repeat<string>(string, int) |
-| 898 | new ST_SETTING_INTERFACE_ROW | resolved | Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.ST_SETTING_INTERFACE_ROW(string, string, string, string, string, string, string, string, string, string, string, string, string, System.Collections.Generic.IReadOnlyDictionary<string, string>?) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1415 |
-| 899 | (index + 1).ToString | resolved | string int.ToString(string?, System.IFormatProvider?) |
-| 900 | InterfaceTypeText | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.InterfaceTypeText(Drilling.Common.Interface.EN_INTERFACE_TYPE) · Drilling.UI/Menu/Menus/CMenuSetting.cs:976 |
-| 901 | DeviceText | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.DeviceText(Drilling.Common.Interface.EN_EQP_MODULE) · Drilling.UI/Menu/Menus/CMenuSetting.cs:996 |
-| 902 | item.Number.ToString | resolved | string int.ToString(System.IFormatProvider?) |
+| 934 | item.Arguments.Concat(Enumerable.Repeat("", 5)).Take(5).ToArray | resolved | string[] System.Collections.Generic.IEnumerable<string>.ToArray<string>() |
+| 934 | item.Arguments.Concat(Enumerable.Repeat("", 5)).Take | resolved | System.Collections.Generic.IEnumerable<string> System.Collections.Generic.IEnumerable<string>.Take<string>(int) |
+| 934 | item.Arguments.Concat | resolved | System.Collections.Generic.IEnumerable<string> System.Collections.Generic.IEnumerable<string>.Concat<string>(System.Collections.Generic.IEnumerable<string>) |
+| 934 | Enumerable.Repeat | resolved | System.Collections.Generic.IEnumerable<string> System.Linq.Enumerable.Repeat<string>(string, int) |
+| 935 | new ST_SETTING_INTERFACE_ROW | resolved | Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.ST_SETTING_INTERFACE_ROW(string, string, string, string, string, string, string, string, string, string, string, string, string, System.Collections.Generic.IReadOnlyDictionary<string, string>?) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1452 |
+| 936 | (index + 1).ToString | resolved | string int.ToString(string?, System.IFormatProvider?) |
+| 937 | InterfaceTypeText | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.InterfaceTypeText(Drilling.Common.Interface.EN_INTERFACE_TYPE) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1013 |
+| 938 | DeviceText | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.DeviceText(Drilling.Common.Interface.EN_EQP_MODULE) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1033 |
+| 939 | item.Number.ToString | resolved | string int.ToString(System.IFormatProvider?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 897 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: item.Arguments.Concat(Enumerable.Repeat("", 5)).Take(5).ToArray() |
-| 897 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: item.Arguments.Concat(Enumerable.Repeat("", 5)).Take(5) |
-| 897 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: item.Arguments.Concat(Enumerable.Repeat("", 5)) |
-| 897 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Enumerable.Repeat("", 5) |
-| 897 | local-declaration | 지역 변수를 선언합니다: var arguments = item.Arguments.Concat(Enumerable.Repeat("", 5)).Take(5).ToArray(); |
-| 897 | variable-initializer | 변수의 초기값을 지정합니다: arguments = item.Arguments.Concat(Enumerable.Repeat("", 5)).Take(5).ToArray() |
-| 898 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_SETTING_INTERFACE_ROW( (index + 1).ToString("D2", CultureInfo.InvariantCulture), InterfaceTypeText(item.InterfaceType), DeviceText(item.Device), item.Number.ToString(CultureInfo.InvariantCulture), item.NickName, i… |
-| 898 | return | 호출자에게 값 또는 제어를 반환합니다: return new ST_SETTING_INTERFACE_ROW( (index + 1).ToString("D2", CultureInfo.InvariantCulture), InterfaceTypeText(item.InterfaceType), DeviceText(item.Device), item.Number.ToString(CultureInfo.InvariantCulture), item.NickName, item |
-| 899 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: (index + 1).ToString("D2", CultureInfo.InvariantCulture) |
-| 900 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: InterfaceTypeText(item.InterfaceType) |
-| 901 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: DeviceText(item.Device) |
-| 902 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: item.Number.ToString(CultureInfo.InvariantCulture) |
-| 905 | conditional-expression | 조건에 따라 결과식을 선택합니다: item.AutoConnection ? "ON" : "OFF" |
-| 906 | conditional-expression | 조건에 따라 결과식을 선택합니다: item.IsSimulation ? "ON" : "OFF" |
+| 934 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: item.Arguments.Concat(Enumerable.Repeat("", 5)).Take(5).ToArray() |
+| 934 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: item.Arguments.Concat(Enumerable.Repeat("", 5)).Take(5) |
+| 934 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: item.Arguments.Concat(Enumerable.Repeat("", 5)) |
+| 934 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Enumerable.Repeat("", 5) |
+| 934 | local-declaration | 지역 변수를 선언합니다: var arguments = item.Arguments.Concat(Enumerable.Repeat("", 5)).Take(5).ToArray(); |
+| 934 | variable-initializer | 변수의 초기값을 지정합니다: arguments = item.Arguments.Concat(Enumerable.Repeat("", 5)).Take(5).ToArray() |
+| 935 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_SETTING_INTERFACE_ROW( (index + 1).ToString("D2", CultureInfo.InvariantCulture), InterfaceTypeText(item.InterfaceType), DeviceText(item.Device), item.Number.ToString(CultureInfo.InvariantCulture), item.NickName, i… |
+| 935 | return | 호출자에게 값 또는 제어를 반환합니다: return new ST_SETTING_INTERFACE_ROW( (index + 1).ToString("D2", CultureInfo.InvariantCulture), InterfaceTypeText(item.InterfaceType), DeviceText(item.Device), item.Number.ToString(CultureInfo.InvariantCulture), item.NickName, item |
+| 936 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: (index + 1).ToString("D2", CultureInfo.InvariantCulture) |
+| 937 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: InterfaceTypeText(item.InterfaceType) |
+| 938 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: DeviceText(item.Device) |
+| 939 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: item.Number.ToString(CultureInfo.InvariantCulture) |
+| 942 | conditional-expression | 조건에 따라 결과식을 선택합니다: item.AutoConnection ? "ON" : "OFF" |
+| 943 | conditional-expression | 조건에 따라 결과식을 선택합니다: item.IsSimulation ? "ON" : "OFF" |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ToInterfaceData` · L919–937
+### MethodDeclaration `ToInterfaceData` · L956–974
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:919–937](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L919-L937)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:956–974](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L956-L974)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5135,28 +5216,28 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:448–448](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L448-L448) | ToInterfaceData | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:427–427](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L427-L427) | ToInterfaceData | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 936 | rows.Select(BuildInterface).ToArray | resolved | Drilling.Common.Interface.ST_INTERFACE_DATA[] System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_INTERFACE_DATA>.ToArray<Drilling.Common.Interface.ST_INTERFACE_DATA>() |
-| 936 | rows.Select | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_INTERFACE_DATA> System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>.Select<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW, Drilling.Common.Interface.ST_INTERFACE_DATA>(System.Func<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW, Drilling.Common.Interface.ST_INTERFACE_DATA>) |
+| 973 | rows.Select(BuildInterface).ToArray | resolved | Drilling.Common.Interface.ST_INTERFACE_DATA[] System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_INTERFACE_DATA>.ToArray<Drilling.Common.Interface.ST_INTERFACE_DATA>() |
+| 973 | rows.Select | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_INTERFACE_DATA> System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW>.Select<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW, Drilling.Common.Interface.ST_INTERFACE_DATA>(System.Func<Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW, Drilling.Common.Interface.ST_INTERFACE_DATA>) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 936 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Select(BuildInterface).ToArray() |
-| 936 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Select(BuildInterface) |
-| 936 | return | 호출자에게 값 또는 제어를 반환합니다: return rows.Select(BuildInterface).ToArray(); |
+| 973 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Select(BuildInterface).ToArray() |
+| 973 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Select(BuildInterface) |
+| 973 | return | 호출자에게 값 또는 제어를 반환합니다: return rows.Select(BuildInterface).ToArray(); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `BuildInterface` · L921–934
+### LocalFunctionStatement `BuildInterface` · L958–971
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:921–934](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L921-L934)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:958–971](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L958-L971)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5177,44 +5258,44 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 923 | new ST_INTERFACE_DATA | resolved | Drilling.Common.Interface.ST_INTERFACE_DATA.ST_INTERFACE_DATA(Drilling.Common.Interface.EN_INTERFACE_TYPE, Drilling.Common.Interface.EN_EQP_MODULE, int, string, string, bool, bool, System.Collections.Generic.IReadOnlyList<string>, System.Collections.Generic.IReadOnlyDictionary<string, string>?) · Drilling.Common/Interface/CInterfaceManager.cs:3023 |
-| 924 | ParseInterfaceType | resolved | Drilling.Common.Interface.EN_INTERFACE_TYPE Drilling.UI.Menu.Menus.CMenuSetting.ParseInterfaceType(string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:939 |
-| 925 | ParseDevice | resolved | Drilling.Common.Interface.EN_EQP_MODULE Drilling.UI.Menu.Menus.CMenuSetting.ParseDevice(string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:959 |
-| 926 | ReadInt | resolved | int Drilling.UI.Menu.Menus.CMenuSetting.ReadInt(string, string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1037 |
-| 927 | RequireText | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.RequireText(string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1018 |
-| 928 | RequireText | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.RequireText(string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1018 |
-| 929 | ReadBool | resolved | bool Drilling.UI.Menu.Menus.CMenuSetting.ReadBool(string, string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1028 |
-| 930 | ReadBool | resolved | bool Drilling.UI.Menu.Menus.CMenuSetting.ReadBool(string, string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1028 |
-| 931 | row.Arg1.Trim | resolved | string string.Trim() |
-| 931 | row.Arg2.Trim | resolved | string string.Trim() |
-| 931 | row.Arg3.Trim | resolved | string string.Trim() |
-| 931 | row.Arg4.Trim | resolved | string string.Trim() |
-| 931 | row.Arg5.Trim | resolved | string string.Trim() |
+| 960 | new ST_INTERFACE_DATA | resolved | Drilling.Common.Interface.ST_INTERFACE_DATA.ST_INTERFACE_DATA(Drilling.Common.Interface.EN_INTERFACE_TYPE, Drilling.Common.Interface.EN_EQP_MODULE, int, string, string, bool, bool, System.Collections.Generic.IReadOnlyList<string>, System.Collections.Generic.IReadOnlyDictionary<string, string>?) · Drilling.Common/Interface/CInterfaceManager.cs:3035 |
+| 961 | ParseInterfaceType | resolved | Drilling.Common.Interface.EN_INTERFACE_TYPE Drilling.UI.Menu.Menus.CMenuSetting.ParseInterfaceType(string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:976 |
+| 962 | ParseDevice | resolved | Drilling.Common.Interface.EN_EQP_MODULE Drilling.UI.Menu.Menus.CMenuSetting.ParseDevice(string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:996 |
+| 963 | ReadInt | resolved | int Drilling.UI.Menu.Menus.CMenuSetting.ReadInt(string, string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1074 |
+| 964 | RequireText | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.RequireText(string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1055 |
+| 965 | RequireText | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.RequireText(string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1055 |
+| 966 | ReadBool | resolved | bool Drilling.UI.Menu.Menus.CMenuSetting.ReadBool(string, string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1065 |
+| 967 | ReadBool | resolved | bool Drilling.UI.Menu.Menus.CMenuSetting.ReadBool(string, string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1065 |
+| 968 | row.Arg1.Trim | resolved | string string.Trim() |
+| 968 | row.Arg2.Trim | resolved | string string.Trim() |
+| 968 | row.Arg3.Trim | resolved | string string.Trim() |
+| 968 | row.Arg4.Trim | resolved | string string.Trim() |
+| 968 | row.Arg5.Trim | resolved | string string.Trim() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 923 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_INTERFACE_DATA( ParseInterfaceType(row.Type), ParseDevice(row.Device), ReadInt(row.Number, row.NickName, "NUMBER"), RequireText(row.NickName, "NICKNAME"), RequireText(row.SystemSection, "SYSTEM_SECTION"), ReadBool… |
-| 923 | return | 호출자에게 값 또는 제어를 반환합니다: return new ST_INTERFACE_DATA( ParseInterfaceType(row.Type), ParseDevice(row.Device), ReadInt(row.Number, row.NickName, "NUMBER"), RequireText(row.NickName, "NICKNAME"), RequireText(row.SystemSection, "SYSTEM_SECTION"), ReadBool(ro |
-| 924 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ParseInterfaceType(row.Type) |
-| 925 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ParseDevice(row.Device) |
-| 926 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(row.Number, row.NickName, "NUMBER") |
-| 927 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: RequireText(row.NickName, "NICKNAME") |
-| 928 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: RequireText(row.SystemSection, "SYSTEM_SECTION") |
-| 929 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadBool(row.AutoConnection, row.NickName, "AUTOCONNECTION") |
-| 930 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadBool(row.Simul, row.NickName, "SIMUL") |
-| 931 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Arg1.Trim() |
-| 931 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Arg2.Trim() |
-| 931 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Arg3.Trim() |
-| 931 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Arg4.Trim() |
-| 931 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Arg5.Trim() |
+| 960 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_INTERFACE_DATA( ParseInterfaceType(row.Type), ParseDevice(row.Device), ReadInt(row.Number, row.NickName, "NUMBER"), RequireText(row.NickName, "NICKNAME"), RequireText(row.SystemSection, "SYSTEM_SECTION"), ReadBool… |
+| 960 | return | 호출자에게 값 또는 제어를 반환합니다: return new ST_INTERFACE_DATA( ParseInterfaceType(row.Type), ParseDevice(row.Device), ReadInt(row.Number, row.NickName, "NUMBER"), RequireText(row.NickName, "NICKNAME"), RequireText(row.SystemSection, "SYSTEM_SECTION"), ReadBool(ro |
+| 961 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ParseInterfaceType(row.Type) |
+| 962 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ParseDevice(row.Device) |
+| 963 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(row.Number, row.NickName, "NUMBER") |
+| 964 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: RequireText(row.NickName, "NICKNAME") |
+| 965 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: RequireText(row.SystemSection, "SYSTEM_SECTION") |
+| 966 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadBool(row.AutoConnection, row.NickName, "AUTOCONNECTION") |
+| 967 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadBool(row.Simul, row.NickName, "SIMUL") |
+| 968 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Arg1.Trim() |
+| 968 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Arg2.Trim() |
+| 968 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Arg3.Trim() |
+| 968 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Arg4.Trim() |
+| 968 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Arg5.Trim() |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ParseInterfaceType` · L939–957
+### MethodDeclaration `ParseInterfaceType` · L976–994
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:939–957](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L939-L957)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:976–994](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L976-L994)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5233,41 +5314,41 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:924–924](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L924-L924) | ParseInterfaceType | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:961–961](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L961-L961) | ParseInterfaceType | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 941 | value.Trim().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
-| 941 | value.Trim | resolved | string string.Trim() |
-| 956 | new InvalidDataException | resolved | System.IO.InvalidDataException.InvalidDataException(string?) |
+| 978 | value.Trim().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
+| 978 | value.Trim | resolved | string string.Trim() |
+| 993 | new InvalidDataException | resolved | System.IO.InvalidDataException.InvalidDataException(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 941 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim().ToUpperInvariant() |
-| 941 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim() |
-| 941 | return | 호출자에게 값 또는 제어를 반환합니다: return value.Trim().ToUpperInvariant() switch { "OPCUA" => EN_INTERFACE_TYPE.OpcUa, "MODBUS_SERIAL" => EN_INTERFACE_TYPE.ModbusSerial, "MODBUS_TCP" => EN_INTERFACE_TYPE.ModbusTcp, "SERIAL" => EN_INTERFACE_TYPE.Serial, "SOCKET_C" = |
-| 941 | switch-expression | 값별 결과식을 선택합니다: value.Trim().ToUpperInvariant() switch { "OPCUA" => EN_INTERFACE_TYPE.OpcUa, "MODBUS_SERIAL" => EN_INTERFACE_TYPE.ModbusSerial, "MODBUS_TCP" => EN_INTERFACE_TYPE.ModbusTcp, "SERIAL" => EN_INTERFACE_TYPE.Serial, "SOCKET_C" => EN_IN |
-| 956 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"JHMI_INTERFACE save blocked. Unknown TYPE: {value}") |
-| 956 | throw | 예외를 발생/전달합니다: throw new InvalidDataException($"JHMI_INTERFACE save blocked. Unknown TYPE: {value}") |
+| 978 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim().ToUpperInvariant() |
+| 978 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim() |
+| 978 | return | 호출자에게 값 또는 제어를 반환합니다: return value.Trim().ToUpperInvariant() switch { "OPCUA" => EN_INTERFACE_TYPE.OpcUa, "MODBUS_SERIAL" => EN_INTERFACE_TYPE.ModbusSerial, "MODBUS_TCP" => EN_INTERFACE_TYPE.ModbusTcp, "SERIAL" => EN_INTERFACE_TYPE.Serial, "SOCKET_C" = |
+| 978 | switch-expression | 값별 결과식을 선택합니다: value.Trim().ToUpperInvariant() switch { "OPCUA" => EN_INTERFACE_TYPE.OpcUa, "MODBUS_SERIAL" => EN_INTERFACE_TYPE.ModbusSerial, "MODBUS_TCP" => EN_INTERFACE_TYPE.ModbusTcp, "SERIAL" => EN_INTERFACE_TYPE.Serial, "SOCKET_C" => EN_IN |
+| 993 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"JHMI_INTERFACE save blocked. Unknown TYPE: {value}") |
+| 993 | throw | 예외를 발생/전달합니다: throw new InvalidDataException($"JHMI_INTERFACE save blocked. Unknown TYPE: {value}") |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ParseInterfaceType"]
- N0["L941 switch-expression"]
+ N0["L978 switch-expression"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ParseDevice` · L959–974
+### MethodDeclaration `ParseDevice` · L996–1011
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:959–974](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L959-L974)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:996–1011](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L996-L1011)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5286,43 +5367,43 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:351–351](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L351-L351) | ParseDevice | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:406–406](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L406-L406) | ParseDevice | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:925–925](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L925-L925) | ParseDevice | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:330–330](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L330-L330) | ParseDevice | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:385–385](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L385-L385) | ParseDevice | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:962–962](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L962-L962) | ParseDevice | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 961 | value.Trim().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
-| 961 | value.Trim | resolved | string string.Trim() |
-| 973 | new InvalidDataException | resolved | System.IO.InvalidDataException.InvalidDataException(string?) |
+| 998 | value.Trim().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
+| 998 | value.Trim | resolved | string string.Trim() |
+| 1010 | new InvalidDataException | resolved | System.IO.InvalidDataException.InvalidDataException(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 961 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim().ToUpperInvariant() |
-| 961 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim() |
-| 961 | return | 호출자에게 값 또는 제어를 반환합니다: return value.Trim().ToUpperInvariant() switch { "WONIK_CONTROL" or "WONIK_CTRL" or "CONTROL" => EN_EQP_MODULE.WonikCtrl, "WONIK_VISION" or "VISION" => EN_EQP_MODULE.Vision, "AUTOMATION1" or "AUTOMATION_ONE" or "A1" => EN_EQP_MODUL |
-| 961 | switch-expression | 값별 결과식을 선택합니다: value.Trim().ToUpperInvariant() switch { "WONIK_CONTROL" or "WONIK_CTRL" or "CONTROL" => EN_EQP_MODULE.WonikCtrl, "WONIK_VISION" or "VISION" => EN_EQP_MODULE.Vision, "AUTOMATION1" or "AUTOMATION_ONE" or "A1" => EN_EQP_MODULE.Autom |
-| 973 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"JHMI_INTERFACE save blocked. Unknown DEVICE: {value}") |
-| 973 | throw | 예외를 발생/전달합니다: throw new InvalidDataException($"JHMI_INTERFACE save blocked. Unknown DEVICE: {value}") |
+| 998 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim().ToUpperInvariant() |
+| 998 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim() |
+| 998 | return | 호출자에게 값 또는 제어를 반환합니다: return value.Trim().ToUpperInvariant() switch { "WONIK_CONTROL" or "WONIK_CTRL" or "CONTROL" => EN_EQP_MODULE.WonikCtrl, "WONIK_VISION" or "VISION" => EN_EQP_MODULE.Vision, "AUTOMATION1" or "AUTOMATION_ONE" or "A1" => EN_EQP_MODUL |
+| 998 | switch-expression | 값별 결과식을 선택합니다: value.Trim().ToUpperInvariant() switch { "WONIK_CONTROL" or "WONIK_CTRL" or "CONTROL" => EN_EQP_MODULE.WonikCtrl, "WONIK_VISION" or "VISION" => EN_EQP_MODULE.Vision, "AUTOMATION1" or "AUTOMATION_ONE" or "A1" => EN_EQP_MODULE.Autom |
+| 1010 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"JHMI_INTERFACE save blocked. Unknown DEVICE: {value}") |
+| 1010 | throw | 예외를 발생/전달합니다: throw new InvalidDataException($"JHMI_INTERFACE save blocked. Unknown DEVICE: {value}") |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ParseDevice"]
- N0["L961 switch-expression"]
+ N0["L998 switch-expression"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `InterfaceTypeText` · L976–994
+### MethodDeclaration `InterfaceTypeText` · L1013–1031
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:976–994](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L976-L994)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1013–1031](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1013-L1031)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5341,38 +5422,38 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:900–900](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L900-L900) | InterfaceTypeText | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:937–937](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L937-L937) | InterfaceTypeText | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 993 | type.ToString().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
-| 993 | type.ToString | resolved · 동적 구현 선택 가능 | string System.Enum.ToString() |
+| 1030 | type.ToString().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
+| 1030 | type.ToString | resolved · 동적 구현 선택 가능 | string System.Enum.ToString() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 978 | return | 호출자에게 값 또는 제어를 반환합니다: return type switch { EN_INTERFACE_TYPE.SocketClient => "SOCKET_C", EN_INTERFACE_TYPE.SocketServer => "SOCKET_S", EN_INTERFACE_TYPE.SocketClientUdp => "SOCKET_C_UDP", EN_INTERFACE_TYPE.SocketServerUdp => "SOCKET_S_UDP", EN_INTERFAC |
-| 978 | switch-expression | 값별 결과식을 선택합니다: type switch { EN_INTERFACE_TYPE.SocketClient => "SOCKET_C", EN_INTERFACE_TYPE.SocketServer => "SOCKET_S", EN_INTERFACE_TYPE.SocketClientUdp => "SOCKET_C_UDP", EN_INTERFACE_TYPE.SocketServerUdp => "SOCKET_S_UDP", EN_INTERFACE_TYPE. |
-| 993 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: type.ToString().ToUpperInvariant() |
-| 993 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: type.ToString() |
+| 1015 | return | 호출자에게 값 또는 제어를 반환합니다: return type switch { EN_INTERFACE_TYPE.SocketClient => "SOCKET_C", EN_INTERFACE_TYPE.SocketServer => "SOCKET_S", EN_INTERFACE_TYPE.SocketClientUdp => "SOCKET_C_UDP", EN_INTERFACE_TYPE.SocketServerUdp => "SOCKET_S_UDP", EN_INTERFAC |
+| 1015 | switch-expression | 값별 결과식을 선택합니다: type switch { EN_INTERFACE_TYPE.SocketClient => "SOCKET_C", EN_INTERFACE_TYPE.SocketServer => "SOCKET_S", EN_INTERFACE_TYPE.SocketClientUdp => "SOCKET_C_UDP", EN_INTERFACE_TYPE.SocketServerUdp => "SOCKET_S_UDP", EN_INTERFACE_TYPE. |
+| 1030 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: type.ToString().ToUpperInvariant() |
+| 1030 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: type.ToString() |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["InterfaceTypeText"]
- N0["L978 switch-expression"]
+ N0["L1015 switch-expression"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `DeviceText` · L996–1011
+### MethodDeclaration `DeviceText` · L1033–1048
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:996–1011](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L996-L1011)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1033–1048](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1033-L1048)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5391,38 +5472,38 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:901–901](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L901-L901) | DeviceText | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:938–938](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L938-L938) | DeviceText | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1010 | module.ToString().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
-| 1010 | module.ToString | resolved · 동적 구현 선택 가능 | string System.Enum.ToString() |
+| 1047 | module.ToString().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
+| 1047 | module.ToString | resolved · 동적 구현 선택 가능 | string System.Enum.ToString() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 998 | return | 호출자에게 값 또는 제어를 반환합니다: return module switch { EN_EQP_MODULE.WonikCtrl => "WONIK_CONTROL", EN_EQP_MODULE.Vision => "WONIK_VISION", EN_EQP_MODULE.Automation1 => "AUTOMATION1", EN_EQP_MODULE.Motion => "MOTION", EN_EQP_MODULE.TalonLaser => "TALON", EN_EQP_M |
-| 998 | switch-expression | 값별 결과식을 선택합니다: module switch { EN_EQP_MODULE.WonikCtrl => "WONIK_CONTROL", EN_EQP_MODULE.Vision => "WONIK_VISION", EN_EQP_MODULE.Automation1 => "AUTOMATION1", EN_EQP_MODULE.Motion => "MOTION", EN_EQP_MODULE.TalonLaser => "TALON", EN_EQP_MODULE.A |
-| 1010 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: module.ToString().ToUpperInvariant() |
-| 1010 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: module.ToString() |
+| 1035 | return | 호출자에게 값 또는 제어를 반환합니다: return module switch { EN_EQP_MODULE.WonikCtrl => "WONIK_CONTROL", EN_EQP_MODULE.Vision => "WONIK_VISION", EN_EQP_MODULE.Automation1 => "AUTOMATION1", EN_EQP_MODULE.Motion => "MOTION", EN_EQP_MODULE.TalonLaser => "TALON", EN_EQP_M |
+| 1035 | switch-expression | 값별 결과식을 선택합니다: module switch { EN_EQP_MODULE.WonikCtrl => "WONIK_CONTROL", EN_EQP_MODULE.Vision => "WONIK_VISION", EN_EQP_MODULE.Automation1 => "AUTOMATION1", EN_EQP_MODULE.Motion => "MOTION", EN_EQP_MODULE.TalonLaser => "TALON", EN_EQP_MODULE.A |
+| 1047 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: module.ToString().ToUpperInvariant() |
+| 1047 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: module.ToString() |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["DeviceText"]
- N0["L998 switch-expression"]
+ N0["L1035 switch-expression"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `InterfaceRowLabel` · L1013–1016
+### MethodDeclaration `InterfaceRowLabel` · L1050–1053
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1013–1016](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1013-L1016)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1050–1053](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1050-L1053)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5441,33 +5522,33 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:333–333](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L333-L333) | InterfaceRowLabel | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:365–365](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L365-L365) | InterfaceRowLabel | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:388–388](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L388-L388) | InterfaceRowLabel | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:408–408](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L408-L408) | InterfaceRowLabel | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:312–312](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L312-L312) | InterfaceRowLabel | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:344–344](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L344-L344) | InterfaceRowLabel | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:367–367](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L367-L367) | InterfaceRowLabel | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:387–387](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L387-L387) | InterfaceRowLabel | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1015 | row.Device.Trim | resolved | string string.Trim() |
-| 1015 | row.Number.Trim | resolved | string string.Trim() |
-| 1015 | row.NickName.Trim | resolved | string string.Trim() |
+| 1052 | row.Device.Trim | resolved | string string.Trim() |
+| 1052 | row.Number.Trim | resolved | string string.Trim() |
+| 1052 | row.NickName.Trim | resolved | string string.Trim() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1015 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Device.Trim() |
-| 1015 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Number.Trim() |
-| 1015 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: row.NickName.Trim() |
-| 1015 | return | 호출자에게 값 또는 제어를 반환합니다: return $"{row.Device.Trim()}[{row.Number.Trim()}]/{row.NickName.Trim()}"; |
+| 1052 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Device.Trim() |
+| 1052 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Number.Trim() |
+| 1052 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: row.NickName.Trim() |
+| 1052 | return | 호출자에게 값 또는 제어를 반환합니다: return $"{row.Device.Trim()}[{row.Number.Trim()}]/{row.NickName.Trim()}"; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `RequireText` · L1018–1026
+### MethodDeclaration `RequireText` · L1055–1063
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1018–1026](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1018-L1026)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1055–1063](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1055-L1063)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5487,42 +5568,42 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:927–927](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L927-L927) | RequireText | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:928–928](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L928-L928) | RequireText | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:964–964](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L964-L964) | RequireText | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:965–965](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L965-L965) | RequireText | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1020 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
-| 1022 | new InvalidDataException | resolved | System.IO.InvalidDataException.InvalidDataException(string?) |
-| 1025 | value.Trim | resolved | string string.Trim() |
+| 1057 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
+| 1059 | new InvalidDataException | resolved | System.IO.InvalidDataException.InvalidDataException(string?) |
+| 1062 | value.Trim | resolved | string string.Trim() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1020 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(value) |
-| 1020 | if | 조건에 따라 분기합니다: if (string.IsNullOrWhiteSpace(value)) |
-| 1022 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"JHMI_INTERFACE save blocked. {fieldName} cannot be empty.") |
-| 1022 | throw | 예외를 발생/전달합니다: throw new InvalidDataException($"JHMI_INTERFACE save blocked. {fieldName} cannot be empty."); |
-| 1025 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim() |
-| 1025 | return | 호출자에게 값 또는 제어를 반환합니다: return value.Trim(); |
+| 1057 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(value) |
+| 1057 | if | 조건에 따라 분기합니다: if (string.IsNullOrWhiteSpace(value)) |
+| 1059 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"JHMI_INTERFACE save blocked. {fieldName} cannot be empty.") |
+| 1059 | throw | 예외를 발생/전달합니다: throw new InvalidDataException($"JHMI_INTERFACE save blocked. {fieldName} cannot be empty."); |
+| 1062 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim() |
+| 1062 | return | 호출자에게 값 또는 제어를 반환합니다: return value.Trim(); |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["RequireText"]
- N0["L1020 if"]
+ N0["L1057 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ReadBool` · L1028–1035
+### MethodDeclaration `ReadBool` · L1065–1072
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1028–1035](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1028-L1035)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1065–1072](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1065-L1072)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5543,42 +5624,42 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:929–929](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L929-L929) | ReadBool | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:930–930](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L930-L930) | ReadBool | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:966–966](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L966-L966) | ReadBool | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:967–967](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L967-L967) | ReadBool | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1030 | value.Trim().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
-| 1030 | value.Trim | resolved | string string.Trim() |
-| 1034 | new InvalidDataException | resolved | System.IO.InvalidDataException.InvalidDataException(string?) |
+| 1067 | value.Trim().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
+| 1067 | value.Trim | resolved | string string.Trim() |
+| 1071 | new InvalidDataException | resolved | System.IO.InvalidDataException.InvalidDataException(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1030 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim().ToUpperInvariant() |
-| 1030 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim() |
-| 1030 | return | 호출자에게 값 또는 제어를 반환합니다: return value.Trim().ToUpperInvariant() switch { "1" or "TRUE" or "ON" or "YES" or "USE" or "SIMUL" or "SIMULATION" or "SIM" => true, "0" or "FALSE" or "OFF" or "NO" or "ONLINE" or "LIVE" or "REAL" => false, _ => throw new InvalidD |
-| 1030 | switch-expression | 값별 결과식을 선택합니다: value.Trim().ToUpperInvariant() switch { "1" or "TRUE" or "ON" or "YES" or "USE" or "SIMUL" or "SIMULATION" or "SIM" => true, "0" or "FALSE" or "OFF" or "NO" or "ONLINE" or "LIVE" or "REAL" => false, _ => throw new InvalidDataExce |
-| 1034 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"JHMI_INTERFACE save blocked. {nickName}/{fieldName} must be 1/0 or ON/OFF.") |
-| 1034 | throw | 예외를 발생/전달합니다: throw new InvalidDataException($"JHMI_INTERFACE save blocked. {nickName}/{fieldName} must be 1/0 or ON/OFF.") |
+| 1067 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim().ToUpperInvariant() |
+| 1067 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim() |
+| 1067 | return | 호출자에게 값 또는 제어를 반환합니다: return value.Trim().ToUpperInvariant() switch { "1" or "TRUE" or "ON" or "YES" or "USE" or "SIMUL" or "SIMULATION" or "SIM" => true, "0" or "FALSE" or "OFF" or "NO" or "ONLINE" or "LIVE" or "REAL" => false, _ => throw new InvalidD |
+| 1067 | switch-expression | 값별 결과식을 선택합니다: value.Trim().ToUpperInvariant() switch { "1" or "TRUE" or "ON" or "YES" or "USE" or "SIMUL" or "SIMULATION" or "SIM" => true, "0" or "FALSE" or "OFF" or "NO" or "ONLINE" or "LIVE" or "REAL" => false, _ => throw new InvalidDataExce |
+| 1071 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"JHMI_INTERFACE save blocked. {nickName}/{fieldName} must be 1/0 or ON/OFF.") |
+| 1071 | throw | 예외를 발생/전달합니다: throw new InvalidDataException($"JHMI_INTERFACE save blocked. {nickName}/{fieldName} must be 1/0 or ON/OFF.") |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ReadBool"]
- N0["L1030 switch-expression"]
+ N0["L1067 switch-expression"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ReadInt` · L1037–1045
+### MethodDeclaration `ReadInt` · L1074–1082
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1037–1045](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1037-L1045)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1074–1082](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1074-L1082)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5599,43 +5680,43 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:352–352](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L352-L352) | ReadInt | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:407–407](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L407-L407) | ReadInt | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:926–926](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L926-L926) | ReadInt | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:331–331](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L331-L331) | ReadInt | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:386–386](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L386-L386) | ReadInt | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:963–963](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L963-L963) | ReadInt | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1039 | int.TryParse | resolved | bool int.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out int) |
-| 1039 | value.Trim | resolved | string string.Trim() |
-| 1041 | new InvalidDataException | resolved | System.IO.InvalidDataException.InvalidDataException(string?) |
+| 1076 | int.TryParse | resolved | bool int.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out int) |
+| 1076 | value.Trim | resolved | string string.Trim() |
+| 1078 | new InvalidDataException | resolved | System.IO.InvalidDataException.InvalidDataException(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1039 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: int.TryParse(value.Trim(), NumberStyles.Integer, CultureInfo.InvariantCulture, out var result) |
-| 1039 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim() |
-| 1039 | if | 조건에 따라 분기합니다: if (!int.TryParse(value.Trim(), NumberStyles.Integer, CultureInfo.InvariantCulture, out var result) &#124;&#124; result < 0) |
-| 1041 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"JHMI_INTERFACE save blocked. {nickName}/{fieldName} must be a non-negative integer.") |
-| 1041 | throw | 예외를 발생/전달합니다: throw new InvalidDataException($"JHMI_INTERFACE save blocked. {nickName}/{fieldName} must be a non-negative integer."); |
-| 1044 | return | 호출자에게 값 또는 제어를 반환합니다: return result; |
+| 1076 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: int.TryParse(value.Trim(), NumberStyles.Integer, CultureInfo.InvariantCulture, out var result) |
+| 1076 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim() |
+| 1076 | if | 조건에 따라 분기합니다: if (!int.TryParse(value.Trim(), NumberStyles.Integer, CultureInfo.InvariantCulture, out var result) &#124;&#124; result < 0) |
+| 1078 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"JHMI_INTERFACE save blocked. {nickName}/{fieldName} must be a non-negative integer.") |
+| 1078 | throw | 예외를 발생/전달합니다: throw new InvalidDataException($"JHMI_INTERFACE save blocked. {nickName}/{fieldName} must be a non-negative integer."); |
+| 1081 | return | 호출자에게 값 또는 제어를 반환합니다: return result; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ReadInt"]
- N0["L1039 if"]
+ N0["L1076 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `NormalizeTab` · L1047–1056
+### MethodDeclaration `NormalizeTab` · L1084–1093
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1047–1056](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1047-L1056)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1084–1093](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1084-L1093)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5654,43 +5735,44 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:232–232](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L232-L232) | NormalizeTab | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:298–298](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L298-L298) | NormalizeTab | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:226–226](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L226-L226) | NormalizeTab | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:277–277](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L277-L277) | NormalizeTab | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:609–609](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L609-L609) | NormalizeTab | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1049 | tab.Trim().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
-| 1049 | tab.Trim | resolved | string string.Trim() |
+| 1086 | tab.Trim().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
+| 1086 | tab.Trim | resolved | string string.Trim() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1049 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tab.Trim().ToUpperInvariant() |
-| 1049 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tab.Trim() |
-| 1049 | local-declaration | 지역 변수를 선언합니다: var normalized = tab.Trim().ToUpperInvariant(); |
-| 1049 | variable-initializer | 변수의 초기값을 지정합니다: normalized = tab.Trim().ToUpperInvariant() |
-| 1050 | if | 조건에 따라 분기합니다: if (normalized == "POSITION") |
-| 1052 | return | 호출자에게 값 또는 제어를 반환합니다: return "OPTION"; |
-| 1055 | conditional-expression | 조건에 따라 결과식을 선택합니다: normalized is "OPTION" or "INTERFACE" or "IO" or "MOTOR" or "ALARM" ? normalized : "OPTION" |
-| 1055 | return | 호출자에게 값 또는 제어를 반환합니다: return normalized is "OPTION" or "INTERFACE" or "IO" or "MOTOR" or "ALARM" ? normalized : "OPTION"; |
+| 1086 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tab.Trim().ToUpperInvariant() |
+| 1086 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tab.Trim() |
+| 1086 | local-declaration | 지역 변수를 선언합니다: var normalized = tab.Trim().ToUpperInvariant(); |
+| 1086 | variable-initializer | 변수의 초기값을 지정합니다: normalized = tab.Trim().ToUpperInvariant() |
+| 1087 | if | 조건에 따라 분기합니다: if (normalized == "POSITION") |
+| 1089 | return | 호출자에게 값 또는 제어를 반환합니다: return "OPTION"; |
+| 1092 | conditional-expression | 조건에 따라 결과식을 선택합니다: normalized is "OPTION" or "INTERFACE" or "IO" or "MOTOR" or "ALARM" ? normalized : "OPTION" |
+| 1092 | return | 호출자에게 값 또는 제어를 반환합니다: return normalized is "OPTION" or "INTERFACE" or "IO" or "MOTOR" or "ALARM" ? normalized : "OPTION"; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["NormalizeTab"]
- N0["L1050 if"]
+ N0["L1087 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `NormalizeGroup` · L1058–1067
+### MethodDeclaration `NormalizeGroup` · L1095–1104
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1058–1067](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1058-L1067)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1095–1104](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1095-L1104)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5710,31 +5792,31 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:241–241](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L241-L241) | NormalizeGroup | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:595–595](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L595-L595) | NormalizeGroup | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1060 | NormalizeSettingText | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.NormalizeSettingText(string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1069 |
-| 1066 | groups.Any | resolved | bool System.Collections.Generic.IEnumerable<string>.Any<string>(System.Func<string, bool>) |
+| 1097 | NormalizeSettingText | resolved | string Drilling.UI.Menu.Menus.CMenuSetting.NormalizeSettingText(string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1106 |
+| 1103 | groups.Any | resolved | bool System.Collections.Generic.IEnumerable<string>.Any<string>(System.Func<string, bool>) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1060 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeSettingText(group, "ALL") |
-| 1060 | local-declaration | 지역 변수를 선언합니다: var normalized = NormalizeSettingText(group, "ALL"); |
-| 1060 | variable-initializer | 변수의 초기값을 지정합니다: normalized = NormalizeSettingText(group, "ALL") |
-| 1066 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: groups.Any(MatchesItem) |
-| 1066 | conditional-expression | 조건에 따라 결과식을 선택합니다: groups.Any(MatchesItem) ? normalized : "ALL" |
-| 1066 | return | 호출자에게 값 또는 제어를 반환합니다: return groups.Any(MatchesItem) ? normalized : "ALL"; |
+| 1097 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeSettingText(group, "ALL") |
+| 1097 | local-declaration | 지역 변수를 선언합니다: var normalized = NormalizeSettingText(group, "ALL"); |
+| 1097 | variable-initializer | 변수의 초기값을 지정합니다: normalized = NormalizeSettingText(group, "ALL") |
+| 1103 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: groups.Any(MatchesItem) |
+| 1103 | conditional-expression | 조건에 따라 결과식을 선택합니다: groups.Any(MatchesItem) ? normalized : "ALL" |
+| 1103 | return | 호출자에게 값 또는 제어를 반환합니다: return groups.Any(MatchesItem) ? normalized : "ALL"; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `MatchesItem` · L1061–1064
+### LocalFunctionStatement `MatchesItem` · L1098–1101
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1061–1064](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1061-L1064)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1098–1101](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1098-L1101)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5755,20 +5837,20 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1063 | item.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 1100 | item.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1063 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: item.Equals(normalized, StringComparison.OrdinalIgnoreCase) |
-| 1063 | return | 호출자에게 값 또는 제어를 반환합니다: return item.Equals(normalized, StringComparison.OrdinalIgnoreCase); |
+| 1100 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: item.Equals(normalized, StringComparison.OrdinalIgnoreCase) |
+| 1100 | return | 호출자에게 값 또는 제어를 반환합니다: return item.Equals(normalized, StringComparison.OrdinalIgnoreCase); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `NormalizeSettingText` · L1069–1072
+### MethodDeclaration `NormalizeSettingText` · L1106–1109
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1069–1072](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1069-L1072)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1106–1109](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1106-L1109)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5788,34 +5870,34 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:648–648](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L648-L648) | NormalizeSettingText | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:648–648](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L648-L648) | NormalizeSettingText | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:688–688](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L688-L688) | NormalizeSettingText | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1060–1060](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1060-L1060) | NormalizeSettingText | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:685–685](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L685-L685) | NormalizeSettingText | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:685–685](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L685-L685) | NormalizeSettingText | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:725–725](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L725-L725) | NormalizeSettingText | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1097–1097](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1097-L1097) | NormalizeSettingText | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1071 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
-| 1071 | value.Trim().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
-| 1071 | value.Trim | resolved | string string.Trim() |
+| 1108 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
+| 1108 | value.Trim().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
+| 1108 | value.Trim | resolved | string string.Trim() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1071 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(value) |
-| 1071 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim().ToUpperInvariant() |
-| 1071 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim() |
-| 1071 | conditional-expression | 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(value) ? defaultValue : value.Trim().ToUpperInvariant() |
-| 1071 | return | 호출자에게 값 또는 제어를 반환합니다: return string.IsNullOrWhiteSpace(value) ? defaultValue : value.Trim().ToUpperInvariant(); |
+| 1108 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(value) |
+| 1108 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim().ToUpperInvariant() |
+| 1108 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim() |
+| 1108 | conditional-expression | 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(value) ? defaultValue : value.Trim().ToUpperInvariant() |
+| 1108 | return | 호출자에게 값 또는 제어를 반환합니다: return string.IsNullOrWhiteSpace(value) ? defaultValue : value.Trim().ToUpperInvariant(); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `NormalizeUnit` · L1074–1077
+### MethodDeclaration `NormalizeUnit` · L1111–1114
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1074–1077](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1074-L1077)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1111–1114](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1111-L1114)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5834,27 +5916,27 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:691–691](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L691-L691) | NormalizeUnit | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:728–728](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L728-L728) | NormalizeUnit | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1076 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
+| 1113 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1076 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(unit) |
-| 1076 | conditional-expression | 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(unit) ? "-" : unit |
-| 1076 | return | 호출자에게 값 또는 제어를 반환합니다: return string.IsNullOrWhiteSpace(unit) ? "-" : unit; |
+| 1113 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(unit) |
+| 1113 | conditional-expression | 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(unit) ? "-" : unit |
+| 1113 | return | 호출자에게 값 또는 제어를 반환합니다: return string.IsNullOrWhiteSpace(unit) ? "-" : unit; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `NormalizeSettingUnit` · L1079–1082
+### MethodDeclaration `NormalizeSettingUnit` · L1116–1119
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1079–1082](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1079-L1082)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1116–1119](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1116-L1119)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5873,20 +5955,20 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:472–472](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L472-L472) | NormalizeSettingUnit | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:451–451](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L451-L451) | NormalizeSettingUnit | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1081 | conditional-expression | 조건에 따라 결과식을 선택합니다: unit == "-" ? "" : unit |
-| 1081 | return | 호출자에게 값 또는 제어를 반환합니다: return unit == "-" ? "" : unit; |
+| 1118 | conditional-expression | 조건에 따라 결과식을 선택합니다: unit == "-" ? "" : unit |
+| 1118 | return | 호출자에게 값 또는 제어를 반환합니다: return unit == "-" ? "" : unit; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `GetValueState` · L1084–1088
+### MethodDeclaration `GetValueState` · L1121–1125
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1084–1088](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1084-L1088)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1121–1125](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1121-L1125)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5905,31 +5987,31 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:694–694](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L694-L694) | GetValueState | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:731–731](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L731-L731) | GetValueState | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1086 | value.Trim().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
-| 1086 | value.Trim | resolved | string string.Trim() |
+| 1123 | value.Trim().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
+| 1123 | value.Trim | resolved | string string.Trim() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1086 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim().ToUpperInvariant() |
-| 1086 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim() |
-| 1086 | local-declaration | 지역 변수를 선언합니다: var normalized = value.Trim().ToUpperInvariant(); |
-| 1086 | variable-initializer | 변수의 초기값을 지정합니다: normalized = value.Trim().ToUpperInvariant() |
-| 1087 | conditional-expression | 조건에 따라 결과식을 선택합니다: normalized is "ON" or "OFF" or "TRUE" or "FALSE" ? "Accent" : "Normal" |
-| 1087 | return | 호출자에게 값 또는 제어를 반환합니다: return normalized is "ON" or "OFF" or "TRUE" or "FALSE" ? "Accent" : "Normal"; |
+| 1123 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim().ToUpperInvariant() |
+| 1123 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim() |
+| 1123 | local-declaration | 지역 변수를 선언합니다: var normalized = value.Trim().ToUpperInvariant(); |
+| 1123 | variable-initializer | 변수의 초기값을 지정합니다: normalized = value.Trim().ToUpperInvariant() |
+| 1124 | conditional-expression | 조건에 따라 결과식을 선택합니다: normalized is "ON" or "OFF" or "TRUE" or "FALSE" ? "Accent" : "Normal" |
+| 1124 | return | 호출자에게 값 또는 제어를 반환합니다: return normalized is "ON" or "OFF" or "TRUE" or "FALSE" ? "Accent" : "Normal"; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ToSection` · L1090–1100
+### MethodDeclaration `ToSection` · L1127–1137
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1090–1100](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1090-L1100)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1127–1137](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1127-L1137)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5948,40 +6030,40 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:233–233](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L233-L233) | ToSection | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:469–469](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L469-L469) | ToSection | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:546–546](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L546-L546) | ToSection | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:227–227](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L227-L227) | ToSection | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:448–448](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L448-L448) | ToSection | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:525–525](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L525-L525) | ToSection | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1092 | tab.Trim().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
-| 1092 | tab.Trim | resolved | string string.Trim() |
+| 1129 | tab.Trim().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
+| 1129 | tab.Trim | resolved | string string.Trim() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1092 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tab.Trim().ToUpperInvariant() |
-| 1092 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tab.Trim() |
-| 1092 | return | 호출자에게 값 또는 제어를 반환합니다: return tab.Trim().ToUpperInvariant() switch { "INTERFACE" => EN_SETTING_TAB.Interface, "IO" => EN_SETTING_TAB.Io, "MOTOR" => EN_SETTING_TAB.Motor, "ALARM" => EN_SETTING_TAB.Alarm, _ => EN_SETTING_TAB.Option }; |
-| 1092 | switch-expression | 값별 결과식을 선택합니다: tab.Trim().ToUpperInvariant() switch { "INTERFACE" => EN_SETTING_TAB.Interface, "IO" => EN_SETTING_TAB.Io, "MOTOR" => EN_SETTING_TAB.Motor, "ALARM" => EN_SETTING_TAB.Alarm, _ => EN_SETTING_TAB.Option } |
+| 1129 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tab.Trim().ToUpperInvariant() |
+| 1129 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tab.Trim() |
+| 1129 | return | 호출자에게 값 또는 제어를 반환합니다: return tab.Trim().ToUpperInvariant() switch { "INTERFACE" => EN_SETTING_TAB.Interface, "IO" => EN_SETTING_TAB.Io, "MOTOR" => EN_SETTING_TAB.Motor, "ALARM" => EN_SETTING_TAB.Alarm, _ => EN_SETTING_TAB.Option }; |
+| 1129 | switch-expression | 값별 결과식을 선택합니다: tab.Trim().ToUpperInvariant() switch { "INTERFACE" => EN_SETTING_TAB.Interface, "IO" => EN_SETTING_TAB.Io, "MOTOR" => EN_SETTING_TAB.Motor, "ALARM" => EN_SETTING_TAB.Alarm, _ => EN_SETTING_TAB.Option } |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ToSection"]
- N0["L1092 switch-expression"]
+ N0["L1129 switch-expression"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ToTabText` · L1102–1108
+### MethodDeclaration `ToTabText` · L1139–1145
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1102–1108](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1102-L1108)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1139–1145](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1139-L1145)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6000,40 +6082,40 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:229–229](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L229-L229) | ToTabText | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:667–667](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L667-L667) | ToTabText | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:845–845](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L845-L845) | ToTabText | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:238–238](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L238-L238) | ToTabText | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:704–704](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L704-L704) | ToTabText | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:882–882](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L882-L882) | ToTabText | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1107 | section.ToString().ToUpperInvariant | unresolved | None |
-| 1107 | section.ToString | unresolved | None |
+| 1144 | section.ToString().ToUpperInvariant | unresolved | None |
+| 1144 | section.ToString | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1104 | return | 호출자에게 값 또는 제어를 반환합니다: return section switch { EN_SETTING_TAB.Io => "IO", _ => section.ToString().ToUpperInvariant()}; |
-| 1104 | switch-expression | 값별 결과식을 선택합니다: section switch { EN_SETTING_TAB.Io => "IO", _ => section.ToString().ToUpperInvariant()} |
-| 1107 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: section.ToString().ToUpperInvariant() |
-| 1107 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: section.ToString() |
+| 1141 | return | 호출자에게 값 또는 제어를 반환합니다: return section switch { EN_SETTING_TAB.Io => "IO", _ => section.ToString().ToUpperInvariant()}; |
+| 1141 | switch-expression | 값별 결과식을 선택합니다: section switch { EN_SETTING_TAB.Io => "IO", _ => section.ToString().ToUpperInvariant()} |
+| 1144 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: section.ToString().ToUpperInvariant() |
+| 1144 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: section.ToString() |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ToTabText"]
- N0["L1104 switch-expression"]
+ N0["L1141 switch-expression"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `GetDefaultGroup` · L1110–1113
+### MethodDeclaration `GetDefaultGroup` · L1147–1150
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1110–1113](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1110-L1113)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1147–1150](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1147-L1150)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6046,26 +6128,26 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:300–300](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L300-L300) | GetDefaultGroup | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:279–279](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L279-L279) | GetDefaultGroup | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1112 | return | 호출자에게 값 또는 제어를 반환합니다: return "ALL"; |
+| 1149 | return | 호출자에게 값 또는 제어를 반환합니다: return "ALL"; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `DisplayName` · L1118–1118
+### PropertyDeclaration `DisplayName` · L1155–1155
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1118–1118](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1118-L1118)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1155–1155](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1155-L1155)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_TAB.DisplayName |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43563:RecordDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45532:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -6073,20 +6155,20 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1118 | conditional-expression | 조건에 따라 결과식을 선택합니다: Name == "OPTION" ? "COMMON" : Name |
+| 1155 | conditional-expression | 조건에 따라 결과식을 선택합니다: Name == "OPTION" ? "COMMON" : Name |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `VisionFlipOptions` · L1124–1124
+### FieldDeclaration `VisionFlipOptions` · L1161–1161
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1124–1124](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1124-L1124)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1161–1161](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1161-L1161)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.VisionFlipOptions |
 | 접근/수식자 | Private / private, static, readonly |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<string> |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -6094,20 +6176,20 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1124 | variable-initializer | 변수의 초기값을 지정합니다: VisionFlipOptions = ["OFF", "ON"] |
+| 1161 | variable-initializer | 변수의 초기값을 지정합니다: VisionFlipOptions = ["OFF", "ON"] |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `SignOptions` · L1125–1125
+### FieldDeclaration `SignOptions` · L1162–1162
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1125–1125](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1125-L1125)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1162–1162](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1162-L1162)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.SignOptions |
 | 접근/수식자 | Private / private, static, readonly |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<string> |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -6115,20 +6197,20 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1125 | variable-initializer | 변수의 초기값을 지정합니다: SignOptions = ["-1", "1"] |
+| 1162 | variable-initializer | 변수의 초기값을 지정합니다: SignOptions = ["-1", "1"] |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `NumericBooleanOptions` · L1126–1126
+### FieldDeclaration `NumericBooleanOptions` · L1163–1163
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1126–1126](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1126-L1126)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1163–1163](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1163-L1163)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.NumericBooleanOptions |
 | 접근/수식자 | Private / private, static, readonly |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<string> |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -6136,80 +6218,80 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1126 | variable-initializer | 변수의 초기값을 지정합니다: NumericBooleanOptions = ["0", "1"] |
+| 1163 | variable-initializer | 변수의 초기값을 지정합니다: NumericBooleanOptions = ["0", "1"] |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `_originalValue` · L1127–1127
+### FieldDeclaration `_originalValue` · L1164–1164
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1127–1127](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1127-L1127)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1164–1164](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1164-L1164)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW._originalValue |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `_originalValueState` · L1128–1128
+### FieldDeclaration `_originalValueState` · L1165–1165
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1128–1128](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1128-L1128)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1165–1165](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1165-L1165)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW._originalValueState |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `_value` · L1129–1129
+### FieldDeclaration `_value` · L1166–1166
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1129–1129](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1129-L1129)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1166–1166](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1166-L1166)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW._value |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `_valueState` · L1130–1130
+### FieldDeclaration `_valueState` · L1167–1167
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1130–1130](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1130-L1130)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1167–1167](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1167-L1167)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW._valueState |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### ConstructorDeclaration `.ctor` · L1131–1162
+### ConstructorDeclaration `.ctor` · L1168–1199
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1131–1162](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1131-L1162)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1168–1199](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1168-L1199)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ST_SYSTEM_PARAMETER_ROW(string, string, string, string, string, bool, string, string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, double, double) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 입력 계약:
 
@@ -6232,129 +6314,129 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:687–700](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L687-L700) | new ST_SYSTEM_PARAMETER_ROW | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:724–737](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L724-L737) | new ST_SYSTEM_PARAMETER_ROW | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1151 | ParseHeadNo | resolved | int Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ParseHeadNo(string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1336 |
-| 1157 | NormalizeVisionFlipDisplay | resolved | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.NormalizeVisionFlipDisplay(string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1331 |
+| 1188 | ParseHeadNo | resolved | int Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ParseHeadNo(string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1373 |
+| 1194 | NormalizeVisionFlipDisplay | resolved | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.NormalizeVisionFlipDisplay(string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1368 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1146 | assignment | 값을 대상에 대입합니다: Group = group |
-| 1147 | assignment | 값을 대상에 대입합니다: Parameter = parameter |
-| 1148 | assignment | 값을 대상에 대입합니다: Unit = unit |
-| 1149 | assignment | 값을 대상에 대입합니다: Description = description |
-| 1150 | assignment | 값을 대상에 대입합니다: Key = key |
-| 1151 | assignment | 값을 대상에 대입합니다: HeadNo = ParseHeadNo(key) |
-| 1151 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ParseHeadNo(key) |
-| 1152 | assignment | 값을 대상에 대입합니다: HeadFilter = HeadNo > 0 ? $"H{HeadNo:00}" : "" |
-| 1152 | conditional-expression | 조건에 따라 결과식을 선택합니다: HeadNo > 0 ? $"H{HeadNo:00}" : "" |
-| 1153 | assignment | 값을 대상에 대입합니다: DefaultValue = defaultValue |
-| 1154 | assignment | 값을 대상에 대입합니다: DataType = dataType |
-| 1155 | assignment | 값을 대상에 대입합니다: Min = min |
-| 1156 | assignment | 값을 대상에 대입합니다: Max = max |
-| 1157 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeVisionFlipDisplay(value) |
-| 1157 | conditional-expression | 조건에 따라 결과식을 선택합니다: IsVisionFlipOption ? NormalizeVisionFlipDisplay(value) : value |
-| 1157 | local-declaration | 지역 변수를 선언합니다: var displayValue = IsVisionFlipOption ? NormalizeVisionFlipDisplay(value) : value; |
-| 1157 | variable-initializer | 변수의 초기값을 지정합니다: displayValue = IsVisionFlipOption ? NormalizeVisionFlipDisplay(value) : value |
-| 1158 | assignment | 값을 대상에 대입합니다: _value = displayValue |
-| 1159 | assignment | 값을 대상에 대입합니다: _originalValue = displayValue |
-| 1160 | assignment | 값을 대상에 대입합니다: _valueState = isModified ? "Warn" : valueState |
-| 1160 | conditional-expression | 조건에 따라 결과식을 선택합니다: isModified ? "Warn" : valueState |
-| 1161 | assignment | 값을 대상에 대입합니다: _originalValueState = valueState |
+| 1183 | assignment | 값을 대상에 대입합니다: Group = group |
+| 1184 | assignment | 값을 대상에 대입합니다: Parameter = parameter |
+| 1185 | assignment | 값을 대상에 대입합니다: Unit = unit |
+| 1186 | assignment | 값을 대상에 대입합니다: Description = description |
+| 1187 | assignment | 값을 대상에 대입합니다: Key = key |
+| 1188 | assignment | 값을 대상에 대입합니다: HeadNo = ParseHeadNo(key) |
+| 1188 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ParseHeadNo(key) |
+| 1189 | assignment | 값을 대상에 대입합니다: HeadFilter = HeadNo > 0 ? $"H{HeadNo:00}" : "" |
+| 1189 | conditional-expression | 조건에 따라 결과식을 선택합니다: HeadNo > 0 ? $"H{HeadNo:00}" : "" |
+| 1190 | assignment | 값을 대상에 대입합니다: DefaultValue = defaultValue |
+| 1191 | assignment | 값을 대상에 대입합니다: DataType = dataType |
+| 1192 | assignment | 값을 대상에 대입합니다: Min = min |
+| 1193 | assignment | 값을 대상에 대입합니다: Max = max |
+| 1194 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeVisionFlipDisplay(value) |
+| 1194 | conditional-expression | 조건에 따라 결과식을 선택합니다: IsVisionFlipOption ? NormalizeVisionFlipDisplay(value) : value |
+| 1194 | local-declaration | 지역 변수를 선언합니다: var displayValue = IsVisionFlipOption ? NormalizeVisionFlipDisplay(value) : value; |
+| 1194 | variable-initializer | 변수의 초기값을 지정합니다: displayValue = IsVisionFlipOption ? NormalizeVisionFlipDisplay(value) : value |
+| 1195 | assignment | 값을 대상에 대입합니다: _value = displayValue |
+| 1196 | assignment | 값을 대상에 대입합니다: _originalValue = displayValue |
+| 1197 | assignment | 값을 대상에 대입합니다: _valueState = isModified ? "Warn" : valueState |
+| 1197 | conditional-expression | 조건에 따라 결과식을 선택합니다: isModified ? "Warn" : valueState |
+| 1198 | assignment | 값을 대상에 대입합니다: _originalValueState = valueState |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `Group` · L1164–1164
+### PropertyDeclaration `Group` · L1201–1201
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1164–1164](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1164-L1164)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1201–1201](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1201-L1201)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Group |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_Group` · L1164–1164
+### GetAccessorDeclaration `get_Group` · L1201–1201
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1164–1164](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1164-L1164)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1201–1201](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1201-L1201)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Group.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `Parameter` · L1165–1165
+### PropertyDeclaration `Parameter` · L1202–1202
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1165–1165](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1165-L1165)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1202–1202](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1202-L1202)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Parameter |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_Parameter` · L1165–1165
+### GetAccessorDeclaration `get_Parameter` · L1202–1202
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1165–1165](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1165-L1165)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1202–1202](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1202-L1202)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Parameter.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `Value` · L1167–1187
+### PropertyDeclaration `Value` · L1204–1224
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1167–1187](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1167-L1187)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1204–1224](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1204-L1224)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Value |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_Value` · L1169–1172
+### GetAccessorDeclaration `get_Value` · L1206–1209
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1169–1172](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1169-L1172)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1206–1209](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1206-L1209)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Value.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -6362,20 +6444,20 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1171 | return | 호출자에게 값 또는 제어를 반환합니다: return _value; |
+| 1208 | return | 호출자에게 값 또는 제어를 반환합니다: return _value; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### SetAccessorDeclaration `set_Value` · L1174–1186
+### SetAccessorDeclaration `set_Value` · L1211–1223
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1174–1186](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1174-L1186)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1211–1223](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1211-L1223)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Value.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 입력 계약:
 
@@ -6389,280 +6471,280 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1176 | SetProperty | resolved | bool Drilling.UI.Menu.CBindingBase.SetProperty<string>(ref string, string, string?) · Drilling.UI/Menu/CBindingBase.cs:791 |
-| 1182 | OnPropertyChanged | resolved | void Drilling.UI.Menu.CBindingBase.OnPropertyChanged(string?) · Drilling.UI/Menu/CBindingBase.cs:815 |
-| 1182 | nameof | unresolved | None |
-| 1183 | OnPropertyChanged | resolved | void Drilling.UI.Menu.CBindingBase.OnPropertyChanged(string?) · Drilling.UI/Menu/CBindingBase.cs:815 |
-| 1183 | nameof | unresolved | None |
-| 1184 | OnPropertyChanged | resolved | void Drilling.UI.Menu.CBindingBase.OnPropertyChanged(string?) · Drilling.UI/Menu/CBindingBase.cs:815 |
-| 1184 | nameof | unresolved | None |
-| 1185 | OnPropertyChanged | resolved | void Drilling.UI.Menu.CBindingBase.OnPropertyChanged(string?) · Drilling.UI/Menu/CBindingBase.cs:815 |
-| 1185 | nameof | unresolved | None |
+| 1213 | SetProperty | resolved | bool Drilling.UI.Menu.CBindingBase.SetProperty<string>(ref string, string, string?) · Drilling.UI/Menu/CBindingBase.cs:795 |
+| 1219 | OnPropertyChanged | resolved | void Drilling.UI.Menu.CBindingBase.OnPropertyChanged(string?) · Drilling.UI/Menu/CBindingBase.cs:819 |
+| 1219 | nameof | unresolved | None |
+| 1220 | OnPropertyChanged | resolved | void Drilling.UI.Menu.CBindingBase.OnPropertyChanged(string?) · Drilling.UI/Menu/CBindingBase.cs:819 |
+| 1220 | nameof | unresolved | None |
+| 1221 | OnPropertyChanged | resolved | void Drilling.UI.Menu.CBindingBase.OnPropertyChanged(string?) · Drilling.UI/Menu/CBindingBase.cs:819 |
+| 1221 | nameof | unresolved | None |
+| 1222 | OnPropertyChanged | resolved | void Drilling.UI.Menu.CBindingBase.OnPropertyChanged(string?) · Drilling.UI/Menu/CBindingBase.cs:819 |
+| 1222 | nameof | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1176 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetProperty(ref _value, value) |
-| 1176 | if | 조건에 따라 분기합니다: if (!SetProperty(ref _value, value)) |
-| 1178 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 1181 | assignment | 값을 대상에 대입합니다: ValueState = IsModified ? "Warn" : _originalValueState |
-| 1181 | conditional-expression | 조건에 따라 결과식을 선택합니다: IsModified ? "Warn" : _originalValueState |
-| 1182 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: OnPropertyChanged(nameof(IsModified)) |
-| 1182 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(IsModified) |
-| 1183 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: OnPropertyChanged(nameof(ModifiedText)) |
-| 1183 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(ModifiedText) |
-| 1184 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: OnPropertyChanged(nameof(ModifiedBrush)) |
-| 1184 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(ModifiedBrush) |
-| 1185 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: OnPropertyChanged(nameof(ColorBrush)) |
-| 1185 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(ColorBrush) |
+| 1213 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetProperty(ref _value, value) |
+| 1213 | if | 조건에 따라 분기합니다: if (!SetProperty(ref _value, value)) |
+| 1215 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 1218 | assignment | 값을 대상에 대입합니다: ValueState = IsModified ? "Warn" : _originalValueState |
+| 1218 | conditional-expression | 조건에 따라 결과식을 선택합니다: IsModified ? "Warn" : _originalValueState |
+| 1219 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: OnPropertyChanged(nameof(IsModified)) |
+| 1219 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(IsModified) |
+| 1220 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: OnPropertyChanged(nameof(ModifiedText)) |
+| 1220 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(ModifiedText) |
+| 1221 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: OnPropertyChanged(nameof(ModifiedBrush)) |
+| 1221 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(ModifiedBrush) |
+| 1222 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: OnPropertyChanged(nameof(ColorBrush)) |
+| 1222 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(ColorBrush) |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["set_Value"]
- N0["L1176 if"]
+ N0["L1213 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `Unit` · L1189–1189
+### PropertyDeclaration `Unit` · L1226–1226
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1189–1189](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1189-L1189)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1226–1226](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1226-L1226)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Unit |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_Unit` · L1189–1189
+### GetAccessorDeclaration `get_Unit` · L1226–1226
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1189–1189](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1189-L1189)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1226–1226](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1226-L1226)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Unit.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `Description` · L1190–1190
+### PropertyDeclaration `Description` · L1227–1227
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1190–1190](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1190-L1190)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1227–1227](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1227-L1227)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Description |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_Description` · L1190–1190
+### GetAccessorDeclaration `get_Description` · L1227–1227
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1190–1190](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1190-L1190)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1227–1227](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1227-L1227)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Description.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `Key` · L1191–1191
+### PropertyDeclaration `Key` · L1228–1228
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1191–1191](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1191-L1191)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1228–1228](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1228-L1228)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Key |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_Key` · L1191–1191
+### GetAccessorDeclaration `get_Key` · L1228–1228
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1191–1191](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1191-L1191)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1228–1228](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1228-L1228)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Key.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `HeadNo` · L1192–1192
+### PropertyDeclaration `HeadNo` · L1229–1229
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1192–1192](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1192-L1192)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1229–1229](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1229-L1229)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.HeadNo |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_HeadNo` · L1192–1192
+### GetAccessorDeclaration `get_HeadNo` · L1229–1229
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1192–1192](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1192-L1192)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1229–1229](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1229-L1229)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.HeadNo.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | int |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `HeadFilter` · L1193–1193
+### PropertyDeclaration `HeadFilter` · L1230–1230
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1193–1193](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1193-L1193)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1230–1230](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1230-L1230)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.HeadFilter |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_HeadFilter` · L1193–1193
+### GetAccessorDeclaration `get_HeadFilter` · L1230–1230
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1193–1193](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1193-L1193)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1230–1230](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1230-L1230)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.HeadFilter.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `DefaultValue` · L1194–1194
+### PropertyDeclaration `DefaultValue` · L1231–1231
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1194–1194](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1194-L1194)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1231–1231](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1231-L1231)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.DefaultValue |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_DefaultValue` · L1194–1194
+### GetAccessorDeclaration `get_DefaultValue` · L1231–1231
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1194–1194](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1194-L1194)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1231–1231](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1231-L1231)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.DefaultValue.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `DataType` · L1195–1195
+### PropertyDeclaration `DataType` · L1232–1232
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1195–1195](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1195-L1195)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1232–1232](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1232-L1232)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Managers.EN_RECIPE_DATA_TYPE Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.DataType |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.Common.Managers.EN_RECIPE_DATA_TYPE |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_DataType` · L1195–1195
+### GetAccessorDeclaration `get_DataType` · L1232–1232
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1195–1195](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1195-L1195)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1232–1232](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1232-L1232)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Managers.EN_RECIPE_DATA_TYPE Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.DataType.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Drilling.Common.Managers.EN_RECIPE_DATA_TYPE |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `IsVisionFlipOption` · L1197–1203
+### PropertyDeclaration `IsVisionFlipOption` · L1234–1240
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1197–1203](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1197-L1203)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1234–1240](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1234-L1240)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.IsVisionFlipOption |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_IsVisionFlipOption` · L1199–1202
+### GetAccessorDeclaration `get_IsVisionFlipOption` · L1236–1239
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1199–1202](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1199-L1202)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1236–1239](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1236-L1239)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.IsVisionFlipOption.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -6670,46 +6752,46 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1201 | Key.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 1201 | Key.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 1201 | Key.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 1238 | Key.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 1238 | Key.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 1238 | Key.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1201 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Key.Equals("VisionXFlip", StringComparison.OrdinalIgnoreCase) |
-| 1201 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Key.Equals("VisionYFlip", StringComparison.OrdinalIgnoreCase) |
-| 1201 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Key.Equals("VisionXyFlip", StringComparison.OrdinalIgnoreCase) |
-| 1201 | return | 호출자에게 값 또는 제어를 반환합니다: return Key.Equals("VisionXFlip", StringComparison.OrdinalIgnoreCase) &#124;&#124; Key.Equals("VisionYFlip", StringComparison.OrdinalIgnoreCase) &#124;&#124; Key.Equals("VisionXyFlip", StringComparison.OrdinalIgnoreCase); |
+| 1238 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Key.Equals("VisionXFlip", StringComparison.OrdinalIgnoreCase) |
+| 1238 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Key.Equals("VisionYFlip", StringComparison.OrdinalIgnoreCase) |
+| 1238 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Key.Equals("VisionXyFlip", StringComparison.OrdinalIgnoreCase) |
+| 1238 | return | 호출자에게 값 또는 제어를 반환합니다: return Key.Equals("VisionXFlip", StringComparison.OrdinalIgnoreCase) &#124;&#124; Key.Equals("VisionYFlip", StringComparison.OrdinalIgnoreCase) &#124;&#124; Key.Equals("VisionXyFlip", StringComparison.OrdinalIgnoreCase); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `IsBoolean` · L1205–1211
+### PropertyDeclaration `IsBoolean` · L1242–1248
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1205–1211](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1205-L1211)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1242–1248](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1242-L1248)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.IsBoolean |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_IsBoolean` · L1207–1210
+### GetAccessorDeclaration `get_IsBoolean` · L1244–1247
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1207–1210](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1207-L1210)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1244–1247](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1244-L1247)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.IsBoolean.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -6717,20 +6799,20 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1209 | return | 호출자에게 값 또는 제어를 반환합니다: return DataType == EN_RECIPE_DATA_TYPE.Bool; |
+| 1246 | return | 호출자에게 값 또는 제어를 반환합니다: return DataType == EN_RECIPE_DATA_TYPE.Bool; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `IsColorSetting` · L1213–1213
+### PropertyDeclaration `IsColorSetting` · L1250–1250
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1213–1213](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1213-L1213)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1250–1250](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1250-L1250)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.IsColorSetting |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -6738,41 +6820,41 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1213 | CReviewResultLevelSettings.IsColorKey | resolved | bool Drilling.Common.Review.CReviewResultLevelSettings.IsColorKey(string?) · Drilling.Common/Review/CReviewResultLevelSettings.cs:89 |
+| 1250 | CReviewResultLevelSettings.IsColorKey | resolved | bool Drilling.Common.Review.CReviewResultLevelSettings.IsColorKey(string?) · Drilling.Common/Review/CReviewResultLevelSettings.cs:89 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1213 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewResultLevelSettings.IsColorKey(Key) |
+| 1250 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewResultLevelSettings.IsColorKey(Key) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `ColorBrush` · L1215–1236
+### PropertyDeclaration `ColorBrush` · L1252–1273
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1215–1236](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1215-L1236)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1252–1273](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1252-L1273)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Brush Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ColorBrush |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Brush |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_ColorBrush` · L1217–1235
+### GetAccessorDeclaration `get_ColorBrush` · L1254–1272
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1217–1235](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1217-L1235)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1254–1272](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1254-L1272)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Brush Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ColorBrush.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Brush |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -6780,70 +6862,70 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1226 | ColorConverter.ConvertFromString | unresolved | None |
-| 1226 | CReviewResultLevelSettings.NormalizeColor | resolved | string Drilling.Common.Review.CReviewResultLevelSettings.NormalizeColor(string) · Drilling.Common/Review/CReviewResultLevelSettings.cs:136 |
-| 1227 | new SolidColorBrush | unresolved | None |
-| 1228 | brush.Freeze | unresolved | None |
+| 1263 | ColorConverter.ConvertFromString | unresolved | None |
+| 1263 | CReviewResultLevelSettings.NormalizeColor | resolved | string Drilling.Common.Review.CReviewResultLevelSettings.NormalizeColor(string) · Drilling.Common/Review/CReviewResultLevelSettings.cs:136 |
+| 1264 | new SolidColorBrush | unresolved | None |
+| 1265 | brush.Freeze | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1219 | if | 조건에 따라 분기합니다: if (!IsColorSetting) |
-| 1221 | return | 호출자에게 값 또는 제어를 반환합니다: return Brushes.Transparent; |
-| 1224 | try | 예외 처리 범위입니다: try |
-| 1226 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ColorConverter.ConvertFromString(CReviewResultLevelSettings.NormalizeColor(Value)) |
-| 1226 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewResultLevelSettings.NormalizeColor(Value) |
-| 1226 | local-declaration | 지역 변수를 선언합니다: var color = (Color)ColorConverter.ConvertFromString(CReviewResultLevelSettings.NormalizeColor(Value)); |
-| 1226 | variable-initializer | 변수의 초기값을 지정합니다: color = (Color)ColorConverter.ConvertFromString(CReviewResultLevelSettings.NormalizeColor(Value)) |
-| 1227 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new SolidColorBrush(color) |
-| 1227 | local-declaration | 지역 변수를 선언합니다: var brush = new SolidColorBrush(color); |
-| 1227 | variable-initializer | 변수의 초기값을 지정합니다: brush = new SolidColorBrush(color) |
-| 1228 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: brush.Freeze() |
-| 1229 | return | 호출자에게 값 또는 제어를 반환합니다: return brush; |
-| 1231 | catch | 지정 예외를 처리합니다: catch (Exception) |
-| 1233 | return | 호출자에게 값 또는 제어를 반환합니다: return Brushes.Transparent; |
+| 1256 | if | 조건에 따라 분기합니다: if (!IsColorSetting) |
+| 1258 | return | 호출자에게 값 또는 제어를 반환합니다: return Brushes.Transparent; |
+| 1261 | try | 예외 처리 범위입니다: try |
+| 1263 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ColorConverter.ConvertFromString(CReviewResultLevelSettings.NormalizeColor(Value)) |
+| 1263 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewResultLevelSettings.NormalizeColor(Value) |
+| 1263 | local-declaration | 지역 변수를 선언합니다: var color = (Color)ColorConverter.ConvertFromString(CReviewResultLevelSettings.NormalizeColor(Value)); |
+| 1263 | variable-initializer | 변수의 초기값을 지정합니다: color = (Color)ColorConverter.ConvertFromString(CReviewResultLevelSettings.NormalizeColor(Value)) |
+| 1264 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new SolidColorBrush(color) |
+| 1264 | local-declaration | 지역 변수를 선언합니다: var brush = new SolidColorBrush(color); |
+| 1264 | variable-initializer | 변수의 초기값을 지정합니다: brush = new SolidColorBrush(color) |
+| 1265 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: brush.Freeze() |
+| 1266 | return | 호출자에게 값 또는 제어를 반환합니다: return brush; |
+| 1268 | catch | 지정 예외를 처리합니다: catch (Exception) |
+| 1270 | return | 호출자에게 값 또는 제어를 반환합니다: return Brushes.Transparent; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["get_ColorBrush"]
- N0["L1219 if"]
+ N0["L1256 if"]
  M -->|포함| N0
- N1["L1224 try"]
+ N1["L1261 try"]
  M -->|포함| N1
- N2["L1231 catch"]
+ N2["L1268 catch"]
  N1 -->|포함| N2
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `IsSign` · L1238–1244
+### PropertyDeclaration `IsSign` · L1275–1281
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1238–1244](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1238-L1244)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1275–1281](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1275-L1281)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.IsSign |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_IsSign` · L1240–1243
+### GetAccessorDeclaration `get_IsSign` · L1277–1280
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1240–1243](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1240-L1243)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1277–1280](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1277-L1280)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.IsSign.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -6851,42 +6933,42 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1242 | Unit.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 1279 | Unit.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1242 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Unit.Equals("sign", StringComparison.OrdinalIgnoreCase) |
-| 1242 | return | 호출자에게 값 또는 제어를 반환합니다: return Unit.Equals("sign", StringComparison.OrdinalIgnoreCase); |
+| 1279 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Unit.Equals("sign", StringComparison.OrdinalIgnoreCase) |
+| 1279 | return | 호출자에게 값 또는 제어를 반환합니다: return Unit.Equals("sign", StringComparison.OrdinalIgnoreCase); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `UsesSelectionEditor` · L1246–1252
+### PropertyDeclaration `UsesSelectionEditor` · L1283–1289
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1246–1252](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1246-L1252)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1283–1289](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1283-L1289)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.UsesSelectionEditor |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_UsesSelectionEditor` · L1248–1251
+### GetAccessorDeclaration `get_UsesSelectionEditor` · L1285–1288
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1248–1251](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1248-L1251)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1285–1288](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1285-L1288)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.UsesSelectionEditor.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -6894,35 +6976,35 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1250 | return | 호출자에게 값 또는 제어를 반환합니다: return IsVisionFlipOption &#124;&#124; IsBoolean &#124;&#124; IsSign; |
+| 1287 | return | 호출자에게 값 또는 제어를 반환합니다: return IsVisionFlipOption &#124;&#124; IsBoolean &#124;&#124; IsSign; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `ValueOptions` · L1254–1260
+### PropertyDeclaration `ValueOptions` · L1291–1297
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1254–1260](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1254-L1260)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1291–1297](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1291-L1297)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ValueOptions |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<string> |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_ValueOptions` · L1256–1259
+### GetAccessorDeclaration `get_ValueOptions` · L1293–1296
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1256–1259](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1256-L1259)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1293–1296](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1293-L1296)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ValueOptions.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<string> |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -6930,105 +7012,105 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1258 | CRunOptionSettings.IsKey | resolved | bool Drilling.Common.Managers.CRunOptionSettings.IsKey(string) · Drilling.Common/Managers/CSettingManager.cs:208 |
+| 1295 | CRunOptionSettings.IsKey | resolved | bool Drilling.Common.Managers.CRunOptionSettings.IsKey(string) · Drilling.Common/Managers/CSettingManager.cs:203 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1258 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CRunOptionSettings.IsKey(Key) |
-| 1258 | conditional-expression | 조건에 따라 결과식을 선택합니다: IsSign ? SignOptions : IsBoolean && CRunOptionSettings.IsKey(Key) ? NumericBooleanOptions : UsesSelectionEditor ? VisionFlipOptions : [] |
-| 1258 | conditional-expression | 조건에 따라 결과식을 선택합니다: IsBoolean && CRunOptionSettings.IsKey(Key) ? NumericBooleanOptions : UsesSelectionEditor ? VisionFlipOptions : [] |
-| 1258 | conditional-expression | 조건에 따라 결과식을 선택합니다: UsesSelectionEditor ? VisionFlipOptions : [] |
-| 1258 | return | 호출자에게 값 또는 제어를 반환합니다: return IsSign ? SignOptions : IsBoolean && CRunOptionSettings.IsKey(Key) ? NumericBooleanOptions : UsesSelectionEditor ? VisionFlipOptions : []; |
+| 1295 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CRunOptionSettings.IsKey(Key) |
+| 1295 | conditional-expression | 조건에 따라 결과식을 선택합니다: IsSign ? SignOptions : IsBoolean && CRunOptionSettings.IsKey(Key) ? NumericBooleanOptions : UsesSelectionEditor ? VisionFlipOptions : [] |
+| 1295 | conditional-expression | 조건에 따라 결과식을 선택합니다: IsBoolean && CRunOptionSettings.IsKey(Key) ? NumericBooleanOptions : UsesSelectionEditor ? VisionFlipOptions : [] |
+| 1295 | conditional-expression | 조건에 따라 결과식을 선택합니다: UsesSelectionEditor ? VisionFlipOptions : [] |
+| 1295 | return | 호출자에게 값 또는 제어를 반환합니다: return IsSign ? SignOptions : IsBoolean && CRunOptionSettings.IsKey(Key) ? NumericBooleanOptions : UsesSelectionEditor ? VisionFlipOptions : []; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `Min` · L1262–1262
+### PropertyDeclaration `Min` · L1299–1299
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1262–1262](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1262-L1262)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1299–1299](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1299-L1299)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Min |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | double |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_Min` · L1262–1262
+### GetAccessorDeclaration `get_Min` · L1299–1299
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1262–1262](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1262-L1262)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1299–1299](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1299-L1299)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Min.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | double |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `Max` · L1263–1263
+### PropertyDeclaration `Max` · L1300–1300
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1263–1263](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1263-L1263)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1300–1300](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1300-L1300)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Max |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | double |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_Max` · L1263–1263
+### GetAccessorDeclaration `get_Max` · L1300–1300
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1263–1263](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1263-L1263)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1300–1300](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1300-L1300)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.Max.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | double |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `OriginalValue` · L1265–1271
+### PropertyDeclaration `OriginalValue` · L1302–1308
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1265–1271](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1265-L1271)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1302–1308](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1302-L1308)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.OriginalValue |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_OriginalValue` · L1267–1270
+### GetAccessorDeclaration `get_OriginalValue` · L1304–1307
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1267–1270](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1267-L1270)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1304–1307](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1304-L1307)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.OriginalValue.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -7036,35 +7118,35 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1269 | return | 호출자에게 값 또는 제어를 반환합니다: return _originalValue; |
+| 1306 | return | 호출자에게 값 또는 제어를 반환합니다: return _originalValue; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `IsModified` · L1273–1279
+### PropertyDeclaration `IsModified` · L1310–1316
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1273–1279](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1273-L1279)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1310–1316](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1310-L1316)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.IsModified |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_IsModified` · L1275–1278
+### GetAccessorDeclaration `get_IsModified` · L1312–1315
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1275–1278](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1275-L1278)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1312–1315](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1312-L1315)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.IsModified.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -7072,46 +7154,46 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1277 | NormalizeValue(Value).Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 1277 | NormalizeValue | resolved | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.NormalizeValue(string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1326 |
-| 1277 | NormalizeValue | resolved | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.NormalizeValue(string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1326 |
+| 1314 | NormalizeValue(Value).Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 1314 | NormalizeValue | resolved | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.NormalizeValue(string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1363 |
+| 1314 | NormalizeValue | resolved | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.NormalizeValue(string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1363 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1277 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeValue(Value).Equals(NormalizeValue(_originalValue), StringComparison.OrdinalIgnoreCase) |
-| 1277 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeValue(Value) |
-| 1277 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeValue(_originalValue) |
-| 1277 | return | 호출자에게 값 또는 제어를 반환합니다: return !NormalizeValue(Value).Equals(NormalizeValue(_originalValue), StringComparison.OrdinalIgnoreCase); |
+| 1314 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeValue(Value).Equals(NormalizeValue(_originalValue), StringComparison.OrdinalIgnoreCase) |
+| 1314 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeValue(Value) |
+| 1314 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeValue(_originalValue) |
+| 1314 | return | 호출자에게 값 또는 제어를 반환합니다: return !NormalizeValue(Value).Equals(NormalizeValue(_originalValue), StringComparison.OrdinalIgnoreCase); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `ModifiedText` · L1281–1287
+### PropertyDeclaration `ModifiedText` · L1318–1324
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1281–1287](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1281-L1287)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1318–1324](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1318-L1324)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ModifiedText |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_ModifiedText` · L1283–1286
+### GetAccessorDeclaration `get_ModifiedText` · L1320–1323
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1283–1286](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1283-L1286)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1320–1323](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1320-L1323)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ModifiedText.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -7119,36 +7201,36 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1285 | conditional-expression | 조건에 따라 결과식을 선택합니다: IsModified ? "Yes" : "No" |
-| 1285 | return | 호출자에게 값 또는 제어를 반환합니다: return IsModified ? "Yes" : "No"; |
+| 1322 | conditional-expression | 조건에 따라 결과식을 선택합니다: IsModified ? "Yes" : "No" |
+| 1322 | return | 호출자에게 값 또는 제어를 반환합니다: return IsModified ? "Yes" : "No"; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `ValueState` · L1289–1303
+### PropertyDeclaration `ValueState` · L1326–1340
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1289–1303](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1289-L1303)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1326–1340](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1326-L1340)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ValueState |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_ValueState` · L1291–1294
+### GetAccessorDeclaration `get_ValueState` · L1328–1331
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1291–1294](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1291-L1294)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1328–1331](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1328-L1331)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ValueState.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -7156,20 +7238,20 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1293 | return | 호출자에게 값 또는 제어를 반환합니다: return _valueState; |
+| 1330 | return | 호출자에게 값 또는 제어를 반환합니다: return _valueState; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### SetAccessorDeclaration `set_ValueState` · L1296–1302
+### SetAccessorDeclaration `set_ValueState` · L1333–1339
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1296–1302](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1296-L1302)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1333–1339](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1333-L1339)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ValueState.set |
 | 접근/수식자 | Private / private, set |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 입력 계약:
 
@@ -7183,55 +7265,55 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1298 | SetProperty | resolved | bool Drilling.UI.Menu.CBindingBase.SetProperty<string>(ref string, string, string?) · Drilling.UI/Menu/CBindingBase.cs:791 |
-| 1300 | OnPropertyChanged | resolved | void Drilling.UI.Menu.CBindingBase.OnPropertyChanged(string?) · Drilling.UI/Menu/CBindingBase.cs:815 |
-| 1300 | nameof | unresolved | None |
+| 1335 | SetProperty | resolved | bool Drilling.UI.Menu.CBindingBase.SetProperty<string>(ref string, string, string?) · Drilling.UI/Menu/CBindingBase.cs:795 |
+| 1337 | OnPropertyChanged | resolved | void Drilling.UI.Menu.CBindingBase.OnPropertyChanged(string?) · Drilling.UI/Menu/CBindingBase.cs:819 |
+| 1337 | nameof | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1298 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetProperty(ref _valueState, value) |
-| 1298 | if | 조건에 따라 분기합니다: if (SetProperty(ref _valueState, value)) |
-| 1300 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: OnPropertyChanged(nameof(ValueBrush)) |
-| 1300 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(ValueBrush) |
+| 1335 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetProperty(ref _valueState, value) |
+| 1335 | if | 조건에 따라 분기합니다: if (SetProperty(ref _valueState, value)) |
+| 1337 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: OnPropertyChanged(nameof(ValueBrush)) |
+| 1337 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(ValueBrush) |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["set_ValueState"]
- N0["L1298 if"]
+ N0["L1335 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `ValueBrush` · L1305–1316
+### PropertyDeclaration `ValueBrush` · L1342–1353
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1305–1316](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1305-L1316)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1342–1353](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1342-L1353)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Brush Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ValueBrush |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Brush |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_ValueBrush` · L1307–1315
+### GetAccessorDeclaration `get_ValueBrush` · L1344–1352
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1307–1315](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1307-L1315)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1344–1352](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1344-L1352)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Brush Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ValueBrush.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Brush |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -7239,45 +7321,45 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1309 | return | 호출자에게 값 또는 제어를 반환합니다: return ValueState switch { "Accent" => CStatusBrush.Simul, "Warn" => CStatusBrush.Wait, _ => CStatusBrush.PrimaryText }; |
-| 1309 | switch-expression | 값별 결과식을 선택합니다: ValueState switch { "Accent" => CStatusBrush.Simul, "Warn" => CStatusBrush.Wait, _ => CStatusBrush.PrimaryText } |
+| 1346 | return | 호출자에게 값 또는 제어를 반환합니다: return ValueState switch { "Accent" => CStatusBrush.Simul, "Warn" => CStatusBrush.Wait, _ => CStatusBrush.PrimaryText }; |
+| 1346 | switch-expression | 값별 결과식을 선택합니다: ValueState switch { "Accent" => CStatusBrush.Simul, "Warn" => CStatusBrush.Wait, _ => CStatusBrush.PrimaryText } |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["get_ValueBrush"]
- N0["L1309 switch-expression"]
+ N0["L1346 switch-expression"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `ModifiedBrush` · L1318–1324
+### PropertyDeclaration `ModifiedBrush` · L1355–1361
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1318–1324](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1318-L1324)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1355–1361](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1355-L1361)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Brush Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ModifiedBrush |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Brush |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_ModifiedBrush` · L1320–1323
+### GetAccessorDeclaration `get_ModifiedBrush` · L1357–1360
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1320–1323](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1320-L1323)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1357–1360](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1357-L1360)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Brush Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ModifiedBrush.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Brush |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -7285,21 +7367,21 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1322 | conditional-expression | 조건에 따라 결과식을 선택합니다: IsModified ? CStatusBrush.Wait : CStatusBrush.PrimaryText |
-| 1322 | return | 호출자에게 값 또는 제어를 반환합니다: return IsModified ? CStatusBrush.Wait : CStatusBrush.PrimaryText; |
+| 1359 | conditional-expression | 조건에 따라 결과식을 선택합니다: IsModified ? CStatusBrush.Wait : CStatusBrush.PrimaryText |
+| 1359 | return | 호출자에게 값 또는 제어를 반환합니다: return IsModified ? CStatusBrush.Wait : CStatusBrush.PrimaryText; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `NormalizeValue` · L1326–1329
+### MethodDeclaration `NormalizeValue` · L1363–1366
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1326–1329](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1326-L1329)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1363–1366](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1363-L1366)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.NormalizeValue(string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 입력 계약:
 
@@ -7311,34 +7393,34 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1277–1277](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1277-L1277) | NormalizeValue | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1277–1277](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1277-L1277) | NormalizeValue | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1314–1314](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1314-L1314) | NormalizeValue | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1314–1314](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1314-L1314) | NormalizeValue | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1328 | value.Trim | resolved | string string.Trim() |
+| 1365 | value.Trim | resolved | string string.Trim() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1328 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim() |
-| 1328 | return | 호출자에게 값 또는 제어를 반환합니다: return value.Trim(); |
+| 1365 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim() |
+| 1365 | return | 호출자에게 값 또는 제어를 반환합니다: return value.Trim(); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `NormalizeVisionFlipDisplay` · L1331–1334
+### MethodDeclaration `NormalizeVisionFlipDisplay` · L1368–1371
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1331–1334](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1331-L1334)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1368–1371](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1368-L1371)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.NormalizeVisionFlipDisplay(string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 입력 계약:
 
@@ -7350,36 +7432,36 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1157–1157](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1157-L1157) | NormalizeVisionFlipDisplay | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1194–1194](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1194-L1194) | NormalizeVisionFlipDisplay | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1333 | value.Trim().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
-| 1333 | value.Trim | resolved | string string.Trim() |
+| 1370 | value.Trim().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
+| 1370 | value.Trim | resolved | string string.Trim() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1333 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim().ToUpperInvariant() |
-| 1333 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim() |
-| 1333 | conditional-expression | 조건에 따라 결과식을 선택합니다: value.Trim().ToUpperInvariant()is "ON" or "TRUE" or "1" or "YES" ? "ON" : "OFF" |
-| 1333 | return | 호출자에게 값 또는 제어를 반환합니다: return value.Trim().ToUpperInvariant()is "ON" or "TRUE" or "1" or "YES" ? "ON" : "OFF"; |
+| 1370 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim().ToUpperInvariant() |
+| 1370 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim() |
+| 1370 | conditional-expression | 조건에 따라 결과식을 선택합니다: value.Trim().ToUpperInvariant()is "ON" or "TRUE" or "1" or "YES" ? "ON" : "OFF" |
+| 1370 | return | 호출자에게 값 또는 제어를 반환합니다: return value.Trim().ToUpperInvariant()is "ON" or "TRUE" or "1" or "YES" ? "ON" : "OFF"; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ParseHeadNo` · L1336–1350
+### MethodDeclaration `ParseHeadNo` · L1373–1387
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1336–1350](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1336-L1350)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1373–1387](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1373-L1387)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.UI.Menu.Menus.ST_SYSTEM_PARAMETER_ROW.ParseHeadNo(string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | int |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:43852:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:45821:ClassDeclaration |
 
 입력 계약:
 
@@ -7391,72 +7473,72 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1151–1151](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1151-L1151) | ParseHeadNo | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1188–1188](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1188-L1188) | ParseHeadNo | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1338 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
-| 1343 | char.ToUpperInvariant | resolved | char char.ToUpperInvariant(char) |
-| 1343 | char.IsDigit | resolved | bool char.IsDigit(char) |
-| 1343 | char.IsDigit | resolved | bool char.IsDigit(char) |
+| 1375 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
+| 1380 | char.ToUpperInvariant | resolved | char char.ToUpperInvariant(char) |
+| 1380 | char.IsDigit | resolved | bool char.IsDigit(char) |
+| 1380 | char.IsDigit | resolved | bool char.IsDigit(char) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1338 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(key) |
-| 1338 | if | 조건에 따라 분기합니다: if (string.IsNullOrWhiteSpace(key) &#124;&#124; key.Length < 4) |
-| 1340 | return | 호출자에게 값 또는 제어를 반환합니다: return 0; |
-| 1343 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: char.ToUpperInvariant(key[0]) |
-| 1343 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: char.IsDigit(key[1]) |
-| 1343 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: char.IsDigit(key[2]) |
-| 1343 | if | 조건에 따라 분기합니다: if (char.ToUpperInvariant(key[0]) != 'H' &#124;&#124; !char.IsDigit(key[1]) &#124;&#124; !char.IsDigit(key[2]) &#124;&#124; key[3] != '_') |
-| 1345 | return | 호출자에게 값 또는 제어를 반환합니다: return 0; |
-| 1348 | local-declaration | 지역 변수를 선언합니다: var headNo = ((key[1] - '0') * 10) + (key[2] - '0'); |
-| 1348 | variable-initializer | 변수의 초기값을 지정합니다: headNo = ((key[1] - '0') * 10) + (key[2] - '0') |
-| 1349 | conditional-expression | 조건에 따라 결과식을 선택합니다: headNo is >= 1 and <= 99 ? headNo : 0 |
-| 1349 | return | 호출자에게 값 또는 제어를 반환합니다: return headNo is >= 1 and <= 99 ? headNo : 0; |
+| 1375 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(key) |
+| 1375 | if | 조건에 따라 분기합니다: if (string.IsNullOrWhiteSpace(key) &#124;&#124; key.Length < 4) |
+| 1377 | return | 호출자에게 값 또는 제어를 반환합니다: return 0; |
+| 1380 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: char.ToUpperInvariant(key[0]) |
+| 1380 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: char.IsDigit(key[1]) |
+| 1380 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: char.IsDigit(key[2]) |
+| 1380 | if | 조건에 따라 분기합니다: if (char.ToUpperInvariant(key[0]) != 'H' &#124;&#124; !char.IsDigit(key[1]) &#124;&#124; !char.IsDigit(key[2]) &#124;&#124; key[3] != '_') |
+| 1382 | return | 호출자에게 값 또는 제어를 반환합니다: return 0; |
+| 1385 | local-declaration | 지역 변수를 선언합니다: var headNo = ((key[1] - '0') * 10) + (key[2] - '0'); |
+| 1385 | variable-initializer | 변수의 초기값을 지정합니다: headNo = ((key[1] - '0') * 10) + (key[2] - '0') |
+| 1386 | conditional-expression | 조건에 따라 결과식을 선택합니다: headNo is >= 1 and <= 99 ? headNo : 0 |
+| 1386 | return | 호출자에게 값 또는 제어를 반환합니다: return headNo is >= 1 and <= 99 ? headNo : 0; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ParseHeadNo"]
- N0["L1338 if"]
+ N0["L1375 if"]
  M -->|포함| N0
- N1["L1343 if"]
+ N1["L1380 if"]
  M -->|포함| N1
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `AfterBrush` · L1355–1365
+### PropertyDeclaration `AfterBrush` · L1392–1402
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1355–1365](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1355-L1365)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1392–1402](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1392-L1402)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Brush Drilling.UI.Menu.Menus.ST_SETTING_HISTORY_ROW.AfterBrush |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Brush |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:49914:RecordDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:51883:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_AfterBrush` · L1357–1364
+### GetAccessorDeclaration `get_AfterBrush` · L1394–1401
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1357–1364](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1357-L1364)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1394–1401](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1394-L1401)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Brush Drilling.UI.Menu.Menus.ST_SETTING_HISTORY_ROW.AfterBrush.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Brush |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:49914:RecordDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:51883:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -7464,45 +7546,45 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1359 | return | 호출자에게 값 또는 제어를 반환합니다: return AfterState switch { "Accent" => CStatusBrush.Simul, _ => CStatusBrush.Wait }; |
-| 1359 | switch-expression | 값별 결과식을 선택합니다: AfterState switch { "Accent" => CStatusBrush.Simul, _ => CStatusBrush.Wait } |
+| 1396 | return | 호출자에게 값 또는 제어를 반환합니다: return AfterState switch { "Accent" => CStatusBrush.Simul, _ => CStatusBrush.Wait }; |
+| 1396 | switch-expression | 값별 결과식을 선택합니다: AfterState switch { "Accent" => CStatusBrush.Simul, _ => CStatusBrush.Wait } |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["get_AfterBrush"]
- N0["L1359 switch-expression"]
+ N0["L1396 switch-expression"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `ValueBrush` · L1370–1382
+### PropertyDeclaration `ValueBrush` · L1407–1419
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1370–1382](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1370-L1382)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1407–1419](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1407-L1419)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Brush Drilling.UI.Menu.Menus.ST_SETTING_SUMMARY_ROW.ValueBrush |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Brush |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50316:RecordDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52285:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_ValueBrush` · L1372–1381
+### GetAccessorDeclaration `get_ValueBrush` · L1409–1418
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1372–1381](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1372-L1381)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1409–1418](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1409-L1418)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Brush Drilling.UI.Menu.Menus.ST_SETTING_SUMMARY_ROW.ValueBrush.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Brush |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50316:RecordDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52285:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -7510,480 +7592,480 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1374 | return | 호출자에게 값 또는 제어를 반환합니다: return State switch { "Accent" => CStatusBrush.Simul, "Warn" => CStatusBrush.Wait, "Ok" => CStatusBrush.Online, _ => CStatusBrush.PrimaryText }; |
-| 1374 | switch-expression | 값별 결과식을 선택합니다: State switch { "Accent" => CStatusBrush.Simul, "Warn" => CStatusBrush.Wait, "Ok" => CStatusBrush.Online, _ => CStatusBrush.PrimaryText } |
+| 1411 | return | 호출자에게 값 또는 제어를 반환합니다: return State switch { "Accent" => CStatusBrush.Simul, "Warn" => CStatusBrush.Wait, "Ok" => CStatusBrush.Online, _ => CStatusBrush.PrimaryText }; |
+| 1411 | switch-expression | 값별 결과식을 선택합니다: State switch { "Accent" => CStatusBrush.Simul, "Warn" => CStatusBrush.Wait, "Ok" => CStatusBrush.Online, _ => CStatusBrush.PrimaryText } |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["get_ValueBrush"]
- N0["L1374 switch-expression"]
+ N0["L1411 switch-expression"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `TypeOptions` · L1387–1387
+### PropertyDeclaration `TypeOptions` · L1424–1424
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1387–1387](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1387-L1387)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1424–1424](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1424-L1424)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.TypeOptions |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<string> |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_TypeOptions` · L1387–1387
+### GetAccessorDeclaration `get_TypeOptions` · L1424–1424
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1387–1387](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1387-L1387)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1424–1424](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1424-L1424)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.TypeOptions.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<string> |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `DeviceOptions` · L1388–1388
+### PropertyDeclaration `DeviceOptions` · L1425–1425
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1388–1388](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1388-L1388)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1425–1425](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1425-L1425)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.DeviceOptions |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<string> |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_DeviceOptions` · L1388–1388
+### GetAccessorDeclaration `get_DeviceOptions` · L1425–1425
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1388–1388](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1388-L1388)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1425–1425](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1425-L1425)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.DeviceOptions.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<string> |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `AutoConnectionOptions` · L1389–1389
+### PropertyDeclaration `AutoConnectionOptions` · L1426–1426
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1389–1389](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1389-L1389)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1426–1426](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1426-L1426)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.AutoConnectionOptions |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<string> |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_AutoConnectionOptions` · L1389–1389
+### GetAccessorDeclaration `get_AutoConnectionOptions` · L1426–1426
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1389–1389](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1389-L1389)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1426–1426](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1426-L1426)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.AutoConnectionOptions.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<string> |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `_originalType` · L1391–1391
+### FieldDeclaration `_originalType` · L1428–1428
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1391–1391](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1391-L1391)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1428–1428](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1428-L1428)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._originalType |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `_originalDevice` · L1392–1392
+### FieldDeclaration `_originalDevice` · L1429–1429
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1392–1392](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1392-L1392)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1429–1429](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1429-L1429)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._originalDevice |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `_originalNumber` · L1393–1393
+### FieldDeclaration `_originalNumber` · L1430–1430
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1393–1393](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1393-L1393)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1430–1430](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1430-L1430)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._originalNumber |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `_originalNickName` · L1394–1394
+### FieldDeclaration `_originalNickName` · L1431–1431
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1394–1394](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1394-L1394)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1431–1431](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1431-L1431)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._originalNickName |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `_originalSystemSection` · L1395–1395
+### FieldDeclaration `_originalSystemSection` · L1432–1432
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1395–1395](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1395-L1395)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1432–1432](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1432-L1432)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._originalSystemSection |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `_originalAutoConnection` · L1396–1396
+### FieldDeclaration `_originalAutoConnection` · L1433–1433
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1396–1396](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1396-L1396)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1433–1433](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1433-L1433)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._originalAutoConnection |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `_originalSimul` · L1397–1397
+### FieldDeclaration `_originalSimul` · L1434–1434
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1397–1397](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1397-L1397)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1434–1434](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1434-L1434)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._originalSimul |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `_originalArg1` · L1398–1398
+### FieldDeclaration `_originalArg1` · L1435–1435
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1398–1398](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1398-L1398)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1435–1435](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1435-L1435)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._originalArg1 |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `_originalArg2` · L1399–1399
+### FieldDeclaration `_originalArg2` · L1436–1436
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1399–1399](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1399-L1399)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1436–1436](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1436-L1436)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._originalArg2 |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `_originalArg3` · L1400–1400
+### FieldDeclaration `_originalArg3` · L1437–1437
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1400–1400](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1400-L1400)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1437–1437](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1437-L1437)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._originalArg3 |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `_originalArg4` · L1401–1401
+### FieldDeclaration `_originalArg4` · L1438–1438
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1401–1401](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1401-L1401)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1438–1438](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1438-L1438)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._originalArg4 |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `_originalArg5` · L1402–1402
+### FieldDeclaration `_originalArg5` · L1439–1439
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1402–1402](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1402-L1402)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1439–1439](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1439-L1439)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._originalArg5 |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `_type` · L1403–1403
+### FieldDeclaration `_type` · L1440–1440
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1403–1403](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1403-L1403)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1440–1440](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1440-L1440)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._type |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `_device` · L1404–1404
+### FieldDeclaration `_device` · L1441–1441
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1404–1404](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1404-L1404)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1441–1441](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1441-L1441)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._device |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `_number` · L1405–1405
+### FieldDeclaration `_number` · L1442–1442
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1405–1405](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1405-L1405)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1442–1442](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1442-L1442)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._number |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `_nickName` · L1406–1406
+### FieldDeclaration `_nickName` · L1443–1443
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1406–1406](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1406-L1406)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1443–1443](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1443-L1443)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._nickName |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `_systemSection` · L1407–1407
+### FieldDeclaration `_systemSection` · L1444–1444
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1407–1407](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1407-L1407)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1444–1444](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1444-L1444)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._systemSection |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `_autoConnection` · L1408–1408
+### FieldDeclaration `_autoConnection` · L1445–1445
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1408–1408](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1408-L1408)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1445–1445](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1445-L1445)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._autoConnection |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `_simul` · L1409–1409
+### FieldDeclaration `_simul` · L1446–1446
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1409–1409](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1409-L1409)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1446–1446](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1446-L1446)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._simul |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `_arg1` · L1410–1410
+### FieldDeclaration `_arg1` · L1447–1447
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1410–1410](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1410-L1410)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1447–1447](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1447-L1447)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._arg1 |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `_arg2` · L1411–1411
+### FieldDeclaration `_arg2` · L1448–1448
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1411–1411](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1411-L1411)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1448–1448](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1448-L1448)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._arg2 |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `_arg3` · L1412–1412
+### FieldDeclaration `_arg3` · L1449–1449
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1412–1412](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1412-L1412)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1449–1449](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1449-L1449)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._arg3 |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `_arg4` · L1413–1413
+### FieldDeclaration `_arg4` · L1450–1450
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1413–1413](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1413-L1413)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1450–1450](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1450-L1450)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._arg4 |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `_arg5` · L1414–1414
+### FieldDeclaration `_arg5` · L1451–1451
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1414–1414](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1414-L1414)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1451–1451](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1451-L1451)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW._arg5 |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### ConstructorDeclaration `.ctor` · L1415–1458
+### ConstructorDeclaration `.ctor` · L1452–1495
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1415–1458](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1415-L1458)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1452–1495](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1452-L1495)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.ST_SETTING_INTERFACE_ROW(string, string, string, string, string, string, string, string, string, string, string, string, string, System.Collections.Generic.IReadOnlyDictionary<string, string>?) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 입력 계약:
 
@@ -8008,126 +8090,126 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:898–913](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L898-L913) | new ST_SETTING_INTERFACE_ROW | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:935–950](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L935-L950) | new ST_SETTING_INTERFACE_ROW | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1432 | assignment | 값을 대상에 대입합니다: No = no |
-| 1433 | assignment | 값을 대상에 대입합니다: Extra = extra |
-| 1434 | assignment | 값을 대상에 대입합니다: _type = type |
-| 1435 | assignment | 값을 대상에 대입합니다: _device = device |
-| 1436 | assignment | 값을 대상에 대입합니다: _number = number |
-| 1437 | assignment | 값을 대상에 대입합니다: _nickName = nickName |
-| 1438 | assignment | 값을 대상에 대입합니다: _systemSection = systemSection |
-| 1439 | assignment | 값을 대상에 대입합니다: _autoConnection = autoConnection |
-| 1440 | assignment | 값을 대상에 대입합니다: _simul = simul |
-| 1441 | assignment | 값을 대상에 대입합니다: _arg1 = arg1 |
-| 1442 | assignment | 값을 대상에 대입합니다: _arg2 = arg2 |
-| 1443 | assignment | 값을 대상에 대입합니다: _arg3 = arg3 |
-| 1444 | assignment | 값을 대상에 대입합니다: _arg4 = arg4 |
-| 1445 | assignment | 값을 대상에 대입합니다: _arg5 = arg5 |
-| 1446 | assignment | 값을 대상에 대입합니다: _originalType = type |
-| 1447 | assignment | 값을 대상에 대입합니다: _originalDevice = device |
-| 1448 | assignment | 값을 대상에 대입합니다: _originalNumber = number |
-| 1449 | assignment | 값을 대상에 대입합니다: _originalNickName = nickName |
-| 1450 | assignment | 값을 대상에 대입합니다: _originalSystemSection = systemSection |
-| 1451 | assignment | 값을 대상에 대입합니다: _originalAutoConnection = autoConnection |
-| 1452 | assignment | 값을 대상에 대입합니다: _originalSimul = simul |
-| 1453 | assignment | 값을 대상에 대입합니다: _originalArg1 = arg1 |
-| 1454 | assignment | 값을 대상에 대입합니다: _originalArg2 = arg2 |
-| 1455 | assignment | 값을 대상에 대입합니다: _originalArg3 = arg3 |
-| 1456 | assignment | 값을 대상에 대입합니다: _originalArg4 = arg4 |
-| 1457 | assignment | 값을 대상에 대입합니다: _originalArg5 = arg5 |
+| 1469 | assignment | 값을 대상에 대입합니다: No = no |
+| 1470 | assignment | 값을 대상에 대입합니다: Extra = extra |
+| 1471 | assignment | 값을 대상에 대입합니다: _type = type |
+| 1472 | assignment | 값을 대상에 대입합니다: _device = device |
+| 1473 | assignment | 값을 대상에 대입합니다: _number = number |
+| 1474 | assignment | 값을 대상에 대입합니다: _nickName = nickName |
+| 1475 | assignment | 값을 대상에 대입합니다: _systemSection = systemSection |
+| 1476 | assignment | 값을 대상에 대입합니다: _autoConnection = autoConnection |
+| 1477 | assignment | 값을 대상에 대입합니다: _simul = simul |
+| 1478 | assignment | 값을 대상에 대입합니다: _arg1 = arg1 |
+| 1479 | assignment | 값을 대상에 대입합니다: _arg2 = arg2 |
+| 1480 | assignment | 값을 대상에 대입합니다: _arg3 = arg3 |
+| 1481 | assignment | 값을 대상에 대입합니다: _arg4 = arg4 |
+| 1482 | assignment | 값을 대상에 대입합니다: _arg5 = arg5 |
+| 1483 | assignment | 값을 대상에 대입합니다: _originalType = type |
+| 1484 | assignment | 값을 대상에 대입합니다: _originalDevice = device |
+| 1485 | assignment | 값을 대상에 대입합니다: _originalNumber = number |
+| 1486 | assignment | 값을 대상에 대입합니다: _originalNickName = nickName |
+| 1487 | assignment | 값을 대상에 대입합니다: _originalSystemSection = systemSection |
+| 1488 | assignment | 값을 대상에 대입합니다: _originalAutoConnection = autoConnection |
+| 1489 | assignment | 값을 대상에 대입합니다: _originalSimul = simul |
+| 1490 | assignment | 값을 대상에 대입합니다: _originalArg1 = arg1 |
+| 1491 | assignment | 값을 대상에 대입합니다: _originalArg2 = arg2 |
+| 1492 | assignment | 값을 대상에 대입합니다: _originalArg3 = arg3 |
+| 1493 | assignment | 값을 대상에 대입합니다: _originalArg4 = arg4 |
+| 1494 | assignment | 값을 대상에 대입합니다: _originalArg5 = arg5 |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `No` · L1460–1460
+### PropertyDeclaration `No` · L1497–1497
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1460–1460](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1460-L1460)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1497–1497](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1497-L1497)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.No |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_No` · L1460–1460
+### GetAccessorDeclaration `get_No` · L1497–1497
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1460–1460](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1460-L1460)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1497–1497](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1497-L1497)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.No.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `Extra` · L1461–1461
+### PropertyDeclaration `Extra` · L1498–1498
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1461–1461](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1461-L1461)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1498–1498](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1498-L1498)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyDictionary<string, string>? Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Extra |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyDictionary<string, string>? |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_Extra` · L1461–1461
+### GetAccessorDeclaration `get_Extra` · L1498–1498
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1461–1461](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1461-L1461)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1498–1498](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1498-L1498)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyDictionary<string, string>? Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Extra.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyDictionary<string, string>? |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `Type` · L1463–1474
+### PropertyDeclaration `Type` · L1500–1511
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1463–1474](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1463-L1474)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1500–1511](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1500-L1511)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Type |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_Type` · L1465–1468
+### GetAccessorDeclaration `get_Type` · L1502–1505
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1465–1468](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1465-L1468)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1502–1505](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1502-L1505)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Type.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -8135,20 +8217,20 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1467 | return | 호출자에게 값 또는 제어를 반환합니다: return _type; |
+| 1504 | return | 호출자에게 값 또는 제어를 반환합니다: return _type; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### SetAccessorDeclaration `set_Type` · L1470–1473
+### SetAccessorDeclaration `set_Type` · L1507–1510
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1470–1473](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1470-L1473)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1507–1510](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1507-L1510)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Type.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 입력 계약:
 
@@ -8162,41 +8244,41 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1472 | SetEditable | resolved | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.SetEditable(ref string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1667 |
+| 1509 | SetEditable | resolved | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.SetEditable(ref string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1704 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1472 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetEditable(ref _type, value) |
+| 1509 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetEditable(ref _type, value) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `Device` · L1476–1487
+### PropertyDeclaration `Device` · L1513–1524
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1476–1487](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1476-L1487)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1513–1524](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1513-L1524)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Device |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_Device` · L1478–1481
+### GetAccessorDeclaration `get_Device` · L1515–1518
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1478–1481](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1478-L1481)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1515–1518](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1515-L1518)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Device.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -8204,20 +8286,20 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1480 | return | 호출자에게 값 또는 제어를 반환합니다: return _device; |
+| 1517 | return | 호출자에게 값 또는 제어를 반환합니다: return _device; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### SetAccessorDeclaration `set_Device` · L1483–1486
+### SetAccessorDeclaration `set_Device` · L1520–1523
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1483–1486](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1483-L1486)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1520–1523](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1520-L1523)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Device.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 입력 계약:
 
@@ -8231,41 +8313,41 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1485 | SetEditable | resolved | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.SetEditable(ref string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1667 |
+| 1522 | SetEditable | resolved | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.SetEditable(ref string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1704 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1485 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetEditable(ref _device, value) |
+| 1522 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetEditable(ref _device, value) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `Number` · L1489–1500
+### PropertyDeclaration `Number` · L1526–1537
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1489–1500](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1489-L1500)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1526–1537](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1526-L1537)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Number |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_Number` · L1491–1494
+### GetAccessorDeclaration `get_Number` · L1528–1531
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1491–1494](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1491-L1494)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1528–1531](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1528-L1531)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Number.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -8273,20 +8355,20 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1493 | return | 호출자에게 값 또는 제어를 반환합니다: return _number; |
+| 1530 | return | 호출자에게 값 또는 제어를 반환합니다: return _number; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### SetAccessorDeclaration `set_Number` · L1496–1499
+### SetAccessorDeclaration `set_Number` · L1533–1536
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1496–1499](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1496-L1499)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1533–1536](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1533-L1536)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Number.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 입력 계약:
 
@@ -8300,41 +8382,41 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1498 | SetEditable | resolved | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.SetEditable(ref string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1667 |
+| 1535 | SetEditable | resolved | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.SetEditable(ref string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1704 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1498 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetEditable(ref _number, value) |
+| 1535 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetEditable(ref _number, value) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `NickName` · L1502–1513
+### PropertyDeclaration `NickName` · L1539–1550
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1502–1513](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1502-L1513)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1539–1550](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1539-L1550)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.NickName |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_NickName` · L1504–1507
+### GetAccessorDeclaration `get_NickName` · L1541–1544
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1504–1507](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1504-L1507)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1541–1544](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1541-L1544)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.NickName.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -8342,20 +8424,20 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1506 | return | 호출자에게 값 또는 제어를 반환합니다: return _nickName; |
+| 1543 | return | 호출자에게 값 또는 제어를 반환합니다: return _nickName; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### SetAccessorDeclaration `set_NickName` · L1509–1512
+### SetAccessorDeclaration `set_NickName` · L1546–1549
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1509–1512](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1509-L1512)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1546–1549](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1546-L1549)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.NickName.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 입력 계약:
 
@@ -8369,41 +8451,41 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1511 | SetEditable | resolved | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.SetEditable(ref string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1667 |
+| 1548 | SetEditable | resolved | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.SetEditable(ref string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1704 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1511 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetEditable(ref _nickName, value) |
+| 1548 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetEditable(ref _nickName, value) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `SystemSection` · L1515–1526
+### PropertyDeclaration `SystemSection` · L1552–1563
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1515–1526](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1515-L1526)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1552–1563](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1552-L1563)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.SystemSection |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_SystemSection` · L1517–1520
+### GetAccessorDeclaration `get_SystemSection` · L1554–1557
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1517–1520](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1517-L1520)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1554–1557](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1554-L1557)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.SystemSection.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -8411,20 +8493,20 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1519 | return | 호출자에게 값 또는 제어를 반환합니다: return _systemSection; |
+| 1556 | return | 호출자에게 값 또는 제어를 반환합니다: return _systemSection; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### SetAccessorDeclaration `set_SystemSection` · L1522–1525
+### SetAccessorDeclaration `set_SystemSection` · L1559–1562
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1522–1525](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1522-L1525)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1559–1562](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1559-L1562)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.SystemSection.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 입력 계약:
 
@@ -8438,41 +8520,41 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1524 | SetEditable | resolved | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.SetEditable(ref string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1667 |
+| 1561 | SetEditable | resolved | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.SetEditable(ref string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1704 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1524 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetEditable(ref _systemSection, value) |
+| 1561 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetEditable(ref _systemSection, value) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `AutoConnection` · L1528–1539
+### PropertyDeclaration `AutoConnection` · L1565–1576
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1528–1539](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1528-L1539)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1565–1576](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1565-L1576)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.AutoConnection |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_AutoConnection` · L1530–1533
+### GetAccessorDeclaration `get_AutoConnection` · L1567–1570
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1530–1533](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1530-L1533)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1567–1570](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1567-L1570)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.AutoConnection.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -8480,20 +8562,20 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1532 | return | 호출자에게 값 또는 제어를 반환합니다: return _autoConnection; |
+| 1569 | return | 호출자에게 값 또는 제어를 반환합니다: return _autoConnection; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### SetAccessorDeclaration `set_AutoConnection` · L1535–1538
+### SetAccessorDeclaration `set_AutoConnection` · L1572–1575
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1535–1538](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1535-L1538)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1572–1575](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1572-L1575)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.AutoConnection.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 입력 계약:
 
@@ -8507,41 +8589,41 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1537 | SetEditable | resolved | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.SetEditable(ref string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1667 |
+| 1574 | SetEditable | resolved | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.SetEditable(ref string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1704 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1537 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetEditable(ref _autoConnection, value) |
+| 1574 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetEditable(ref _autoConnection, value) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `Simul` · L1541–1552
+### PropertyDeclaration `Simul` · L1578–1589
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1541–1552](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1541-L1552)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1578–1589](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1578-L1589)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Simul |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_Simul` · L1543–1546
+### GetAccessorDeclaration `get_Simul` · L1580–1583
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1543–1546](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1543-L1546)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1580–1583](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1580-L1583)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Simul.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -8549,20 +8631,20 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1545 | return | 호출자에게 값 또는 제어를 반환합니다: return _simul; |
+| 1582 | return | 호출자에게 값 또는 제어를 반환합니다: return _simul; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### SetAccessorDeclaration `set_Simul` · L1548–1551
+### SetAccessorDeclaration `set_Simul` · L1585–1588
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1548–1551](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1548-L1551)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1585–1588](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1585-L1588)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Simul.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 입력 계약:
 
@@ -8576,41 +8658,41 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1550 | SetEditable | resolved | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.SetEditable(ref string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1667 |
+| 1587 | SetEditable | resolved | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.SetEditable(ref string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1704 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1550 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetEditable(ref _simul, value) |
+| 1587 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetEditable(ref _simul, value) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `Arg1` · L1554–1565
+### PropertyDeclaration `Arg1` · L1591–1602
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1554–1565](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1554-L1565)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1591–1602](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1591-L1602)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Arg1 |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_Arg1` · L1556–1559
+### GetAccessorDeclaration `get_Arg1` · L1593–1596
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1556–1559](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1556-L1559)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1593–1596](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1593-L1596)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Arg1.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -8618,20 +8700,20 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1558 | return | 호출자에게 값 또는 제어를 반환합니다: return _arg1; |
+| 1595 | return | 호출자에게 값 또는 제어를 반환합니다: return _arg1; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### SetAccessorDeclaration `set_Arg1` · L1561–1564
+### SetAccessorDeclaration `set_Arg1` · L1598–1601
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1561–1564](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1561-L1564)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1598–1601](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1598-L1601)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Arg1.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 입력 계약:
 
@@ -8645,41 +8727,41 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1563 | SetEditable | resolved | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.SetEditable(ref string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1667 |
+| 1600 | SetEditable | resolved | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.SetEditable(ref string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1704 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1563 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetEditable(ref _arg1, value) |
+| 1600 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetEditable(ref _arg1, value) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `Arg2` · L1567–1578
+### PropertyDeclaration `Arg2` · L1604–1615
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1567–1578](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1567-L1578)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1604–1615](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1604-L1615)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Arg2 |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_Arg2` · L1569–1572
+### GetAccessorDeclaration `get_Arg2` · L1606–1609
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1569–1572](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1569-L1572)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1606–1609](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1606-L1609)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Arg2.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -8687,20 +8769,20 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1571 | return | 호출자에게 값 또는 제어를 반환합니다: return _arg2; |
+| 1608 | return | 호출자에게 값 또는 제어를 반환합니다: return _arg2; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### SetAccessorDeclaration `set_Arg2` · L1574–1577
+### SetAccessorDeclaration `set_Arg2` · L1611–1614
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1574–1577](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1574-L1577)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1611–1614](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1611-L1614)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Arg2.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 입력 계약:
 
@@ -8714,41 +8796,41 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1576 | SetEditable | resolved | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.SetEditable(ref string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1667 |
+| 1613 | SetEditable | resolved | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.SetEditable(ref string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1704 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1576 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetEditable(ref _arg2, value) |
+| 1613 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetEditable(ref _arg2, value) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `Arg3` · L1580–1591
+### PropertyDeclaration `Arg3` · L1617–1628
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1580–1591](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1580-L1591)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1617–1628](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1617-L1628)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Arg3 |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_Arg3` · L1582–1585
+### GetAccessorDeclaration `get_Arg3` · L1619–1622
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1582–1585](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1582-L1585)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1619–1622](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1619-L1622)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Arg3.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -8756,20 +8838,20 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1584 | return | 호출자에게 값 또는 제어를 반환합니다: return _arg3; |
+| 1621 | return | 호출자에게 값 또는 제어를 반환합니다: return _arg3; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### SetAccessorDeclaration `set_Arg3` · L1587–1590
+### SetAccessorDeclaration `set_Arg3` · L1624–1627
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1587–1590](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1587-L1590)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1624–1627](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1624-L1627)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Arg3.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 입력 계약:
 
@@ -8783,41 +8865,41 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1589 | SetEditable | resolved | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.SetEditable(ref string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1667 |
+| 1626 | SetEditable | resolved | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.SetEditable(ref string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1704 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1589 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetEditable(ref _arg3, value) |
+| 1626 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetEditable(ref _arg3, value) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `Arg4` · L1593–1604
+### PropertyDeclaration `Arg4` · L1630–1641
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1593–1604](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1593-L1604)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1630–1641](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1630-L1641)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Arg4 |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_Arg4` · L1595–1598
+### GetAccessorDeclaration `get_Arg4` · L1632–1635
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1595–1598](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1595-L1598)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1632–1635](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1632-L1635)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Arg4.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -8825,20 +8907,20 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1597 | return | 호출자에게 값 또는 제어를 반환합니다: return _arg4; |
+| 1634 | return | 호출자에게 값 또는 제어를 반환합니다: return _arg4; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### SetAccessorDeclaration `set_Arg4` · L1600–1603
+### SetAccessorDeclaration `set_Arg4` · L1637–1640
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1600–1603](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1600-L1603)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1637–1640](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1637-L1640)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Arg4.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 입력 계약:
 
@@ -8852,41 +8934,41 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1602 | SetEditable | resolved | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.SetEditable(ref string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1667 |
+| 1639 | SetEditable | resolved | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.SetEditable(ref string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1704 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1602 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetEditable(ref _arg4, value) |
+| 1639 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetEditable(ref _arg4, value) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `Arg5` · L1606–1617
+### PropertyDeclaration `Arg5` · L1643–1654
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1606–1617](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1606-L1617)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1643–1654](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1643-L1654)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Arg5 |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_Arg5` · L1608–1611
+### GetAccessorDeclaration `get_Arg5` · L1645–1648
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1608–1611](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1608-L1611)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1645–1648](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1645-L1648)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Arg5.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -8894,20 +8976,20 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1610 | return | 호출자에게 값 또는 제어를 반환합니다: return _arg5; |
+| 1647 | return | 호출자에게 값 또는 제어를 반환합니다: return _arg5; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### SetAccessorDeclaration `set_Arg5` · L1613–1616
+### SetAccessorDeclaration `set_Arg5` · L1650–1653
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1613–1616](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1613-L1616)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1650–1653](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1650-L1653)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Arg5.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 입력 계약:
 
@@ -8921,41 +9003,41 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1615 | SetEditable | resolved | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.SetEditable(ref string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1667 |
+| 1652 | SetEditable | resolved | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.SetEditable(ref string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1704 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1615 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetEditable(ref _arg5, value) |
+| 1652 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetEditable(ref _arg5, value) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `IsModified` · L1619–1625
+### PropertyDeclaration `IsModified` · L1656–1662
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1619–1625](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1619-L1625)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1656–1662](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1656-L1662)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.IsModified |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_IsModified` · L1621–1624
+### GetAccessorDeclaration `get_IsModified` · L1658–1661
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1621–1624](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1621-L1624)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1658–1661](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1658-L1661)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.IsModified.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -8963,64 +9045,64 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1623 | IsChanged | resolved | bool Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.IsChanged(string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1681 |
-| 1623 | IsChanged | resolved | bool Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.IsChanged(string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1681 |
-| 1623 | IsChanged | resolved | bool Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.IsChanged(string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1681 |
-| 1623 | IsChanged | resolved | bool Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.IsChanged(string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1681 |
-| 1623 | IsChanged | resolved | bool Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.IsChanged(string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1681 |
-| 1623 | IsChanged | resolved | bool Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.IsChanged(string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1681 |
-| 1623 | IsChanged | resolved | bool Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.IsChanged(string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1681 |
-| 1623 | IsChanged | resolved | bool Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.IsChanged(string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1681 |
-| 1623 | IsChanged | resolved | bool Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.IsChanged(string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1681 |
-| 1623 | IsChanged | resolved | bool Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.IsChanged(string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1681 |
-| 1623 | IsChanged | resolved | bool Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.IsChanged(string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1681 |
-| 1623 | IsChanged | resolved | bool Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.IsChanged(string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1681 |
+| 1660 | IsChanged | resolved | bool Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.IsChanged(string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1718 |
+| 1660 | IsChanged | resolved | bool Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.IsChanged(string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1718 |
+| 1660 | IsChanged | resolved | bool Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.IsChanged(string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1718 |
+| 1660 | IsChanged | resolved | bool Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.IsChanged(string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1718 |
+| 1660 | IsChanged | resolved | bool Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.IsChanged(string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1718 |
+| 1660 | IsChanged | resolved | bool Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.IsChanged(string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1718 |
+| 1660 | IsChanged | resolved | bool Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.IsChanged(string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1718 |
+| 1660 | IsChanged | resolved | bool Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.IsChanged(string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1718 |
+| 1660 | IsChanged | resolved | bool Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.IsChanged(string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1718 |
+| 1660 | IsChanged | resolved | bool Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.IsChanged(string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1718 |
+| 1660 | IsChanged | resolved | bool Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.IsChanged(string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1718 |
+| 1660 | IsChanged | resolved | bool Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.IsChanged(string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1718 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1623 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsChanged(Type, _originalType) |
-| 1623 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsChanged(Device, _originalDevice) |
-| 1623 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsChanged(Number, _originalNumber) |
-| 1623 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsChanged(NickName, _originalNickName) |
-| 1623 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsChanged(SystemSection, _originalSystemSection) |
-| 1623 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsChanged(AutoConnection, _originalAutoConnection) |
-| 1623 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsChanged(Simul, _originalSimul) |
-| 1623 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsChanged(Arg1, _originalArg1) |
-| 1623 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsChanged(Arg2, _originalArg2) |
-| 1623 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsChanged(Arg3, _originalArg3) |
-| 1623 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsChanged(Arg4, _originalArg4) |
-| 1623 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsChanged(Arg5, _originalArg5) |
-| 1623 | return | 호출자에게 값 또는 제어를 반환합니다: return IsChanged(Type, _originalType) &#124;&#124; IsChanged(Device, _originalDevice) &#124;&#124; IsChanged(Number, _originalNumber) &#124;&#124; IsChanged(NickName, _originalNickName) &#124;&#124; IsChanged(SystemSection, _originalSystemSection) &#124;&#124; IsChanged(AutoConne |
+| 1660 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsChanged(Type, _originalType) |
+| 1660 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsChanged(Device, _originalDevice) |
+| 1660 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsChanged(Number, _originalNumber) |
+| 1660 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsChanged(NickName, _originalNickName) |
+| 1660 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsChanged(SystemSection, _originalSystemSection) |
+| 1660 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsChanged(AutoConnection, _originalAutoConnection) |
+| 1660 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsChanged(Simul, _originalSimul) |
+| 1660 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsChanged(Arg1, _originalArg1) |
+| 1660 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsChanged(Arg2, _originalArg2) |
+| 1660 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsChanged(Arg3, _originalArg3) |
+| 1660 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsChanged(Arg4, _originalArg4) |
+| 1660 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsChanged(Arg5, _originalArg5) |
+| 1660 | return | 호출자에게 값 또는 제어를 반환합니다: return IsChanged(Type, _originalType) &#124;&#124; IsChanged(Device, _originalDevice) &#124;&#124; IsChanged(Number, _originalNumber) &#124;&#124; IsChanged(NickName, _originalNickName) &#124;&#124; IsChanged(SystemSection, _originalSystemSection) &#124;&#124; IsChanged(AutoConne |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `IsSimulation` · L1627–1637
+### PropertyDeclaration `IsSimulation` · L1664–1674
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1627–1637](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1627-L1637)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1664–1674](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1664-L1674)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.IsSimulation |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_IsSimulation` · L1629–1636
+### GetAccessorDeclaration `get_IsSimulation` · L1666–1673
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1629–1636](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1629-L1636)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1666–1673](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1666-L1673)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.IsSimulation.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -9028,54 +9110,54 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1631 | Simul.Trim().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
-| 1631 | Simul.Trim | resolved | string string.Trim() |
+| 1668 | Simul.Trim().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
+| 1668 | Simul.Trim | resolved | string string.Trim() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1631 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Simul.Trim().ToUpperInvariant() |
-| 1631 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Simul.Trim() |
-| 1631 | return | 호출자에게 값 또는 제어를 반환합니다: return Simul.Trim().ToUpperInvariant() switch { "0" or "FALSE" or "OFF" or "NO" or "ONLINE" or "LIVE" or "REAL" => false, _ => true }; |
-| 1631 | switch-expression | 값별 결과식을 선택합니다: Simul.Trim().ToUpperInvariant() switch { "0" or "FALSE" or "OFF" or "NO" or "ONLINE" or "LIVE" or "REAL" => false, _ => true } |
+| 1668 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Simul.Trim().ToUpperInvariant() |
+| 1668 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Simul.Trim() |
+| 1668 | return | 호출자에게 값 또는 제어를 반환합니다: return Simul.Trim().ToUpperInvariant() switch { "0" or "FALSE" or "OFF" or "NO" or "ONLINE" or "LIVE" or "REAL" => false, _ => true }; |
+| 1668 | switch-expression | 값별 결과식을 선택합니다: Simul.Trim().ToUpperInvariant() switch { "0" or "FALSE" or "OFF" or "NO" or "ONLINE" or "LIVE" or "REAL" => false, _ => true } |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["get_IsSimulation"]
- N0["L1631 switch-expression"]
+ N0["L1668 switch-expression"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `ModifiedText` · L1639–1645
+### PropertyDeclaration `ModifiedText` · L1676–1682
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1639–1645](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1639-L1645)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1676–1682](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1676-L1682)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.ModifiedText |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_ModifiedText` · L1641–1644
+### GetAccessorDeclaration `get_ModifiedText` · L1678–1681
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1641–1644](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1641-L1644)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1678–1681](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1678-L1681)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.ModifiedText.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -9083,36 +9165,36 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1643 | conditional-expression | 조건에 따라 결과식을 선택합니다: IsModified ? "Yes" : "No" |
-| 1643 | return | 호출자에게 값 또는 제어를 반환합니다: return IsModified ? "Yes" : "No"; |
+| 1680 | conditional-expression | 조건에 따라 결과식을 선택합니다: IsModified ? "Yes" : "No" |
+| 1680 | return | 호출자에게 값 또는 제어를 반환합니다: return IsModified ? "Yes" : "No"; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `ModifiedBrush` · L1647–1653
+### PropertyDeclaration `ModifiedBrush` · L1684–1690
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1647–1653](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1647-L1653)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1684–1690](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1684-L1690)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Brush Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.ModifiedBrush |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Brush |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_ModifiedBrush` · L1649–1652
+### GetAccessorDeclaration `get_ModifiedBrush` · L1686–1689
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1649–1652](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1649-L1652)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1686–1689](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1686-L1689)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Brush Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.ModifiedBrush.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Brush |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -9120,36 +9202,36 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1651 | conditional-expression | 조건에 따라 결과식을 선택합니다: IsModified ? CStatusBrush.Wait : CStatusBrush.Muted |
-| 1651 | return | 호출자에게 값 또는 제어를 반환합니다: return IsModified ? CStatusBrush.Wait : CStatusBrush.Muted; |
+| 1688 | conditional-expression | 조건에 따라 결과식을 선택합니다: IsModified ? CStatusBrush.Wait : CStatusBrush.Muted |
+| 1688 | return | 호출자에게 값 또는 제어를 반환합니다: return IsModified ? CStatusBrush.Wait : CStatusBrush.Muted; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `SimulBrush` · L1655–1665
+### PropertyDeclaration `SimulBrush` · L1692–1702
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1655–1665](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1655-L1665)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1692–1702](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1692-L1702)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Brush Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.SimulBrush |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Brush |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_SimulBrush` · L1657–1664
+### GetAccessorDeclaration `get_SimulBrush` · L1694–1701
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1657–1664](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1657-L1664)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1694–1701](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1694-L1701)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Brush Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.SimulBrush.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Brush |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -9157,39 +9239,39 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1659 | Simul.Trim().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
-| 1659 | Simul.Trim | resolved | string string.Trim() |
+| 1696 | Simul.Trim().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
+| 1696 | Simul.Trim | resolved | string string.Trim() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1659 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Simul.Trim().ToUpperInvariant() |
-| 1659 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Simul.Trim() |
-| 1659 | return | 호출자에게 값 또는 제어를 반환합니다: return Simul.Trim().ToUpperInvariant() switch { "SIMULATION" or "SIMUL" or "SIM" or "1" => CStatusBrush.Simul, _ => CStatusBrush.Online }; |
-| 1659 | switch-expression | 값별 결과식을 선택합니다: Simul.Trim().ToUpperInvariant() switch { "SIMULATION" or "SIMUL" or "SIM" or "1" => CStatusBrush.Simul, _ => CStatusBrush.Online } |
+| 1696 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Simul.Trim().ToUpperInvariant() |
+| 1696 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Simul.Trim() |
+| 1696 | return | 호출자에게 값 또는 제어를 반환합니다: return Simul.Trim().ToUpperInvariant() switch { "SIMULATION" or "SIMUL" or "SIM" or "1" => CStatusBrush.Simul, _ => CStatusBrush.Online }; |
+| 1696 | switch-expression | 값별 결과식을 선택합니다: Simul.Trim().ToUpperInvariant() switch { "SIMULATION" or "SIMUL" or "SIM" or "1" => CStatusBrush.Simul, _ => CStatusBrush.Online } |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["get_SimulBrush"]
- N0["L1659 switch-expression"]
+ N0["L1696 switch-expression"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `SetEditable` · L1667–1679
+### MethodDeclaration `SetEditable` · L1704–1716
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1667–1679](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1667-L1679)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1704–1716](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1704-L1716)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.SetEditable(ref string, string) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 입력 계약:
 
@@ -9202,74 +9284,74 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1472–1472](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1472-L1472) | SetEditable | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1485–1485](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1485-L1485) | SetEditable | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1498–1498](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1498-L1498) | SetEditable | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1511–1511](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1511-L1511) | SetEditable | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1524–1524](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1524-L1524) | SetEditable | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1537–1537](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1537-L1537) | SetEditable | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1550–1550](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1550-L1550) | SetEditable | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1563–1563](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1563-L1563) | SetEditable | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1576–1576](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1576-L1576) | SetEditable | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1589–1589](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1589-L1589) | SetEditable | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1602–1602](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1602-L1602) | SetEditable | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1615–1615](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1615-L1615) | SetEditable | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1509–1509](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1509-L1509) | SetEditable | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1522–1522](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1522-L1522) | SetEditable | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1535–1535](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1535-L1535) | SetEditable | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1548–1548](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1548-L1548) | SetEditable | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1561–1561](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1561-L1561) | SetEditable | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1574–1574](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1574-L1574) | SetEditable | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1587–1587](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1587-L1587) | SetEditable | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1600–1600](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1600-L1600) | SetEditable | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1613–1613](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1613-L1613) | SetEditable | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1626–1626](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1626-L1626) | SetEditable | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1639–1639](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1639-L1639) | SetEditable | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1652–1652](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1652-L1652) | SetEditable | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1669 | SetProperty | resolved | bool Drilling.UI.Menu.CBindingBase.SetProperty<string>(ref string, string, string?) · Drilling.UI/Menu/CBindingBase.cs:791 |
-| 1674 | OnPropertyChanged | resolved | void Drilling.UI.Menu.CBindingBase.OnPropertyChanged(string?) · Drilling.UI/Menu/CBindingBase.cs:815 |
-| 1674 | nameof | unresolved | None |
-| 1675 | OnPropertyChanged | resolved | void Drilling.UI.Menu.CBindingBase.OnPropertyChanged(string?) · Drilling.UI/Menu/CBindingBase.cs:815 |
-| 1675 | nameof | unresolved | None |
-| 1676 | OnPropertyChanged | resolved | void Drilling.UI.Menu.CBindingBase.OnPropertyChanged(string?) · Drilling.UI/Menu/CBindingBase.cs:815 |
-| 1676 | nameof | unresolved | None |
-| 1677 | OnPropertyChanged | resolved | void Drilling.UI.Menu.CBindingBase.OnPropertyChanged(string?) · Drilling.UI/Menu/CBindingBase.cs:815 |
-| 1677 | nameof | unresolved | None |
-| 1678 | OnPropertyChanged | resolved | void Drilling.UI.Menu.CBindingBase.OnPropertyChanged(string?) · Drilling.UI/Menu/CBindingBase.cs:815 |
-| 1678 | nameof | unresolved | None |
+| 1706 | SetProperty | resolved | bool Drilling.UI.Menu.CBindingBase.SetProperty<string>(ref string, string, string?) · Drilling.UI/Menu/CBindingBase.cs:795 |
+| 1711 | OnPropertyChanged | resolved | void Drilling.UI.Menu.CBindingBase.OnPropertyChanged(string?) · Drilling.UI/Menu/CBindingBase.cs:819 |
+| 1711 | nameof | unresolved | None |
+| 1712 | OnPropertyChanged | resolved | void Drilling.UI.Menu.CBindingBase.OnPropertyChanged(string?) · Drilling.UI/Menu/CBindingBase.cs:819 |
+| 1712 | nameof | unresolved | None |
+| 1713 | OnPropertyChanged | resolved | void Drilling.UI.Menu.CBindingBase.OnPropertyChanged(string?) · Drilling.UI/Menu/CBindingBase.cs:819 |
+| 1713 | nameof | unresolved | None |
+| 1714 | OnPropertyChanged | resolved | void Drilling.UI.Menu.CBindingBase.OnPropertyChanged(string?) · Drilling.UI/Menu/CBindingBase.cs:819 |
+| 1714 | nameof | unresolved | None |
+| 1715 | OnPropertyChanged | resolved | void Drilling.UI.Menu.CBindingBase.OnPropertyChanged(string?) · Drilling.UI/Menu/CBindingBase.cs:819 |
+| 1715 | nameof | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1669 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetProperty(ref field, value) |
-| 1669 | if | 조건에 따라 분기합니다: if (!SetProperty(ref field, value)) |
-| 1671 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 1674 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: OnPropertyChanged(nameof(IsModified)) |
-| 1674 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(IsModified) |
-| 1675 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: OnPropertyChanged(nameof(ModifiedText)) |
-| 1675 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(ModifiedText) |
-| 1676 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: OnPropertyChanged(nameof(ModifiedBrush)) |
-| 1676 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(ModifiedBrush) |
-| 1677 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: OnPropertyChanged(nameof(SimulBrush)) |
-| 1677 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(SimulBrush) |
-| 1678 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: OnPropertyChanged(nameof(IsSimulation)) |
-| 1678 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(IsSimulation) |
+| 1706 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetProperty(ref field, value) |
+| 1706 | if | 조건에 따라 분기합니다: if (!SetProperty(ref field, value)) |
+| 1708 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 1711 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: OnPropertyChanged(nameof(IsModified)) |
+| 1711 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(IsModified) |
+| 1712 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: OnPropertyChanged(nameof(ModifiedText)) |
+| 1712 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(ModifiedText) |
+| 1713 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: OnPropertyChanged(nameof(ModifiedBrush)) |
+| 1713 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(ModifiedBrush) |
+| 1714 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: OnPropertyChanged(nameof(SimulBrush)) |
+| 1714 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(SimulBrush) |
+| 1715 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: OnPropertyChanged(nameof(IsSimulation)) |
+| 1715 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(IsSimulation) |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["SetEditable"]
- N0["L1669 if"]
+ N0["L1706 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `IsChanged` · L1681–1684
+### MethodDeclaration `IsChanged` · L1718–1721
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1681–1684](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1681-L1684)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1718–1721](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1718-L1721)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.IsChanged(string, string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 입력 계약:
 
@@ -9282,48 +9364,48 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1623–1623](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1623-L1623) | IsChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1623–1623](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1623-L1623) | IsChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1623–1623](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1623-L1623) | IsChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1623–1623](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1623-L1623) | IsChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1623–1623](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1623-L1623) | IsChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1623–1623](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1623-L1623) | IsChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1623–1623](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1623-L1623) | IsChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1623–1623](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1623-L1623) | IsChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1623–1623](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1623-L1623) | IsChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1623–1623](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1623-L1623) | IsChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1623–1623](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1623-L1623) | IsChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1623–1623](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1623-L1623) | IsChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1660–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1660-L1660) | IsChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1660–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1660-L1660) | IsChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1660–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1660-L1660) | IsChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1660–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1660-L1660) | IsChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1660–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1660-L1660) | IsChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1660–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1660-L1660) | IsChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1660–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1660-L1660) | IsChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1660–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1660-L1660) | IsChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1660–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1660-L1660) | IsChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1660–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1660-L1660) | IsChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1660–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1660-L1660) | IsChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1660–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1660-L1660) | IsChanged | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1683 | Normalize(current).Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 1683 | Normalize | resolved | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Normalize(string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1686 |
-| 1683 | Normalize | resolved | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Normalize(string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1686 |
+| 1720 | Normalize(current).Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 1720 | Normalize | resolved | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Normalize(string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1723 |
+| 1720 | Normalize | resolved | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Normalize(string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1723 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1683 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Normalize(current).Equals(Normalize(original), StringComparison.OrdinalIgnoreCase) |
-| 1683 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Normalize(current) |
-| 1683 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Normalize(original) |
-| 1683 | return | 호출자에게 값 또는 제어를 반환합니다: return !Normalize(current).Equals(Normalize(original), StringComparison.OrdinalIgnoreCase); |
+| 1720 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Normalize(current).Equals(Normalize(original), StringComparison.OrdinalIgnoreCase) |
+| 1720 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Normalize(current) |
+| 1720 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Normalize(original) |
+| 1720 | return | 호출자에게 값 또는 제어를 반환합니다: return !Normalize(current).Equals(Normalize(original), StringComparison.OrdinalIgnoreCase); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `Normalize` · L1686–1689
+### MethodDeclaration `Normalize` · L1723–1726
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1686–1689](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1686-L1689)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1723–1726](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1723-L1726)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.ST_SETTING_INTERFACE_ROW.Normalize(string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:50751:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuSetting.cs:52720:ClassDeclaration |
 
 입력 계약:
 
@@ -9335,21 +9417,21 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1683–1683](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1683-L1683) | Normalize | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1683–1683](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1683-L1683) | Normalize | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1720–1720](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1720-L1720) | Normalize | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1720–1720](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1720-L1720) | Normalize | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1688 | value.Trim | resolved | string string.Trim() |
+| 1725 | value.Trim | resolved | string string.Trim() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1688 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim() |
-| 1688 | return | 호출자에게 값 또는 제어를 반환합니다: return value.Trim(); |
+| 1725 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim() |
+| 1725 | return | 호출자에게 값 또는 제어를 반환합니다: return value.Trim(); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 

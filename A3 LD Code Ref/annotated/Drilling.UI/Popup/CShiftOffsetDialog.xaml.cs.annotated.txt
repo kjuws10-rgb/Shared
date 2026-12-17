@@ -1,6 +1,6 @@
 A3 LD Code Ref · 문서용 전체 주석 해설본
 원본: Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs
-Commit: 9864b096b93ac57652014d5b64393d6f3bd50097
+Commit: c685e8bb1d4a6561222c2760cabffde8882a1e21
 각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
 
 // 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.Globalization;
@@ -9,540 +9,984 @@ L000001 | using System.Globalization; ⟦EOL⟧
 L000002 | using System.Windows; ⟦EOL⟧
 // 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows.Controls;
 L000003 | using System.Windows.Controls; ⟦EOL⟧
-// 해설 L4: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows.Input;
-L000004 | using System.Windows.Input; ⟦EOL⟧
-// 해설 L5: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows.Media;
-L000005 | using System.Windows.Media; ⟦EOL⟧
-// 해설 L6: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows.Shapes;
-L000006 | using System.Windows.Shapes; ⟦EOL⟧
-L000007 |  ⟦EOL⟧
-// 해설 L8: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.UI.Popup;
-L000008 | namespace Drilling.UI.Popup; ⟦EOL⟧
-// 해설 L9: 타입의 구조/상속 선언입니다: public partial class CShiftOffsetDialog : Window
-L000009 | public partial class CShiftOffsetDialog : Window ⟦EOL⟧
-// 해설 L10: 구문 블록 경계입니다.
-L000010 | { ⟦EOL⟧
-// 해설 L11: 선언·서명/매개변수·접근 조건입니다 · System.Func<double, double, System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_SHIFT_OFFSET_HEAD_ROW>> Drilling.UI.Popup.CShiftOffsetDialog._headRowsProvider
-L000011 |     private readonly Func<double, double, IReadOnlyList<ST_SHIFT_OFFSET_HEAD_ROW>> _headRowsProvider; ⟦EOL⟧
-// 해설 L12: 선언·서명/매개변수·접근 조건입니다 · System.Func<double, double, string?> Drilling.UI.Popup.CShiftOffsetDialog._validateApply
-L000012 |     private readonly Func<double, double, string?> _validateApply; ⟦EOL⟧
-// 해설 L13: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Popup.CShiftOffsetDialog._isLoading
-L000013 |     private bool _isLoading; ⟦EOL⟧
-// 해설 L14: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CShiftOffsetDialog.CShiftOffsetDialog(string, string, System.Func<double, double, System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_SHIFT_OFFSET_HEAD_ROW>>, System.Func<double, dou
-L000014 |     public CShiftOffsetDialog( ⟦EOL⟧
-// 해설 L15: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CShiftOffsetDialog.CShiftOffsetDialog(string, string, System.Func<double, double, System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_SHIFT_OFFSET_HEAD_ROW>>, System.Func<double, dou
-L000015 |         string shiftOffsetX,  ⟦EOL⟧
-// 해설 L16: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CShiftOffsetDialog.CShiftOffsetDialog(string, string, System.Func<double, double, System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_SHIFT_OFFSET_HEAD_ROW>>, System.Func<double, dou
-L000016 |         string shiftOffsetY,  ⟦EOL⟧
-// 해설 L17: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CShiftOffsetDialog.CShiftOffsetDialog(string, string, System.Func<double, double, System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_SHIFT_OFFSET_HEAD_ROW>>, System.Func<double, dou
-L000017 |         Func<double, double, IReadOnlyList<ST_SHIFT_OFFSET_HEAD_ROW>> headRowsProvider,  ⟦EOL⟧
-// 해설 L18: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CShiftOffsetDialog.CShiftOffsetDialog(string, string, System.Func<double, double, System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_SHIFT_OFFSET_HEAD_ROW>>, System.Func<double, dou
-L000018 |         Func<double, double, string?> validateApply ⟦EOL⟧
-// 해설 L19: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CShiftOffsetDialog.CShiftOffsetDialog(string, string, System.Func<double, double, System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_SHIFT_OFFSET_HEAD_ROW>>, System.Func<double, dou
-L000019 |     ) ⟦EOL⟧
-// 해설 L20: 구문 블록 경계입니다 · 소속 .ctor.
-L000020 |     { ⟦EOL⟧
-// 해설 L21: 함수·델리게이트 또는 객체 생성자를 호출합니다: InitializeComponent()
-L000021 |         InitializeComponent(); ⟦EOL⟧
-// 해설 L22: 값을 대상에 대입합니다: _headRowsProvider = headRowsProvider
-L000022 |         _headRowsProvider = headRowsProvider; ⟦EOL⟧
-// 해설 L23: 값을 대상에 대입합니다: _validateApply = validateApply
-L000023 |         _validateApply = validateApply; ⟦EOL⟧
-// 해설 L24: 값을 대상에 대입합니다: _isLoading = true
-L000024 |         _isLoading = true; ⟦EOL⟧
-// 해설 L25: 값을 대상에 대입합니다: ShiftXTextBox.Text = shiftOffsetX
-L000025 |         ShiftXTextBox.Text = shiftOffsetX; ⟦EOL⟧
-// 해설 L26: 값을 대상에 대입합니다: ShiftYTextBox.Text = shiftOffsetY
-L000026 |         ShiftYTextBox.Text = shiftOffsetY; ⟦EOL⟧
-// 해설 L27: 값을 대상에 대입합니다: _isLoading = false
-L000027 |         _isLoading = false; ⟦EOL⟧
-// 해설 L28: 함수·델리게이트 또는 객체 생성자를 호출합니다: DataObject.AddPastingHandler(ShiftXTextBox, NumericTextBoxPasting)
-L000028 |         DataObject.AddPastingHandler(ShiftXTextBox, NumericTextBoxPasting); ⟦EOL⟧
-// 해설 L29: 함수·델리게이트 또는 객체 생성자를 호출합니다: DataObject.AddPastingHandler(ShiftYTextBox, NumericTextBoxPasting)
-L000029 |         DataObject.AddPastingHandler(ShiftYTextBox, NumericTextBoxPasting); ⟦EOL⟧
-// 해설 L30: 복합 대입 또는 이벤트 구독/해지 표현입니다: Loaded += (_, _) => { RefreshPreview(); ShiftXTextBox.Focus(); ShiftXTextBox.SelectAll(); }
-L000030 |         Loaded += (_, _) => ⟦EOL⟧
-// 해설 L31: 구문 블록 경계입니다 · 소속 .ctor.
-L000031 |         { ⟦EOL⟧
-// 해설 L32: 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshPreview()
-L000032 |             RefreshPreview(); ⟦EOL⟧
-// 해설 L33: 함수·델리게이트 또는 객체 생성자를 호출합니다: ShiftXTextBox.Focus()
-L000033 |             ShiftXTextBox.Focus(); ⟦EOL⟧
-// 해설 L34: 함수·델리게이트 또는 객체 생성자를 호출합니다: ShiftXTextBox.SelectAll()
-L000034 |             ShiftXTextBox.SelectAll(); ⟦EOL⟧
-// 해설 L35: 구문 블록 경계입니다 · 소속 .ctor.
-L000035 |         }; ⟦EOL⟧
+// 해설 L4: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows.Documents;
+L000004 | using System.Windows.Documents; ⟦EOL⟧
+// 해설 L5: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows.Input;
+L000005 | using System.Windows.Input; ⟦EOL⟧
+// 해설 L6: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows.Media;
+L000006 | using System.Windows.Media; ⟦EOL⟧
+// 해설 L7: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows.Shapes;
+L000007 | using System.Windows.Shapes; ⟦EOL⟧
+// 해설 L8: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Managers;
+L000008 | using Drilling.Common.Managers; ⟦EOL⟧
+L000009 |  ⟦EOL⟧
+// 해설 L10: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.UI.Popup;
+L000010 | namespace Drilling.UI.Popup; ⟦EOL⟧
+// 해설 L11: 타입의 구조/상속 선언입니다: public partial class CShiftOffsetDialog : Window
+L000011 | public partial class CShiftOffsetDialog : Window ⟦EOL⟧
+// 해설 L12: 구문 블록 경계입니다.
+L000012 | { ⟦EOL⟧
+// 해설 L13: 선언·서명/매개변수·접근 조건입니다 · System.Func<double, double, System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_SHIFT_OFFSET_HEAD_ROW>> Drilling.UI.Popup.CShiftOffsetDialog._headRowsProvider
+L000013 |     private readonly Func<double, double, IReadOnlyList<ST_SHIFT_OFFSET_HEAD_ROW>> _headRowsProvider; ⟦EOL⟧
+// 해설 L14: 선언·서명/매개변수·접근 조건입니다 · System.Func<double, double, System.Threading.CancellationToken, System.Threading.Tasks.Task<string?>> Drilling.UI.Popup.CShiftOffsetDialog._validateApply
+L000014 |     private readonly Func<double, double, CancellationToken, Task<string?>> _validateApply; ⟦EOL⟧
+// 해설 L15: 함수·델리게이트 또는 객체 생성자를 호출합니다: new() / 변수의 초기값을 지정합니다: _lifetime = new()
+L000015 |     private readonly CancellationTokenSource _lifetime = new(); ⟦EOL⟧
+// 해설 L16: 선언·서명/매개변수·접근 조건입니다 · double? Drilling.UI.Popup.CShiftOffsetDialog._range
+L000016 |     private readonly double? _range; ⟦EOL⟧
+// 해설 L17: 선언·서명/매개변수·접근 조건입니다 · System.Func<bool, double, double, (double X, double Y)> Drilling.UI.Popup.CShiftOffsetDialog._totalProvider
+L000017 |     private readonly Func<bool, double, double, (double X, double Y)> _totalProvider; ⟦EOL⟧
+// 해설 L18: 변수의 초기값을 지정합니다: _isLoading = true
+L000018 |     private bool _isLoading = true; ⟦EOL⟧
+// 해설 L19: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Popup.CShiftOffsetDialog._ready
+L000019 |     private bool _ready; ⟦EOL⟧
+// 해설 L20: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CShiftOffsetDialog.CShiftOffsetDialog(string, string, System.Func<double, double, System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_SHIFT_OFFSET_HEAD_ROW>>, System.Func<double, dou
+L000020 |     public CShiftOffsetDialog( ⟦EOL⟧
+// 해설 L21: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CShiftOffsetDialog.CShiftOffsetDialog(string, string, System.Func<double, double, System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_SHIFT_OFFSET_HEAD_ROW>>, System.Func<double, dou
+L000021 |         string shiftOffsetX,  ⟦EOL⟧
+// 해설 L22: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CShiftOffsetDialog.CShiftOffsetDialog(string, string, System.Func<double, double, System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_SHIFT_OFFSET_HEAD_ROW>>, System.Func<double, dou
+L000022 |         string shiftOffsetY,  ⟦EOL⟧
+// 해설 L23: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CShiftOffsetDialog.CShiftOffsetDialog(string, string, System.Func<double, double, System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_SHIFT_OFFSET_HEAD_ROW>>, System.Func<double, dou
+L000023 |         Func<double, double, IReadOnlyList<ST_SHIFT_OFFSET_HEAD_ROW>> headRowsProvider,  ⟦EOL⟧
+// 해설 L24: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CShiftOffsetDialog.CShiftOffsetDialog(string, string, System.Func<double, double, System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_SHIFT_OFFSET_HEAD_ROW>>, System.Func<double, dou
+L000024 |         Func<double, double, string?> validateApply, ⟦EOL⟧
+// 해설 L25: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CShiftOffsetDialog.CShiftOffsetDialog(string, string, System.Func<double, double, System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_SHIFT_OFFSET_HEAD_ROW>>, System.Func<double, dou
+L000025 |         double? range ⟦EOL⟧
+// 해설 L26: 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.FromResult(validateApply(x, y)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: validateApply(x, y)
+L000026 |     ) : this(shiftOffsetX, shiftOffsetY, headRowsProvider, (x, y, _) => Task.FromResult(validateApply(x, y)), range, null) ⟦EOL⟧
+// 해설 L27: 구문 블록 경계입니다 · 소속 .ctor.
+L000027 |     { ⟦EOL⟧
+// 해설 L28: 구문 블록 경계입니다 · 소속 .ctor.
+L000028 |     } ⟦EOL⟧
+L000029 |  ⟦EOL⟧
+// 해설 L30: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CShiftOffsetDialog.CShiftOffsetDialog(string, string, System.Func<double, double, System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_SHIFT_OFFSET_HEAD_ROW>>, System.Func<double, dou
+L000030 |     public CShiftOffsetDialog(string shiftOffsetX, string shiftOffsetY, ⟦EOL⟧
+// 해설 L31: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CShiftOffsetDialog.CShiftOffsetDialog(string, string, System.Func<double, double, System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_SHIFT_OFFSET_HEAD_ROW>>, System.Func<double, dou
+L000031 |         Func<double, double, IReadOnlyList<ST_SHIFT_OFFSET_HEAD_ROW>> headRowsProvider, ⟦EOL⟧
+// 해설 L32: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CShiftOffsetDialog.CShiftOffsetDialog(string, string, System.Func<double, double, System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_SHIFT_OFFSET_HEAD_ROW>>, System.Func<double, dou
+L000032 |         Func<double, double, string?> validateApply, double? range, bool isRelative, ⟦EOL⟧
+// 해설 L33: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CShiftOffsetDialog.CShiftOffsetDialog(string, string, System.Func<double, double, System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_SHIFT_OFFSET_HEAD_ROW>>, System.Func<double, dou
+L000033 |         Func<bool, double, double, (double X, double Y)> totalProvider) ⟦EOL⟧
+// 해설 L34: 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.FromResult(validateApply(x, y)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: validateApply(x, y)
+L000034 |         : this(shiftOffsetX, shiftOffsetY, headRowsProvider, (x, y, _) => Task.FromResult(validateApply(x, y)), ⟦EOL⟧
+// 해설 L35: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CShiftOffsetDialog.CShiftOffsetDialog(string, string, System.Func<double, double, System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_SHIFT_OFFSET_HEAD_ROW>>, System.Func<double, dou
+L000035 |             range, null, isRelative, totalProvider) ⟦EOL⟧
 // 해설 L36: 구문 블록 경계입니다 · 소속 .ctor.
-L000036 |     } ⟦EOL⟧
-L000037 |  ⟦EOL⟧
-// 해설 L38: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Popup.CShiftOffsetDialog.ResultShiftOffsetX
-L000038 |     public string ResultShiftOffsetX { get; private set; } = "0"; ⟦EOL⟧
-// 해설 L39: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Popup.CShiftOffsetDialog.ResultShiftOffsetY
-L000039 |     public string ResultShiftOffsetY { get; private set; } = "0"; ⟦EOL⟧
-L000040 |  ⟦EOL⟧
-// 해설 L41: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CShiftOffsetDialog.OnShiftInputChanged(object, TextChangedEventArgs)
-L000041 |     private void OnShiftInputChanged(object sender, TextChangedEventArgs e) ⟦EOL⟧
-// 해설 L42: 구문 블록 경계입니다 · 소속 OnShiftInputChanged.
-L000042 |     { ⟦EOL⟧
-// 해설 L43: 조건에 따라 분기합니다: if (_isLoading)
-L000043 |         if (_isLoading) ⟦EOL⟧
-// 해설 L44: 구문 블록 경계입니다 · 소속 OnShiftInputChanged.
-L000044 |         { ⟦EOL⟧
-// 해설 L45: 호출자에게 값 또는 제어를 반환합니다: return;
-L000045 |             return; ⟦EOL⟧
-// 해설 L46: 구문 블록 경계입니다 · 소속 OnShiftInputChanged.
-L000046 |         } ⟦EOL⟧
-L000047 |  ⟦EOL⟧
-// 해설 L48: 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshPreview()
-L000048 |         RefreshPreview(); ⟦EOL⟧
-// 해설 L49: 구문 블록 경계입니다 · 소속 OnShiftInputChanged.
-L000049 |     } ⟦EOL⟧
-L000050 |  ⟦EOL⟧
-// 해설 L51: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CShiftOffsetDialog.RefreshPreview()
-L000051 |     private void RefreshPreview() ⟦EOL⟧
-// 해설 L52: 구문 블록 경계입니다 · 소속 RefreshPreview.
-L000052 |     { ⟦EOL⟧
-// 해설 L53: 함수·델리게이트 또는 객체 생성자를 호출합니다: TryReadInputs(out var shiftX, out var shiftY, out var error) / 조건에 따라 분기합니다: if (!TryReadInputs(out var shiftX, out var shiftY, out var error))
-L000053 |         if (!TryReadInputs(out var shiftX, out var shiftY, out var error)) ⟦EOL⟧
-// 해설 L54: 구문 블록 경계입니다 · 소속 RefreshPreview.
-L000054 |         { ⟦EOL⟧
-// 해설 L55: 값을 대상에 대입합니다: StatusText.Text = error
-L000055 |             StatusText.Text = error; ⟦EOL⟧
-// 해설 L56: 값을 대상에 대입합니다: HeadRowsControl.ItemsSource = Array.Empty<ST_SHIFT_OFFSET_HEAD_ROW>() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Array.Empty<ST_SHIFT_OFFSET_HEAD_ROW>()
-L000056 |             HeadRowsControl.ItemsSource = Array.Empty<ST_SHIFT_OFFSET_HEAD_ROW>(); ⟦EOL⟧
-// 해설 L57: 함수·델리게이트 또는 객체 생성자를 호출합니다: DrawPreview(0.0, 0.0, isValid: false)
-L000057 |             DrawPreview(0.0, 0.0, isValid: false); ⟦EOL⟧
-// 해설 L58: 호출자에게 값 또는 제어를 반환합니다: return;
-L000058 |             return; ⟦EOL⟧
-// 해설 L59: 구문 블록 경계입니다 · 소속 RefreshPreview.
-L000059 |         } ⟦EOL⟧
-L000060 |  ⟦EOL⟧
-// 해설 L61: 함수·델리게이트 또는 객체 생성자를 호출합니다: _headRowsProvider(shiftX, shiftY) / 지역 변수를 선언합니다: var rows = _headRowsProvider(shiftX, shiftY); / 변수의 초기값을 지정합니다: rows = _headRowsProvider(shiftX, shiftY)
-L000061 |         var rows = _headRowsProvider(shiftX, shiftY); ⟦EOL⟧
-// 해설 L62: 값을 대상에 대입합니다: HeadRowsControl.ItemsSource = rows
-L000062 |         HeadRowsControl.ItemsSource = rows; ⟦EOL⟧
-// 해설 L63: 함수·델리게이트 또는 객체 생성자를 호출합니다: DrawPreview(shiftX, shiftY, isValid: true)
-L000063 |         DrawPreview(shiftX, shiftY, isValid: true); ⟦EOL⟧
-// 해설 L64: 값을 대상에 대입합니다: StatusText.Text = $"Design Shift X {Format(shiftX)} mm / Y {Format(shiftY)} mm" / 함수·델리게이트 또는 객체 생성자를 호출합니다: Format(shiftX) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Format(shiftY)
-L000064 |         StatusText.Text = $"Design Shift X {Format(shiftX)} mm / Y {Format(shiftY)} mm"; ⟦EOL⟧
-// 해설 L65: 구문 블록 경계입니다 · 소속 RefreshPreview.
-L000065 |     } ⟦EOL⟧
-L000066 |  ⟦EOL⟧
-// 해설 L67: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Popup.CShiftOffsetDialog.TryReadInputs(out double, out double, out string)
-L000067 |     private bool TryReadInputs(out double shiftX, out double shiftY, out string error) ⟦EOL⟧
-// 해설 L68: 구문 블록 경계입니다 · 소속 TryReadInputs.
-L000068 |     { ⟦EOL⟧
-// 해설 L69: 값을 대상에 대입합니다: error = ""
-L000069 |         error = ""; ⟦EOL⟧
-// 해설 L70: 함수·델리게이트 또는 객체 생성자를 호출합니다: TryParseFinite(ShiftXTextBox.Text, out shiftX) / 조건에 따라 분기합니다: if (!TryParseFinite(ShiftXTextBox.Text, out shiftX))
-L000070 |         if (!TryParseFinite(ShiftXTextBox.Text, out shiftX)) ⟦EOL⟧
-// 해설 L71: 구문 블록 경계입니다 · 소속 TryReadInputs.
-L000071 |         { ⟦EOL⟧
-// 해설 L72: 값을 대상에 대입합니다: shiftY = 0.0
-L000072 |             shiftY = 0.0; ⟦EOL⟧
-// 해설 L73: 값을 대상에 대입합니다: error = "SHIFT OFFSET X 값을 확인하세요."
-L000073 |             error = "SHIFT OFFSET X 값을 확인하세요."; ⟦EOL⟧
-// 해설 L74: 호출자에게 값 또는 제어를 반환합니다: return false;
-L000074 |             return false; ⟦EOL⟧
-// 해설 L75: 구문 블록 경계입니다 · 소속 TryReadInputs.
-L000075 |         } ⟦EOL⟧
-L000076 |  ⟦EOL⟧
-// 해설 L77: 함수·델리게이트 또는 객체 생성자를 호출합니다: TryParseFinite(ShiftYTextBox.Text, out shiftY) / 조건에 따라 분기합니다: if (!TryParseFinite(ShiftYTextBox.Text, out shiftY))
-L000077 |         if (!TryParseFinite(ShiftYTextBox.Text, out shiftY)) ⟦EOL⟧
-// 해설 L78: 구문 블록 경계입니다 · 소속 TryReadInputs.
-L000078 |         { ⟦EOL⟧
-// 해설 L79: 값을 대상에 대입합니다: error = "SHIFT OFFSET Y 값을 확인하세요."
-L000079 |             error = "SHIFT OFFSET Y 값을 확인하세요."; ⟦EOL⟧
-// 해설 L80: 호출자에게 값 또는 제어를 반환합니다: return false;
-L000080 |             return false; ⟦EOL⟧
-// 해설 L81: 구문 블록 경계입니다 · 소속 TryReadInputs.
-L000081 |         } ⟦EOL⟧
-L000082 |  ⟦EOL⟧
-// 해설 L83: 호출자에게 값 또는 제어를 반환합니다: return true;
-L000083 |         return true; ⟦EOL⟧
-// 해설 L84: 구문 블록 경계입니다 · 소속 TryReadInputs.
-L000084 |     } ⟦EOL⟧
-L000085 |  ⟦EOL⟧
-// 해설 L86: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Popup.CShiftOffsetDialog.TryParseFinite(string?, out double)
-L000086 |     private static bool TryParseFinite(string? text, out double value) ⟦EOL⟧
-// 해설 L87: 구문 블록 경계입니다 · 소속 TryParseFinite.
-L000087 |     { ⟦EOL⟧
-// 해설 L88: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse((text ?? "").Trim(), NumberStyles.Float, CultureInfo.InvariantCulture, out value) / 함수·델리게이트 또는 객체 생성자를 호출합니다: (text ?? "").Trim() / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(value) / 호출자에게 값 또는 제어를 반환합니다: return double.TryParse((text ?? "").Trim(), NumberStyles.Float, CultureInfo.InvariantCulture, out value) && double.IsFinite(value);
-L000088 |         return double.TryParse((text ?? "").Trim(), NumberStyles.Float, CultureInfo.InvariantCulture, out value) && double.IsFinite(value); ⟦EOL⟧
-// 해설 L89: 구문 블록 경계입니다 · 소속 TryParseFinite.
-L000089 |     } ⟦EOL⟧
-L000090 |  ⟦EOL⟧
-// 해설 L91: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CShiftOffsetDialog.DrawPreview(double, double, bool)
-L000091 |     private void DrawPreview(double shiftX, double shiftY, bool isValid) ⟦EOL⟧
-// 해설 L92: 구문 블록 경계입니다 · 소속 DrawPreview.
-L000092 |     { ⟦EOL⟧
-// 해설 L93: 함수·델리게이트 또는 객체 생성자를 호출합니다: PreviewCanvas.Children.Clear()
-L000093 |         PreviewCanvas.Children.Clear(); ⟦EOL⟧
-// 해설 L94: 조건에 따라 결과식을 선택합니다: PreviewCanvas.ActualWidth > 0 ? PreviewCanvas.ActualWidth : 360.0 / 지역 변수를 선언합니다: var width = PreviewCanvas.ActualWidth > 0 ? PreviewCanvas.ActualWidth : 360.0; / 변수의 초기값을 지정합니다: width = PreviewCanvas.ActualWidth > 0 ? PreviewCanvas.ActualWidth : 360.0
-L000094 |         var width = PreviewCanvas.ActualWidth > 0 ? PreviewCanvas.ActualWidth : 360.0; ⟦EOL⟧
-// 해설 L95: 조건에 따라 결과식을 선택합니다: PreviewCanvas.ActualHeight > 0 ? PreviewCanvas.ActualHeight : 220.0 / 지역 변수를 선언합니다: var height = PreviewCanvas.ActualHeight > 0 ? PreviewCanvas.ActualHeight : 220.0; / 변수의 초기값을 지정합니다: height = PreviewCanvas.ActualHeight > 0 ? PreviewCanvas.ActualHeight : 220.0
-L000095 |         var height = PreviewCanvas.ActualHeight > 0 ? PreviewCanvas.ActualHeight : 220.0; ⟦EOL⟧
-// 해설 L96: 함수·델리게이트 또는 객체 생성자를 호출합니다: FindResource("PanelBorderBrush") / 지역 변수를 선언합니다: var gridBrush = (Brush)FindResource("PanelBorderBrush"); / 변수의 초기값을 지정합니다: gridBrush = (Brush)FindResource("PanelBorderBrush")
-L000096 |         var gridBrush = (Brush)FindResource("PanelBorderBrush"); ⟦EOL⟧
-// 해설 L97: 함수·델리게이트 또는 객체 생성자를 호출합니다: FindResource("TextSecondaryBrush") / 지역 변수를 선언합니다: var beforeBrush = (Brush)FindResource("TextSecondaryBrush"); / 변수의 초기값을 지정합니다: beforeBrush = (Brush)FindResource("TextSecondaryBrush")
-L000097 |         var beforeBrush = (Brush)FindResource("TextSecondaryBrush"); ⟦EOL⟧
-// 해설 L98: 함수·델리게이트 또는 객체 생성자를 호출합니다: FindResource("StatusReadyBrush") / 지역 변수를 선언합니다: var afterBrush = (Brush)FindResource("StatusReadyBrush"); / 변수의 초기값을 지정합니다: afterBrush = (Brush)FindResource("StatusReadyBrush")
-L000098 |         var afterBrush = (Brush)FindResource("StatusReadyBrush"); ⟦EOL⟧
-// 해설 L99: 함수·델리게이트 또는 객체 생성자를 호출합니다: FindResource("TextSecondaryBrush") / 지역 변수를 선언합니다: var textBrush = (Brush)FindResource("TextSecondaryBrush"); / 변수의 초기값을 지정합니다: textBrush = (Brush)FindResource("TextSecondaryBrush")
-L000099 |         var textBrush = (Brush)FindResource("TextSecondaryBrush"); ⟦EOL⟧
-// 해설 L100: 지역 변수를 선언합니다: var originX = width * 0.46; / 변수의 초기값을 지정합니다: originX = width * 0.46
-L000100 |         var originX = width * 0.46; ⟦EOL⟧
-// 해설 L101: 지역 변수를 선언합니다: var originY = height * 0.55; / 변수의 초기값을 지정합니다: originY = height * 0.55
-L000101 |         var originY = height * 0.55; ⟦EOL⟧
-L000102 |  ⟦EOL⟧
-// 해설 L103: 조건에 따라 분기합니다: if (isValid)
-L000103 |         if (isValid) ⟦EOL⟧
-// 해설 L104: 구문 블록 경계입니다 · 소속 DrawPreview.
-L000104 |         { ⟦EOL⟧
-// 해설 L105: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(shiftX) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(shiftY) / 지역 변수를 선언합니다: var hasShift = Math.Abs(shiftX) >= 0.000001 || Math.Abs(shiftY) >= 0.000001; / 변수의 초기값을 지정합니다: hasShift = Math.Abs(shiftX) >= 0.000001 || Math.Abs(shiftY) >= 0.000001
-L000105 |             var hasShift = Math.Abs(shiftX) >= 0.000001 || Math.Abs(shiftY) >= 0.000001; ⟦EOL⟧
-// 해설 L106: 지역 변수를 선언합니다: var dx = 0.0; / 변수의 초기값을 지정합니다: dx = 0.0
-L000106 |             var dx = 0.0; ⟦EOL⟧
-// 해설 L107: 지역 변수를 선언합니다: var dy = 0.0; / 변수의 초기값을 지정합니다: dy = 0.0
-L000107 |             var dy = 0.0; ⟦EOL⟧
-// 해설 L108: 조건에 따라 분기합니다: if (hasShift)
-L000108 |             if (hasShift) ⟦EOL⟧
-// 해설 L109: 구문 블록 경계입니다 · 소속 DrawPreview.
-L000109 |             { ⟦EOL⟧
-// 해설 L110: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Sqrt((shiftX * shiftX) + (shiftY * shiftY)) / 지역 변수를 선언합니다: var magnitude = Math.Sqrt((shiftX * shiftX) + (shiftY * shiftY)); / 변수의 초기값을 지정합니다: magnitude = Math.Sqrt((shiftX * shiftX) + (shiftY * shiftY))
-L000110 |                 var magnitude = Math.Sqrt((shiftX * shiftX) + (shiftY * shiftY)); ⟦EOL⟧
-// 해설 L111: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp(magnitude * 45.0, 24.0, 82.0) / 지역 변수를 선언합니다: var displayLength = Math.Clamp(magnitude * 45.0, 24.0, 82.0); / 변수의 초기값을 지정합니다: displayLength = Math.Clamp(magnitude * 45.0, 24.0, 82.0)
-L000111 |                 var displayLength = Math.Clamp(magnitude * 45.0, 24.0, 82.0); ⟦EOL⟧
-// 해설 L112: 값을 대상에 대입합니다: dx = shiftX / magnitude * displayLength
-L000112 |                 dx = shiftX / magnitude * displayLength; ⟦EOL⟧
-// 해설 L113: 값을 대상에 대입합니다: dy = -shiftY / magnitude * displayLength
-L000113 |                 dy = -shiftY / magnitude * displayLength; ⟦EOL⟧
-// 해설 L114: 구문 블록 경계입니다 · 소속 DrawPreview.
-L000114 |             } ⟦EOL⟧
-L000115 |  ⟦EOL⟧
-// 해설 L116: 함수·델리게이트 또는 객체 생성자를 호출합니다: AddPoint(originX, originY, 11.0, beforeBrush, Brushes.Transparent, 2.0)
-L000116 |             AddPoint(originX, originY, 11.0, beforeBrush, Brushes.Transparent, 2.0); ⟦EOL⟧
-// 해설 L117: 조건에 따라 분기합니다: if (hasShift)
-L000117 |             if (hasShift) ⟦EOL⟧
-// 해설 L118: 구문 블록 경계입니다 · 소속 DrawPreview.
-L000118 |             { ⟦EOL⟧
-// 해설 L119: 지역 변수를 선언합니다: var afterX = originX + dx; / 변수의 초기값을 지정합니다: afterX = originX + dx
-L000119 |                 var afterX = originX + dx; ⟦EOL⟧
-// 해설 L120: 지역 변수를 선언합니다: var afterY = originY + dy; / 변수의 초기값을 지정합니다: afterY = originY + dy
-L000120 |                 var afterY = originY + dy; ⟦EOL⟧
-// 해설 L121: 조건에 따라 결과식을 선택합니다: dx >= 0.0 ? originX - 66.0 : originX + 16.0 / 지역 변수를 선언합니다: var beforeLabelX = dx >= 0.0 ? originX - 66.0 : originX + 16.0; / 변수의 초기값을 지정합니다: beforeLabelX = dx >= 0.0 ? originX - 66.0 : originX + 16.0
-L000121 |                 var beforeLabelX = dx >= 0.0 ? originX - 66.0 : originX + 16.0; ⟦EOL⟧
-// 해설 L122: 조건에 따라 결과식을 선택합니다: dx >= 0.0 ? afterX + 14.0 : afterX - 62.0 / 지역 변수를 선언합니다: var afterLabelX = dx >= 0.0 ? afterX + 14.0 : afterX - 62.0; / 변수의 초기값을 지정합니다: afterLabelX = dx >= 0.0 ? afterX + 14.0 : afterX - 62.0
-L000122 |                 var afterLabelX = dx >= 0.0 ? afterX + 14.0 : afterX - 62.0; ⟦EOL⟧
-// 해설 L123: 조건에 따라 결과식을 선택합니다: dy >= 0.0 ? originY - 28.0 : originY + 12.0 / 지역 변수를 선언합니다: var beforeLabelY = dy >= 0.0 ? originY - 28.0 : originY + 12.0; / 변수의 초기값을 지정합니다: beforeLabelY = dy >= 0.0 ? originY - 28.0 : originY + 12.0
-L000123 |                 var beforeLabelY = dy >= 0.0 ? originY - 28.0 : originY + 12.0; ⟦EOL⟧
-// 해설 L124: 조건에 따라 결과식을 선택합니다: dy >= 0.0 ? afterY + 12.0 : afterY - 28.0 / 지역 변수를 선언합니다: var afterLabelY = dy >= 0.0 ? afterY + 12.0 : afterY - 28.0; / 변수의 초기값을 지정합니다: afterLabelY = dy >= 0.0 ? afterY + 12.0 : afterY - 28.0
-L000124 |                 var afterLabelY = dy >= 0.0 ? afterY + 12.0 : afterY - 28.0; ⟦EOL⟧
-L000125 |  ⟦EOL⟧
-// 해설 L126: 함수·델리게이트 또는 객체 생성자를 호출합니다: AddArrow(originX, originY, afterX, afterY, afterBrush)
-L000126 |                 AddArrow(originX, originY, afterX, afterY, afterBrush); ⟦EOL⟧
-// 해설 L127: 함수·델리게이트 또는 객체 생성자를 호출합니다: AddPoint(afterX, afterY, 12.0, afterBrush, afterBrush, 2.0)
-L000127 |                 AddPoint(afterX, afterY, 12.0, afterBrush, afterBrush, 2.0); ⟦EOL⟧
-// 해설 L128: 함수·델리게이트 또는 객체 생성자를 호출합니다: AddText("BEFORE", Math.Clamp(beforeLabelX, 8.0, width - 64.0), Math.Clamp(beforeLabelY, 8.0, height - 32.0), beforeBrush) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp(beforeLabelX, 8.0, width - 64.0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp(beforeLabelY, 8.0, height - 32.0)
-L000128 |                 AddText("BEFORE", Math.Clamp(beforeLabelX, 8.0, width - 64.0), Math.Clamp(beforeLabelY, 8.0, height - 32.0), beforeBrush); ⟦EOL⟧
-// 해설 L129: 함수·델리게이트 또는 객체 생성자를 호출합니다: AddText("AFTER", Math.Clamp(afterLabelX, 8.0, width - 58.0), Math.Clamp(afterLabelY, 8.0, height - 32.0), afterBrush) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp(afterLabelX, 8.0, width - 58.0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp(afterLabelY, 8.0, height - 32.0)
-L000129 |                 AddText("AFTER", Math.Clamp(afterLabelX, 8.0, width - 58.0), Math.Clamp(afterLabelY, 8.0, height - 32.0), afterBrush); ⟦EOL⟧
-// 해설 L130: 구문 블록 경계입니다 · 소속 DrawPreview.
-L000130 |             } ⟦EOL⟧
-// 해설 L131: 앞 조건이 거짓인 경로입니다: else
-L000131 |             else ⟦EOL⟧
-// 해설 L132: 구문 블록 경계입니다 · 소속 DrawPreview.
-L000132 |             { ⟦EOL⟧
-// 해설 L133: 함수·델리게이트 또는 객체 생성자를 호출합니다: AddPoint(originX, originY, 6.0, afterBrush, afterBrush, 1.0)
-L000133 |                 AddPoint(originX, originY, 6.0, afterBrush, afterBrush, 1.0); ⟦EOL⟧
-// 해설 L134: 함수·델리게이트 또는 객체 생성자를 호출합니다: AddText("BEFORE", originX - 66.0, originY + 10.0, beforeBrush)
-L000134 |                 AddText("BEFORE", originX - 66.0, originY + 10.0, beforeBrush); ⟦EOL⟧
-// 해설 L135: 함수·델리게이트 또는 객체 생성자를 호출합니다: AddText("AFTER", originX + 14.0, originY - 26.0, afterBrush)
-L000135 |                 AddText("AFTER", originX + 14.0, originY - 26.0, afterBrush); ⟦EOL⟧
-// 해설 L136: 구문 블록 경계입니다 · 소속 DrawPreview.
-L000136 |             } ⟦EOL⟧
-// 해설 L137: 구문 블록 경계입니다 · 소속 DrawPreview.
+L000036 |     { ⟦EOL⟧
+// 해설 L37: 구문 블록 경계입니다 · 소속 .ctor.
+L000037 |     } ⟦EOL⟧
+L000038 |  ⟦EOL⟧
+// 해설 L39: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CShiftOffsetDialog.CShiftOffsetDialog(string, string, System.Func<double, double, System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_SHIFT_OFFSET_HEAD_ROW>>, System.Func<double, dou
+L000039 |     internal CShiftOffsetDialog( ⟦EOL⟧
+// 해설 L40: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CShiftOffsetDialog.CShiftOffsetDialog(string, string, System.Func<double, double, System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_SHIFT_OFFSET_HEAD_ROW>>, System.Func<double, dou
+L000040 |         string shiftOffsetX, ⟦EOL⟧
+// 해설 L41: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CShiftOffsetDialog.CShiftOffsetDialog(string, string, System.Func<double, double, System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_SHIFT_OFFSET_HEAD_ROW>>, System.Func<double, dou
+L000041 |         string shiftOffsetY, ⟦EOL⟧
+// 해설 L42: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CShiftOffsetDialog.CShiftOffsetDialog(string, string, System.Func<double, double, System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_SHIFT_OFFSET_HEAD_ROW>>, System.Func<double, dou
+L000042 |         Func<double, double, IReadOnlyList<ST_SHIFT_OFFSET_HEAD_ROW>> headRowsProvider, ⟦EOL⟧
+// 해설 L43: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CShiftOffsetDialog.CShiftOffsetDialog(string, string, System.Func<double, double, System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_SHIFT_OFFSET_HEAD_ROW>>, System.Func<double, dou
+L000043 |         Func<double, double, CancellationToken, Task<string?>> validateApply, ⟦EOL⟧
+// 해설 L44: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CShiftOffsetDialog.CShiftOffsetDialog(string, string, System.Func<double, double, System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_SHIFT_OFFSET_HEAD_ROW>>, System.Func<double, dou
+L000044 |         double? range, ⟦EOL⟧
+// 해설 L45: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CShiftOffsetDialog.CShiftOffsetDialog(string, string, System.Func<double, double, System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_SHIFT_OFFSET_HEAD_ROW>>, System.Func<double, dou
+L000045 |         Func<CancellationToken, Task>? loadOffsets) ⟦EOL⟧
+// 해설 L46: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CShiftOffsetDialog.CShiftOffsetDialog(string, string, System.Func<double, double, System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_SHIFT_OFFSET_HEAD_ROW>>, System.Func<double, dou
+L000046 |         : this(shiftOffsetX, shiftOffsetY, headRowsProvider, validateApply, range, loadOffsets, false, null) ⟦EOL⟧
+// 해설 L47: 구문 블록 경계입니다 · 소속 .ctor.
+L000047 |     { ⟦EOL⟧
+// 해설 L48: 구문 블록 경계입니다 · 소속 .ctor.
+L000048 |     } ⟦EOL⟧
+L000049 |  ⟦EOL⟧
+// 해설 L50: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CShiftOffsetDialog.CShiftOffsetDialog(string, string, System.Func<double, double, System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_SHIFT_OFFSET_HEAD_ROW>>, System.Func<double, dou
+L000050 |     internal CShiftOffsetDialog(string shiftOffsetX, string shiftOffsetY, ⟦EOL⟧
+// 해설 L51: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CShiftOffsetDialog.CShiftOffsetDialog(string, string, System.Func<double, double, System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_SHIFT_OFFSET_HEAD_ROW>>, System.Func<double, dou
+L000051 |         Func<double, double, IReadOnlyList<ST_SHIFT_OFFSET_HEAD_ROW>> headRowsProvider, ⟦EOL⟧
+// 해설 L52: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CShiftOffsetDialog.CShiftOffsetDialog(string, string, System.Func<double, double, System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_SHIFT_OFFSET_HEAD_ROW>>, System.Func<double, dou
+L000052 |         Func<double, double, CancellationToken, Task<string?>> validateApply, ⟦EOL⟧
+// 해설 L53: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CShiftOffsetDialog.CShiftOffsetDialog(string, string, System.Func<double, double, System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_SHIFT_OFFSET_HEAD_ROW>>, System.Func<double, dou
+L000053 |         double? range, Func<CancellationToken, Task>? loadOffsets, bool isRelative, ⟦EOL⟧
+// 해설 L54: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CShiftOffsetDialog.CShiftOffsetDialog(string, string, System.Func<double, double, System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_SHIFT_OFFSET_HEAD_ROW>>, System.Func<double, dou
+L000054 |         Func<bool, double, double, (double X, double Y)>? totalProvider) ⟦EOL⟧
+// 해설 L55: 구문 블록 경계입니다 · 소속 .ctor.
+L000055 |     { ⟦EOL⟧
+// 해설 L56: 값을 대상에 대입합니다: _totalProvider = totalProvider ?? ((_, x, y) => (x, y))
+L000056 |         _totalProvider = totalProvider ?? ((_, x, y) => (x, y)); ⟦EOL⟧
+// 해설 L57: 값을 대상에 대입합니다: _ready = loadOffsets is null
+L000057 |         _ready = loadOffsets is null; ⟦EOL⟧
+// 해설 L58: 함수·델리게이트 또는 객체 생성자를 호출합니다: InitializeComponent()
+L000058 |         InitializeComponent(); ⟦EOL⟧
+// 해설 L59: 값을 대상에 대입합니다: RelModeRadio.IsEnabled = totalProvider is not null
+L000059 |         RelModeRadio.IsEnabled = totalProvider is not null; ⟦EOL⟧
+// 해설 L60: 값을 대상에 대입합니다: RelModeRadio.IsChecked = isRelative && RelModeRadio.IsEnabled
+L000060 |         RelModeRadio.IsChecked = isRelative && RelModeRadio.IsEnabled; ⟦EOL⟧
+// 해설 L61: 값을 대상에 대입합니다: AbsModeRadio.IsChecked = !isRelative || !RelModeRadio.IsEnabled
+L000061 |         AbsModeRadio.IsChecked = !isRelative || !RelModeRadio.IsEnabled; ⟦EOL⟧
+// 해설 L62: 값을 대상에 대입합니다: _headRowsProvider = headRowsProvider
+L000062 |         _headRowsProvider = headRowsProvider; ⟦EOL⟧
+// 해설 L63: 값을 대상에 대입합니다: _validateApply = validateApply
+L000063 |         _validateApply = validateApply; ⟦EOL⟧
+// 해설 L64: 값을 대상에 대입합니다: _range = range
+L000064 |         _range = range; ⟦EOL⟧
+// 해설 L65: 함수·델리게이트 또는 객체 생성자를 호출합니다: ShowRange(range)
+L000065 |         ShowRange(range); ⟦EOL⟧
+// 해설 L66: 값을 대상에 대입합니다: _isLoading = true
+L000066 |         _isLoading = true; ⟦EOL⟧
+// 해설 L67: 값을 대상에 대입합니다: ShiftXTextBox.Text = shiftOffsetX
+L000067 |         ShiftXTextBox.Text = shiftOffsetX; ⟦EOL⟧
+// 해설 L68: 값을 대상에 대입합니다: ShiftYTextBox.Text = shiftOffsetY
+L000068 |         ShiftYTextBox.Text = shiftOffsetY; ⟦EOL⟧
+// 해설 L69: 값을 대상에 대입합니다: _isLoading = false
+L000069 |         _isLoading = false; ⟦EOL⟧
+// 해설 L70: 함수·델리게이트 또는 객체 생성자를 호출합니다: DataObject.AddPastingHandler(ShiftXTextBox, NumericTextBoxPasting)
+L000070 |         DataObject.AddPastingHandler(ShiftXTextBox, NumericTextBoxPasting); ⟦EOL⟧
+// 해설 L71: 함수·델리게이트 또는 객체 생성자를 호출합니다: DataObject.AddPastingHandler(ShiftYTextBox, NumericTextBoxPasting)
+L000071 |         DataObject.AddPastingHandler(ShiftYTextBox, NumericTextBoxPasting); ⟦EOL⟧
+// 해설 L72: 조건에 따라 분기합니다: if (loadOffsets is not null)
+L000072 |         if (loadOffsets is not null) ⟦EOL⟧
+// 해설 L73: 구문 블록 경계입니다 · 소속 .ctor.
+L000073 |         { ⟦EOL⟧
+// 해설 L74: 값을 대상에 대입합니다: ApplyButton.IsEnabled = false
+L000074 |             ApplyButton.IsEnabled = false; ⟦EOL⟧
+// 해설 L75: 값을 대상에 대입합니다: ApplyButton.Content = "불러오는 중…"
+L000075 |             ApplyButton.Content = "불러오는 중…"; ⟦EOL⟧
+// 해설 L76: 구문 블록 경계입니다 · 소속 .ctor.
+L000076 |         } ⟦EOL⟧
+// 해설 L77: 복합 대입 또는 이벤트 구독/해지 표현입니다: Loaded += OnLoaded
+L000077 |         Loaded += OnLoaded; ⟦EOL⟧
+// 해설 L78: 선언·서명/매개변수·접근 조건입니다 · void OnLoaded(object, RoutedEventArgs)
+L000078 |         async void OnLoaded(object sender, RoutedEventArgs args) ⟦EOL⟧
+// 해설 L79: 구문 블록 경계입니다 · 소속 OnLoaded.
+L000079 |         { ⟦EOL⟧
+// 해설 L80: 복합 대입 또는 이벤트 구독/해지 표현입니다: Loaded -= OnLoaded
+L000080 |             Loaded -= OnLoaded; ⟦EOL⟧
+// 해설 L81: 조건에 따라 분기합니다: if (_lifetime.IsCancellationRequested)
+L000081 |             if (_lifetime.IsCancellationRequested) ⟦EOL⟧
+// 해설 L82: 호출자에게 값 또는 제어를 반환합니다: return;
+L000082 |                 return; ⟦EOL⟧
+// 해설 L83: 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshPreview()
+L000083 |             RefreshPreview(); ⟦EOL⟧
+// 해설 L84: 함수·델리게이트 또는 객체 생성자를 호출합니다: ShiftXTextBox.Focus()
+L000084 |             ShiftXTextBox.Focus(); ⟦EOL⟧
+// 해설 L85: 함수·델리게이트 또는 객체 생성자를 호출합니다: ShiftXTextBox.SelectAll()
+L000085 |             ShiftXTextBox.SelectAll(); ⟦EOL⟧
+// 해설 L86: 조건에 따라 분기합니다: if (loadOffsets is null)
+L000086 |             if (loadOffsets is null) ⟦EOL⟧
+// 해설 L87: 호출자에게 값 또는 제어를 반환합니다: return;
+L000087 |                 return; ⟦EOL⟧
+L000088 |  ⟦EOL⟧
+// 해설 L89: 지역 변수를 선언합니다: var token = _lifetime.Token; / 변수의 초기값을 지정합니다: token = _lifetime.Token
+L000089 |             var token = _lifetime.Token; ⟦EOL⟧
+// 해설 L90: 예외 처리 범위입니다: try
+L000090 |             try ⟦EOL⟧
+// 해설 L91: 구문 블록 경계입니다 · 소속 OnLoaded.
+L000091 |             { ⟦EOL⟧
+// 해설 L92: 비동기 완료를 기다립니다: await loadOffsets(token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: loadOffsets(token)
+L000092 |                 await loadOffsets(token); ⟦EOL⟧
+// 해설 L93: 조건에 따라 분기합니다: if (token.IsCancellationRequested)
+L000093 |                 if (token.IsCancellationRequested) ⟦EOL⟧
+// 해설 L94: 호출자에게 값 또는 제어를 반환합니다: return;
+L000094 |                     return; ⟦EOL⟧
+// 해설 L95: 값을 대상에 대입합니다: ApplyButton.Content = "APPLY"
+L000095 |                 ApplyButton.Content = "APPLY"; ⟦EOL⟧
+// 해설 L96: 값을 대상에 대입합니다: _ready = true
+L000096 |                 _ready = true; ⟦EOL⟧
+// 해설 L97: 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshPreview()
+L000097 |                 RefreshPreview(); ⟦EOL⟧
+// 해설 L98: 구문 블록 경계입니다 · 소속 OnLoaded.
+L000098 |             } ⟦EOL⟧
+// 해설 L99: 지정 예외를 처리합니다: catch (Exception ex)
+L000099 |             catch (Exception ex) ⟦EOL⟧
+// 해설 L100: 구문 블록 경계입니다 · 소속 OnLoaded.
+L000100 |             { ⟦EOL⟧
+// 해설 L101: 조건에 따라 분기합니다: if (token.IsCancellationRequested)
+L000101 |                 if (token.IsCancellationRequested) ⟦EOL⟧
+// 해설 L102: 호출자에게 값 또는 제어를 반환합니다: return;
+L000102 |                     return; ⟦EOL⟧
+// 해설 L103: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowWarning("Shift Offset 설정 실패", ex.Message, this)
+L000103 |                 CRecipeConfirmDialog.ShowWarning("Shift Offset 설정 실패", ex.Message, this); ⟦EOL⟧
+// 해설 L104: 조건에 따라 분기합니다: if (!token.IsCancellationRequested)
+L000104 |                 if (!token.IsCancellationRequested) ⟦EOL⟧
+// 해설 L105: 값을 대상에 대입합니다: DialogResult = false
+L000105 |                     DialogResult = false; ⟦EOL⟧
+// 해설 L106: 구문 블록 경계입니다 · 소속 OnLoaded.
+L000106 |             } ⟦EOL⟧
+// 해설 L107: 구문 블록 경계입니다 · 소속 OnLoaded.
+L000107 |         } ⟦EOL⟧
+// 해설 L108: 구문 블록 경계입니다 · 소속 .ctor.
+L000108 |     } ⟦EOL⟧
+L000109 |  ⟦EOL⟧
+// 해설 L110: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CShiftOffsetDialog.OnClosed(System.EventArgs)
+L000110 |     protected override void OnClosed(EventArgs e) ⟦EOL⟧
+// 해설 L111: 구문 블록 경계입니다 · 소속 OnClosed.
+L000111 |     { ⟦EOL⟧
+// 해설 L112: 함수·델리게이트 또는 객체 생성자를 호출합니다: _lifetime.Cancel()
+L000112 |         _lifetime.Cancel(); ⟦EOL⟧
+// 해설 L113: 함수·델리게이트 또는 객체 생성자를 호출합니다: _lifetime.Dispose()
+L000113 |         _lifetime.Dispose(); ⟦EOL⟧
+// 해설 L114: 함수·델리게이트 또는 객체 생성자를 호출합니다: base.OnClosed(e)
+L000114 |         base.OnClosed(e); ⟦EOL⟧
+// 해설 L115: 구문 블록 경계입니다 · 소속 OnClosed.
+L000115 |     } ⟦EOL⟧
+L000116 |  ⟦EOL⟧
+// 해설 L117: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Popup.CShiftOffsetDialog.ResultIsRelative
+L000117 |     public bool ResultIsRelative { get; private set; } ⟦EOL⟧
+// 해설 L118: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Popup.CShiftOffsetDialog.ResultShiftOffsetX
+L000118 |     public string ResultShiftOffsetX { get; private set; } = "0"; ⟦EOL⟧
+// 해설 L119: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Popup.CShiftOffsetDialog.ResultShiftOffsetY
+L000119 |     public string ResultShiftOffsetY { get; private set; } = "0"; ⟦EOL⟧
+L000120 |  ⟦EOL⟧
+// 해설 L121: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CShiftOffsetDialog.ShowRange(double?)
+L000121 |     private void ShowRange(double? range) ⟦EOL⟧
+// 해설 L122: 구문 블록 경계입니다 · 소속 ShowRange.
+L000122 |     { ⟦EOL⟧
+// 해설 L123: 선언·서명/매개변수·접근 조건입니다 · Run Limit(string)
+L000123 |         static Run Limit(string text) ⟦EOL⟧
+// 해설 L124: 구문 블록 경계입니다 · 소속 Limit.
+L000124 |         { ⟦EOL⟧
+// 해설 L125: 값을 대상에 대입합니다: FontWeight = FontWeights.Bold / 값을 대상에 대입합니다: FontSize = 16 / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Run(text) { FontWeight = FontWeights.Bold, FontSize = 16 } / 지역 변수를 선언합니다: var number = new Run(text) { FontWeight = FontWeights.Bold, FontSize = 16 }; / 변수의 초기값을 지정합니다: number = new Run(text) { FontWeight = FontWeights.Bold, FontSize = 16 }
+L000125 |             var number = new Run(text) { FontWeight = FontWeights.Bold, FontSize = 16 }; ⟦EOL⟧
+// 해설 L126: 함수·델리게이트 또는 객체 생성자를 호출합니다: number.SetResourceReference(TextElement.ForegroundProperty, "RangeLimitTextBrush")
+L000126 |             number.SetResourceReference(TextElement.ForegroundProperty, "RangeLimitTextBrush"); ⟦EOL⟧
+// 해설 L127: 호출자에게 값 또는 제어를 반환합니다: return number;
+L000127 |             return number; ⟦EOL⟧
+// 해설 L128: 구문 블록 경계입니다 · 소속 Limit.
+L000128 |         } ⟦EOL⟧
+L000129 |  ⟦EOL⟧
+// 해설 L130: 지역 변수를 선언합니다: var line = RangeText.Inlines; / 변수의 초기값을 지정합니다: line = RangeText.Inlines
+L000130 |         var line = RangeText.Inlines; ⟦EOL⟧
+// 해설 L131: 조건에 따라 분기합니다: if (range is null)
+L000131 |         if (range is null) ⟦EOL⟧
+// 해설 L132: 구문 블록 경계입니다 · 소속 ShowRange.
+L000132 |         { ⟦EOL⟧
+// 해설 L133: 함수·델리게이트 또는 객체 생성자를 호출합니다: line.Add("Manual MOF 설계좌표 기준 · X, Y ")
+L000133 |             line.Add("Manual MOF 설계좌표 기준 · X, Y "); ⟦EOL⟧
+// 해설 L134: 함수·델리게이트 또는 객체 생성자를 호출합니다: line.Add(Limit("범위 제한 없음")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Limit("범위 제한 없음")
+L000134 |             line.Add(Limit("범위 제한 없음")); ⟦EOL⟧
+// 해설 L135: 함수·델리게이트 또는 객체 생성자를 호출합니다: line.Add(" · SHOT은 Glass 영역 안에 있어야 합니다.")
+L000135 |             line.Add(" · SHOT은 Glass 영역 안에 있어야 합니다."); ⟦EOL⟧
+// 해설 L136: 호출자에게 값 또는 제어를 반환합니다: return;
+L000136 |             return; ⟦EOL⟧
+// 해설 L137: 구문 블록 경계입니다 · 소속 ShowRange.
 L000137 |         } ⟦EOL⟧
 L000138 |  ⟦EOL⟧
-// 해설 L139: 함수·델리게이트 또는 객체 생성자를 호출합니다: AddLine(24, height - 26, width - 24, height - 26, gridBrush)
-L000139 |         AddLine(24, height - 26, width - 24, height - 26, gridBrush); ⟦EOL⟧
-// 해설 L140: 함수·델리게이트 또는 객체 생성자를 호출합니다: AddLine(24, height - 26, 24, 24, gridBrush)
-L000140 |         AddLine(24, height - 26, 24, 24, gridBrush); ⟦EOL⟧
-// 해설 L141: 함수·델리게이트 또는 객체 생성자를 호출합니다: AddText("Design X", width - 78, height - 22, textBrush)
-L000141 |         AddText("Design X", width - 78, height - 22, textBrush); ⟦EOL⟧
-// 해설 L142: 함수·델리게이트 또는 객체 생성자를 호출합니다: AddText("Design Y", 8, 28, textBrush)
-L000142 |         AddText("Design Y", 8, 28, textBrush); ⟦EOL⟧
-// 해설 L143: 값을 대상에 대입합니다: PreviewCaptionText.Text = isValid ? $"Glass 기준 이동: X {Format(shiftX)} mm / Y {Format(shiftY)} mm" : "입력값을 확인하세요." / 함수·델리게이트 또는 객체 생성자를 호출합니다: Format(shiftX) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Format(shiftY) / 조건에 따라 결과식을 선택합니다: isValid ? $"Glass 기준 이동: X {Format(shiftX)} mm / Y {Format(shiftY)} mm" : "입력값을 확인하세요."
-L000143 |         PreviewCaptionText.Text = isValid ? $"Glass 기준 이동: X {Format(shiftX)} mm / Y {Format(shiftY)} mm" : "입력값을 확인하세요."; ⟦EOL⟧
-// 해설 L144: 구문 블록 경계입니다 · 소속 DrawPreview.
-L000144 |     } ⟦EOL⟧
-L000145 |  ⟦EOL⟧
-// 해설 L146: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CShiftOffsetDialog.AddPoint(double, double, double, Brush, Brush, double)
-L000146 |     private void AddPoint(double centerX, double centerY, double diameter, Brush fill, Brush stroke, double strokeThickness) ⟦EOL⟧
-// 해설 L147: 구문 블록 경계입니다 · 소속 AddPoint.
-L000147 |     { ⟦EOL⟧
-// 해설 L148: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Ellipse { Width = diameter, Height = diameter, Fill = fill, Stroke = stroke, StrokeThickness = strokeThickness } / 지역 변수를 선언합니다: var point = new Ellipse { Width = diameter, Height = diameter, Fill = fill, Stroke = stroke, StrokeThickness = strokeThickness }; / 변수의 초기값을 지정합니다: point = new Ellipse { Width = diameter, Height = diameter, Fill = fill, Stroke = stroke, StrokeThickness = strokeThickness }
-L000148 |         var point = new Ellipse ⟦EOL⟧
-// 해설 L149: 구문 블록 경계입니다 · 소속 AddPoint.
-L000149 |         { ⟦EOL⟧
-// 해설 L150: 값을 대상에 대입합니다: Width = diameter
-L000150 |             Width = diameter, ⟦EOL⟧
-// 해설 L151: 값을 대상에 대입합니다: Height = diameter
-L000151 |             Height = diameter, ⟦EOL⟧
-// 해설 L152: 값을 대상에 대입합니다: Fill = fill
-L000152 |             Fill = fill, ⟦EOL⟧
-// 해설 L153: 값을 대상에 대입합니다: Stroke = stroke
-L000153 |             Stroke = stroke, ⟦EOL⟧
-// 해설 L154: 값을 대상에 대입합니다: StrokeThickness = strokeThickness
-L000154 |             StrokeThickness = strokeThickness ⟦EOL⟧
-// 해설 L155: 구문 블록 경계입니다 · 소속 AddPoint.
-L000155 |         }; ⟦EOL⟧
-// 해설 L156: 함수·델리게이트 또는 객체 생성자를 호출합니다: Canvas.SetLeft(point, centerX - (diameter / 2.0))
-L000156 |         Canvas.SetLeft(point, centerX - (diameter / 2.0)); ⟦EOL⟧
-// 해설 L157: 함수·델리게이트 또는 객체 생성자를 호출합니다: Canvas.SetTop(point, centerY - (diameter / 2.0))
-L000157 |         Canvas.SetTop(point, centerY - (diameter / 2.0)); ⟦EOL⟧
-// 해설 L158: 함수·델리게이트 또는 객체 생성자를 호출합니다: PreviewCanvas.Children.Add(point)
-L000158 |         PreviewCanvas.Children.Add(point); ⟦EOL⟧
-// 해설 L159: 구문 블록 경계입니다 · 소속 AddPoint.
-L000159 |     } ⟦EOL⟧
-L000160 |  ⟦EOL⟧
-// 해설 L161: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CShiftOffsetDialog.AddLine(double, double, double, double, Brush, double)
-L000161 |     private void AddLine(double x1, double y1, double x2, double y2, Brush stroke, double thickness = 1.0) ⟦EOL⟧
-// 해설 L162: 구문 블록 경계입니다 · 소속 AddLine.
-L000162 |     { ⟦EOL⟧
-// 해설 L163: 값을 대상에 대입합니다: X1 = x1 / 값을 대상에 대입합니다: Y1 = y1 / 값을 대상에 대입합니다: X2 = x2 / 값을 대상에 대입합니다: Y2 = y2 / 값을 대상에 대입합니다: Stroke = stroke / 값을 대상에 대입합니다: StrokeThickness = thickness / 함수·델리게이트 또는 객체 생성자를 호출합니다: PreviewCanvas.Children.Add(new Line { X1 = x1, Y1 = y1, X2 = x2, Y2 = y2, Stroke = stroke, StrokeThickness = thickness }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Line { X1 = x1, Y1 = y1, X2 = x2, Y2 = y2, Stroke = stroke, StrokeThickness = thickness }
-L000163 |         PreviewCanvas.Children.Add(new Line { X1 = x1, Y1 = y1, X2 = x2, Y2 = y2, Stroke = stroke, StrokeThickness = thickness }); ⟦EOL⟧
-// 해설 L164: 구문 블록 경계입니다 · 소속 AddLine.
-L000164 |     } ⟦EOL⟧
-L000165 |  ⟦EOL⟧
-// 해설 L166: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CShiftOffsetDialog.AddArrow(double, double, double, double, Brush)
-L000166 |     private void AddArrow(double x1, double y1, double x2, double y2, Brush stroke) ⟦EOL⟧
-// 해설 L167: 구문 블록 경계입니다 · 소속 AddArrow.
-L000167 |     { ⟦EOL⟧
-// 해설 L168: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Atan2(y2 - y1, x2 - x1) / 지역 변수를 선언합니다: var angle = Math.Atan2(y2 - y1, x2 - x1); / 변수의 초기값을 지정합니다: angle = Math.Atan2(y2 - y1, x2 - x1)
-L000168 |         var angle = Math.Atan2(y2 - y1, x2 - x1); ⟦EOL⟧
-// 해설 L169: 지역 변수를 선언합니다: const double pointRadius = 7.0; / 변수의 초기값을 지정합니다: pointRadius = 7.0
-L000169 |         const double pointRadius = 7.0; ⟦EOL⟧
-// 해설 L170: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Cos(angle) / 지역 변수를 선언합니다: var startX = x1 + Math.Cos(angle) * pointRadius; / 변수의 초기값을 지정합니다: startX = x1 + Math.Cos(angle) * pointRadius
-L000170 |         var startX = x1 + Math.Cos(angle) * pointRadius; ⟦EOL⟧
-// 해설 L171: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Sin(angle) / 지역 변수를 선언합니다: var startY = y1 + Math.Sin(angle) * pointRadius; / 변수의 초기값을 지정합니다: startY = y1 + Math.Sin(angle) * pointRadius
-L000171 |         var startY = y1 + Math.Sin(angle) * pointRadius; ⟦EOL⟧
-// 해설 L172: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Cos(angle) / 지역 변수를 선언합니다: var endX = x2 - Math.Cos(angle) * pointRadius; / 변수의 초기값을 지정합니다: endX = x2 - Math.Cos(angle) * pointRadius
-L000172 |         var endX = x2 - Math.Cos(angle) * pointRadius; ⟦EOL⟧
-// 해설 L173: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Sin(angle) / 지역 변수를 선언합니다: var endY = y2 - Math.Sin(angle) * pointRadius; / 변수의 초기값을 지정합니다: endY = y2 - Math.Sin(angle) * pointRadius
-L000173 |         var endY = y2 - Math.Sin(angle) * pointRadius; ⟦EOL⟧
-// 해설 L174: 함수·델리게이트 또는 객체 생성자를 호출합니다: AddLine(startX, startY, endX, endY, stroke, 2.0)
-L000174 |         AddLine(startX, startY, endX, endY, stroke, 2.0); ⟦EOL⟧
-// 해설 L175: 지역 변수를 선언합니다: const double length = 9.0; / 변수의 초기값을 지정합니다: length = 9.0
-L000175 |         const double length = 9.0; ⟦EOL⟧
-// 해설 L176: 지역 변수를 선언합니다: var left = angle + Math.PI * 0.82; / 변수의 초기값을 지정합니다: left = angle + Math.PI * 0.82
-L000176 |         var left = angle + Math.PI * 0.82; ⟦EOL⟧
-// 해설 L177: 지역 변수를 선언합니다: var right = angle - Math.PI * 0.82; / 변수의 초기값을 지정합니다: right = angle - Math.PI * 0.82
-L000177 |         var right = angle - Math.PI * 0.82; ⟦EOL⟧
-// 해설 L178: 함수·델리게이트 또는 객체 생성자를 호출합니다: AddLine(endX, endY, endX + Math.Cos(left) * length, endY + Math.Sin(left) * length, stroke, 2.0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Cos(left) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Sin(left)
-L000178 |         AddLine(endX, endY, endX + Math.Cos(left) * length, endY + Math.Sin(left) * length, stroke, 2.0); ⟦EOL⟧
-// 해설 L179: 함수·델리게이트 또는 객체 생성자를 호출합니다: AddLine(endX, endY, endX + Math.Cos(right) * length, endY + Math.Sin(right) * length, stroke, 2.0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Cos(right) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Sin(right)
-L000179 |         AddLine(endX, endY, endX + Math.Cos(right) * length, endY + Math.Sin(right) * length, stroke, 2.0); ⟦EOL⟧
-// 해설 L180: 구문 블록 경계입니다 · 소속 AddArrow.
-L000180 |     } ⟦EOL⟧
-L000181 |  ⟦EOL⟧
-// 해설 L182: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CShiftOffsetDialog.AddText(string, double, double, Brush)
-L000182 |     private void AddText(string text, double x, double y, Brush foreground) ⟦EOL⟧
-// 해설 L183: 구문 블록 경계입니다 · 소속 AddText.
-L000183 |     { ⟦EOL⟧
-// 해설 L184: 함수·델리게이트 또는 객체 생성자를 호출합니다: new TextBlock { Text = text, Foreground = foreground, FontSize = 12.0, FontWeight = FontWeights.SemiBold } / 지역 변수를 선언합니다: var label = new TextBlock { Text = text, Foreground = foreground, FontSize = 12.0, FontWeight = FontWeights.SemiBold }; / 변수의 초기값을 지정합니다: label = new TextBlock { Text = text, Foreground = foreground, FontSize = 12.0, FontWeight = FontWeights.SemiBold }
-L000184 |         var label = new TextBlock ⟦EOL⟧
-// 해설 L185: 구문 블록 경계입니다 · 소속 AddText.
-L000185 |         { ⟦EOL⟧
-// 해설 L186: 값을 대상에 대입합니다: Text = text
-L000186 |             Text = text, ⟦EOL⟧
-// 해설 L187: 값을 대상에 대입합니다: Foreground = foreground
-L000187 |             Foreground = foreground, ⟦EOL⟧
-// 해설 L188: 값을 대상에 대입합니다: FontSize = 12.0
-L000188 |             FontSize = 12.0, ⟦EOL⟧
-// 해설 L189: 값을 대상에 대입합니다: FontWeight = FontWeights.SemiBold
-L000189 |             FontWeight = FontWeights.SemiBold ⟦EOL⟧
-// 해설 L190: 구문 블록 경계입니다 · 소속 AddText.
-L000190 |         }; ⟦EOL⟧
-// 해설 L191: 함수·델리게이트 또는 객체 생성자를 호출합니다: Canvas.SetLeft(label, x)
-L000191 |         Canvas.SetLeft(label, x); ⟦EOL⟧
-// 해설 L192: 함수·델리게이트 또는 객체 생성자를 호출합니다: Canvas.SetTop(label, y)
-L000192 |         Canvas.SetTop(label, y); ⟦EOL⟧
-// 해설 L193: 함수·델리게이트 또는 객체 생성자를 호출합니다: PreviewCanvas.Children.Add(label)
-L000193 |         PreviewCanvas.Children.Add(label); ⟦EOL⟧
-// 해설 L194: 구문 블록 경계입니다 · 소속 AddText.
+// 해설 L139: 조건에 따라 분기합니다: if (range == 0)
+L000139 |         if (range == 0) ⟦EOL⟧
+// 해설 L140: 구문 블록 경계입니다 · 소속 ShowRange.
+L000140 |         { ⟦EOL⟧
+// 해설 L141: 함수·델리게이트 또는 객체 생성자를 호출합니다: line.Add("Manual MOF 설계좌표 기준 · X와 Y 모두 ")
+L000141 |             line.Add("Manual MOF 설계좌표 기준 · X와 Y 모두 "); ⟦EOL⟧
+// 해설 L142: 함수·델리게이트 또는 객체 생성자를 호출합니다: line.Add(Limit("0")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Limit("0")
+L000142 |             line.Add(Limit("0")); ⟦EOL⟧
+// 해설 L143: 함수·델리게이트 또는 객체 생성자를 호출합니다: line.Add(" mm만 입력할 수 있습니다.")
+L000143 |             line.Add(" mm만 입력할 수 있습니다."); ⟦EOL⟧
+// 해설 L144: 호출자에게 값 또는 제어를 반환합니다: return;
+L000144 |             return; ⟦EOL⟧
+// 해설 L145: 구문 블록 경계입니다 · 소속 ShowRange.
+L000145 |         } ⟦EOL⟧
+L000146 |  ⟦EOL⟧
+// 해설 L147: 함수·델리게이트 또는 객체 생성자를 호출합니다: range.Value.ToString(CultureInfo.InvariantCulture) / 지역 변수를 선언합니다: var value = range.Value.ToString(CultureInfo.InvariantCulture); / 변수의 초기값을 지정합니다: value = range.Value.ToString(CultureInfo.InvariantCulture)
+L000147 |         var value = range.Value.ToString(CultureInfo.InvariantCulture); ⟦EOL⟧
+// 해설 L148: 함수·델리게이트 또는 객체 생성자를 호출합니다: line.Add("Manual MOF 설계좌표 기준 · X, Y 각각 ")
+L000148 |         line.Add("Manual MOF 설계좌표 기준 · X, Y 각각 "); ⟦EOL⟧
+// 해설 L149: 함수·델리게이트 또는 객체 생성자를 호출합니다: line.Add(Limit("−" + value)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Limit("−" + value)
+L000149 |         line.Add(Limit("−" + value)); ⟦EOL⟧
+// 해설 L150: 함수·델리게이트 또는 객체 생성자를 호출합니다: line.Add(" ~ ")
+L000150 |         line.Add(" ~ "); ⟦EOL⟧
+// 해설 L151: 함수·델리게이트 또는 객체 생성자를 호출합니다: line.Add(Limit("+" + value)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Limit("+" + value)
+L000151 |         line.Add(Limit("+" + value)); ⟦EOL⟧
+// 해설 L152: 함수·델리게이트 또는 객체 생성자를 호출합니다: line.Add(" mm까지 입력할 수 있습니다.")
+L000152 |         line.Add(" mm까지 입력할 수 있습니다."); ⟦EOL⟧
+// 해설 L153: 구문 블록 경계입니다 · 소속 ShowRange.
+L000153 |     } ⟦EOL⟧
+L000154 |  ⟦EOL⟧
+// 해설 L155: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CShiftOffsetDialog.OnShiftInputChanged(object, TextChangedEventArgs)
+L000155 |     private void OnShiftInputChanged(object sender, TextChangedEventArgs e) ⟦EOL⟧
+// 해설 L156: 구문 블록 경계입니다 · 소속 OnShiftInputChanged.
+L000156 |     { ⟦EOL⟧
+// 해설 L157: 조건에 따라 분기합니다: if (_isLoading)
+L000157 |         if (_isLoading) ⟦EOL⟧
+// 해설 L158: 구문 블록 경계입니다 · 소속 OnShiftInputChanged.
+L000158 |         { ⟦EOL⟧
+// 해설 L159: 호출자에게 값 또는 제어를 반환합니다: return;
+L000159 |             return; ⟦EOL⟧
+// 해설 L160: 구문 블록 경계입니다 · 소속 OnShiftInputChanged.
+L000160 |         } ⟦EOL⟧
+L000161 |  ⟦EOL⟧
+// 해설 L162: 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshPreview()
+L000162 |         RefreshPreview(); ⟦EOL⟧
+// 해설 L163: 구문 블록 경계입니다 · 소속 OnShiftInputChanged.
+L000163 |     } ⟦EOL⟧
+L000164 |  ⟦EOL⟧
+// 해설 L165: 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshPreview()
+L000165 |     private void OnShiftModeChanged(object sender, RoutedEventArgs e) => RefreshPreview(); ⟦EOL⟧
+L000166 |  ⟦EOL⟧
+// 해설 L167: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CShiftOffsetDialog.RefreshPreview()
+L000167 |     private void RefreshPreview() ⟦EOL⟧
+// 해설 L168: 구문 블록 경계입니다 · 소속 RefreshPreview.
+L000168 |     { ⟦EOL⟧
+// 해설 L169: 조건에 따라 분기합니다: if (_isLoading || ShiftXTextBox is null || ShiftYTextBox is null || AbsModeRadio is null || RelModeRadio is null || ApplyButton is null || ModeDescriptionText is null || StatusText is null || HeadRowsControl is null || Previ…)
+L000169 |         if (_isLoading || ShiftXTextBox is null || ShiftYTextBox is null || AbsModeRadio is null || ⟦EOL⟧
+// 해설 L170: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CShiftOffsetDialog.RefreshPreview()
+L000170 |             RelModeRadio is null || ApplyButton is null || ModeDescriptionText is null || StatusText is null || ⟦EOL⟧
+// 해설 L171: 호출자에게 값 또는 제어를 반환합니다: return;
+L000171 |             HeadRowsControl is null || PreviewCanvas is null || PreviewCaptionText is null) return; ⟦EOL⟧
+// 해설 L172: 지역 변수를 선언합니다: var relative = RelModeRadio.IsChecked == true; / 변수의 초기값을 지정합니다: relative = RelModeRadio.IsChecked == true
+L000172 |         var relative = RelModeRadio.IsChecked == true; ⟦EOL⟧
+// 해설 L173: 값을 대상에 대입합니다: ModeDescriptionText.Text = relative ? "REL 모드에서는 레시피의 마지막 가공 완료값에 입력값을 더합니다." + (_range is null ? "" : " 입력값과 누적값 모두 허용 범위 안에 있어야 합니다.") : "ABS 모드에서는 가공할 때마다 레시피 원점 기준으로 입력값을 적용합니다." / 조건에 따라 결과식을 선택합니다: relative ? "REL 모드에서는 레시피의 마지막 가공 완료값에 입력값을 더합니다." + (_range is null ? "" : " 입력값과 누적값 모두 허용 범위 안에 있어야 합니다.") : "ABS 모드에서는 가공할 때마다 레시피 원점 기준으로 입력값을 적용합니다."
+L000173 |         ModeDescriptionText.Text = relative ⟦EOL⟧
+// 해설 L174: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CShiftOffsetDialog.RefreshPreview()
+L000174 |             ? "REL 모드에서는 레시피의 마지막 가공 완료값에 입력값을 더합니다." ⟦EOL⟧
+// 해설 L175: 조건에 따라 결과식을 선택합니다: _range is null ? "" : " 입력값과 누적값 모두 허용 범위 안에 있어야 합니다."
+L000175 |                 + (_range is null ? "" : " 입력값과 누적값 모두 허용 범위 안에 있어야 합니다.") ⟦EOL⟧
+// 해설 L176: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CShiftOffsetDialog.RefreshPreview()
+L000176 |             : "ABS 모드에서는 가공할 때마다 레시피 원점 기준으로 입력값을 적용합니다."; ⟦EOL⟧
+// 해설 L177: 함수·델리게이트 또는 객체 생성자를 호출합니다: TryReadInputs(out var inputX, out var inputY, out var error) / 조건에 따라 분기합니다: if (!TryReadInputs(out var inputX, out var inputY, out var error) || !TryResolveTotal(relative, inputX, inputY, out var totalX, out var totalY, out error))
+L000177 |         if (!TryReadInputs(out var inputX, out var inputY, out var error) || ⟦EOL⟧
+// 해설 L178: 함수·델리게이트 또는 객체 생성자를 호출합니다: TryResolveTotal(relative, inputX, inputY, out var totalX, out var totalY, out error)
+L000178 |             !TryResolveTotal(relative, inputX, inputY, out var totalX, out var totalY, out error)) ⟦EOL⟧
+// 해설 L179: 구문 블록 경계입니다 · 소속 RefreshPreview.
+L000179 |         { ⟦EOL⟧
+// 해설 L180: 함수·델리게이트 또는 객체 생성자를 호출합니다: ShowPreviewError(error)
+L000180 |             ShowPreviewError(error); ⟦EOL⟧
+// 해설 L181: 호출자에게 값 또는 제어를 반환합니다: return;
+L000181 |             return; ⟦EOL⟧
+// 해설 L182: 구문 블록 경계입니다 · 소속 RefreshPreview.
+L000182 |         } ⟦EOL⟧
+// 해설 L183: 예외 처리 범위입니다: try
+L000183 |         try ⟦EOL⟧
+// 해설 L184: 구문 블록 경계입니다 · 소속 RefreshPreview.
+L000184 |         { ⟦EOL⟧
+// 해설 L185: 값을 대상에 대입합니다: HeadRowsControl.ItemsSource = _headRowsProvider(totalX, totalY) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _headRowsProvider(totalX, totalY)
+L000185 |             HeadRowsControl.ItemsSource = _headRowsProvider(totalX, totalY); ⟦EOL⟧
+// 해설 L186: 함수·델리게이트 또는 객체 생성자를 호출합니다: DrawPreview(totalX, totalY, isValid: true)
+L000186 |             DrawPreview(totalX, totalY, isValid: true); ⟦EOL⟧
+// 해설 L187: 값을 대상에 대입합니다: StatusText.Text = $"{(relative ? "REL" : "ABS")} 입력 X {Format(inputX)} / Y {Format(inputY)} mm" / 함수·델리게이트 또는 객체 생성자를 호출합니다: Format(inputX) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Format(inputY) / 조건에 따라 결과식을 선택합니다: relative ? "REL" : "ABS"
+L000187 |             StatusText.Text = $"{(relative ? "REL" : "ABS")} 입력  X {Format(inputX)} / Y {Format(inputY)} mm"; ⟦EOL⟧
+// 해설 L188: 값을 대상에 대입합니다: ApplyButton.IsEnabled = _ready
+L000188 |             ApplyButton.IsEnabled = _ready; ⟦EOL⟧
+// 해설 L189: 구문 블록 경계입니다 · 소속 RefreshPreview.
+L000189 |         } ⟦EOL⟧
+// 해설 L190: 지정 예외를 처리합니다: catch (Exception errorValue)
+L000190 |         catch (Exception errorValue) ⟦EOL⟧
+// 해설 L191: 구문 블록 경계입니다 · 소속 RefreshPreview.
+L000191 |         { ⟦EOL⟧
+// 해설 L192: 함수·델리게이트 또는 객체 생성자를 호출합니다: ShowPreviewError($"Shift 미리보기 실패 {errorValue.Message}")
+L000192 |             ShowPreviewError($"Shift 미리보기 실패  {errorValue.Message}"); ⟦EOL⟧
+// 해설 L193: 구문 블록 경계입니다 · 소속 RefreshPreview.
+L000193 |         } ⟦EOL⟧
+// 해설 L194: 구문 블록 경계입니다 · 소속 RefreshPreview.
 L000194 |     } ⟦EOL⟧
 L000195 |  ⟦EOL⟧
-// 해설 L196: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CShiftOffsetDialog.NumericTextBoxPreviewTextInput(object, TextCompositionEventArgs)
-L000196 |     private void NumericTextBoxPreviewTextInput(object sender, TextCompositionEventArgs e) ⟦EOL⟧
-// 해설 L197: 구문 블록 경계입니다 · 소속 NumericTextBoxPreviewTextInput.
+// 해설 L196: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Popup.CShiftOffsetDialog.TryResolveTotal(bool, double, double, out double, out double, out string)
+L000196 |     private bool TryResolveTotal(bool relative, double inputX, double inputY, out double totalX, out double totalY, out string error) ⟦EOL⟧
+// 해설 L197: 구문 블록 경계입니다 · 소속 TryResolveTotal.
 L000197 |     { ⟦EOL⟧
-// 해설 L198: 조건에 따라 분기합니다: if (sender is not TextBox textBox)
-L000198 |         if (sender is not TextBox textBox) ⟦EOL⟧
-// 해설 L199: 구문 블록 경계입니다 · 소속 NumericTextBoxPreviewTextInput.
-L000199 |         { ⟦EOL⟧
-// 해설 L200: 호출자에게 값 또는 제어를 반환합니다: return;
-L000200 |             return; ⟦EOL⟧
-// 해설 L201: 구문 블록 경계입니다 · 소속 NumericTextBoxPreviewTextInput.
-L000201 |         } ⟦EOL⟧
-L000202 |  ⟦EOL⟧
-// 해설 L203: 값을 대상에 대입합니다: e.Handled = !IsValidNumericInput(CreateProspectiveValue(textBox, e.Text)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: IsValidNumericInput(CreateProspectiveValue(textBox, e.Text)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateProspectiveValue(textBox, e.Text)
-L000203 |         e.Handled = !IsValidNumericInput(CreateProspectiveValue(textBox, e.Text)); ⟦EOL⟧
-// 해설 L204: 구문 블록 경계입니다 · 소속 NumericTextBoxPreviewTextInput.
-L000204 |     } ⟦EOL⟧
-L000205 |  ⟦EOL⟧
-// 해설 L206: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CShiftOffsetDialog.NumericTextBoxPasting(object, DataObjectPastingEventArgs)
-L000206 |     private void NumericTextBoxPasting(object sender, DataObjectPastingEventArgs e) ⟦EOL⟧
-// 해설 L207: 구문 블록 경계입니다 · 소속 NumericTextBoxPasting.
-L000207 |     { ⟦EOL⟧
-// 해설 L208: 함수·델리게이트 또는 객체 생성자를 호출합니다: e.DataObject.GetDataPresent(DataFormats.UnicodeText) / 함수·델리게이트 또는 객체 생성자를 호출합니다: e.DataObject.GetData(DataFormats.UnicodeText) / 함수·델리게이트 또는 객체 생성자를 호출합니다: IsValidNumericInput(CreateProspectiveValue(textBox, pastedText)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateProspectiveValue(textBox, pastedText) / 조건에 따라 분기합니다: if (sender is not TextBox textBox || !e.DataObject.GetDataPresent(DataFormats.UnicodeText) || e.DataObject.GetData(DataFormats.UnicodeText)is not string pastedText || !IsValidNumericInput(CreateProspect
-L000208 |         if (sender is not TextBox textBox || !e.DataObject.GetDataPresent(DataFormats.UnicodeText) || e.DataObject.GetData(DataFormats.UnicodeText)is not string pastedText || !IsValidNumericInput(CreateProspectiveValue(textBox, pastedText))) ⟦EOL⟧
-// 해설 L209: 구문 블록 경계입니다 · 소속 NumericTextBoxPasting.
-L000209 |         { ⟦EOL⟧
-// 해설 L210: 함수·델리게이트 또는 객체 생성자를 호출합니다: e.CancelCommand()
-L000210 |             e.CancelCommand(); ⟦EOL⟧
-// 해설 L211: 구문 블록 경계입니다 · 소속 NumericTextBoxPasting.
+// 해설 L198: 값을 대상에 대입합니다: totalX = totalY = 0.0 / 값을 대상에 대입합니다: totalY = 0.0
+L000198 |         totalX = totalY = 0.0; ⟦EOL⟧
+// 해설 L199: 값을 대상에 대입합니다: error = ""
+L000199 |         error = ""; ⟦EOL⟧
+// 해설 L200: 예외 처리 범위입니다: try
+L000200 |         try ⟦EOL⟧
+// 해설 L201: 구문 블록 경계입니다 · 소속 TryResolveTotal.
+L000201 |         { ⟦EOL⟧
+// 해설 L202: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000202 |             // @보호 [수동MOF] 계산 - root의 예정 total만 읽으며 설정/Apply/취소에서 누적값을 소비하지 않는다. ⟦EOL⟧
+// 해설 L203: 함수·델리게이트 또는 객체 생성자를 호출합니다: _totalProvider(relative, inputX, inputY) / 지역 변수를 선언합니다: var total = _totalProvider(relative, inputX, inputY); / 변수의 초기값을 지정합니다: total = _totalProvider(relative, inputX, inputY)
+L000203 |             var total = _totalProvider(relative, inputX, inputY); ⟦EOL⟧
+// 해설 L204: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualMofShiftOffset.RangeError(total.X, total.Y, _range) / 조건에 따라 분기합니다: if (CManualMofShiftOffset.RangeError(total.X, total.Y, _range) is { } issue)
+L000204 |             if (CManualMofShiftOffset.RangeError(total.X, total.Y, _range) is { } issue) ⟦EOL⟧
+// 해설 L205: 구문 블록 경계입니다 · 소속 TryResolveTotal.
+L000205 |             { ⟦EOL⟧
+// 해설 L206: 값을 대상에 대입합니다: error = "다음 가공 적용값이 범위를 벗어났습니다.\n" + issue
+L000206 |                 error = "다음 가공 적용값이 범위를 벗어났습니다.\n" + issue; ⟦EOL⟧
+// 해설 L207: 호출자에게 값 또는 제어를 반환합니다: return false;
+L000207 |                 return false; ⟦EOL⟧
+// 해설 L208: 구문 블록 경계입니다 · 소속 TryResolveTotal.
+L000208 |             } ⟦EOL⟧
+// 해설 L209: 값을 대상에 대입합니다: totalX = total.X / 값을 대상에 대입합니다: totalY = total.Y
+L000209 |             totalX = total.X; totalY = total.Y; ⟦EOL⟧
+// 해설 L210: 호출자에게 값 또는 제어를 반환합니다: return true;
+L000210 |             return true; ⟦EOL⟧
+// 해설 L211: 구문 블록 경계입니다 · 소속 TryResolveTotal.
 L000211 |         } ⟦EOL⟧
-// 해설 L212: 구문 블록 경계입니다 · 소속 NumericTextBoxPasting.
-L000212 |     } ⟦EOL⟧
-L000213 |  ⟦EOL⟧
-// 해설 L214: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Popup.CShiftOffsetDialog.CreateProspectiveValue(TextBox, string)
-L000214 |     private static string CreateProspectiveValue(TextBox textBox, string input) ⟦EOL⟧
-// 해설 L215: 구문 블록 경계입니다 · 소속 CreateProspectiveValue.
-L000215 |     { ⟦EOL⟧
-// 해설 L216: 지역 변수를 선언합니다: var text = textBox.Text ?? ""; / 변수의 초기값을 지정합니다: text = textBox.Text ?? ""
-L000216 |         var text = textBox.Text ?? ""; ⟦EOL⟧
-// 해설 L217: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp(textBox.SelectionStart, 0, text.Length) / 지역 변수를 선언합니다: var start = Math.Clamp(textBox.SelectionStart, 0, text.Length); / 변수의 초기값을 지정합니다: start = Math.Clamp(textBox.SelectionStart, 0, text.Length)
-L000217 |         var start = Math.Clamp(textBox.SelectionStart, 0, text.Length); ⟦EOL⟧
-// 해설 L218: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp(textBox.SelectionLength, 0, text.Length - start) / 지역 변수를 선언합니다: var length = Math.Clamp(textBox.SelectionLength, 0, text.Length - start); / 변수의 초기값을 지정합니다: length = Math.Clamp(textBox.SelectionLength, 0, text.Length - start)
-L000218 |         var length = Math.Clamp(textBox.SelectionLength, 0, text.Length - start); ⟦EOL⟧
-// 해설 L219: 함수·델리게이트 또는 객체 생성자를 호출합니다: text.Remove(start, length).Insert(start, input) / 함수·델리게이트 또는 객체 생성자를 호출합니다: text.Remove(start, length) / 호출자에게 값 또는 제어를 반환합니다: return text.Remove(start, length).Insert(start, input);
-L000219 |         return text.Remove(start, length).Insert(start, input); ⟦EOL⟧
-// 해설 L220: 구문 블록 경계입니다 · 소속 CreateProspectiveValue.
-L000220 |     } ⟦EOL⟧
-L000221 |  ⟦EOL⟧
-// 해설 L222: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Popup.CShiftOffsetDialog.IsValidNumericInput(string)
-L000222 |     private static bool IsValidNumericInput(string value) ⟦EOL⟧
-// 해설 L223: 구문 블록 경계입니다 · 소속 IsValidNumericInput.
-L000223 |     { ⟦EOL⟧
-// 해설 L224: 조건에 따라 분기합니다: if (value.Length == 0 || value == "-")
-L000224 |         if (value.Length == 0 || value == "-") ⟦EOL⟧
-// 해설 L225: 구문 블록 경계입니다 · 소속 IsValidNumericInput.
-L000225 |         { ⟦EOL⟧
-// 해설 L226: 호출자에게 값 또는 제어를 반환합니다: return true;
-L000226 |             return true; ⟦EOL⟧
-// 해설 L227: 구문 블록 경계입니다 · 소속 IsValidNumericInput.
-L000227 |         } ⟦EOL⟧
-L000228 |  ⟦EOL⟧
-// 해설 L229: 조건에 따라 결과식을 선택합니다: value[0] == '-' ? value[1..] : value / 지역 변수를 선언합니다: var unsigned = value[0] == '-' ? value[1..] : value; / 변수의 초기값을 지정합니다: unsigned = value[0] == '-' ? value[1..] : value
-L000229 |         var unsigned = value[0] == '-' ? value[1..] : value; ⟦EOL⟧
-// 해설 L230: 지역 변수를 선언합니다: var decimalPointCount = 0; / 변수의 초기값을 지정합니다: decimalPointCount = 0
-L000230 |         var decimalPointCount = 0; ⟦EOL⟧
-// 해설 L231: 컬렉션 요소를 순회합니다: foreach (var character in unsigned)
-L000231 |         foreach (var character in unsigned) ⟦EOL⟧
-// 해설 L232: 구문 블록 경계입니다 · 소속 IsValidNumericInput.
+// 해설 L212: 지정 예외를 처리합니다: catch (Exception errorValue)
+L000212 |         catch (Exception errorValue) ⟦EOL⟧
+// 해설 L213: 구문 블록 경계입니다 · 소속 TryResolveTotal.
+L000213 |         { ⟦EOL⟧
+// 해설 L214: 값을 대상에 대입합니다: error = $"적용값 계산 실패 {errorValue.Message}"
+L000214 |             error = $"적용값 계산 실패  {errorValue.Message}"; ⟦EOL⟧
+// 해설 L215: 호출자에게 값 또는 제어를 반환합니다: return false;
+L000215 |             return false; ⟦EOL⟧
+// 해설 L216: 구문 블록 경계입니다 · 소속 TryResolveTotal.
+L000216 |         } ⟦EOL⟧
+// 해설 L217: 구문 블록 경계입니다 · 소속 TryResolveTotal.
+L000217 |     } ⟦EOL⟧
+L000218 |  ⟦EOL⟧
+// 해설 L219: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CShiftOffsetDialog.ShowPreviewError(string)
+L000219 |     private void ShowPreviewError(string error) ⟦EOL⟧
+// 해설 L220: 구문 블록 경계입니다 · 소속 ShowPreviewError.
+L000220 |     { ⟦EOL⟧
+// 해설 L221: 값을 대상에 대입합니다: StatusText.Text = error
+L000221 |         StatusText.Text = error; ⟦EOL⟧
+// 해설 L222: 값을 대상에 대입합니다: ApplyButton.IsEnabled = false
+L000222 |         ApplyButton.IsEnabled = false; ⟦EOL⟧
+// 해설 L223: 값을 대상에 대입합니다: HeadRowsControl.ItemsSource = Array.Empty<ST_SHIFT_OFFSET_HEAD_ROW>() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Array.Empty<ST_SHIFT_OFFSET_HEAD_ROW>()
+L000223 |         HeadRowsControl.ItemsSource = Array.Empty<ST_SHIFT_OFFSET_HEAD_ROW>(); ⟦EOL⟧
+// 해설 L224: 함수·델리게이트 또는 객체 생성자를 호출합니다: PreviewCanvas.Children.Clear()
+L000224 |         PreviewCanvas.Children.Clear(); ⟦EOL⟧
+// 해설 L225: 값을 대상에 대입합니다: PreviewCaptionText.Text = "다음 가공 적용값을 확인해 주세요."
+L000225 |         PreviewCaptionText.Text = "다음 가공 적용값을 확인해 주세요."; ⟦EOL⟧
+// 해설 L226: 구문 블록 경계입니다 · 소속 ShowPreviewError.
+L000226 |     } ⟦EOL⟧
+L000227 |  ⟦EOL⟧
+// 해설 L228: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Popup.CShiftOffsetDialog.TryReadInputs(out double, out double, out string)
+L000228 |     private bool TryReadInputs(out double shiftX, out double shiftY, out string error) ⟦EOL⟧
+// 해설 L229: 구문 블록 경계입니다 · 소속 TryReadInputs.
+L000229 |     { ⟦EOL⟧
+// 해설 L230: 값을 대상에 대입합니다: error = ""
+L000230 |         error = ""; ⟦EOL⟧
+// 해설 L231: 함수·델리게이트 또는 객체 생성자를 호출합니다: TryParseFinite(ShiftXTextBox.Text, out shiftX) / 조건에 따라 분기합니다: if (!TryParseFinite(ShiftXTextBox.Text, out shiftX))
+L000231 |         if (!TryParseFinite(ShiftXTextBox.Text, out shiftX)) ⟦EOL⟧
+// 해설 L232: 구문 블록 경계입니다 · 소속 TryReadInputs.
 L000232 |         { ⟦EOL⟧
-// 해설 L233: 함수·델리게이트 또는 객체 생성자를 호출합니다: char.IsDigit(character) / 조건에 따라 분기합니다: if (char.IsDigit(character))
-L000233 |             if (char.IsDigit(character)) ⟦EOL⟧
-// 해설 L234: 구문 블록 경계입니다 · 소속 IsValidNumericInput.
-L000234 |             { ⟦EOL⟧
-// 해설 L235: 다음 반복으로 진행합니다: continue;
-L000235 |                 continue; ⟦EOL⟧
-// 해설 L236: 구문 블록 경계입니다 · 소속 IsValidNumericInput.
-L000236 |             } ⟦EOL⟧
+// 해설 L233: 값을 대상에 대입합니다: shiftY = 0.0
+L000233 |             shiftY = 0.0; ⟦EOL⟧
+// 해설 L234: 값을 대상에 대입합니다: error = "SHIFT OFFSET X 값을 확인하세요."
+L000234 |             error = "SHIFT OFFSET X 값을 확인하세요."; ⟦EOL⟧
+// 해설 L235: 호출자에게 값 또는 제어를 반환합니다: return false;
+L000235 |             return false; ⟦EOL⟧
+// 해설 L236: 구문 블록 경계입니다 · 소속 TryReadInputs.
+L000236 |         } ⟦EOL⟧
 L000237 |  ⟦EOL⟧
-// 해설 L238: 조건에 따라 분기합니다: if (character == '.' && ++decimalPointCount == 1)
-L000238 |             if (character == '.' && ++decimalPointCount == 1) ⟦EOL⟧
-// 해설 L239: 구문 블록 경계입니다 · 소속 IsValidNumericInput.
-L000239 |             { ⟦EOL⟧
-// 해설 L240: 다음 반복으로 진행합니다: continue;
-L000240 |                 continue; ⟦EOL⟧
-// 해설 L241: 구문 블록 경계입니다 · 소속 IsValidNumericInput.
-L000241 |             } ⟦EOL⟧
-L000242 |  ⟦EOL⟧
-// 해설 L243: 호출자에게 값 또는 제어를 반환합니다: return false;
-L000243 |             return false; ⟦EOL⟧
-// 해설 L244: 구문 블록 경계입니다 · 소속 IsValidNumericInput.
-L000244 |         } ⟦EOL⟧
-L000245 |  ⟦EOL⟧
-// 해설 L246: 호출자에게 값 또는 제어를 반환합니다: return unsigned.Length > 0;
-L000246 |         return unsigned.Length > 0; ⟦EOL⟧
-// 해설 L247: 구문 블록 경계입니다 · 소속 IsValidNumericInput.
-L000247 |     } ⟦EOL⟧
-L000248 |  ⟦EOL⟧
-// 해설 L249: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CShiftOffsetDialog.OnApplyClicked(object, RoutedEventArgs)
-L000249 |     private void OnApplyClicked(object sender, RoutedEventArgs e) ⟦EOL⟧
-// 해설 L250: 구문 블록 경계입니다 · 소속 OnApplyClicked.
-L000250 |     { ⟦EOL⟧
-// 해설 L251: 함수·델리게이트 또는 객체 생성자를 호출합니다: TryReadInputs(out var shiftX, out var shiftY, out var error) / 조건에 따라 분기합니다: if (!TryReadInputs(out var shiftX, out var shiftY, out var error))
-L000251 |         if (!TryReadInputs(out var shiftX, out var shiftY, out var error)) ⟦EOL⟧
-// 해설 L252: 구문 블록 경계입니다 · 소속 OnApplyClicked.
-L000252 |         { ⟦EOL⟧
-// 해설 L253: 함수·델리게이트 또는 객체 생성자를 호출합니다: MessageBox.Show(this, error, "입력값 오류", MessageBoxButton.OK, MessageBoxImage.Warning)
-L000253 |             MessageBox.Show(this, error, "입력값 오류", MessageBoxButton.OK, MessageBoxImage.Warning); ⟦EOL⟧
-// 해설 L254: 호출자에게 값 또는 제어를 반환합니다: return;
-L000254 |             return; ⟦EOL⟧
-// 해설 L255: 구문 블록 경계입니다 · 소속 OnApplyClicked.
-L000255 |         } ⟦EOL⟧
-L000256 |  ⟦EOL⟧
-// 해설 L257: 함수·델리게이트 또는 객체 생성자를 호출합니다: _validateApply(shiftX, shiftY) / 지역 변수를 선언합니다: var validationMessage = _validateApply(shiftX, shiftY); / 변수의 초기값을 지정합니다: validationMessage = _validateApply(shiftX, shiftY)
-L000257 |         var validationMessage = _validateApply(shiftX, shiftY); ⟦EOL⟧
-// 해설 L258: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(validationMessage) / 조건에 따라 분기합니다: if (!string.IsNullOrWhiteSpace(validationMessage))
-L000258 |         if (!string.IsNullOrWhiteSpace(validationMessage)) ⟦EOL⟧
-// 해설 L259: 구문 블록 경계입니다 · 소속 OnApplyClicked.
-L000259 |         { ⟦EOL⟧
-// 해설 L260: 함수·델리게이트 또는 객체 생성자를 호출합니다: MessageBox.Show(this, validationMessage, "Shift Offset 적용 불가", MessageBoxButton.OK, MessageBoxImage.Warning)
-L000260 |             MessageBox.Show(this, validationMessage, "Shift Offset 적용 불가", MessageBoxButton.OK, MessageBoxImage.Warning); ⟦EOL⟧
-// 해설 L261: 호출자에게 값 또는 제어를 반환합니다: return;
-L000261 |             return; ⟦EOL⟧
-// 해설 L262: 구문 블록 경계입니다 · 소속 OnApplyClicked.
-L000262 |         } ⟦EOL⟧
-L000263 |  ⟦EOL⟧
-// 해설 L264: 값을 대상에 대입합니다: ResultShiftOffsetX = Format(shiftX) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Format(shiftX)
-L000264 |         ResultShiftOffsetX = Format(shiftX); ⟦EOL⟧
-// 해설 L265: 값을 대상에 대입합니다: ResultShiftOffsetY = Format(shiftY) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Format(shiftY)
-L000265 |         ResultShiftOffsetY = Format(shiftY); ⟦EOL⟧
-// 해설 L266: 값을 대상에 대입합니다: DialogResult = true
-L000266 |         DialogResult = true; ⟦EOL⟧
-// 해설 L267: 구문 블록 경계입니다 · 소속 OnApplyClicked.
-L000267 |     } ⟦EOL⟧
-L000268 |  ⟦EOL⟧
-// 해설 L269: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CShiftOffsetDialog.OnCloseClicked(object, RoutedEventArgs)
-L000269 |     private void OnCloseClicked(object sender, RoutedEventArgs e) ⟦EOL⟧
-// 해설 L270: 구문 블록 경계입니다 · 소속 OnCloseClicked.
-L000270 |     { ⟦EOL⟧
-// 해설 L271: 값을 대상에 대입합니다: DialogResult = false
-L000271 |         DialogResult = false; ⟦EOL⟧
-// 해설 L272: 구문 블록 경계입니다 · 소속 OnCloseClicked.
-L000272 |     } ⟦EOL⟧
-L000273 |  ⟦EOL⟧
-// 해설 L274: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CShiftOffsetDialog.WindowKeyDown(object, KeyEventArgs)
-L000274 |     private void WindowKeyDown(object sender, KeyEventArgs e) ⟦EOL⟧
-// 해설 L275: 구문 블록 경계입니다 · 소속 WindowKeyDown.
-L000275 |     { ⟦EOL⟧
-// 해설 L276: 조건에 따라 분기합니다: if (e.Key == Key.Escape)
-L000276 |         if (e.Key == Key.Escape) ⟦EOL⟧
-// 해설 L277: 구문 블록 경계입니다 · 소속 WindowKeyDown.
-L000277 |         { ⟦EOL⟧
-// 해설 L278: 값을 대상에 대입합니다: e.Handled = true
-L000278 |             e.Handled = true; ⟦EOL⟧
-// 해설 L279: 값을 대상에 대입합니다: DialogResult = false
-L000279 |             DialogResult = false; ⟦EOL⟧
-// 해설 L280: 구문 블록 경계입니다 · 소속 WindowKeyDown.
-L000280 |         } ⟦EOL⟧
-// 해설 L281: 구문 블록 경계입니다 · 소속 WindowKeyDown.
-L000281 |     } ⟦EOL⟧
-L000282 |  ⟦EOL⟧
-// 해설 L283: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Popup.CShiftOffsetDialog.Format(double)
-L000283 |     private static string Format(double value) ⟦EOL⟧
-// 해설 L284: 구문 블록 경계입니다 · 소속 Format.
-L000284 |     { ⟦EOL⟧
-// 해설 L285: 함수·델리게이트 또는 객체 생성자를 호출합니다: value.ToString("0.###", CultureInfo.InvariantCulture) / 호출자에게 값 또는 제어를 반환합니다: return value.ToString("0.###", CultureInfo.InvariantCulture);
-L000285 |         return value.ToString("0.###", CultureInfo.InvariantCulture); ⟦EOL⟧
-// 해설 L286: 구문 블록 경계입니다 · 소속 Format.
-L000286 |     } ⟦EOL⟧
-// 해설 L287: 구문 블록 경계입니다.
-L000287 | } ⟦EOL⟧
-L000288 |  ⟦EOL⟧
-// 해설 L289: 타입의 구조/상속 선언입니다: public sealed record ST_SHIFT_OFFSET_HEAD_ROW(int HeadNo, string HeadName, string ScannerGx, string ScannerGy);
-L000289 | public sealed record ST_SHIFT_OFFSET_HEAD_ROW(int HeadNo, string HeadName, string ScannerGx, string ScannerGy); ⟦EOL⟧
+// 해설 L238: 함수·델리게이트 또는 객체 생성자를 호출합니다: TryParseFinite(ShiftYTextBox.Text, out shiftY) / 조건에 따라 분기합니다: if (!TryParseFinite(ShiftYTextBox.Text, out shiftY))
+L000238 |         if (!TryParseFinite(ShiftYTextBox.Text, out shiftY)) ⟦EOL⟧
+// 해설 L239: 구문 블록 경계입니다 · 소속 TryReadInputs.
+L000239 |         { ⟦EOL⟧
+// 해설 L240: 값을 대상에 대입합니다: error = "SHIFT OFFSET Y 값을 확인하세요."
+L000240 |             error = "SHIFT OFFSET Y 값을 확인하세요."; ⟦EOL⟧
+// 해설 L241: 호출자에게 값 또는 제어를 반환합니다: return false;
+L000241 |             return false; ⟦EOL⟧
+// 해설 L242: 구문 블록 경계입니다 · 소속 TryReadInputs.
+L000242 |         } ⟦EOL⟧
+L000243 |  ⟦EOL⟧
+// 해설 L244: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetRangeError(shiftX, shiftY) / 조건에 따라 분기합니다: if (GetRangeError(shiftX, shiftY) is { } message)
+L000244 |         if (GetRangeError(shiftX, shiftY) is { } message) ⟦EOL⟧
+// 해설 L245: 구문 블록 경계입니다 · 소속 TryReadInputs.
+L000245 |         { ⟦EOL⟧
+// 해설 L246: 값을 대상에 대입합니다: error = message
+L000246 |             error = message; ⟦EOL⟧
+// 해설 L247: 호출자에게 값 또는 제어를 반환합니다: return false;
+L000247 |             return false; ⟦EOL⟧
+// 해설 L248: 구문 블록 경계입니다 · 소속 TryReadInputs.
+L000248 |         } ⟦EOL⟧
+// 해설 L249: 값을 대상에 대입합니다: shiftX = RoundForApply(shiftX) / 함수·델리게이트 또는 객체 생성자를 호출합니다: RoundForApply(shiftX)
+L000249 |         shiftX = RoundForApply(shiftX); ⟦EOL⟧
+// 해설 L250: 값을 대상에 대입합니다: shiftY = RoundForApply(shiftY) / 함수·델리게이트 또는 객체 생성자를 호출합니다: RoundForApply(shiftY)
+L000250 |         shiftY = RoundForApply(shiftY); ⟦EOL⟧
+// 해설 L251: 호출자에게 값 또는 제어를 반환합니다: return true;
+L000251 |         return true; ⟦EOL⟧
+// 해설 L252: 구문 블록 경계입니다 · 소속 TryReadInputs.
+L000252 |     } ⟦EOL⟧
+L000253 |  ⟦EOL⟧
+// 해설 L254: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.Parse(Format(value), CultureInfo.InvariantCulture) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Format(value)
+L000254 |     private static double RoundForApply(double value) => double.Parse(Format(value), CultureInfo.InvariantCulture); ⟦EOL⟧
+L000255 |  ⟦EOL⟧
+// 해설 L256: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000256 |     // @보호 [수동MOF] 입력 원값과 실제 저장될 소수 셋째 자리 값 모두 범위 안에 있어야 한다. ⟦EOL⟧
+// 해설 L257: 선언·서명/매개변수·접근 조건입니다 · string? Drilling.UI.Popup.CShiftOffsetDialog.GetRangeError(double, double)
+L000257 |     private string? GetRangeError(double x, double y) => ⟦EOL⟧
+// 해설 L258: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualMofShiftOffset.RangeError(x, y, _range)
+L000258 |         CManualMofShiftOffset.RangeError(x, y, _range) ⟦EOL⟧
+// 해설 L259: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualMofShiftOffset.RangeError(RoundForApply(x), RoundForApply(y), _range) / 함수·델리게이트 또는 객체 생성자를 호출합니다: RoundForApply(x) / 함수·델리게이트 또는 객체 생성자를 호출합니다: RoundForApply(y)
+L000259 |         ?? CManualMofShiftOffset.RangeError(RoundForApply(x), RoundForApply(y), _range); ⟦EOL⟧
+L000260 |  ⟦EOL⟧
+// 해설 L261: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Popup.CShiftOffsetDialog.TryParseFinite(string?, out double)
+L000261 |     private static bool TryParseFinite(string? text, out double value) ⟦EOL⟧
+// 해설 L262: 구문 블록 경계입니다 · 소속 TryParseFinite.
+L000262 |     { ⟦EOL⟧
+// 해설 L263: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse((text ?? "").Trim(), NumberStyles.Float, CultureInfo.InvariantCulture, out value) / 함수·델리게이트 또는 객체 생성자를 호출합니다: (text ?? "").Trim() / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(value) / 호출자에게 값 또는 제어를 반환합니다: return double.TryParse((text ?? "").Trim(), NumberStyles.Float, CultureInfo.InvariantCulture, out value) && double.IsFinite(value);
+L000263 |         return double.TryParse((text ?? "").Trim(), NumberStyles.Float, CultureInfo.InvariantCulture, out value) && double.IsFinite(value); ⟦EOL⟧
+// 해설 L264: 구문 블록 경계입니다 · 소속 TryParseFinite.
+L000264 |     } ⟦EOL⟧
+L000265 |  ⟦EOL⟧
+// 해설 L266: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CShiftOffsetDialog.DrawPreview(double, double, bool)
+L000266 |     private void DrawPreview(double shiftX, double shiftY, bool isValid) ⟦EOL⟧
+// 해설 L267: 구문 블록 경계입니다 · 소속 DrawPreview.
+L000267 |     { ⟦EOL⟧
+// 해설 L268: 함수·델리게이트 또는 객체 생성자를 호출합니다: PreviewCanvas.Children.Clear()
+L000268 |         PreviewCanvas.Children.Clear(); ⟦EOL⟧
+// 해설 L269: 조건에 따라 결과식을 선택합니다: PreviewCanvas.ActualWidth > 0 ? PreviewCanvas.ActualWidth : 360.0 / 지역 변수를 선언합니다: var width = PreviewCanvas.ActualWidth > 0 ? PreviewCanvas.ActualWidth : 360.0; / 변수의 초기값을 지정합니다: width = PreviewCanvas.ActualWidth > 0 ? PreviewCanvas.ActualWidth : 360.0
+L000269 |         var width = PreviewCanvas.ActualWidth > 0 ? PreviewCanvas.ActualWidth : 360.0; ⟦EOL⟧
+// 해설 L270: 조건에 따라 결과식을 선택합니다: PreviewCanvas.ActualHeight > 0 ? PreviewCanvas.ActualHeight : 220.0 / 지역 변수를 선언합니다: var height = PreviewCanvas.ActualHeight > 0 ? PreviewCanvas.ActualHeight : 220.0; / 변수의 초기값을 지정합니다: height = PreviewCanvas.ActualHeight > 0 ? PreviewCanvas.ActualHeight : 220.0
+L000270 |         var height = PreviewCanvas.ActualHeight > 0 ? PreviewCanvas.ActualHeight : 220.0; ⟦EOL⟧
+// 해설 L271: 함수·델리게이트 또는 객체 생성자를 호출합니다: FindResource("PanelBorderBrush") / 지역 변수를 선언합니다: var gridBrush = (Brush)FindResource("PanelBorderBrush"); / 변수의 초기값을 지정합니다: gridBrush = (Brush)FindResource("PanelBorderBrush")
+L000271 |         var gridBrush = (Brush)FindResource("PanelBorderBrush"); ⟦EOL⟧
+// 해설 L272: 함수·델리게이트 또는 객체 생성자를 호출합니다: FindResource("TextSecondaryBrush") / 지역 변수를 선언합니다: var beforeBrush = (Brush)FindResource("TextSecondaryBrush"); / 변수의 초기값을 지정합니다: beforeBrush = (Brush)FindResource("TextSecondaryBrush")
+L000272 |         var beforeBrush = (Brush)FindResource("TextSecondaryBrush"); ⟦EOL⟧
+// 해설 L273: 함수·델리게이트 또는 객체 생성자를 호출합니다: FindResource("StatusReadyBrush") / 지역 변수를 선언합니다: var afterBrush = (Brush)FindResource("StatusReadyBrush"); / 변수의 초기값을 지정합니다: afterBrush = (Brush)FindResource("StatusReadyBrush")
+L000273 |         var afterBrush = (Brush)FindResource("StatusReadyBrush"); ⟦EOL⟧
+// 해설 L274: 함수·델리게이트 또는 객체 생성자를 호출합니다: FindResource("TextSecondaryBrush") / 지역 변수를 선언합니다: var textBrush = (Brush)FindResource("TextSecondaryBrush"); / 변수의 초기값을 지정합니다: textBrush = (Brush)FindResource("TextSecondaryBrush")
+L000274 |         var textBrush = (Brush)FindResource("TextSecondaryBrush"); ⟦EOL⟧
+// 해설 L275: 지역 변수를 선언합니다: var originX = width * 0.46; / 변수의 초기값을 지정합니다: originX = width * 0.46
+L000275 |         var originX = width * 0.46; ⟦EOL⟧
+// 해설 L276: 지역 변수를 선언합니다: var originY = height * 0.55; / 변수의 초기값을 지정합니다: originY = height * 0.55
+L000276 |         var originY = height * 0.55; ⟦EOL⟧
+L000277 |  ⟦EOL⟧
+// 해설 L278: 조건에 따라 분기합니다: if (isValid)
+L000278 |         if (isValid) ⟦EOL⟧
+// 해설 L279: 구문 블록 경계입니다 · 소속 DrawPreview.
+L000279 |         { ⟦EOL⟧
+// 해설 L280: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(shiftX) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(shiftY) / 지역 변수를 선언합니다: var hasShift = Math.Abs(shiftX) >= 0.000001 || Math.Abs(shiftY) >= 0.000001; / 변수의 초기값을 지정합니다: hasShift = Math.Abs(shiftX) >= 0.000001 || Math.Abs(shiftY) >= 0.000001
+L000280 |             var hasShift = Math.Abs(shiftX) >= 0.000001 || Math.Abs(shiftY) >= 0.000001; ⟦EOL⟧
+// 해설 L281: 지역 변수를 선언합니다: var dx = 0.0; / 변수의 초기값을 지정합니다: dx = 0.0
+L000281 |             var dx = 0.0; ⟦EOL⟧
+// 해설 L282: 지역 변수를 선언합니다: var dy = 0.0; / 변수의 초기값을 지정합니다: dy = 0.0
+L000282 |             var dy = 0.0; ⟦EOL⟧
+// 해설 L283: 조건에 따라 분기합니다: if (hasShift)
+L000283 |             if (hasShift) ⟦EOL⟧
+// 해설 L284: 구문 블록 경계입니다 · 소속 DrawPreview.
+L000284 |             { ⟦EOL⟧
+// 해설 L285: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Sqrt((shiftX * shiftX) + (shiftY * shiftY)) / 지역 변수를 선언합니다: var magnitude = Math.Sqrt((shiftX * shiftX) + (shiftY * shiftY)); / 변수의 초기값을 지정합니다: magnitude = Math.Sqrt((shiftX * shiftX) + (shiftY * shiftY))
+L000285 |                 var magnitude = Math.Sqrt((shiftX * shiftX) + (shiftY * shiftY)); ⟦EOL⟧
+// 해설 L286: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp(magnitude * 45.0, 24.0, 82.0) / 지역 변수를 선언합니다: var displayLength = Math.Clamp(magnitude * 45.0, 24.0, 82.0); / 변수의 초기값을 지정합니다: displayLength = Math.Clamp(magnitude * 45.0, 24.0, 82.0)
+L000286 |                 var displayLength = Math.Clamp(magnitude * 45.0, 24.0, 82.0); ⟦EOL⟧
+// 해설 L287: 값을 대상에 대입합니다: dx = shiftX / magnitude * displayLength
+L000287 |                 dx = shiftX / magnitude * displayLength; ⟦EOL⟧
+// 해설 L288: 값을 대상에 대입합니다: dy = -shiftY / magnitude * displayLength
+L000288 |                 dy = -shiftY / magnitude * displayLength; ⟦EOL⟧
+// 해설 L289: 구문 블록 경계입니다 · 소속 DrawPreview.
+L000289 |             } ⟦EOL⟧
+L000290 |  ⟦EOL⟧
+// 해설 L291: 함수·델리게이트 또는 객체 생성자를 호출합니다: AddPoint(originX, originY, 11.0, beforeBrush, Brushes.Transparent, 2.0)
+L000291 |             AddPoint(originX, originY, 11.0, beforeBrush, Brushes.Transparent, 2.0); ⟦EOL⟧
+// 해설 L292: 조건에 따라 분기합니다: if (hasShift)
+L000292 |             if (hasShift) ⟦EOL⟧
+// 해설 L293: 구문 블록 경계입니다 · 소속 DrawPreview.
+L000293 |             { ⟦EOL⟧
+// 해설 L294: 지역 변수를 선언합니다: var afterX = originX + dx; / 변수의 초기값을 지정합니다: afterX = originX + dx
+L000294 |                 var afterX = originX + dx; ⟦EOL⟧
+// 해설 L295: 지역 변수를 선언합니다: var afterY = originY + dy; / 변수의 초기값을 지정합니다: afterY = originY + dy
+L000295 |                 var afterY = originY + dy; ⟦EOL⟧
+// 해설 L296: 조건에 따라 결과식을 선택합니다: dx >= 0.0 ? originX - 66.0 : originX + 16.0 / 지역 변수를 선언합니다: var beforeLabelX = dx >= 0.0 ? originX - 66.0 : originX + 16.0; / 변수의 초기값을 지정합니다: beforeLabelX = dx >= 0.0 ? originX - 66.0 : originX + 16.0
+L000296 |                 var beforeLabelX = dx >= 0.0 ? originX - 66.0 : originX + 16.0; ⟦EOL⟧
+// 해설 L297: 조건에 따라 결과식을 선택합니다: dx >= 0.0 ? afterX + 14.0 : afterX - 62.0 / 지역 변수를 선언합니다: var afterLabelX = dx >= 0.0 ? afterX + 14.0 : afterX - 62.0; / 변수의 초기값을 지정합니다: afterLabelX = dx >= 0.0 ? afterX + 14.0 : afterX - 62.0
+L000297 |                 var afterLabelX = dx >= 0.0 ? afterX + 14.0 : afterX - 62.0; ⟦EOL⟧
+// 해설 L298: 조건에 따라 결과식을 선택합니다: dy >= 0.0 ? originY - 28.0 : originY + 12.0 / 지역 변수를 선언합니다: var beforeLabelY = dy >= 0.0 ? originY - 28.0 : originY + 12.0; / 변수의 초기값을 지정합니다: beforeLabelY = dy >= 0.0 ? originY - 28.0 : originY + 12.0
+L000298 |                 var beforeLabelY = dy >= 0.0 ? originY - 28.0 : originY + 12.0; ⟦EOL⟧
+// 해설 L299: 조건에 따라 결과식을 선택합니다: dy >= 0.0 ? afterY + 12.0 : afterY - 28.0 / 지역 변수를 선언합니다: var afterLabelY = dy >= 0.0 ? afterY + 12.0 : afterY - 28.0; / 변수의 초기값을 지정합니다: afterLabelY = dy >= 0.0 ? afterY + 12.0 : afterY - 28.0
+L000299 |                 var afterLabelY = dy >= 0.0 ? afterY + 12.0 : afterY - 28.0; ⟦EOL⟧
+L000300 |  ⟦EOL⟧
+// 해설 L301: 함수·델리게이트 또는 객체 생성자를 호출합니다: AddArrow(originX, originY, afterX, afterY, afterBrush)
+L000301 |                 AddArrow(originX, originY, afterX, afterY, afterBrush); ⟦EOL⟧
+// 해설 L302: 함수·델리게이트 또는 객체 생성자를 호출합니다: AddPoint(afterX, afterY, 12.0, afterBrush, afterBrush, 2.0)
+L000302 |                 AddPoint(afterX, afterY, 12.0, afterBrush, afterBrush, 2.0); ⟦EOL⟧
+// 해설 L303: 함수·델리게이트 또는 객체 생성자를 호출합니다: AddText("BEFORE", Math.Clamp(beforeLabelX, 8.0, width - 64.0), Math.Clamp(beforeLabelY, 8.0, height - 32.0), beforeBrush) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp(beforeLabelX, 8.0, width - 64.0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp(beforeLabelY, 8.0, height - 32.0)
+L000303 |                 AddText("BEFORE", Math.Clamp(beforeLabelX, 8.0, width - 64.0), Math.Clamp(beforeLabelY, 8.0, height - 32.0), beforeBrush); ⟦EOL⟧
+// 해설 L304: 함수·델리게이트 또는 객체 생성자를 호출합니다: AddText("AFTER", Math.Clamp(afterLabelX, 8.0, width - 58.0), Math.Clamp(afterLabelY, 8.0, height - 32.0), afterBrush) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp(afterLabelX, 8.0, width - 58.0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp(afterLabelY, 8.0, height - 32.0)
+L000304 |                 AddText("AFTER", Math.Clamp(afterLabelX, 8.0, width - 58.0), Math.Clamp(afterLabelY, 8.0, height - 32.0), afterBrush); ⟦EOL⟧
+// 해설 L305: 구문 블록 경계입니다 · 소속 DrawPreview.
+L000305 |             } ⟦EOL⟧
+// 해설 L306: 앞 조건이 거짓인 경로입니다: else
+L000306 |             else ⟦EOL⟧
+// 해설 L307: 구문 블록 경계입니다 · 소속 DrawPreview.
+L000307 |             { ⟦EOL⟧
+// 해설 L308: 함수·델리게이트 또는 객체 생성자를 호출합니다: AddPoint(originX, originY, 6.0, afterBrush, afterBrush, 1.0)
+L000308 |                 AddPoint(originX, originY, 6.0, afterBrush, afterBrush, 1.0); ⟦EOL⟧
+// 해설 L309: 함수·델리게이트 또는 객체 생성자를 호출합니다: AddText("BEFORE", originX - 66.0, originY + 10.0, beforeBrush)
+L000309 |                 AddText("BEFORE", originX - 66.0, originY + 10.0, beforeBrush); ⟦EOL⟧
+// 해설 L310: 함수·델리게이트 또는 객체 생성자를 호출합니다: AddText("AFTER", originX + 14.0, originY - 26.0, afterBrush)
+L000310 |                 AddText("AFTER", originX + 14.0, originY - 26.0, afterBrush); ⟦EOL⟧
+// 해설 L311: 구문 블록 경계입니다 · 소속 DrawPreview.
+L000311 |             } ⟦EOL⟧
+// 해설 L312: 구문 블록 경계입니다 · 소속 DrawPreview.
+L000312 |         } ⟦EOL⟧
+L000313 |  ⟦EOL⟧
+// 해설 L314: 함수·델리게이트 또는 객체 생성자를 호출합니다: AddLine(24, height - 26, width - 24, height - 26, gridBrush)
+L000314 |         AddLine(24, height - 26, width - 24, height - 26, gridBrush); ⟦EOL⟧
+// 해설 L315: 함수·델리게이트 또는 객체 생성자를 호출합니다: AddLine(24, height - 26, 24, 24, gridBrush)
+L000315 |         AddLine(24, height - 26, 24, 24, gridBrush); ⟦EOL⟧
+// 해설 L316: 함수·델리게이트 또는 객체 생성자를 호출합니다: AddText("Design X", width - 78, height - 22, textBrush)
+L000316 |         AddText("Design X", width - 78, height - 22, textBrush); ⟦EOL⟧
+// 해설 L317: 함수·델리게이트 또는 객체 생성자를 호출합니다: AddText("Design Y", 8, 28, textBrush)
+L000317 |         AddText("Design Y", 8, 28, textBrush); ⟦EOL⟧
+// 해설 L318: 값을 대상에 대입합니다: PreviewCaptionText.Text = isValid ? $"다음 가공 적용값 X {Format(shiftX)} mm / Y {Format(shiftY)} mm" : "입력값을 확인하세요." / 함수·델리게이트 또는 객체 생성자를 호출합니다: Format(shiftX) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Format(shiftY) / 조건에 따라 결과식을 선택합니다: isValid ? $"다음 가공 적용값 X {Format(shiftX)} mm / Y {Format(shiftY)} mm" : "입력값을 확인하세요."
+L000318 |         PreviewCaptionText.Text = isValid ? $"다음 가공 적용값  X {Format(shiftX)} mm / Y {Format(shiftY)} mm" : "입력값을 확인하세요."; ⟦EOL⟧
+// 해설 L319: 구문 블록 경계입니다 · 소속 DrawPreview.
+L000319 |     } ⟦EOL⟧
+L000320 |  ⟦EOL⟧
+// 해설 L321: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CShiftOffsetDialog.AddPoint(double, double, double, Brush, Brush, double)
+L000321 |     private void AddPoint(double centerX, double centerY, double diameter, Brush fill, Brush stroke, double strokeThickness) ⟦EOL⟧
+// 해설 L322: 구문 블록 경계입니다 · 소속 AddPoint.
+L000322 |     { ⟦EOL⟧
+// 해설 L323: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Ellipse { Width = diameter, Height = diameter, Fill = fill, Stroke = stroke, StrokeThickness = strokeThickness } / 지역 변수를 선언합니다: var point = new Ellipse { Width = diameter, Height = diameter, Fill = fill, Stroke = stroke, StrokeThickness = strokeThickness }; / 변수의 초기값을 지정합니다: point = new Ellipse { Width = diameter, Height = diameter, Fill = fill, Stroke = stroke, StrokeThickness = strokeThickness }
+L000323 |         var point = new Ellipse ⟦EOL⟧
+// 해설 L324: 구문 블록 경계입니다 · 소속 AddPoint.
+L000324 |         { ⟦EOL⟧
+// 해설 L325: 값을 대상에 대입합니다: Width = diameter
+L000325 |             Width = diameter, ⟦EOL⟧
+// 해설 L326: 값을 대상에 대입합니다: Height = diameter
+L000326 |             Height = diameter, ⟦EOL⟧
+// 해설 L327: 값을 대상에 대입합니다: Fill = fill
+L000327 |             Fill = fill, ⟦EOL⟧
+// 해설 L328: 값을 대상에 대입합니다: Stroke = stroke
+L000328 |             Stroke = stroke, ⟦EOL⟧
+// 해설 L329: 값을 대상에 대입합니다: StrokeThickness = strokeThickness
+L000329 |             StrokeThickness = strokeThickness ⟦EOL⟧
+// 해설 L330: 구문 블록 경계입니다 · 소속 AddPoint.
+L000330 |         }; ⟦EOL⟧
+// 해설 L331: 함수·델리게이트 또는 객체 생성자를 호출합니다: Canvas.SetLeft(point, centerX - (diameter / 2.0))
+L000331 |         Canvas.SetLeft(point, centerX - (diameter / 2.0)); ⟦EOL⟧
+// 해설 L332: 함수·델리게이트 또는 객체 생성자를 호출합니다: Canvas.SetTop(point, centerY - (diameter / 2.0))
+L000332 |         Canvas.SetTop(point, centerY - (diameter / 2.0)); ⟦EOL⟧
+// 해설 L333: 함수·델리게이트 또는 객체 생성자를 호출합니다: PreviewCanvas.Children.Add(point)
+L000333 |         PreviewCanvas.Children.Add(point); ⟦EOL⟧
+// 해설 L334: 구문 블록 경계입니다 · 소속 AddPoint.
+L000334 |     } ⟦EOL⟧
+L000335 |  ⟦EOL⟧
+// 해설 L336: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CShiftOffsetDialog.AddLine(double, double, double, double, Brush, double)
+L000336 |     private void AddLine(double x1, double y1, double x2, double y2, Brush stroke, double thickness = 1.0) ⟦EOL⟧
+// 해설 L337: 구문 블록 경계입니다 · 소속 AddLine.
+L000337 |     { ⟦EOL⟧
+// 해설 L338: 값을 대상에 대입합니다: X1 = x1 / 값을 대상에 대입합니다: Y1 = y1 / 값을 대상에 대입합니다: X2 = x2 / 값을 대상에 대입합니다: Y2 = y2 / 값을 대상에 대입합니다: Stroke = stroke / 값을 대상에 대입합니다: StrokeThickness = thickness / 함수·델리게이트 또는 객체 생성자를 호출합니다: PreviewCanvas.Children.Add(new Line { X1 = x1, Y1 = y1, X2 = x2, Y2 = y2, Stroke = stroke, StrokeThickness = thickness }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Line { X1 = x1, Y1 = y1, X2 = x2, Y2 = y2, Stroke = stroke, StrokeThickness = thickness }
+L000338 |         PreviewCanvas.Children.Add(new Line { X1 = x1, Y1 = y1, X2 = x2, Y2 = y2, Stroke = stroke, StrokeThickness = thickness }); ⟦EOL⟧
+// 해설 L339: 구문 블록 경계입니다 · 소속 AddLine.
+L000339 |     } ⟦EOL⟧
+L000340 |  ⟦EOL⟧
+// 해설 L341: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CShiftOffsetDialog.AddArrow(double, double, double, double, Brush)
+L000341 |     private void AddArrow(double x1, double y1, double x2, double y2, Brush stroke) ⟦EOL⟧
+// 해설 L342: 구문 블록 경계입니다 · 소속 AddArrow.
+L000342 |     { ⟦EOL⟧
+// 해설 L343: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Atan2(y2 - y1, x2 - x1) / 지역 변수를 선언합니다: var angle = Math.Atan2(y2 - y1, x2 - x1); / 변수의 초기값을 지정합니다: angle = Math.Atan2(y2 - y1, x2 - x1)
+L000343 |         var angle = Math.Atan2(y2 - y1, x2 - x1); ⟦EOL⟧
+// 해설 L344: 지역 변수를 선언합니다: const double pointRadius = 7.0; / 변수의 초기값을 지정합니다: pointRadius = 7.0
+L000344 |         const double pointRadius = 7.0; ⟦EOL⟧
+// 해설 L345: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Cos(angle) / 지역 변수를 선언합니다: var startX = x1 + Math.Cos(angle) * pointRadius; / 변수의 초기값을 지정합니다: startX = x1 + Math.Cos(angle) * pointRadius
+L000345 |         var startX = x1 + Math.Cos(angle) * pointRadius; ⟦EOL⟧
+// 해설 L346: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Sin(angle) / 지역 변수를 선언합니다: var startY = y1 + Math.Sin(angle) * pointRadius; / 변수의 초기값을 지정합니다: startY = y1 + Math.Sin(angle) * pointRadius
+L000346 |         var startY = y1 + Math.Sin(angle) * pointRadius; ⟦EOL⟧
+// 해설 L347: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Cos(angle) / 지역 변수를 선언합니다: var endX = x2 - Math.Cos(angle) * pointRadius; / 변수의 초기값을 지정합니다: endX = x2 - Math.Cos(angle) * pointRadius
+L000347 |         var endX = x2 - Math.Cos(angle) * pointRadius; ⟦EOL⟧
+// 해설 L348: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Sin(angle) / 지역 변수를 선언합니다: var endY = y2 - Math.Sin(angle) * pointRadius; / 변수의 초기값을 지정합니다: endY = y2 - Math.Sin(angle) * pointRadius
+L000348 |         var endY = y2 - Math.Sin(angle) * pointRadius; ⟦EOL⟧
+// 해설 L349: 함수·델리게이트 또는 객체 생성자를 호출합니다: AddLine(startX, startY, endX, endY, stroke, 2.0)
+L000349 |         AddLine(startX, startY, endX, endY, stroke, 2.0); ⟦EOL⟧
+// 해설 L350: 지역 변수를 선언합니다: const double length = 9.0; / 변수의 초기값을 지정합니다: length = 9.0
+L000350 |         const double length = 9.0; ⟦EOL⟧
+// 해설 L351: 지역 변수를 선언합니다: var left = angle + Math.PI * 0.82; / 변수의 초기값을 지정합니다: left = angle + Math.PI * 0.82
+L000351 |         var left = angle + Math.PI * 0.82; ⟦EOL⟧
+// 해설 L352: 지역 변수를 선언합니다: var right = angle - Math.PI * 0.82; / 변수의 초기값을 지정합니다: right = angle - Math.PI * 0.82
+L000352 |         var right = angle - Math.PI * 0.82; ⟦EOL⟧
+// 해설 L353: 함수·델리게이트 또는 객체 생성자를 호출합니다: AddLine(endX, endY, endX + Math.Cos(left) * length, endY + Math.Sin(left) * length, stroke, 2.0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Cos(left) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Sin(left)
+L000353 |         AddLine(endX, endY, endX + Math.Cos(left) * length, endY + Math.Sin(left) * length, stroke, 2.0); ⟦EOL⟧
+// 해설 L354: 함수·델리게이트 또는 객체 생성자를 호출합니다: AddLine(endX, endY, endX + Math.Cos(right) * length, endY + Math.Sin(right) * length, stroke, 2.0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Cos(right) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Sin(right)
+L000354 |         AddLine(endX, endY, endX + Math.Cos(right) * length, endY + Math.Sin(right) * length, stroke, 2.0); ⟦EOL⟧
+// 해설 L355: 구문 블록 경계입니다 · 소속 AddArrow.
+L000355 |     } ⟦EOL⟧
+L000356 |  ⟦EOL⟧
+// 해설 L357: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CShiftOffsetDialog.AddText(string, double, double, Brush)
+L000357 |     private void AddText(string text, double x, double y, Brush foreground) ⟦EOL⟧
+// 해설 L358: 구문 블록 경계입니다 · 소속 AddText.
+L000358 |     { ⟦EOL⟧
+// 해설 L359: 함수·델리게이트 또는 객체 생성자를 호출합니다: new TextBlock { Text = text, Foreground = foreground, FontSize = 12.0, FontWeight = FontWeights.SemiBold } / 지역 변수를 선언합니다: var label = new TextBlock { Text = text, Foreground = foreground, FontSize = 12.0, FontWeight = FontWeights.SemiBold }; / 변수의 초기값을 지정합니다: label = new TextBlock { Text = text, Foreground = foreground, FontSize = 12.0, FontWeight = FontWeights.SemiBold }
+L000359 |         var label = new TextBlock ⟦EOL⟧
+// 해설 L360: 구문 블록 경계입니다 · 소속 AddText.
+L000360 |         { ⟦EOL⟧
+// 해설 L361: 값을 대상에 대입합니다: Text = text
+L000361 |             Text = text, ⟦EOL⟧
+// 해설 L362: 값을 대상에 대입합니다: Foreground = foreground
+L000362 |             Foreground = foreground, ⟦EOL⟧
+// 해설 L363: 값을 대상에 대입합니다: FontSize = 12.0
+L000363 |             FontSize = 12.0, ⟦EOL⟧
+// 해설 L364: 값을 대상에 대입합니다: FontWeight = FontWeights.SemiBold
+L000364 |             FontWeight = FontWeights.SemiBold ⟦EOL⟧
+// 해설 L365: 구문 블록 경계입니다 · 소속 AddText.
+L000365 |         }; ⟦EOL⟧
+// 해설 L366: 함수·델리게이트 또는 객체 생성자를 호출합니다: Canvas.SetLeft(label, x)
+L000366 |         Canvas.SetLeft(label, x); ⟦EOL⟧
+// 해설 L367: 함수·델리게이트 또는 객체 생성자를 호출합니다: Canvas.SetTop(label, y)
+L000367 |         Canvas.SetTop(label, y); ⟦EOL⟧
+// 해설 L368: 함수·델리게이트 또는 객체 생성자를 호출합니다: PreviewCanvas.Children.Add(label)
+L000368 |         PreviewCanvas.Children.Add(label); ⟦EOL⟧
+// 해설 L369: 구문 블록 경계입니다 · 소속 AddText.
+L000369 |     } ⟦EOL⟧
+L000370 |  ⟦EOL⟧
+// 해설 L371: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CShiftOffsetDialog.NumericTextBoxPreviewTextInput(object, TextCompositionEventArgs)
+L000371 |     private void NumericTextBoxPreviewTextInput(object sender, TextCompositionEventArgs e) ⟦EOL⟧
+// 해설 L372: 구문 블록 경계입니다 · 소속 NumericTextBoxPreviewTextInput.
+L000372 |     { ⟦EOL⟧
+// 해설 L373: 조건에 따라 분기합니다: if (sender is not TextBox textBox)
+L000373 |         if (sender is not TextBox textBox) ⟦EOL⟧
+// 해설 L374: 구문 블록 경계입니다 · 소속 NumericTextBoxPreviewTextInput.
+L000374 |         { ⟦EOL⟧
+// 해설 L375: 호출자에게 값 또는 제어를 반환합니다: return;
+L000375 |             return; ⟦EOL⟧
+// 해설 L376: 구문 블록 경계입니다 · 소속 NumericTextBoxPreviewTextInput.
+L000376 |         } ⟦EOL⟧
+L000377 |  ⟦EOL⟧
+// 해설 L378: 값을 대상에 대입합니다: e.Handled = !CanEnterValue(textBox, e.Text) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CanEnterValue(textBox, e.Text)
+L000378 |         e.Handled = !CanEnterValue(textBox, e.Text); ⟦EOL⟧
+// 해설 L379: 구문 블록 경계입니다 · 소속 NumericTextBoxPreviewTextInput.
+L000379 |     } ⟦EOL⟧
+L000380 |  ⟦EOL⟧
+// 해설 L381: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CShiftOffsetDialog.NumericTextBoxPasting(object, DataObjectPastingEventArgs)
+L000381 |     private void NumericTextBoxPasting(object sender, DataObjectPastingEventArgs e) ⟦EOL⟧
+// 해설 L382: 구문 블록 경계입니다 · 소속 NumericTextBoxPasting.
+L000382 |     { ⟦EOL⟧
+// 해설 L383: 함수·델리게이트 또는 객체 생성자를 호출합니다: e.DataObject.GetDataPresent(DataFormats.UnicodeText) / 함수·델리게이트 또는 객체 생성자를 호출합니다: e.DataObject.GetData(DataFormats.UnicodeText) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CanEnterValue(textBox, pastedText) / 조건에 따라 분기합니다: if (sender is not TextBox textBox || !e.DataObject.GetDataPresent(DataFormats.UnicodeText) || e.DataObject.GetData(DataFormats.UnicodeText) is not string pastedText || !CanEnterValue(textBox, pastedText))
+L000383 |         if (sender is not TextBox textBox || !e.DataObject.GetDataPresent(DataFormats.UnicodeText) || e.DataObject.GetData(DataFormats.UnicodeText) is not string pastedText || !CanEnterValue(textBox, pastedText)) ⟦EOL⟧
+// 해설 L384: 구문 블록 경계입니다 · 소속 NumericTextBoxPasting.
+L000384 |         { ⟦EOL⟧
+// 해설 L385: 함수·델리게이트 또는 객체 생성자를 호출합니다: e.CancelCommand()
+L000385 |             e.CancelCommand(); ⟦EOL⟧
+// 해설 L386: 구문 블록 경계입니다 · 소속 NumericTextBoxPasting.
+L000386 |         } ⟦EOL⟧
+// 해설 L387: 구문 블록 경계입니다 · 소속 NumericTextBoxPasting.
+L000387 |     } ⟦EOL⟧
+L000388 |  ⟦EOL⟧
+// 해설 L389: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Popup.CShiftOffsetDialog.CanEnterValue(TextBox, string)
+L000389 |     private bool CanEnterValue(TextBox field, string input) ⟦EOL⟧
+// 해설 L390: 구문 블록 경계입니다 · 소속 CanEnterValue.
+L000390 |     { ⟦EOL⟧
+// 해설 L391: 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateProspectiveValue(field, input) / 지역 변수를 선언합니다: var text = CreateProspectiveValue(field, input); / 변수의 초기값을 지정합니다: text = CreateProspectiveValue(field, input)
+L000391 |         var text = CreateProspectiveValue(field, input); ⟦EOL⟧
+// 해설 L392: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsValidNumericInput(text) / 조건에 따라 분기합니다: if (!IsValidNumericInput(text))
+L000392 |         if (!IsValidNumericInput(text)) ⟦EOL⟧
+// 해설 L393: 호출자에게 값 또는 제어를 반환합니다: return false;
+L000393 |             return false; ⟦EOL⟧
+// 해설 L394: 조건에 따라 분기합니다: if (text is "" or "-" or "." or "-.")
+L000394 |         if (text is "" or "-" or "." or "-.") ⟦EOL⟧
+// 해설 L395: 호출자에게 값 또는 제어를 반환합니다: return true;
+L000395 |             return true; ⟦EOL⟧
+// 해설 L396: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out var value) / 조건에 따라 분기합니다: if (!double.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out var value))
+L000396 |         if (!double.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out var value)) ⟦EOL⟧
+// 해설 L397: 호출자에게 값 또는 제어를 반환합니다: return false;
+L000397 |             return false; ⟦EOL⟧
+L000398 |  ⟦EOL⟧
+// 해설 L399: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetRangeError(value, 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: GetRangeError(0, value) / 조건에 따라 결과식을 선택합니다: field == ShiftXTextBox ? GetRangeError(value, 0) : GetRangeError(0, value) / 지역 변수를 선언합니다: var error = field == ShiftXTextBox ? GetRangeError(value, 0) : GetRangeError(0, value); / 변수의 초기값을 지정합니다: error = field == ShiftXTextBox ? GetRangeError(value, 0) : GetRangeError(0, value)
+L000399 |         var error = field == ShiftXTextBox ? GetRangeError(value, 0) : GetRangeError(0, value); ⟦EOL⟧
+// 해설 L400: 조건에 따라 분기합니다: if (error is null)
+L000400 |         if (error is null) ⟦EOL⟧
+// 해설 L401: 호출자에게 값 또는 제어를 반환합니다: return true;
+L000401 |             return true; ⟦EOL⟧
+L000402 |  ⟦EOL⟧
+// 해설 L403: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowWarning("Shift Offset 범위 초과", error, this)
+L000403 |         CRecipeConfirmDialog.ShowWarning("Shift Offset 범위 초과", error, this); ⟦EOL⟧
+// 해설 L404: 함수·델리게이트 또는 객체 생성자를 호출합니다: field.Focus()
+L000404 |         field.Focus(); ⟦EOL⟧
+// 해설 L405: 함수·델리게이트 또는 객체 생성자를 호출합니다: field.SelectAll()
+L000405 |         field.SelectAll(); ⟦EOL⟧
+// 해설 L406: 호출자에게 값 또는 제어를 반환합니다: return false;
+L000406 |         return false; ⟦EOL⟧
+// 해설 L407: 구문 블록 경계입니다 · 소속 CanEnterValue.
+L000407 |     } ⟦EOL⟧
+L000408 |  ⟦EOL⟧
+// 해설 L409: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Popup.CShiftOffsetDialog.CreateProspectiveValue(TextBox, string)
+L000409 |     private static string CreateProspectiveValue(TextBox textBox, string input) ⟦EOL⟧
+// 해설 L410: 구문 블록 경계입니다 · 소속 CreateProspectiveValue.
+L000410 |     { ⟦EOL⟧
+// 해설 L411: 지역 변수를 선언합니다: var text = textBox.Text ?? ""; / 변수의 초기값을 지정합니다: text = textBox.Text ?? ""
+L000411 |         var text = textBox.Text ?? ""; ⟦EOL⟧
+// 해설 L412: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp(textBox.SelectionStart, 0, text.Length) / 지역 변수를 선언합니다: var start = Math.Clamp(textBox.SelectionStart, 0, text.Length); / 변수의 초기값을 지정합니다: start = Math.Clamp(textBox.SelectionStart, 0, text.Length)
+L000412 |         var start = Math.Clamp(textBox.SelectionStart, 0, text.Length); ⟦EOL⟧
+// 해설 L413: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp(textBox.SelectionLength, 0, text.Length - start) / 지역 변수를 선언합니다: var length = Math.Clamp(textBox.SelectionLength, 0, text.Length - start); / 변수의 초기값을 지정합니다: length = Math.Clamp(textBox.SelectionLength, 0, text.Length - start)
+L000413 |         var length = Math.Clamp(textBox.SelectionLength, 0, text.Length - start); ⟦EOL⟧
+// 해설 L414: 함수·델리게이트 또는 객체 생성자를 호출합니다: text.Remove(start, length).Insert(start, input) / 함수·델리게이트 또는 객체 생성자를 호출합니다: text.Remove(start, length) / 호출자에게 값 또는 제어를 반환합니다: return text.Remove(start, length).Insert(start, input);
+L000414 |         return text.Remove(start, length).Insert(start, input); ⟦EOL⟧
+// 해설 L415: 구문 블록 경계입니다 · 소속 CreateProspectiveValue.
+L000415 |     } ⟦EOL⟧
+L000416 |  ⟦EOL⟧
+// 해설 L417: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Popup.CShiftOffsetDialog.IsValidNumericInput(string)
+L000417 |     private static bool IsValidNumericInput(string value) ⟦EOL⟧
+// 해설 L418: 구문 블록 경계입니다 · 소속 IsValidNumericInput.
+L000418 |     { ⟦EOL⟧
+// 해설 L419: 조건에 따라 분기합니다: if (value.Length == 0 || value == "-")
+L000419 |         if (value.Length == 0 || value == "-") ⟦EOL⟧
+// 해설 L420: 구문 블록 경계입니다 · 소속 IsValidNumericInput.
+L000420 |         { ⟦EOL⟧
+// 해설 L421: 호출자에게 값 또는 제어를 반환합니다: return true;
+L000421 |             return true; ⟦EOL⟧
+// 해설 L422: 구문 블록 경계입니다 · 소속 IsValidNumericInput.
+L000422 |         } ⟦EOL⟧
+L000423 |  ⟦EOL⟧
+// 해설 L424: 조건에 따라 결과식을 선택합니다: value[0] == '-' ? value[1..] : value / 지역 변수를 선언합니다: var unsigned = value[0] == '-' ? value[1..] : value; / 변수의 초기값을 지정합니다: unsigned = value[0] == '-' ? value[1..] : value
+L000424 |         var unsigned = value[0] == '-' ? value[1..] : value; ⟦EOL⟧
+// 해설 L425: 지역 변수를 선언합니다: var decimalPointCount = 0; / 변수의 초기값을 지정합니다: decimalPointCount = 0
+L000425 |         var decimalPointCount = 0; ⟦EOL⟧
+// 해설 L426: 컬렉션 요소를 순회합니다: foreach (var character in unsigned)
+L000426 |         foreach (var character in unsigned) ⟦EOL⟧
+// 해설 L427: 구문 블록 경계입니다 · 소속 IsValidNumericInput.
+L000427 |         { ⟦EOL⟧
+// 해설 L428: 함수·델리게이트 또는 객체 생성자를 호출합니다: char.IsDigit(character) / 조건에 따라 분기합니다: if (char.IsDigit(character))
+L000428 |             if (char.IsDigit(character)) ⟦EOL⟧
+// 해설 L429: 구문 블록 경계입니다 · 소속 IsValidNumericInput.
+L000429 |             { ⟦EOL⟧
+// 해설 L430: 다음 반복으로 진행합니다: continue;
+L000430 |                 continue; ⟦EOL⟧
+// 해설 L431: 구문 블록 경계입니다 · 소속 IsValidNumericInput.
+L000431 |             } ⟦EOL⟧
+L000432 |  ⟦EOL⟧
+// 해설 L433: 조건에 따라 분기합니다: if (character == '.' && ++decimalPointCount == 1)
+L000433 |             if (character == '.' && ++decimalPointCount == 1) ⟦EOL⟧
+// 해설 L434: 구문 블록 경계입니다 · 소속 IsValidNumericInput.
+L000434 |             { ⟦EOL⟧
+// 해설 L435: 다음 반복으로 진행합니다: continue;
+L000435 |                 continue; ⟦EOL⟧
+// 해설 L436: 구문 블록 경계입니다 · 소속 IsValidNumericInput.
+L000436 |             } ⟦EOL⟧
+L000437 |  ⟦EOL⟧
+// 해설 L438: 호출자에게 값 또는 제어를 반환합니다: return false;
+L000438 |             return false; ⟦EOL⟧
+// 해설 L439: 구문 블록 경계입니다 · 소속 IsValidNumericInput.
+L000439 |         } ⟦EOL⟧
+L000440 |  ⟦EOL⟧
+// 해설 L441: 호출자에게 값 또는 제어를 반환합니다: return unsigned.Length > 0;
+L000441 |         return unsigned.Length > 0; ⟦EOL⟧
+// 해설 L442: 구문 블록 경계입니다 · 소속 IsValidNumericInput.
+L000442 |     } ⟦EOL⟧
+L000443 |  ⟦EOL⟧
+// 해설 L444: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CShiftOffsetDialog.OnApplyClicked(object, RoutedEventArgs)
+L000444 |     private async void OnApplyClicked(object sender, RoutedEventArgs e) ⟦EOL⟧
+// 해설 L445: 구문 블록 경계입니다 · 소속 OnApplyClicked.
+L000445 |     { ⟦EOL⟧
+// 해설 L446: 조건에 따라 분기합니다: if (!ApplyButton.IsEnabled || _lifetime.IsCancellationRequested)
+L000446 |         if (!ApplyButton.IsEnabled || _lifetime.IsCancellationRequested) ⟦EOL⟧
+// 해설 L447: 호출자에게 값 또는 제어를 반환합니다: return;
+L000447 |             return; ⟦EOL⟧
+L000448 |  ⟦EOL⟧
+// 해설 L449: 지역 변수를 선언합니다: var relative = RelModeRadio.IsChecked == true; / 변수의 초기값을 지정합니다: relative = RelModeRadio.IsChecked == true
+L000449 |         var relative = RelModeRadio.IsChecked == true; ⟦EOL⟧
+// 해설 L450: 함수·델리게이트 또는 객체 생성자를 호출합니다: TryReadInputs(out var shiftX, out var shiftY, out var error) / 조건에 따라 분기합니다: if (!TryReadInputs(out var shiftX, out var shiftY, out var error) || !TryResolveTotal(relative, shiftX, shiftY, out var totalX, out var totalY, out error))
+L000450 |         if (!TryReadInputs(out var shiftX, out var shiftY, out var error) || ⟦EOL⟧
+// 해설 L451: 함수·델리게이트 또는 객체 생성자를 호출합니다: TryResolveTotal(relative, shiftX, shiftY, out var totalX, out var totalY, out error)
+L000451 |             !TryResolveTotal(relative, shiftX, shiftY, out var totalX, out var totalY, out error)) ⟦EOL⟧
+// 해설 L452: 구문 블록 경계입니다 · 소속 OnApplyClicked.
+L000452 |         { ⟦EOL⟧
+// 해설 L453: 함수·델리게이트 또는 객체 생성자를 호출합니다: MessageBox.Show(this, error, "입력값 오류", MessageBoxButton.OK, MessageBoxImage.Warning)
+L000453 |             MessageBox.Show(this, error, "입력값 오류", MessageBoxButton.OK, MessageBoxImage.Warning); ⟦EOL⟧
+// 해설 L454: 호출자에게 값 또는 제어를 반환합니다: return;
+L000454 |             return; ⟦EOL⟧
+// 해설 L455: 구문 블록 경계입니다 · 소속 OnApplyClicked.
+L000455 |         } ⟦EOL⟧
+L000456 |  ⟦EOL⟧
+// 해설 L457: 지역 변수를 선언합니다: var token = _lifetime.Token; / 변수의 초기값을 지정합니다: token = _lifetime.Token
+L000457 |         var token = _lifetime.Token; ⟦EOL⟧
+// 해설 L458: 값을 대상에 대입합니다: _ready = false
+L000458 |         _ready = false; ⟦EOL⟧
+// 해설 L459: 지역 변수를 선언합니다: var allowRelative = RelModeRadio.IsEnabled; / 변수의 초기값을 지정합니다: allowRelative = RelModeRadio.IsEnabled
+L000459 |         var allowRelative = RelModeRadio.IsEnabled; ⟦EOL⟧
+// 해설 L460: 값을 대상에 대입합니다: AbsModeRadio.IsEnabled = RelModeRadio.IsEnabled = false / 값을 대상에 대입합니다: RelModeRadio.IsEnabled = false
+L000460 |         AbsModeRadio.IsEnabled = RelModeRadio.IsEnabled = false; ⟦EOL⟧
+// 해설 L461: 값을 대상에 대입합니다: ApplyButton.IsEnabled = ShiftXTextBox.IsEnabled = ShiftYTextBox.IsEnabled = false / 값을 대상에 대입합니다: ShiftXTextBox.IsEnabled = ShiftYTextBox.IsEnabled = false / 값을 대상에 대입합니다: ShiftYTextBox.IsEnabled = false
+L000461 |         ApplyButton.IsEnabled = ShiftXTextBox.IsEnabled = ShiftYTextBox.IsEnabled = false; ⟦EOL⟧
+// 해설 L462: 값을 대상에 대입합니다: ApplyButton.Content = "검증 중…"
+L000462 |         ApplyButton.Content = "검증 중…"; ⟦EOL⟧
+// 해설 L463: 지역 변수를 선언합니다: string? validationMessage;
+L000463 |         string? validationMessage; ⟦EOL⟧
+// 해설 L464: 예외 처리 범위입니다: try
+L000464 |         try ⟦EOL⟧
+// 해설 L465: 구문 블록 경계입니다 · 소속 OnApplyClicked.
+L000465 |         { ⟦EOL⟧
+// 해설 L466: 값을 대상에 대입합니다: validationMessage = await _validateApply(totalX, totalY, token) / 비동기 완료를 기다립니다: await _validateApply(totalX, totalY, token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _validateApply(totalX, totalY, token)
+L000466 |             validationMessage = await _validateApply(totalX, totalY, token); ⟦EOL⟧
+// 해설 L467: 구문 블록 경계입니다 · 소속 OnApplyClicked.
+L000467 |         } ⟦EOL⟧
+// 해설 L468: 지정 예외를 처리합니다: catch (Exception ex)
+L000468 |         catch (Exception ex) ⟦EOL⟧
+// 해설 L469: 구문 블록 경계입니다 · 소속 OnApplyClicked.
+L000469 |         { ⟦EOL⟧
+// 해설 L470: 조건에 따라 분기합니다: if (token.IsCancellationRequested)
+L000470 |             if (token.IsCancellationRequested) ⟦EOL⟧
+// 해설 L471: 호출자에게 값 또는 제어를 반환합니다: return;
+L000471 |                 return; ⟦EOL⟧
+// 해설 L472: 값을 대상에 대입합니다: validationMessage = string.IsNullOrWhiteSpace(ex.Message) ? "Shift Offset 설정 실패" : ex.Message / 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(ex.Message) / 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(ex.Message) ? "Shift Offset 설정 실패" : ex.Message
+L000472 |             validationMessage = string.IsNullOrWhiteSpace(ex.Message) ? "Shift Offset 설정 실패" : ex.Message; ⟦EOL⟧
+// 해설 L473: 구문 블록 경계입니다 · 소속 OnApplyClicked.
+L000473 |         } ⟦EOL⟧
+// 해설 L474: 종료 정리 구간입니다: finally
+L000474 |         finally ⟦EOL⟧
+// 해설 L475: 구문 블록 경계입니다 · 소속 OnApplyClicked.
+L000475 |         { ⟦EOL⟧
+// 해설 L476: 조건에 따라 분기합니다: if (!token.IsCancellationRequested)
+L000476 |             if (!token.IsCancellationRequested) ⟦EOL⟧
+// 해설 L477: 구문 블록 경계입니다 · 소속 OnApplyClicked.
+L000477 |             { ⟦EOL⟧
+// 해설 L478: 값을 대상에 대입합니다: ApplyButton.Content = "APPLY"
+L000478 |                 ApplyButton.Content = "APPLY"; ⟦EOL⟧
+// 해설 L479: 값을 대상에 대입합니다: _ready = true
+L000479 |                 _ready = true; ⟦EOL⟧
+// 해설 L480: 값을 대상에 대입합니다: RelModeRadio.IsEnabled = allowRelative
+L000480 |                 RelModeRadio.IsEnabled = allowRelative; ⟦EOL⟧
+// 해설 L481: 값을 대상에 대입합니다: AbsModeRadio.IsEnabled = true
+L000481 |                 AbsModeRadio.IsEnabled = true; ⟦EOL⟧
+// 해설 L482: 값을 대상에 대입합니다: ApplyButton.IsEnabled = ShiftXTextBox.IsEnabled = ShiftYTextBox.IsEnabled = true / 값을 대상에 대입합니다: ShiftXTextBox.IsEnabled = ShiftYTextBox.IsEnabled = true / 값을 대상에 대입합니다: ShiftYTextBox.IsEnabled = true
+L000482 |                 ApplyButton.IsEnabled = ShiftXTextBox.IsEnabled = ShiftYTextBox.IsEnabled = true; ⟦EOL⟧
+// 해설 L483: 구문 블록 경계입니다 · 소속 OnApplyClicked.
+L000483 |             } ⟦EOL⟧
+// 해설 L484: 구문 블록 경계입니다 · 소속 OnApplyClicked.
+L000484 |         } ⟦EOL⟧
+L000485 |  ⟦EOL⟧
+// 해설 L486: 조건에 따라 분기합니다: if (token.IsCancellationRequested)
+L000486 |         if (token.IsCancellationRequested) ⟦EOL⟧
+// 해설 L487: 호출자에게 값 또는 제어를 반환합니다: return;
+L000487 |             return; ⟦EOL⟧
+// 해설 L488: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(validationMessage) / 조건에 따라 분기합니다: if (!string.IsNullOrWhiteSpace(validationMessage))
+L000488 |         if (!string.IsNullOrWhiteSpace(validationMessage)) ⟦EOL⟧
+// 해설 L489: 구문 블록 경계입니다 · 소속 OnApplyClicked.
+L000489 |         { ⟦EOL⟧
+// 해설 L490: 함수·델리게이트 또는 객체 생성자를 호출합니다: MessageBox.Show(this, validationMessage, "Shift Offset 적용 불가", MessageBoxButton.OK, MessageBoxImage.Warning)
+L000490 |             MessageBox.Show(this, validationMessage, "Shift Offset 적용 불가", MessageBoxButton.OK, MessageBoxImage.Warning); ⟦EOL⟧
+// 해설 L491: 호출자에게 값 또는 제어를 반환합니다: return;
+L000491 |             return; ⟦EOL⟧
+// 해설 L492: 구문 블록 경계입니다 · 소속 OnApplyClicked.
+L000492 |         } ⟦EOL⟧
+L000493 |  ⟦EOL⟧
+// 해설 L494: 값을 대상에 대입합니다: ResultIsRelative = relative
+L000494 |         ResultIsRelative = relative; ⟦EOL⟧
+// 해설 L495: 값을 대상에 대입합니다: ResultShiftOffsetX = Format(shiftX) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Format(shiftX)
+L000495 |         ResultShiftOffsetX = Format(shiftX); ⟦EOL⟧
+// 해설 L496: 값을 대상에 대입합니다: ResultShiftOffsetY = Format(shiftY) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Format(shiftY)
+L000496 |         ResultShiftOffsetY = Format(shiftY); ⟦EOL⟧
+// 해설 L497: 값을 대상에 대입합니다: DialogResult = true
+L000497 |         DialogResult = true; ⟦EOL⟧
+// 해설 L498: 구문 블록 경계입니다 · 소속 OnApplyClicked.
+L000498 |     } ⟦EOL⟧
+L000499 |  ⟦EOL⟧
+// 해설 L500: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CShiftOffsetDialog.OnCloseClicked(object, RoutedEventArgs)
+L000500 |     private void OnCloseClicked(object sender, RoutedEventArgs e) ⟦EOL⟧
+// 해설 L501: 구문 블록 경계입니다 · 소속 OnCloseClicked.
+L000501 |     { ⟦EOL⟧
+// 해설 L502: 값을 대상에 대입합니다: DialogResult = false
+L000502 |         DialogResult = false; ⟦EOL⟧
+// 해설 L503: 구문 블록 경계입니다 · 소속 OnCloseClicked.
+L000503 |     } ⟦EOL⟧
+L000504 |  ⟦EOL⟧
+// 해설 L505: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CShiftOffsetDialog.WindowKeyDown(object, KeyEventArgs)
+L000505 |     private void WindowKeyDown(object sender, KeyEventArgs e) ⟦EOL⟧
+// 해설 L506: 구문 블록 경계입니다 · 소속 WindowKeyDown.
+L000506 |     { ⟦EOL⟧
+// 해설 L507: 조건에 따라 분기합니다: if (e.Key == Key.Escape)
+L000507 |         if (e.Key == Key.Escape) ⟦EOL⟧
+// 해설 L508: 구문 블록 경계입니다 · 소속 WindowKeyDown.
+L000508 |         { ⟦EOL⟧
+// 해설 L509: 값을 대상에 대입합니다: e.Handled = true
+L000509 |             e.Handled = true; ⟦EOL⟧
+// 해설 L510: 값을 대상에 대입합니다: DialogResult = false
+L000510 |             DialogResult = false; ⟦EOL⟧
+// 해설 L511: 구문 블록 경계입니다 · 소속 WindowKeyDown.
+L000511 |         } ⟦EOL⟧
+// 해설 L512: 구문 블록 경계입니다 · 소속 WindowKeyDown.
+L000512 |     } ⟦EOL⟧
+L000513 |  ⟦EOL⟧
+// 해설 L514: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Popup.CShiftOffsetDialog.Format(double)
+L000514 |     private static string Format(double value) ⟦EOL⟧
+// 해설 L515: 구문 블록 경계입니다 · 소속 Format.
+L000515 |     { ⟦EOL⟧
+// 해설 L516: 함수·델리게이트 또는 객체 생성자를 호출합니다: value.ToString("0.###", CultureInfo.InvariantCulture) / 호출자에게 값 또는 제어를 반환합니다: return value.ToString("0.###", CultureInfo.InvariantCulture);
+L000516 |         return value.ToString("0.###", CultureInfo.InvariantCulture); ⟦EOL⟧
+// 해설 L517: 구문 블록 경계입니다 · 소속 Format.
+L000517 |     } ⟦EOL⟧
+// 해설 L518: 구문 블록 경계입니다.
+L000518 | } ⟦EOL⟧
+L000519 |  ⟦EOL⟧
+// 해설 L520: 타입의 구조/상속 선언입니다: public sealed record ST_SHIFT_OFFSET_HEAD_ROW(int HeadNo, string HeadName, string ScannerGx, string ScannerGy);
+L000520 | public sealed record ST_SHIFT_OFFSET_HEAD_ROW(int HeadNo, string HeadName, string ScannerGx, string ScannerGy); ⟦EOL⟧

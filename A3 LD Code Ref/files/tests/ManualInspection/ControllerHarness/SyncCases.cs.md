@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
+| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
 | 원본 SHA256 | 311f67d17de6905765a932d78a5ad8289023c4f4afd718155223bb99240335ac |
 | 파일 분류 | code |
 | 원본 크기/행 | 26,190 bytes / 361 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/ControllerHarness/SyncCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/ControllerHarness/SyncCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -37,7 +37,7 @@
 
 ### MethodDeclaration `RunSynchronizationChecks` · L8–330
 
-[tests/ManualInspection/ControllerHarness/SyncCases.cs:8–330](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/ControllerHarness/SyncCases.cs#L8-L330)
+[tests/ManualInspection/ControllerHarness/SyncCases.cs:8–330](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/ControllerHarness/SyncCases.cs#L8-L330)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -54,19 +54,19 @@
 | --- | --- | --- | --- |
 | 10 | Check | candidate | OverloadResolutionFailure |
 | 14 | True | candidate | OverloadResolutionFailure |
-| 14 | CManualInspectionLevels.Evaluate | resolved | int? Drilling.UI.Views.CManualInspectionLevels.Evaluate(double?, double?, string, System.Collections.Generic.IReadOnlyList<double>) · Drilling.UI/Views/CManualInspectionUiContract.cs:170 |
+| 14 | CManualInspectionLevels.Evaluate | resolved | int? Drilling.UI.Views.CManualInspectionLevels.Evaluate(double?, double?, string, System.Collections.Generic.IReadOnlyList<double>) · Drilling.UI/Views/CManualInspectionUiContract.cs:172 |
 | 15 | True | candidate | OverloadResolutionFailure |
-| 15 | CManualInspectionLevels.Evaluate | resolved | int? Drilling.UI.Views.CManualInspectionLevels.Evaluate(double?, double?, string, System.Collections.Generic.IReadOnlyList<double>) · Drilling.UI/Views/CManualInspectionUiContract.cs:170 |
+| 15 | CManualInspectionLevels.Evaluate | resolved | int? Drilling.UI.Views.CManualInspectionLevels.Evaluate(double?, double?, string, System.Collections.Generic.IReadOnlyList<double>) · Drilling.UI/Views/CManualInspectionUiContract.cs:172 |
 | 16 | Near | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 16 | CManualInspectionLevels.Metric | resolved | double? Drilling.UI.Views.CManualInspectionLevels.Metric(double?, double?, string) · Drilling.UI/Views/CManualInspectionUiContract.cs:159 |
+| 16 | CManualInspectionLevels.Metric | resolved | double? Drilling.UI.Views.CManualInspectionLevels.Metric(double?, double?, string) · Drilling.UI/Views/CManualInspectionUiContract.cs:161 |
 | 17 | Near | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 17 | CManualInspectionLevels.Metric | resolved | double? Drilling.UI.Views.CManualInspectionLevels.Metric(double?, double?, string) · Drilling.UI/Views/CManualInspectionUiContract.cs:159 |
+| 17 | CManualInspectionLevels.Metric | resolved | double? Drilling.UI.Views.CManualInspectionLevels.Metric(double?, double?, string) · Drilling.UI/Views/CManualInspectionUiContract.cs:161 |
 | 18 | True | candidate | OverloadResolutionFailure |
-| 18 | CManualInspectionLevels.Evaluate | resolved | int? Drilling.UI.Views.CManualInspectionLevels.Evaluate(double?, double?, string, System.Collections.Generic.IReadOnlyList<double>) · Drilling.UI/Views/CManualInspectionUiContract.cs:170 |
+| 18 | CManualInspectionLevels.Evaluate | resolved | int? Drilling.UI.Views.CManualInspectionLevels.Evaluate(double?, double?, string, System.Collections.Generic.IReadOnlyList<double>) · Drilling.UI/Views/CManualInspectionUiContract.cs:172 |
 | 19 | True | candidate | OverloadResolutionFailure |
-| 19 | CManualInspectionLevels.Evaluate | resolved | int? Drilling.UI.Views.CManualInspectionLevels.Evaluate(double?, double?, string, System.Collections.Generic.IReadOnlyList<double>) · Drilling.UI/Views/CManualInspectionUiContract.cs:170 |
+| 19 | CManualInspectionLevels.Evaluate | resolved | int? Drilling.UI.Views.CManualInspectionLevels.Evaluate(double?, double?, string, System.Collections.Generic.IReadOnlyList<double>) · Drilling.UI/Views/CManualInspectionUiContract.cs:172 |
 | 20 | True | candidate | OverloadResolutionFailure |
-| 20 | CManualInspectionLevels.Evaluate | resolved | int? Drilling.UI.Views.CManualInspectionLevels.Evaluate(double?, double?, string, System.Collections.Generic.IReadOnlyList<double>) · Drilling.UI/Views/CManualInspectionUiContract.cs:170 |
+| 20 | CManualInspectionLevels.Evaluate | resolved | int? Drilling.UI.Views.CManualInspectionLevels.Evaluate(double?, double?, string, System.Collections.Generic.IReadOnlyList<double>) · Drilling.UI/Views/CManualInspectionUiContract.cs:172 |
 | 23 | Check | candidate | OverloadResolutionFailure |
 | 25 | Fixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 28 | f.Source.Points.Select(p => p with { Judge = "UNMEASURED", Source = "KEPT", OriginalMeasurement = null, ErrorXUm = null, ErrorYUm = null }).ToArray | unresolved | None |
@@ -92,7 +92,7 @@
 | 45 | Loaded | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 46 | SetIncoming | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 46 | DateTimeOffset.UtcNow.AddMinutes | resolved | System.DateTimeOffset System.DateTimeOffset.AddMinutes(double) |
-| 47 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:302 |
+| 47 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:351 |
 | 48 | c.Snapshot.Points.Single | resolved | Drilling.UI.Views.CManualInspectionUiPoint System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Single<Drilling.UI.Views.CManualInspectionUiPoint>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, bool>) |
 | 49 | Near | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 50 | True | candidate | OverloadResolutionFailure |
@@ -106,8 +106,8 @@
 | 57 | DateTimeOffset.UtcNow.AddMinutes | resolved | System.DateTimeOffset System.DateTimeOffset.AddMinutes(double) |
 | 62 | SetIncoming | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 62 | DateTimeOffset.UtcNow.AddMinutes | resolved | System.DateTimeOffset System.DateTimeOffset.AddMinutes(double) |
-| 63 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:302 |
-| 65 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:302 |
+| 63 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:351 |
+| 65 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:351 |
 | 66 | Until | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 66 | c.Snapshot.Points.Single | resolved | Drilling.UI.Views.CManualInspectionUiPoint System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Single<Drilling.UI.Views.CManualInspectionUiPoint>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, bool>) |
 | 67 | True | candidate | OverloadResolutionFailure |
@@ -119,7 +119,7 @@
 | 74 | Do | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 76 | SetIncoming | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 76 | DateTimeOffset.UtcNow.AddMinutes | resolved | System.DateTimeOffset System.DateTimeOffset.AddMinutes(double) |
-| 77 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:302 |
+| 77 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:351 |
 | 78 | True | candidate | OverloadResolutionFailure |
 | 80 | Check | candidate | OverloadResolutionFailure |
 | 82 | Loaded | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -129,17 +129,17 @@
 | 85 | cancel.Cancel | resolved | void System.Threading.CancellationTokenSource.Cancel() |
 | 85 | token.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
 | 86 | Throws | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 86 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:302 |
+| 86 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:351 |
 | 87 | True | candidate | OverloadResolutionFailure |
 | 88 | Do | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 90 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:302 |
+| 90 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:351 |
 | 91 | True | candidate | OverloadResolutionFailure |
 | 93 | Check | candidate | OverloadResolutionFailure |
 | 95 | Loaded | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 96 | c.Snapshot.Points.Single | resolved | Drilling.UI.Views.CManualInspectionUiPoint System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Single<Drilling.UI.Views.CManualInspectionUiPoint>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, bool>) |
 | 97 | SetIncoming | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 97 | DateTimeOffset.UtcNow.AddYears | resolved | System.DateTimeOffset System.DateTimeOffset.AddYears(int) |
-| 98 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:302 |
+| 98 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:351 |
 | 99 | c.Snapshot.Points.Single | resolved | Drilling.UI.Views.CManualInspectionUiPoint System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Single<Drilling.UI.Views.CManualInspectionUiPoint>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, bool>) |
 | 100 | True | candidate | OverloadResolutionFailure |
 | 102 | Check | candidate | OverloadResolutionFailure |
@@ -148,7 +148,7 @@
 | 105 | c.Snapshot.CandidateRows.Single | resolved | Drilling.UI.Views.CManualInspectionUiCandidateRow System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiCandidateRow>.Single<Drilling.UI.Views.CManualInspectionUiCandidateRow>() |
 | 106 | SetIncoming | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 106 | DateTimeOffset.UtcNow.AddMinutes | resolved | System.DateTimeOffset System.DateTimeOffset.AddMinutes(double) |
-| 108 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:302 |
+| 108 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:351 |
 | 109 | True | candidate | OverloadResolutionFailure |
 | 110 | Near | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 111 | True | candidate | OverloadResolutionFailure |
@@ -159,7 +159,7 @@
 | 119 | new | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET.ST_MANUAL_OFFSET(double, double) · Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:6 |
 | 119 | new | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET.ST_MANUAL_OFFSET(double, double) · Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:6 |
 | 120 | new HashSet<string> | resolved | System.Collections.Generic.HashSet<string>.HashSet(System.Collections.Generic.IEnumerable<string>, System.Collections.Generic.IEqualityComparer<string>?) |
-| 123 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:302 |
+| 123 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:351 |
 | 124 | True | candidate | OverloadResolutionFailure |
 | 125 | True | candidate | OverloadResolutionFailure |
 | 125 | c.Snapshot.Points.Select(p => p.AppliedLevel).SequenceEqual | resolved | bool System.Collections.Generic.IEnumerable<int?>.SequenceEqual<int?>(System.Collections.Generic.IEnumerable<int?>) |
@@ -171,7 +171,7 @@
 | 131 | Do | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 133 | SetIncoming | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 133 | DateTimeOffset.UtcNow.AddMinutes | resolved | System.DateTimeOffset System.DateTimeOffset.AddMinutes(double) |
-| 134 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:302 |
+| 134 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:351 |
 | 135 | True | candidate | OverloadResolutionFailure |
 | 136 | True | candidate | OverloadResolutionFailure |
 | 138 | Check | candidate | OverloadResolutionFailure |
@@ -181,9 +181,9 @@
 | 142 | TimeSpan.FromSeconds | resolved | System.TimeSpan System.TimeSpan.FromSeconds(long) |
 | 144 | SetIncoming | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 144 | DateTimeOffset.UtcNow.AddMinutes | resolved | System.DateTimeOffset System.DateTimeOffset.AddMinutes(double) |
-| 145 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:302 |
+| 145 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:351 |
 | 146 | True | candidate | OverloadResolutionFailure |
-| 147 | c.RequestStop | resolved | void Drilling.UI.Menu.Menus.CManualInspectionController.RequestStop() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:1375 |
+| 147 | c.RequestStop | resolved | void Drilling.UI.Menu.Menus.CManualInspectionController.RequestStop() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:1435 |
 | 147 | f.CancelObserved.Task.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.WaitAsync(System.TimeSpan) |
 | 147 | TimeSpan.FromSeconds | resolved | System.TimeSpan System.TimeSpan.FromSeconds(long) |
 | 148 | f.Release.TrySetResult | resolved | bool System.Threading.Tasks.TaskCompletionSource.TrySetResult() |
@@ -191,7 +191,7 @@
 | 151 | Check | candidate | OverloadResolutionFailure |
 | 153 | Loaded | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 153 | Prepared | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 156 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:302 |
+| 156 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:351 |
 | 157 | True | candidate | OverloadResolutionFailure |
 | 158 | Throws | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 158 | Do | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -202,7 +202,7 @@
 | 163 | Do | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 164 | SetIncoming | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 164 | DateTimeOffset.UtcNow.AddMinutes | resolved | System.DateTimeOffset System.DateTimeOffset.AddMinutes(double) |
-| 165 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:302 |
+| 165 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:351 |
 | 166 | True | candidate | OverloadResolutionFailure |
 | 166 | c.Snapshot.Points.Single | resolved | Drilling.UI.Views.CManualInspectionUiPoint System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Single<Drilling.UI.Views.CManualInspectionUiPoint>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, bool>) |
 | 167 | True | candidate | OverloadResolutionFailure |
@@ -244,26 +244,26 @@
 | 198 | Import | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 198 | DateTimeOffset.UtcNow.AddMinutes | resolved | System.DateTimeOffset System.DateTimeOffset.AddMinutes(double) |
 | 199 | True | candidate | OverloadResolutionFailure |
-| 199 | engine.MergeImportedObservations | resolved | int Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.MergeImportedObservations(System.Collections.Generic.IEnumerable<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>, System.Collections.Generic.IReadOnlyDictionary<string, System.DateTimeOffset>) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:180 |
+| 199 | engine.MergeImportedObservations | resolved | int Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.MergeImportedObservations(System.Collections.Generic.IEnumerable<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>, System.Collections.Generic.IReadOnlyDictionary<string, System.DateTimeOffset>) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:182 |
 | 199 | new Dictionary<string, DateTimeOffset> | resolved | System.Collections.Generic.Dictionary<string, System.DateTimeOffset>.Dictionary() |
 | 200 | True | candidate | OverloadResolutionFailure |
-| 200 | engine.GetPoint | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.GetPoint(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:147 |
-| 200 | engine.GetPoint | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.GetPoint(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:147 |
+| 200 | engine.GetPoint | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.GetPoint(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:149 |
+| 200 | engine.GetPoint | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.GetPoint(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:149 |
 | 203 | Check | candidate | OverloadResolutionFailure |
 | 205 | EngineFixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 206 | engine.SeedConsumedMeasurements | resolved | void Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.SeedConsumedMeasurements(System.Collections.Generic.IEnumerable<System.Collections.Generic.KeyValuePair<string, string>>) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:1450 |
+| 206 | engine.SeedConsumedMeasurements | resolved | void Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.SeedConsumedMeasurements(System.Collections.Generic.IEnumerable<System.Collections.Generic.KeyValuePair<string, string>>) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:1452 |
 | 206 | new | resolved | System.Collections.Generic.KeyValuePair<string, string>.KeyValuePair(string, string) |
-| 207 | engine.BuildDirectCandidate | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_CANDIDATE Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.BuildDirectCandidate(System.Collections.Generic.IEnumerable<string>) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:456 |
+| 207 | engine.BuildDirectCandidate | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_CANDIDATE Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.BuildDirectCandidate(System.Collections.Generic.IEnumerable<string>) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:458 |
 | 207 | True | candidate | OverloadResolutionFailure |
-| 207 | engine.ValidateCandidate | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_VALIDATION Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.ValidateCandidate(bool) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:954 |
+| 207 | engine.ValidateCandidate | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_VALIDATION Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.ValidateCandidate(bool) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:956 |
 | 208 | Import | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 208 | DateTimeOffset.UtcNow.AddMinutes | resolved | System.DateTimeOffset System.DateTimeOffset.AddMinutes(double) |
 | 209 | True | candidate | OverloadResolutionFailure |
-| 209 | engine.MergeImportedObservations | resolved | int Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.MergeImportedObservations(System.Collections.Generic.IEnumerable<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>, System.Collections.Generic.IReadOnlyDictionary<string, System.DateTimeOffset>) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:180 |
+| 209 | engine.MergeImportedObservations | resolved | int Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.MergeImportedObservations(System.Collections.Generic.IEnumerable<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>, System.Collections.Generic.IReadOnlyDictionary<string, System.DateTimeOffset>) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:182 |
 | 209 | new Dictionary<string, DateTimeOffset> | resolved | System.Collections.Generic.Dictionary<string, System.DateTimeOffset>.Dictionary() |
 | 210 | True | candidate | OverloadResolutionFailure |
-| 210 | engine.WasConsumed | resolved | bool Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.WasConsumed(string, string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:1442 |
-| 210 | engine.GetPoint | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.GetPoint(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:147 |
+| 210 | engine.WasConsumed | resolved | bool Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.WasConsumed(string, string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:1444 |
+| 210 | engine.GetPoint | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.GetPoint(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:149 |
 | 211 | True | candidate | OverloadResolutionFailure |
 | 212 | engine.History.Any | resolved | bool System.Collections.Generic.IEnumerable<Drilling.Common.Review.ManualInspection.ST_MANUAL_HISTORY>.Any<Drilling.Common.Review.ManualInspection.ST_MANUAL_HISTORY>(System.Func<Drilling.Common.Review.ManualInspection.ST_MANUAL_HISTORY, bool>) |
 | 215 | Check | candidate | OverloadResolutionFailure |
@@ -273,60 +273,60 @@
 | 219 | new Dictionary<string, DateTimeOffset> | resolved | System.Collections.Generic.Dictionary<string, System.DateTimeOffset>.Dictionary() |
 | 220 | Throws | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 220 | Task.Run | resolved | System.Threading.Tasks.Task<int> System.Threading.Tasks.Task.Run<int>(System.Func<int>) |
-| 220 | engine.MergeImportedObservations | resolved | int Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.MergeImportedObservations(System.Collections.Generic.IEnumerable<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>, System.Collections.Generic.IReadOnlyDictionary<string, System.DateTimeOffset>) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:180 |
+| 220 | engine.MergeImportedObservations | resolved | int Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.MergeImportedObservations(System.Collections.Generic.IEnumerable<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>, System.Collections.Generic.IReadOnlyDictionary<string, System.DateTimeOffset>) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:182 |
 | 221 | Throws | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 221 | Task.Run | resolved | System.Threading.Tasks.Task<int> System.Threading.Tasks.Task.Run<int>(System.Func<int>) |
-| 221 | engine.MergeImportedObservations | resolved | int Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.MergeImportedObservations(System.Collections.Generic.IEnumerable<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>, System.Collections.Generic.IReadOnlyDictionary<string, System.DateTimeOffset>) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:180 |
+| 221 | engine.MergeImportedObservations | resolved | int Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.MergeImportedObservations(System.Collections.Generic.IEnumerable<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>, System.Collections.Generic.IReadOnlyDictionary<string, System.DateTimeOffset>) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:182 |
 | 222 | True | candidate | OverloadResolutionFailure |
-| 222 | engine.GetPoint | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.GetPoint(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:147 |
+| 222 | engine.GetPoint | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.GetPoint(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:149 |
 | 224 | Check | candidate | OverloadResolutionFailure |
 | 226 | EngineFixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 227 | Import | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 227 | DateTimeOffset.UtcNow.AddMinutes | resolved | System.DateTimeOffset System.DateTimeOffset.AddMinutes(double) |
 | 228 | True | candidate | OverloadResolutionFailure |
-| 228 | engine.MergeImportedObservations | resolved | int Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.MergeImportedObservations(System.Collections.Generic.IEnumerable<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>, System.Collections.Generic.IReadOnlyDictionary<string, System.DateTimeOffset>) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:180 |
+| 228 | engine.MergeImportedObservations | resolved | int Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.MergeImportedObservations(System.Collections.Generic.IEnumerable<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>, System.Collections.Generic.IReadOnlyDictionary<string, System.DateTimeOffset>) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:182 |
 | 228 | new Dictionary<string, DateTimeOffset> | resolved | System.Collections.Generic.Dictionary<string, System.DateTimeOffset>.Dictionary() |
 | 228 | DateTimeOffset.UtcNow.AddMinutes | resolved | System.DateTimeOffset System.DateTimeOffset.AddMinutes(double) |
-| 229 | engine.GetPoint | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.GetPoint(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:147 |
+| 229 | engine.GetPoint | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.GetPoint(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:149 |
 | 230 | True | candidate | OverloadResolutionFailure |
 | 231 | Throws | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 231 | Task.Run | resolved | System.Threading.Tasks.Task<Drilling.Common.Review.ManualInspection.ST_MANUAL_COPY_PREVIEW> System.Threading.Tasks.Task.Run<Drilling.Common.Review.ManualInspection.ST_MANUAL_COPY_PREVIEW>(System.Func<Drilling.Common.Review.ManualInspection.ST_MANUAL_COPY_PREVIEW>) |
-| 231 | engine.PreviewReferenceCopy | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_COPY_PREVIEW Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.PreviewReferenceCopy(string, System.Collections.Generic.IEnumerable<string>, bool) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:769 |
+| 231 | engine.PreviewReferenceCopy | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_COPY_PREVIEW Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.PreviewReferenceCopy(string, System.Collections.Generic.IEnumerable<string>, bool) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:771 |
 | 233 | Check | candidate | OverloadResolutionFailure |
 | 235 | EngineFixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 236 | DateTimeOffset.UtcNow.AddMinutes | resolved | System.DateTimeOffset System.DateTimeOffset.AddMinutes(double) |
 | 237 | Import | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 238 | True | candidate | OverloadResolutionFailure |
-| 238 | engine.MergeImportedObservations | resolved | int Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.MergeImportedObservations(System.Collections.Generic.IEnumerable<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>, System.Collections.Generic.IReadOnlyDictionary<string, System.DateTimeOffset>) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:180 |
+| 238 | engine.MergeImportedObservations | resolved | int Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.MergeImportedObservations(System.Collections.Generic.IEnumerable<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>, System.Collections.Generic.IReadOnlyDictionary<string, System.DateTimeOffset>) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:182 |
 | 238 | new Dictionary<string, DateTimeOffset> | resolved | System.Collections.Generic.Dictionary<string, System.DateTimeOffset>.Dictionary() |
 | 239 | True | candidate | OverloadResolutionFailure |
-| 239 | engine.GetPoint | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.GetPoint(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:147 |
-| 239 | engine.GetPoint | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.GetPoint(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:147 |
-| 240 | engine.CaptureSession | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_SESSION Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.CaptureSession() · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:1425 |
+| 239 | engine.GetPoint | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.GetPoint(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:149 |
+| 239 | engine.GetPoint | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.GetPoint(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:149 |
+| 240 | engine.CaptureSession | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_SESSION Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.CaptureSession() · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:1427 |
 | 241 | new CManualInspectionWorkspace | resolved | Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.CManualInspectionWorkspace() · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:16 |
-| 242 | restored.RestoreSession | resolved | void Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.RestoreSession(Drilling.Common.Review.ManualInspection.ST_MANUAL_SESSION, Drilling.Common.Review.ManualInspection.ST_MANUAL_CONTEXT, System.Collections.Generic.IEnumerable<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>, System.Collections.Generic.IReadOnlyDictionary<string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET>, Drilling.Common.Review.ManualInspection.ManualInspectionFieldEvaluator?, System.Collections.Generic.IReadOnlySet<string>?) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:1483 |
+| 242 | restored.RestoreSession | resolved | void Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.RestoreSession(Drilling.Common.Review.ManualInspection.ST_MANUAL_SESSION, Drilling.Common.Review.ManualInspection.ST_MANUAL_CONTEXT, System.Collections.Generic.IEnumerable<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>, System.Collections.Generic.IReadOnlyDictionary<string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET>, Drilling.Common.Review.ManualInspection.ManualInspectionFieldEvaluator?, System.Collections.Generic.IReadOnlySet<string>?) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:1485 |
 | 242 | new | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_FIELD_RESULT.ST_MANUAL_FIELD_RESULT(bool, string) · Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:257 |
 | 244 | True | candidate | OverloadResolutionFailure |
-| 244 | restored.MergeImportedObservations | resolved | int Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.MergeImportedObservations(System.Collections.Generic.IEnumerable<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>, System.Collections.Generic.IReadOnlyDictionary<string, System.DateTimeOffset>) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:180 |
+| 244 | restored.MergeImportedObservations | resolved | int Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.MergeImportedObservations(System.Collections.Generic.IEnumerable<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>, System.Collections.Generic.IReadOnlyDictionary<string, System.DateTimeOffset>) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:182 |
 | 244 | new Dictionary<string, DateTimeOffset> | resolved | System.Collections.Generic.Dictionary<string, System.DateTimeOffset>.Dictionary() |
 | 244 | now.AddSeconds | resolved | System.DateTimeOffset System.DateTimeOffset.AddSeconds(double) |
 | 245 | True | candidate | OverloadResolutionFailure |
-| 245 | restored.GetPoint | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.GetPoint(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:147 |
-| 245 | restored.GetPoint | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.GetPoint(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:147 |
-| 246 | restored.GetPoint | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.GetPoint(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:147 |
+| 245 | restored.GetPoint | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.GetPoint(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:149 |
+| 245 | restored.GetPoint | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.GetPoint(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:149 |
+| 246 | restored.GetPoint | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.GetPoint(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:149 |
 | 249 | Check | candidate | OverloadResolutionFailure |
 | 251 | EngineFixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 252 | engine.BeginOperation | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_OPERATION Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.BeginOperation(Drilling.Common.Review.ManualInspection.ST_MANUAL_OPERATION_PREVIEW) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:1332 |
-| 252 | engine.PreviewOperation | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_OPERATION_PREVIEW Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.PreviewOperation(Drilling.Common.Review.ManualInspection.EN_MANUAL_OPERATION_KIND, System.Collections.Generic.IEnumerable<string>, bool) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:1313 |
-| 253 | engine.CompleteOperation | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_OPERATION_COMPLETION Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.CompleteOperation(string, Drilling.Common.Review.ManualInspection.EN_MANUAL_OPERATION_STATE, string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:1369 |
+| 252 | engine.BeginOperation | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_OPERATION Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.BeginOperation(Drilling.Common.Review.ManualInspection.ST_MANUAL_OPERATION_PREVIEW) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:1334 |
+| 252 | engine.PreviewOperation | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_OPERATION_PREVIEW Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.PreviewOperation(Drilling.Common.Review.ManualInspection.EN_MANUAL_OPERATION_KIND, System.Collections.Generic.IEnumerable<string>, bool) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:1315 |
+| 253 | engine.CompleteOperation | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_OPERATION_COMPLETION Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.CompleteOperation(string, Drilling.Common.Review.ManualInspection.EN_MANUAL_OPERATION_STATE, string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:1371 |
 | 254 | Import | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 254 | DateTimeOffset.UtcNow.AddMinutes | resolved | System.DateTimeOffset System.DateTimeOffset.AddMinutes(double) |
 | 255 | True | candidate | OverloadResolutionFailure |
-| 255 | engine.MergeImportedObservations | resolved | int Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.MergeImportedObservations(System.Collections.Generic.IEnumerable<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>, System.Collections.Generic.IReadOnlyDictionary<string, System.DateTimeOffset>) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:180 |
+| 255 | engine.MergeImportedObservations | resolved | int Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.MergeImportedObservations(System.Collections.Generic.IEnumerable<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>, System.Collections.Generic.IReadOnlyDictionary<string, System.DateTimeOffset>) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:182 |
 | 255 | new Dictionary<string, DateTimeOffset> | resolved | System.Collections.Generic.Dictionary<string, System.DateTimeOffset>.Dictionary() |
 | 256 | True | candidate | OverloadResolutionFailure |
 | 256 | engine.Operation!.RemainingKeys.SequenceEqual | resolved | bool System.Collections.Generic.IEnumerable<string>.SequenceEqual<string>(System.Collections.Generic.IEnumerable<string>) |
-| 256 | engine.GetPoint | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.GetPoint(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:147 |
+| 256 | engine.GetPoint | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.GetPoint(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:149 |
 | 259 | Check | candidate | OverloadResolutionFailure |
 | 261 | Path.Combine | resolved | string System.IO.Path.Combine(string, string) |
 | 261 | Guid.NewGuid().ToString | resolved | string System.Guid.ToString(string?) |
@@ -1037,7 +1037,7 @@ flowchart TD
 
 ### MethodDeclaration `SetIncoming` · L332–343
 
-[tests/ManualInspection/ControllerHarness/SyncCases.cs:332–343](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/ControllerHarness/SyncCases.cs#L332-L343)
+[tests/ManualInspection/ControllerHarness/SyncCases.cs:332–343](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/ControllerHarness/SyncCases.cs#L332-L343)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1101,7 +1101,7 @@ flowchart TD
 
 ### MethodDeclaration `EngineFixture` · L345–351
 
-[tests/ManualInspection/ControllerHarness/SyncCases.cs:345–351](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/ControllerHarness/SyncCases.cs#L345-L351)
+[tests/ManualInspection/ControllerHarness/SyncCases.cs:345–351](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/ControllerHarness/SyncCases.cs#L345-L351)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1145,7 +1145,7 @@ flowchart TD
 
 ### MethodDeclaration `Import` · L353–354
 
-[tests/ManualInspection/ControllerHarness/SyncCases.cs:353–354](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/ControllerHarness/SyncCases.cs#L353-L354)
+[tests/ManualInspection/ControllerHarness/SyncCases.cs:353–354](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/ControllerHarness/SyncCases.cs#L353-L354)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1179,7 +1179,7 @@ flowchart TD
 
 ### MethodDeclaration `Until` · L356–360
 
-[tests/ManualInspection/ControllerHarness/SyncCases.cs:356–360](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/ControllerHarness/SyncCases.cs#L356-L360)
+[tests/ManualInspection/ControllerHarness/SyncCases.cs:356–360](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/ControllerHarness/SyncCases.cs#L356-L360)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

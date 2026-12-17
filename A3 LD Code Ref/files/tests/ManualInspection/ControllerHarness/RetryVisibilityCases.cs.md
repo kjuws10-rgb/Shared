@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
+| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
 | 원본 SHA256 | a678cc982ec7cdee0dace4e5f19db00584b0f6a83f6eae72107307a793ff259c |
 | 파일 분류 | code |
 | 원본 크기/행 | 12,804 bytes / 130 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -34,7 +34,7 @@
 
 ### MethodDeclaration `RunRetryVisibilityChecks` · L9–129
 
-[tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs:9–129](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs#L9-L129)
+[tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs:9–129](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs#L9-L129)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -72,7 +72,7 @@
 | 24 | Check | candidate | OverloadResolutionFailure |
 | 26 | Loaded | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 26 | FailSecond | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 26 | new CManualInspectionUiRequest | resolved | Drilling.UI.Views.CManualInspectionUiRequest.CManualInspectionUiRequest() · Drilling.UI/Views/CManualInspectionUiContract.cs:290 |
+| 26 | new CManualInspectionUiRequest | resolved | Drilling.UI.Views.CManualInspectionUiRequest.CManualInspectionUiRequest() · Drilling.UI/Views/CManualInspectionUiContract.cs:292 |
 | 27 | True | candidate | OverloadResolutionFailure |
 | 27 | request.Keys.SequenceEqual | resolved | bool System.Collections.Generic.IEnumerable<string>.SequenceEqual<string>(System.Collections.Generic.IEnumerable<string>) |
 | 28 | Do | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -124,7 +124,7 @@
 | 60 | True | candidate | OverloadResolutionFailure |
 | 60 | Throws | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 60 | Do | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 61 | c.RequestStop | resolved | void Drilling.UI.Menu.Menus.CManualInspectionController.RequestStop() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:1375 |
+| 61 | c.RequestStop | resolved | void Drilling.UI.Menu.Menus.CManualInspectionController.RequestStop() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:1435 |
 | 61 | f.CancelObserved.Task.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.WaitAsync(System.TimeSpan) |
 | 61 | TimeSpan.FromSeconds | resolved | System.TimeSpan System.TimeSpan.FromSeconds(long) |
 | 61 | True | candidate | OverloadResolutionFailure |
@@ -170,7 +170,7 @@
 | 91 | True | candidate | OverloadResolutionFailure |
 | 91 | old | resolved · 동적 구현 선택 가능 | void System.Action<System.Collections.Generic.IReadOnlyList<string>>.Invoke(System.Collections.Generic.IReadOnlyList<string>) |
 | 91 | True | candidate | OverloadResolutionFailure |
-| 92 | c.RequestStop | resolved | void Drilling.UI.Menu.Menus.CManualInspectionController.RequestStop() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:1375 |
+| 92 | c.RequestStop | resolved | void Drilling.UI.Menu.Menus.CManualInspectionController.RequestStop() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:1435 |
 | 92 | f.CancelObserved.Task.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.WaitAsync(System.TimeSpan) |
 | 92 | TimeSpan.FromSeconds | resolved | System.TimeSpan System.TimeSpan.FromSeconds(long) |
 | 92 | f.Release.TrySetResult | resolved | bool System.Threading.Tasks.TaskCompletionSource.TrySetResult() |
@@ -201,7 +201,7 @@
 | 108 | g.First | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT System.Collections.Generic.IEnumerable<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>.First<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>() |
 | 109 | True | candidate | OverloadResolutionFailure |
 | 109 | replay.Configure | resolved | void Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.Configure(Drilling.UI.Views.CManualInspectionUiRequest) · Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:30 |
-| 109 | new | resolved | Drilling.UI.Views.CManualInspectionUiRequest.CManualInspectionUiRequest() · Drilling.UI/Views/CManualInspectionUiContract.cs:290 |
+| 109 | new | resolved | Drilling.UI.Views.CManualInspectionUiRequest.CManualInspectionUiRequest() · Drilling.UI/Views/CManualInspectionUiContract.cs:292 |
 | 110 | new List<string[]> | resolved | System.Collections.Generic.List<string[]>.List() |
 | 110 | new List<string> | resolved | System.Collections.Generic.List<string>.List() |
 | 111 | replay.ExecuteFlyingAsync | candidate | OverloadResolutionFailure |
@@ -229,7 +229,7 @@
 | 120 | g.First | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT System.Collections.Generic.IEnumerable<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>.First<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>() |
 | 121 | True | candidate | OverloadResolutionFailure |
 | 121 | replay.Configure | resolved | void Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.Configure(Drilling.UI.Views.CManualInspectionUiRequest) · Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:30 |
-| 121 | new | resolved | Drilling.UI.Views.CManualInspectionUiRequest.CManualInspectionUiRequest() · Drilling.UI/Views/CManualInspectionUiContract.cs:290 |
+| 121 | new | resolved | Drilling.UI.Views.CManualInspectionUiRequest.CManualInspectionUiRequest() · Drilling.UI/Views/CManualInspectionUiContract.cs:292 |
 | 122 | new CancellationTokenSource | resolved | System.Threading.CancellationTokenSource.CancellationTokenSource() |
 | 122 | new List<string[]> | resolved | System.Collections.Generic.List<string[]>.List() |
 | 122 | new List<string> | resolved | System.Collections.Generic.List<string>.List() |
@@ -652,7 +652,7 @@ flowchart TD
 
 ### LocalFunctionStatement `FailSecond` · L11–12
 
-[tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs:11–12](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs#L11-L12)
+[tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs:11–12](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs#L11-L12)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

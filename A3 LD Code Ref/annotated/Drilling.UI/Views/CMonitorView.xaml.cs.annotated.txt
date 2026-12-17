@@ -1,6 +1,6 @@
 A3 LD Code Ref · 문서용 전체 주석 해설본
 원본: Drilling.UI/Views/CMonitorView.xaml.cs
-Commit: 9864b096b93ac57652014d5b64393d6f3bd50097
+Commit: c685e8bb1d4a6561222c2760cabffde8882a1e21
 각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
 
 // 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows;
@@ -192,940 +192,963 @@ L000100 |         } ⟦EOL⟧
 L000101 |  ⟦EOL⟧
 // 해설 L102: 함수·델리게이트 또는 객체 생성자를 호출합니다: .HideAndLockMelsecWrite()
 L000102 |         _monitorMenu?.HideAndLockMelsecWrite(); ⟦EOL⟧
-// 해설 L103: 값을 대상에 대입합니다: _monitorMenu = null
-L000103 |         _monitorMenu = null; ⟦EOL⟧
-// 해설 L104: 구문 블록 경계입니다 · 소속 MonitorViewUnloaded.
-L000104 |     } ⟦EOL⟧
-L000105 |  ⟦EOL⟧
-// 해설 L106: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.XpsMultiMoveGrid_PreviewMouseWheel(object, MouseWheelEventArgs)
-L000106 |     private void XpsMultiMoveGrid_PreviewMouseWheel(object sender, MouseWheelEventArgs e) ⟦EOL⟧
-// 해설 L107: 구문 블록 경계입니다 · 소속 XpsMultiMoveGrid_PreviewMouseWheel.
-L000107 |     { ⟦EOL⟧
-// 해설 L108: 지역 변수를 선언합니다: var scrollViewer = XpsOperationScrollViewer; / 변수의 초기값을 지정합니다: scrollViewer = XpsOperationScrollViewer
-L000108 |         var scrollViewer = XpsOperationScrollViewer; ⟦EOL⟧
-// 해설 L109: 지역 변수를 선언합니다: var canScrollUp = e.Delta > 0 && scrollViewer.VerticalOffset > 0; / 변수의 초기값을 지정합니다: canScrollUp = e.Delta > 0 && scrollViewer.VerticalOffset > 0
-L000109 |         var canScrollUp = e.Delta > 0 && scrollViewer.VerticalOffset > 0; ⟦EOL⟧
-// 해설 L110: 지역 변수를 선언합니다: var canScrollDown = e.Delta < 0 && scrollViewer.VerticalOffset < scrollViewer.ScrollableHeight; / 변수의 초기값을 지정합니다: canScrollDown = e.Delta < 0 && scrollViewer.VerticalOffset < scrollViewer.ScrollableHeight
-L000110 |         var canScrollDown = e.Delta < 0 && scrollViewer.VerticalOffset < scrollViewer.ScrollableHeight; ⟦EOL⟧
-// 해설 L111: 조건에 따라 분기합니다: if (!canScrollUp && !canScrollDown)
-L000111 |         if (!canScrollUp && !canScrollDown) ⟦EOL⟧
-// 해설 L112: 구문 블록 경계입니다 · 소속 XpsMultiMoveGrid_PreviewMouseWheel.
-L000112 |         { ⟦EOL⟧
-// 해설 L113: 호출자에게 값 또는 제어를 반환합니다: return;
-L000113 |             return; ⟦EOL⟧
-// 해설 L114: 구문 블록 경계입니다 · 소속 XpsMultiMoveGrid_PreviewMouseWheel.
-L000114 |         } ⟦EOL⟧
-L000115 |  ⟦EOL⟧
-// 해설 L116: 함수·델리게이트 또는 객체 생성자를 호출합니다: scrollViewer.ScrollToVerticalOffset(scrollViewer.VerticalOffset - (e.Delta / 3.0))
-L000116 |         scrollViewer.ScrollToVerticalOffset(scrollViewer.VerticalOffset - (e.Delta / 3.0)); ⟦EOL⟧
-// 해설 L117: 값을 대상에 대입합니다: e.Handled = true
-L000117 |         e.Handled = true; ⟦EOL⟧
-// 해설 L118: 구문 블록 경계입니다 · 소속 XpsMultiMoveGrid_PreviewMouseWheel.
-L000118 |     } ⟦EOL⟧
-L000119 |  ⟦EOL⟧
-// 해설 L120: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.OuterScrollViewer_PreviewMouseWheel(object, MouseWheelEventArgs)
-L000120 |     private void OuterScrollViewer_PreviewMouseWheel(object sender, MouseWheelEventArgs e) ⟦EOL⟧
-// 해설 L121: 구문 블록 경계입니다 · 소속 OuterScrollViewer_PreviewMouseWheel.
-L000121 |     { ⟦EOL⟧
-// 해설 L122: 조건에 따라 분기합니다: if (sender is not ScrollViewer scrollViewer)
-L000122 |         if (sender is not ScrollViewer scrollViewer) ⟦EOL⟧
-// 해설 L123: 구문 블록 경계입니다 · 소속 OuterScrollViewer_PreviewMouseWheel.
-L000123 |         { ⟦EOL⟧
-// 해설 L124: 호출자에게 값 또는 제어를 반환합니다: return;
-L000124 |             return; ⟦EOL⟧
-// 해설 L125: 구문 블록 경계입니다 · 소속 OuterScrollViewer_PreviewMouseWheel.
-L000125 |         } ⟦EOL⟧
-L000126 |  ⟦EOL⟧
-// 해설 L127: 지역 변수를 선언합니다: var canScrollUp = e.Delta > 0 && scrollViewer.VerticalOffset > 0; / 변수의 초기값을 지정합니다: canScrollUp = e.Delta > 0 && scrollViewer.VerticalOffset > 0
-L000127 |         var canScrollUp = e.Delta > 0 && scrollViewer.VerticalOffset > 0; ⟦EOL⟧
-// 해설 L128: 지역 변수를 선언합니다: var canScrollDown = e.Delta < 0 && scrollViewer.VerticalOffset < scrollViewer.ScrollableHeight; / 변수의 초기값을 지정합니다: canScrollDown = e.Delta < 0 && scrollViewer.VerticalOffset < scrollViewer.ScrollableHeight
-L000128 |         var canScrollDown = e.Delta < 0 && scrollViewer.VerticalOffset < scrollViewer.ScrollableHeight; ⟦EOL⟧
-// 해설 L129: 조건에 따라 분기합니다: if (!canScrollUp && !canScrollDown)
-L000129 |         if (!canScrollUp && !canScrollDown) ⟦EOL⟧
-// 해설 L130: 구문 블록 경계입니다 · 소속 OuterScrollViewer_PreviewMouseWheel.
-L000130 |         { ⟦EOL⟧
-// 해설 L131: 호출자에게 값 또는 제어를 반환합니다: return;
-L000131 |             return; ⟦EOL⟧
-// 해설 L132: 구문 블록 경계입니다 · 소속 OuterScrollViewer_PreviewMouseWheel.
-L000132 |         } ⟦EOL⟧
-L000133 |  ⟦EOL⟧
-// 해설 L134: 함수·델리게이트 또는 객체 생성자를 호출합니다: scrollViewer.ScrollToVerticalOffset(scrollViewer.VerticalOffset - (e.Delta / 3.0))
-L000134 |         scrollViewer.ScrollToVerticalOffset(scrollViewer.VerticalOffset - (e.Delta / 3.0)); ⟦EOL⟧
-// 해설 L135: 값을 대상에 대입합니다: e.Handled = true
-L000135 |         e.Handled = true; ⟦EOL⟧
-// 해설 L136: 구문 블록 경계입니다 · 소속 OuterScrollViewer_PreviewMouseWheel.
-L000136 |     } ⟦EOL⟧
-L000137 |  ⟦EOL⟧
-// 해설 L138: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.CoordinateCellPreviewLabel_MouseMove(object, MouseEventArgs)
-L000138 |     private void CoordinateCellPreviewLabel_MouseMove(object sender, MouseEventArgs e) ⟦EOL⟧
-// 해설 L139: 구문 블록 경계입니다 · 소속 CoordinateCellPreviewLabel_MouseMove.
-L000139 |     { ⟦EOL⟧
-// 해설 L140: 조건에 따라 분기합니다: if (sender is not FrameworkElement { DataContext: ST_CELL_PREVIEW_LABEL label })
-L000140 |         if (sender is not FrameworkElement { DataContext: ST_CELL_PREVIEW_LABEL label }) ⟦EOL⟧
-// 해설 L141: 구문 블록 경계입니다 · 소속 CoordinateCellPreviewLabel_MouseMove.
-L000141 |         { ⟦EOL⟧
-// 해설 L142: 함수·델리게이트 또는 객체 생성자를 호출합니다: HideCoordinateGlassPreviewHoverTip()
-L000142 |             HideCoordinateGlassPreviewHoverTip(); ⟦EOL⟧
-// 해설 L143: 호출자에게 값 또는 제어를 반환합니다: return;
-L000143 |             return; ⟦EOL⟧
-// 해설 L144: 구문 블록 경계입니다 · 소속 CoordinateCellPreviewLabel_MouseMove.
-L000144 |         } ⟦EOL⟧
-L000145 |  ⟦EOL⟧
-// 해설 L146: 값을 대상에 대입합니다: CoordinateGlassPreviewHoverTipText.Text = label.DisplayText
-L000146 |         CoordinateGlassPreviewHoverTipText.Text = label.DisplayText; ⟦EOL⟧
-// 해설 L147: 값을 대상에 대입합니다: CoordinateGlassPreviewHoverTip.Visibility = Visibility.Visible
-L000147 |         CoordinateGlassPreviewHoverTip.Visibility = Visibility.Visible; ⟦EOL⟧
-// 해설 L148: 함수·델리게이트 또는 객체 생성자를 호출합니다: PositionCoordinateGlassPreviewHoverTip(e.GetPosition(CoordinateGlassPreviewViewport)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: e.GetPosition(CoordinateGlassPreviewViewport)
-L000148 |         PositionCoordinateGlassPreviewHoverTip(e.GetPosition(CoordinateGlassPreviewViewport)); ⟦EOL⟧
-// 해설 L149: 구문 블록 경계입니다 · 소속 CoordinateCellPreviewLabel_MouseMove.
-L000149 |     } ⟦EOL⟧
-L000150 |  ⟦EOL⟧
-// 해설 L151: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.CoordinateCellPreviewLabel_MouseLeave(object, MouseEventArgs)
-L000151 |     private void CoordinateCellPreviewLabel_MouseLeave(object sender, MouseEventArgs e) ⟦EOL⟧
-// 해설 L152: 구문 블록 경계입니다 · 소속 CoordinateCellPreviewLabel_MouseLeave.
-L000152 |     { ⟦EOL⟧
-// 해설 L153: 함수·델리게이트 또는 객체 생성자를 호출합니다: HideCoordinateGlassPreviewHoverTip()
-L000153 |         HideCoordinateGlassPreviewHoverTip(); ⟦EOL⟧
-// 해설 L154: 구문 블록 경계입니다 · 소속 CoordinateCellPreviewLabel_MouseLeave.
-L000154 |     } ⟦EOL⟧
-L000155 |  ⟦EOL⟧
-// 해설 L156: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.CoordinateShotMap_MouseLeftButtonDown(object, MouseButtonEventArgs)
-L000156 |     private async void CoordinateShotMap_MouseLeftButtonDown(object sender, MouseButtonEventArgs e) ⟦EOL⟧
-// 해설 L157: 구문 블록 경계입니다 · 소속 CoordinateShotMap_MouseLeftButtonDown.
-L000157 |     { ⟦EOL⟧
-// 해설 L158: 지역 변수를 선언합니다: var monitor = _rootView?.CurrentScreen.Monitor ?? _monitorMenu; / 변수의 초기값을 지정합니다: monitor = _rootView?.CurrentScreen.Monitor ?? _monitorMenu
-L000158 |         var monitor = _rootView?.CurrentScreen.Monitor ?? _monitorMenu; ⟦EOL⟧
-// 해설 L159: 조건에 따라 분기합니다: if (sender is not FrameworkElement shotMap || monitor is null)
-L000159 |         if (sender is not FrameworkElement shotMap || monitor is null) ⟦EOL⟧
-// 해설 L160: 구문 블록 경계입니다 · 소속 CoordinateShotMap_MouseLeftButtonDown.
-L000160 |         { ⟦EOL⟧
-// 해설 L161: 호출자에게 값 또는 제어를 반환합니다: return;
-L000161 |             return; ⟦EOL⟧
-// 해설 L162: 구문 블록 경계입니다 · 소속 CoordinateShotMap_MouseLeftButtonDown.
-L000162 |         } ⟦EOL⟧
-L000163 |  ⟦EOL⟧
-// 해설 L164: 함수·델리게이트 또는 객체 생성자를 호출합니다: e.GetPosition(shotMap) / 지역 변수를 선언합니다: var point = e.GetPosition(shotMap); / 변수의 초기값을 지정합니다: point = e.GetPosition(shotMap)
-L000164 |         var point = e.GetPosition(shotMap); ⟦EOL⟧
-// 해설 L165: 값을 대상에 대입합니다: e.Handled = true
-L000165 |         e.Handled = true; ⟦EOL⟧
-// 해설 L166: 비동기 완료를 기다립니다: await monitor.SelectCoordinateShotAt(point.X, point.Y) / 함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.SelectCoordinateShotAt(point.X, point.Y)
-L000166 |         await monitor.SelectCoordinateShotAt(point.X, point.Y); ⟦EOL⟧
-// 해설 L167: 구문 블록 경계입니다 · 소속 CoordinateShotMap_MouseLeftButtonDown.
-L000167 |     } ⟦EOL⟧
-L000168 |  ⟦EOL⟧
-// 해설 L169: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.CoordinateShotCoordinateGrid_SelectionChanged(object, SelectionChangedEventArgs)
-L000169 |     private async void CoordinateShotCoordinateGrid_SelectionChanged(object sender, SelectionChangedEventArgs e) ⟦EOL⟧
-// 해설 L170: 구문 블록 경계입니다 · 소속 CoordinateShotCoordinateGrid_SelectionChanged.
-L000170 |     { ⟦EOL⟧
-// 해설 L171: 지역 변수를 선언합니다: var monitor = _rootView?.CurrentScreen.Monitor ?? _monitorMenu; / 변수의 초기값을 지정합니다: monitor = _rootView?.CurrentScreen.Monitor ?? _monitorMenu
-L000171 |         var monitor = _rootView?.CurrentScreen.Monitor ?? _monitorMenu; ⟦EOL⟧
-// 해설 L172: 조건에 따라 분기합니다: if (sender is not DataGrid grid || grid.SelectedItem is not ST_MONITOR_COORDINATE_SHOT_COORDINATE_ROW row || monitor is null)
-L000172 |         if (sender is not DataGrid grid || ⟦EOL⟧
-// 해설 L173: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.CoordinateShotCoordinateGrid_SelectionChanged(object, SelectionChangedEventArgs)
-L000173 |             grid.SelectedItem is not ST_MONITOR_COORDINATE_SHOT_COORDINATE_ROW row || ⟦EOL⟧
+// 해설 L103: 함수·델리게이트 또는 객체 생성자를 호출합니다: .LockTiltOperation()
+L000103 |         _monitorMenu?.LockTiltOperation(); ⟦EOL⟧
+// 해설 L104: 값을 대상에 대입합니다: _monitorMenu = null
+L000104 |         _monitorMenu = null; ⟦EOL⟧
+// 해설 L105: 구문 블록 경계입니다 · 소속 MonitorViewUnloaded.
+L000105 |     } ⟦EOL⟧
+L000106 |  ⟦EOL⟧
+// 해설 L107: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.XpsMultiMoveGrid_PreviewMouseWheel(object, MouseWheelEventArgs)
+L000107 |     private void XpsMultiMoveGrid_PreviewMouseWheel(object sender, MouseWheelEventArgs e) ⟦EOL⟧
+// 해설 L108: 구문 블록 경계입니다 · 소속 XpsMultiMoveGrid_PreviewMouseWheel.
+L000108 |     { ⟦EOL⟧
+// 해설 L109: 지역 변수를 선언합니다: var scrollViewer = XpsOperationScrollViewer; / 변수의 초기값을 지정합니다: scrollViewer = XpsOperationScrollViewer
+L000109 |         var scrollViewer = XpsOperationScrollViewer; ⟦EOL⟧
+// 해설 L110: 지역 변수를 선언합니다: var canScrollUp = e.Delta > 0 && scrollViewer.VerticalOffset > 0; / 변수의 초기값을 지정합니다: canScrollUp = e.Delta > 0 && scrollViewer.VerticalOffset > 0
+L000110 |         var canScrollUp = e.Delta > 0 && scrollViewer.VerticalOffset > 0; ⟦EOL⟧
+// 해설 L111: 지역 변수를 선언합니다: var canScrollDown = e.Delta < 0 && scrollViewer.VerticalOffset < scrollViewer.ScrollableHeight; / 변수의 초기값을 지정합니다: canScrollDown = e.Delta < 0 && scrollViewer.VerticalOffset < scrollViewer.ScrollableHeight
+L000111 |         var canScrollDown = e.Delta < 0 && scrollViewer.VerticalOffset < scrollViewer.ScrollableHeight; ⟦EOL⟧
+// 해설 L112: 조건에 따라 분기합니다: if (!canScrollUp && !canScrollDown)
+L000112 |         if (!canScrollUp && !canScrollDown) ⟦EOL⟧
+// 해설 L113: 구문 블록 경계입니다 · 소속 XpsMultiMoveGrid_PreviewMouseWheel.
+L000113 |         { ⟦EOL⟧
+// 해설 L114: 호출자에게 값 또는 제어를 반환합니다: return;
+L000114 |             return; ⟦EOL⟧
+// 해설 L115: 구문 블록 경계입니다 · 소속 XpsMultiMoveGrid_PreviewMouseWheel.
+L000115 |         } ⟦EOL⟧
+L000116 |  ⟦EOL⟧
+// 해설 L117: 함수·델리게이트 또는 객체 생성자를 호출합니다: scrollViewer.ScrollToVerticalOffset(scrollViewer.VerticalOffset - (e.Delta / 3.0))
+L000117 |         scrollViewer.ScrollToVerticalOffset(scrollViewer.VerticalOffset - (e.Delta / 3.0)); ⟦EOL⟧
+// 해설 L118: 값을 대상에 대입합니다: e.Handled = true
+L000118 |         e.Handled = true; ⟦EOL⟧
+// 해설 L119: 구문 블록 경계입니다 · 소속 XpsMultiMoveGrid_PreviewMouseWheel.
+L000119 |     } ⟦EOL⟧
+L000120 |  ⟦EOL⟧
+// 해설 L121: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.OuterScrollViewer_PreviewMouseWheel(object, MouseWheelEventArgs)
+L000121 |     private void OuterScrollViewer_PreviewMouseWheel(object sender, MouseWheelEventArgs e) ⟦EOL⟧
+// 해설 L122: 구문 블록 경계입니다 · 소속 OuterScrollViewer_PreviewMouseWheel.
+L000122 |     { ⟦EOL⟧
+// 해설 L123: 조건에 따라 분기합니다: if (sender is not ScrollViewer scrollViewer)
+L000123 |         if (sender is not ScrollViewer scrollViewer) ⟦EOL⟧
+// 해설 L124: 구문 블록 경계입니다 · 소속 OuterScrollViewer_PreviewMouseWheel.
+L000124 |         { ⟦EOL⟧
+// 해설 L125: 호출자에게 값 또는 제어를 반환합니다: return;
+L000125 |             return; ⟦EOL⟧
+// 해설 L126: 구문 블록 경계입니다 · 소속 OuterScrollViewer_PreviewMouseWheel.
+L000126 |         } ⟦EOL⟧
+L000127 |  ⟦EOL⟧
+// 해설 L128: 지역 변수를 선언합니다: var canScrollUp = e.Delta > 0 && scrollViewer.VerticalOffset > 0; / 변수의 초기값을 지정합니다: canScrollUp = e.Delta > 0 && scrollViewer.VerticalOffset > 0
+L000128 |         var canScrollUp = e.Delta > 0 && scrollViewer.VerticalOffset > 0; ⟦EOL⟧
+// 해설 L129: 지역 변수를 선언합니다: var canScrollDown = e.Delta < 0 && scrollViewer.VerticalOffset < scrollViewer.ScrollableHeight; / 변수의 초기값을 지정합니다: canScrollDown = e.Delta < 0 && scrollViewer.VerticalOffset < scrollViewer.ScrollableHeight
+L000129 |         var canScrollDown = e.Delta < 0 && scrollViewer.VerticalOffset < scrollViewer.ScrollableHeight; ⟦EOL⟧
+// 해설 L130: 조건에 따라 분기합니다: if (!canScrollUp && !canScrollDown)
+L000130 |         if (!canScrollUp && !canScrollDown) ⟦EOL⟧
+// 해설 L131: 구문 블록 경계입니다 · 소속 OuterScrollViewer_PreviewMouseWheel.
+L000131 |         { ⟦EOL⟧
+// 해설 L132: 호출자에게 값 또는 제어를 반환합니다: return;
+L000132 |             return; ⟦EOL⟧
+// 해설 L133: 구문 블록 경계입니다 · 소속 OuterScrollViewer_PreviewMouseWheel.
+L000133 |         } ⟦EOL⟧
+L000134 |  ⟦EOL⟧
+// 해설 L135: 함수·델리게이트 또는 객체 생성자를 호출합니다: scrollViewer.ScrollToVerticalOffset(scrollViewer.VerticalOffset - (e.Delta / 3.0))
+L000135 |         scrollViewer.ScrollToVerticalOffset(scrollViewer.VerticalOffset - (e.Delta / 3.0)); ⟦EOL⟧
+// 해설 L136: 값을 대상에 대입합니다: e.Handled = true
+L000136 |         e.Handled = true; ⟦EOL⟧
+// 해설 L137: 구문 블록 경계입니다 · 소속 OuterScrollViewer_PreviewMouseWheel.
+L000137 |     } ⟦EOL⟧
+L000138 |  ⟦EOL⟧
+// 해설 L139: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.CoordinateCellPreviewLabel_MouseMove(object, MouseEventArgs)
+L000139 |     private void CoordinateCellPreviewLabel_MouseMove(object sender, MouseEventArgs e) ⟦EOL⟧
+// 해설 L140: 구문 블록 경계입니다 · 소속 CoordinateCellPreviewLabel_MouseMove.
+L000140 |     { ⟦EOL⟧
+// 해설 L141: 조건에 따라 분기합니다: if (sender is not FrameworkElement { DataContext: ST_CELL_PREVIEW_LABEL label })
+L000141 |         if (sender is not FrameworkElement { DataContext: ST_CELL_PREVIEW_LABEL label }) ⟦EOL⟧
+// 해설 L142: 구문 블록 경계입니다 · 소속 CoordinateCellPreviewLabel_MouseMove.
+L000142 |         { ⟦EOL⟧
+// 해설 L143: 함수·델리게이트 또는 객체 생성자를 호출합니다: HideCoordinateGlassPreviewHoverTip()
+L000143 |             HideCoordinateGlassPreviewHoverTip(); ⟦EOL⟧
+// 해설 L144: 호출자에게 값 또는 제어를 반환합니다: return;
+L000144 |             return; ⟦EOL⟧
+// 해설 L145: 구문 블록 경계입니다 · 소속 CoordinateCellPreviewLabel_MouseMove.
+L000145 |         } ⟦EOL⟧
+L000146 |  ⟦EOL⟧
+// 해설 L147: 값을 대상에 대입합니다: CoordinateGlassPreviewHoverTipText.Text = label.DisplayText
+L000147 |         CoordinateGlassPreviewHoverTipText.Text = label.DisplayText; ⟦EOL⟧
+// 해설 L148: 값을 대상에 대입합니다: CoordinateGlassPreviewHoverTip.Visibility = Visibility.Visible
+L000148 |         CoordinateGlassPreviewHoverTip.Visibility = Visibility.Visible; ⟦EOL⟧
+// 해설 L149: 함수·델리게이트 또는 객체 생성자를 호출합니다: PositionCoordinateGlassPreviewHoverTip(e.GetPosition(CoordinateGlassPreviewViewport)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: e.GetPosition(CoordinateGlassPreviewViewport)
+L000149 |         PositionCoordinateGlassPreviewHoverTip(e.GetPosition(CoordinateGlassPreviewViewport)); ⟦EOL⟧
+// 해설 L150: 구문 블록 경계입니다 · 소속 CoordinateCellPreviewLabel_MouseMove.
+L000150 |     } ⟦EOL⟧
+L000151 |  ⟦EOL⟧
+// 해설 L152: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.CoordinateCellPreviewLabel_MouseLeave(object, MouseEventArgs)
+L000152 |     private void CoordinateCellPreviewLabel_MouseLeave(object sender, MouseEventArgs e) ⟦EOL⟧
+// 해설 L153: 구문 블록 경계입니다 · 소속 CoordinateCellPreviewLabel_MouseLeave.
+L000153 |     { ⟦EOL⟧
+// 해설 L154: 함수·델리게이트 또는 객체 생성자를 호출합니다: HideCoordinateGlassPreviewHoverTip()
+L000154 |         HideCoordinateGlassPreviewHoverTip(); ⟦EOL⟧
+// 해설 L155: 구문 블록 경계입니다 · 소속 CoordinateCellPreviewLabel_MouseLeave.
+L000155 |     } ⟦EOL⟧
+L000156 |  ⟦EOL⟧
+// 해설 L157: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.CoordinateShotMap_MouseLeftButtonDown(object, MouseButtonEventArgs)
+L000157 |     private async void CoordinateShotMap_MouseLeftButtonDown(object sender, MouseButtonEventArgs e) ⟦EOL⟧
+// 해설 L158: 구문 블록 경계입니다 · 소속 CoordinateShotMap_MouseLeftButtonDown.
+L000158 |     { ⟦EOL⟧
+// 해설 L159: 지역 변수를 선언합니다: var monitor = _rootView?.CurrentScreen.Monitor ?? _monitorMenu; / 변수의 초기값을 지정합니다: monitor = _rootView?.CurrentScreen.Monitor ?? _monitorMenu
+L000159 |         var monitor = _rootView?.CurrentScreen.Monitor ?? _monitorMenu; ⟦EOL⟧
+// 해설 L160: 조건에 따라 분기합니다: if (sender is not FrameworkElement shotMap || monitor is null)
+L000160 |         if (sender is not FrameworkElement shotMap || monitor is null) ⟦EOL⟧
+// 해설 L161: 구문 블록 경계입니다 · 소속 CoordinateShotMap_MouseLeftButtonDown.
+L000161 |         { ⟦EOL⟧
+// 해설 L162: 호출자에게 값 또는 제어를 반환합니다: return;
+L000162 |             return; ⟦EOL⟧
+// 해설 L163: 구문 블록 경계입니다 · 소속 CoordinateShotMap_MouseLeftButtonDown.
+L000163 |         } ⟦EOL⟧
+L000164 |  ⟦EOL⟧
+// 해설 L165: 함수·델리게이트 또는 객체 생성자를 호출합니다: e.GetPosition(shotMap) / 지역 변수를 선언합니다: var point = e.GetPosition(shotMap); / 변수의 초기값을 지정합니다: point = e.GetPosition(shotMap)
+L000165 |         var point = e.GetPosition(shotMap); ⟦EOL⟧
+// 해설 L166: 값을 대상에 대입합니다: e.Handled = true
+L000166 |         e.Handled = true; ⟦EOL⟧
+// 해설 L167: 비동기 완료를 기다립니다: await monitor.SelectCoordinateShotAt(point.X, point.Y) / 함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.SelectCoordinateShotAt(point.X, point.Y)
+L000167 |         await monitor.SelectCoordinateShotAt(point.X, point.Y); ⟦EOL⟧
+// 해설 L168: 구문 블록 경계입니다 · 소속 CoordinateShotMap_MouseLeftButtonDown.
+L000168 |     } ⟦EOL⟧
+L000169 |  ⟦EOL⟧
+// 해설 L170: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.CoordinateShotCoordinateGrid_SelectionChanged(object, SelectionChangedEventArgs)
+L000170 |     private async void CoordinateShotCoordinateGrid_SelectionChanged(object sender, SelectionChangedEventArgs e) ⟦EOL⟧
+// 해설 L171: 구문 블록 경계입니다 · 소속 CoordinateShotCoordinateGrid_SelectionChanged.
+L000171 |     { ⟦EOL⟧
+// 해설 L172: 지역 변수를 선언합니다: var monitor = _rootView?.CurrentScreen.Monitor ?? _monitorMenu; / 변수의 초기값을 지정합니다: monitor = _rootView?.CurrentScreen.Monitor ?? _monitorMenu
+L000172 |         var monitor = _rootView?.CurrentScreen.Monitor ?? _monitorMenu; ⟦EOL⟧
+// 해설 L173: 조건에 따라 분기합니다: if (sender is not DataGrid grid || grid.SelectedItem is not ST_MONITOR_COORDINATE_SHOT_COORDINATE_ROW row || monitor is null)
+L000173 |         if (sender is not DataGrid grid || ⟦EOL⟧
 // 해설 L174: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.CoordinateShotCoordinateGrid_SelectionChanged(object, SelectionChangedEventArgs)
-L000174 |             monitor is null) ⟦EOL⟧
-// 해설 L175: 구문 블록 경계입니다 · 소속 CoordinateShotCoordinateGrid_SelectionChanged.
-L000175 |         { ⟦EOL⟧
-// 해설 L176: 호출자에게 값 또는 제어를 반환합니다: return;
-L000176 |             return; ⟦EOL⟧
-// 해설 L177: 구문 블록 경계입니다 · 소속 CoordinateShotCoordinateGrid_SelectionChanged.
-L000177 |         } ⟦EOL⟧
-L000178 |  ⟦EOL⟧
-// 해설 L179: 함수·델리게이트 또는 객체 생성자를 호출합니다: grid.ScrollIntoView(row)
-L000179 |         grid.ScrollIntoView(row); ⟦EOL⟧
-// 해설 L180: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(row, monitor.CoordinateSelectedShotCoordinateRow) / 조건에 따라 분기합니다: if (ReferenceEquals(row, monitor.CoordinateSelectedShotCoordinateRow))
-L000180 |         if (ReferenceEquals(row, monitor.CoordinateSelectedShotCoordinateRow)) ⟦EOL⟧
-// 해설 L181: 구문 블록 경계입니다 · 소속 CoordinateShotCoordinateGrid_SelectionChanged.
-L000181 |         { ⟦EOL⟧
-// 해설 L182: 호출자에게 값 또는 제어를 반환합니다: return;
-L000182 |             return; ⟦EOL⟧
-// 해설 L183: 구문 블록 경계입니다 · 소속 CoordinateShotCoordinateGrid_SelectionChanged.
-L000183 |         } ⟦EOL⟧
-L000184 |  ⟦EOL⟧
-// 해설 L185: 비동기 완료를 기다립니다: await monitor.SelectCoordinateShotFromGrid(row.ShotKey) / 함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.SelectCoordinateShotFromGrid(row.ShotKey)
-L000185 |         await monitor.SelectCoordinateShotFromGrid(row.ShotKey); ⟦EOL⟧
-// 해설 L186: 구문 블록 경계입니다 · 소속 CoordinateShotCoordinateGrid_SelectionChanged.
-L000186 |     } ⟦EOL⟧
-L000187 |  ⟦EOL⟧
-// 해설 L188: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.PositionCoordinateGlassPreviewHoverTip(Point)
-L000188 |     private void PositionCoordinateGlassPreviewHoverTip(Point pointer) ⟦EOL⟧
-// 해설 L189: 구문 블록 경계입니다 · 소속 PositionCoordinateGlassPreviewHoverTip.
-L000189 |     { ⟦EOL⟧
-// 해설 L190: 지역 변수를 선언합니다: const double margin = 4.0; / 변수의 초기값을 지정합니다: margin = 4.0
-L000190 |         const double margin = 4.0; ⟦EOL⟧
-// 해설 L191: 지역 변수를 선언합니다: const double offsetX = 12.0; / 변수의 초기값을 지정합니다: offsetX = 12.0
-L000191 |         const double offsetX = 12.0; ⟦EOL⟧
-// 해설 L192: 지역 변수를 선언합니다: const double offsetY = 14.0; / 변수의 초기값을 지정합니다: offsetY = 14.0
-L000192 |         const double offsetY = 14.0; ⟦EOL⟧
-// 해설 L193: 함수·델리게이트 또는 객체 생성자를 호출합니다: CoordinateGlassPreviewHoverTip.Measure(new Size(double.PositiveInfinity, double.PositiveInfinity)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Size(double.PositiveInfinity, double.PositiveInfinity)
-L000193 |         CoordinateGlassPreviewHoverTip.Measure(new Size(double.PositiveInfinity, double.PositiveInfinity)); ⟦EOL⟧
-// 해설 L194: 지역 변수를 선언합니다: var tipSize = CoordinateGlassPreviewHoverTip.DesiredSize; / 변수의 초기값을 지정합니다: tipSize = CoordinateGlassPreviewHoverTip.DesiredSize
-L000194 |         var tipSize = CoordinateGlassPreviewHoverTip.DesiredSize; ⟦EOL⟧
-// 해설 L195: 지역 변수를 선언합니다: var x = pointer.X + offsetX; / 변수의 초기값을 지정합니다: x = pointer.X + offsetX
-L000195 |         var x = pointer.X + offsetX; ⟦EOL⟧
-// 해설 L196: 지역 변수를 선언합니다: var y = pointer.Y + offsetY; / 변수의 초기값을 지정합니다: y = pointer.Y + offsetY
-L000196 |         var y = pointer.Y + offsetY; ⟦EOL⟧
-// 해설 L197: 조건에 따라 분기합니다: if (CoordinateGlassPreviewViewport.ActualWidth > 0)
-L000197 |         if (CoordinateGlassPreviewViewport.ActualWidth > 0) ⟦EOL⟧
-// 해설 L198: 구문 블록 경계입니다 · 소속 PositionCoordinateGlassPreviewHoverTip.
-L000198 |         { ⟦EOL⟧
-// 해설 L199: 값을 대상에 대입합니다: x = Math.Clamp(x, margin, Math.Max(margin, CoordinateGlassPreviewViewport.ActualWidth - tipSize.Width - margin)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp(x, margin, Math.Max(margin, CoordinateGlassPreviewViewport.ActualWidth - tipSize.Width - margin)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(margin, CoordinateGlassPreviewViewport.ActualWidth - tipSize.Width - margin)
-L000199 |             x = Math.Clamp(x, margin, Math.Max(margin, CoordinateGlassPreviewViewport.ActualWidth - tipSize.Width - margin)); ⟦EOL⟧
-// 해설 L200: 구문 블록 경계입니다 · 소속 PositionCoordinateGlassPreviewHoverTip.
-L000200 |         } ⟦EOL⟧
-L000201 |  ⟦EOL⟧
-// 해설 L202: 조건에 따라 분기합니다: if (CoordinateGlassPreviewViewport.ActualHeight > 0)
-L000202 |         if (CoordinateGlassPreviewViewport.ActualHeight > 0) ⟦EOL⟧
-// 해설 L203: 구문 블록 경계입니다 · 소속 PositionCoordinateGlassPreviewHoverTip.
-L000203 |         { ⟦EOL⟧
-// 해설 L204: 값을 대상에 대입합니다: y = Math.Clamp(y, margin, Math.Max(margin, CoordinateGlassPreviewViewport.ActualHeight - tipSize.Height - margin)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp(y, margin, Math.Max(margin, CoordinateGlassPreviewViewport.ActualHeight - tipSize.Height - margin)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(margin, CoordinateGlassPreviewViewport.ActualHeight - tipSize.Height - margin)
-L000204 |             y = Math.Clamp(y, margin, Math.Max(margin, CoordinateGlassPreviewViewport.ActualHeight - tipSize.Height - margin)); ⟦EOL⟧
-// 해설 L205: 구문 블록 경계입니다 · 소속 PositionCoordinateGlassPreviewHoverTip.
-L000205 |         } ⟦EOL⟧
-L000206 |  ⟦EOL⟧
-// 해설 L207: 값을 대상에 대입합니다: CoordinateGlassPreviewHoverTipTranslateTransform.X = x
-L000207 |         CoordinateGlassPreviewHoverTipTranslateTransform.X = x; ⟦EOL⟧
-// 해설 L208: 값을 대상에 대입합니다: CoordinateGlassPreviewHoverTipTranslateTransform.Y = y
-L000208 |         CoordinateGlassPreviewHoverTipTranslateTransform.Y = y; ⟦EOL⟧
-// 해설 L209: 구문 블록 경계입니다 · 소속 PositionCoordinateGlassPreviewHoverTip.
-L000209 |     } ⟦EOL⟧
-L000210 |  ⟦EOL⟧
-// 해설 L211: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.HideCoordinateGlassPreviewHoverTip()
-L000211 |     private void HideCoordinateGlassPreviewHoverTip() ⟦EOL⟧
-// 해설 L212: 구문 블록 경계입니다 · 소속 HideCoordinateGlassPreviewHoverTip.
-L000212 |     { ⟦EOL⟧
-// 해설 L213: 값을 대상에 대입합니다: CoordinateGlassPreviewHoverTip.Visibility = Visibility.Collapsed
-L000213 |         CoordinateGlassPreviewHoverTip.Visibility = Visibility.Collapsed; ⟦EOL⟧
-// 해설 L214: 값을 대상에 대입합니다: CoordinateGlassPreviewHoverTipText.Text = ""
-L000214 |         CoordinateGlassPreviewHoverTipText.Text = ""; ⟦EOL⟧
-// 해설 L215: 구문 블록 경계입니다 · 소속 HideCoordinateGlassPreviewHoverTip.
-L000215 |     } ⟦EOL⟧
-L000216 |  ⟦EOL⟧
-// 해설 L217: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.AttenuatorScrollViewer_ScrollChanged(object, ScrollChangedEventArgs)
-L000217 |     private void AttenuatorScrollViewer_ScrollChanged(object sender, ScrollChangedEventArgs e) ⟦EOL⟧
-// 해설 L218: 구문 블록 경계입니다 · 소속 AttenuatorScrollViewer_ScrollChanged.
-L000218 |     { ⟦EOL⟧
-// 해설 L219: 조건에 따라 분기합니다: if (e.VerticalChange == 0 || sender is not DependencyObject root)
-L000219 |         if (e.VerticalChange == 0 || sender is not DependencyObject root) ⟦EOL⟧
-// 해설 L220: 구문 블록 경계입니다 · 소속 AttenuatorScrollViewer_ScrollChanged.
-L000220 |         { ⟦EOL⟧
-// 해설 L221: 호출자에게 값 또는 제어를 반환합니다: return;
-L000221 |             return; ⟦EOL⟧
-// 해설 L222: 구문 블록 경계입니다 · 소속 AttenuatorScrollViewer_ScrollChanged.
-L000222 |         } ⟦EOL⟧
-L000223 |  ⟦EOL⟧
-// 해설 L224: 함수·델리게이트 또는 객체 생성자를 호출합니다: CloseOpenComboBoxes(root)
-L000224 |         CloseOpenComboBoxes(root); ⟦EOL⟧
-// 해설 L225: 구문 블록 경계입니다 · 소속 AttenuatorScrollViewer_ScrollChanged.
-L000225 |     } ⟦EOL⟧
-L000226 |  ⟦EOL⟧
-// 해설 L227: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.MelsecGrid_SizeChanged(object, SizeChangedEventArgs)
-L000227 |     private void MelsecGrid_SizeChanged(object sender, SizeChangedEventArgs e) ⟦EOL⟧
-// 해설 L228: 구문 블록 경계입니다 · 소속 MelsecGrid_SizeChanged.
-L000228 |     { ⟦EOL⟧
-// 해설 L229: 조건에 따라 분기합니다: if (sender is not DataGrid grid || grid.Columns.Count == 0)
-L000229 |         if (sender is not DataGrid grid || grid.Columns.Count == 0) ⟦EOL⟧
-// 해설 L230: 구문 블록 경계입니다 · 소속 MelsecGrid_SizeChanged.
-L000230 |         { ⟦EOL⟧
-// 해설 L231: 호출자에게 값 또는 제어를 반환합니다: return;
-L000231 |             return; ⟦EOL⟧
-// 해설 L232: 구문 블록 경계입니다 · 소속 MelsecGrid_SizeChanged.
-L000232 |         } ⟦EOL⟧
-L000233 |  ⟦EOL⟧
-// 해설 L234: 지역 변수를 선언합니다: var fixedColumnsWidth = 0.0; / 변수의 초기값을 지정합니다: fixedColumnsWidth = 0.0
-L000234 |         var fixedColumnsWidth = 0.0; ⟦EOL⟧
-// 해설 L235: 초기화·조건·증감이 있는 반복입니다: for (var index = 1; index < grid.Columns.Count; index++) / 변수의 초기값을 지정합니다: index = 1
-L000235 |         for (var index = 1; index < grid.Columns.Count; index++) ⟦EOL⟧
-// 해설 L236: 구문 블록 경계입니다 · 소속 MelsecGrid_SizeChanged.
-L000236 |         { ⟦EOL⟧
-// 해설 L237: 복합 대입 또는 이벤트 구독/해지 표현입니다: fixedColumnsWidth += grid.Columns[index].Width.Value
-L000237 |             fixedColumnsWidth += grid.Columns[index].Width.Value; ⟦EOL⟧
-// 해설 L238: 구문 블록 경계입니다 · 소속 MelsecGrid_SizeChanged.
-L000238 |         } ⟦EOL⟧
-L000239 |  ⟦EOL⟧
-// 해설 L240: 지역 변수를 선언합니다: const double minimumIdWidth = 160.0; / 변수의 초기값을 지정합니다: minimumIdWidth = 160.0
-L000240 |         const double minimumIdWidth = 160.0; ⟦EOL⟧
-// 해설 L241: 지역 변수를 선언합니다: var availableIdWidth = grid.ActualWidth - fixedColumnsWidth - SystemParameters.VerticalScrollBarWidth - 2.0; / 변수의 초기값을 지정합니다: availableIdWidth = grid.ActualWidth - fixedColumnsWidth - SystemParameters.VerticalScrollBarWidth - 2.0
-L000241 |         var availableIdWidth = grid.ActualWidth ⟦EOL⟧
-// 해설 L242: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.MelsecGrid_SizeChanged(object, SizeChangedEventArgs)
-L000242 |                                - fixedColumnsWidth ⟦EOL⟧
+L000174 |             grid.SelectedItem is not ST_MONITOR_COORDINATE_SHOT_COORDINATE_ROW row || ⟦EOL⟧
+// 해설 L175: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.CoordinateShotCoordinateGrid_SelectionChanged(object, SelectionChangedEventArgs)
+L000175 |             monitor is null) ⟦EOL⟧
+// 해설 L176: 구문 블록 경계입니다 · 소속 CoordinateShotCoordinateGrid_SelectionChanged.
+L000176 |         { ⟦EOL⟧
+// 해설 L177: 호출자에게 값 또는 제어를 반환합니다: return;
+L000177 |             return; ⟦EOL⟧
+// 해설 L178: 구문 블록 경계입니다 · 소속 CoordinateShotCoordinateGrid_SelectionChanged.
+L000178 |         } ⟦EOL⟧
+L000179 |  ⟦EOL⟧
+// 해설 L180: 함수·델리게이트 또는 객체 생성자를 호출합니다: grid.ScrollIntoView(row)
+L000180 |         grid.ScrollIntoView(row); ⟦EOL⟧
+// 해설 L181: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(row, monitor.CoordinateSelectedShotCoordinateRow) / 조건에 따라 분기합니다: if (ReferenceEquals(row, monitor.CoordinateSelectedShotCoordinateRow))
+L000181 |         if (ReferenceEquals(row, monitor.CoordinateSelectedShotCoordinateRow)) ⟦EOL⟧
+// 해설 L182: 구문 블록 경계입니다 · 소속 CoordinateShotCoordinateGrid_SelectionChanged.
+L000182 |         { ⟦EOL⟧
+// 해설 L183: 호출자에게 값 또는 제어를 반환합니다: return;
+L000183 |             return; ⟦EOL⟧
+// 해설 L184: 구문 블록 경계입니다 · 소속 CoordinateShotCoordinateGrid_SelectionChanged.
+L000184 |         } ⟦EOL⟧
+L000185 |  ⟦EOL⟧
+// 해설 L186: 비동기 완료를 기다립니다: await monitor.SelectCoordinateShotFromGrid(row.ShotKey) / 함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.SelectCoordinateShotFromGrid(row.ShotKey)
+L000186 |         await monitor.SelectCoordinateShotFromGrid(row.ShotKey); ⟦EOL⟧
+// 해설 L187: 구문 블록 경계입니다 · 소속 CoordinateShotCoordinateGrid_SelectionChanged.
+L000187 |     } ⟦EOL⟧
+L000188 |  ⟦EOL⟧
+// 해설 L189: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.PositionCoordinateGlassPreviewHoverTip(Point)
+L000189 |     private void PositionCoordinateGlassPreviewHoverTip(Point pointer) ⟦EOL⟧
+// 해설 L190: 구문 블록 경계입니다 · 소속 PositionCoordinateGlassPreviewHoverTip.
+L000190 |     { ⟦EOL⟧
+// 해설 L191: 지역 변수를 선언합니다: const double margin = 4.0; / 변수의 초기값을 지정합니다: margin = 4.0
+L000191 |         const double margin = 4.0; ⟦EOL⟧
+// 해설 L192: 지역 변수를 선언합니다: const double offsetX = 12.0; / 변수의 초기값을 지정합니다: offsetX = 12.0
+L000192 |         const double offsetX = 12.0; ⟦EOL⟧
+// 해설 L193: 지역 변수를 선언합니다: const double offsetY = 14.0; / 변수의 초기값을 지정합니다: offsetY = 14.0
+L000193 |         const double offsetY = 14.0; ⟦EOL⟧
+// 해설 L194: 함수·델리게이트 또는 객체 생성자를 호출합니다: CoordinateGlassPreviewHoverTip.Measure(new Size(double.PositiveInfinity, double.PositiveInfinity)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Size(double.PositiveInfinity, double.PositiveInfinity)
+L000194 |         CoordinateGlassPreviewHoverTip.Measure(new Size(double.PositiveInfinity, double.PositiveInfinity)); ⟦EOL⟧
+// 해설 L195: 지역 변수를 선언합니다: var tipSize = CoordinateGlassPreviewHoverTip.DesiredSize; / 변수의 초기값을 지정합니다: tipSize = CoordinateGlassPreviewHoverTip.DesiredSize
+L000195 |         var tipSize = CoordinateGlassPreviewHoverTip.DesiredSize; ⟦EOL⟧
+// 해설 L196: 지역 변수를 선언합니다: var x = pointer.X + offsetX; / 변수의 초기값을 지정합니다: x = pointer.X + offsetX
+L000196 |         var x = pointer.X + offsetX; ⟦EOL⟧
+// 해설 L197: 지역 변수를 선언합니다: var y = pointer.Y + offsetY; / 변수의 초기값을 지정합니다: y = pointer.Y + offsetY
+L000197 |         var y = pointer.Y + offsetY; ⟦EOL⟧
+// 해설 L198: 조건에 따라 분기합니다: if (CoordinateGlassPreviewViewport.ActualWidth > 0)
+L000198 |         if (CoordinateGlassPreviewViewport.ActualWidth > 0) ⟦EOL⟧
+// 해설 L199: 구문 블록 경계입니다 · 소속 PositionCoordinateGlassPreviewHoverTip.
+L000199 |         { ⟦EOL⟧
+// 해설 L200: 값을 대상에 대입합니다: x = Math.Clamp(x, margin, Math.Max(margin, CoordinateGlassPreviewViewport.ActualWidth - tipSize.Width - margin)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp(x, margin, Math.Max(margin, CoordinateGlassPreviewViewport.ActualWidth - tipSize.Width - margin)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(margin, CoordinateGlassPreviewViewport.ActualWidth - tipSize.Width - margin)
+L000200 |             x = Math.Clamp(x, margin, Math.Max(margin, CoordinateGlassPreviewViewport.ActualWidth - tipSize.Width - margin)); ⟦EOL⟧
+// 해설 L201: 구문 블록 경계입니다 · 소속 PositionCoordinateGlassPreviewHoverTip.
+L000201 |         } ⟦EOL⟧
+L000202 |  ⟦EOL⟧
+// 해설 L203: 조건에 따라 분기합니다: if (CoordinateGlassPreviewViewport.ActualHeight > 0)
+L000203 |         if (CoordinateGlassPreviewViewport.ActualHeight > 0) ⟦EOL⟧
+// 해설 L204: 구문 블록 경계입니다 · 소속 PositionCoordinateGlassPreviewHoverTip.
+L000204 |         { ⟦EOL⟧
+// 해설 L205: 값을 대상에 대입합니다: y = Math.Clamp(y, margin, Math.Max(margin, CoordinateGlassPreviewViewport.ActualHeight - tipSize.Height - margin)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp(y, margin, Math.Max(margin, CoordinateGlassPreviewViewport.ActualHeight - tipSize.Height - margin)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(margin, CoordinateGlassPreviewViewport.ActualHeight - tipSize.Height - margin)
+L000205 |             y = Math.Clamp(y, margin, Math.Max(margin, CoordinateGlassPreviewViewport.ActualHeight - tipSize.Height - margin)); ⟦EOL⟧
+// 해설 L206: 구문 블록 경계입니다 · 소속 PositionCoordinateGlassPreviewHoverTip.
+L000206 |         } ⟦EOL⟧
+L000207 |  ⟦EOL⟧
+// 해설 L208: 값을 대상에 대입합니다: CoordinateGlassPreviewHoverTipTranslateTransform.X = x
+L000208 |         CoordinateGlassPreviewHoverTipTranslateTransform.X = x; ⟦EOL⟧
+// 해설 L209: 값을 대상에 대입합니다: CoordinateGlassPreviewHoverTipTranslateTransform.Y = y
+L000209 |         CoordinateGlassPreviewHoverTipTranslateTransform.Y = y; ⟦EOL⟧
+// 해설 L210: 구문 블록 경계입니다 · 소속 PositionCoordinateGlassPreviewHoverTip.
+L000210 |     } ⟦EOL⟧
+L000211 |  ⟦EOL⟧
+// 해설 L212: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.HideCoordinateGlassPreviewHoverTip()
+L000212 |     private void HideCoordinateGlassPreviewHoverTip() ⟦EOL⟧
+// 해설 L213: 구문 블록 경계입니다 · 소속 HideCoordinateGlassPreviewHoverTip.
+L000213 |     { ⟦EOL⟧
+// 해설 L214: 값을 대상에 대입합니다: CoordinateGlassPreviewHoverTip.Visibility = Visibility.Collapsed
+L000214 |         CoordinateGlassPreviewHoverTip.Visibility = Visibility.Collapsed; ⟦EOL⟧
+// 해설 L215: 값을 대상에 대입합니다: CoordinateGlassPreviewHoverTipText.Text = ""
+L000215 |         CoordinateGlassPreviewHoverTipText.Text = ""; ⟦EOL⟧
+// 해설 L216: 구문 블록 경계입니다 · 소속 HideCoordinateGlassPreviewHoverTip.
+L000216 |     } ⟦EOL⟧
+L000217 |  ⟦EOL⟧
+// 해설 L218: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.AttenuatorScrollViewer_ScrollChanged(object, ScrollChangedEventArgs)
+L000218 |     private void AttenuatorScrollViewer_ScrollChanged(object sender, ScrollChangedEventArgs e) ⟦EOL⟧
+// 해설 L219: 구문 블록 경계입니다 · 소속 AttenuatorScrollViewer_ScrollChanged.
+L000219 |     { ⟦EOL⟧
+// 해설 L220: 조건에 따라 분기합니다: if (e.VerticalChange == 0 || sender is not DependencyObject root)
+L000220 |         if (e.VerticalChange == 0 || sender is not DependencyObject root) ⟦EOL⟧
+// 해설 L221: 구문 블록 경계입니다 · 소속 AttenuatorScrollViewer_ScrollChanged.
+L000221 |         { ⟦EOL⟧
+// 해설 L222: 호출자에게 값 또는 제어를 반환합니다: return;
+L000222 |             return; ⟦EOL⟧
+// 해설 L223: 구문 블록 경계입니다 · 소속 AttenuatorScrollViewer_ScrollChanged.
+L000223 |         } ⟦EOL⟧
+L000224 |  ⟦EOL⟧
+// 해설 L225: 함수·델리게이트 또는 객체 생성자를 호출합니다: CloseOpenComboBoxes(root)
+L000225 |         CloseOpenComboBoxes(root); ⟦EOL⟧
+// 해설 L226: 구문 블록 경계입니다 · 소속 AttenuatorScrollViewer_ScrollChanged.
+L000226 |     } ⟦EOL⟧
+L000227 |  ⟦EOL⟧
+// 해설 L228: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.MelsecGrid_SizeChanged(object, SizeChangedEventArgs)
+L000228 |     private void MelsecGrid_SizeChanged(object sender, SizeChangedEventArgs e) ⟦EOL⟧
+// 해설 L229: 구문 블록 경계입니다 · 소속 MelsecGrid_SizeChanged.
+L000229 |     { ⟦EOL⟧
+// 해설 L230: 조건에 따라 분기합니다: if (sender is not DataGrid grid || grid.Columns.Count == 0)
+L000230 |         if (sender is not DataGrid grid || grid.Columns.Count == 0) ⟦EOL⟧
+// 해설 L231: 구문 블록 경계입니다 · 소속 MelsecGrid_SizeChanged.
+L000231 |         { ⟦EOL⟧
+// 해설 L232: 호출자에게 값 또는 제어를 반환합니다: return;
+L000232 |             return; ⟦EOL⟧
+// 해설 L233: 구문 블록 경계입니다 · 소속 MelsecGrid_SizeChanged.
+L000233 |         } ⟦EOL⟧
+L000234 |  ⟦EOL⟧
+// 해설 L235: 지역 변수를 선언합니다: var fixedColumnsWidth = 0.0; / 변수의 초기값을 지정합니다: fixedColumnsWidth = 0.0
+L000235 |         var fixedColumnsWidth = 0.0; ⟦EOL⟧
+// 해설 L236: 초기화·조건·증감이 있는 반복입니다: for (var index = 1; index < grid.Columns.Count; index++) / 변수의 초기값을 지정합니다: index = 1
+L000236 |         for (var index = 1; index < grid.Columns.Count; index++) ⟦EOL⟧
+// 해설 L237: 구문 블록 경계입니다 · 소속 MelsecGrid_SizeChanged.
+L000237 |         { ⟦EOL⟧
+// 해설 L238: 복합 대입 또는 이벤트 구독/해지 표현입니다: fixedColumnsWidth += grid.Columns[index].Width.Value
+L000238 |             fixedColumnsWidth += grid.Columns[index].Width.Value; ⟦EOL⟧
+// 해설 L239: 구문 블록 경계입니다 · 소속 MelsecGrid_SizeChanged.
+L000239 |         } ⟦EOL⟧
+L000240 |  ⟦EOL⟧
+// 해설 L241: 지역 변수를 선언합니다: const double minimumIdWidth = 160.0; / 변수의 초기값을 지정합니다: minimumIdWidth = 160.0
+L000241 |         const double minimumIdWidth = 160.0; ⟦EOL⟧
+// 해설 L242: 지역 변수를 선언합니다: var availableIdWidth = grid.ActualWidth - fixedColumnsWidth - SystemParameters.VerticalScrollBarWidth - 2.0; / 변수의 초기값을 지정합니다: availableIdWidth = grid.ActualWidth - fixedColumnsWidth - SystemParameters.VerticalScrollBarWidth - 2.0
+L000242 |         var availableIdWidth = grid.ActualWidth ⟦EOL⟧
 // 해설 L243: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.MelsecGrid_SizeChanged(object, SizeChangedEventArgs)
-L000243 |                                - SystemParameters.VerticalScrollBarWidth ⟦EOL⟧
+L000243 |                                - fixedColumnsWidth ⟦EOL⟧
 // 해설 L244: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.MelsecGrid_SizeChanged(object, SizeChangedEventArgs)
-L000244 |                                - 2.0; ⟦EOL⟧
-// 해설 L245: 값을 대상에 대입합니다: grid.Columns[0].Width = new DataGridLength(Math.Max(minimumIdWidth, availableIdWidth)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new DataGridLength(Math.Max(minimumIdWidth, availableIdWidth)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(minimumIdWidth, availableIdWidth)
-L000245 |         grid.Columns[0].Width = new DataGridLength(Math.Max(minimumIdWidth, availableIdWidth)); ⟦EOL⟧
-// 해설 L246: 구문 블록 경계입니다 · 소속 MelsecGrid_SizeChanged.
-L000246 |     } ⟦EOL⟧
-L000247 |  ⟦EOL⟧
-// 해설 L248: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.CloseOpenComboBoxes(DependencyObject)
-L000248 |     private static void CloseOpenComboBoxes(DependencyObject root) ⟦EOL⟧
-// 해설 L249: 구문 블록 경계입니다 · 소속 CloseOpenComboBoxes.
-L000249 |     { ⟦EOL⟧
-// 해설 L250: 조건에 따라 분기합니다: if (root is ComboBox { IsDropDownOpen: true } comboBox)
-L000250 |         if (root is ComboBox { IsDropDownOpen: true } comboBox) ⟦EOL⟧
-// 해설 L251: 구문 블록 경계입니다 · 소속 CloseOpenComboBoxes.
-L000251 |         { ⟦EOL⟧
-// 해설 L252: 값을 대상에 대입합니다: comboBox.IsDropDownOpen = false
-L000252 |             comboBox.IsDropDownOpen = false; ⟦EOL⟧
-// 해설 L253: 구문 블록 경계입니다 · 소속 CloseOpenComboBoxes.
-L000253 |         } ⟦EOL⟧
-L000254 |  ⟦EOL⟧
-// 해설 L255: 함수·델리게이트 또는 객체 생성자를 호출합니다: VisualTreeHelper.GetChildrenCount(root) / 초기화·조건·증감이 있는 반복입니다: for (var index = 0; index < VisualTreeHelper.GetChildrenCount(root); index++) / 변수의 초기값을 지정합니다: index = 0
-L000255 |         for (var index = 0; index < VisualTreeHelper.GetChildrenCount(root); index++) ⟦EOL⟧
-// 해설 L256: 구문 블록 경계입니다 · 소속 CloseOpenComboBoxes.
-L000256 |         { ⟦EOL⟧
-// 해설 L257: 함수·델리게이트 또는 객체 생성자를 호출합니다: CloseOpenComboBoxes(VisualTreeHelper.GetChild(root, index)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: VisualTreeHelper.GetChild(root, index)
-L000257 |             CloseOpenComboBoxes(VisualTreeHelper.GetChild(root, index)); ⟦EOL⟧
-// 해설 L258: 구문 블록 경계입니다 · 소속 CloseOpenComboBoxes.
-L000258 |         } ⟦EOL⟧
+L000244 |                                - SystemParameters.VerticalScrollBarWidth ⟦EOL⟧
+// 해설 L245: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.MelsecGrid_SizeChanged(object, SizeChangedEventArgs)
+L000245 |                                - 2.0; ⟦EOL⟧
+// 해설 L246: 값을 대상에 대입합니다: grid.Columns[0].Width = new DataGridLength(Math.Max(minimumIdWidth, availableIdWidth)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new DataGridLength(Math.Max(minimumIdWidth, availableIdWidth)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(minimumIdWidth, availableIdWidth)
+L000246 |         grid.Columns[0].Width = new DataGridLength(Math.Max(minimumIdWidth, availableIdWidth)); ⟦EOL⟧
+// 해설 L247: 구문 블록 경계입니다 · 소속 MelsecGrid_SizeChanged.
+L000247 |     } ⟦EOL⟧
+L000248 |  ⟦EOL⟧
+// 해설 L249: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.CloseOpenComboBoxes(DependencyObject)
+L000249 |     private static void CloseOpenComboBoxes(DependencyObject root) ⟦EOL⟧
+// 해설 L250: 구문 블록 경계입니다 · 소속 CloseOpenComboBoxes.
+L000250 |     { ⟦EOL⟧
+// 해설 L251: 조건에 따라 분기합니다: if (root is ComboBox { IsDropDownOpen: true } comboBox)
+L000251 |         if (root is ComboBox { IsDropDownOpen: true } comboBox) ⟦EOL⟧
+// 해설 L252: 구문 블록 경계입니다 · 소속 CloseOpenComboBoxes.
+L000252 |         { ⟦EOL⟧
+// 해설 L253: 값을 대상에 대입합니다: comboBox.IsDropDownOpen = false
+L000253 |             comboBox.IsDropDownOpen = false; ⟦EOL⟧
+// 해설 L254: 구문 블록 경계입니다 · 소속 CloseOpenComboBoxes.
+L000254 |         } ⟦EOL⟧
+L000255 |  ⟦EOL⟧
+// 해설 L256: 함수·델리게이트 또는 객체 생성자를 호출합니다: VisualTreeHelper.GetChildrenCount(root) / 초기화·조건·증감이 있는 반복입니다: for (var index = 0; index < VisualTreeHelper.GetChildrenCount(root); index++) / 변수의 초기값을 지정합니다: index = 0
+L000256 |         for (var index = 0; index < VisualTreeHelper.GetChildrenCount(root); index++) ⟦EOL⟧
+// 해설 L257: 구문 블록 경계입니다 · 소속 CloseOpenComboBoxes.
+L000257 |         { ⟦EOL⟧
+// 해설 L258: 함수·델리게이트 또는 객체 생성자를 호출합니다: CloseOpenComboBoxes(VisualTreeHelper.GetChild(root, index)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: VisualTreeHelper.GetChild(root, index)
+L000258 |             CloseOpenComboBoxes(VisualTreeHelper.GetChild(root, index)); ⟦EOL⟧
 // 해설 L259: 구문 블록 경계입니다 · 소속 CloseOpenComboBoxes.
-L000259 |     } ⟦EOL⟧
-L000260 |  ⟦EOL⟧
-// 해설 L261: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.OpenPowerMeterSettingInput(object, RoutedEventArgs)
-L000261 |     private void OpenPowerMeterSettingInput(object sender, RoutedEventArgs e) ⟦EOL⟧
-// 해설 L262: 구문 블록 경계입니다 · 소속 OpenPowerMeterSettingInput.
-L000262 |     { ⟦EOL⟧
-// 해설 L263: 조건에 따라 분기합니다: if (sender is not FrameworkElement { DataContext: ST_PWM_SETTING_ROW row } || row.UsesSelectionEditor)
-L000263 |         if (sender is not FrameworkElement { DataContext: ST_PWM_SETTING_ROW row } || row.UsesSelectionEditor) ⟦EOL⟧
-// 해설 L264: 구문 블록 경계입니다 · 소속 OpenPowerMeterSettingInput.
-L000264 |         { ⟦EOL⟧
-// 해설 L265: 호출자에게 값 또는 제어를 반환합니다: return;
-L000265 |             return; ⟦EOL⟧
-// 해설 L266: 구문 블록 경계입니다 · 소속 OpenPowerMeterSettingInput.
-L000266 |         } ⟦EOL⟧
-L000267 |  ⟦EOL⟧
-// 해설 L268: 값을 대상에 대입합니다: e.Handled = true
-L000268 |         e.Handled = true; ⟦EOL⟧
-// 해설 L269: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetMonitorMenu() / 지역 변수를 선언합니다: var monitor = GetMonitorMenu(); / 변수의 초기값을 지정합니다: monitor = GetMonitorMenu()
-L000269 |         var monitor = GetMonitorMenu(); ⟦EOL⟧
-// 해설 L270: 함수·델리게이트 또는 객체 생성자를 호출합니다: .TryNotifyPowerMeterTuneLocked("SETTING 변경") / 조건에 따라 분기합니다: if (monitor?.TryNotifyPowerMeterTuneLocked("SETTING 변경") == true)
-L000270 |         if (monitor?.TryNotifyPowerMeterTuneLocked("SETTING 변경") == true) ⟦EOL⟧
-// 해설 L271: 구문 블록 경계입니다 · 소속 OpenPowerMeterSettingInput.
-L000271 |         { ⟦EOL⟧
-// 해설 L272: 호출자에게 값 또는 제어를 반환합니다: return;
-L000272 |             return; ⟦EOL⟧
-// 해설 L273: 구문 블록 경계입니다 · 소속 OpenPowerMeterSettingInput.
-L000273 |         } ⟦EOL⟧
-L000274 |  ⟦EOL⟧
-// 해설 L275: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CValueInputDialog(row.Parameter, row.Value, row.DataType, 0, 0) { Owner = Window.GetWindow(this) } / 지역 변수를 선언합니다: var dialog = new CValueInputDialog(row.Parameter, row.Value, row.DataType, 0, 0) { Owner = Window.GetWindow(this) }; / 변수의 초기값을 지정합니다: dialog = new CValueInputDialog(row.Parameter, row.Value, row.DataType, 0, 0) { Owner = Window.GetWindow(this) }
-L000275 |         var dialog = new CValueInputDialog(row.Parameter, row.Value, row.DataType, 0, 0) ⟦EOL⟧
-// 해설 L276: 구문 블록 경계입니다 · 소속 OpenPowerMeterSettingInput.
-L000276 |         { ⟦EOL⟧
-// 해설 L277: 값을 대상에 대입합니다: Owner = Window.GetWindow(this) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)
-L000277 |             Owner = Window.GetWindow(this) ⟦EOL⟧
-// 해설 L278: 구문 블록 경계입니다 · 소속 OpenPowerMeterSettingInput.
-L000278 |         }; ⟦EOL⟧
-// 해설 L279: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 조건에 따라 분기합니다: if (dialog.ShowDialog() == true)
-L000279 |         if (dialog.ShowDialog() == true) ⟦EOL⟧
-// 해설 L280: 구문 블록 경계입니다 · 소속 OpenPowerMeterSettingInput.
-L000280 |         { ⟦EOL⟧
-// 해설 L281: 값을 대상에 대입합니다: row.Value = dialog.ResultValue
-L000281 |             row.Value = dialog.ResultValue; ⟦EOL⟧
-// 해설 L282: 구문 블록 경계입니다 · 소속 OpenPowerMeterSettingInput.
-L000282 |         } ⟦EOL⟧
+L000259 |         } ⟦EOL⟧
+// 해설 L260: 구문 블록 경계입니다 · 소속 CloseOpenComboBoxes.
+L000260 |     } ⟦EOL⟧
+L000261 |  ⟦EOL⟧
+// 해설 L262: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.OpenPowerMeterSettingInput(object, RoutedEventArgs)
+L000262 |     private void OpenPowerMeterSettingInput(object sender, RoutedEventArgs e) ⟦EOL⟧
+// 해설 L263: 구문 블록 경계입니다 · 소속 OpenPowerMeterSettingInput.
+L000263 |     { ⟦EOL⟧
+// 해설 L264: 조건에 따라 분기합니다: if (sender is not FrameworkElement { DataContext: ST_PWM_SETTING_ROW row } || row.UsesSelectionEditor)
+L000264 |         if (sender is not FrameworkElement { DataContext: ST_PWM_SETTING_ROW row } || row.UsesSelectionEditor) ⟦EOL⟧
+// 해설 L265: 구문 블록 경계입니다 · 소속 OpenPowerMeterSettingInput.
+L000265 |         { ⟦EOL⟧
+// 해설 L266: 호출자에게 값 또는 제어를 반환합니다: return;
+L000266 |             return; ⟦EOL⟧
+// 해설 L267: 구문 블록 경계입니다 · 소속 OpenPowerMeterSettingInput.
+L000267 |         } ⟦EOL⟧
+L000268 |  ⟦EOL⟧
+// 해설 L269: 값을 대상에 대입합니다: e.Handled = true
+L000269 |         e.Handled = true; ⟦EOL⟧
+// 해설 L270: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetMonitorMenu() / 지역 변수를 선언합니다: var monitor = GetMonitorMenu(); / 변수의 초기값을 지정합니다: monitor = GetMonitorMenu()
+L000270 |         var monitor = GetMonitorMenu(); ⟦EOL⟧
+// 해설 L271: 함수·델리게이트 또는 객체 생성자를 호출합니다: .TryNotifyPowerMeterTuneLocked("SETTING 변경") / 조건에 따라 분기합니다: if (monitor?.TryNotifyPowerMeterTuneLocked("SETTING 변경") == true)
+L000271 |         if (monitor?.TryNotifyPowerMeterTuneLocked("SETTING 변경") == true) ⟦EOL⟧
+// 해설 L272: 구문 블록 경계입니다 · 소속 OpenPowerMeterSettingInput.
+L000272 |         { ⟦EOL⟧
+// 해설 L273: 호출자에게 값 또는 제어를 반환합니다: return;
+L000273 |             return; ⟦EOL⟧
+// 해설 L274: 구문 블록 경계입니다 · 소속 OpenPowerMeterSettingInput.
+L000274 |         } ⟦EOL⟧
+L000275 |  ⟦EOL⟧
+// 해설 L276: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CValueInputDialog(row.Parameter, row.Value, row.DataType, 0, 0) { Owner = Window.GetWindow(this) } / 지역 변수를 선언합니다: var dialog = new CValueInputDialog(row.Parameter, row.Value, row.DataType, 0, 0) { Owner = Window.GetWindow(this) }; / 변수의 초기값을 지정합니다: dialog = new CValueInputDialog(row.Parameter, row.Value, row.DataType, 0, 0) { Owner = Window.GetWindow(this) }
+L000276 |         var dialog = new CValueInputDialog(row.Parameter, row.Value, row.DataType, 0, 0) ⟦EOL⟧
+// 해설 L277: 구문 블록 경계입니다 · 소속 OpenPowerMeterSettingInput.
+L000277 |         { ⟦EOL⟧
+// 해설 L278: 값을 대상에 대입합니다: Owner = Window.GetWindow(this) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)
+L000278 |             Owner = Window.GetWindow(this) ⟦EOL⟧
+// 해설 L279: 구문 블록 경계입니다 · 소속 OpenPowerMeterSettingInput.
+L000279 |         }; ⟦EOL⟧
+// 해설 L280: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 조건에 따라 분기합니다: if (dialog.ShowDialog() == true)
+L000280 |         if (dialog.ShowDialog() == true) ⟦EOL⟧
+// 해설 L281: 구문 블록 경계입니다 · 소속 OpenPowerMeterSettingInput.
+L000281 |         { ⟦EOL⟧
+// 해설 L282: 값을 대상에 대입합니다: row.Value = dialog.ResultValue
+L000282 |             row.Value = dialog.ResultValue; ⟦EOL⟧
 // 해설 L283: 구문 블록 경계입니다 · 소속 OpenPowerMeterSettingInput.
-L000283 |     } ⟦EOL⟧
-L000284 |  ⟦EOL⟧
-// 해설 L285: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.PowerMeterSettingSelection_PreviewMouseDown(object, MouseButtonEventArgs)
-L000285 |     private void PowerMeterSettingSelection_PreviewMouseDown(object sender, MouseButtonEventArgs e) ⟦EOL⟧
-// 해설 L286: 구문 블록 경계입니다 · 소속 PowerMeterSettingSelection_PreviewMouseDown.
-L000286 |     { ⟦EOL⟧
-// 해설 L287: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetMonitorMenu() / 지역 변수를 선언합니다: var monitor = GetMonitorMenu(); / 변수의 초기값을 지정합니다: monitor = GetMonitorMenu()
-L000287 |         var monitor = GetMonitorMenu(); ⟦EOL⟧
-// 해설 L288: 함수·델리게이트 또는 객체 생성자를 호출합니다: .TryNotifyPowerMeterTuneLocked("SETTING 변경") / 조건에 따라 분기합니다: if (monitor?.TryNotifyPowerMeterTuneLocked("SETTING 변경") == true)
-L000288 |         if (monitor?.TryNotifyPowerMeterTuneLocked("SETTING 변경") == true) ⟦EOL⟧
-// 해설 L289: 구문 블록 경계입니다 · 소속 PowerMeterSettingSelection_PreviewMouseDown.
-L000289 |         { ⟦EOL⟧
-// 해설 L290: 값을 대상에 대입합니다: e.Handled = true
-L000290 |             e.Handled = true; ⟦EOL⟧
-// 해설 L291: 구문 블록 경계입니다 · 소속 PowerMeterSettingSelection_PreviewMouseDown.
-L000291 |         } ⟦EOL⟧
+L000283 |         } ⟦EOL⟧
+// 해설 L284: 구문 블록 경계입니다 · 소속 OpenPowerMeterSettingInput.
+L000284 |     } ⟦EOL⟧
+L000285 |  ⟦EOL⟧
+// 해설 L286: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.PowerMeterSettingSelection_PreviewMouseDown(object, MouseButtonEventArgs)
+L000286 |     private void PowerMeterSettingSelection_PreviewMouseDown(object sender, MouseButtonEventArgs e) ⟦EOL⟧
+// 해설 L287: 구문 블록 경계입니다 · 소속 PowerMeterSettingSelection_PreviewMouseDown.
+L000287 |     { ⟦EOL⟧
+// 해설 L288: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetMonitorMenu() / 지역 변수를 선언합니다: var monitor = GetMonitorMenu(); / 변수의 초기값을 지정합니다: monitor = GetMonitorMenu()
+L000288 |         var monitor = GetMonitorMenu(); ⟦EOL⟧
+// 해설 L289: 함수·델리게이트 또는 객체 생성자를 호출합니다: .TryNotifyPowerMeterTuneLocked("SETTING 변경") / 조건에 따라 분기합니다: if (monitor?.TryNotifyPowerMeterTuneLocked("SETTING 변경") == true)
+L000289 |         if (monitor?.TryNotifyPowerMeterTuneLocked("SETTING 변경") == true) ⟦EOL⟧
+// 해설 L290: 구문 블록 경계입니다 · 소속 PowerMeterSettingSelection_PreviewMouseDown.
+L000290 |         { ⟦EOL⟧
+// 해설 L291: 값을 대상에 대입합니다: e.Handled = true
+L000291 |             e.Handled = true; ⟦EOL⟧
 // 해설 L292: 구문 블록 경계입니다 · 소속 PowerMeterSettingSelection_PreviewMouseDown.
-L000292 |     } ⟦EOL⟧
-L000293 |  ⟦EOL⟧
-// 해설 L294: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.PowerMeterSettingSelection_PreviewKeyDown(object, KeyEventArgs)
-L000294 |     private void PowerMeterSettingSelection_PreviewKeyDown(object sender, KeyEventArgs e) ⟦EOL⟧
-// 해설 L295: 구문 블록 경계입니다 · 소속 PowerMeterSettingSelection_PreviewKeyDown.
-L000295 |     { ⟦EOL⟧
-// 해설 L296: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsPowerMeterSettingSelectionKey(e.Key) / 조건에 따라 분기합니다: if (!IsPowerMeterSettingSelectionKey(e.Key))
-L000296 |         if (!IsPowerMeterSettingSelectionKey(e.Key)) ⟦EOL⟧
-// 해설 L297: 구문 블록 경계입니다 · 소속 PowerMeterSettingSelection_PreviewKeyDown.
-L000297 |         { ⟦EOL⟧
-// 해설 L298: 호출자에게 값 또는 제어를 반환합니다: return;
-L000298 |             return; ⟦EOL⟧
-// 해설 L299: 구문 블록 경계입니다 · 소속 PowerMeterSettingSelection_PreviewKeyDown.
-L000299 |         } ⟦EOL⟧
-L000300 |  ⟦EOL⟧
-// 해설 L301: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetMonitorMenu() / 지역 변수를 선언합니다: var monitor = GetMonitorMenu(); / 변수의 초기값을 지정합니다: monitor = GetMonitorMenu()
-L000301 |         var monitor = GetMonitorMenu(); ⟦EOL⟧
-// 해설 L302: 함수·델리게이트 또는 객체 생성자를 호출합니다: .TryNotifyPowerMeterTuneLocked("SETTING 변경") / 조건에 따라 분기합니다: if (monitor?.TryNotifyPowerMeterTuneLocked("SETTING 변경") == true)
-L000302 |         if (monitor?.TryNotifyPowerMeterTuneLocked("SETTING 변경") == true) ⟦EOL⟧
-// 해설 L303: 구문 블록 경계입니다 · 소속 PowerMeterSettingSelection_PreviewKeyDown.
-L000303 |         { ⟦EOL⟧
-// 해설 L304: 값을 대상에 대입합니다: e.Handled = true
-L000304 |             e.Handled = true; ⟦EOL⟧
-// 해설 L305: 구문 블록 경계입니다 · 소속 PowerMeterSettingSelection_PreviewKeyDown.
-L000305 |         } ⟦EOL⟧
+L000292 |         } ⟦EOL⟧
+// 해설 L293: 구문 블록 경계입니다 · 소속 PowerMeterSettingSelection_PreviewMouseDown.
+L000293 |     } ⟦EOL⟧
+L000294 |  ⟦EOL⟧
+// 해설 L295: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.PowerMeterSettingSelection_PreviewKeyDown(object, KeyEventArgs)
+L000295 |     private void PowerMeterSettingSelection_PreviewKeyDown(object sender, KeyEventArgs e) ⟦EOL⟧
+// 해설 L296: 구문 블록 경계입니다 · 소속 PowerMeterSettingSelection_PreviewKeyDown.
+L000296 |     { ⟦EOL⟧
+// 해설 L297: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsPowerMeterSettingSelectionKey(e.Key) / 조건에 따라 분기합니다: if (!IsPowerMeterSettingSelectionKey(e.Key))
+L000297 |         if (!IsPowerMeterSettingSelectionKey(e.Key)) ⟦EOL⟧
+// 해설 L298: 구문 블록 경계입니다 · 소속 PowerMeterSettingSelection_PreviewKeyDown.
+L000298 |         { ⟦EOL⟧
+// 해설 L299: 호출자에게 값 또는 제어를 반환합니다: return;
+L000299 |             return; ⟦EOL⟧
+// 해설 L300: 구문 블록 경계입니다 · 소속 PowerMeterSettingSelection_PreviewKeyDown.
+L000300 |         } ⟦EOL⟧
+L000301 |  ⟦EOL⟧
+// 해설 L302: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetMonitorMenu() / 지역 변수를 선언합니다: var monitor = GetMonitorMenu(); / 변수의 초기값을 지정합니다: monitor = GetMonitorMenu()
+L000302 |         var monitor = GetMonitorMenu(); ⟦EOL⟧
+// 해설 L303: 함수·델리게이트 또는 객체 생성자를 호출합니다: .TryNotifyPowerMeterTuneLocked("SETTING 변경") / 조건에 따라 분기합니다: if (monitor?.TryNotifyPowerMeterTuneLocked("SETTING 변경") == true)
+L000303 |         if (monitor?.TryNotifyPowerMeterTuneLocked("SETTING 변경") == true) ⟦EOL⟧
+// 해설 L304: 구문 블록 경계입니다 · 소속 PowerMeterSettingSelection_PreviewKeyDown.
+L000304 |         { ⟦EOL⟧
+// 해설 L305: 값을 대상에 대입합니다: e.Handled = true
+L000305 |             e.Handled = true; ⟦EOL⟧
 // 해설 L306: 구문 블록 경계입니다 · 소속 PowerMeterSettingSelection_PreviewKeyDown.
-L000306 |     } ⟦EOL⟧
-L000307 |  ⟦EOL⟧
-// 해설 L308: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.PowerMeterSettingSelection_PreviewMouseWheel(object, MouseWheelEventArgs)
-L000308 |     private void PowerMeterSettingSelection_PreviewMouseWheel(object sender, MouseWheelEventArgs e) ⟦EOL⟧
-// 해설 L309: 구문 블록 경계입니다 · 소속 PowerMeterSettingSelection_PreviewMouseWheel.
-L000309 |     { ⟦EOL⟧
-// 해설 L310: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetMonitorMenu() / 지역 변수를 선언합니다: var monitor = GetMonitorMenu(); / 변수의 초기값을 지정합니다: monitor = GetMonitorMenu()
-L000310 |         var monitor = GetMonitorMenu(); ⟦EOL⟧
-// 해설 L311: 함수·델리게이트 또는 객체 생성자를 호출합니다: .TryNotifyPowerMeterTuneLocked("SETTING 변경") / 조건에 따라 분기합니다: if (monitor?.TryNotifyPowerMeterTuneLocked("SETTING 변경") == true)
-L000311 |         if (monitor?.TryNotifyPowerMeterTuneLocked("SETTING 변경") == true) ⟦EOL⟧
-// 해설 L312: 구문 블록 경계입니다 · 소속 PowerMeterSettingSelection_PreviewMouseWheel.
-L000312 |         { ⟦EOL⟧
-// 해설 L313: 값을 대상에 대입합니다: e.Handled = true
-L000313 |             e.Handled = true; ⟦EOL⟧
-// 해설 L314: 구문 블록 경계입니다 · 소속 PowerMeterSettingSelection_PreviewMouseWheel.
-L000314 |         } ⟦EOL⟧
+L000306 |         } ⟦EOL⟧
+// 해설 L307: 구문 블록 경계입니다 · 소속 PowerMeterSettingSelection_PreviewKeyDown.
+L000307 |     } ⟦EOL⟧
+L000308 |  ⟦EOL⟧
+// 해설 L309: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.PowerMeterSettingSelection_PreviewMouseWheel(object, MouseWheelEventArgs)
+L000309 |     private void PowerMeterSettingSelection_PreviewMouseWheel(object sender, MouseWheelEventArgs e) ⟦EOL⟧
+// 해설 L310: 구문 블록 경계입니다 · 소속 PowerMeterSettingSelection_PreviewMouseWheel.
+L000310 |     { ⟦EOL⟧
+// 해설 L311: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetMonitorMenu() / 지역 변수를 선언합니다: var monitor = GetMonitorMenu(); / 변수의 초기값을 지정합니다: monitor = GetMonitorMenu()
+L000311 |         var monitor = GetMonitorMenu(); ⟦EOL⟧
+// 해설 L312: 함수·델리게이트 또는 객체 생성자를 호출합니다: .TryNotifyPowerMeterTuneLocked("SETTING 변경") / 조건에 따라 분기합니다: if (monitor?.TryNotifyPowerMeterTuneLocked("SETTING 변경") == true)
+L000312 |         if (monitor?.TryNotifyPowerMeterTuneLocked("SETTING 변경") == true) ⟦EOL⟧
+// 해설 L313: 구문 블록 경계입니다 · 소속 PowerMeterSettingSelection_PreviewMouseWheel.
+L000313 |         { ⟦EOL⟧
+// 해설 L314: 값을 대상에 대입합니다: e.Handled = true
+L000314 |             e.Handled = true; ⟦EOL⟧
 // 해설 L315: 구문 블록 경계입니다 · 소속 PowerMeterSettingSelection_PreviewMouseWheel.
-L000315 |     } ⟦EOL⟧
-L000316 |  ⟦EOL⟧
-// 해설 L317: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.PowerMeterSettingSelection_DropDownOpened(object, System.EventArgs)
-L000317 |     private void PowerMeterSettingSelection_DropDownOpened(object sender, EventArgs e) ⟦EOL⟧
-// 해설 L318: 구문 블록 경계입니다 · 소속 PowerMeterSettingSelection_DropDownOpened.
-L000318 |     { ⟦EOL⟧
-// 해설 L319: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetMonitorMenu() / 지역 변수를 선언합니다: var monitor = GetMonitorMenu(); / 변수의 초기값을 지정합니다: monitor = GetMonitorMenu()
-L000319 |         var monitor = GetMonitorMenu(); ⟦EOL⟧
-// 해설 L320: 함수·델리게이트 또는 객체 생성자를 호출합니다: .TryNotifyPowerMeterTuneLocked("SETTING 변경") / 조건에 따라 분기합니다: if (monitor?.TryNotifyPowerMeterTuneLocked("SETTING 변경") != true || sender is not ComboBox comboBox)
-L000320 |         if (monitor?.TryNotifyPowerMeterTuneLocked("SETTING 변경") != true || sender is not ComboBox comboBox) ⟦EOL⟧
-// 해설 L321: 구문 블록 경계입니다 · 소속 PowerMeterSettingSelection_DropDownOpened.
-L000321 |         { ⟦EOL⟧
-// 해설 L322: 호출자에게 값 또는 제어를 반환합니다: return;
-L000322 |             return; ⟦EOL⟧
-// 해설 L323: 구문 블록 경계입니다 · 소속 PowerMeterSettingSelection_DropDownOpened.
-L000323 |         } ⟦EOL⟧
-L000324 |  ⟦EOL⟧
-// 해설 L325: 값을 대상에 대입합니다: comboBox.IsDropDownOpen = false
-L000325 |         comboBox.IsDropDownOpen = false; ⟦EOL⟧
-// 해설 L326: 구문 블록 경계입니다 · 소속 PowerMeterSettingSelection_DropDownOpened.
-L000326 |     } ⟦EOL⟧
-L000327 |  ⟦EOL⟧
-// 해설 L328: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CMonitorView.IsPowerMeterSettingSelectionKey(Key)
-L000328 |     private static bool IsPowerMeterSettingSelectionKey(Key key) ⟦EOL⟧
-// 해설 L329: 구문 블록 경계입니다 · 소속 IsPowerMeterSettingSelectionKey.
-L000329 |     { ⟦EOL⟧
-// 해설 L330: 값에 따라 분기합니다: switch (key)
-L000330 |         switch (key) ⟦EOL⟧
-// 해설 L331: 구문 블록 경계입니다 · 소속 IsPowerMeterSettingSelectionKey.
-L000331 |         { ⟦EOL⟧
-// 해설 L332: 분기값/패턴의 구간입니다: case Key.Enter:
-L000332 |             case Key.Enter: ⟦EOL⟧
-// 해설 L333: 분기값/패턴의 구간입니다: case Key.Space:
-L000333 |             case Key.Space: ⟦EOL⟧
-// 해설 L334: 분기값/패턴의 구간입니다: case Key.Up:
-L000334 |             case Key.Up: ⟦EOL⟧
-// 해설 L335: 분기값/패턴의 구간입니다: case Key.Down:
-L000335 |             case Key.Down: ⟦EOL⟧
-// 해설 L336: 분기값/패턴의 구간입니다: case Key.PageUp:
-L000336 |             case Key.PageUp: ⟦EOL⟧
-// 해설 L337: 분기값/패턴의 구간입니다: case Key.PageDown:
-L000337 |             case Key.PageDown: ⟦EOL⟧
-// 해설 L338: 분기값/패턴의 구간입니다: case Key.Home:
-L000338 |             case Key.Home: ⟦EOL⟧
-// 해설 L339: 분기값/패턴의 구간입니다: case Key.End:
-L000339 |             case Key.End: ⟦EOL⟧
-// 해설 L340: 호출자에게 값 또는 제어를 반환합니다: return true;
-L000340 |                 return true; ⟦EOL⟧
-// 해설 L341: 분기값/패턴의 구간입니다: default:
-L000341 |             default: ⟦EOL⟧
-// 해설 L342: 호출자에게 값 또는 제어를 반환합니다: return false;
-L000342 |                 return false; ⟦EOL⟧
-// 해설 L343: 구문 블록 경계입니다 · 소속 IsPowerMeterSettingSelectionKey.
-L000343 |         } ⟦EOL⟧
+L000315 |         } ⟦EOL⟧
+// 해설 L316: 구문 블록 경계입니다 · 소속 PowerMeterSettingSelection_PreviewMouseWheel.
+L000316 |     } ⟦EOL⟧
+L000317 |  ⟦EOL⟧
+// 해설 L318: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.PowerMeterSettingSelection_DropDownOpened(object, System.EventArgs)
+L000318 |     private void PowerMeterSettingSelection_DropDownOpened(object sender, EventArgs e) ⟦EOL⟧
+// 해설 L319: 구문 블록 경계입니다 · 소속 PowerMeterSettingSelection_DropDownOpened.
+L000319 |     { ⟦EOL⟧
+// 해설 L320: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetMonitorMenu() / 지역 변수를 선언합니다: var monitor = GetMonitorMenu(); / 변수의 초기값을 지정합니다: monitor = GetMonitorMenu()
+L000320 |         var monitor = GetMonitorMenu(); ⟦EOL⟧
+// 해설 L321: 함수·델리게이트 또는 객체 생성자를 호출합니다: .TryNotifyPowerMeterTuneLocked("SETTING 변경") / 조건에 따라 분기합니다: if (monitor?.TryNotifyPowerMeterTuneLocked("SETTING 변경") != true || sender is not ComboBox comboBox)
+L000321 |         if (monitor?.TryNotifyPowerMeterTuneLocked("SETTING 변경") != true || sender is not ComboBox comboBox) ⟦EOL⟧
+// 해설 L322: 구문 블록 경계입니다 · 소속 PowerMeterSettingSelection_DropDownOpened.
+L000322 |         { ⟦EOL⟧
+// 해설 L323: 호출자에게 값 또는 제어를 반환합니다: return;
+L000323 |             return; ⟦EOL⟧
+// 해설 L324: 구문 블록 경계입니다 · 소속 PowerMeterSettingSelection_DropDownOpened.
+L000324 |         } ⟦EOL⟧
+L000325 |  ⟦EOL⟧
+// 해설 L326: 값을 대상에 대입합니다: comboBox.IsDropDownOpen = false
+L000326 |         comboBox.IsDropDownOpen = false; ⟦EOL⟧
+// 해설 L327: 구문 블록 경계입니다 · 소속 PowerMeterSettingSelection_DropDownOpened.
+L000327 |     } ⟦EOL⟧
+L000328 |  ⟦EOL⟧
+// 해설 L329: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CMonitorView.IsPowerMeterSettingSelectionKey(Key)
+L000329 |     private static bool IsPowerMeterSettingSelectionKey(Key key) ⟦EOL⟧
+// 해설 L330: 구문 블록 경계입니다 · 소속 IsPowerMeterSettingSelectionKey.
+L000330 |     { ⟦EOL⟧
+// 해설 L331: 값에 따라 분기합니다: switch (key)
+L000331 |         switch (key) ⟦EOL⟧
+// 해설 L332: 구문 블록 경계입니다 · 소속 IsPowerMeterSettingSelectionKey.
+L000332 |         { ⟦EOL⟧
+// 해설 L333: 분기값/패턴의 구간입니다: case Key.Enter:
+L000333 |             case Key.Enter: ⟦EOL⟧
+// 해설 L334: 분기값/패턴의 구간입니다: case Key.Space:
+L000334 |             case Key.Space: ⟦EOL⟧
+// 해설 L335: 분기값/패턴의 구간입니다: case Key.Up:
+L000335 |             case Key.Up: ⟦EOL⟧
+// 해설 L336: 분기값/패턴의 구간입니다: case Key.Down:
+L000336 |             case Key.Down: ⟦EOL⟧
+// 해설 L337: 분기값/패턴의 구간입니다: case Key.PageUp:
+L000337 |             case Key.PageUp: ⟦EOL⟧
+// 해설 L338: 분기값/패턴의 구간입니다: case Key.PageDown:
+L000338 |             case Key.PageDown: ⟦EOL⟧
+// 해설 L339: 분기값/패턴의 구간입니다: case Key.Home:
+L000339 |             case Key.Home: ⟦EOL⟧
+// 해설 L340: 분기값/패턴의 구간입니다: case Key.End:
+L000340 |             case Key.End: ⟦EOL⟧
+// 해설 L341: 호출자에게 값 또는 제어를 반환합니다: return true;
+L000341 |                 return true; ⟦EOL⟧
+// 해설 L342: 분기값/패턴의 구간입니다: default:
+L000342 |             default: ⟦EOL⟧
+// 해설 L343: 호출자에게 값 또는 제어를 반환합니다: return false;
+L000343 |                 return false; ⟦EOL⟧
 // 해설 L344: 구문 블록 경계입니다 · 소속 IsPowerMeterSettingSelectionKey.
-L000344 |     } ⟦EOL⟧
-L000345 |  ⟦EOL⟧
-// 해설 L346: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.OpenLaserSettingInput(object, RoutedEventArgs)
-L000346 |     private void OpenLaserSettingInput(object sender, RoutedEventArgs e) ⟦EOL⟧
-// 해설 L347: 구문 블록 경계입니다 · 소속 OpenLaserSettingInput.
-L000347 |     { ⟦EOL⟧
-// 해설 L348: 조건에 따라 분기합니다: if (sender is not Button { DataContext: ST_MONITOR_LASER_CONTROL_ROW row } button || !row.CanCommand)
-L000348 |         if (sender is not Button { DataContext: ST_MONITOR_LASER_CONTROL_ROW row } button || !row.CanCommand) ⟦EOL⟧
-// 해설 L349: 구문 블록 경계입니다 · 소속 OpenLaserSettingInput.
-L000349 |         { ⟦EOL⟧
-// 해설 L350: 호출자에게 값 또는 제어를 반환합니다: return;
-L000350 |             return; ⟦EOL⟧
-// 해설 L351: 구문 블록 경계입니다 · 소속 OpenLaserSettingInput.
-L000351 |         } ⟦EOL⟧
-L000352 |  ⟦EOL⟧
-// 해설 L353: 값을 대상에 대입합니다: e.Handled = true
-L000353 |         e.Handled = true; ⟦EOL⟧
-// 해설 L354: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CValueInputDialog(row.CurrentLabel, row.Setting.Value, EN_RECIPE_DATA_TYPE.Int, 0, int.MaxValue) { Owner = Window.GetWindow(this) } / 지역 변수를 선언합니다: var dialog = new CValueInputDialog(row.CurrentLabel, row.Setting.Value, EN_RECIPE_DATA_TYPE.Int, 0, int.MaxValue) { Owner = Window.GetWindow(this) }; / 변수의 초기값을 지정합니다: dialog = new CValueInputDialog(row.CurrentLabel, row.Setting.Value, EN_RECIPE_DATA_TYPE.Int, 0, int.MaxValue) { Owner = Window.GetWindow(this) }
-L000354 |         var dialog = new CValueInputDialog(row.CurrentLabel, row.Setting.Value, EN_RECIPE_DATA_TYPE.Int, 0, int.MaxValue) ⟦EOL⟧
-// 해설 L355: 구문 블록 경계입니다 · 소속 OpenLaserSettingInput.
-L000355 |         { ⟦EOL⟧
-// 해설 L356: 값을 대상에 대입합니다: Owner = Window.GetWindow(this) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)
-L000356 |             Owner = Window.GetWindow(this) ⟦EOL⟧
-// 해설 L357: 구문 블록 경계입니다 · 소속 OpenLaserSettingInput.
-L000357 |         }; ⟦EOL⟧
-// 해설 L358: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 조건에 따라 분기합니다: if (dialog.ShowDialog() == true)
-L000358 |         if (dialog.ShowDialog() == true) ⟦EOL⟧
-// 해설 L359: 구문 블록 경계입니다 · 소속 OpenLaserSettingInput.
-L000359 |         { ⟦EOL⟧
-// 해설 L360: 값을 대상에 대입합니다: row.Setting.Value = dialog.ResultValue
-L000360 |             row.Setting.Value = dialog.ResultValue; ⟦EOL⟧
-// 해설 L361: 값을 대상에 대입합니다: button.Content = dialog.ResultValue
-L000361 |             button.Content = dialog.ResultValue; ⟦EOL⟧
-// 해설 L362: 구문 블록 경계입니다 · 소속 OpenLaserSettingInput.
-L000362 |         } ⟦EOL⟧
+L000344 |         } ⟦EOL⟧
+// 해설 L345: 구문 블록 경계입니다 · 소속 IsPowerMeterSettingSelectionKey.
+L000345 |     } ⟦EOL⟧
+L000346 |  ⟦EOL⟧
+// 해설 L347: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.OpenLaserSettingInput(object, RoutedEventArgs)
+L000347 |     private void OpenLaserSettingInput(object sender, RoutedEventArgs e) ⟦EOL⟧
+// 해설 L348: 구문 블록 경계입니다 · 소속 OpenLaserSettingInput.
+L000348 |     { ⟦EOL⟧
+// 해설 L349: 조건에 따라 분기합니다: if (sender is not Button { DataContext: ST_MONITOR_LASER_CONTROL_ROW row } button || !row.CanCommand)
+L000349 |         if (sender is not Button { DataContext: ST_MONITOR_LASER_CONTROL_ROW row } button || !row.CanCommand) ⟦EOL⟧
+// 해설 L350: 구문 블록 경계입니다 · 소속 OpenLaserSettingInput.
+L000350 |         { ⟦EOL⟧
+// 해설 L351: 호출자에게 값 또는 제어를 반환합니다: return;
+L000351 |             return; ⟦EOL⟧
+// 해설 L352: 구문 블록 경계입니다 · 소속 OpenLaserSettingInput.
+L000352 |         } ⟦EOL⟧
+L000353 |  ⟦EOL⟧
+// 해설 L354: 값을 대상에 대입합니다: e.Handled = true
+L000354 |         e.Handled = true; ⟦EOL⟧
+// 해설 L355: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CValueInputDialog(row.CurrentLabel, row.Setting.Value, EN_RECIPE_DATA_TYPE.Int, 0, int.MaxValue) { Owner = Window.GetWindow(this) } / 지역 변수를 선언합니다: var dialog = new CValueInputDialog(row.CurrentLabel, row.Setting.Value, EN_RECIPE_DATA_TYPE.Int, 0, int.MaxValue) { Owner = Window.GetWindow(this) }; / 변수의 초기값을 지정합니다: dialog = new CValueInputDialog(row.CurrentLabel, row.Setting.Value, EN_RECIPE_DATA_TYPE.Int, 0, int.MaxValue) { Owner = Window.GetWindow(this) }
+L000355 |         var dialog = new CValueInputDialog(row.CurrentLabel, row.Setting.Value, EN_RECIPE_DATA_TYPE.Int, 0, int.MaxValue) ⟦EOL⟧
+// 해설 L356: 구문 블록 경계입니다 · 소속 OpenLaserSettingInput.
+L000356 |         { ⟦EOL⟧
+// 해설 L357: 값을 대상에 대입합니다: Owner = Window.GetWindow(this) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)
+L000357 |             Owner = Window.GetWindow(this) ⟦EOL⟧
+// 해설 L358: 구문 블록 경계입니다 · 소속 OpenLaserSettingInput.
+L000358 |         }; ⟦EOL⟧
+// 해설 L359: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 조건에 따라 분기합니다: if (dialog.ShowDialog() == true)
+L000359 |         if (dialog.ShowDialog() == true) ⟦EOL⟧
+// 해설 L360: 구문 블록 경계입니다 · 소속 OpenLaserSettingInput.
+L000360 |         { ⟦EOL⟧
+// 해설 L361: 값을 대상에 대입합니다: row.Setting.Value = dialog.ResultValue
+L000361 |             row.Setting.Value = dialog.ResultValue; ⟦EOL⟧
+// 해설 L362: 값을 대상에 대입합니다: button.Content = dialog.ResultValue
+L000362 |             button.Content = dialog.ResultValue; ⟦EOL⟧
 // 해설 L363: 구문 블록 경계입니다 · 소속 OpenLaserSettingInput.
-L000363 |     } ⟦EOL⟧
-L000364 |  ⟦EOL⟧
-// 해설 L365: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.OpenMotorOperationInput(object, RoutedEventArgs)
-L000365 |     private void OpenMotorOperationInput(object sender, RoutedEventArgs e) ⟦EOL⟧
-// 해설 L366: 구문 블록 경계입니다 · 소속 OpenMotorOperationInput.
-L000366 |     { ⟦EOL⟧
-// 해설 L367: 조건에 따라 분기합니다: if (sender is not Button { Tag: ST_MONITOR_PARAMETER_ROW row } button)
-L000367 |         if (sender is not Button { Tag: ST_MONITOR_PARAMETER_ROW row } button) ⟦EOL⟧
-// 해설 L368: 구문 블록 경계입니다 · 소속 OpenMotorOperationInput.
-L000368 |         { ⟦EOL⟧
-// 해설 L369: 호출자에게 값 또는 제어를 반환합니다: return;
-L000369 |             return; ⟦EOL⟧
-// 해설 L370: 구문 블록 경계입니다 · 소속 OpenMotorOperationInput.
-L000370 |         } ⟦EOL⟧
-L000371 |  ⟦EOL⟧
-// 해설 L372: 값을 대상에 대입합니다: e.Handled = true
-L000372 |         e.Handled = true; ⟦EOL⟧
-// 해설 L373: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CValueInputDialog(row.Parameter, row.Value, EN_RECIPE_DATA_TYPE.Double, 0, 0) { Owner = Window.GetWindow(this) } / 지역 변수를 선언합니다: var dialog = new CValueInputDialog(row.Parameter, row.Value, EN_RECIPE_DATA_TYPE.Double, 0, 0) { Owner = Window.GetWindow(this) }; / 변수의 초기값을 지정합니다: dialog = new CValueInputDialog(row.Parameter, row.Value, EN_RECIPE_DATA_TYPE.Double, 0, 0) { Owner = Window.GetWindow(this) }
-L000373 |         var dialog = new CValueInputDialog(row.Parameter, row.Value, EN_RECIPE_DATA_TYPE.Double, 0, 0) ⟦EOL⟧
+L000363 |         } ⟦EOL⟧
+// 해설 L364: 구문 블록 경계입니다 · 소속 OpenLaserSettingInput.
+L000364 |     } ⟦EOL⟧
+L000365 |  ⟦EOL⟧
+// 해설 L366: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.XpsOperationLockClick(object, RoutedEventArgs)
+L000366 |     private void XpsOperationLockClick(object sender, RoutedEventArgs e) ⟦EOL⟧
+// 해설 L367: 구문 블록 경계입니다 · 소속 XpsOperationLockClick.
+L000367 |     { ⟦EOL⟧
+// 해설 L368: 값을 대상에 대입합니다: e.Handled = true
+L000368 |         e.Handled = true; ⟦EOL⟧
+// 해설 L369: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetMonitorMenu() / 조건에 따라 분기합니다: if (GetMonitorMenu() is { IsMotor: true } monitor)
+L000369 |         if (GetMonitorMenu() is { IsMotor: true } monitor) ⟦EOL⟧
+// 해설 L370: 함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.ToggleTiltLock(Window.GetWindow(this)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)
+L000370 |             monitor.ToggleTiltLock(Window.GetWindow(this)); ⟦EOL⟧
+// 해설 L371: 구문 블록 경계입니다 · 소속 XpsOperationLockClick.
+L000371 |     } ⟦EOL⟧
+L000372 |  ⟦EOL⟧
+// 해설 L373: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.OpenMotorOperationInput(object, RoutedEventArgs)
+L000373 |     private void OpenMotorOperationInput(object sender, RoutedEventArgs e) ⟦EOL⟧
 // 해설 L374: 구문 블록 경계입니다 · 소속 OpenMotorOperationInput.
-L000374 |         { ⟦EOL⟧
-// 해설 L375: 값을 대상에 대입합니다: Owner = Window.GetWindow(this) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)
-L000375 |             Owner = Window.GetWindow(this) ⟦EOL⟧
+L000374 |     { ⟦EOL⟧
+// 해설 L375: 조건에 따라 분기합니다: if (sender is not Button { Tag: ST_MONITOR_PARAMETER_ROW row } button)
+L000375 |         if (sender is not Button { Tag: ST_MONITOR_PARAMETER_ROW row } button) ⟦EOL⟧
 // 해설 L376: 구문 블록 경계입니다 · 소속 OpenMotorOperationInput.
-L000376 |         }; ⟦EOL⟧
-// 해설 L377: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 조건에 따라 분기합니다: if (dialog.ShowDialog() == true)
-L000377 |         if (dialog.ShowDialog() == true) ⟦EOL⟧
+L000376 |         { ⟦EOL⟧
+// 해설 L377: 호출자에게 값 또는 제어를 반환합니다: return;
+L000377 |             return; ⟦EOL⟧
 // 해설 L378: 구문 블록 경계입니다 · 소속 OpenMotorOperationInput.
-L000378 |         { ⟦EOL⟧
-// 해설 L379: 값을 대상에 대입합니다: row.Value = dialog.ResultValue
-L000379 |             row.Value = dialog.ResultValue; ⟦EOL⟧
-// 해설 L380: 값을 대상에 대입합니다: button.Content = dialog.ResultValue
-L000380 |             button.Content = dialog.ResultValue; ⟦EOL⟧
-// 해설 L381: 구문 블록 경계입니다 · 소속 OpenMotorOperationInput.
-L000381 |         } ⟦EOL⟧
-// 해설 L382: 구문 블록 경계입니다 · 소속 OpenMotorOperationInput.
-L000382 |     } ⟦EOL⟧
-L000383 |  ⟦EOL⟧
-// 해설 L384: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.OpenXpsMultiMoveTargetInput(object, RoutedEventArgs)
-L000384 |     private void OpenXpsMultiMoveTargetInput(object sender, RoutedEventArgs e) ⟦EOL⟧
-// 해설 L385: 구문 블록 경계입니다 · 소속 OpenXpsMultiMoveTargetInput.
-L000385 |     { ⟦EOL⟧
-// 해설 L386: 조건에 따라 분기합니다: if (sender is not Button { Tag: ST_MONITOR_MULTI_MOVE_AXIS_ROW row })
-L000386 |         if (sender is not Button { Tag: ST_MONITOR_MULTI_MOVE_AXIS_ROW row }) ⟦EOL⟧
-// 해설 L387: 구문 블록 경계입니다 · 소속 OpenXpsMultiMoveTargetInput.
-L000387 |         { ⟦EOL⟧
-// 해설 L388: 호출자에게 값 또는 제어를 반환합니다: return;
-L000388 |             return; ⟦EOL⟧
-// 해설 L389: 구문 블록 경계입니다 · 소속 OpenXpsMultiMoveTargetInput.
-L000389 |         } ⟦EOL⟧
-L000390 |  ⟦EOL⟧
-// 해설 L391: 값을 대상에 대입합니다: e.Handled = true
-L000391 |         e.Handled = true; ⟦EOL⟧
-// 해설 L392: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CValueInputDialog($"Axis {row.Axis} Target Position", row.TargetPosition, EN_RECIPE_DATA_TYPE.Double, 0, 0) { Owner = Window.GetWindow(this) } / 지역 변수를 선언합니다: var dialog = new CValueInputDialog($"Axis {row.Axis} Target Position", row.TargetPosition, EN_RECIPE_DATA_TYPE.Double, 0, 0) { Owner = Window.GetWindow(this) }; / 변수의 초기값을 지정합니다: dialog = new CValueInputDialog($"Axis {row.Axis} Target Position", row.TargetPosition, EN_RECIPE_DATA_TYPE.Double, 0, 0) { Owner = Window.GetWindow(this) }
-L000392 |         var dialog = new CValueInputDialog($"Axis {row.Axis} Target Position", row.TargetPosition, EN_RECIPE_DATA_TYPE.Double, 0, 0) ⟦EOL⟧
-// 해설 L393: 구문 블록 경계입니다 · 소속 OpenXpsMultiMoveTargetInput.
-L000393 |         { ⟦EOL⟧
-// 해설 L394: 값을 대상에 대입합니다: Owner = Window.GetWindow(this) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)
-L000394 |             Owner = Window.GetWindow(this) ⟦EOL⟧
-// 해설 L395: 구문 블록 경계입니다 · 소속 OpenXpsMultiMoveTargetInput.
-L000395 |         }; ⟦EOL⟧
-// 해설 L396: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 조건에 따라 분기합니다: if (dialog.ShowDialog() == true)
-L000396 |         if (dialog.ShowDialog() == true) ⟦EOL⟧
+L000378 |         } ⟦EOL⟧
+L000379 |  ⟦EOL⟧
+// 해설 L380: 값을 대상에 대입합니다: e.Handled = true
+L000380 |         e.Handled = true; ⟦EOL⟧
+// 해설 L381: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetMonitorMenu() / 지역 변수를 선언합니다: var monitor = GetMonitorMenu(); / 변수의 초기값을 지정합니다: monitor = GetMonitorMenu()
+L000381 |         var monitor = GetMonitorMenu(); ⟦EOL⟧
+// 해설 L382: 조건에 따라 분기합니다: if (monitor is { IsMotor: true, IsXpsOperationUnlocked: false })
+L000382 |         if (monitor is { IsMotor: true, IsXpsOperationUnlocked: false }) ⟦EOL⟧
+// 해설 L383: 호출자에게 값 또는 제어를 반환합니다: return;
+L000383 |             return; ⟦EOL⟧
+// 해설 L384: 함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.XpsInputMaximum(row.Parameter) / 조건에 따라 결과식을 선택합니다: monitor?.IsMotor == true ? monitor.XpsInputMaximum(row.Parameter) : 0.0 / 지역 변수를 선언합니다: var max = monitor?.IsMotor == true ? monitor.XpsInputMaximum(row.Parameter) : 0.0; / 변수의 초기값을 지정합니다: max = monitor?.IsMotor == true ? monitor.XpsInputMaximum(row.Parameter) : 0.0
+L000384 |         var max = monitor?.IsMotor == true ? monitor.XpsInputMaximum(row.Parameter) : 0.0; ⟦EOL⟧
+// 해설 L385: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CValueInputDialog(row.Parameter, row.Value, EN_RECIPE_DATA_TYPE.Double, 0, max) { Owner = Window.GetWindow(this) } / 지역 변수를 선언합니다: var dialog = new CValueInputDialog(row.Parameter, row.Value, EN_RECIPE_DATA_TYPE.Double, 0, max) { Owner = Window.GetWindow(this) }; / 변수의 초기값을 지정합니다: dialog = new CValueInputDialog(row.Parameter, row.Value, EN_RECIPE_DATA_TYPE.Double, 0, max) { Owner = Window.GetWindow(this) }
+L000385 |         var dialog = new CValueInputDialog(row.Parameter, row.Value, EN_RECIPE_DATA_TYPE.Double, 0, max) ⟦EOL⟧
+// 해설 L386: 구문 블록 경계입니다 · 소속 OpenMotorOperationInput.
+L000386 |         { ⟦EOL⟧
+// 해설 L387: 값을 대상에 대입합니다: Owner = Window.GetWindow(this) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)
+L000387 |             Owner = Window.GetWindow(this) ⟦EOL⟧
+// 해설 L388: 구문 블록 경계입니다 · 소속 OpenMotorOperationInput.
+L000388 |         }; ⟦EOL⟧
+// 해설 L389: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 조건에 따라 분기합니다: if (dialog.ShowDialog() == true)
+L000389 |         if (dialog.ShowDialog() == true) ⟦EOL⟧
+// 해설 L390: 구문 블록 경계입니다 · 소속 OpenMotorOperationInput.
+L000390 |         { ⟦EOL⟧
+// 해설 L391: 값을 대상에 대입합니다: row.Value = dialog.ResultValue
+L000391 |             row.Value = dialog.ResultValue; ⟦EOL⟧
+// 해설 L392: 값을 대상에 대입합니다: button.Content = dialog.ResultValue
+L000392 |             button.Content = dialog.ResultValue; ⟦EOL⟧
+// 해설 L393: 구문 블록 경계입니다 · 소속 OpenMotorOperationInput.
+L000393 |         } ⟦EOL⟧
+// 해설 L394: 구문 블록 경계입니다 · 소속 OpenMotorOperationInput.
+L000394 |     } ⟦EOL⟧
+L000395 |  ⟦EOL⟧
+// 해설 L396: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.OpenXpsMultiMoveTargetInput(object, RoutedEventArgs)
+L000396 |     private void OpenXpsMultiMoveTargetInput(object sender, RoutedEventArgs e) ⟦EOL⟧
 // 해설 L397: 구문 블록 경계입니다 · 소속 OpenXpsMultiMoveTargetInput.
-L000397 |         { ⟦EOL⟧
-// 해설 L398: 값을 대상에 대입합니다: row.TargetPosition = dialog.ResultValue
-L000398 |             row.TargetPosition = dialog.ResultValue; ⟦EOL⟧
+L000397 |     { ⟦EOL⟧
+// 해설 L398: 조건에 따라 분기합니다: if (sender is not Button { Tag: ST_MONITOR_MULTI_MOVE_AXIS_ROW row })
+L000398 |         if (sender is not Button { Tag: ST_MONITOR_MULTI_MOVE_AXIS_ROW row }) ⟦EOL⟧
 // 해설 L399: 구문 블록 경계입니다 · 소속 OpenXpsMultiMoveTargetInput.
-L000399 |         } ⟦EOL⟧
-// 해설 L400: 구문 블록 경계입니다 · 소속 OpenXpsMultiMoveTargetInput.
-L000400 |     } ⟦EOL⟧
-L000401 |  ⟦EOL⟧
-// 해설 L402: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.StartXpsJogNegative(object, MouseButtonEventArgs)
-L000402 |     private async void StartXpsJogNegative(object sender, MouseButtonEventArgs e) ⟦EOL⟧
-// 해설 L403: 구문 블록 경계입니다 · 소속 StartXpsJogNegative.
-L000403 |     { ⟦EOL⟧
-// 해설 L404: 값을 대상에 대입합니다: e.Handled = true
-L000404 |         e.Handled = true; ⟦EOL⟧
-// 해설 L405: 비동기 완료를 기다립니다: await ExecuteXpsJogEvent(positive: false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteXpsJogEvent(positive: false)
-L000405 |         await ExecuteXpsJogEvent(positive: false); ⟦EOL⟧
-// 해설 L406: 구문 블록 경계입니다 · 소속 StartXpsJogNegative.
-L000406 |     } ⟦EOL⟧
-L000407 |  ⟦EOL⟧
-// 해설 L408: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.StartXpsJogPositive(object, MouseButtonEventArgs)
-L000408 |     private async void StartXpsJogPositive(object sender, MouseButtonEventArgs e) ⟦EOL⟧
-// 해설 L409: 구문 블록 경계입니다 · 소속 StartXpsJogPositive.
-L000409 |     { ⟦EOL⟧
-// 해설 L410: 값을 대상에 대입합니다: e.Handled = true
-L000410 |         e.Handled = true; ⟦EOL⟧
-// 해설 L411: 비동기 완료를 기다립니다: await ExecuteXpsJogEvent(positive: true) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteXpsJogEvent(positive: true)
-L000411 |         await ExecuteXpsJogEvent(positive: true); ⟦EOL⟧
-// 해설 L412: 구문 블록 경계입니다 · 소속 StartXpsJogPositive.
+L000399 |         { ⟦EOL⟧
+// 해설 L400: 호출자에게 값 또는 제어를 반환합니다: return;
+L000400 |             return; ⟦EOL⟧
+// 해설 L401: 구문 블록 경계입니다 · 소속 OpenXpsMultiMoveTargetInput.
+L000401 |         } ⟦EOL⟧
+L000402 |  ⟦EOL⟧
+// 해설 L403: 값을 대상에 대입합니다: e.Handled = true
+L000403 |         e.Handled = true; ⟦EOL⟧
+// 해설 L404: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CValueInputDialog($"Axis {row.Axis} Target Position", row.TargetPosition, EN_RECIPE_DATA_TYPE.Double, 0, 0) { Owner = Window.GetWindow(this) } / 지역 변수를 선언합니다: var dialog = new CValueInputDialog($"Axis {row.Axis} Target Position", row.TargetPosition, EN_RECIPE_DATA_TYPE.Double, 0, 0) { Owner = Window.GetWindow(this) }; / 변수의 초기값을 지정합니다: dialog = new CValueInputDialog($"Axis {row.Axis} Target Position", row.TargetPosition, EN_RECIPE_DATA_TYPE.Double, 0, 0) { Owner = Window.GetWindow(this) }
+L000404 |         var dialog = new CValueInputDialog($"Axis {row.Axis} Target Position", row.TargetPosition, EN_RECIPE_DATA_TYPE.Double, 0, 0) ⟦EOL⟧
+// 해설 L405: 구문 블록 경계입니다 · 소속 OpenXpsMultiMoveTargetInput.
+L000405 |         { ⟦EOL⟧
+// 해설 L406: 값을 대상에 대입합니다: Owner = Window.GetWindow(this) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)
+L000406 |             Owner = Window.GetWindow(this) ⟦EOL⟧
+// 해설 L407: 구문 블록 경계입니다 · 소속 OpenXpsMultiMoveTargetInput.
+L000407 |         }; ⟦EOL⟧
+// 해설 L408: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 조건에 따라 분기합니다: if (dialog.ShowDialog() == true)
+L000408 |         if (dialog.ShowDialog() == true) ⟦EOL⟧
+// 해설 L409: 구문 블록 경계입니다 · 소속 OpenXpsMultiMoveTargetInput.
+L000409 |         { ⟦EOL⟧
+// 해설 L410: 값을 대상에 대입합니다: row.TargetPosition = dialog.ResultValue
+L000410 |             row.TargetPosition = dialog.ResultValue; ⟦EOL⟧
+// 해설 L411: 구문 블록 경계입니다 · 소속 OpenXpsMultiMoveTargetInput.
+L000411 |         } ⟦EOL⟧
+// 해설 L412: 구문 블록 경계입니다 · 소속 OpenXpsMultiMoveTargetInput.
 L000412 |     } ⟦EOL⟧
 L000413 |  ⟦EOL⟧
-// 해설 L414: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.StopXpsJog(object, MouseButtonEventArgs)
-L000414 |     private async void StopXpsJog(object sender, MouseButtonEventArgs e) ⟦EOL⟧
-// 해설 L415: 구문 블록 경계입니다 · 소속 StopXpsJog.
+// 해설 L414: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.StartXpsJogNegative(object, MouseButtonEventArgs)
+L000414 |     private async void StartXpsJogNegative(object sender, MouseButtonEventArgs e) ⟦EOL⟧
+// 해설 L415: 구문 블록 경계입니다 · 소속 StartXpsJogNegative.
 L000415 |     { ⟦EOL⟧
 // 해설 L416: 값을 대상에 대입합니다: e.Handled = true
 L000416 |         e.Handled = true; ⟦EOL⟧
-// 해설 L417: 비동기 완료를 기다립니다: await ExecuteXpsJogEvent(positive: null) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteXpsJogEvent(positive: null)
-L000417 |         await ExecuteXpsJogEvent(positive: null); ⟦EOL⟧
-// 해설 L418: 구문 블록 경계입니다 · 소속 StopXpsJog.
+// 해설 L417: 비동기 완료를 기다립니다: await ExecuteXpsJogEvent(positive: false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteXpsJogEvent(positive: false)
+L000417 |         await ExecuteXpsJogEvent(positive: false); ⟦EOL⟧
+// 해설 L418: 구문 블록 경계입니다 · 소속 StartXpsJogNegative.
 L000418 |     } ⟦EOL⟧
 L000419 |  ⟦EOL⟧
-// 해설 L420: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.StopXpsJogOnMouseLeave(object, MouseEventArgs)
-L000420 |     private async void StopXpsJogOnMouseLeave(object sender, MouseEventArgs e) ⟦EOL⟧
-// 해설 L421: 구문 블록 경계입니다 · 소속 StopXpsJogOnMouseLeave.
+// 해설 L420: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.StartXpsJogPositive(object, MouseButtonEventArgs)
+L000420 |     private async void StartXpsJogPositive(object sender, MouseButtonEventArgs e) ⟦EOL⟧
+// 해설 L421: 구문 블록 경계입니다 · 소속 StartXpsJogPositive.
 L000421 |     { ⟦EOL⟧
-// 해설 L422: 비동기 완료를 기다립니다: await ExecuteXpsJogEvent(positive: null) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteXpsJogEvent(positive: null)
-L000422 |         await ExecuteXpsJogEvent(positive: null); ⟦EOL⟧
-// 해설 L423: 구문 블록 경계입니다 · 소속 StopXpsJogOnMouseLeave.
-L000423 |     } ⟦EOL⟧
-L000424 |  ⟦EOL⟧
-// 해설 L425: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.StopXpsJogOnLostMouseCapture(object, MouseEventArgs)
-L000425 |     private async void StopXpsJogOnLostMouseCapture(object sender, MouseEventArgs e) ⟦EOL⟧
-// 해설 L426: 구문 블록 경계입니다 · 소속 StopXpsJogOnLostMouseCapture.
-L000426 |     { ⟦EOL⟧
-// 해설 L427: 비동기 완료를 기다립니다: await ExecuteXpsJogEvent(positive: null) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteXpsJogEvent(positive: null)
-L000427 |         await ExecuteXpsJogEvent(positive: null); ⟦EOL⟧
-// 해설 L428: 구문 블록 경계입니다 · 소속 StopXpsJogOnLostMouseCapture.
-L000428 |     } ⟦EOL⟧
-L000429 |  ⟦EOL⟧
-// 해설 L430: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.StopXpsJogOnLostKeyboardFocus(object, KeyboardFocusChangedEventArgs)
-L000430 |     private async void StopXpsJogOnLostKeyboardFocus(object sender, KeyboardFocusChangedEventArgs e) ⟦EOL⟧
-// 해설 L431: 구문 블록 경계입니다 · 소속 StopXpsJogOnLostKeyboardFocus.
-L000431 |     { ⟦EOL⟧
-// 해설 L432: 비동기 완료를 기다립니다: await ExecuteXpsJogEvent(positive: null) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteXpsJogEvent(positive: null)
-L000432 |         await ExecuteXpsJogEvent(positive: null); ⟦EOL⟧
-// 해설 L433: 구문 블록 경계입니다 · 소속 StopXpsJogOnLostKeyboardFocus.
-L000433 |     } ⟦EOL⟧
-L000434 |  ⟦EOL⟧
-// 해설 L435: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.Views.CMonitorView.ExecuteXpsJogEvent(bool?)
-L000435 |     private async Task ExecuteXpsJogEvent(bool? positive) ⟦EOL⟧
-// 해설 L436: 구문 블록 경계입니다 · 소속 ExecuteXpsJogEvent.
-L000436 |     { ⟦EOL⟧
-// 해설 L437: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetMonitorMenu() / 조건에 따라 분기합니다: if (GetMonitorMenu()is not { } monitor)
-L000437 |         if (GetMonitorMenu()is not { } monitor) ⟦EOL⟧
-// 해설 L438: 구문 블록 경계입니다 · 소속 ExecuteXpsJogEvent.
-L000438 |         { ⟦EOL⟧
-// 해설 L439: 호출자에게 값 또는 제어를 반환합니다: return;
-L000439 |             return; ⟦EOL⟧
-// 해설 L440: 구문 블록 경계입니다 · 소속 ExecuteXpsJogEvent.
-L000440 |         } ⟦EOL⟧
+// 해설 L422: 값을 대상에 대입합니다: e.Handled = true
+L000422 |         e.Handled = true; ⟦EOL⟧
+// 해설 L423: 비동기 완료를 기다립니다: await ExecuteXpsJogEvent(positive: true) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteXpsJogEvent(positive: true)
+L000423 |         await ExecuteXpsJogEvent(positive: true); ⟦EOL⟧
+// 해설 L424: 구문 블록 경계입니다 · 소속 StartXpsJogPositive.
+L000424 |     } ⟦EOL⟧
+L000425 |  ⟦EOL⟧
+// 해설 L426: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.StopXpsJog(object, MouseButtonEventArgs)
+L000426 |     private async void StopXpsJog(object sender, MouseButtonEventArgs e) ⟦EOL⟧
+// 해설 L427: 구문 블록 경계입니다 · 소속 StopXpsJog.
+L000427 |     { ⟦EOL⟧
+// 해설 L428: 값을 대상에 대입합니다: e.Handled = true
+L000428 |         e.Handled = true; ⟦EOL⟧
+// 해설 L429: 비동기 완료를 기다립니다: await ExecuteXpsJogEvent(positive: null) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteXpsJogEvent(positive: null)
+L000429 |         await ExecuteXpsJogEvent(positive: null); ⟦EOL⟧
+// 해설 L430: 구문 블록 경계입니다 · 소속 StopXpsJog.
+L000430 |     } ⟦EOL⟧
+L000431 |  ⟦EOL⟧
+// 해설 L432: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.StopXpsJogOnMouseLeave(object, MouseEventArgs)
+L000432 |     private async void StopXpsJogOnMouseLeave(object sender, MouseEventArgs e) ⟦EOL⟧
+// 해설 L433: 구문 블록 경계입니다 · 소속 StopXpsJogOnMouseLeave.
+L000433 |     { ⟦EOL⟧
+// 해설 L434: 비동기 완료를 기다립니다: await ExecuteXpsJogEvent(positive: null) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteXpsJogEvent(positive: null)
+L000434 |         await ExecuteXpsJogEvent(positive: null); ⟦EOL⟧
+// 해설 L435: 구문 블록 경계입니다 · 소속 StopXpsJogOnMouseLeave.
+L000435 |     } ⟦EOL⟧
+L000436 |  ⟦EOL⟧
+// 해설 L437: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.StopXpsJogOnLostMouseCapture(object, MouseEventArgs)
+L000437 |     private async void StopXpsJogOnLostMouseCapture(object sender, MouseEventArgs e) ⟦EOL⟧
+// 해설 L438: 구문 블록 경계입니다 · 소속 StopXpsJogOnLostMouseCapture.
+L000438 |     { ⟦EOL⟧
+// 해설 L439: 비동기 완료를 기다립니다: await ExecuteXpsJogEvent(positive: null) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteXpsJogEvent(positive: null)
+L000439 |         await ExecuteXpsJogEvent(positive: null); ⟦EOL⟧
+// 해설 L440: 구문 블록 경계입니다 · 소속 StopXpsJogOnLostMouseCapture.
+L000440 |     } ⟦EOL⟧
 L000441 |  ⟦EOL⟧
-// 해설 L442: 예외 처리 범위입니다: try
-L000442 |         try ⟦EOL⟧
-// 해설 L443: 구문 블록 경계입니다 · 소속 ExecuteXpsJogEvent.
-L000443 |         { ⟦EOL⟧
-// 해설 L444: 조건에 따라 분기합니다: if (positive.HasValue)
-L000444 |             if (positive.HasValue) ⟦EOL⟧
-// 해설 L445: 구문 블록 경계입니다 · 소속 ExecuteXpsJogEvent.
-L000445 |             { ⟦EOL⟧
-// 해설 L446: 비동기 완료를 기다립니다: await monitor.StartXpsJog(positive.Value) / 함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.StartXpsJog(positive.Value)
-L000446 |                 await monitor.StartXpsJog(positive.Value); ⟦EOL⟧
-// 해설 L447: 구문 블록 경계입니다 · 소속 ExecuteXpsJogEvent.
-L000447 |             } ⟦EOL⟧
-// 해설 L448: 앞 조건이 거짓인 경로입니다: else
-L000448 |             else ⟦EOL⟧
-// 해설 L449: 구문 블록 경계입니다 · 소속 ExecuteXpsJogEvent.
-L000449 |             { ⟦EOL⟧
-// 해설 L450: 비동기 완료를 기다립니다: await monitor.StopXpsJog() / 함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.StopXpsJog()
-L000450 |                 await monitor.StopXpsJog(); ⟦EOL⟧
-// 해설 L451: 구문 블록 경계입니다 · 소속 ExecuteXpsJogEvent.
-L000451 |             } ⟦EOL⟧
+// 해설 L442: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.StopXpsJogOnLostKeyboardFocus(object, KeyboardFocusChangedEventArgs)
+L000442 |     private async void StopXpsJogOnLostKeyboardFocus(object sender, KeyboardFocusChangedEventArgs e) ⟦EOL⟧
+// 해설 L443: 구문 블록 경계입니다 · 소속 StopXpsJogOnLostKeyboardFocus.
+L000443 |     { ⟦EOL⟧
+// 해설 L444: 비동기 완료를 기다립니다: await ExecuteXpsJogEvent(positive: null) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteXpsJogEvent(positive: null)
+L000444 |         await ExecuteXpsJogEvent(positive: null); ⟦EOL⟧
+// 해설 L445: 구문 블록 경계입니다 · 소속 StopXpsJogOnLostKeyboardFocus.
+L000445 |     } ⟦EOL⟧
+L000446 |  ⟦EOL⟧
+// 해설 L447: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.Views.CMonitorView.ExecuteXpsJogEvent(bool?)
+L000447 |     private async Task ExecuteXpsJogEvent(bool? positive) ⟦EOL⟧
+// 해설 L448: 구문 블록 경계입니다 · 소속 ExecuteXpsJogEvent.
+L000448 |     { ⟦EOL⟧
+// 해설 L449: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetMonitorMenu() / 조건에 따라 분기합니다: if (GetMonitorMenu()is not { } monitor)
+L000449 |         if (GetMonitorMenu()is not { } monitor) ⟦EOL⟧
+// 해설 L450: 구문 블록 경계입니다 · 소속 ExecuteXpsJogEvent.
+L000450 |         { ⟦EOL⟧
+// 해설 L451: 호출자에게 값 또는 제어를 반환합니다: return;
+L000451 |             return; ⟦EOL⟧
 // 해설 L452: 구문 블록 경계입니다 · 소속 ExecuteXpsJogEvent.
 L000452 |         } ⟦EOL⟧
-// 해설 L453: 지정 예외를 처리합니다: catch (OperationCanceledException) when (positive.HasValue)
-L000453 |         catch (OperationCanceledException)when (positive.HasValue) ⟦EOL⟧
-// 해설 L454: 구문 블록 경계입니다 · 소속 ExecuteXpsJogEvent.
-L000454 |         { ⟦EOL⟧
-// 해설 L455: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000455 |         // Releasing the hold-to-run button normally cancels an in-flight START. ⟦EOL⟧
-// 해설 L456: 구문 블록 경계입니다 · 소속 ExecuteXpsJogEvent.
-L000456 |         } ⟦EOL⟧
-// 해설 L457: 지정 예외를 처리합니다: catch (Exception exception)
-L000457 |         catch (Exception exception) ⟦EOL⟧
-// 해설 L458: 구문 블록 경계입니다 · 소속 ExecuteXpsJogEvent.
-L000458 |         { ⟦EOL⟧
-// 해설 L459: 함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.ReportXpsJogFailure(exception)
-L000459 |             monitor.ReportXpsJogFailure(exception); ⟦EOL⟧
-// 해설 L460: 구문 블록 경계입니다 · 소속 ExecuteXpsJogEvent.
-L000460 |         } ⟦EOL⟧
+L000453 |  ⟦EOL⟧
+// 해설 L454: 예외 처리 범위입니다: try
+L000454 |         try ⟦EOL⟧
+// 해설 L455: 구문 블록 경계입니다 · 소속 ExecuteXpsJogEvent.
+L000455 |         { ⟦EOL⟧
+// 해설 L456: 조건에 따라 분기합니다: if (positive.HasValue)
+L000456 |             if (positive.HasValue) ⟦EOL⟧
+// 해설 L457: 구문 블록 경계입니다 · 소속 ExecuteXpsJogEvent.
+L000457 |             { ⟦EOL⟧
+// 해설 L458: 비동기 완료를 기다립니다: await monitor.StartXpsJog(positive.Value) / 함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.StartXpsJog(positive.Value)
+L000458 |                 await monitor.StartXpsJog(positive.Value); ⟦EOL⟧
+// 해설 L459: 구문 블록 경계입니다 · 소속 ExecuteXpsJogEvent.
+L000459 |             } ⟦EOL⟧
+// 해설 L460: 앞 조건이 거짓인 경로입니다: else
+L000460 |             else ⟦EOL⟧
 // 해설 L461: 구문 블록 경계입니다 · 소속 ExecuteXpsJogEvent.
-L000461 |     } ⟦EOL⟧
-L000462 |  ⟦EOL⟧
-// 해설 L463: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.CMenuMonitor? Drilling.UI.Views.CMonitorView.GetMonitorMenu()
-L000463 |     private CMenuMonitor? GetMonitorMenu() ⟦EOL⟧
-// 해설 L464: 구문 블록 경계입니다 · 소속 GetMonitorMenu.
-L000464 |     { ⟦EOL⟧
-// 해설 L465: 조건에 따라 결과식을 선택합니다: DataContext is CRootView rootView ? rootView.CurrentScreen.Monitor : null / 호출자에게 값 또는 제어를 반환합니다: return DataContext is CRootView rootView ? rootView.CurrentScreen.Monitor : null;
-L000465 |         return DataContext is CRootView rootView ? rootView.CurrentScreen.Monitor : null; ⟦EOL⟧
-// 해설 L466: 구문 블록 경계입니다 · 소속 GetMonitorMenu.
-L000466 |     } ⟦EOL⟧
-L000467 |  ⟦EOL⟧
-// 해설 L468: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.OpenAttenuatorPositionInput(object, RoutedEventArgs)
-L000468 |     private void OpenAttenuatorPositionInput(object sender, RoutedEventArgs e) ⟦EOL⟧
-// 해설 L469: 구문 블록 경계입니다 · 소속 OpenAttenuatorPositionInput.
-L000469 |     { ⟦EOL⟧
-// 해설 L470: 조건에 따라 분기합니다: if (sender is not Button { Tag: ST_MONITOR_PARAMETER_ROW row } button)
-L000470 |         if (sender is not Button { Tag: ST_MONITOR_PARAMETER_ROW row } button) ⟦EOL⟧
-// 해설 L471: 구문 블록 경계입니다 · 소속 OpenAttenuatorPositionInput.
-L000471 |         { ⟦EOL⟧
-// 해설 L472: 호출자에게 값 또는 제어를 반환합니다: return;
-L000472 |             return; ⟦EOL⟧
-// 해설 L473: 구문 블록 경계입니다 · 소속 OpenAttenuatorPositionInput.
-L000473 |         } ⟦EOL⟧
+L000461 |             { ⟦EOL⟧
+// 해설 L462: 비동기 완료를 기다립니다: await monitor.StopXpsJog() / 함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.StopXpsJog()
+L000462 |                 await monitor.StopXpsJog(); ⟦EOL⟧
+// 해설 L463: 구문 블록 경계입니다 · 소속 ExecuteXpsJogEvent.
+L000463 |             } ⟦EOL⟧
+// 해설 L464: 구문 블록 경계입니다 · 소속 ExecuteXpsJogEvent.
+L000464 |         } ⟦EOL⟧
+// 해설 L465: 지정 예외를 처리합니다: catch (OperationCanceledException) when (positive.HasValue)
+L000465 |         catch (OperationCanceledException)when (positive.HasValue) ⟦EOL⟧
+// 해설 L466: 구문 블록 경계입니다 · 소속 ExecuteXpsJogEvent.
+L000466 |         { ⟦EOL⟧
+// 해설 L467: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000467 |         // Releasing the hold-to-run button normally cancels an in-flight START. ⟦EOL⟧
+// 해설 L468: 구문 블록 경계입니다 · 소속 ExecuteXpsJogEvent.
+L000468 |         } ⟦EOL⟧
+// 해설 L469: 지정 예외를 처리합니다: catch (Exception exception)
+L000469 |         catch (Exception exception) ⟦EOL⟧
+// 해설 L470: 구문 블록 경계입니다 · 소속 ExecuteXpsJogEvent.
+L000470 |         { ⟦EOL⟧
+// 해설 L471: 함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.ReportXpsJogFailure(exception)
+L000471 |             monitor.ReportXpsJogFailure(exception); ⟦EOL⟧
+// 해설 L472: 구문 블록 경계입니다 · 소속 ExecuteXpsJogEvent.
+L000472 |         } ⟦EOL⟧
+// 해설 L473: 구문 블록 경계입니다 · 소속 ExecuteXpsJogEvent.
+L000473 |     } ⟦EOL⟧
 L000474 |  ⟦EOL⟧
-// 해설 L475: 값을 대상에 대입합니다: e.Handled = true
-L000475 |         e.Handled = true; ⟦EOL⟧
-// 해설 L476: 지역 변수를 선언합니다: var parameter = row.Parameter ?? string.Empty; / 변수의 초기값을 지정합니다: parameter = row.Parameter ?? string.Empty
-L000476 |         var parameter = row.Parameter ?? string.Empty; ⟦EOL⟧
-// 해설 L477: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Equals(parameter, "Home Type", StringComparison.OrdinalIgnoreCase) / 조건에 따라 결과식을 선택합니다: string.Equals(parameter, "Home Type", StringComparison.OrdinalIgnoreCase) ? EN_RECIPE_DATA_TYPE.Int : EN_RECIPE_DATA_TYPE.Double / 지역 변수를 선언합니다: var dataType = string.Equals(parameter, "Home Type", StringComparison.OrdinalIgnoreCase) ? EN_RECIPE_DATA_TYPE.Int : EN_RECIPE_DATA_TYPE.Double; / 변수의 초기값을 지정합니다: dataType = string.Equals(parameter, "Home Type", StringComparison.OrdinalIgnoreCase) ? EN_RECIPE_DATA_TYPE.Int
-L000477 |         var dataType = string.Equals(parameter, "Home Type", StringComparison.OrdinalIgnoreCase) ? EN_RECIPE_DATA_TYPE.Int : EN_RECIPE_DATA_TYPE.Double; ⟦EOL⟧
-// 해설 L478: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CValueInputDialog(parameter, row.Value, dataType, 0, 0) { Owner = Window.GetWindow(this) } / 지역 변수를 선언합니다: var dialog = new CValueInputDialog(parameter, row.Value, dataType, 0, 0) { Owner = Window.GetWindow(this) }; / 변수의 초기값을 지정합니다: dialog = new CValueInputDialog(parameter, row.Value, dataType, 0, 0) { Owner = Window.GetWindow(this) }
-L000478 |         var dialog = new CValueInputDialog(parameter, row.Value, dataType, 0, 0) ⟦EOL⟧
-// 해설 L479: 구문 블록 경계입니다 · 소속 OpenAttenuatorPositionInput.
-L000479 |         { ⟦EOL⟧
-// 해설 L480: 값을 대상에 대입합니다: Owner = Window.GetWindow(this) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)
-L000480 |             Owner = Window.GetWindow(this) ⟦EOL⟧
+// 해설 L475: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.CMenuMonitor? Drilling.UI.Views.CMonitorView.GetMonitorMenu()
+L000475 |     private CMenuMonitor? GetMonitorMenu() ⟦EOL⟧
+// 해설 L476: 구문 블록 경계입니다 · 소속 GetMonitorMenu.
+L000476 |     { ⟦EOL⟧
+// 해설 L477: 조건에 따라 결과식을 선택합니다: DataContext is CRootView rootView ? rootView.CurrentScreen.Monitor : null / 호출자에게 값 또는 제어를 반환합니다: return DataContext is CRootView rootView ? rootView.CurrentScreen.Monitor : null;
+L000477 |         return DataContext is CRootView rootView ? rootView.CurrentScreen.Monitor : null; ⟦EOL⟧
+// 해설 L478: 구문 블록 경계입니다 · 소속 GetMonitorMenu.
+L000478 |     } ⟦EOL⟧
+L000479 |  ⟦EOL⟧
+// 해설 L480: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.OpenAttenuatorPositionInput(object, RoutedEventArgs)
+L000480 |     private void OpenAttenuatorPositionInput(object sender, RoutedEventArgs e) ⟦EOL⟧
 // 해설 L481: 구문 블록 경계입니다 · 소속 OpenAttenuatorPositionInput.
-L000481 |         }; ⟦EOL⟧
-// 해설 L482: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 조건에 따라 분기합니다: if (dialog.ShowDialog() == true)
-L000482 |         if (dialog.ShowDialog() == true) ⟦EOL⟧
+L000481 |     { ⟦EOL⟧
+// 해설 L482: 조건에 따라 분기합니다: if (sender is not Button { Tag: ST_MONITOR_PARAMETER_ROW row } button)
+L000482 |         if (sender is not Button { Tag: ST_MONITOR_PARAMETER_ROW row } button) ⟦EOL⟧
 // 해설 L483: 구문 블록 경계입니다 · 소속 OpenAttenuatorPositionInput.
 L000483 |         { ⟦EOL⟧
-// 해설 L484: 값을 대상에 대입합니다: row.Value = dialog.ResultValue
-L000484 |             row.Value = dialog.ResultValue; ⟦EOL⟧
-// 해설 L485: 값을 대상에 대입합니다: button.Content = dialog.ResultValue
-L000485 |             button.Content = dialog.ResultValue; ⟦EOL⟧
-// 해설 L486: 구문 블록 경계입니다 · 소속 OpenAttenuatorPositionInput.
-L000486 |         } ⟦EOL⟧
-// 해설 L487: 구문 블록 경계입니다 · 소속 OpenAttenuatorPositionInput.
-L000487 |     } ⟦EOL⟧
-L000488 |  ⟦EOL⟧
-// 해설 L489: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.OpenBetTableInput(object, RoutedEventArgs)
-L000489 |     private void OpenBetTableInput(object sender, RoutedEventArgs e) ⟦EOL⟧
-// 해설 L490: 구문 블록 경계입니다 · 소속 OpenBetTableInput.
-L000490 |     { ⟦EOL⟧
-// 해설 L491: 조건에 따라 분기합니다: if (sender is not Button { DataContext: ST_MONITOR_BET_TABLE_ROW row, Tag: string field } button)
-L000491 |         if (sender is not Button { DataContext: ST_MONITOR_BET_TABLE_ROW row, Tag: string field } button) ⟦EOL⟧
-// 해설 L492: 구문 블록 경계입니다 · 소속 OpenBetTableInput.
-L000492 |         { ⟦EOL⟧
-// 해설 L493: 호출자에게 값 또는 제어를 반환합니다: return;
-L000493 |             return; ⟦EOL⟧
-// 해설 L494: 구문 블록 경계입니다 · 소속 OpenBetTableInput.
-L000494 |         } ⟦EOL⟧
-L000495 |  ⟦EOL⟧
-// 해설 L496: 값을 대상에 대입합니다: e.Handled = true
-L000496 |         e.Handled = true; ⟦EOL⟧
-// 해설 L497: 지역 변수를 선언합니다: var currentValue = field switch { "DESCRIPTION" => row.Description, "DIV" => row.Div, "MAG" => row.Mag, _ => "" }; / 값별 결과식을 선택합니다: field switch { "DESCRIPTION" => row.Description, "DIV" => row.Div, "MAG" => row.Mag, _ => "" } / 변수의 초기값을 지정합니다: currentValue = field switch { "DESCRIPTION" => row.Description, "DIV" => row.Div, "MAG" => row.Mag, _ => "" }
-L000497 |         var currentValue = field switch ⟦EOL⟧
-// 해설 L498: 구문 블록 경계입니다 · 소속 OpenBetTableInput.
-L000498 |         { ⟦EOL⟧
-// 해설 L499: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.OpenBetTableInput(object, RoutedEventArgs)
-L000499 |             "DESCRIPTION" => row.Description, ⟦EOL⟧
-// 해설 L500: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.OpenBetTableInput(object, RoutedEventArgs)
-L000500 |             "DIV" => row.Div, ⟦EOL⟧
+// 해설 L484: 호출자에게 값 또는 제어를 반환합니다: return;
+L000484 |             return; ⟦EOL⟧
+// 해설 L485: 구문 블록 경계입니다 · 소속 OpenAttenuatorPositionInput.
+L000485 |         } ⟦EOL⟧
+L000486 |  ⟦EOL⟧
+// 해설 L487: 값을 대상에 대입합니다: e.Handled = true
+L000487 |         e.Handled = true; ⟦EOL⟧
+// 해설 L488: 지역 변수를 선언합니다: var parameter = row.Parameter ?? string.Empty; / 변수의 초기값을 지정합니다: parameter = row.Parameter ?? string.Empty
+L000488 |         var parameter = row.Parameter ?? string.Empty; ⟦EOL⟧
+// 해설 L489: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Equals(parameter, "Home Type", StringComparison.OrdinalIgnoreCase) / 조건에 따라 결과식을 선택합니다: string.Equals(parameter, "Home Type", StringComparison.OrdinalIgnoreCase) ? EN_RECIPE_DATA_TYPE.Int : EN_RECIPE_DATA_TYPE.Double / 지역 변수를 선언합니다: var dataType = string.Equals(parameter, "Home Type", StringComparison.OrdinalIgnoreCase) ? EN_RECIPE_DATA_TYPE.Int : EN_RECIPE_DATA_TYPE.Double; / 변수의 초기값을 지정합니다: dataType = string.Equals(parameter, "Home Type", StringComparison.OrdinalIgnoreCase) ? EN_RECIPE_DATA_TYPE.Int
+L000489 |         var dataType = string.Equals(parameter, "Home Type", StringComparison.OrdinalIgnoreCase) ? EN_RECIPE_DATA_TYPE.Int : EN_RECIPE_DATA_TYPE.Double; ⟦EOL⟧
+// 해설 L490: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CValueInputDialog(parameter, row.Value, dataType, 0, 0) { Owner = Window.GetWindow(this) } / 지역 변수를 선언합니다: var dialog = new CValueInputDialog(parameter, row.Value, dataType, 0, 0) { Owner = Window.GetWindow(this) }; / 변수의 초기값을 지정합니다: dialog = new CValueInputDialog(parameter, row.Value, dataType, 0, 0) { Owner = Window.GetWindow(this) }
+L000490 |         var dialog = new CValueInputDialog(parameter, row.Value, dataType, 0, 0) ⟦EOL⟧
+// 해설 L491: 구문 블록 경계입니다 · 소속 OpenAttenuatorPositionInput.
+L000491 |         { ⟦EOL⟧
+// 해설 L492: 값을 대상에 대입합니다: Owner = Window.GetWindow(this) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)
+L000492 |             Owner = Window.GetWindow(this) ⟦EOL⟧
+// 해설 L493: 구문 블록 경계입니다 · 소속 OpenAttenuatorPositionInput.
+L000493 |         }; ⟦EOL⟧
+// 해설 L494: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 조건에 따라 분기합니다: if (dialog.ShowDialog() == true)
+L000494 |         if (dialog.ShowDialog() == true) ⟦EOL⟧
+// 해설 L495: 구문 블록 경계입니다 · 소속 OpenAttenuatorPositionInput.
+L000495 |         { ⟦EOL⟧
+// 해설 L496: 값을 대상에 대입합니다: row.Value = dialog.ResultValue
+L000496 |             row.Value = dialog.ResultValue; ⟦EOL⟧
+// 해설 L497: 값을 대상에 대입합니다: button.Content = dialog.ResultValue
+L000497 |             button.Content = dialog.ResultValue; ⟦EOL⟧
+// 해설 L498: 구문 블록 경계입니다 · 소속 OpenAttenuatorPositionInput.
+L000498 |         } ⟦EOL⟧
+// 해설 L499: 구문 블록 경계입니다 · 소속 OpenAttenuatorPositionInput.
+L000499 |     } ⟦EOL⟧
+L000500 |  ⟦EOL⟧
 // 해설 L501: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.OpenBetTableInput(object, RoutedEventArgs)
-L000501 |             "MAG" => row.Mag, ⟦EOL⟧
-// 해설 L502: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.OpenBetTableInput(object, RoutedEventArgs)
-L000502 |             _ => "" ⟦EOL⟧
-// 해설 L503: 구문 블록 경계입니다 · 소속 OpenBetTableInput.
-L000503 |         }; ⟦EOL⟧
-// 해설 L504: 조건에 따라 결과식을 선택합니다: field == "DESCRIPTION" ? EN_RECIPE_DATA_TYPE.String : EN_RECIPE_DATA_TYPE.Int / 지역 변수를 선언합니다: var dataType = field == "DESCRIPTION" ? EN_RECIPE_DATA_TYPE.String : EN_RECIPE_DATA_TYPE.Int; / 변수의 초기값을 지정합니다: dataType = field == "DESCRIPTION" ? EN_RECIPE_DATA_TYPE.String : EN_RECIPE_DATA_TYPE.Int
-L000504 |         var dataType = field == "DESCRIPTION" ? EN_RECIPE_DATA_TYPE.String : EN_RECIPE_DATA_TYPE.Int; ⟦EOL⟧
-// 해설 L505: 조건에 따라 결과식을 선택합니다: field is "DIV" or "MAG" ? 4500 : 0 / 지역 변수를 선언합니다: var max = field is "DIV" or "MAG" ? 4500 : 0; / 변수의 초기값을 지정합니다: max = field is "DIV" or "MAG" ? 4500 : 0
-L000505 |         var max = field is "DIV" or "MAG" ? 4500 : 0; ⟦EOL⟧
-// 해설 L506: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CValueInputDialog(field, currentValue, dataType, 0, max) { Owner = Window.GetWindow(this) } / 지역 변수를 선언합니다: var dialog = new CValueInputDialog(field, currentValue, dataType, 0, max) { Owner = Window.GetWindow(this) }; / 변수의 초기값을 지정합니다: dialog = new CValueInputDialog(field, currentValue, dataType, 0, max) { Owner = Window.GetWindow(this) }
-L000506 |         var dialog = new CValueInputDialog(field, currentValue, dataType, 0, max) ⟦EOL⟧
-// 해설 L507: 구문 블록 경계입니다 · 소속 OpenBetTableInput.
-L000507 |         { ⟦EOL⟧
-// 해설 L508: 값을 대상에 대입합니다: Owner = Window.GetWindow(this) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)
-L000508 |             Owner = Window.GetWindow(this) ⟦EOL⟧
-// 해설 L509: 구문 블록 경계입니다 · 소속 OpenBetTableInput.
-L000509 |         }; ⟦EOL⟧
-// 해설 L510: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 조건에 따라 분기합니다: if (dialog.ShowDialog() != true)
-L000510 |         if (dialog.ShowDialog() != true) ⟦EOL⟧
-// 해설 L511: 구문 블록 경계입니다 · 소속 OpenBetTableInput.
-L000511 |         { ⟦EOL⟧
-// 해설 L512: 호출자에게 값 또는 제어를 반환합니다: return;
-L000512 |             return; ⟦EOL⟧
-// 해설 L513: 구문 블록 경계입니다 · 소속 OpenBetTableInput.
-L000513 |         } ⟦EOL⟧
-L000514 |  ⟦EOL⟧
-// 해설 L515: 값에 따라 분기합니다: switch (field)
-L000515 |         switch (field) ⟦EOL⟧
-// 해설 L516: 구문 블록 경계입니다 · 소속 OpenBetTableInput.
-L000516 |         { ⟦EOL⟧
-// 해설 L517: 분기값/패턴의 구간입니다: case "DESCRIPTION":
-L000517 |             case "DESCRIPTION": ⟦EOL⟧
-// 해설 L518: 값을 대상에 대입합니다: row.Description = dialog.ResultValue
-L000518 |                 row.Description = dialog.ResultValue; ⟦EOL⟧
-// 해설 L519: 해당 반복/분기 구간을 종료합니다: break;
-L000519 |                 break; ⟦EOL⟧
-// 해설 L520: 분기값/패턴의 구간입니다: case "DIV":
-L000520 |             case "DIV": ⟦EOL⟧
-// 해설 L521: 값을 대상에 대입합니다: row.Div = dialog.ResultValue
-L000521 |                 row.Div = dialog.ResultValue; ⟦EOL⟧
-// 해설 L522: 해당 반복/분기 구간을 종료합니다: break;
-L000522 |                 break; ⟦EOL⟧
-// 해설 L523: 분기값/패턴의 구간입니다: case "MAG":
-L000523 |             case "MAG": ⟦EOL⟧
-// 해설 L524: 값을 대상에 대입합니다: row.Mag = dialog.ResultValue
-L000524 |                 row.Mag = dialog.ResultValue; ⟦EOL⟧
-// 해설 L525: 해당 반복/분기 구간을 종료합니다: break;
-L000525 |                 break; ⟦EOL⟧
-// 해설 L526: 구문 블록 경계입니다 · 소속 OpenBetTableInput.
-L000526 |         } ⟦EOL⟧
-L000527 |  ⟦EOL⟧
-// 해설 L528: 값을 대상에 대입합니다: button.Content = dialog.ResultValue
-L000528 |         button.Content = dialog.ResultValue; ⟦EOL⟧
-// 해설 L529: 구문 블록 경계입니다 · 소속 OpenBetTableInput.
-L000529 |     } ⟦EOL⟧
-L000530 |  ⟦EOL⟧
-// 해설 L531: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.OpenBetPositionInput(object, RoutedEventArgs)
-L000531 |     private void OpenBetPositionInput(object sender, RoutedEventArgs e) ⟦EOL⟧
-// 해설 L532: 구문 블록 경계입니다 · 소속 OpenBetPositionInput.
-L000532 |     { ⟦EOL⟧
-// 해설 L533: 조건에 따라 분기합니다: if (sender is not Button { Tag: ST_MONITOR_PARAMETER_ROW row } button)
-L000533 |         if (sender is not Button { Tag: ST_MONITOR_PARAMETER_ROW row } button) ⟦EOL⟧
-// 해설 L534: 구문 블록 경계입니다 · 소속 OpenBetPositionInput.
-L000534 |         { ⟦EOL⟧
-// 해설 L535: 호출자에게 값 또는 제어를 반환합니다: return;
-L000535 |             return; ⟦EOL⟧
-// 해설 L536: 구문 블록 경계입니다 · 소속 OpenBetPositionInput.
-L000536 |         } ⟦EOL⟧
-L000537 |  ⟦EOL⟧
-// 해설 L538: 값을 대상에 대입합니다: e.Handled = true
-L000538 |         e.Handled = true; ⟦EOL⟧
-// 해설 L539: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CValueInputDialog(row.Parameter, row.Value, EN_RECIPE_DATA_TYPE.Int, 0, 4500) { Owner = Window.GetWindow(this) } / 지역 변수를 선언합니다: var dialog = new CValueInputDialog(row.Parameter, row.Value, EN_RECIPE_DATA_TYPE.Int, 0, 4500) { Owner = Window.GetWindow(this) }; / 변수의 초기값을 지정합니다: dialog = new CValueInputDialog(row.Parameter, row.Value, EN_RECIPE_DATA_TYPE.Int, 0, 4500) { Owner = Window.GetWindow(this) }
-L000539 |         var dialog = new CValueInputDialog(row.Parameter, row.Value, EN_RECIPE_DATA_TYPE.Int, 0, 4500) ⟦EOL⟧
-// 해설 L540: 구문 블록 경계입니다 · 소속 OpenBetPositionInput.
-L000540 |         { ⟦EOL⟧
-// 해설 L541: 값을 대상에 대입합니다: Owner = Window.GetWindow(this) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)
-L000541 |             Owner = Window.GetWindow(this) ⟦EOL⟧
-// 해설 L542: 구문 블록 경계입니다 · 소속 OpenBetPositionInput.
-L000542 |         }; ⟦EOL⟧
-// 해설 L543: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 조건에 따라 분기합니다: if (dialog.ShowDialog() == true)
-L000543 |         if (dialog.ShowDialog() == true) ⟦EOL⟧
+L000501 |     private void OpenBetTableInput(object sender, RoutedEventArgs e) ⟦EOL⟧
+// 해설 L502: 구문 블록 경계입니다 · 소속 OpenBetTableInput.
+L000502 |     { ⟦EOL⟧
+// 해설 L503: 조건에 따라 분기합니다: if (sender is not Button { DataContext: ST_MONITOR_BET_TABLE_ROW row, Tag: string field } button)
+L000503 |         if (sender is not Button { DataContext: ST_MONITOR_BET_TABLE_ROW row, Tag: string field } button) ⟦EOL⟧
+// 해설 L504: 구문 블록 경계입니다 · 소속 OpenBetTableInput.
+L000504 |         { ⟦EOL⟧
+// 해설 L505: 호출자에게 값 또는 제어를 반환합니다: return;
+L000505 |             return; ⟦EOL⟧
+// 해설 L506: 구문 블록 경계입니다 · 소속 OpenBetTableInput.
+L000506 |         } ⟦EOL⟧
+L000507 |  ⟦EOL⟧
+// 해설 L508: 값을 대상에 대입합니다: e.Handled = true
+L000508 |         e.Handled = true; ⟦EOL⟧
+// 해설 L509: 지역 변수를 선언합니다: var currentValue = field switch { "DESCRIPTION" => row.Description, "DIV" => row.Div, "MAG" => row.Mag, _ => "" }; / 값별 결과식을 선택합니다: field switch { "DESCRIPTION" => row.Description, "DIV" => row.Div, "MAG" => row.Mag, _ => "" } / 변수의 초기값을 지정합니다: currentValue = field switch { "DESCRIPTION" => row.Description, "DIV" => row.Div, "MAG" => row.Mag, _ => "" }
+L000509 |         var currentValue = field switch ⟦EOL⟧
+// 해설 L510: 구문 블록 경계입니다 · 소속 OpenBetTableInput.
+L000510 |         { ⟦EOL⟧
+// 해설 L511: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.OpenBetTableInput(object, RoutedEventArgs)
+L000511 |             "DESCRIPTION" => row.Description, ⟦EOL⟧
+// 해설 L512: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.OpenBetTableInput(object, RoutedEventArgs)
+L000512 |             "DIV" => row.Div, ⟦EOL⟧
+// 해설 L513: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.OpenBetTableInput(object, RoutedEventArgs)
+L000513 |             "MAG" => row.Mag, ⟦EOL⟧
+// 해설 L514: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.OpenBetTableInput(object, RoutedEventArgs)
+L000514 |             _ => "" ⟦EOL⟧
+// 해설 L515: 구문 블록 경계입니다 · 소속 OpenBetTableInput.
+L000515 |         }; ⟦EOL⟧
+// 해설 L516: 조건에 따라 결과식을 선택합니다: field == "DESCRIPTION" ? EN_RECIPE_DATA_TYPE.String : EN_RECIPE_DATA_TYPE.Int / 지역 변수를 선언합니다: var dataType = field == "DESCRIPTION" ? EN_RECIPE_DATA_TYPE.String : EN_RECIPE_DATA_TYPE.Int; / 변수의 초기값을 지정합니다: dataType = field == "DESCRIPTION" ? EN_RECIPE_DATA_TYPE.String : EN_RECIPE_DATA_TYPE.Int
+L000516 |         var dataType = field == "DESCRIPTION" ? EN_RECIPE_DATA_TYPE.String : EN_RECIPE_DATA_TYPE.Int; ⟦EOL⟧
+// 해설 L517: 조건에 따라 결과식을 선택합니다: field is "DIV" or "MAG" ? 4500 : 0 / 지역 변수를 선언합니다: var max = field is "DIV" or "MAG" ? 4500 : 0; / 변수의 초기값을 지정합니다: max = field is "DIV" or "MAG" ? 4500 : 0
+L000517 |         var max = field is "DIV" or "MAG" ? 4500 : 0; ⟦EOL⟧
+// 해설 L518: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CValueInputDialog(field, currentValue, dataType, 0, max) { Owner = Window.GetWindow(this) } / 지역 변수를 선언합니다: var dialog = new CValueInputDialog(field, currentValue, dataType, 0, max) { Owner = Window.GetWindow(this) }; / 변수의 초기값을 지정합니다: dialog = new CValueInputDialog(field, currentValue, dataType, 0, max) { Owner = Window.GetWindow(this) }
+L000518 |         var dialog = new CValueInputDialog(field, currentValue, dataType, 0, max) ⟦EOL⟧
+// 해설 L519: 구문 블록 경계입니다 · 소속 OpenBetTableInput.
+L000519 |         { ⟦EOL⟧
+// 해설 L520: 값을 대상에 대입합니다: Owner = Window.GetWindow(this) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)
+L000520 |             Owner = Window.GetWindow(this) ⟦EOL⟧
+// 해설 L521: 구문 블록 경계입니다 · 소속 OpenBetTableInput.
+L000521 |         }; ⟦EOL⟧
+// 해설 L522: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 조건에 따라 분기합니다: if (dialog.ShowDialog() != true)
+L000522 |         if (dialog.ShowDialog() != true) ⟦EOL⟧
+// 해설 L523: 구문 블록 경계입니다 · 소속 OpenBetTableInput.
+L000523 |         { ⟦EOL⟧
+// 해설 L524: 호출자에게 값 또는 제어를 반환합니다: return;
+L000524 |             return; ⟦EOL⟧
+// 해설 L525: 구문 블록 경계입니다 · 소속 OpenBetTableInput.
+L000525 |         } ⟦EOL⟧
+L000526 |  ⟦EOL⟧
+// 해설 L527: 값에 따라 분기합니다: switch (field)
+L000527 |         switch (field) ⟦EOL⟧
+// 해설 L528: 구문 블록 경계입니다 · 소속 OpenBetTableInput.
+L000528 |         { ⟦EOL⟧
+// 해설 L529: 분기값/패턴의 구간입니다: case "DESCRIPTION":
+L000529 |             case "DESCRIPTION": ⟦EOL⟧
+// 해설 L530: 값을 대상에 대입합니다: row.Description = dialog.ResultValue
+L000530 |                 row.Description = dialog.ResultValue; ⟦EOL⟧
+// 해설 L531: 해당 반복/분기 구간을 종료합니다: break;
+L000531 |                 break; ⟦EOL⟧
+// 해설 L532: 분기값/패턴의 구간입니다: case "DIV":
+L000532 |             case "DIV": ⟦EOL⟧
+// 해설 L533: 값을 대상에 대입합니다: row.Div = dialog.ResultValue
+L000533 |                 row.Div = dialog.ResultValue; ⟦EOL⟧
+// 해설 L534: 해당 반복/분기 구간을 종료합니다: break;
+L000534 |                 break; ⟦EOL⟧
+// 해설 L535: 분기값/패턴의 구간입니다: case "MAG":
+L000535 |             case "MAG": ⟦EOL⟧
+// 해설 L536: 값을 대상에 대입합니다: row.Mag = dialog.ResultValue
+L000536 |                 row.Mag = dialog.ResultValue; ⟦EOL⟧
+// 해설 L537: 해당 반복/분기 구간을 종료합니다: break;
+L000537 |                 break; ⟦EOL⟧
+// 해설 L538: 구문 블록 경계입니다 · 소속 OpenBetTableInput.
+L000538 |         } ⟦EOL⟧
+L000539 |  ⟦EOL⟧
+// 해설 L540: 값을 대상에 대입합니다: button.Content = dialog.ResultValue
+L000540 |         button.Content = dialog.ResultValue; ⟦EOL⟧
+// 해설 L541: 구문 블록 경계입니다 · 소속 OpenBetTableInput.
+L000541 |     } ⟦EOL⟧
+L000542 |  ⟦EOL⟧
+// 해설 L543: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.OpenBetPositionInput(object, RoutedEventArgs)
+L000543 |     private void OpenBetPositionInput(object sender, RoutedEventArgs e) ⟦EOL⟧
 // 해설 L544: 구문 블록 경계입니다 · 소속 OpenBetPositionInput.
-L000544 |         { ⟦EOL⟧
-// 해설 L545: 값을 대상에 대입합니다: row.Value = dialog.ResultValue
-L000545 |             row.Value = dialog.ResultValue; ⟦EOL⟧
-// 해설 L546: 값을 대상에 대입합니다: button.Content = dialog.ResultValue
-L000546 |             button.Content = dialog.ResultValue; ⟦EOL⟧
-// 해설 L547: 구문 블록 경계입니다 · 소속 OpenBetPositionInput.
-L000547 |         } ⟦EOL⟧
+L000544 |     { ⟦EOL⟧
+// 해설 L545: 조건에 따라 분기합니다: if (sender is not Button { Tag: ST_MONITOR_PARAMETER_ROW row } button)
+L000545 |         if (sender is not Button { Tag: ST_MONITOR_PARAMETER_ROW row } button) ⟦EOL⟧
+// 해설 L546: 구문 블록 경계입니다 · 소속 OpenBetPositionInput.
+L000546 |         { ⟦EOL⟧
+// 해설 L547: 호출자에게 값 또는 제어를 반환합니다: return;
+L000547 |             return; ⟦EOL⟧
 // 해설 L548: 구문 블록 경계입니다 · 소속 OpenBetPositionInput.
-L000548 |     } ⟦EOL⟧
+L000548 |         } ⟦EOL⟧
 L000549 |  ⟦EOL⟧
-// 해설 L550: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.OpenMelsecWriteInput(object, RoutedEventArgs)
-L000550 |     private void OpenMelsecWriteInput(object sender, RoutedEventArgs e) ⟦EOL⟧
-// 해설 L551: 구문 블록 경계입니다 · 소속 OpenMelsecWriteInput.
-L000551 |     { ⟦EOL⟧
-// 해설 L552: 조건에 따라 분기합니다: if (sender is not Button { DataContext: ST_MONITOR_MELSEC_ROW row } || !row.CanWrite || row.UsesWriteSelection)
-L000552 |         if (sender is not Button { DataContext: ST_MONITOR_MELSEC_ROW row } || !row.CanWrite || row.UsesWriteSelection) ⟦EOL⟧
-// 해설 L553: 구문 블록 경계입니다 · 소속 OpenMelsecWriteInput.
-L000553 |         { ⟦EOL⟧
-// 해설 L554: 호출자에게 값 또는 제어를 반환합니다: return;
-L000554 |             return; ⟦EOL⟧
-// 해설 L555: 구문 블록 경계입니다 · 소속 OpenMelsecWriteInput.
-L000555 |         } ⟦EOL⟧
-L000556 |  ⟦EOL⟧
-// 해설 L557: 값을 대상에 대입합니다: e.Handled = true
-L000557 |         e.Handled = true; ⟦EOL⟧
-// 해설 L558: 함수·델리게이트 또는 객체 생성자를 호출합니다: EnsureMelsecWriteInputUnlocked(e) / 조건에 따라 분기합니다: if (!EnsureMelsecWriteInputUnlocked(e))
-L000558 |         if (!EnsureMelsecWriteInputUnlocked(e)) ⟦EOL⟧
-// 해설 L559: 구문 블록 경계입니다 · 소속 OpenMelsecWriteInput.
-L000559 |         { ⟦EOL⟧
-// 해설 L560: 호출자에게 값 또는 제어를 반환합니다: return;
-L000560 |             return; ⟦EOL⟧
-// 해설 L561: 구문 블록 경계입니다 · 소속 OpenMelsecWriteInput.
-L000561 |         } ⟦EOL⟧
-L000562 |  ⟦EOL⟧
-// 해설 L563: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CValueInputDialog($"{row.Id} Write Value", row.WriteValue, row.WriteInputType, 0, 0) { Owner = Window.GetWindow(this) } / 지역 변수를 선언합니다: var dialog = new CValueInputDialog($"{row.Id} Write Value", row.WriteValue, row.WriteInputType, 0, 0) { Owner = Window.GetWindow(this) }; / 변수의 초기값을 지정합니다: dialog = new CValueInputDialog($"{row.Id} Write Value", row.WriteValue, row.WriteInputType, 0, 0) { Owner = Window.GetWindow(this) }
-L000563 |         var dialog = new CValueInputDialog($"{row.Id} Write Value", row.WriteValue, row.WriteInputType, 0, 0) ⟦EOL⟧
-// 해설 L564: 구문 블록 경계입니다 · 소속 OpenMelsecWriteInput.
-L000564 |         { ⟦EOL⟧
-// 해설 L565: 값을 대상에 대입합니다: Owner = Window.GetWindow(this) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)
-L000565 |             Owner = Window.GetWindow(this) ⟦EOL⟧
-// 해설 L566: 구문 블록 경계입니다 · 소속 OpenMelsecWriteInput.
-L000566 |         }; ⟦EOL⟧
-// 해설 L567: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 함수·델리게이트 또는 객체 생성자를 호출합니다: EnsureMelsecWriteInputUnlocked(e) / 조건에 따라 분기합니다: if (dialog.ShowDialog() == true && EnsureMelsecWriteInputUnlocked(e))
-L000567 |         if (dialog.ShowDialog() == true && EnsureMelsecWriteInputUnlocked(e)) ⟦EOL⟧
-// 해설 L568: 구문 블록 경계입니다 · 소속 OpenMelsecWriteInput.
-L000568 |         { ⟦EOL⟧
-// 해설 L569: 값을 대상에 대입합니다: row.WriteValue = dialog.ResultValue
-L000569 |             row.WriteValue = dialog.ResultValue; ⟦EOL⟧
-// 해설 L570: 구문 블록 경계입니다 · 소속 OpenMelsecWriteInput.
-L000570 |         } ⟦EOL⟧
+// 해설 L550: 값을 대상에 대입합니다: e.Handled = true
+L000550 |         e.Handled = true; ⟦EOL⟧
+// 해설 L551: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CValueInputDialog(row.Parameter, row.Value, EN_RECIPE_DATA_TYPE.Int, 0, 4500) { Owner = Window.GetWindow(this) } / 지역 변수를 선언합니다: var dialog = new CValueInputDialog(row.Parameter, row.Value, EN_RECIPE_DATA_TYPE.Int, 0, 4500) { Owner = Window.GetWindow(this) }; / 변수의 초기값을 지정합니다: dialog = new CValueInputDialog(row.Parameter, row.Value, EN_RECIPE_DATA_TYPE.Int, 0, 4500) { Owner = Window.GetWindow(this) }
+L000551 |         var dialog = new CValueInputDialog(row.Parameter, row.Value, EN_RECIPE_DATA_TYPE.Int, 0, 4500) ⟦EOL⟧
+// 해설 L552: 구문 블록 경계입니다 · 소속 OpenBetPositionInput.
+L000552 |         { ⟦EOL⟧
+// 해설 L553: 값을 대상에 대입합니다: Owner = Window.GetWindow(this) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)
+L000553 |             Owner = Window.GetWindow(this) ⟦EOL⟧
+// 해설 L554: 구문 블록 경계입니다 · 소속 OpenBetPositionInput.
+L000554 |         }; ⟦EOL⟧
+// 해설 L555: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 조건에 따라 분기합니다: if (dialog.ShowDialog() == true)
+L000555 |         if (dialog.ShowDialog() == true) ⟦EOL⟧
+// 해설 L556: 구문 블록 경계입니다 · 소속 OpenBetPositionInput.
+L000556 |         { ⟦EOL⟧
+// 해설 L557: 값을 대상에 대입합니다: row.Value = dialog.ResultValue
+L000557 |             row.Value = dialog.ResultValue; ⟦EOL⟧
+// 해설 L558: 값을 대상에 대입합니다: button.Content = dialog.ResultValue
+L000558 |             button.Content = dialog.ResultValue; ⟦EOL⟧
+// 해설 L559: 구문 블록 경계입니다 · 소속 OpenBetPositionInput.
+L000559 |         } ⟦EOL⟧
+// 해설 L560: 구문 블록 경계입니다 · 소속 OpenBetPositionInput.
+L000560 |     } ⟦EOL⟧
+L000561 |  ⟦EOL⟧
+// 해설 L562: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.OpenMelsecWriteInput(object, RoutedEventArgs)
+L000562 |     private void OpenMelsecWriteInput(object sender, RoutedEventArgs e) ⟦EOL⟧
+// 해설 L563: 구문 블록 경계입니다 · 소속 OpenMelsecWriteInput.
+L000563 |     { ⟦EOL⟧
+// 해설 L564: 조건에 따라 분기합니다: if (sender is not Button { DataContext: ST_MONITOR_MELSEC_ROW row } || !row.CanWrite || row.UsesWriteSelection)
+L000564 |         if (sender is not Button { DataContext: ST_MONITOR_MELSEC_ROW row } || !row.CanWrite || row.UsesWriteSelection) ⟦EOL⟧
+// 해설 L565: 구문 블록 경계입니다 · 소속 OpenMelsecWriteInput.
+L000565 |         { ⟦EOL⟧
+// 해설 L566: 호출자에게 값 또는 제어를 반환합니다: return;
+L000566 |             return; ⟦EOL⟧
+// 해설 L567: 구문 블록 경계입니다 · 소속 OpenMelsecWriteInput.
+L000567 |         } ⟦EOL⟧
+L000568 |  ⟦EOL⟧
+// 해설 L569: 값을 대상에 대입합니다: e.Handled = true
+L000569 |         e.Handled = true; ⟦EOL⟧
+// 해설 L570: 함수·델리게이트 또는 객체 생성자를 호출합니다: EnsureMelsecWriteInputUnlocked(e) / 조건에 따라 분기합니다: if (!EnsureMelsecWriteInputUnlocked(e))
+L000570 |         if (!EnsureMelsecWriteInputUnlocked(e)) ⟦EOL⟧
 // 해설 L571: 구문 블록 경계입니다 · 소속 OpenMelsecWriteInput.
-L000571 |     } ⟦EOL⟧
-L000572 |  ⟦EOL⟧
-// 해설 L573: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.MelsecWriteSelectionPreviewInput(object, RoutedEventArgs)
-L000573 |     private void MelsecWriteSelectionPreviewInput(object sender, RoutedEventArgs e) ⟦EOL⟧
-// 해설 L574: 구문 블록 경계입니다 · 소속 MelsecWriteSelectionPreviewInput.
-L000574 |     { ⟦EOL⟧
-// 해설 L575: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000575 |         // Keep focus navigation available while blocking selection changes. ⟦EOL⟧
-// 해설 L576: 조건에 따라 분기합니다: if (e is KeyEventArgs key && key.Key is Key.Tab or Key.Escape or Key.LeftShift or Key.RightShift or Key.LeftCtrl or Key.RightCtrl or Key.LeftAlt or Key.RightAlt)
-L000576 |         if (e is KeyEventArgs key && key.Key is Key.Tab or Key.Escape or ⟦EOL⟧
-// 해설 L577: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.MelsecWriteSelectionPreviewInput(object, RoutedEventArgs)
-L000577 |             Key.LeftShift or Key.RightShift or Key.LeftCtrl or Key.RightCtrl or Key.LeftAlt or Key.RightAlt) ⟦EOL⟧
-// 해설 L578: 구문 블록 경계입니다 · 소속 MelsecWriteSelectionPreviewInput.
-L000578 |         { ⟦EOL⟧
-// 해설 L579: 호출자에게 값 또는 제어를 반환합니다: return;
-L000579 |             return; ⟦EOL⟧
-// 해설 L580: 구문 블록 경계입니다 · 소속 MelsecWriteSelectionPreviewInput.
-L000580 |         } ⟦EOL⟧
-L000581 |  ⟦EOL⟧
-// 해설 L582: 함수·델리게이트 또는 객체 생성자를 호출합니다: EnsureMelsecWriteInputUnlocked(e)
-L000582 |         EnsureMelsecWriteInputUnlocked(e); ⟦EOL⟧
-// 해설 L583: 구문 블록 경계입니다 · 소속 MelsecWriteSelectionPreviewInput.
+L000571 |         { ⟦EOL⟧
+// 해설 L572: 호출자에게 값 또는 제어를 반환합니다: return;
+L000572 |             return; ⟦EOL⟧
+// 해설 L573: 구문 블록 경계입니다 · 소속 OpenMelsecWriteInput.
+L000573 |         } ⟦EOL⟧
+L000574 |  ⟦EOL⟧
+// 해설 L575: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CValueInputDialog($"{row.Id} Write Value", row.WriteValue, row.WriteInputType, 0, 0) { Owner = Window.GetWindow(this) } / 지역 변수를 선언합니다: var dialog = new CValueInputDialog($"{row.Id} Write Value", row.WriteValue, row.WriteInputType, 0, 0) { Owner = Window.GetWindow(this) }; / 변수의 초기값을 지정합니다: dialog = new CValueInputDialog($"{row.Id} Write Value", row.WriteValue, row.WriteInputType, 0, 0) { Owner = Window.GetWindow(this) }
+L000575 |         var dialog = new CValueInputDialog($"{row.Id} Write Value", row.WriteValue, row.WriteInputType, 0, 0) ⟦EOL⟧
+// 해설 L576: 구문 블록 경계입니다 · 소속 OpenMelsecWriteInput.
+L000576 |         { ⟦EOL⟧
+// 해설 L577: 값을 대상에 대입합니다: Owner = Window.GetWindow(this) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)
+L000577 |             Owner = Window.GetWindow(this) ⟦EOL⟧
+// 해설 L578: 구문 블록 경계입니다 · 소속 OpenMelsecWriteInput.
+L000578 |         }; ⟦EOL⟧
+// 해설 L579: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 함수·델리게이트 또는 객체 생성자를 호출합니다: EnsureMelsecWriteInputUnlocked(e) / 조건에 따라 분기합니다: if (dialog.ShowDialog() == true && EnsureMelsecWriteInputUnlocked(e))
+L000579 |         if (dialog.ShowDialog() == true && EnsureMelsecWriteInputUnlocked(e)) ⟦EOL⟧
+// 해설 L580: 구문 블록 경계입니다 · 소속 OpenMelsecWriteInput.
+L000580 |         { ⟦EOL⟧
+// 해설 L581: 값을 대상에 대입합니다: row.WriteValue = dialog.ResultValue
+L000581 |             row.WriteValue = dialog.ResultValue; ⟦EOL⟧
+// 해설 L582: 구문 블록 경계입니다 · 소속 OpenMelsecWriteInput.
+L000582 |         } ⟦EOL⟧
+// 해설 L583: 구문 블록 경계입니다 · 소속 OpenMelsecWriteInput.
 L000583 |     } ⟦EOL⟧
 L000584 |  ⟦EOL⟧
-// 해설 L585: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CMonitorView.EnsureMelsecWriteInputUnlocked(RoutedEventArgs)
-L000585 |     private bool EnsureMelsecWriteInputUnlocked(RoutedEventArgs e) ⟦EOL⟧
-// 해설 L586: 구문 블록 경계입니다 · 소속 EnsureMelsecWriteInputUnlocked.
+// 해설 L585: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.MelsecWriteSelectionPreviewInput(object, RoutedEventArgs)
+L000585 |     private void MelsecWriteSelectionPreviewInput(object sender, RoutedEventArgs e) ⟦EOL⟧
+// 해설 L586: 구문 블록 경계입니다 · 소속 MelsecWriteSelectionPreviewInput.
 L000586 |     { ⟦EOL⟧
-// 해설 L587: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetMonitorMenu() / 지역 변수를 선언합니다: var monitor = GetMonitorMenu(); / 변수의 초기값을 지정합니다: monitor = GetMonitorMenu()
-L000587 |         var monitor = GetMonitorMenu(); ⟦EOL⟧
-// 해설 L588: 조건에 따라 분기합니다: if (monitor?.IsMelsecWriteUnlocked == true)
-L000588 |         if (monitor?.IsMelsecWriteUnlocked == true) ⟦EOL⟧
-// 해설 L589: 구문 블록 경계입니다 · 소속 EnsureMelsecWriteInputUnlocked.
-L000589 |         { ⟦EOL⟧
-// 해설 L590: 호출자에게 값 또는 제어를 반환합니다: return true;
-L000590 |             return true; ⟦EOL⟧
-// 해설 L591: 구문 블록 경계입니다 · 소속 EnsureMelsecWriteInputUnlocked.
-L000591 |         } ⟦EOL⟧
-L000592 |  ⟦EOL⟧
-// 해설 L593: 값을 대상에 대입합니다: e.Handled = true
-L000593 |         e.Handled = true; ⟦EOL⟧
-// 해설 L594: 조건에 따라 분기합니다: if (monitor is not null)
-L000594 |         if (monitor is not null) ⟦EOL⟧
-// 해설 L595: 구문 블록 경계입니다 · 소속 EnsureMelsecWriteInputUnlocked.
-L000595 |         { ⟦EOL⟧
-// 해설 L596: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowWarning("MELSEC WRITE LOCK", "WRITE LOCK 상태에서는 값을 입력하거나 변경할 수 없습니다.\nWRITE UNLOCK 후 다시 입력해 주세요.", Window.GetWindow(this))
-L000596 |             CRecipeConfirmDialog.ShowWarning("MELSEC WRITE LOCK", ⟦EOL⟧
+// 해설 L587: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000587 |         // Keep focus navigation available while blocking selection changes. ⟦EOL⟧
+// 해설 L588: 조건에 따라 분기합니다: if (e is KeyEventArgs key && key.Key is Key.Tab or Key.Escape or Key.LeftShift or Key.RightShift or Key.LeftCtrl or Key.RightCtrl or Key.LeftAlt or Key.RightAlt)
+L000588 |         if (e is KeyEventArgs key && key.Key is Key.Tab or Key.Escape or ⟦EOL⟧
+// 해설 L589: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CMonitorView.MelsecWriteSelectionPreviewInput(object, RoutedEventArgs)
+L000589 |             Key.LeftShift or Key.RightShift or Key.LeftCtrl or Key.RightCtrl or Key.LeftAlt or Key.RightAlt) ⟦EOL⟧
+// 해설 L590: 구문 블록 경계입니다 · 소속 MelsecWriteSelectionPreviewInput.
+L000590 |         { ⟦EOL⟧
+// 해설 L591: 호출자에게 값 또는 제어를 반환합니다: return;
+L000591 |             return; ⟦EOL⟧
+// 해설 L592: 구문 블록 경계입니다 · 소속 MelsecWriteSelectionPreviewInput.
+L000592 |         } ⟦EOL⟧
+L000593 |  ⟦EOL⟧
+// 해설 L594: 함수·델리게이트 또는 객체 생성자를 호출합니다: EnsureMelsecWriteInputUnlocked(e)
+L000594 |         EnsureMelsecWriteInputUnlocked(e); ⟦EOL⟧
+// 해설 L595: 구문 블록 경계입니다 · 소속 MelsecWriteSelectionPreviewInput.
+L000595 |     } ⟦EOL⟧
+L000596 |  ⟦EOL⟧
 // 해설 L597: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CMonitorView.EnsureMelsecWriteInputUnlocked(RoutedEventArgs)
-L000597 |                 "WRITE LOCK 상태에서는 값을 입력하거나 변경할 수 없습니다.\nWRITE UNLOCK 후 다시 입력해 주세요.", ⟦EOL⟧
-// 해설 L598: 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)
-L000598 |                 Window.GetWindow(this)); ⟦EOL⟧
-// 해설 L599: 구문 블록 경계입니다 · 소속 EnsureMelsecWriteInputUnlocked.
-L000599 |         } ⟦EOL⟧
-// 해설 L600: 호출자에게 값 또는 제어를 반환합니다: return false;
-L000600 |         return false; ⟦EOL⟧
+L000597 |     private bool EnsureMelsecWriteInputUnlocked(RoutedEventArgs e) ⟦EOL⟧
+// 해설 L598: 구문 블록 경계입니다 · 소속 EnsureMelsecWriteInputUnlocked.
+L000598 |     { ⟦EOL⟧
+// 해설 L599: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetMonitorMenu() / 지역 변수를 선언합니다: var monitor = GetMonitorMenu(); / 변수의 초기값을 지정합니다: monitor = GetMonitorMenu()
+L000599 |         var monitor = GetMonitorMenu(); ⟦EOL⟧
+// 해설 L600: 조건에 따라 분기합니다: if (monitor?.IsMelsecWriteUnlocked == true)
+L000600 |         if (monitor?.IsMelsecWriteUnlocked == true) ⟦EOL⟧
 // 해설 L601: 구문 블록 경계입니다 · 소속 EnsureMelsecWriteInputUnlocked.
-L000601 |     } ⟦EOL⟧
-L000602 |  ⟦EOL⟧
-// 해설 L603: 구문 블록 경계입니다.
-L000603 | } ⟦EOL⟧
+L000601 |         { ⟦EOL⟧
+// 해설 L602: 호출자에게 값 또는 제어를 반환합니다: return true;
+L000602 |             return true; ⟦EOL⟧
+// 해설 L603: 구문 블록 경계입니다 · 소속 EnsureMelsecWriteInputUnlocked.
+L000603 |         } ⟦EOL⟧
+L000604 |  ⟦EOL⟧
+// 해설 L605: 값을 대상에 대입합니다: e.Handled = true
+L000605 |         e.Handled = true; ⟦EOL⟧
+// 해설 L606: 조건에 따라 분기합니다: if (monitor is not null)
+L000606 |         if (monitor is not null) ⟦EOL⟧
+// 해설 L607: 구문 블록 경계입니다 · 소속 EnsureMelsecWriteInputUnlocked.
+L000607 |         { ⟦EOL⟧
+// 해설 L608: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowWarning("MELSEC WRITE LOCK", "WRITE LOCK 상태에서는 값을 입력하거나 변경할 수 없습니다.\nWRITE UNLOCK 후 다시 입력해 주세요.", Window.GetWindow(this))
+L000608 |             CRecipeConfirmDialog.ShowWarning("MELSEC WRITE LOCK", ⟦EOL⟧
+// 해설 L609: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CMonitorView.EnsureMelsecWriteInputUnlocked(RoutedEventArgs)
+L000609 |                 "WRITE LOCK 상태에서는 값을 입력하거나 변경할 수 없습니다.\nWRITE UNLOCK 후 다시 입력해 주세요.", ⟦EOL⟧
+// 해설 L610: 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)
+L000610 |                 Window.GetWindow(this)); ⟦EOL⟧
+// 해설 L611: 구문 블록 경계입니다 · 소속 EnsureMelsecWriteInputUnlocked.
+L000611 |         } ⟦EOL⟧
+// 해설 L612: 호출자에게 값 또는 제어를 반환합니다: return false;
+L000612 |         return false; ⟦EOL⟧
+// 해설 L613: 구문 블록 경계입니다 · 소속 EnsureMelsecWriteInputUnlocked.
+L000613 |     } ⟦EOL⟧
+L000614 |  ⟦EOL⟧
+// 해설 L615: 구문 블록 경계입니다.
+L000615 | } ⟦EOL⟧

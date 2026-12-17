@@ -1,0 +1,155 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: Drilling.UI/Menu/Menus/CHeadAssignmentCache.cs
+Commit: c685e8bb1d4a6561222c2760cabffde8882a1e21
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Recipe;
+L000001 | using Drilling.Common.Recipe; ⟦EOL⟧
+L000002 |  ⟦EOL⟧
+// 해설 L3: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.UI.Menu.Menus;
+L000003 | namespace Drilling.UI.Menu.Menus; ⟦EOL⟧
+L000004 |  ⟦EOL⟧
+// 해설 L5: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000005 | // 선택 색과 무관한 미리보기 집계만 보관한다. 가공 명령의 좌표/검증에는 사용하지 않는다. ⟦EOL⟧
+// 해설 L6: 타입의 구조/상속 선언입니다: internal static class CHeadAssignmentCache
+L000006 | internal static class CHeadAssignmentCache ⟦EOL⟧
+// 해설 L7: 구문 블록 경계입니다.
+L000007 | { ⟦EOL⟧
+// 해설 L8: 타입의 구조/상속 선언입니다: internal readonly record struct Scope(double Width, double Height, double ReferenceX,
+L000008 |     internal readonly record struct Scope(double Width, double Height, double ReferenceX, ⟦EOL⟧
+// 해설 L9: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000009 |         (double X, double Y)? Shift, int Enabled); ⟦EOL⟧
+// 해설 L10: 타입의 구조/상속 선언입니다: internal sealed record Counts(long Total, long Unassigned, IReadOnlyDictionary<int, long> ByHead, string? Error = null);
+L000010 |     internal sealed record Counts(long Total, long Unassigned, IReadOnlyDictionary<int, long> ByHead, string? Error = null); ⟦EOL⟧
+// 해설 L11: 타입의 구조/상속 선언입니다: private sealed record Entry(Scope Scope, ST_CELL_PATTERN_DEFINITION Definition,
+L000011 |     private sealed record Entry(Scope Scope, ST_CELL_PATTERN_DEFINITION Definition, ⟦EOL⟧
+// 해설 L12: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000012 |         (double Start, double End, double Center)[] Fields, long[] Previous, Counts Counts); ⟦EOL⟧
+L000013 |  ⟦EOL⟧
+// 해설 L14: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000014 |     // WPF 스레드별로 CELL당 한 건. SHOT 배열과 화면 객체는 보유하지 않는다. ⟦EOL⟧
+// 해설 L15: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.Dictionary<int, Drilling.UI.Menu.Menus.CHeadAssignmentCache.Entry>? Drilling.UI.Menu.Menus.CHeadAssignmentCache._last
+L000015 |     [ThreadStatic] private static Dictionary<int, Entry>? _last; ⟦EOL⟧
+L000016 |  ⟦EOL⟧
+// 해설 L17: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.CHeadAssignmentCache.Counts Drilling.UI.Menu.Menus.CHeadAssignmentCache.GetCounts(Drilling.UI.Menu.Menus.CHeadAssignmentCache.Scope, (double Start, double End, double Center)[], Drilling.
+L000017 |     internal static Counts GetCounts(Scope scope, (double Start, double End, double Center)[] fields, ⟦EOL⟧
+// 해설 L18: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.CHeadAssignmentCache.Counts Drilling.UI.Menu.Menus.CHeadAssignmentCache.GetCounts(Drilling.UI.Menu.Menus.CHeadAssignmentCache.Scope, (double Start, double End, double Center)[], Drilling.
+L000018 |         ST_CELL_PATTERN_DEFINITION definition, IReadOnlyDictionary<int, long> assigned) ⟦EOL⟧
+// 해설 L19: 구문 블록 경계입니다 · 소속 GetCounts.
+L000019 |     { ⟦EOL⟧
+// 해설 L20: 값을 대상에 대입합니다: _last ??= new() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new() / 지역 변수를 선언합니다: var cache = _last ??= new(); / 변수의 초기값을 지정합니다: cache = _last ??= new()
+L000020 |         var cache = _last ??= new(); ⟦EOL⟧
+// 해설 L21: 지역 변수를 선언합니다: int cell = definition.CellNo; / 변수의 초기값을 지정합니다: cell = definition.CellNo
+L000021 |         int cell = definition.CellNo; ⟦EOL⟧
+// 해설 L22: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000022 |         // 경계의 동률 판정은 앞선 CELL의 배정 수에 의존한다. 부분 표시와 순서 변경도 반영한다. ⟦EOL⟧
+// 해설 L23: 지역 변수를 선언합니다: var previous = new long[fields.Length + 1]; / 변수의 초기값을 지정합니다: previous = new long[fields.Length + 1]
+L000023 |         var previous = new long[fields.Length + 1]; ⟦EOL⟧
+// 해설 L24: 값을 대상에 대입합니다: previous[pair.Key] = pair.Value / 컬렉션 요소를 순회합니다: foreach (var pair in assigned)
+L000024 |         foreach (var pair in assigned) previous[pair.Key] = pair.Value; ⟦EOL⟧
+// 해설 L25: 함수·델리게이트 또는 객체 생성자를 호출합니다: cache.TryGetValue(cell, out var entry) / 조건에 따라 분기합니다: if (cache.TryGetValue(cell, out var entry) && entry.Scope == scope && entry.Definition == definition && entry.Fields.AsSpan().SequenceEqual(fields) && entry.Previous.AsSpan().SequenceEqual(previous))
+L000025 |         if (cache.TryGetValue(cell, out var entry) && entry.Scope == scope && entry.Definition == definition ⟦EOL⟧
+// 해설 L26: 함수·델리게이트 또는 객체 생성자를 호출합니다: entry.Fields.AsSpan().SequenceEqual(fields) / 함수·델리게이트 또는 객체 생성자를 호출합니다: entry.Fields.AsSpan() / 함수·델리게이트 또는 객체 생성자를 호출합니다: entry.Previous.AsSpan().SequenceEqual(previous) / 함수·델리게이트 또는 객체 생성자를 호출합니다: entry.Previous.AsSpan()
+L000026 |             && entry.Fields.AsSpan().SequenceEqual(fields) && entry.Previous.AsSpan().SequenceEqual(previous)) ⟦EOL⟧
+// 해설 L27: 호출자에게 값 또는 제어를 반환합니다: return entry.Counts;
+L000027 |             return entry.Counts; ⟦EOL⟧
+L000028 |  ⟦EOL⟧
+// 해설 L29: 함수·델리게이트 또는 객체 생성자를 호출합니다: CCellPatternCalculator.Calculate(definition) / 지역 변수를 선언합니다: var layout = CCellPatternCalculator.Calculate(definition); / 변수의 초기값을 지정합니다: layout = CCellPatternCalculator.Calculate(definition)
+L000029 |         var layout = CCellPatternCalculator.Calculate(definition); ⟦EOL⟧
+// 해설 L30: 함수·델리게이트 또는 객체 생성자를 호출합니다: assigned.Keys.ToDictionary(head => head, _ => 0L) / 지역 변수를 선언합니다: var counts = assigned.Keys.ToDictionary(head => head, _ => 0L); / 변수의 초기값을 지정합니다: counts = assigned.Keys.ToDictionary(head => head, _ => 0L)
+L000030 |         var counts = assigned.Keys.ToDictionary(head => head, _ => 0L); ⟦EOL⟧
+// 해설 L31: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(0, 0, counts, layout.ValidationMessage) / 조건에 따라 분기합니다: if (!layout.IsValid) / 호출자에게 값 또는 제어를 반환합니다: return new(0, 0, counts, layout.ValidationMessage);
+L000031 |         if (!layout.IsValid) return new(0, 0, counts, layout.ValidationMessage); ⟦EOL⟧
+// 해설 L32: 지역 변수를 선언합니다: double radius = layout.BeamHalfSpanMillimeters + definition.PixelSizeMillimeters / 2.0; / 변수의 초기값을 지정합니다: radius = layout.BeamHalfSpanMillimeters + definition.PixelSizeMillimeters / 2.0
+L000032 |         double radius = layout.BeamHalfSpanMillimeters + definition.PixelSizeMillimeters / 2.0; ⟦EOL⟧
+// 해설 L33: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(radius) / 조건에 따라 분기합니다: if (!double.IsFinite(radius) || radius < 0)
+L000033 |         if (!double.IsFinite(radius) || radius < 0) ⟦EOL⟧
+// 해설 L34: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(0, 0, counts, $"Cell{cell} preview radius must be a finite value greater than or equal to 0. Current value: {radius}") / 호출자에게 값 또는 제어를 반환합니다: return new(0, 0, counts, $"Cell{cell} preview radius must be a finite value greater than or equal to 0. Current value: {radius}");
+L000034 |             return new(0, 0, counts, $"Cell{cell} preview radius must be a finite value greater than or equal to 0. Current value: {radius}"); ⟦EOL⟧
+L000035 |  ⟦EOL⟧
+// 해설 L36: 지역 변수를 선언합니다: const double tolerance = 0.000001; / 변수의 초기값을 지정합니다: tolerance = 0.000001
+L000036 |         const double tolerance = 0.000001; ⟦EOL⟧
+// 해설 L37: 함수·델리게이트 또는 객체 생성자를 호출합니다: scope.Shift.GetValueOrDefault() / 지역 변수를 선언합니다: var shift = scope.Shift.GetValueOrDefault(); / 변수의 초기값을 지정합니다: shift = scope.Shift.GetValueOrDefault()
+L000037 |         var shift = scope.Shift.GetValueOrDefault(); ⟦EOL⟧
+// 해설 L38: 함수·델리게이트 또는 객체 생성자를 호출합니다: previous.Clone() / 지역 변수를 선언합니다: var totals = (long[])previous.Clone(); / 변수의 초기값을 지정합니다: totals = (long[])previous.Clone()
+L000038 |         var totals = (long[])previous.Clone(); ⟦EOL⟧
+// 해설 L39: 지역 변수를 선언합니다: long unassigned = 0; / 변수의 초기값을 지정합니다: unassigned = 0
+L000039 |         long unassigned = 0; ⟦EOL⟧
+// 해설 L40: 컬렉션 요소를 순회합니다: foreach (var point in layout.ShotCenters)
+L000040 |         foreach (var point in layout.ShotCenters) ⟦EOL⟧
+// 해설 L41: 구문 블록 경계입니다 · 소속 GetCounts.
+L000041 |         { ⟦EOL⟧
+// 해설 L42: 지역 변수를 선언합니다: double x = point.DesignX + shift.X; / 변수의 초기값을 지정합니다: x = point.DesignX + shift.X
+L000042 |             double x = point.DesignX + shift.X; ⟦EOL⟧
+// 해설 L43: 지역 변수를 선언합니다: double y = point.DesignY - shift.Y; / 변수의 초기값을 지정합니다: y = point.DesignY - shift.Y
+L000043 |             double y = point.DesignY - shift.Y; ⟦EOL⟧
+// 해설 L44: 조건에 따라 결과식을 선택합니다: scope.Shift.HasValue ? x >= -tolerance && x <= scope.Width + tolerance && y >= -tolerance && y <= scope.Height + tolerance : x - radius >= 0 && x + radius <= scope.Width && y - radius >= 0 && y + radius <= scope.Height / 지역 변수를 선언합니다: bool inside = scope.Shift.HasValue ? x >= -tolerance && x <= scope.Width + tolerance && y >= -tolerance && y <= scope.Height + tolerance : x - radius >= 0 && x + radius <= scope.Width && y - radius >= 0 && y + radius <= scope.Heig / 변수의 초기값을 지정합니다: inside = scope.Shift.HasValue ? x >=
+L000044 |             bool inside = scope.Shift.HasValue ⟦EOL⟧
+// 해설 L45: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.CHeadAssignmentCache.Counts Drilling.UI.Menu.Menus.CHeadAssignmentCache.GetCounts(Drilling.UI.Menu.Menus.CHeadAssignmentCache.Scope, (double Start, double End, double Center)[], Drilling.
+L000045 |                 ? x >= -tolerance && x <= scope.Width + tolerance && y >= -tolerance && y <= scope.Height + tolerance ⟦EOL⟧
+// 해설 L46: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.CHeadAssignmentCache.Counts Drilling.UI.Menu.Menus.CHeadAssignmentCache.GetCounts(Drilling.UI.Menu.Menus.CHeadAssignmentCache.Scope, (double Start, double End, double Center)[], Drilling.
+L000046 |                 : x - radius >= 0 && x + radius <= scope.Width && y - radius >= 0 && y + radius <= scope.Height; ⟦EOL⟧
+// 해설 L47: 다음 반복으로 진행합니다: continue; / 조건에 따라 분기합니다: if (!inside)
+L000047 |             if (!inside) continue; ⟦EOL⟧
+// 해설 L48: 함수·델리게이트 또는 객체 생성자를 호출합니다: FindHead(x + scope.ReferenceX, fields, totals) / 지역 변수를 선언합니다: int head = FindHead(x + scope.ReferenceX, fields, totals); / 변수의 초기값을 지정합니다: head = FindHead(x + scope.ReferenceX, fields, totals)
+L000048 |             int head = FindHead(x + scope.ReferenceX, fields, totals); ⟦EOL⟧
+// 해설 L49: 다음 반복으로 진행합니다: continue; / 조건에 따라 분기합니다: if (head == 0 || (scope.Enabled & (1 << head)) == 0)
+L000049 |             if (head == 0 || (scope.Enabled & (1 << head)) == 0) { unassigned++; continue; } ⟦EOL⟧
+// 해설 L50: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.CHeadAssignmentCache.Counts Drilling.UI.Menu.Menus.CHeadAssignmentCache.GetCounts(Drilling.UI.Menu.Menus.CHeadAssignmentCache.Scope, (double Start, double End, double Center)[], Drilling.
+L000050 |             totals[head]++; ⟦EOL⟧
+// 해설 L51: 구문 블록 경계입니다 · 소속 GetCounts.
+L000051 |         } ⟦EOL⟧
+L000052 |  ⟦EOL⟧
+// 해설 L53: 값을 대상에 대입합니다: counts[head] = totals[head] - previous[head] / 컬렉션 요소를 순회합니다: foreach (int head in assigned.Keys)
+L000053 |         foreach (int head in assigned.Keys) counts[head] = totals[head] - previous[head]; ⟦EOL⟧
+// 해설 L54: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Counts(layout.ShotCenters.Count, unassigned, counts) / 지역 변수를 선언합니다: var result = new Counts(layout.ShotCenters.Count, unassigned, counts); / 변수의 초기값을 지정합니다: result = new Counts(layout.ShotCenters.Count, unassigned, counts)
+L000054 |         var result = new Counts(layout.ShotCenters.Count, unassigned, counts); ⟦EOL⟧
+// 해설 L55: 함수·델리게이트 또는 객체 생성자를 호출합니다: cache.ContainsKey(cell) / 함수·델리게이트 또는 객체 생성자를 호출합니다: cache.Clear() / 조건에 따라 분기합니다: if (cache.Count >= 256 && !cache.ContainsKey(cell))
+L000055 |         if (cache.Count >= 256 && !cache.ContainsKey(cell)) cache.Clear(); ⟦EOL⟧
+// 해설 L56: 값을 대상에 대입합니다: cache[cell] = new(scope, definition, fields, previous, result) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(scope, definition, fields, previous, result)
+L000056 |         cache[cell] = new(scope, definition, fields, previous, result); ⟦EOL⟧
+// 해설 L57: 호출자에게 값 또는 제어를 반환합니다: return result;
+L000057 |         return result; ⟦EOL⟧
+// 해설 L58: 구문 블록 경계입니다 · 소속 GetCounts.
+L000058 |     } ⟦EOL⟧
+L000059 |  ⟦EOL⟧
+// 해설 L60: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.Menu.Menus.CHeadAssignmentCache.FindHead(double, (double Start, double End, double Center)[], long[])
+L000060 |     private static int FindHead(double x, (double Start, double End, double Center)[] fields, long[] totals) ⟦EOL⟧
+// 해설 L61: 구문 블록 경계입니다 · 소속 FindHead.
+L000061 |     { ⟦EOL⟧
+// 해설 L62: 지역 변수를 선언합니다: int best = 0; / 변수의 초기값을 지정합니다: best = 0
+L000062 |         int best = 0; ⟦EOL⟧
+// 해설 L63: 지역 변수를 선언합니다: double nearest = 0; / 변수의 초기값을 지정합니다: nearest = 0
+L000063 |         double nearest = 0; ⟦EOL⟧
+// 해설 L64: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000064 |         // 거리 → 배정 수 → 번호 순. 미사용 헤드도 후보로 비교한 후 미배정 처리한다. ⟦EOL⟧
+// 해설 L65: 초기화·조건·증감이 있는 반복입니다: for (int i = 0; i < fields.Length; i++) / 변수의 초기값을 지정합니다: i = 0
+L000065 |         for (int i = 0; i < fields.Length; i++) ⟦EOL⟧
+// 해설 L66: 구문 블록 경계입니다 · 소속 FindHead.
+L000066 |         { ⟦EOL⟧
+// 해설 L67: 지역 변수를 선언합니다: var field = fields[i]; / 변수의 초기값을 지정합니다: field = fields[i]
+L000067 |             var field = fields[i]; ⟦EOL⟧
+// 해설 L68: 다음 반복으로 진행합니다: continue; / 조건에 따라 분기합니다: if (x < field.Start || x > field.End)
+L000068 |             if (x < field.Start || x > field.End) continue; ⟦EOL⟧
+// 해설 L69: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(x - field.Center) / 지역 변수를 선언합니다: double distance = Math.Abs(x - field.Center); / 변수의 초기값을 지정합니다: distance = Math.Abs(x - field.Center)
+L000069 |             double distance = Math.Abs(x - field.Center); ⟦EOL⟧
+// 해설 L70: 함수·델리게이트 또는 객체 생성자를 호출합니다: distance.CompareTo(nearest) / 지역 변수를 선언합니다: int order = distance.CompareTo(nearest); / 변수의 초기값을 지정합니다: order = distance.CompareTo(nearest)
+L000070 |             int order = distance.CompareTo(nearest); ⟦EOL⟧
+// 해설 L71: 조건에 따라 분기합니다: if (best == 0 || order < 0 || (order == 0 && totals[i + 1] < totals[best]))
+L000071 |             if (best == 0 || order < 0 || (order == 0 && totals[i + 1] < totals[best])) ⟦EOL⟧
+// 해설 L72: 구문 블록 경계입니다 · 소속 FindHead.
+L000072 |             { ⟦EOL⟧
+// 해설 L73: 값을 대상에 대입합니다: best = i + 1
+L000073 |                 best = i + 1; ⟦EOL⟧
+// 해설 L74: 값을 대상에 대입합니다: nearest = distance
+L000074 |                 nearest = distance; ⟦EOL⟧
+// 해설 L75: 구문 블록 경계입니다 · 소속 FindHead.
+L000075 |             } ⟦EOL⟧
+// 해설 L76: 구문 블록 경계입니다 · 소속 FindHead.
+L000076 |         } ⟦EOL⟧
+// 해설 L77: 호출자에게 값 또는 제어를 반환합니다: return best;
+L000077 |         return best; ⟦EOL⟧
+// 해설 L78: 구문 블록 경계입니다 · 소속 FindHead.
+L000078 |     } ⟦EOL⟧
+// 해설 L79: 구문 블록 경계입니다.
+L000079 | } ⟦EOL⟧

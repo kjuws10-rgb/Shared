@@ -1,6 +1,6 @@
 A3 LD Code Ref · 문서용 전체 주석 해설본
 원본: Drilling.Common/Motion/XPS/CXpsMotion.cs
-Commit: 9864b096b93ac57652014d5b64393d6f3bd50097
+Commit: c685e8bb1d4a6561222c2760cabffde8882a1e21
 각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
 
 // 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Alarm;
@@ -114,8 +114,8 @@ L000056 |         } ⟦EOL⟧
 L000057 |  ⟦EOL⟧
 // 해설 L58: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadTokenValue(tokens, "GROUP_STATUS_TEXT") / 지역 변수를 선언합니다: var statusText = ReadTokenValue(tokens, "GROUP_STATUS_TEXT"); / 변수의 초기값을 지정합니다: statusText = ReadTokenValue(tokens, "GROUP_STATUS_TEXT")
 L000058 |         var statusText = ReadTokenValue(tokens, "GROUP_STATUS_TEXT"); ⟦EOL⟧
-// 해설 L59: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(statusText) / 함수·델리게이트 또는 객체 생성자를 호출합니다: TryReadTokenInt(tokens, "MOTION_STATUS", out var motionStatus) / 함수·델리게이트 또는 객체 생성자를 호출합니다: TryReadTokenInt(tokens, "HARDWARE_STATUS", out var hardwareStatus) / 조건에 따라 분기합니다: if (string.IsNullOrWhiteSpace(statusText) || !TryReadTokenInt(tokens, "MOTION_STATUS", out var motionStatus) || motionStatus is not (0 or 1) || !TryReadTokenInt(tokens, "HARDWARE_STATUS", out var hardwareStatus))
-L000059 |         if (string.IsNullOrWhiteSpace(statusText) || !TryReadTokenInt(tokens, "MOTION_STATUS", out var motionStatus) || motionStatus is not (0 or 1) || !TryReadTokenInt(tokens, "HARDWARE_STATUS", out var hardwareStatus)) ⟦EOL⟧
+// 해설 L59: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(statusText) / 함수·델리게이트 또는 객체 생성자를 호출합니다: TryReadTokenInt(tokens, "MOTION_STATUS", out var motionStatus) / 함수·델리게이트 또는 객체 생성자를 호출합니다: TryReadTokenInt(tokens, "HARDWARE_STATUS", out var hardwareStatus) / 조건에 따라 분기합니다: if (string.IsNullOrWhiteSpace(statusText) || !TryReadTokenInt(tokens, "MOTION_STATUS", out var motionStatus) || !TryReadTokenInt(tokens, "HARDWARE_STATUS", out var hardwareStatus))
+L000059 |         if (string.IsNullOrWhiteSpace(statusText) || !TryReadTokenInt(tokens, "MOTION_STATUS", out var motionStatus) || !TryReadTokenInt(tokens, "HARDWARE_STATUS", out var hardwareStatus)) ⟦EOL⟧
 // 해설 L60: 구문 블록 경계입니다 · 소속 TryParseAxisStatus.
 L000060 |         { ⟦EOL⟧
 // 해설 L61: 호출자에게 값 또는 제어를 반환합니다: return null;
@@ -132,111 +132,123 @@ L000066 |             return null; ⟦EOL⟧
 // 해설 L67: 구문 블록 경계입니다 · 소속 TryParseAxisStatus.
 L000067 |         } ⟦EOL⟧
 L000068 |  ⟦EOL⟧
-// 해설 L69: 함수·델리게이트 또는 객체 생성자를 호출합니다: ContainsAny(statusText, "FAULT", "ERROR", "ALARM", "KILLED") / 지역 변수를 선언합니다: var alarmOn = ContainsAny(statusText, "FAULT", "ERROR", "ALARM", "KILLED"); / 변수의 초기값을 지정합니다: alarmOn = ContainsAny(statusText, "FAULT", "ERROR", "ALARM", "KILLED")
-L000069 |         var alarmOn = ContainsAny(statusText, "FAULT", "ERROR", "ALARM", "KILLED"); ⟦EOL⟧
-// 해설 L70: 함수·델리게이트 또는 객체 생성자를 호출합니다: ContainsAny(statusText, "DISABLE", "NOT INITIALIZED", "KILLED") / 지역 변수를 선언합니다: var servoOn = !ContainsAny(statusText, "DISABLE", "NOT INITIALIZED", "KILLED"); / 변수의 초기값을 지정합니다: servoOn = !ContainsAny(statusText, "DISABLE", "NOT INITIALIZED", "KILLED")
-L000070 |         var servoOn = !ContainsAny(statusText, "DISABLE", "NOT INITIALIZED", "KILLED"); ⟦EOL⟧
-// 해설 L71: 함수·델리게이트 또는 객체 생성자를 호출합니다: ContainsAny(statusText, "NOT REFERENCED", "NOT INITIALIZED", "HOMING") / 지역 변수를 선언합니다: var homeCompleted = !ContainsAny(statusText, "NOT REFERENCED", "NOT INITIALIZED", "HOMING"); / 변수의 초기값을 지정합니다: homeCompleted = !ContainsAny(statusText, "NOT REFERENCED", "NOT INITIALIZED", "HOMING")
-L000071 |         var homeCompleted = !ContainsAny(statusText, "NOT REFERENCED", "NOT INITIALIZED", "HOMING"); ⟦EOL⟧
-// 해설 L72: 지역 변수를 선언합니다: var moving = motionStatus == 1; / 변수의 초기값을 지정합니다: moving = motionStatus == 1
-L000072 |         var moving = motionStatus == 1; ⟦EOL⟧
-// 해설 L73: 지역 변수를 선언합니다: var limitMinusOn = (hardwareStatus & MinusEndOfRunMask) != 0; / 변수의 초기값을 지정합니다: limitMinusOn = (hardwareStatus & MinusEndOfRunMask) != 0
-L000073 |         var limitMinusOn = (hardwareStatus & MinusEndOfRunMask) != 0; ⟦EOL⟧
-// 해설 L74: 지역 변수를 선언합니다: var limitPlusOn = (hardwareStatus & PlusEndOfRunMask) != 0; / 변수의 초기값을 지정합니다: limitPlusOn = (hardwareStatus & PlusEndOfRunMask) != 0
-L000074 |         var limitPlusOn = (hardwareStatus & PlusEndOfRunMask) != 0; ⟦EOL⟧
-// 해설 L75: 함수·델리게이트 또는 객체 생성자를 호출합니다: axis.Name.Trim().ToUpperInvariant() / 함수·델리게이트 또는 객체 생성자를 호출합니다: axis.Name.Trim() / 지역 변수를 선언합니다: var axisId = axis.Name.Trim().ToUpperInvariant(); / 변수의 초기값을 지정합니다: axisId = axis.Name.Trim().ToUpperInvariant()
-L000075 |         var axisId = axis.Name.Trim().ToUpperInvariant(); ⟦EOL⟧
-// 해설 L76: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_MOTOR_AXIS_STATUS( axisId, string.IsNullOrWhiteSpace(axis.DisplayName) ? axisId : axis.DisplayName, position, position, moving ? double.NaN : position, servoOn, homeCompleted, limitPlusOn, limitMinusOn, alarmOn, f… / 호출자에게 값 또는 제어를 반환합니다: return new ST_MOTOR_AXIS_STATUS( axisId, string.IsNullOrWhiteSpace(axis.DisplayName) ? axisId : axis.DisplayName, position, position, moving ? double.NaN : position, servoOn, homeCompleted, limitPlusOn, limitMinusOn, alarmOn, feed
-L000076 |         return new ST_MOTOR_AXIS_STATUS( ⟦EOL⟧
-// 해설 L77: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Motion.ST_MOTOR_AXIS_STATUS? Drilling.Common.Motion.CXpsMotion.TryParseAxisStatus(Drilling.Common.Motion.ST_MOTOR_DATA, string)
-L000077 |             axisId,  ⟦EOL⟧
-// 해설 L78: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(axis.DisplayName) / 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(axis.DisplayName) ? axisId : axis.DisplayName
-L000078 |             string.IsNullOrWhiteSpace(axis.DisplayName) ? axisId : axis.DisplayName,  ⟦EOL⟧
-// 해설 L79: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Motion.ST_MOTOR_AXIS_STATUS? Drilling.Common.Motion.CXpsMotion.TryParseAxisStatus(Drilling.Common.Motion.ST_MOTOR_DATA, string)
-L000079 |             position,  ⟦EOL⟧
-// 해설 L80: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Motion.ST_MOTOR_AXIS_STATUS? Drilling.Common.Motion.CXpsMotion.TryParseAxisStatus(Drilling.Common.Motion.ST_MOTOR_DATA, string)
-L000080 |             position,  ⟦EOL⟧
-// 해설 L81: 조건에 따라 결과식을 선택합니다: moving ? double.NaN : position
-L000081 |             moving ? double.NaN : position,  ⟦EOL⟧
-// 해설 L82: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Motion.ST_MOTOR_AXIS_STATUS? Drilling.Common.Motion.CXpsMotion.TryParseAxisStatus(Drilling.Common.Motion.ST_MOTOR_DATA, string)
-L000082 |             servoOn,  ⟦EOL⟧
+// 해설 L69: 함수·델리게이트 또는 객체 생성자를 호출합니다: ContainsAny(statusText, "NOTINIT", "NOT INIT", "KILLED") / 지역 변수를 선언합니다: var notInitialized = ContainsAny(statusText, "NOTINIT", "NOT INIT", "KILLED"); / 변수의 초기값을 지정합니다: notInitialized = ContainsAny(statusText, "NOTINIT", "NOT INIT", "KILLED")
+L000069 |         var notInitialized = ContainsAny(statusText, "NOTINIT", "NOT INIT", "KILLED"); ⟦EOL⟧
+// 해설 L70: 함수·델리게이트 또는 객체 생성자를 호출합니다: statusText.TrimStart().StartsWith("DISABLE", StringComparison.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: statusText.TrimStart() / 지역 변수를 선언합니다: var disabled = statusText.TrimStart().StartsWith("DISABLE", StringComparison.OrdinalIgnoreCase); / 변수의 초기값을 지정합니다: disabled = statusText.TrimStart().StartsWith("DISABLE", StringComparison.OrdinalIgnoreCase)
+L000070 |         var disabled = statusText.TrimStart().StartsWith("DISABLE", StringComparison.OrdinalIgnoreCase); ⟦EOL⟧
+// 해설 L71: 함수·델리게이트 또는 객체 생성자를 호출합니다: ContainsAny(statusText, "FAULT", "ERROR", "ALARM", "KILLED") / 지역 변수를 선언합니다: var alarmOn = ContainsAny(statusText, "FAULT", "ERROR", "ALARM", "KILLED"); / 변수의 초기값을 지정합니다: alarmOn = ContainsAny(statusText, "FAULT", "ERROR", "ALARM", "KILLED")
+L000071 |         var alarmOn = ContainsAny(statusText, "FAULT", "ERROR", "ALARM", "KILLED"); ⟦EOL⟧
+// 해설 L72: 지역 변수를 선언합니다: var servoOn = !(notInitialized || disabled); / 변수의 초기값을 지정합니다: servoOn = !(notInitialized || disabled)
+L000072 |         var servoOn = !(notInitialized || disabled); ⟦EOL⟧
+// 해설 L73: 지역 변수를 선언합니다: var homeCompleted = !(notInitialized || ContainsAny(statusText, "NOT REF") || statusText.TrimStart().StartsWith("HOMING", StringComparison.OrdinalIgnoreCase) || statusText.TrimStart().StartsWith("REFERENCING", StringComparison.Ord / 변수의 초기값을 지정합니다: homeCompleted = !(notInitialized || ContainsAny(statusText, "NOT REF") || statusText.TrimStart().StartsWith("HOMING", StringComparison.OrdinalIgnoreCase) || statusText.TrimStart().StartsWith("REFERENCING", StringComparison.Ordinal
+L000073 |         var homeCompleted = !(notInitialized ⟦EOL⟧
+// 해설 L74: 함수·델리게이트 또는 객체 생성자를 호출합니다: ContainsAny(statusText, "NOT REF")
+L000074 |             || ContainsAny(statusText, "NOT REF") ⟦EOL⟧
+// 해설 L75: 함수·델리게이트 또는 객체 생성자를 호출합니다: statusText.TrimStart().StartsWith("HOMING", StringComparison.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: statusText.TrimStart()
+L000075 |             || statusText.TrimStart().StartsWith("HOMING", StringComparison.OrdinalIgnoreCase) ⟦EOL⟧
+// 해설 L76: 함수·델리게이트 또는 객체 생성자를 호출합니다: statusText.TrimStart().StartsWith("REFERENCING", StringComparison.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: statusText.TrimStart()
+L000076 |             || statusText.TrimStart().StartsWith("REFERENCING", StringComparison.OrdinalIgnoreCase) ⟦EOL⟧
+// 해설 L77: 함수·델리게이트 또는 객체 생성자를 호출합니다: statusText.TrimStart().StartsWith("MOTOR INIT", StringComparison.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: statusText.TrimStart()
+L000077 |             || statusText.TrimStart().StartsWith("MOTOR INIT", StringComparison.OrdinalIgnoreCase)); ⟦EOL⟧
+// 해설 L78: 지역 변수를 선언합니다: var moving = (motionStatus & 1) != 0; / 변수의 초기값을 지정합니다: moving = (motionStatus & 1) != 0
+L000078 |         var moving = (motionStatus & 1) != 0; ⟦EOL⟧
+// 해설 L79: 지역 변수를 선언합니다: var limitMinusOn = (hardwareStatus & MinusEndOfRunMask) != 0; / 변수의 초기값을 지정합니다: limitMinusOn = (hardwareStatus & MinusEndOfRunMask) != 0
+L000079 |         var limitMinusOn = (hardwareStatus & MinusEndOfRunMask) != 0; ⟦EOL⟧
+// 해설 L80: 지역 변수를 선언합니다: var limitPlusOn = (hardwareStatus & PlusEndOfRunMask) != 0; / 변수의 초기값을 지정합니다: limitPlusOn = (hardwareStatus & PlusEndOfRunMask) != 0
+L000080 |         var limitPlusOn = (hardwareStatus & PlusEndOfRunMask) != 0; ⟦EOL⟧
+// 해설 L81: 함수·델리게이트 또는 객체 생성자를 호출합니다: axis.Name.Trim().ToUpperInvariant() / 함수·델리게이트 또는 객체 생성자를 호출합니다: axis.Name.Trim() / 지역 변수를 선언합니다: var axisId = axis.Name.Trim().ToUpperInvariant(); / 변수의 초기값을 지정합니다: axisId = axis.Name.Trim().ToUpperInvariant()
+L000081 |         var axisId = axis.Name.Trim().ToUpperInvariant(); ⟦EOL⟧
+// 해설 L82: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_MOTOR_AXIS_STATUS( axisId, string.IsNullOrWhiteSpace(axis.DisplayName) ? axisId : axis.DisplayName, position, position, moving ? double.NaN : position, servoOn, homeCompleted, limitPlusOn, limitMinusOn, alarmOn, f… / 호출자에게 값 또는 제어를 반환합니다: return new ST_MOTOR_AXIS_STATUS( axisId, string.IsNullOrWhiteSpace(axis.DisplayName) ? axisId : axis.DisplayName, position, position, moving ? double.NaN : position, servoOn, homeCompleted, limitPlusOn, limitMinusOn, alarmOn, feed
+L000082 |         return new ST_MOTOR_AXIS_STATUS( ⟦EOL⟧
 // 해설 L83: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Motion.ST_MOTOR_AXIS_STATUS? Drilling.Common.Motion.CXpsMotion.TryParseAxisStatus(Drilling.Common.Motion.ST_MOTOR_DATA, string)
-L000083 |             homeCompleted,  ⟦EOL⟧
-// 해설 L84: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Motion.ST_MOTOR_AXIS_STATUS? Drilling.Common.Motion.CXpsMotion.TryParseAxisStatus(Drilling.Common.Motion.ST_MOTOR_DATA, string)
-L000084 |             limitPlusOn,  ⟦EOL⟧
+L000083 |             axisId,  ⟦EOL⟧
+// 해설 L84: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(axis.DisplayName) / 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(axis.DisplayName) ? axisId : axis.DisplayName
+L000084 |             string.IsNullOrWhiteSpace(axis.DisplayName) ? axisId : axis.DisplayName,  ⟦EOL⟧
 // 해설 L85: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Motion.ST_MOTOR_AXIS_STATUS? Drilling.Common.Motion.CXpsMotion.TryParseAxisStatus(Drilling.Common.Motion.ST_MOTOR_DATA, string)
-L000085 |             limitMinusOn,  ⟦EOL⟧
+L000085 |             position,  ⟦EOL⟧
 // 해설 L86: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Motion.ST_MOTOR_AXIS_STATUS? Drilling.Common.Motion.CXpsMotion.TryParseAxisStatus(Drilling.Common.Motion.ST_MOTOR_DATA, string)
-L000086 |             alarmOn,  ⟦EOL⟧
-// 해설 L87: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Motion.ST_MOTOR_AXIS_STATUS? Drilling.Common.Motion.CXpsMotion.TryParseAxisStatus(Drilling.Common.Motion.ST_MOTOR_DATA, string)
-L000087 |             feedbackVelocity,  ⟦EOL⟧
+L000086 |             position,  ⟦EOL⟧
+// 해설 L87: 조건에 따라 결과식을 선택합니다: moving ? double.NaN : position
+L000087 |             moving ? double.NaN : position,  ⟦EOL⟧
 // 해설 L88: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Motion.ST_MOTOR_AXIS_STATUS? Drilling.Common.Motion.CXpsMotion.TryParseAxisStatus(Drilling.Common.Motion.ST_MOTOR_DATA, string)
-L000088 |             feedbackAcceleration,  ⟦EOL⟧
+L000088 |             servoOn,  ⟦EOL⟧
 // 해설 L89: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Motion.ST_MOTOR_AXIS_STATUS? Drilling.Common.Motion.CXpsMotion.TryParseAxisStatus(Drilling.Common.Motion.ST_MOTOR_DATA, string)
-L000089 |             axis.Axis ⟦EOL⟧
+L000089 |             homeCompleted,  ⟦EOL⟧
 // 해설 L90: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Motion.ST_MOTOR_AXIS_STATUS? Drilling.Common.Motion.CXpsMotion.TryParseAxisStatus(Drilling.Common.Motion.ST_MOTOR_DATA, string)
-L000090 |         ); ⟦EOL⟧
-// 해설 L91: 구문 블록 경계입니다 · 소속 TryParseAxisStatus.
-L000091 |     } ⟦EOL⟧
-L000092 |  ⟦EOL⟧
-// 해설 L93: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Motion.CXpsMotion.ReadTokenValue(System.Collections.Generic.IReadOnlyList<string>, string)
-L000093 |     private static string ReadTokenValue(IReadOnlyList<string> tokens, string name) ⟦EOL⟧
-// 해설 L94: 구문 블록 경계입니다 · 소속 ReadTokenValue.
-L000094 |     { ⟦EOL⟧
-// 해설 L95: 초기화·조건·증감이 있는 반복입니다: for (var index = 0; index < tokens.Count - 1; index++) / 변수의 초기값을 지정합니다: index = 0
-L000095 |         for (var index = 0; index < tokens.Count - 1; index++) ⟦EOL⟧
-// 해설 L96: 구문 블록 경계입니다 · 소속 ReadTokenValue.
-L000096 |         { ⟦EOL⟧
-// 해설 L97: 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[index].Equals(name, StringComparison.OrdinalIgnoreCase) / 조건에 따라 분기합니다: if (tokens[index].Equals(name, StringComparison.OrdinalIgnoreCase))
-L000097 |             if (tokens[index].Equals(name, StringComparison.OrdinalIgnoreCase)) ⟦EOL⟧
-// 해설 L98: 구문 블록 경계입니다 · 소속 ReadTokenValue.
-L000098 |             { ⟦EOL⟧
-// 해설 L99: 호출자에게 값 또는 제어를 반환합니다: return tokens[index + 1];
-L000099 |                 return tokens[index + 1]; ⟦EOL⟧
+L000090 |             limitPlusOn,  ⟦EOL⟧
+// 해설 L91: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Motion.ST_MOTOR_AXIS_STATUS? Drilling.Common.Motion.CXpsMotion.TryParseAxisStatus(Drilling.Common.Motion.ST_MOTOR_DATA, string)
+L000091 |             limitMinusOn,  ⟦EOL⟧
+// 해설 L92: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Motion.ST_MOTOR_AXIS_STATUS? Drilling.Common.Motion.CXpsMotion.TryParseAxisStatus(Drilling.Common.Motion.ST_MOTOR_DATA, string)
+L000092 |             alarmOn,  ⟦EOL⟧
+// 해설 L93: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Motion.ST_MOTOR_AXIS_STATUS? Drilling.Common.Motion.CXpsMotion.TryParseAxisStatus(Drilling.Common.Motion.ST_MOTOR_DATA, string)
+L000093 |             feedbackVelocity,  ⟦EOL⟧
+// 해설 L94: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Motion.ST_MOTOR_AXIS_STATUS? Drilling.Common.Motion.CXpsMotion.TryParseAxisStatus(Drilling.Common.Motion.ST_MOTOR_DATA, string)
+L000094 |             feedbackAcceleration,  ⟦EOL⟧
+// 해설 L95: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Motion.ST_MOTOR_AXIS_STATUS? Drilling.Common.Motion.CXpsMotion.TryParseAxisStatus(Drilling.Common.Motion.ST_MOTOR_DATA, string)
+L000095 |             axis.Axis ⟦EOL⟧
+// 해설 L96: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Motion.ST_MOTOR_AXIS_STATUS? Drilling.Common.Motion.CXpsMotion.TryParseAxisStatus(Drilling.Common.Motion.ST_MOTOR_DATA, string)
+L000096 |         ); ⟦EOL⟧
+// 해설 L97: 구문 블록 경계입니다 · 소속 TryParseAxisStatus.
+L000097 |     } ⟦EOL⟧
+L000098 |  ⟦EOL⟧
+// 해설 L99: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Motion.CXpsMotion.ReadTokenValue(System.Collections.Generic.IReadOnlyList<string>, string)
+L000099 |     private static string ReadTokenValue(IReadOnlyList<string> tokens, string name) ⟦EOL⟧
 // 해설 L100: 구문 블록 경계입니다 · 소속 ReadTokenValue.
-L000100 |             } ⟦EOL⟧
-// 해설 L101: 구문 블록 경계입니다 · 소속 ReadTokenValue.
-L000101 |         } ⟦EOL⟧
-L000102 |  ⟦EOL⟧
-// 해설 L103: 호출자에게 값 또는 제어를 반환합니다: return "";
-L000103 |         return ""; ⟦EOL⟧
+L000100 |     { ⟦EOL⟧
+// 해설 L101: 초기화·조건·증감이 있는 반복입니다: for (var index = 0; index < tokens.Count - 1; index++) / 변수의 초기값을 지정합니다: index = 0
+L000101 |         for (var index = 0; index < tokens.Count - 1; index++) ⟦EOL⟧
+// 해설 L102: 구문 블록 경계입니다 · 소속 ReadTokenValue.
+L000102 |         { ⟦EOL⟧
+// 해설 L103: 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[index].Equals(name, StringComparison.OrdinalIgnoreCase) / 조건에 따라 분기합니다: if (tokens[index].Equals(name, StringComparison.OrdinalIgnoreCase))
+L000103 |             if (tokens[index].Equals(name, StringComparison.OrdinalIgnoreCase)) ⟦EOL⟧
 // 해설 L104: 구문 블록 경계입니다 · 소속 ReadTokenValue.
-L000104 |     } ⟦EOL⟧
-L000105 |  ⟦EOL⟧
-// 해설 L106: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Motion.CXpsMotion.TryReadTokenDouble(System.Collections.Generic.IReadOnlyList<string>, string, out double)
-L000106 |     private static bool TryReadTokenDouble(IReadOnlyList<string> tokens, string name, out double value) ⟦EOL⟧
-// 해설 L107: 구문 블록 경계입니다 · 소속 TryReadTokenDouble.
-L000107 |     { ⟦EOL⟧
-// 해설 L108: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(ReadTokenValue(tokens, name), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out value) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadTokenValue(tokens, name) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(value) / 호출자에게 값 또는 제어를 반환합니다: return double.TryParse(ReadTokenValue(tokens, name), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out value) && double.IsFinite(value);
-L000108 |         return double.TryParse(ReadTokenValue(tokens, name), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out value) && double.IsFinite(value); ⟦EOL⟧
-// 해설 L109: 구문 블록 경계입니다 · 소속 TryReadTokenDouble.
-L000109 |     } ⟦EOL⟧
-L000110 |  ⟦EOL⟧
-// 해설 L111: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Motion.CXpsMotion.TryReadTokenInt(System.Collections.Generic.IReadOnlyList<string>, string, out int)
-L000111 |     private static bool TryReadTokenInt(IReadOnlyList<string> tokens, string name, out int value) ⟦EOL⟧
-// 해설 L112: 구문 블록 경계입니다 · 소속 TryReadTokenInt.
-L000112 |     { ⟦EOL⟧
-// 해설 L113: 함수·델리게이트 또는 객체 생성자를 호출합니다: int.TryParse(ReadTokenValue(tokens, name), System.Globalization.NumberStyles.Integer, System.Globalization.CultureInfo.InvariantCulture, out value) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadTokenValue(tokens, name) / 호출자에게 값 또는 제어를 반환합니다: return int.TryParse(ReadTokenValue(tokens, name), System.Globalization.NumberStyles.Integer, System.Globalization.CultureInfo.InvariantCulture, out value);
-L000113 |         return int.TryParse(ReadTokenValue(tokens, name), System.Globalization.NumberStyles.Integer, System.Globalization.CultureInfo.InvariantCulture, out value); ⟦EOL⟧
-// 해설 L114: 구문 블록 경계입니다 · 소속 TryReadTokenInt.
-L000114 |     } ⟦EOL⟧
-L000115 |  ⟦EOL⟧
-// 해설 L116: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Motion.CXpsMotion.ContainsAny(string, params string[])
-L000116 |     private static bool ContainsAny(string value, params string[] patterns) ⟦EOL⟧
-// 해설 L117: 구문 블록 경계입니다 · 소속 ContainsAny.
-L000117 |     { ⟦EOL⟧
-// 해설 L118: 선언·서명/매개변수·접근 조건입니다 · bool MatchesItem(string)
-L000118 |         bool MatchesItem(string pattern) ⟦EOL⟧
-// 해설 L119: 구문 블록 경계입니다 · 소속 MatchesItem.
-L000119 |         { ⟦EOL⟧
-// 해설 L120: 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Contains(pattern, StringComparison.OrdinalIgnoreCase) / 호출자에게 값 또는 제어를 반환합니다: return value.Contains(pattern, StringComparison.OrdinalIgnoreCase);
-L000120 |             return value.Contains(pattern, StringComparison.OrdinalIgnoreCase); ⟦EOL⟧
-// 해설 L121: 구문 블록 경계입니다 · 소속 MatchesItem.
-L000121 |         } ⟦EOL⟧
-L000122 |  ⟦EOL⟧
-// 해설 L123: 함수·델리게이트 또는 객체 생성자를 호출합니다: patterns.Any(MatchesItem) / 호출자에게 값 또는 제어를 반환합니다: return patterns.Any(MatchesItem);
-L000123 |         return patterns.Any(MatchesItem); ⟦EOL⟧
-// 해설 L124: 구문 블록 경계입니다 · 소속 ContainsAny.
-L000124 |     } ⟦EOL⟧
-// 해설 L125: 구문 블록 경계입니다.
-L000125 | } ⟦EOL⟧
+L000104 |             { ⟦EOL⟧
+// 해설 L105: 호출자에게 값 또는 제어를 반환합니다: return tokens[index + 1];
+L000105 |                 return tokens[index + 1]; ⟦EOL⟧
+// 해설 L106: 구문 블록 경계입니다 · 소속 ReadTokenValue.
+L000106 |             } ⟦EOL⟧
+// 해설 L107: 구문 블록 경계입니다 · 소속 ReadTokenValue.
+L000107 |         } ⟦EOL⟧
+L000108 |  ⟦EOL⟧
+// 해설 L109: 호출자에게 값 또는 제어를 반환합니다: return "";
+L000109 |         return ""; ⟦EOL⟧
+// 해설 L110: 구문 블록 경계입니다 · 소속 ReadTokenValue.
+L000110 |     } ⟦EOL⟧
+L000111 |  ⟦EOL⟧
+// 해설 L112: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Motion.CXpsMotion.TryReadTokenDouble(System.Collections.Generic.IReadOnlyList<string>, string, out double)
+L000112 |     private static bool TryReadTokenDouble(IReadOnlyList<string> tokens, string name, out double value) ⟦EOL⟧
+// 해설 L113: 구문 블록 경계입니다 · 소속 TryReadTokenDouble.
+L000113 |     { ⟦EOL⟧
+// 해설 L114: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(ReadTokenValue(tokens, name), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out value) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadTokenValue(tokens, name) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(value) / 호출자에게 값 또는 제어를 반환합니다: return double.TryParse(ReadTokenValue(tokens, name), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out value) && double.IsFinite(value);
+L000114 |         return double.TryParse(ReadTokenValue(tokens, name), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out value) && double.IsFinite(value); ⟦EOL⟧
+// 해설 L115: 구문 블록 경계입니다 · 소속 TryReadTokenDouble.
+L000115 |     } ⟦EOL⟧
+L000116 |  ⟦EOL⟧
+// 해설 L117: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Motion.CXpsMotion.TryReadTokenInt(System.Collections.Generic.IReadOnlyList<string>, string, out int)
+L000117 |     private static bool TryReadTokenInt(IReadOnlyList<string> tokens, string name, out int value) ⟦EOL⟧
+// 해설 L118: 구문 블록 경계입니다 · 소속 TryReadTokenInt.
+L000118 |     { ⟦EOL⟧
+// 해설 L119: 함수·델리게이트 또는 객체 생성자를 호출합니다: int.TryParse(ReadTokenValue(tokens, name), System.Globalization.NumberStyles.Integer, System.Globalization.CultureInfo.InvariantCulture, out value) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadTokenValue(tokens, name) / 호출자에게 값 또는 제어를 반환합니다: return int.TryParse(ReadTokenValue(tokens, name), System.Globalization.NumberStyles.Integer, System.Globalization.CultureInfo.InvariantCulture, out value);
+L000119 |         return int.TryParse(ReadTokenValue(tokens, name), System.Globalization.NumberStyles.Integer, System.Globalization.CultureInfo.InvariantCulture, out value); ⟦EOL⟧
+// 해설 L120: 구문 블록 경계입니다 · 소속 TryReadTokenInt.
+L000120 |     } ⟦EOL⟧
+L000121 |  ⟦EOL⟧
+// 해설 L122: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Motion.CXpsMotion.ContainsAny(string, params string[])
+L000122 |     private static bool ContainsAny(string value, params string[] patterns) ⟦EOL⟧
+// 해설 L123: 구문 블록 경계입니다 · 소속 ContainsAny.
+L000123 |     { ⟦EOL⟧
+// 해설 L124: 선언·서명/매개변수·접근 조건입니다 · bool MatchesItem(string)
+L000124 |         bool MatchesItem(string pattern) ⟦EOL⟧
+// 해설 L125: 구문 블록 경계입니다 · 소속 MatchesItem.
+L000125 |         { ⟦EOL⟧
+// 해설 L126: 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Contains(pattern, StringComparison.OrdinalIgnoreCase) / 호출자에게 값 또는 제어를 반환합니다: return value.Contains(pattern, StringComparison.OrdinalIgnoreCase);
+L000126 |             return value.Contains(pattern, StringComparison.OrdinalIgnoreCase); ⟦EOL⟧
+// 해설 L127: 구문 블록 경계입니다 · 소속 MatchesItem.
+L000127 |         } ⟦EOL⟧
+L000128 |  ⟦EOL⟧
+// 해설 L129: 함수·델리게이트 또는 객체 생성자를 호출합니다: patterns.Any(MatchesItem) / 호출자에게 값 또는 제어를 반환합니다: return patterns.Any(MatchesItem);
+L000129 |         return patterns.Any(MatchesItem); ⟦EOL⟧
+// 해설 L130: 구문 블록 경계입니다 · 소속 ContainsAny.
+L000130 |     } ⟦EOL⟧
+// 해설 L131: 구문 블록 경계입니다.
+L000131 | } ⟦EOL⟧

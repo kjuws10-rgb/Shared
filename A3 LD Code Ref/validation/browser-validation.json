@@ -1,6 +1,6 @@
 {
   "schemaVersion": "a3-independent-browser-qa/1",
-  "sourceCommit": "9864b096b93ac57652014d5b64393d6f3bd50097",
+  "sourceCommit": "c685e8bb1d4a6561222c2760cabffde8882a1e21",
   "outputPath": "<private-run>\\staging\\A3Ref",
   "offline": true,
   "passed": true,
@@ -44,14 +44,14 @@
     {
       "name": "korean_keyword_search",
       "passed": true,
-      "actualCount": 63,
-      "expectedCount": 63
+      "actualCount": 64,
+      "expectedCount": 64
     },
     {
       "name": "python_source_search",
       "passed": true,
-      "actualCount": 18,
-      "expectedCount": 18
+      "actualCount": 19,
+      "expectedCount": 19
     },
     {
       "name": "python_html_are_source_text",
@@ -61,20 +61,20 @@
     {
       "name": "multiple_word_search",
       "passed": true,
-      "actualCount": 98,
-      "expectedCount": 98
+      "actualCount": 99,
+      "expectedCount": 99
     },
     {
       "name": "case_lowercase_search",
       "passed": true,
-      "actualCount": 129,
-      "expectedCount": 129
+      "actualCount": 131,
+      "expectedCount": 131
     },
     {
       "name": "case_uppercase_search",
       "passed": true,
-      "actualCount": 129,
-      "expectedCount": 129
+      "actualCount": 131,
+      "expectedCount": 131
     },
     {
       "name": "case_insensitive_identical_rows",
@@ -105,20 +105,20 @@
     {
       "name": "kind_filter_code",
       "passed": true,
-      "actualCount": 741,
-      "expectedCount": 741
+      "actualCount": 755,
+      "expectedCount": 755
     },
     {
       "name": "combined_query_and_kind_filter",
       "passed": true,
-      "actualCount": 126,
-      "expectedCount": 126
+      "actualCount": 128,
+      "expectedCount": 128
     },
     {
       "name": "reset_restores_all_rows",
       "passed": true,
-      "actualCount": 862,
-      "expectedCount": 862
+      "actualCount": 876,
+      "expectedCount": 876
     },
     {
       "name": "all_file_navigation_targets",
@@ -173,7 +173,7 @@
     {
       "name": "manual_chapters_available",
       "passed": true,
-      "chapterCount": 20
+      "chapterCount": 23
     },
     {
       "name": "all_manual_pages_listed_on_homepage",
@@ -260,15 +260,27 @@
       "passed": true
     },
     {
+      "name": "manual_chapter_readable_heading",
+      "passed": true
+    },
+    {
+      "name": "manual_chapter_readable_heading",
+      "passed": true
+    },
+    {
+      "name": "manual_chapter_readable_heading",
+      "passed": true
+    },
+    {
       "name": "all_manual_pages_open_and_images_render",
       "passed": true,
-      "chapterCount": 20,
+      "chapterCount": 23,
       "brokenImages": 0
     },
     {
       "name": "all_svg_files_render_offline",
       "passed": true,
-      "svgFiles": 905,
+      "svgFiles": 925,
       "brokenSvg": 0
     },
     {
@@ -282,8 +294,8 @@
     {
       "name": "mobile_320_search",
       "passed": true,
-      "actualCount": 104,
-      "expectedCount": 104
+      "actualCount": 105,
+      "expectedCount": 105
     },
     {
       "name": "mobile_768_homepage_no_horizontal_overflow",
@@ -296,8 +308,8 @@
     {
       "name": "mobile_768_search",
       "passed": true,
-      "actualCount": 104,
-      "expectedCount": 104
+      "actualCount": 105,
+      "expectedCount": 105
     },
     {
       "name": "no_browser_javascript_errors",

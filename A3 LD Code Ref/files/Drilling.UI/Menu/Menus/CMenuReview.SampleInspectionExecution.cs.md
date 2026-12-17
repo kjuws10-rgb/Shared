@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
-| 원본 SHA256 | e369a722820ebc7eebc9a29f0ecc7485e09082739599d9e5c1555f5229892010 |
+| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
+| 원본 SHA256 | 2bb7a14a672297d012626082543191c4fbb518e3e2f3a161043a98e789ac704b |
 | 파일 분류 | code |
-| 원본 크기/행 | 12,932 bytes / 268 physical lines |
+| 원본 크기/행 | 12,942 bytes / 268 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -54,7 +54,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_sampleReviewCancellation` · L12–12
 
-[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L12-L12)
+[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L12-L12)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -69,7 +69,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_sampleReviewSubmitted` · L13–13
 
-[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L13-L13)
+[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -84,7 +84,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_sampleReviewFinishing` · L14–14
 
-[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L14-L14)
+[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L14-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -99,7 +99,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_sampleReviewPreviousPlan` · L15–15
 
-[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L15-L15)
+[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L15-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -114,7 +114,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `SampleReviewBlockReason` · L17–17
 
-[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L17-L17)
+[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -129,7 +129,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_SampleReviewBlockReason` · L17–17
 
-[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L17-L17)
+[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -144,7 +144,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### SetAccessorDeclaration `set_SampleReviewBlockReason` · L17–17
 
-[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L17-L17)
+[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -165,7 +165,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `IsSampleReviewActive` · L18–18
 
-[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L18-L18)
+[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L18-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -180,7 +180,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `CanStopSampleReview` · L19–20
 
-[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:19–20](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L19-L20)
+[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:19–20](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L19-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -195,7 +195,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `SampleReviewResults` · L21–21
 
-[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L21-L21)
+[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L21-L21)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -210,7 +210,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_SampleReviewResults` · L21–21
 
-[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L21-L21)
+[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L21-L21)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -225,7 +225,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### SetAccessorDeclaration `set_SampleReviewResults` · L21–21
 
-[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L21-L21)
+[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L21-L21)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -246,7 +246,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### EventFieldDeclaration `SampleReviewResultsChanged` · L22–22
 
-[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L22-L22)
+[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L22-L22)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -261,7 +261,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `StartSampleReviewAsync` · L24–122
 
-[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:24–122](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L24-L122)
+[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:24–122](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L24-L122)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -289,9 +289,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | 27 | _selectedRecipeIdProvider | resolved · 동적 구현 선택 가능 | string System.Func<string>.Invoke() |
 | 28 | recipeId.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
 | 29 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 31 | BuildSampleInspectionPreview | resolved | Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Menu.Menus.CMenuReview.BuildSampleInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest) · Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:53 |
+| 31 | BuildSampleInspectionPreview | resolved | Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Menu.Menus.CMenuReview.BuildSampleInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest) · Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:84 |
 | 33 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 39 | CReviewShiftOffsetDialog.Show | resolved | Drilling.UI.Popup.EN_REVIEW_SHIFT_OFFSET_CHOICE Drilling.UI.Popup.CReviewShiftOffsetDialog.Show(Drilling.Common.Station.ST_MANUAL_MOF_COMPLETION, string) · Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs:27 |
+| 39 | CReviewShiftOffsetDialog.Show | resolved | Drilling.UI.Popup.EN_REVIEW_SHIFT_OFFSET_CHOICE Drilling.UI.Popup.CReviewShiftOffsetDialog.Show(Drilling.Common.Station.ST_MANUAL_MOF_COMPLETION, string, string?) · Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs:47 |
 | 44 | CRecipeConfirmDialog.ShowConfirmation | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 52 | CanStartSampleReview | resolved | bool Drilling.UI.Menu.Menus.CMenuReview.CanStartSampleReview() · Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:147 |
 | 53 | new CancellationTokenSource | resolved | System.Threading.CancellationTokenSource.CancellationTokenSource() |
@@ -311,14 +311,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | 72 | _selectedRecipeIdProvider | resolved · 동적 구현 선택 가능 | string System.Func<string>.Invoke() |
 | 73 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 | 74 | CheckOperationAlarm | resolved | bool Drilling.UI.Menu.Menus.CMenuBase.CheckOperationAlarm(string) · Drilling.UI/Menu/Menus/CMenuBase.cs:15 |
-| 76 | ResolveReviewProduct | resolved | System.Threading.Tasks.Task<(string? ProductId, string Message)> Drilling.UI.Menu.Menus.CMenuReview.ResolveReviewProduct(Drilling.Common.Review.ST_REVIEW_PLAN, System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuReview.cs:4373 |
+| 76 | ResolveReviewProduct | resolved | System.Threading.Tasks.Task<(string? ProductId, string Message)> Drilling.UI.Menu.Menus.CMenuReview.ResolveReviewProduct(Drilling.Common.Review.ST_REVIEW_PLAN, System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuReview.cs:4367 |
 | 77 | token.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
 | 78 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
 | 79 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 | 81 | _statusReporter | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
 | 82 | RunSampleReview | resolved | System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_SEQUENCE_STATUS> Drilling.UI.Menu.Menus.CMenuReview.RunSampleReview(Drilling.Common.Review.ST_REVIEW_PLAN, string, Drilling.Common.Managers.ST_RECIPE_DEFINITION, string, Drilling.UI.Views.CSampleInspectionPreviewRequest, System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:163 |
 | 84 | NotifySampleReviewStateChanged | resolved | void Drilling.UI.Menu.Menus.CMenuReview.NotifySampleReviewStateChanged() · Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:156 |
-| 87 | ReportAndShowReviewFailure | resolved | void Drilling.UI.Menu.Menus.CMenuReview.ReportAndShowReviewFailure(string) · Drilling.UI/Menu/Menus/CMenuReview.cs:4521 |
+| 87 | ReportAndShowReviewFailure | resolved | void Drilling.UI.Menu.Menus.CMenuReview.ReportAndShowReviewFailure(string) · Drilling.UI/Menu/Menus/CMenuReview.cs:4515 |
 | 93 | _statusReporter | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
 | 93 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
 | 96 | refresh | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task System.Func<System.Threading.Tasks.Task>.Invoke() |
@@ -351,9 +351,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | 36 | local-declaration | 지역 변수를 선언합니다: var shift = (X: 0.0, Y: 0.0); |
 | 36 | variable-initializer | 변수의 초기값을 지정합니다: shift = (X: 0.0, Y: 0.0) |
 | 37 | if | 조건에 따라 분기합니다: if (_stationManager.LastCompletedManualMof is { } completion) |
-| 39 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewShiftOffsetDialog.Show(completion, detail) |
-| 39 | local-declaration | 지역 변수를 선언합니다: var choice = CReviewShiftOffsetDialog.Show(completion, detail); |
-| 39 | variable-initializer | 변수의 초기값을 지정합니다: choice = CReviewShiftOffsetDialog.Show(completion, detail) |
+| 39 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewShiftOffsetDialog.Show(completion, detail, recipeId) |
+| 39 | local-declaration | 지역 변수를 선언합니다: var choice = CReviewShiftOffsetDialog.Show(completion, detail, recipeId); |
+| 39 | variable-initializer | 변수의 초기값을 지정합니다: choice = CReviewShiftOffsetDialog.Show(completion, detail, recipeId) |
 | 40 | if | 조건에 따라 분기합니다: if (choice == EN_REVIEW_SHIFT_OFFSET_CHOICE.Cancel) |
 | 40 | return | 호출자에게 값 또는 제어를 반환합니다: return null; |
 | 41 | if | 조건에 따라 분기합니다: if (choice == EN_REVIEW_SHIFT_OFFSET_CHOICE.Apply) |
@@ -506,7 +506,7 @@ flowchart TD
 
 ### MethodDeclaration `StopSampleReview` · L124–145
 
-[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:124–145](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L124-L145)
+[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:124–145](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L124-L145)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -519,7 +519,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:2494–2494](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.cs#L2494-L2494) | StopSampleReview | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:2488–2488](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuReview.cs#L2488-L2488) | StopSampleReview | False |
 
 호출하는 대상과 해석 범위:
 
@@ -571,7 +571,7 @@ flowchart TD
 
 ### MethodDeclaration `CanStartSampleReview` · L147–154
 
-[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:147–154](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L147-L154)
+[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:147–154](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L147-L154)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -584,10 +584,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L26-L26) | CanStartSampleReview | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L52-L52) | CanStartSampleReview | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:190–190](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L190-L190) | CanStartSampleReview | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:205–205](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L205-L205) | CanStartSampleReview | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L26-L26) | CanStartSampleReview | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L52-L52) | CanStartSampleReview | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:190–190](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L190-L190) | CanStartSampleReview | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:205–205](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L205-L205) | CanStartSampleReview | False |
 
 호출하는 대상과 해석 범위:
 
@@ -627,7 +627,7 @@ flowchart TD
 
 ### MethodDeclaration `NotifySampleReviewStateChanged` · L156–161
 
-[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:156–161](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L156-L161)
+[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:156–161](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L156-L161)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -640,23 +640,23 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L58-L58) | NotifySampleReviewStateChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L84-L84) | NotifySampleReviewStateChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L119-L119) | NotifySampleReviewStateChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:142–142](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L142-L142) | NotifySampleReviewStateChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:218–218](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L218-L218) | NotifySampleReviewStateChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:329–329](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L329-L329) | NotifySampleReviewStateChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:356–356](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L356-L356) | NotifySampleReviewStateChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L58-L58) | NotifySampleReviewStateChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L84-L84) | NotifySampleReviewStateChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L119-L119) | NotifySampleReviewStateChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:142–142](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L142-L142) | NotifySampleReviewStateChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:218–218](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L218-L218) | NotifySampleReviewStateChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:329–329](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L329-L329) | NotifySampleReviewStateChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:356–356](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L356-L356) | NotifySampleReviewStateChanged | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 158 | OnPropertyChanged | resolved | void Drilling.UI.Menu.CBindingBase.OnPropertyChanged(string?) · Drilling.UI/Menu/CBindingBase.cs:815 |
+| 158 | OnPropertyChanged | resolved | void Drilling.UI.Menu.CBindingBase.OnPropertyChanged(string?) · Drilling.UI/Menu/CBindingBase.cs:819 |
 | 158 | nameof | unresolved | None |
-| 159 | OnPropertyChanged | resolved | void Drilling.UI.Menu.CBindingBase.OnPropertyChanged(string?) · Drilling.UI/Menu/CBindingBase.cs:815 |
+| 159 | OnPropertyChanged | resolved | void Drilling.UI.Menu.CBindingBase.OnPropertyChanged(string?) · Drilling.UI/Menu/CBindingBase.cs:819 |
 | 159 | nameof | unresolved | None |
-| 160 | NotifyReviewExecutionCommandStates | resolved | void Drilling.UI.Menu.Menus.CMenuReview.NotifyReviewExecutionCommandStates(bool) · Drilling.UI/Menu/Menus/CMenuReview.cs:4410 |
+| 160 | NotifyReviewExecutionCommandStates | resolved | void Drilling.UI.Menu.Menus.CMenuReview.NotifyReviewExecutionCommandStates(bool) · Drilling.UI/Menu/Menus/CMenuReview.cs:4404 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -672,7 +672,7 @@ flowchart TD
 
 ### MethodDeclaration `RunSampleReview` · L163–229
 
-[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:163–229](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L163-L229)
+[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:163–229](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L163-L229)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -696,7 +696,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L82-L82) | RunSampleReview | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L82-L82) | RunSampleReview | False |
 
 호출하는 대상과 해석 범위:
 
@@ -766,7 +766,7 @@ flowchart TD
 
 ### LocalFunctionStatement `PointId` · L169–170
 
-[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:169–170](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L169-L170)
+[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:169–170](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L169-L170)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -785,7 +785,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:194–194](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L194-L194) | PointId | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:194–194](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L194-L194) | PointId | False |
 
 호출하는 대상과 해석 범위:
 
@@ -803,7 +803,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Publish` · L173–196
 
-[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:173–196](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L173-L196)
+[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:173–196](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L173-L196)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -824,7 +824,7 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 181 | HasReviewLevelResult | resolved | bool Drilling.UI.Menu.Menus.CMenuReview.HasReviewLevelResult(Drilling.Common.Review.ST_REVIEW_PLAN_POINT) · Drilling.UI/Menu/Menus/CMenuReview.cs:5024 |
+| 181 | HasReviewLevelResult | resolved | bool Drilling.UI.Menu.Menus.CMenuReview.HasReviewLevelResult(Drilling.Common.Review.ST_REVIEW_PLAN_POINT) · Drilling.UI/Menu/Menus/CMenuReview.cs:5018 |
 | 185 | CManualInspectionCoordinateBridge.FromVision | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET Drilling.Common.Review.CManualInspectionCoordinateBridge.FromVision(double, double, Drilling.Common.Review.EN_VISION_FLIP_TYPE, System.Collections.Generic.IReadOnlyDictionary<string, string>, int) · Drilling.Common/Review/CManualInspectionCoordinateBridge.cs:15 |
 | 191 | System.Diagnostics.Trace.TraceWarning | resolved | void System.Diagnostics.Trace.TraceWarning(string?) |
 | 194 | pending.Enqueue | resolved | void System.Collections.Concurrent.ConcurrentQueue<(Drilling.UI.Views.CSampleReviewPointId Id, Drilling.UI.Views.CSampleReviewMeasurement Value)>.Enqueue((Drilling.UI.Views.CSampleReviewPointId Id, Drilling.UI.Views.CSampleReviewMeasurement Value)) |
@@ -883,7 +883,7 @@ flowchart TD
 
 ### LocalFunctionStatement `FlushMeasurements` · L197–208
 
-[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:197–208](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L197-L208)
+[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:197–208](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L197-L208)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -896,8 +896,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:216–216](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L216-L216) | FlushMeasurements | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:227–227](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L227-L227) | FlushMeasurements | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:216–216](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L216-L216) | FlushMeasurements | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:227–227](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L227-L227) | FlushMeasurements | False |
 
 호출하는 대상과 해석 범위:
 
@@ -943,7 +943,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateSampleReviewRunPlan` · L231–267
 
-[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:231–267](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L231-L267)
+[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:231–267](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L231-L267)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -964,14 +964,14 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L68-L68) | CreateSampleReviewRunPlan | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L68-L68) | CreateSampleReviewRunPlan | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
 | 236 | confirmedTargets.ToHashSet | resolved | System.Collections.Generic.HashSet<Drilling.UI.Views.CSampleInspectionTarget> System.Collections.Generic.IEnumerable<Drilling.UI.Views.CSampleInspectionTarget>.ToHashSet<Drilling.UI.Views.CSampleInspectionTarget>() |
-| 237 | BuildSampleInspectionPreview | resolved | Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Menu.Menus.CMenuReview.BuildSampleInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN) · Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:69 |
+| 237 | BuildSampleInspectionPreview | resolved | Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Menu.Menus.CMenuReview.BuildSampleInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN) · Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:100 |
 | 240 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 | 241 | confirmed.SetEquals | resolved | bool System.Collections.Generic.HashSet<Drilling.UI.Views.CSampleInspectionTarget>.SetEquals(System.Collections.Generic.IEnumerable<Drilling.UI.Views.CSampleInspectionTarget>) |
 | 242 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
@@ -980,8 +980,8 @@ flowchart TD
 | 245 | allPlan.ReviewPoints.Where(point => keys.Contains(point.ShotKey)).ToArray | resolved | Drilling.Common.Review.ST_REVIEW_PLAN_POINT[] System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>.ToArray<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>() |
 | 245 | allPlan.ReviewPoints.Where | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>.Where<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>(System.Func<Drilling.Common.Review.ST_REVIEW_PLAN_POINT, bool>) |
 | 245 | keys.Contains | resolved | bool System.Collections.Generic.HashSet<string>.Contains(string) |
-| 248 | new ST_REVIEW_CORRECTION_PLAN | resolved | Drilling.Common.Review.ST_REVIEW_CORRECTION_PLAN.ST_REVIEW_CORRECTION_PLAN(Drilling.Common.Review.EN_REVIEW_CORRECTION_RULE, Drilling.Common.Review.EN_REVIEW_CORRECTION_SCOPE, System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>, Drilling.Common.Review.EN_REVIEW_REFERENCE_LINE, int) · Drilling.Common/Review/CReviewManager.cs:4220 |
-| 251 | new ST_REVIEW_CORRECTION_PLAN | resolved | Drilling.Common.Review.ST_REVIEW_CORRECTION_PLAN.ST_REVIEW_CORRECTION_PLAN(Drilling.Common.Review.EN_REVIEW_CORRECTION_RULE, Drilling.Common.Review.EN_REVIEW_CORRECTION_SCOPE, System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>, Drilling.Common.Review.EN_REVIEW_REFERENCE_LINE, int) · Drilling.Common/Review/CReviewManager.cs:4220 |
+| 248 | new ST_REVIEW_CORRECTION_PLAN | resolved | Drilling.Common.Review.ST_REVIEW_CORRECTION_PLAN.ST_REVIEW_CORRECTION_PLAN(Drilling.Common.Review.EN_REVIEW_CORRECTION_RULE, Drilling.Common.Review.EN_REVIEW_CORRECTION_SCOPE, System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>, Drilling.Common.Review.EN_REVIEW_REFERENCE_LINE, int) · Drilling.Common/Review/CReviewManager.cs:4262 |
+| 251 | new ST_REVIEW_CORRECTION_PLAN | resolved | Drilling.Common.Review.ST_REVIEW_CORRECTION_PLAN.ST_REVIEW_CORRECTION_PLAN(Drilling.Common.Review.EN_REVIEW_CORRECTION_RULE, Drilling.Common.Review.EN_REVIEW_CORRECTION_SCOPE, System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>, Drilling.Common.Review.EN_REVIEW_REFERENCE_LINE, int) · Drilling.Common/Review/CReviewManager.cs:4262 |
 | 263 | new ArgumentException | resolved | System.ArgumentException.ArgumentException(string?, string?) |
 | 263 | nameof | unresolved | None |
 | 265 | request.Mode.Replace | resolved | string string.Replace(char, char) |

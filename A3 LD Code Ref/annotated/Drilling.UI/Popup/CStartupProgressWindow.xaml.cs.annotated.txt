@@ -1,0 +1,144 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: Drilling.UI/Popup/CStartupProgressWindow.xaml.cs
+Commit: c685e8bb1d4a6561222c2760cabffde8882a1e21
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.Collections.ObjectModel;
+L000001 | using System.Collections.ObjectModel; ⟦EOL⟧
+// 해설 L2: 네임스페이스 또는 자원 사용 선언입니다: using System.ComponentModel;
+L000002 | using System.ComponentModel; ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using System.Diagnostics;
+L000003 | using System.Diagnostics; ⟦EOL⟧
+// 해설 L4: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows;
+L000004 | using System.Windows; ⟦EOL⟧
+// 해설 L5: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows.Threading;
+L000005 | using System.Windows.Threading; ⟦EOL⟧
+L000006 |  ⟦EOL⟧
+// 해설 L7: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.UI.Popup;
+L000007 | namespace Drilling.UI.Popup; ⟦EOL⟧
+L000008 |  ⟦EOL⟧
+// 해설 L9: 타입의 구조/상속 선언입니다: public partial class CStartupProgressWindow : Window
+L000009 | public partial class CStartupProgressWindow : Window ⟦EOL⟧
+// 해설 L10: 구문 블록 경계입니다.
+L000010 | { ⟦EOL⟧
+// 해설 L11: 타입의 구조/상속 선언입니다: private sealed record Stage(string Name, string Detail = "", bool Started = false, bool Completed = false, bool Warning = false)
+L000011 |     private sealed record Stage(string Name, string Detail = "", bool Started = false, bool Completed = false, bool Warning = false) ⟦EOL⟧
+// 해설 L12: 구문 블록 경계입니다.
+L000012 |     { ⟦EOL⟧
+// 해설 L13: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Popup.CStartupProgressWindow.Stage.Running
+L000013 |         public bool Running => Started && !Completed && !Warning; ⟦EOL⟧
+// 해설 L14: 조건에 따라 결과식을 선택합니다: Warning ? (Completed ? "확인 필요" : "오류") : Completed ? "완료" : Running ? "진행 중" : "대기" / 조건에 따라 결과식을 선택합니다: Completed ? "확인 필요" : "오류"
+L000014 |         public string Status => Warning ? (Completed ? "확인 필요" : "오류") ⟦EOL⟧
+// 해설 L15: 조건에 따라 결과식을 선택합니다: Completed ? "완료" : Running ? "진행 중" : "대기" / 조건에 따라 결과식을 선택합니다: Running ? "진행 중" : "대기"
+L000015 |             : Completed ? "완료" : Running ? "진행 중" : "대기"; ⟦EOL⟧
+// 해설 L16: 구문 블록 경계입니다.
+L000016 |     } ⟦EOL⟧
+L000017 |  ⟦EOL⟧
+// 해설 L18: 선언·서명/매개변수·접근 조건입니다 · System.Collections.ObjectModel.ObservableCollection<Drilling.UI.Popup.CStartupProgressWindow.Stage> Drilling.UI.Popup.CStartupProgressWindow._stages
+L000018 |     private readonly ObservableCollection<Stage> _stages; ⟦EOL⟧
+// 해설 L19: 함수·델리게이트 또는 객체 생성자를 호출합니다: Stopwatch.StartNew() / 변수의 초기값을 지정합니다: _elapsed = Stopwatch.StartNew()
+L000019 |     private readonly Stopwatch _elapsed = Stopwatch.StartNew(); ⟦EOL⟧
+// 해설 L20: 값을 대상에 대입합니다: Interval = TimeSpan.FromSeconds(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new() { Interval = TimeSpan.FromSeconds(1) } / 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(1) / 변수의 초기값을 지정합니다: _timer = new() { Interval = TimeSpan.FromSeconds(1) }
+L000020 |     private readonly DispatcherTimer _timer = new() { Interval = TimeSpan.FromSeconds(1) }; ⟦EOL⟧
+// 해설 L21: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Popup.CStartupProgressWindow._finished
+L000021 |     private bool _finished; ⟦EOL⟧
+L000022 |  ⟦EOL⟧
+// 해설 L23: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CStartupProgressWindow.CStartupProgressWindow(string[])
+L000023 |     public CStartupProgressWindow(string[] stageNames) ⟦EOL⟧
+// 해설 L24: 구문 블록 경계입니다 · 소속 .ctor.
+L000024 |     { ⟦EOL⟧
+// 해설 L25: 함수·델리게이트 또는 객체 생성자를 호출합니다: InitializeComponent()
+L000025 |         InitializeComponent(); ⟦EOL⟧
+// 해설 L26: 값을 대상에 대입합니다: VersionText.Text = $"SW v{typeof(CStartupProgressWindow).Assembly.GetName().Version}" / 함수·델리게이트 또는 객체 생성자를 호출합니다: typeof(CStartupProgressWindow).Assembly.GetName()
+L000026 |         VersionText.Text = $"SW v{typeof(CStartupProgressWindow).Assembly.GetName().Version}"; ⟦EOL⟧
+// 해설 L27: 값을 대상에 대입합니다: _stages = new ObservableCollection<Stage>(stageNames.Select(name => new Stage(name))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new ObservableCollection<Stage>(stageNames.Select(name => new Stage(name))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: stageNames.Select(name => new Stage(name)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Stage(name)
+L000027 |         _stages = new ObservableCollection<Stage>(stageNames.Select(name => new Stage(name))); ⟦EOL⟧
+// 해설 L28: 값을 대상에 대입합니다: StageList.ItemsSource = _stages
+L000028 |         StageList.ItemsSource = _stages; ⟦EOL⟧
+// 해설 L29: 값을 대상에 대입합니다: StageProgress.Maximum = _stages.Count
+L000029 |         StageProgress.Maximum = _stages.Count; ⟦EOL⟧
+// 해설 L30: 값을 대상에 대입합니다: CountText.Text = $"완료 0 / {_stages.Count}단계"
+L000030 |         CountText.Text = $"완료  0 / {_stages.Count}단계"; ⟦EOL⟧
+// 해설 L31: 값을 대상에 대입합니다: ElapsedText.Text = "경과 시간 " + _elapsed.Elapsed.ToString(@"hh\:mm\:ss") / 함수·델리게이트 또는 객체 생성자를 호출합니다: _elapsed.Elapsed.ToString(@"hh\:mm\:ss") / 복합 대입 또는 이벤트 구독/해지 표현입니다: _timer.Tick += (_, _) => ElapsedText.Text = "경과 시간 " + _elapsed.Elapsed.ToString(@"hh\:mm\:ss")
+L000031 |         _timer.Tick += (_, _) => ElapsedText.Text = "경과 시간  " + _elapsed.Elapsed.ToString(@"hh\:mm\:ss"); ⟦EOL⟧
+// 해설 L32: 함수·델리게이트 또는 객체 생성자를 호출합니다: _timer.Start()
+L000032 |         _timer.Start(); ⟦EOL⟧
+// 해설 L33: 구문 블록 경계입니다 · 소속 .ctor.
+L000033 |     } ⟦EOL⟧
+L000034 |  ⟦EOL⟧
+// 해설 L35: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CStartupProgressWindow.UpdateStage(int, string, bool, bool)
+L000035 |     public void UpdateStage(int index, string detail, bool completed, bool warning = false) ⟦EOL⟧
+// 해설 L36: 구문 블록 경계입니다 · 소속 UpdateStage.
+L000036 |     { ⟦EOL⟧
+// 해설 L37: 함수·델리게이트 또는 객체 생성자를 호출합니다: Dispatcher.CheckAccess() / 조건에 따라 분기합니다: if (!Dispatcher.CheckAccess())
+L000037 |         if (!Dispatcher.CheckAccess()) ⟦EOL⟧
+// 해설 L38: 구문 블록 경계입니다 · 소속 UpdateStage.
+L000038 |         { ⟦EOL⟧
+// 해설 L39: 함수·델리게이트 또는 객체 생성자를 호출합니다: Dispatcher.InvokeAsync(() => UpdateStage(index, detail, completed, warning)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: UpdateStage(index, detail, completed, warning)
+L000039 |             Dispatcher.InvokeAsync(() => UpdateStage(index, detail, completed, warning)); ⟦EOL⟧
+// 해설 L40: 호출자에게 값 또는 제어를 반환합니다: return;
+L000040 |             return; ⟦EOL⟧
+// 해설 L41: 구문 블록 경계입니다 · 소속 UpdateStage.
+L000041 |         } ⟦EOL⟧
+// 해설 L42: 조건에 따라 분기합니다: if (_finished || (uint)index >= (uint)_stages.Count) / 호출자에게 값 또는 제어를 반환합니다: return;
+L000042 |         if (_finished || (uint)index >= (uint)_stages.Count) return; ⟦EOL⟧
+L000043 |  ⟦EOL⟧
+// 해설 L44: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000044 |         // @상태 [시작화면] 진행률 - 병렬 초기화가 순서와 다르게 끝나도 완료한 단계만 집계한다. ⟦EOL⟧
+// 해설 L45: 값을 대상에 대입합니다: Started = true / 값을 대상에 대입합니다: Detail = detail / 값을 대상에 대입합니다: Completed = completed / 값을 대상에 대입합니다: Warning = warning / 지역 변수를 선언합니다: var current = _stages[index] with { Started = true, Detail = detail, Completed = completed, Warning = warning }; / 변수의 초기값을 지정합니다: current = _stages[index] with { Started = true, Detail = detail, Completed = completed, Warning = warning }
+L000045 |         var current = _stages[index] with { Started = true, Detail = detail, Completed = completed, Warning = warning }; ⟦EOL⟧
+// 해설 L46: 값을 대상에 대입합니다: _stages[index] = current
+L000046 |         _stages[index] = current; ⟦EOL⟧
+// 해설 L47: 함수·델리게이트 또는 객체 생성자를 호출합니다: _stages.Count(stage => stage.Completed) / 지역 변수를 선언합니다: int count = _stages.Count(stage => stage.Completed); / 변수의 초기값을 지정합니다: count = _stages.Count(stage => stage.Completed)
+L000047 |         int count = _stages.Count(stage => stage.Completed); ⟦EOL⟧
+// 해설 L48: 값을 대상에 대입합니다: StageProgress.Value = count
+L000048 |         StageProgress.Value = count; ⟦EOL⟧
+// 해설 L49: 값을 대상에 대입합니다: PercentText.Text = $"{100.0 * count / _stages.Count:0}%"
+L000049 |         PercentText.Text = $"{100.0 * count / _stages.Count:0}%"; ⟦EOL⟧
+// 해설 L50: 값을 대상에 대입합니다: CountText.Text = $"완료 {count} / {_stages.Count}단계"
+L000050 |         CountText.Text = $"완료  {count} / {_stages.Count}단계"; ⟦EOL⟧
+L000051 |  ⟦EOL⟧
+// 해설 L52: 함수·델리게이트 또는 객체 생성자를 호출합니다: _stages.LastOrDefault(stage => stage.Running) / 조건에 따라 결과식을 선택합니다: completed && !warning ? _stages.LastOrDefault(stage => stage.Running) ?? current : current / 지역 변수를 선언합니다: var active = completed && !warning ? _stages.LastOrDefault(stage => stage.Running) ?? current : current; / 변수의 초기값을 지정합니다: active = completed && !warning ? _stages.LastOrDefault(stage => stage.Running) ?? current : current
+L000052 |         var active = completed && !warning ? _stages.LastOrDefault(stage => stage.Running) ?? current : current; ⟦EOL⟧
+// 해설 L53: 값을 대상에 대입합니다: DetailText.Text = string.IsNullOrWhiteSpace(active.Detail) ? $"{active.Name} {active.Status}" : active.Detail / 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(active.Detail) / 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(active.Detail) ? $"{active.Name} {active.Status}" : active.Detail
+L000053 |         DetailText.Text = string.IsNullOrWhiteSpace(active.Detail) ? $"{active.Name} {active.Status}" : active.Detail; ⟦EOL⟧
+// 해설 L54: 구문 블록 경계입니다 · 소속 UpdateStage.
+L000054 |     } ⟦EOL⟧
+L000055 |  ⟦EOL⟧
+// 해설 L56: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CStartupProgressWindow.Finish()
+L000056 |     public void Finish() ⟦EOL⟧
+// 해설 L57: 구문 블록 경계입니다 · 소속 Finish.
+L000057 |     { ⟦EOL⟧
+// 해설 L58: 함수·델리게이트 또는 객체 생성자를 호출합니다: Dispatcher.CheckAccess() / 조건에 따라 분기합니다: if (!Dispatcher.CheckAccess())
+L000058 |         if (!Dispatcher.CheckAccess()) ⟦EOL⟧
+// 해설 L59: 구문 블록 경계입니다 · 소속 Finish.
+L000059 |         { ⟦EOL⟧
+// 해설 L60: 함수·델리게이트 또는 객체 생성자를 호출합니다: Dispatcher.InvokeAsync(Finish)
+L000060 |             Dispatcher.InvokeAsync(Finish); ⟦EOL⟧
+// 해설 L61: 호출자에게 값 또는 제어를 반환합니다: return;
+L000061 |             return; ⟦EOL⟧
+// 해설 L62: 구문 블록 경계입니다 · 소속 Finish.
+L000062 |         } ⟦EOL⟧
+// 해설 L63: 조건에 따라 분기합니다: if (_finished) / 호출자에게 값 또는 제어를 반환합니다: return;
+L000063 |         if (_finished) return; ⟦EOL⟧
+// 해설 L64: 값을 대상에 대입합니다: _finished = true
+L000064 |         _finished = true; ⟦EOL⟧
+// 해설 L65: 함수·델리게이트 또는 객체 생성자를 호출합니다: _timer.Stop()
+L000065 |         _timer.Stop(); ⟦EOL⟧
+// 해설 L66: 함수·델리게이트 또는 객체 생성자를 호출합니다: Close()
+L000066 |         Close(); ⟦EOL⟧
+// 해설 L67: 구문 블록 경계입니다 · 소속 Finish.
+L000067 |     } ⟦EOL⟧
+L000068 |  ⟦EOL⟧
+// 해설 L69: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CStartupProgressWindow.OnClosing(System.ComponentModel.CancelEventArgs)
+L000069 |     protected override void OnClosing(CancelEventArgs e) ⟦EOL⟧
+// 해설 L70: 구문 블록 경계입니다 · 소속 OnClosing.
+L000070 |     { ⟦EOL⟧
+// 해설 L71: 함수·델리게이트 또는 객체 생성자를 호출합니다: base.OnClosing(e)
+L000071 |         base.OnClosing(e); ⟦EOL⟧
+// 해설 L72: 값을 대상에 대입합니다: e.Cancel = true / 조건에 따라 분기합니다: if (!_finished)
+L000072 |         if (!_finished) e.Cancel = true; ⟦EOL⟧
+// 해설 L73: 구문 블록 경계입니다 · 소속 OnClosing.
+L000073 |     } ⟦EOL⟧
+// 해설 L74: 구문 블록 경계입니다.
+L000074 | } ⟦EOL⟧

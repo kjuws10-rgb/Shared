@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
+| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
 | 원본 SHA256 | a782dc8bf8302a9b44f3b7bfeda2878dc3e9f3972945864ca3e774f4790e7861 |
 | 파일 분류 | code |
 | 원본 크기/행 | 2,782 bytes / 52 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.SampleOffsetHistory.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuCorrection.SampleOffsetHistory.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -33,7 +33,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `ExecuteSampleOffsetInit` · L8–51
 
-[Drilling.UI/Menu/Menus/CMenuCorrection.SampleOffsetHistory.cs:8–51](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.SampleOffsetHistory.cs#L8-L51)
+[Drilling.UI/Menu/Menus/CMenuCorrection.SampleOffsetHistory.cs:8–51](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuCorrection.SampleOffsetHistory.cs#L8-L51)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -52,7 +52,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:435–435](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L435-L435) | ExecuteSampleOffsetInit | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:435–435](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L435-L435) | ExecuteSampleOffsetInit | False |
 
 호출하는 대상과 해석 범위:
 
@@ -60,7 +60,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | --- | --- | --- | --- |
 | 11 | SetReviewOperationRunning | resolved | void Drilling.UI.Menu.Menus.CMenuCorrection.SetReviewOperationRunning(bool) · Drilling.UI/Menu/Menus/CMenuCorrection.cs:544 |
 | 12 | ExecuteCommand.NotifyCanExecuteChanged | resolved | void Drilling.UI.Menu.CButtonCommand.NotifyCanExecuteChanged() · Drilling.UI/Menu/CButtonCommand.cs:24 |
-| 15 | LoadSelectedOutputViewerRecipe | resolved | System.Threading.Tasks.Task<Drilling.Common.Managers.ST_RECIPE_DEFINITION?> Drilling.UI.Menu.Menus.CMenuCorrection.LoadSelectedOutputViewerRecipe(System.Threading.CancellationToken, bool) · Drilling.UI/Menu/Menus/CMenuCorrection.cs:915 |
+| 15 | LoadSelectedOutputViewerRecipe | resolved | System.Threading.Tasks.Task<Drilling.Common.Managers.ST_RECIPE_DEFINITION?> Drilling.UI.Menu.Menus.CMenuCorrection.LoadSelectedOutputViewerRecipe(System.Threading.CancellationToken, bool) · Drilling.UI/Menu/Menus/CMenuCorrection.cs:926 |
 | 16 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 | 17 | _reviewOffsetFile.LoadLatest | candidate | OverloadResolutionFailure |
 | 18 | Task.Run | candidate | OverloadResolutionFailure |
@@ -75,11 +75,11 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | 22 | basis.Rows.Select | unresolved | None |
 | 22 | NormalizeReviewOffsetShotId | candidate | OverloadResolutionFailure |
 | 23 | plan.Points.Select | resolved | System.Collections.Generic.IEnumerable<(int Cell, string Shot)> System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>.Select<Drilling.Common.Review.ST_REVIEW_PLAN_POINT, (int Cell, string Shot)>(System.Func<Drilling.Common.Review.ST_REVIEW_PLAN_POINT, (int Cell, string Shot)>) |
-| 23 | FormatReviewShotName | resolved | string Drilling.UI.Menu.Menus.CMenuCorrection.FormatReviewShotName(Drilling.Common.Review.ST_REVIEW_PLAN_POINT) · Drilling.UI/Menu/Menus/CMenuCorrection.cs:2635 |
+| 23 | FormatReviewShotName | resolved | string Drilling.UI.Menu.Menus.CMenuCorrection.FormatReviewShotName(Drilling.Common.Review.ST_REVIEW_PLAN_POINT) · Drilling.UI/Menu/Menus/CMenuCorrection.cs:2646 |
 | 25 | new ST_REVIEW_OFFSET_ROW | candidate | OverloadResolutionFailure |
 | 32 | CRecipeConfirmDialog.ShowConfirmation | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 33 | confirm | resolved · 동적 구현 선택 가능 | bool System.Func<string, string, bool>.Invoke(string, string) |
-| 36 | LoadSelectedOutputViewerRecipe | resolved | System.Threading.Tasks.Task<Drilling.Common.Managers.ST_RECIPE_DEFINITION?> Drilling.UI.Menu.Menus.CMenuCorrection.LoadSelectedOutputViewerRecipe(System.Threading.CancellationToken, bool) · Drilling.UI/Menu/Menus/CMenuCorrection.cs:915 |
+| 36 | LoadSelectedOutputViewerRecipe | resolved | System.Threading.Tasks.Task<Drilling.Common.Managers.ST_RECIPE_DEFINITION?> Drilling.UI.Menu.Menus.CMenuCorrection.LoadSelectedOutputViewerRecipe(System.Threading.CancellationToken, bool) · Drilling.UI/Menu/Menus/CMenuCorrection.cs:926 |
 | 37 | recipe.Id.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
 | 38 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 | 40 | _reviewOffsetFile.SaveNewIfLatestUnchanged | candidate | OverloadResolutionFailure |

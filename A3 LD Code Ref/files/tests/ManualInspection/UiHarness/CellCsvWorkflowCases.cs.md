@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
+| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
 | 원본 SHA256 | 23d2b04914280ce64f0ab429a57f692331db5cfac648e4f9ad7441d8ac8f6301 |
 | 파일 분류 | code |
 | 원본 크기/행 | 15,327 bytes / 136 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -40,7 +40,7 @@
 
 ### MethodDeclaration `CellCsvWorkflow` · L10–23
 
-[tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs:10–23](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs#L10-L23)
+[tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs:10–23](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs#L10-L23)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -119,7 +119,7 @@ flowchart TD
 
 ### MethodDeclaration `CellCsvState` · L25–47
 
-[tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs:25–47](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs#L25-L47)
+[tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs:25–47](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs#L25-L47)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -138,7 +138,7 @@ flowchart TD
 | 27 | new[] { source.Points[1], source.Points[2], source.Points[81], source.Points[82] } .Select((point, i) => point with { WorkingJudge = i == 3 ? "NG" : "OK", OriginalJudge = i == 3 ? "NG" : "OK", WorkingXUm = 2, WorkingYUm = 1, OriginalXUm = 2, OriginalYUm = 1, IsMasked = false, IsProxy = false, IsOperatorResult = false, IsMeasurementOffsetInitialized… | resolved | Drilling.UI.Views.CManualInspectionUiPoint[] System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.ToArray<Drilling.UI.Views.CManualInspectionUiPoint>() |
 | 27 | new[] { source.Points[1], source.Points[2], source.Points[81], source.Points[82] } .Select | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint> System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Select<Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiPoint>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, int, Drilling.UI.Views.CManualInspectionUiPoint>) |
 | 39 | points.ToDictionary | resolved | System.Collections.Generic.Dictionary<string, Drilling.UI.Views.CManualInspectionUiOffset> System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.ToDictionary<Drilling.UI.Views.CManualInspectionUiPoint, string, Drilling.UI.Views.CManualInspectionUiOffset>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, string>, System.Func<Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiOffset>) |
-| 39 | new CManualInspectionUiOffset | resolved | Drilling.UI.Views.CManualInspectionUiOffset.CManualInspectionUiOffset(double, double) · Drilling.UI/Views/CManualInspectionUiContract.cs:28 |
+| 39 | new CManualInspectionUiOffset | resolved | Drilling.UI.Views.CManualInspectionUiOffset.CManualInspectionUiOffset(double, double) · Drilling.UI/Views/CManualInspectionUiContract.cs:30 |
 | 40 | points.Select(point => point.Key).ToHashSet | resolved | System.Collections.Generic.HashSet<string> System.Collections.Generic.IEnumerable<string>.ToHashSet<string>(System.Collections.Generic.IEqualityComparer<string>?) |
 | 40 | points.Select | resolved | System.Collections.Generic.IEnumerable<string> System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Select<Drilling.UI.Views.CManualInspectionUiPoint, string>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, string>) |
 | 40 | new HashSet<string> | resolved | System.Collections.Generic.HashSet<string>.HashSet() |
@@ -221,7 +221,7 @@ flowchart TD
 
 ### MethodDeclaration `CellCsvMenu` · L48–49
 
-[tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs:48–49](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs#L48-L49)
+[tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs:48–49](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs#L48-L49)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -265,7 +265,7 @@ flowchart TD
 
 ### MethodDeclaration `RunCellCsvMenuCases` · L51–80
 
-[tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs:51–80](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs#L51-L80)
+[tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs:51–80](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs#L51-L80)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -498,7 +498,7 @@ flowchart TD
 
 ### MethodDeclaration `RunCellScopedBulkCases` · L82–112
 
-[tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs:82–112](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs#L82-L112)
+[tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs:82–112](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs#L82-L112)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -536,7 +536,7 @@ flowchart TD
 | 94 | ((Task)Invoke(view, "Execute", EN_MANUAL_INSPECTION_UI_ACTION.BulkApply, new CManualInspectionUiRequest { ExpectedVersion = 700, Keys = [state.Points[0].Key] })!).GetAwaiter().GetResult | resolved | void System.Runtime.CompilerServices.TaskAwaiter.GetResult() |
 | 94 | ((Task)Invoke(view, "Execute", EN_MANUAL_INSPECTION_UI_ACTION.BulkApply, new CManualInspectionUiRequest { ExpectedVersion = 700, Keys = [state.Points[0].Key] })!).GetAwaiter | resolved | System.Runtime.CompilerServices.TaskAwaiter System.Threading.Tasks.Task.GetAwaiter() |
 | 94 | Invoke | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 94 | new CManualInspectionUiRequest | resolved | Drilling.UI.Views.CManualInspectionUiRequest.CManualInspectionUiRequest() · Drilling.UI/Views/CManualInspectionUiContract.cs:290 |
+| 94 | new CManualInspectionUiRequest | resolved | Drilling.UI.Views.CManualInspectionUiRequest.CManualInspectionUiRequest() · Drilling.UI/Views/CManualInspectionUiContract.cs:292 |
 | 94 | Pump | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 95 | Test | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 96 | Invoke | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -695,7 +695,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Bulk` · L88–88
 
-[tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs#L88-L88)
+[tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs#L88-L88)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -728,7 +728,7 @@ flowchart TD
 
 ### MethodDeclaration `RunAbsoluteReferenceUiCases` · L114–135
 
-[tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs:114–135](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs#L114-L135)
+[tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs:114–135](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs#L114-L135)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -878,7 +878,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Copy` · L123–123
 
-[tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs:123–123](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs#L123-L123)
+[tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs:123–123](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs#L123-L123)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

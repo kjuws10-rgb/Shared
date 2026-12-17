@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1470" height="1070" viewBox="0 0 1470 1070" font-family="Malgun Gothic, Noto Sans KR, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">가공과 검사 결과가 저장되는 경로</title>
+<desc id="desc">수동 Sample과 자동 Fine은 조건에 따라 공통 Review Offset으로 이어진다. Product에는 검사 상태를 따로 남기고 파워 측정은 별도 통합 로그를 기록한다.</desc>
+<rect x="0" y="0" width="1470" height="1070" rx="0" fill="#FFFFFF"/>
+<text x="40" y="56" font-size="36" font-weight="700" fill="#172F4C">가공과 검사 결과가 저장되는 경로</text>
+<text x="40" y="95" font-size="22" font-weight="500" fill="#24384A">JHMI 항목 정의와 레시피 CSV를 읽은 뒤 작업에 필요한 설정을 확인한다. 아래 세 경로는 각각 독립적으로 시작한다.</text>
+<rect x="40" y="128" width="440" height="57" rx="10" fill="#135888"/>
+<text x="59" y="165" font-size="24" font-weight="700" fill="white">01    수동 MOF와 Sample 검사</text>
+<rect x="40" y="201" width="440" height="135" rx="14" fill="#EAF3FC"/>
+<text x="59" y="239" font-size="23" font-weight="700" fill="#135888">수동 가공 시 적용할 Shift</text>
+<text x="59" y="280" font-size="19" font-weight="500" fill="#24384A">ABS는 입력값, REL은 이전값 + 입력값</text>
+<text x="59" y="312" font-size="19" font-weight="500" fill="#24384A">완료 증거가 일치할 때 누적값 확정</text>
+<path d="M260 337V357" stroke="#637B8A" stroke-width="2.5"/><path d="M254 355h12l-6 10Z" fill="#637B8A"/>
+<rect x="40" y="368" width="440" height="166" rx="14" fill="#EAF3FC"/>
+<text x="59" y="406" font-size="23" font-weight="700" fill="#135888">Sample 대상과 Glass 확인</text>
+<text x="59" y="447" font-size="19" font-weight="500" fill="#24384A">최근 수동 Shift 적용 또는 0 mm 선택</text>
+<text x="59" y="479" font-size="19" font-weight="500" fill="#24384A">선택점의 OK·NG 결과를 CSV에 저장</text>
+<text x="59" y="511" font-size="19" font-weight="500" fill="#24384A">Product 연결 시 진행·완료 상태도 기록</text>
+<path d="M260 535V555" stroke="#637B8A" stroke-width="2.5"/><path d="M254 553h12l-6 10Z" fill="#637B8A"/>
+<rect x="40" y="566" width="440" height="166" rx="14" fill="#EAF3FC"/>
+<text x="59" y="604" font-size="23" font-weight="700" fill="#135888">작업자가 확인한 보정만 적용</text>
+<text x="59" y="645" font-size="19" font-weight="500" fill="#24384A">완료 결과에서 보정량 계산</text>
+<text x="59" y="677" font-size="19" font-weight="500" fill="#24384A">갱신 또는 누적 선택 후 저장</text>
+<text x="59" y="709" font-size="19" font-weight="500" fill="#24384A">중복 결과는 재적용 여부 확인</text>
+<rect x="515" y="128" width="440" height="57" rx="10" fill="#096758"/>
+<text x="534" y="165" font-size="24" font-weight="700" fill="white">02    자동 Fine 검사</text>
+<rect x="515" y="201" width="440" height="135" rx="14" fill="#E6F6F2"/>
+<text x="534" y="239" font-size="23" font-weight="700" fill="#096758">Stage 요청에서 검사 조건 확정</text>
+<text x="534" y="280" font-size="19" font-weight="500" fill="#24384A">수동 Shift는 0 mm로 고정</text>
+<text x="534" y="312" font-size="19" font-weight="500" fill="#24384A">Head 배정과 Masking·체스 조건 확인</text>
+<path d="M735 337V357" stroke="#637B8A" stroke-width="2.5"/><path d="M729 355h12l-6 10Z" fill="#637B8A"/>
+<rect x="515" y="368" width="440" height="166" rx="14" fill="#E6F6F2"/>
+<text x="534" y="406" font-size="23" font-weight="700" fill="#096758">Beam 11 검사와 결과 저장</text>
+<text x="534" y="447" font-size="19" font-weight="500" fill="#24384A">Fine 결과 CSV의 저장 성공 여부 확인</text>
+<text x="534" y="479" font-size="19" font-weight="500" fill="#24384A">NG가 남으면 기존 보정값 유지</text>
+<text x="534" y="511" font-size="19" font-weight="500" fill="#24384A">0선 후속은 진단용 검사만 수행</text>
+<path d="M735 535V555" stroke="#637B8A" stroke-width="2.5"/><path d="M729 553h12l-6 10Z" fill="#637B8A"/>
+<rect x="515" y="566" width="440" height="166" rx="14" fill="#E6F6F2"/>
+<text x="534" y="604" font-size="23" font-weight="700" fill="#096758">일반 Fine이 모두 OK인 경우</text>
+<text x="534" y="645" font-size="19" font-weight="500" fill="#24384A">측정 잔차를 설계 좌표로 변환</text>
+<text x="534" y="677" font-size="19" font-weight="500" fill="#24384A">기존 보정값에 누적</text>
+<text x="534" y="709" font-size="19" font-weight="500" fill="#24384A">같은 결과의 중복 적용은 거부</text>
+<rect x="990" y="128" width="440" height="57" rx="10" fill="#684392"/>
+<text x="1009" y="165" font-size="24" font-weight="700" fill="white">03    파워 측정과 기록</text>
+<rect x="990" y="201" width="440" height="135" rx="14" fill="#F3EFFB"/>
+<text x="1009" y="239" font-size="23" font-weight="700" fill="#684392">수동 패널 또는 자동 TPM</text>
+<text x="1009" y="280" font-size="19" font-weight="500" fill="#24384A">실행 ID와 헤드별 조건을 기록</text>
+<text x="1009" y="312" font-size="19" font-weight="500" fill="#24384A">실행 ID가 맞는 측정 결과로 CSV 작성</text>
+<path d="M1210 337V357" stroke="#637B8A" stroke-width="2.5"/><path d="M1204 355h12l-6 10Z" fill="#637B8A"/>
+<rect x="990" y="368" width="440" height="166" rx="14" fill="#F3EFFB"/>
+<text x="1009" y="406" font-size="23" font-weight="700" fill="#684392">파워 측정 결과 처리</text>
+<text x="1009" y="447" font-size="19" font-weight="500" fill="#24384A">대상 헤드가 모두 OK이면 각도 저장 진행</text>
+<text x="1009" y="479" font-size="19" font-weight="500" fill="#24384A">종료 처리 결과까지 모아 통합 로그에 기록</text>
+<text x="1009" y="511" font-size="19" font-weight="500" fill="#24384A">측정 CSV와 레시피 저장 성공은 별개</text>
+<rect x="990" y="566" width="440" height="166" rx="14" fill="#F3EFFB"/>
+<text x="1009" y="604" font-size="23" font-weight="700" fill="#684392">모니터 조정은 별도 경로</text>
+<text x="1009" y="645" font-size="19" font-weight="500" fill="#24384A">Monitor에서도 같은 로그에 추가</text>
+<text x="1009" y="677" font-size="19" font-weight="500" fill="#24384A">요청 각도를 기준으로 계산 근거 기록</text>
+<text x="1009" y="709" font-size="19" font-weight="500" fill="#24384A">이 경로에서는 표와 레시피를 저장하지 않음</text>
+<path d="M260 733 V755 H735 V733" fill="none" stroke="#637B8A" stroke-width="2.5"/>
+<path d="M498 755V772" stroke="#637B8A" stroke-width="2.5"/><path d="M492 770h12l-6 10Z" fill="#637B8A"/>
+<path d="M1210 733V772" stroke="#637B8A" stroke-width="2.5"/><path d="M1204 770h12l-6 10Z" fill="#637B8A"/>
+<rect x="40" y="782" width="915" height="180" rx="14" fill="#EAF0F6"/>
+<text x="60" y="820" font-size="24" font-weight="700" fill="#163D5E">공통 Review Offset   ·   새 CSV와 적용 이력</text>
+<text x="60" y="858" font-size="20" font-weight="500" fill="#24384A">Cell·Shot 단위로 저장한다. 기준 파일이 바뀌면 다시 확인한다.</text>
+<text x="60" y="897" font-size="20" font-weight="500" fill="#24384A">화면 조회     Recipe와 Monitor는 파일 속성이 같으면 표시값을 재사용한다.</text>
+<text x="60" y="932" font-size="20" font-weight="500" fill="#24384A">다음 가공     AUTO는 DoReady에서 읽고, MAIN START는 생성 전 경로·저장 시각을 재확인한다.</text>
+<rect x="990" y="782" width="440" height="180" rx="14" fill="#F3EFFB"/>
+<text x="1009" y="820" font-size="24" font-weight="700" fill="#684392">PowerCorrection.log</text>
+<text x="1009" y="858" font-size="21" font-weight="500" fill="#24384A">수동 · 자동 · 모니터 구분</text>
+<text x="1009" y="897" font-size="20" font-weight="500" fill="#24384A">실행 ID와 헤드별 측정·계산·결과</text>
+<text x="1009" y="932" font-size="20" font-weight="500" fill="#24384A">로그 쓰기 실패는 별도 경고로 확인</text>
+<rect x="40" y="986" width="1390" height="61" rx="8" fill="#FFF4DB"/>
+<text x="61" y="1025" font-size="22" font-weight="700" fill="#764408">확인할 점    검사 완료, Product 기록, 보정 파일 저장, 다음 가공 반영은 각각 따로 확인한다.</text>
+<path d="M1430 451H1450V755H1210" fill="none" stroke="#637B8A" stroke-width="2.5"/>
+<circle cx="1210" cy="755" r="4" fill="#637B8A"/>
+</svg>

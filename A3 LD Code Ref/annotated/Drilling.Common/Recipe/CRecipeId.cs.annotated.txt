@@ -1,0 +1,26 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: Drilling.Common/Recipe/CRecipeId.cs
+Commit: c685e8bb1d4a6561222c2760cabffde8882a1e21
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.Common.Recipe;
+L000001 | namespace Drilling.Common.Recipe; ⟦EOL⟧
+L000002 |  ⟦EOL⟧
+// 해설 L3: 타입의 구조/상속 선언입니다: public static class CRecipeId
+L000003 | public static class CRecipeId ⟦EOL⟧
+// 해설 L4: 구문 블록 경계입니다.
+L000004 | { ⟦EOL⟧
+// 해설 L5: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000005 |     // Inputs can be IDs or CSV paths. The dot in a recipe ID (e.g. trial.2) is part of its name. ⟦EOL⟧
+// 해설 L6: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Recipe.CRecipeId.FromName(string?)
+L000006 |     public static string FromName(string? value) ⟦EOL⟧
+// 해설 L7: 구문 블록 경계입니다 · 소속 FromName.
+L000007 |     { ⟦EOL⟧
+// 해설 L8: 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetFileName(value?.Trim() ?? "") / 함수·델리게이트 또는 객체 생성자를 호출합니다: .Trim() / 지역 변수를 선언합니다: var name = Path.GetFileName(value?.Trim() ?? ""); / 변수의 초기값을 지정합니다: name = Path.GetFileName(value?.Trim() ?? "")
+L000008 |         var name = Path.GetFileName(value?.Trim() ?? ""); ⟦EOL⟧
+// 해설 L9: 함수·델리게이트 또는 객체 생성자를 호출합니다: name.EndsWith(".csv", StringComparison.OrdinalIgnoreCase) / 조건에 따라 결과식을 선택합니다: name.EndsWith(".csv", StringComparison.OrdinalIgnoreCase) ? name[..^4] : name / 호출자에게 값 또는 제어를 반환합니다: return name.EndsWith(".csv", StringComparison.OrdinalIgnoreCase) ? name[..^4] : name;
+L000009 |         return name.EndsWith(".csv", StringComparison.OrdinalIgnoreCase) ? name[..^4] : name; ⟦EOL⟧
+// 해설 L10: 구문 블록 경계입니다 · 소속 FromName.
+L000010 |     } ⟦EOL⟧
+// 해설 L11: 구문 블록 경계입니다.
+L000011 | } ⟦EOL⟧

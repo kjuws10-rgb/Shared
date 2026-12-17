@@ -1,0 +1,196 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: Drilling.UI/CStartupProgress.cs
+Commit: c685e8bb1d4a6561222c2760cabffde8882a1e21
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.Diagnostics;
+L000001 | using System.Diagnostics; ⟦EOL⟧
+// 해설 L2: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows.Threading;
+L000002 | using System.Windows.Threading; ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Log;
+L000003 | using Drilling.Common.Log; ⟦EOL⟧
+// 해설 L4: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Popup;
+L000004 | using Drilling.UI.Popup; ⟦EOL⟧
+L000005 |  ⟦EOL⟧
+// 해설 L6: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.UI;
+L000006 | namespace Drilling.UI; ⟦EOL⟧
+L000007 |  ⟦EOL⟧
+// 해설 L8: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.EN_STARTUP_STAGE.Resources
+L000008 | internal enum EN_STARTUP_STAGE { Resources, Managers, Devices, Menus, Recipe, Process, Main } ⟦EOL⟧
+L000009 |  ⟦EOL⟧
+// 해설 L10: 타입의 구조/상속 선언입니다: internal sealed class CStartupProgress
+L000010 | internal sealed class CStartupProgress ⟦EOL⟧
+// 해설 L11: 구문 블록 경계입니다.
+L000011 | { ⟦EOL⟧
+// 해설 L12: 변수의 초기값을 지정합니다: Names = [ "실행 환경 및 화면 리소스 로드", "시스템 설정 로드 및 Manager 생성", "Interface 및 Motion 초기화 시작", "메뉴 생성", "Recipe 로드", "가공 데이터 구성", "Main 화면 구성" ]
+L000012 |     private static readonly string[] Names = ⟦EOL⟧
+// 해설 L13: 선언·서명/매개변수·접근 조건입니다 · string[] Drilling.UI.CStartupProgress.Names
+L000013 |     [ ⟦EOL⟧
+// 해설 L14: 선언·서명/매개변수·접근 조건입니다 · string[] Drilling.UI.CStartupProgress.Names
+L000014 |         "실행 환경 및 화면 리소스 로드", "시스템 설정 로드 및 Manager 생성", ⟦EOL⟧
+// 해설 L15: 선언·서명/매개변수·접근 조건입니다 · string[] Drilling.UI.CStartupProgress.Names
+L000015 |         "Interface 및 Motion 초기화 시작", "메뉴 생성", "Recipe 로드", ⟦EOL⟧
+// 해설 L16: 선언·서명/매개변수·접근 조건입니다 · string[] Drilling.UI.CStartupProgress.Names
+L000016 |         "가공 데이터 구성", "Main 화면 구성" ⟦EOL⟧
+// 해설 L17: 선언·서명/매개변수·접근 조건입니다 · string[] Drilling.UI.CStartupProgress.Names
+L000017 |     ]; ⟦EOL⟧
+// 해설 L18: 함수·델리게이트 또는 객체 생성자를 호출합니다: Stopwatch.StartNew() / 변수의 초기값을 지정합니다: _elapsed = Stopwatch.StartNew()
+L000018 |     private readonly Stopwatch _elapsed = Stopwatch.StartNew(); ⟦EOL⟧
+// 해설 L19: 변수의 초기값을 지정합니다: _starts = new long[Names.Length]
+L000019 |     private readonly long[] _starts = new long[Names.Length]; ⟦EOL⟧
+// 해설 L20: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(TaskCreationOptions.RunContinuationsAsynchronously) / 변수의 초기값을 지정합니다: _shown = new(TaskCreationOptions.RunContinuationsAsynchronously)
+L000020 |     private readonly TaskCompletionSource _shown = new(TaskCreationOptions.RunContinuationsAsynchronously); ⟦EOL⟧
+// 해설 L21: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(TaskCreationOptions.RunContinuationsAsynchronously) / 변수의 초기값을 지정합니다: _closed = new(TaskCreationOptions.RunContinuationsAsynchronously)
+L000021 |     private readonly TaskCompletionSource _closed = new(TaskCreationOptions.RunContinuationsAsynchronously); ⟦EOL⟧
+// 해설 L22: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CStartupProgressWindow? Drilling.UI.CStartupProgress._window
+L000022 |     private volatile CStartupProgressWindow? _window; ⟦EOL⟧
+// 해설 L23: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.EN_STARTUP_STAGE Drilling.UI.CStartupProgress._stage
+L000023 |     private EN_STARTUP_STAGE _stage; ⟦EOL⟧
+// 해설 L24: 변수의 초기값을 지정합니다: _warnings = new string?[Names.Length]
+L000024 |     private readonly string?[] _warnings = new string?[Names.Length]; ⟦EOL⟧
+L000025 |  ⟦EOL⟧
+// 해설 L26: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(TaskCreationOptions.RunContinuationsAsynchronously)
+L000026 |     public TaskCompletionSource MainPrepared { get; } = new(TaskCreationOptions.RunContinuationsAsynchronously); ⟦EOL⟧
+// 해설 L27: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CStartupProgress.CurrentName
+L000027 |     public string CurrentName => Names[(int)_stage]; ⟦EOL⟧
+// 해설 L28: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(Environment.NewLine, _warnings.Where(message => message is not null)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _warnings.Where(message => message is not null)
+L000028 |     public string Warnings => string.Join(Environment.NewLine, _warnings.Where(message => message is not null)); ⟦EOL⟧
+L000029 |  ⟦EOL⟧
+// 해설 L30: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.CStartupProgress.ShowAsync()
+L000030 |     public Task ShowAsync() ⟦EOL⟧
+// 해설 L31: 구문 블록 경계입니다 · 소속 ShowAsync.
+L000031 |     { ⟦EOL⟧
+// 해설 L32: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000032 |         // @화면 [시작] Main의 XAML과 메뉴를 생성하는 동안에도 진행 창은 계속 그릴 수 있어야 한다. ⟦EOL⟧
+// 해설 L33: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Thread(() => { try { var window = new CStartupProgressWindow(Names); _window = window; window.ContentRendered += (_, _) => _shown.TrySetResult(); window.Closed += (_, _) => window.Dispatcher.BeginInvokeShutdown(Dispa… / 지역 변수를 선언합니다: var thread = new Thread(() => { try { var window = new CStartupProgressWindow(Names); _window = window; window.ContentRendered += (_, _) => _shown.TrySetResult(); window.Closed += (_, _) => window.Dispatcher.BeginInvokeShutdown(Di / 변수의 초기값을 지정합니다: thread = new Thread(() =>
+L000033 |         var thread = new Thread(() => ⟦EOL⟧
+// 해설 L34: 구문 블록 경계입니다 · 소속 ShowAsync.
+L000034 |         { ⟦EOL⟧
+// 해설 L35: 예외 처리 범위입니다: try
+L000035 |             try ⟦EOL⟧
+// 해설 L36: 구문 블록 경계입니다 · 소속 ShowAsync.
+L000036 |             { ⟦EOL⟧
+// 해설 L37: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CStartupProgressWindow(Names) / 지역 변수를 선언합니다: var window = new CStartupProgressWindow(Names); / 변수의 초기값을 지정합니다: window = new CStartupProgressWindow(Names)
+L000037 |                 var window = new CStartupProgressWindow(Names); ⟦EOL⟧
+// 해설 L38: 값을 대상에 대입합니다: _window = window
+L000038 |                 _window = window; ⟦EOL⟧
+// 해설 L39: 함수·델리게이트 또는 객체 생성자를 호출합니다: _shown.TrySetResult() / 복합 대입 또는 이벤트 구독/해지 표현입니다: window.ContentRendered += (_, _) => _shown.TrySetResult()
+L000039 |                 window.ContentRendered += (_, _) => _shown.TrySetResult(); ⟦EOL⟧
+// 해설 L40: 함수·델리게이트 또는 객체 생성자를 호출합니다: window.Dispatcher.BeginInvokeShutdown(DispatcherPriority.Normal) / 복합 대입 또는 이벤트 구독/해지 표현입니다: window.Closed += (_, _) => window.Dispatcher.BeginInvokeShutdown(DispatcherPriority.Normal)
+L000040 |                 window.Closed += (_, _) => window.Dispatcher.BeginInvokeShutdown(DispatcherPriority.Normal); ⟦EOL⟧
+// 해설 L41: 함수·델리게이트 또는 객체 생성자를 호출합니다: window.Show()
+L000041 |                 window.Show(); ⟦EOL⟧
+// 해설 L42: 함수·델리게이트 또는 객체 생성자를 호출합니다: Dispatcher.Run()
+L000042 |                 Dispatcher.Run(); ⟦EOL⟧
+// 해설 L43: 구문 블록 경계입니다 · 소속 ShowAsync.
+L000043 |             } ⟦EOL⟧
+// 해설 L44: 지정 예외를 처리합니다: catch (Exception error)
+L000044 |             catch (Exception error) ⟦EOL⟧
+// 해설 L45: 구문 블록 경계입니다 · 소속 ShowAsync.
+L000045 |             { ⟦EOL⟧
+// 해설 L46: 함수·델리게이트 또는 객체 생성자를 호출합니다: CProgramOpenLog.Write("STARTUP_WINDOW_FAILED", error)
+L000046 |                 CProgramOpenLog.Write("STARTUP_WINDOW_FAILED", error); ⟦EOL⟧
+// 해설 L47: 구문 블록 경계입니다 · 소속 ShowAsync.
+L000047 |             } ⟦EOL⟧
+// 해설 L48: 종료 정리 구간입니다: finally
+L000048 |             finally ⟦EOL⟧
+// 해설 L49: 구문 블록 경계입니다 · 소속 ShowAsync.
+L000049 |             { ⟦EOL⟧
+// 해설 L50: 값을 대상에 대입합니다: _window = null
+L000050 |                 _window = null; ⟦EOL⟧
+// 해설 L51: 함수·델리게이트 또는 객체 생성자를 호출합니다: _shown.TrySetResult()
+L000051 |                 _shown.TrySetResult(); ⟦EOL⟧
+// 해설 L52: 함수·델리게이트 또는 객체 생성자를 호출합니다: _closed.TrySetResult()
+L000052 |                 _closed.TrySetResult(); ⟦EOL⟧
+// 해설 L53: 구문 블록 경계입니다 · 소속 ShowAsync.
+L000053 |             } ⟦EOL⟧
+// 해설 L54: 값을 대상에 대입합니다: Name = "Startup progress" / 값을 대상에 대입합니다: IsBackground = true
+L000054 |         }) { Name = "Startup progress", IsBackground = true }; ⟦EOL⟧
+// 해설 L55: 함수·델리게이트 또는 객체 생성자를 호출합니다: thread.SetApartmentState(ApartmentState.STA)
+L000055 |         thread.SetApartmentState(ApartmentState.STA); ⟦EOL⟧
+// 해설 L56: 함수·델리게이트 또는 객체 생성자를 호출합니다: thread.Start()
+L000056 |         thread.Start(); ⟦EOL⟧
+// 해설 L57: 호출자에게 값 또는 제어를 반환합니다: return _shown.Task;
+L000057 |         return _shown.Task; ⟦EOL⟧
+// 해설 L58: 구문 블록 경계입니다 · 소속 ShowAsync.
+L000058 |     } ⟦EOL⟧
+L000059 |  ⟦EOL⟧
+// 해설 L60: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CStartupProgress.Begin(Drilling.UI.EN_STARTUP_STAGE, string)
+L000060 |     public void Begin(EN_STARTUP_STAGE stage, string detail) ⟦EOL⟧
+// 해설 L61: 구문 블록 경계입니다 · 소속 Begin.
+L000061 |     { ⟦EOL⟧
+// 해설 L62: 값을 대상에 대입합니다: _stage = stage
+L000062 |         _stage = stage; ⟦EOL⟧
+// 해설 L63: 값을 대상에 대입합니다: _starts[(int)stage] = Stopwatch.GetTimestamp() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stopwatch.GetTimestamp()
+L000063 |         _starts[(int)stage] = Stopwatch.GetTimestamp(); ⟦EOL⟧
+// 해설 L64: 함수·델리게이트 또는 객체 생성자를 호출합니다: .UpdateStage((int)stage, detail, false)
+L000064 |         _window?.UpdateStage((int)stage, detail, false); ⟦EOL⟧
+// 해설 L65: 구문 블록 경계입니다 · 소속 Begin.
+L000065 |     } ⟦EOL⟧
+L000066 |  ⟦EOL⟧
+// 해설 L67: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CStartupProgress.Complete(Drilling.UI.EN_STARTUP_STAGE, string, bool)
+L000067 |     public void Complete(EN_STARTUP_STAGE stage, string detail = "", bool warning = false) ⟦EOL⟧
+// 해설 L68: 구문 블록 경계입니다 · 소속 Complete.
+L000068 |     { ⟦EOL⟧
+// 해설 L69: 값을 대상에 대입합니다: _warnings[(int)stage] = $"• {Names[(int)stage]} — {detail}" / 조건에 따라 분기합니다: if (warning)
+L000069 |         if (warning) _warnings[(int)stage] = $"• {Names[(int)stage]} — {detail}"; ⟦EOL⟧
+// 해설 L70: 함수·델리게이트 또는 객체 생성자를 호출합니다: LogStage(stage, warning ? "WARNING" : "OK", detail) / 조건에 따라 결과식을 선택합니다: warning ? "WARNING" : "OK"
+L000070 |         LogStage(stage, warning ? "WARNING" : "OK", detail); ⟦EOL⟧
+// 해설 L71: 함수·델리게이트 또는 객체 생성자를 호출합니다: .UpdateStage((int)stage, detail, true, warning)
+L000071 |         _window?.UpdateStage((int)stage, detail, true, warning); ⟦EOL⟧
+// 해설 L72: 구문 블록 경계입니다 · 소속 Complete.
+L000072 |     } ⟦EOL⟧
+L000073 |  ⟦EOL⟧
+// 해설 L74: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CStartupProgress.LogStage(Drilling.UI.EN_STARTUP_STAGE, string, string)
+L000074 |     private void LogStage(EN_STARTUP_STAGE stage, string result, string detail) ⟦EOL⟧
+// 해설 L75: 구문 블록 경계입니다 · 소속 LogStage.
+L000075 |     { ⟦EOL⟧
+// 해설 L76: 지역 변수를 선언합니다: long start = _starts[(int)stage]; / 변수의 초기값을 지정합니다: start = _starts[(int)stage]
+L000076 |         long start = _starts[(int)stage]; ⟦EOL⟧
+// 해설 L77: 함수·델리게이트 또는 객체 생성자를 호출합니다: Stopwatch.GetElapsedTime(start) / 조건에 따라 결과식을 선택합니다: start == 0 ? _elapsed.Elapsed : Stopwatch.GetElapsedTime(start) / 지역 변수를 선언합니다: var duration = start == 0 ? _elapsed.Elapsed : Stopwatch.GetElapsedTime(start); / 변수의 초기값을 지정합니다: duration = start == 0 ? _elapsed.Elapsed : Stopwatch.GetElapsedTime(start)
+L000077 |         var duration = start == 0 ? _elapsed.Elapsed : Stopwatch.GetElapsedTime(start); ⟦EOL⟧
+// 해설 L78: 함수·델리게이트 또는 객체 생성자를 호출합니다: CProgramOpenLog.Write("STARTUP_STAGE", $"Stage={stage} Result={result} DurationMs={(long)duration.TotalMilliseconds} ElapsedMs={_elapsed.ElapsedMilliseconds} {detail}".TrimEnd())
+L000078 |         CProgramOpenLog.Write("STARTUP_STAGE", ⟦EOL⟧
+// 해설 L79: 함수·델리게이트 또는 객체 생성자를 호출합니다: $"Stage={stage} Result={result} DurationMs={(long)duration.TotalMilliseconds} ElapsedMs={_elapsed.ElapsedMilliseconds} {detail}".TrimEnd()
+L000079 |             $"Stage={stage} Result={result} DurationMs={(long)duration.TotalMilliseconds} ElapsedMs={_elapsed.ElapsedMilliseconds} {detail}".TrimEnd()); ⟦EOL⟧
+// 해설 L80: 구문 블록 경계입니다 · 소속 LogStage.
+L000080 |     } ⟦EOL⟧
+L000081 |  ⟦EOL⟧
+// 해설 L82: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.CStartupProgress.FinishAsync()
+L000082 |     public Task FinishAsync() ⟦EOL⟧
+// 해설 L83: 구문 블록 경계입니다 · 소속 FinishAsync.
+L000083 |     { ⟦EOL⟧
+// 해설 L84: 함수·델리게이트 또는 객체 생성자를 호출합니다: RecordResult()
+L000084 |         RecordResult(); ⟦EOL⟧
+// 해설 L85: 함수·델리게이트 또는 객체 생성자를 호출합니다: Close()
+L000085 |         Close(); ⟦EOL⟧
+// 해설 L86: 호출자에게 값 또는 제어를 반환합니다: return _closed.Task;
+L000086 |         return _closed.Task; ⟦EOL⟧
+// 해설 L87: 구문 블록 경계입니다 · 소속 FinishAsync.
+L000087 |     } ⟦EOL⟧
+L000088 |  ⟦EOL⟧
+// 해설 L89: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CStartupProgress.RecordResult(System.Exception?)
+L000089 |     public void RecordResult(Exception? error = null) ⟦EOL⟧
+// 해설 L90: 구문 블록 경계입니다 · 소속 RecordResult.
+L000090 |     { ⟦EOL⟧
+// 해설 L91: 조건에 따라 분기합니다: if (error is not null)
+L000091 |         if (error is not null) ⟦EOL⟧
+// 해설 L92: 구문 블록 경계입니다 · 소속 RecordResult.
+L000092 |         { ⟦EOL⟧
+// 해설 L93: 함수·델리게이트 또는 객체 생성자를 호출합니다: LogStage(_stage, "FAILED", error.Message)
+L000093 |             LogStage(_stage, "FAILED", error.Message); ⟦EOL⟧
+// 해설 L94: 함수·델리게이트 또는 객체 생성자를 호출합니다: .UpdateStage((int)_stage, $"{CurrentName} 실패", false, true)
+L000094 |             _window?.UpdateStage((int)_stage, $"{CurrentName} 실패", false, true); ⟦EOL⟧
+// 해설 L95: 구문 블록 경계입니다 · 소속 RecordResult.
+L000095 |         } ⟦EOL⟧
+// 해설 L96: 조건에 따라 결과식을 선택합니다: error is not null ? "FAILED" : Warnings.Length > 0 ? "WARNING" : "OK" / 조건에 따라 결과식을 선택합니다: Warnings.Length > 0 ? "WARNING" : "OK" / 지역 변수를 선언합니다: string result = error is not null ? "FAILED" : Warnings.Length > 0 ? "WARNING" : "OK"; / 변수의 초기값을 지정합니다: result = error is not null ? "FAILED" : Warnings.Length > 0 ? "WARNING" : "OK"
+L000096 |         string result = error is not null ? "FAILED" : Warnings.Length > 0 ? "WARNING" : "OK"; ⟦EOL⟧
+// 해설 L97: 함수·델리게이트 또는 객체 생성자를 호출합니다: CProgramOpenLog.Write("STARTUP_TOTAL", $"Result={result} TotalMs={_elapsed.ElapsedMilliseconds}")
+L000097 |         CProgramOpenLog.Write("STARTUP_TOTAL", $"Result={result} TotalMs={_elapsed.ElapsedMilliseconds}"); ⟦EOL⟧
+// 해설 L98: 구문 블록 경계입니다 · 소속 RecordResult.
+L000098 |     } ⟦EOL⟧
+L000099 |  ⟦EOL⟧
+// 해설 L100: 함수·델리게이트 또는 객체 생성자를 호출합니다: .Finish()
+L000100 |     public void Close() => _window?.Finish(); ⟦EOL⟧
+// 해설 L101: 구문 블록 경계입니다.
+L000101 | } ⟦EOL⟧

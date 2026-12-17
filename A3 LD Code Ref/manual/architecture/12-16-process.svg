@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" role="img" aria-labelledby="title desc">
+<title id="title">수동 Shift와 자동 가공 좌표의 출처</title>
+<desc id="desc">수동은 가공 완료를 확인해 합계를 갱신한다. 자동은 새 계획과 기존 파일 재사용을 구분한다. JSON과 Product는 각각 따로 기록한다. c685e8bb1d4a6561222c2760cabffde8882a1e21</desc>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#607E91"/></marker></defs>
+<rect width="1200" height="760" fill="#F4F8FC"/>
+<g font-family="Malgun Gothic, Noto Sans KR, sans-serif" fill="#15334B">
+<text x="42" y="56" font-size="31" font-weight="700">수동 Shift와 자동 가공 좌표의 출처</text>
+<text x="44" y="94" font-size="19">같은 레시피에 (1, 1) mm씩 입력하면 3회 성공 후 ABS는 (1, 1) mm, REL은 처음 0에서 (3, 3) mm가 됩니다.</text>
+<g fill="none" stroke="#607E91" stroke-width="3" marker-end="url(#arrow)">
+<path d="M357 216H438"/><path d="M758 216H839"/><path d="M357 458H438"/><path d="M396 458V346H998V370"/>
+</g>
+<g transform="translate(41 132)">
+<rect width="315" height="168" rx="13" fill="white" stroke="#BBCDDA"/>
+<text x="20" y="32" font-size="17" font-weight="700" fill="#006E65">수동  01</text>
+<text x="20" y="70" font-size="22" font-weight="700" fill="#006E65">MAIN START · 수동 MOF</text>
+<text x="20" y="108" font-size="18">ABS는 입력한 양만 이동</text>
+<text x="20" y="139" font-size="18">REL은 직전 합계에 더함</text>
+</g>
+<g transform="translate(442 132)">
+<rect width="315" height="168" rx="13" fill="white" stroke="#BBCDDA"/>
+<text x="20" y="32" font-size="17" font-weight="700" fill="#006E65">02</text>
+<text x="20" y="70" font-size="22" font-weight="700" fill="#006E65">이번 회차를 고정</text>
+<text x="20" y="108" font-size="18">레시피와 합계를 확인</text>
+<text x="20" y="139" font-size="18">이동한 점으로 Head 재배정</text>
+</g>
+<g transform="translate(843 132)">
+<rect width="315" height="168" rx="13" fill="white" stroke="#BBCDDA"/>
+<text x="20" y="32" font-size="17" font-weight="700" fill="#006E65">03</text>
+<text x="20" y="70" font-size="22" font-weight="700" fill="#006E65">가공 완료 확인</text>
+<text x="20" y="108" font-size="18">회차 ID · 레시피 · 합계 대조</text>
+<text x="20" y="139" font-size="18">일치하면 앱의 누적값 확정</text>
+</g>
+<g transform="translate(41 375)">
+<rect width="315" height="168" rx="13" fill="white" stroke="#BBCDDA"/>
+<text x="20" y="32" font-size="17" font-weight="700" fill="#235C9C">자동  01</text>
+<text x="20" y="70" font-size="22" font-weight="700" fill="#235C9C">Stage에서 요청</text>
+<text x="20" y="108" font-size="18">DoReady 유무에 따라</text>
+<text x="20" y="139" font-size="18">사용할 좌표의 출처가 달라짐</text>
+</g>
+<g transform="translate(442 375)">
+<rect width="315" height="168" rx="13" fill="white" stroke="#BBCDDA"/>
+<text x="20" y="32" font-size="17" font-weight="700" fill="#235C9C">02 A</text>
+<text x="20" y="70" font-size="22" font-weight="700" fill="#235C9C">DoReady로 새로 준비</text>
+<text x="20" y="108" font-size="18">Shift X와 Y를 0으로 설정</text>
+<text x="20" y="139" font-size="18">새 좌표와 Script 생성</text>
+</g>
+<g transform="translate(843 375)">
+<rect width="315" height="168" rx="13" fill="white" stroke="#BBCDDA"/>
+<text x="20" y="32" font-size="17" font-weight="700" fill="#994410">02 B</text>
+<text x="20" y="70" font-size="22" font-weight="700" fill="#994410">Process만 요청</text>
+<text x="20" y="108" font-size="18">저장된 최신 파일에서 읽음</text>
+<text x="20" y="139" font-size="18">이전 Shift가 남았는지 대조</text>
+</g>
+<rect x="41" y="580" width="1117" height="145" rx="13" fill="#15334B"/>
+<g fill="#FFF"><text x="66" y="620" font-size="22" font-weight="700">가공 완료 후에도 따로 확인할 기록</text>
+<text x="66" y="661" font-size="19">최근 성공 JSON　 파일 쓰기에 실패해도 앱의 합계는 바뀔 수 있습니다. 재시작하면 REL 누적값은 새로 시작합니다.</text>
+<text x="66" y="696" font-size="19">기판별 Product　 현재 기판과 가공 모델의 Process ID가 일치해야 해당 기판의 완료 상태를 갱신합니다.</text></g>
+</g>
+</svg>

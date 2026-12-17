@@ -1,0 +1,554 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs">Git 원본</a></p><h1>Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs</h1>
+<table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
+<tr><td>원본 저장소</td><td>https://github.com/kjuws10-rgb/A3Drilling.git</td></tr>
+<tr><td>원본 Commit</td><td>c685e8bb1d4a6561222c2760cabffde8882a1e21</td></tr>
+<tr><td>원본 SHA256</td><td>3cff80739fc40ccb8856d0a2bff6b94b76aca532f8d8a5c78fc171ec4a97ccfc</td></tr>
+<tr><td>파일 분류</td><td>code</td></tr>
+<tr><td>원본 크기/행</td><td>5,443 bytes / 140 physical lines</td></tr>
+<tr><td>인코딩</td><td>utf-8-sig</td></tr>
+<tr><td>검토 범위</td><td>구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다.</td></tr>
+<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs">고정 Commit 원본</a></td></tr>
+</tbody></table>
+<h2>파일의 역할과 읽는 순서</h2>
+<p>WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트와 코드 비하인드, RootView의 조립 경로를 함께 추적합니다.</p>
+<p><img alt="파일 관계도" src="../diagrams/files/df520b916fa38eb5795a.svg"></p>
+<h2>네임스페이스·타입·상속</h2>
+<table><thead><tr><th>타입</th><th>구분</th><th>원본 범위</th><th>선언/상속</th></tr></thead><tbody>
+<tr><td>CMenuMonitor</td><td>ClassDeclaration</td><td>7–140</td><td>CMenuMonitor</td></tr>
+</tbody></table>
+<h2>멤버 빠른 목록</h2>
+<table><thead><tr><th>이름</th><th>종류</th><th>범위</th><th>서명</th></tr></thead><tbody>
+<tr><td>TiltLockedMessage</td><td>FieldDeclaration</td><td>L9–9</td><td>string Drilling.UI.Menu.Menus.CMenuMonitor.TiltLockedMessage</td></tr>
+<tr><td>_unlockedTilt</td><td>FieldDeclaration</td><td>L10–10</td><td>string? Drilling.UI.Menu.Menus.CMenuMonitor._unlockedTilt</td></tr>
+<tr><td>_tiltSession</td><td>FieldDeclaration</td><td>L11–11</td><td>int Drilling.UI.Menu.Menus.CMenuMonitor._tiltSession</td></tr>
+<tr><td>IsXpsOperationUnlocked</td><td>PropertyDeclaration</td><td>L13–13</td><td>bool Drilling.UI.Menu.Menus.CMenuMonitor.IsXpsOperationUnlocked</td></tr>
+<tr><td>IsDoeOperationUnlocked</td><td>PropertyDeclaration</td><td>L14–14</td><td>bool Drilling.UI.Menu.Menus.CMenuMonitor.IsDoeOperationUnlocked</td></tr>
+<tr><td>TiltLockText</td><td>PropertyDeclaration</td><td>L15–15</td><td>string Drilling.UI.Menu.Menus.CMenuMonitor.TiltLockText</td></tr>
+<tr><td>IsXpsOperationUnlockedChanged</td><td>EventFieldDeclaration</td><td>L16–16</td><td>System.EventHandler? Drilling.UI.Menu.Menus.CMenuMonitor.IsXpsOperationUnlockedChanged</td></tr>
+<tr><td>IsDoeOperationUnlockedChanged</td><td>EventFieldDeclaration</td><td>L17–17</td><td>System.EventHandler? Drilling.UI.Menu.Menus.CMenuMonitor.IsDoeOperationUnlockedChanged</td></tr>
+<tr><td>TiltLockTextChanged</td><td>EventFieldDeclaration</td><td>L18–18</td><td>System.EventHandler? Drilling.UI.Menu.Menus.CMenuMonitor.TiltLockTextChanged</td></tr>
+<tr><td>NotifyTiltLock</td><td>MethodDeclaration</td><td>L20–26</td><td>void Drilling.UI.Menu.Menus.CMenuMonitor.NotifyTiltLock()</td></tr>
+<tr><td>ToggleTiltLock</td><td>MethodDeclaration</td><td>L28–58</td><td>void Drilling.UI.Menu.Menus.CMenuMonitor.ToggleTiltLock(Window)</td></tr>
+<tr><td>OnDeactivated</td><td>MethodDeclaration</td><td>L60–64</td><td>void Drilling.UI.Menu.Menus.CMenuMonitor.OnDeactivated()</td></tr>
+<tr><td>LockTiltOperation</td><td>MethodDeclaration</td><td>L66–74</td><td>void Drilling.UI.Menu.Menus.CMenuMonitor.LockTiltOperation()</td></tr>
+<tr><td>StopJogOnLock</td><td>MethodDeclaration</td><td>L76–90</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.StopJogOnLock(string)</td></tr>
+<tr><td>CanOperateTilt</td><td>MethodDeclaration</td><td>L92–97</td><td>bool Drilling.UI.Menu.Menus.CMenuMonitor.CanOperateTilt(string, string)</td></tr>
+<tr><td>XpsLimits</td><td>MethodDeclaration</td><td>L99–118</td><td>(double Speed, double Acceleration) Drilling.UI.Menu.Menus.CMenuMonitor.XpsLimits(string)</td></tr>
+<tr><td>XpsInputMaximum</td><td>MethodDeclaration</td><td>L120–125</td><td>double Drilling.UI.Menu.Menus.CMenuMonitor.XpsInputMaximum(string)</td></tr>
+<tr><td>XpsProfileLimitMessage</td><td>MethodDeclaration</td><td>L127–131</td><td>string Drilling.UI.Menu.Menus.CMenuMonitor.XpsProfileLimitMessage(string)</td></tr>
+<tr><td>TryReadXpsProfile</td><td>MethodDeclaration</td><td>L133–139</td><td>bool Drilling.UI.Menu.Menus.CMenuMonitor.TryReadXpsProfile(string, out double, out double)</td></tr>
+</tbody></table>
+<h2>멤버별 상세 계약·호출·처리 해설</h2>
+<h3 id="L9">FieldDeclaration <code>TiltLockedMessage</code> · L9–9</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs#L9-L9">Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:9–9</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CMenuMonitor.TiltLockedMessage</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, const</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:121:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>9</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: TiltLockedMessage = &quot;조작이 잠겨 있습니다. OPERATION LOGIN 후 사용해 주세요.&quot;</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L10">FieldDeclaration <code>_unlockedTilt</code> · L10–10</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs#L10-L10">Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:10–10</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string? Drilling.UI.Menu.Menus.CMenuMonitor._unlockedTilt</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>string?</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:121:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L11">FieldDeclaration <code>_tiltSession</code> · L11–11</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs#L11-L11">Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:11–11</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>int Drilling.UI.Menu.Menus.CMenuMonitor._tiltSession</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>int</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:121:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L13">PropertyDeclaration <code>IsXpsOperationUnlocked</code> · L13–13</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs#L13-L13">Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:13–13</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>bool Drilling.UI.Menu.Menus.CMenuMonitor.IsXpsOperationUnlocked</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>bool</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:121:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L14">PropertyDeclaration <code>IsDoeOperationUnlocked</code> · L14–14</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs#L14-L14">Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:14–14</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>bool Drilling.UI.Menu.Menus.CMenuMonitor.IsDoeOperationUnlocked</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>bool</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:121:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L15">PropertyDeclaration <code>TiltLockText</code> · L15–15</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs#L15-L15">Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:15–15</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CMenuMonitor.TiltLockText</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:121:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>15</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: _unlockedTilt is null ? &quot;OPERATION LOGIN&quot; : &quot;OPERATION LOCK&quot;</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L16">EventFieldDeclaration <code>IsXpsOperationUnlockedChanged</code> · L16–16</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs#L16-L16">Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:16–16</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.EventHandler? Drilling.UI.Menu.Menus.CMenuMonitor.IsXpsOperationUnlockedChanged</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, event</td></tr>
+<tr><td>반환/값 타입</td><td>System.EventHandler?</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:121:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L17">EventFieldDeclaration <code>IsDoeOperationUnlockedChanged</code> · L17–17</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs#L17-L17">Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:17–17</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.EventHandler? Drilling.UI.Menu.Menus.CMenuMonitor.IsDoeOperationUnlockedChanged</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, event</td></tr>
+<tr><td>반환/값 타입</td><td>System.EventHandler?</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:121:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L18">EventFieldDeclaration <code>TiltLockTextChanged</code> · L18–18</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs#L18-L18">Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:18–18</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.EventHandler? Drilling.UI.Menu.Menus.CMenuMonitor.TiltLockTextChanged</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, event</td></tr>
+<tr><td>반환/값 타입</td><td>System.EventHandler?</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:121:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L20">MethodDeclaration <code>NotifyTiltLock</code> · L20–26</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs#L20-L26">Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:20–26</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CMenuMonitor.NotifyTiltLock()</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:121:ClassDeclaration</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs#L56-L56">Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:56–56</a></td><td>NotifyTiltLock</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs#L72-L72">Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:72–72</a></td><td>NotifyTiltLock</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>23</td><td>.Invoke</td><td>resolved · 동적 구현 선택 가능</td><td>void System.EventHandler.Invoke(object?, System.EventArgs)</td></tr>
+<tr><td>24</td><td>.Invoke</td><td>resolved · 동적 구현 선택 가능</td><td>void System.EventHandler.Invoke(object?, System.EventArgs)</td></tr>
+<tr><td>25</td><td>.Invoke</td><td>resolved · 동적 구현 선택 가능</td><td>void System.EventHandler.Invoke(object?, System.EventArgs)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>23</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: .Invoke(this, EventArgs.Empty)</td></tr>
+<tr><td>24</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: .Invoke(this, EventArgs.Empty)</td></tr>
+<tr><td>25</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: .Invoke(this, EventArgs.Empty)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L28">MethodDeclaration <code>ToggleTiltLock</code> · L28–58</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs#L28-L58">Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:28–58</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CMenuMonitor.ToggleTiltLock(Window)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:121:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>owner</td><td>Window</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>35</td><td>LockTiltOperation</td><td>resolved</td><td>void Drilling.UI.Menu.Menus.CMenuMonitor.LockTiltOperation() · Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:66</td></tr>
+<tr><td>41</td><td>new CPasswordInputDialog</td><td>resolved</td><td>Drilling.UI.Popup.CPasswordInputDialog.CPasswordInputDialog(string, string) · Drilling.UI/Popup/CPasswordInputDialog.xaml.cs:13</td></tr>
+<tr><td>42</td><td>dialog.ShowDialog</td><td>unresolved</td><td>None</td></tr>
+<tr><td>46</td><td>_settingManager.GetValue</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>47</td><td>string.IsNullOrWhiteSpace</td><td>resolved</td><td>bool string.IsNullOrWhiteSpace(string?)</td></tr>
+<tr><td>47</td><td>string.Equals</td><td>resolved</td><td>bool string.Equals(string?, string?, System.StringComparison)</td></tr>
+<tr><td>49</td><td>CRecipeConfirmDialog.ShowWarning</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>49</td><td>string.IsNullOrWhiteSpace</td><td>resolved</td><td>bool string.IsNullOrWhiteSpace(string?)</td></tr>
+<tr><td>56</td><td>NotifyTiltLock</td><td>resolved</td><td>void Drilling.UI.Menu.Menus.CMenuMonitor.NotifyTiltLock() · Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:20</td></tr>
+<tr><td>57</td><td>_setStatusMessage</td><td>resolved · 동적 구현 선택 가능</td><td>void System.Action&lt;string&gt;.Invoke(string)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>30</td><td>local-declaration</td><td>지역 변수를 선언합니다: var tab = SelectedTab;</td></tr>
+<tr><td>30</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: tab = SelectedTab</td></tr>
+<tr><td>31</td><td>if</td><td>조건에 따라 분기합니다: if (tab is not (&quot;XPS&quot; or &quot;PICO MOTOR&quot;))</td></tr>
+<tr><td>32</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
+<tr><td>33</td><td>if</td><td>조건에 따라 분기합니다: if (_unlockedTilt != null)</td></tr>
+<tr><td>35</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: LockTiltOperation()</td></tr>
+<tr><td>36</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
+<tr><td>39</td><td>local-declaration</td><td>지역 변수를 선언합니다: var session = _tiltSession;</td></tr>
+<tr><td>39</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: session = _tiltSession</td></tr>
+<tr><td>40</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: tab == &quot;XPS&quot; ? &quot;SCANNER TILT&quot; : &quot;DOE TILT&quot;</td></tr>
+<tr><td>40</td><td>local-declaration</td><td>지역 변수를 선언합니다: var heading = tab == &quot;XPS&quot; ? &quot;SCANNER TILT&quot; : &quot;DOE TILT&quot;;</td></tr>
+<tr><td>40</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: heading = tab == &quot;XPS&quot; ? &quot;SCANNER TILT&quot; : &quot;DOE TILT&quot;</td></tr>
+<tr><td>41</td><td>assignment</td><td>값을 대상에 대입합니다: Owner = owner</td></tr>
+<tr><td>41</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CPasswordInputDialog(heading: heading + &quot; Password&quot;) { Owner = owner }</td></tr>
+<tr><td>41</td><td>local-declaration</td><td>지역 변수를 선언합니다: var dialog = new CPasswordInputDialog(heading: heading + &quot; Password&quot;) { Owner = owner };</td></tr>
+<tr><td>41</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: dialog = new CPasswordInputDialog(heading: heading + &quot; Password&quot;) { Owner = owner }</td></tr>
+<tr><td>42</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog()</td></tr>
+<tr><td>42</td><td>if</td><td>조건에 따라 분기합니다: if (dialog.ShowDialog() != true || SelectedTab != tab || session != _tiltSession)</td></tr>
+<tr><td>43</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
+<tr><td>45</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: tab == &quot;XPS&quot; ? CTiltOperationPassword.XpsKey : CTiltOperationPassword.DoeKey</td></tr>
+<tr><td>45</td><td>local-declaration</td><td>지역 변수를 선언합니다: var key = tab == &quot;XPS&quot; ? CTiltOperationPassword.XpsKey : CTiltOperationPassword.DoeKey;</td></tr>
+<tr><td>45</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: key = tab == &quot;XPS&quot; ? CTiltOperationPassword.XpsKey : CTiltOperationPassword.DoeKey</td></tr>
+<tr><td>46</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _settingManager.GetValue(EN_SETTING_TAB.Option, key)</td></tr>
+<tr><td>46</td><td>local-declaration</td><td>지역 변수를 선언합니다: var expected = _settingManager.GetValue(EN_SETTING_TAB.Option, key);</td></tr>
+<tr><td>46</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: expected = _settingManager.GetValue(EN_SETTING_TAB.Option, key)</td></tr>
+<tr><td>47</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(expected)</td></tr>
+<tr><td>47</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: string.Equals(expected, dialog.ResultPassword, StringComparison.Ordinal)</td></tr>
+<tr><td>47</td><td>if</td><td>조건에 따라 분기합니다: if (string.IsNullOrWhiteSpace(expected) || !string.Equals(expected, dialog.ResultPassword, StringComparison.Ordinal))</td></tr>
+<tr><td>49</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(expected)</td></tr>
+<tr><td>49</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowWarning(heading, string.IsNullOrWhiteSpace(expected) ? &quot;SETTING → COMMON → PM에서 조작 비밀번호를 확인해 주세요.&quot; : &quot;비밀번호가 일치하지 않습니다.&quot;, owner)</td></tr>
+<tr><td>49</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(expected) ? &quot;SETTING → COMMON → PM에서 조작 비밀번호를 확인해 주세요.&quot; : &quot;비밀번호가 일치하지 않습니다.&quot;</td></tr>
+<tr><td>52</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
+<tr><td>55</td><td>assignment</td><td>값을 대상에 대입합니다: _unlockedTilt = tab</td></tr>
+<tr><td>56</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: NotifyTiltLock()</td></tr>
+<tr><td>57</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage($&quot;{heading} OPERATION unlocked.&quot;)</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;ToggleTiltLock&quot;]
+ N0[&quot;L31 if&quot;]
+ M --&gt;|포함| N0
+ N1[&quot;L33 if&quot;]
+ M --&gt;|포함| N1
+ N2[&quot;L42 if&quot;]
+ M --&gt;|포함| N2
+ N3[&quot;L47 if&quot;]
+ M --&gt;|포함| N3</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L60">MethodDeclaration <code>OnDeactivated</code> · L60–64</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs#L60-L64">Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:60–64</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CMenuMonitor.OnDeactivated()</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, override</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:121:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>62</td><td>LockTiltOperation</td><td>resolved</td><td>void Drilling.UI.Menu.Menus.CMenuMonitor.LockTiltOperation() · Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:66</td></tr>
+<tr><td>63</td><td>base.OnDeactivated</td><td>resolved · 동적 구현 선택 가능</td><td>void Drilling.UI.Menu.Menus.CMenuBase.OnDeactivated() · Drilling.UI/Menu/Menus/CMenuBase.cs:24</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>62</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: LockTiltOperation()</td></tr>
+<tr><td>63</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: base.OnDeactivated()</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L66">MethodDeclaration <code>LockTiltOperation</code> · L66–74</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs#L66-L74">Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:66–74</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CMenuMonitor.LockTiltOperation()</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:121:ClassDeclaration</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs#L35-L35">Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:35–35</a></td><td>LockTiltOperation</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs#L62-L62">Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:62–62</a></td><td>LockTiltOperation</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L1280-L1280">Drilling.UI/Menu/Menus/CMenuMonitor.cs:1280–1280</a></td><td>LockTiltOperation</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L1824-L1824">Drilling.UI/Menu/Menus/CMenuMonitor.cs:1824–1824</a></td><td>LockTiltOperation</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L103-L103">Drilling.UI/Views/CMonitorView.xaml.cs:103–103</a></td><td>.LockTiltOperation</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>72</td><td>NotifyTiltLock</td><td>resolved</td><td>void Drilling.UI.Menu.Menus.CMenuMonitor.NotifyTiltLock() · Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:20</td></tr>
+<tr><td>73</td><td>StopJogOnLock</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.StopJogOnLock(string) · Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:76</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>68</td><td>local-declaration</td><td>지역 변수를 선언합니다: var previous = _unlockedTilt;</td></tr>
+<tr><td>68</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: previous = _unlockedTilt</td></tr>
+<tr><td>69</td><td>if</td><td>조건에 따라 분기합니다: if (previous is null)</td></tr>
+<tr><td>70</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
+<tr><td>71</td><td>assignment</td><td>값을 대상에 대입합니다: _unlockedTilt = null</td></tr>
+<tr><td>72</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: NotifyTiltLock()</td></tr>
+<tr><td>73</td><td>assignment</td><td>값을 대상에 대입합니다: _ = StopJogOnLock(previous)</td></tr>
+<tr><td>73</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: StopJogOnLock(previous)</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;LockTiltOperation&quot;]
+ N0[&quot;L69 if&quot;]
+ M --&gt;|포함| N0</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L76">MethodDeclaration <code>StopJogOnLock</code> · L76–90</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs#L76-L90">Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:76–90</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.StopJogOnLock(string)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, async</td></tr>
+<tr><td>반환/값 타입</td><td>System.Threading.Tasks.Task</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:121:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>previous</td><td>string</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs#L73-L73">Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:73–73</a></td><td>StopJogOnLock</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>81</td><td>StopXpsJog</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.StopXpsJog() · Drilling.UI/Menu/Menus/CMenuMonitor.cs:5282</td></tr>
+<tr><td>83</td><td>StopPicoJog</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.StopPicoJog() · Drilling.UI/Menu/Menus/CMenuMonitor.cs:5781</td></tr>
+<tr><td>87</td><td>_setStatusMessage</td><td>resolved · 동적 구현 선택 가능</td><td>void System.Action&lt;string&gt;.Invoke(string)</td></tr>
+<tr><td>88</td><td>CRecipeConfirmDialog.ShowWarning</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>78</td><td>try</td><td>예외 처리 범위입니다: try</td></tr>
+<tr><td>80</td><td>if</td><td>조건에 따라 분기합니다: if (previous == &quot;XPS&quot;)</td></tr>
+<tr><td>81</td><td>await</td><td>비동기 완료를 기다립니다: await StopXpsJog()</td></tr>
+<tr><td>81</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: StopXpsJog()</td></tr>
+<tr><td>82</td><td>else</td><td>앞 조건이 거짓인 경로입니다: else</td></tr>
+<tr><td>83</td><td>await</td><td>비동기 완료를 기다립니다: await StopPicoJog()</td></tr>
+<tr><td>83</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: StopPicoJog()</td></tr>
+<tr><td>85</td><td>catch</td><td>지정 예외를 처리합니다: catch (Exception ex)</td></tr>
+<tr><td>87</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage($&quot;{previous} JOG STOP failed. {ex.Message}&quot;)</td></tr>
+<tr><td>88</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowWarning($&quot;{previous} JOG STOP&quot;, ex.Message)</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;StopJogOnLock&quot;]
+ N0[&quot;L78 try&quot;]
+ M --&gt;|포함| N0
+ N1[&quot;L80 if&quot;]
+ N0 --&gt;|포함| N1
+ N2[&quot;L82 else&quot;]
+ N1 --&gt;|포함| N2
+ N3[&quot;L85 catch&quot;]
+ N0 --&gt;|포함| N3</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L92">MethodDeclaration <code>CanOperateTilt</code> · L92–97</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs#L92-L97">Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:92–97</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>bool Drilling.UI.Menu.Menus.CMenuMonitor.CanOperateTilt(string, string)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>bool</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:121:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>tab</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>key</td><td>string</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L1391-L1391">Drilling.UI/Menu/Menus/CMenuMonitor.cs:1391–1391</a></td><td>CanOperateTilt</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5103-L5103">Drilling.UI/Menu/Menus/CMenuMonitor.cs:5103–5103</a></td><td>CanOperateTilt</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5638-L5638">Drilling.UI/Menu/Menus/CMenuMonitor.cs:5638–5638</a></td><td>CanOperateTilt</td><td>False</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>92</td><td>switch-expression</td><td>값별 결과식을 선택합니다: tab switch { &quot;XPS&quot; =&gt; IsXpsOperationUnlocked || key is &quot;STOP&quot; or &quot;REFRESH&quot;, &quot;PICO MOTOR&quot; =&gt; IsDoeOperationUnlocked || key is &quot;CONNECT&quot; or &quot;DISCONNECT&quot; or &quot;MOTOR1&quot; or &quot;MOTOR2&quot; or &quot;MOTOR3&quot; or &quot;MOTOR4&quot;, _ =&gt; true }</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;CanOperateTilt&quot;]
+ N0[&quot;L92 switch-expression&quot;]
+ M --&gt;|포함| N0</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L99">MethodDeclaration <code>XpsLimits</code> · L99–118</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs#L99-L118">Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:99–118</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>(double Speed, double Acceleration) Drilling.UI.Menu.Menus.CMenuMonitor.XpsLimits(string)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>(double Speed, double Acceleration)</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:121:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>profile</td><td>string</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs#L122-L122">Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:122–122</a></td><td>XpsLimits</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs#L129-L129">Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:129–129</a></td><td>XpsLimits</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs#L137-L137">Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:137–137</a></td><td>XpsLimits</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>109</td><td>_motionManager.GetXpsProfileLimits</td><td>resolved</td><td>(double Speed, double Acceleration) Drilling.Common.Motion.CMotionManager.GetXpsProfileLimits(string) · Drilling.Common/Motion/CMotionManager.cs:175</td></tr>
+<tr><td>110</td><td>Math.Min</td><td>resolved</td><td>double System.Math.Min(double, double)</td></tr>
+<tr><td>111</td><td>Math.Min</td><td>resolved</td><td>double System.Math.Min(double, double)</td></tr>
+<tr><td>113</td><td>double.IsFinite</td><td>resolved</td><td>bool double.IsFinite(double)</td></tr>
+<tr><td>117</td><td>_motionManager.GetXpsProfileLimits</td><td>resolved</td><td>(double Speed, double Acceleration) Drilling.Common.Motion.CMotionManager.GetXpsProfileLimits(string) · Drilling.Common/Motion/CMotionManager.cs:175</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>101</td><td>if</td><td>조건에 따라 분기합니다: if (profile == &quot;Multi&quot;)</td></tr>
+<tr><td>104</td><td>local-declaration</td><td>지역 변수를 선언합니다: var speed = double.PositiveInfinity;</td></tr>
+<tr><td>104</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: speed = double.PositiveInfinity</td></tr>
+<tr><td>105</td><td>local-declaration</td><td>지역 변수를 선언합니다: var acceleration = double.PositiveInfinity;</td></tr>
+<tr><td>105</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: acceleration = double.PositiveInfinity</td></tr>
+<tr><td>106</td><td>foreach</td><td>컬렉션 요소를 순회합니다: foreach (var row in MultiMoveAxisRows)</td></tr>
+<tr><td>108</td><td>continue</td><td>다음 반복으로 진행합니다: continue;</td></tr>
+<tr><td>108</td><td>if</td><td>조건에 따라 분기합니다: if (!row.IsSelected)</td></tr>
+<tr><td>109</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _motionManager.GetXpsProfileLimits(row.AxisId)</td></tr>
+<tr><td>109</td><td>local-declaration</td><td>지역 변수를 선언합니다: var axis = _motionManager.GetXpsProfileLimits(row.AxisId);</td></tr>
+<tr><td>109</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: axis = _motionManager.GetXpsProfileLimits(row.AxisId)</td></tr>
+<tr><td>110</td><td>assignment</td><td>값을 대상에 대입합니다: speed = Math.Min(speed, axis.Speed)</td></tr>
+<tr><td>110</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Min(speed, axis.Speed)</td></tr>
+<tr><td>111</td><td>assignment</td><td>값을 대상에 대입합니다: acceleration = Math.Min(acceleration, axis.Acceleration)</td></tr>
+<tr><td>111</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Min(acceleration, axis.Acceleration)</td></tr>
+<tr><td>113</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(speed)</td></tr>
+<tr><td>113</td><td>if</td><td>조건에 따라 분기합니다: if (double.IsFinite(speed))</td></tr>
+<tr><td>114</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return (speed, acceleration);</td></tr>
+<tr><td>117</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _motionManager.GetXpsProfileLimits(_selectedAxisId)</td></tr>
+<tr><td>117</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return _motionManager.GetXpsProfileLimits(_selectedAxisId);</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;XpsLimits&quot;]
+ N0[&quot;L101 if&quot;]
+ M --&gt;|포함| N0
+ N1[&quot;L106 foreach&quot;]
+ N0 --&gt;|포함| N1
+ N2[&quot;L108 if&quot;]
+ N1 --&gt;|포함| N2
+ N3[&quot;L113 if&quot;]
+ N0 --&gt;|포함| N3</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L120">MethodDeclaration <code>XpsInputMaximum</code> · L120–125</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs#L120-L125">Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:120–125</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>double Drilling.UI.Menu.Menus.CMenuMonitor.XpsInputMaximum(string)</td></tr>
+<tr><td>접근/수식자</td><td>Internal / internal</td></tr>
+<tr><td>반환/값 타입</td><td>double</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:121:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>parameter</td><td>string</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L2498-L2498">Drilling.UI/Menu/Menus/CMenuMonitor.cs:2498–2498</a></td><td>XpsInputMaximum</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L384-L384">Drilling.UI/Views/CMonitorView.xaml.cs:384–384</a></td><td>monitor.XpsInputMaximum</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>122</td><td>XpsLimits</td><td>resolved</td><td>(double Speed, double Acceleration) Drilling.UI.Menu.Menus.CMenuMonitor.XpsLimits(string) · Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:99</td></tr>
+<tr><td>122</td><td>parameter.StartsWith</td><td>resolved</td><td>bool string.StartsWith(string, System.StringComparison)</td></tr>
+<tr><td>123</td><td>parameter.EndsWith</td><td>resolved</td><td>bool string.EndsWith(string, System.StringComparison)</td></tr>
+<tr><td>124</td><td>parameter.EndsWith</td><td>resolved</td><td>bool string.EndsWith(string, System.StringComparison)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>122</td><td>assignment</td><td>값을 대상에 대입합니다: var (speed, acceleration) = XpsLimits(parameter.StartsWith(&quot;Multi &quot;, StringComparison.Ordinal) ? &quot;Multi&quot; : &quot;&quot;)</td></tr>
+<tr><td>122</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: XpsLimits(parameter.StartsWith(&quot;Multi &quot;, StringComparison.Ordinal) ? &quot;Multi&quot; : &quot;&quot;)</td></tr>
+<tr><td>122</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: parameter.StartsWith(&quot;Multi &quot;, StringComparison.Ordinal)</td></tr>
+<tr><td>122</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: parameter.StartsWith(&quot;Multi &quot;, StringComparison.Ordinal) ? &quot;Multi&quot; : &quot;&quot;</td></tr>
+<tr><td>123</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: parameter.EndsWith(&quot; Speed&quot;, StringComparison.Ordinal)</td></tr>
+<tr><td>123</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: parameter.EndsWith(&quot; Speed&quot;, StringComparison.Ordinal) ? speed : parameter.EndsWith(&quot; Acceleration&quot;, StringComparison.Ordinal) ? acceleration : 0</td></tr>
+<tr><td>123</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return parameter.EndsWith(&quot; Speed&quot;, StringComparison.Ordinal) ? speed : parameter.EndsWith(&quot; Acceleration&quot;, StringComparison.Ordinal) ? acceleration : 0;</td></tr>
+<tr><td>124</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: parameter.EndsWith(&quot; Acceleration&quot;, StringComparison.Ordinal)</td></tr>
+<tr><td>124</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: parameter.EndsWith(&quot; Acceleration&quot;, StringComparison.Ordinal) ? acceleration : 0</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L127">MethodDeclaration <code>XpsProfileLimitMessage</code> · L127–131</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs#L127-L131">Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:127–131</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CMenuMonitor.XpsProfileLimitMessage(string)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:121:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>profile</td><td>string</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5175-L5175">Drilling.UI/Menu/Menus/CMenuMonitor.cs:5175–5175</a></td><td>XpsProfileLimitMessage</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5237-L5237">Drilling.UI/Menu/Menus/CMenuMonitor.cs:5237–5237</a></td><td>XpsProfileLimitMessage</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5330-L5330">Drilling.UI/Menu/Menus/CMenuMonitor.cs:5330–5330</a></td><td>XpsProfileLimitMessage</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>129</td><td>XpsLimits</td><td>resolved</td><td>(double Speed, double Acceleration) Drilling.UI.Menu.Menus.CMenuMonitor.XpsLimits(string) · Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:99</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>129</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: XpsLimits(profile)</td></tr>
+<tr><td>129</td><td>local-declaration</td><td>지역 변수를 선언합니다: var limits = XpsLimits(profile);</td></tr>
+<tr><td>129</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: limits = XpsLimits(profile)</td></tr>
+<tr><td>130</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return $&quot;{profile} 속도는 0 초과 {limits.Speed} mm/s 이하, 가속도는 0 초과 {limits.Acceleration} mm/s² 이하로 입력해 주세요. (JHMI_MOTOR.csv)&quot;;</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L133">MethodDeclaration <code>TryReadXpsProfile</code> · L133–139</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs#L133-L139">Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:133–139</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>bool Drilling.UI.Menu.Menus.CMenuMonitor.TryReadXpsProfile(string, out double, out double)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>bool</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:121:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>profile</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>velocity</td><td>double</td><td>Out</td><td>False /</td></tr>
+<tr><td>acceleration</td><td>double</td><td>Out</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5174-L5174">Drilling.UI/Menu/Menus/CMenuMonitor.cs:5174–5174</a></td><td>TryReadXpsProfile</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5234-L5234">Drilling.UI/Menu/Menus/CMenuMonitor.cs:5234–5234</a></td><td>TryReadXpsProfile</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5329-L5329">Drilling.UI/Menu/Menus/CMenuMonitor.cs:5329–5329</a></td><td>TryReadXpsProfile</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>135</td><td>TryReadPositiveOperationField</td><td>resolved</td><td>bool Drilling.UI.Menu.Menus.CMenuMonitor.TryReadPositiveOperationField(string, out double) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:1762</td></tr>
+<tr><td>136</td><td>TryReadPositiveOperationField</td><td>resolved</td><td>bool Drilling.UI.Menu.Menus.CMenuMonitor.TryReadPositiveOperationField(string, out double) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:1762</td></tr>
+<tr><td>137</td><td>XpsLimits</td><td>resolved</td><td>(double Speed, double Acceleration) Drilling.UI.Menu.Menus.CMenuMonitor.XpsLimits(string) · Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:99</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>135</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: TryReadPositiveOperationField(profile + &quot; Speed&quot;, out velocity)</td></tr>
+<tr><td>135</td><td>local-declaration</td><td>지역 변수를 선언합니다: var speedValid = TryReadPositiveOperationField(profile + &quot; Speed&quot;, out velocity);</td></tr>
+<tr><td>135</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: speedValid = TryReadPositiveOperationField(profile + &quot; Speed&quot;, out velocity)</td></tr>
+<tr><td>136</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: TryReadPositiveOperationField(profile + &quot; Acceleration&quot;, out acceleration)</td></tr>
+<tr><td>136</td><td>local-declaration</td><td>지역 변수를 선언합니다: var accelValid = TryReadPositiveOperationField(profile + &quot; Acceleration&quot;, out acceleration);</td></tr>
+<tr><td>136</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: accelValid = TryReadPositiveOperationField(profile + &quot; Acceleration&quot;, out acceleration)</td></tr>
+<tr><td>137</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: XpsLimits(profile)</td></tr>
+<tr><td>137</td><td>local-declaration</td><td>지역 변수를 선언합니다: var limits = XpsLimits(profile);</td></tr>
+<tr><td>137</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: limits = XpsLimits(profile)</td></tr>
+<tr><td>138</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return speedValid &amp;&amp; accelValid &amp;&amp; velocity &lt;= limits.Speed &amp;&amp; acceleration &lt;= limits.Acceleration;</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h2>구문·바인딩 한계</h2>
+<p>전체 WPF/벤더 SDK/프로젝트별 빌드 조건을 로드한 정식 빌드가 아닙니다. <code>resolved</code>는 이 부분 컴파일에서의 심볼 연결이며 virtual/interface/delegate/이벤트/Reflection/XAML의 실제 런타임 구현을 확정하지 않습니다. <code>candidate</code>와 <code>unresolved</code>는 후속 확인 대상으로 남깁니다.</p>
+<h2>원문 전체 주석 해설본</h2>
+<p><a href="../annotated/Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs.annotated.txt">원본 모든 행과 행별 해설 보기</a></p>
+<p>원본을 빠뜨리거나 임의로 줄이지 않았습니다. <code>L000001 |</code> 표시는 원본 행 번호, <code>// 해설</code>은 별도 설명입니다. 실행용 소스가 아닌 문서입니다.</p>
+<h2>수정·재검증 체크</h2>
+<p>• 원본 Commit과 현재 작업 파일 SHA가 같은지 먼저 확인합니다. 다르면 이 문서를 과거 버전 자료로 취급합니다.</p>
+<p>• 선언·직접 호출·이벤트/인터페이스 경계·설정 소비를 함께 확인합니다. 정적 연결의 빈 곳을 정상 경로로 추정하지 않습니다.</p>
+<p>• 저장 형식/단위/식별자·재시도·취소·예외·롤백에 영향을 주는 변경은 상세 해설장과 호출자를 다시 검토합니다.</p>
+<p>• 도구의 구문 추출과 별도 정적 추적 해설, 실제 빌드·시뮬레이션·실장비 검증 결과를 분리합니다.</p></main></html>

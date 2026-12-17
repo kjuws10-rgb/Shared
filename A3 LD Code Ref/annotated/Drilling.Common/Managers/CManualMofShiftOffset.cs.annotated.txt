@@ -1,0 +1,139 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: Drilling.Common/Managers/CManualMofShiftOffset.cs
+Commit: c685e8bb1d4a6561222c2760cabffde8882a1e21
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.Globalization;
+L000001 | using System.Globalization; ⟦EOL⟧
+// 해설 L2: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Recipe;
+L000002 | using Drilling.Common.Recipe; ⟦EOL⟧
+L000003 |  ⟦EOL⟧
+// 해설 L4: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.Common.Managers;
+L000004 | namespace Drilling.Common.Managers; ⟦EOL⟧
+L000005 |  ⟦EOL⟧
+// 해설 L6: 타입의 구조/상속 선언입니다: public static class CManualMofShiftOffset
+L000006 | public static class CManualMofShiftOffset ⟦EOL⟧
+// 해설 L7: 구문 블록 경계입니다.
+L000007 | { ⟦EOL⟧
+// 해설 L8: 변수의 초기값을 지정합니다: DefaultRange = 10.0
+L000008 |     public const double DefaultRange = 10.0; ⟦EOL⟧
+// 해설 L9: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000009 |     // 런타임에만 전달하는 USE 플래그. 한도 0 mm와 제한 해제는 구분해야 한다. ⟦EOL⟧
+// 해설 L10: 변수의 초기값을 지정합니다: RangeUseKey = CSettingManager.ManualMofShiftOffsetRangeKey + "_USE"
+L000010 |     public const string RangeUseKey = CSettingManager.ManualMofShiftOffsetRangeKey + "_USE"; ⟦EOL⟧
+// 해설 L11: 변수의 초기값을 지정합니다: RangeName = "Manual MOF Shift Offset Range"
+L000011 |     public const string RangeName = "Manual MOF Shift Offset Range"; ⟦EOL⟧
+// 해설 L12: 변수의 초기값을 지정합니다: InvalidRangeMessage = "Setting-Common-Test의 " + RangeName + " 값을 확인해 주세요. 0 이상의 유한한 숫자만 설정할 수 있습니다."
+L000012 |     public const string InvalidRangeMessage = "Setting-Common-Test의 " + RangeName + " 값을 확인해 주세요. 0 이상의 유한한 숫자만 설정할 수 있습니다."; ⟦EOL⟧
+L000013 |  ⟦EOL⟧
+// 해설 L14: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Managers.CManualMofShiftOffset.TryParseRange(string?, out double)
+L000014 |     public static bool TryParseRange(string? text, out double range) => ⟦EOL⟧
+// 해설 L15: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out range) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(range)
+L000015 |         double.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out range) && double.IsFinite(range) && range >= 0; ⟦EOL⟧
+L000016 |  ⟦EOL⟧
+// 해설 L17: 선언·서명/매개변수·접근 조건입니다 · double? Drilling.Common.Managers.CManualMofShiftOffset.ReadRange(System.Collections.Generic.IReadOnlyDictionary<string, string>)
+L000017 |     public static double? ReadRange(IReadOnlyDictionary<string, string> parameters) ⟦EOL⟧
+// 해설 L18: 구문 블록 경계입니다 · 소속 ReadRange.
+L000018 |     { ⟦EOL⟧
+// 해설 L19: 함수·델리게이트 또는 객체 생성자를 호출합니다: parameters.TryGetValue(RangeUseKey, out var use) / 조건에 따라 분기합니다: if (parameters.TryGetValue(RangeUseKey, out var use) && use == "0")
+L000019 |         if (parameters.TryGetValue(RangeUseKey, out var use) && use == "0") ⟦EOL⟧
+// 해설 L20: 호출자에게 값 또는 제어를 반환합니다: return null;
+L000020 |             return null; ⟦EOL⟧
+// 해설 L21: 함수·델리게이트 또는 객체 생성자를 호출합니다: parameters.TryGetValue(CSettingManager.ManualMofShiftOffsetRangeKey, out var text) / 조건에 따라 분기합니다: if (!parameters.TryGetValue(CSettingManager.ManualMofShiftOffsetRangeKey, out var text))
+L000021 |         if (!parameters.TryGetValue(CSettingManager.ManualMofShiftOffsetRangeKey, out var text)) ⟦EOL⟧
+// 해설 L22: 호출자에게 값 또는 제어를 반환합니다: return DefaultRange;
+L000022 |             return DefaultRange; ⟦EOL⟧
+// 해설 L23: 함수·델리게이트 또는 객체 생성자를 호출합니다: TryParseRange(text, out var range) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException(InvalidRangeMessage) / 조건에 따라 결과식을 선택합니다: TryParseRange(text, out var range) ? range : throw new InvalidOperationException(InvalidRangeMessage) / 호출자에게 값 또는 제어를 반환합니다: return TryParseRange(text, out var range) ? range : throw new InvalidOperationException(InvalidRangeMessage); / 예외를 발생/전달합니다: throw new InvalidOperationException(InvalidRangeMessage)
+L000023 |         return TryParseRange(text, out var range) ? range : throw new InvalidOperationException(InvalidRangeMessage); ⟦EOL⟧
+// 해설 L24: 구문 블록 경계입니다 · 소속 ReadRange.
+L000024 |     } ⟦EOL⟧
+L000025 |  ⟦EOL⟧
+// 해설 L26: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Managers.CManualMofShiftOffset.ValidateRequest(Drilling.Common.Recipe.ST_MANUAL_SHIFT_OFFSET_RUN, System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>)
+L000026 |     public static void ValidateRequest(ST_MANUAL_SHIFT_OFFSET_RUN run, IEnumerable<ST_SYSTEM_PARAMETER> options) ⟦EOL⟧
+// 해설 L27: 구문 블록 경계입니다 · 소속 ValidateRequest.
+L000027 |     { ⟦EOL⟧
+// 해설 L28: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase) / 지역 변수를 선언합니다: var limits = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase); / 변수의 초기값을 지정합니다: limits = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)
+L000028 |         var limits = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase); ⟦EOL⟧
+// 해설 L29: 컬렉션 요소를 순회합니다: foreach (var option in options)
+L000029 |         foreach (var option in options) ⟦EOL⟧
+// 해설 L30: 구문 블록 경계입니다 · 소속 ValidateRequest.
+L000030 |         { ⟦EOL⟧
+// 해설 L31: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Equals(option.Key, RangeUseKey, StringComparison.OrdinalIgnoreCase) / 조건에 따라 분기합니다: if (string.Equals(option.Key, RangeUseKey, StringComparison.OrdinalIgnoreCase) || string.Equals(option.Key, CSettingManager.ManualMofShiftOffsetRangeKey, StringComparison.OrdinalIgnoreCase))
+L000031 |             if (string.Equals(option.Key, RangeUseKey, StringComparison.OrdinalIgnoreCase) ⟦EOL⟧
+// 해설 L32: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Equals(option.Key, CSettingManager.ManualMofShiftOffsetRangeKey, StringComparison.OrdinalIgnoreCase)
+L000032 |                 || string.Equals(option.Key, CSettingManager.ManualMofShiftOffsetRangeKey, StringComparison.OrdinalIgnoreCase)) ⟦EOL⟧
+// 해설 L33: 값을 대상에 대입합니다: limits[option.Key] = option.Value
+L000033 |                 limits[option.Key] = option.Value; ⟦EOL⟧
+// 해설 L34: 구문 블록 경계입니다 · 소속 ValidateRequest.
+L000034 |         } ⟦EOL⟧
+// 해설 L35: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadRange(limits) / 지역 변수를 선언합니다: var range = ReadRange(limits); / 변수의 초기값을 지정합니다: range = ReadRange(limits)
+L000035 |         var range = ReadRange(limits); ⟦EOL⟧
+// 해설 L36: 함수·델리게이트 또는 객체 생성자를 호출합니다: RangeError(run.InputX, run.InputY, range) / 조건에 따라 분기합니다: if (RangeError(run.InputX, run.InputY, range) is { } inputError)
+L000036 |         if (RangeError(run.InputX, run.InputY, range) is { } inputError) ⟦EOL⟧
+// 해설 L37: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException(inputError) / 예외를 발생/전달합니다: throw new InvalidOperationException(inputError);
+L000037 |             throw new InvalidOperationException(inputError); ⟦EOL⟧
+// 해설 L38: 함수·델리게이트 또는 객체 생성자를 호출합니다: RangeError(run.TotalX, run.TotalY, range) / 조건에 따라 분기합니다: if (RangeError(run.TotalX, run.TotalY, range) is { } totalError)
+L000038 |         if (RangeError(run.TotalX, run.TotalY, range) is { } totalError) ⟦EOL⟧
+// 해설 L39: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("이번 가공 누적값이 범위를 벗어났습니다.\n" + totalError) / 예외를 발생/전달합니다: throw new InvalidOperationException("이번 가공 누적값이 범위를 벗어났습니다.\n" + totalError);
+L000039 |             throw new InvalidOperationException("이번 가공 누적값이 범위를 벗어났습니다.\n" + totalError); ⟦EOL⟧
+// 해설 L40: 구문 블록 경계입니다 · 소속 ValidateRequest.
+L000040 |     } ⟦EOL⟧
+L000041 |  ⟦EOL⟧
+// 해설 L42: 선언·서명/매개변수·접근 조건입니다 · double Drilling.Common.Managers.CManualMofShiftOffset.ReadAxis(System.Collections.Generic.IReadOnlyDictionary<string, string>, string)
+L000042 |     internal static double ReadAxis(IReadOnlyDictionary<string, string> parameters, string key) ⟦EOL⟧
+// 해설 L43: 구문 블록 경계입니다 · 소속 ReadAxis.
+L000043 |     { ⟦EOL⟧
+// 해설 L44: 함수·델리게이트 또는 객체 생성자를 호출합니다: parameters.TryGetValue(key, out var text) / 조건에 따라 분기합니다: if (!parameters.TryGetValue(key, out var text))
+L000044 |         if (!parameters.TryGetValue(key, out var text)) ⟦EOL⟧
+// 해설 L45: 호출자에게 값 또는 제어를 반환합니다: return 0.0;
+L000045 |             return 0.0; ⟦EOL⟧
+// 해설 L46: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out var value) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(value) / 조건에 따라 분기합니다: if (!double.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out var value) || !double.IsFinite(value))
+L000046 |         if (!double.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out var value) || !double.IsFinite(value)) ⟦EOL⟧
+// 해설 L47: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Shift Offset 입력값을 확인해 주세요. ({key})") / 예외를 발생/전달합니다: throw new InvalidOperationException($"Shift Offset 입력값을 확인해 주세요. ({key})");
+L000047 |             throw new InvalidOperationException($"Shift Offset 입력값을 확인해 주세요. ({key})"); ⟦EOL⟧
+// 해설 L48: 호출자에게 값 또는 제어를 반환합니다: return value;
+L000048 |         return value; ⟦EOL⟧
+// 해설 L49: 구문 블록 경계입니다 · 소속 ReadAxis.
+L000049 |     } ⟦EOL⟧
+L000050 |  ⟦EOL⟧
+// 해설 L51: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000051 |     // @보호 [수동MOF] 제한을 꺼도 X와 Y는 유한한 숫자여야 한다. 한도 0은 두 축 모두 0만 허용한다. ⟦EOL⟧
+// 해설 L52: 선언·서명/매개변수·접근 조건입니다 · string? Drilling.Common.Managers.CManualMofShiftOffset.RangeError(double, double, double?)
+L000052 |     public static string? RangeError(double x, double y, double? limitMm) ⟦EOL⟧
+// 해설 L53: 구문 블록 경계입니다 · 소속 RangeError.
+L000053 |     { ⟦EOL⟧
+// 해설 L54: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(x) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(y) / 조건에 따라 분기합니다: if (!double.IsFinite(x) || !double.IsFinite(y))
+L000054 |         if (!double.IsFinite(x) || !double.IsFinite(y)) ⟦EOL⟧
+// 해설 L55: 호출자에게 값 또는 제어를 반환합니다: return "Shift Offset X, Y 입력값을 확인해 주세요.";
+L000055 |             return "Shift Offset X, Y 입력값을 확인해 주세요."; ⟦EOL⟧
+// 해설 L56: 조건에 따라 분기합니다: if (limitMm is not { } range)
+L000056 |         if (limitMm is not { } range) ⟦EOL⟧
+// 해설 L57: 호출자에게 값 또는 제어를 반환합니다: return null;
+L000057 |             return null; ⟦EOL⟧
+// 해설 L58: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(range) / 조건에 따라 분기합니다: if (!double.IsFinite(range) || range < 0)
+L000058 |         if (!double.IsFinite(range) || range < 0) ⟦EOL⟧
+// 해설 L59: 호출자에게 값 또는 제어를 반환합니다: return InvalidRangeMessage;
+L000059 |             return InvalidRangeMessage; ⟦EOL⟧
+// 해설 L60: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(x) / 지역 변수를 선언합니다: var invalidX = Math.Abs(x) > range; / 변수의 초기값을 지정합니다: invalidX = Math.Abs(x) > range
+L000060 |         var invalidX = Math.Abs(x) > range; ⟦EOL⟧
+// 해설 L61: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(y) / 지역 변수를 선언합니다: var invalidY = Math.Abs(y) > range; / 변수의 초기값을 지정합니다: invalidY = Math.Abs(y) > range
+L000061 |         var invalidY = Math.Abs(y) > range; ⟦EOL⟧
+// 해설 L62: 조건에 따라 분기합니다: if (!invalidX && !invalidY)
+L000062 |         if (!invalidX && !invalidY) ⟦EOL⟧
+// 해설 L63: 호출자에게 값 또는 제어를 반환합니다: return null;
+L000063 |             return null; ⟦EOL⟧
+L000064 |  ⟦EOL⟧
+// 해설 L65: 함수·델리게이트 또는 객체 생성자를 호출합니다: FormattableString.Invariant($"X {x} mm, Y {y} mm") / 조건에 따라 결과식을 선택합니다: invalidX && invalidY ? FormattableString.Invariant($"X {x} mm, Y {y} mm") : invalidX ? FormattableString.Invariant($"X {x} mm") : FormattableString.Invariant($"Y {y} mm") / 지역 변수를 선언합니다: var input = invalidX && invalidY ? FormattableString.Invariant($"X {x} mm, Y {y} mm") : invalidX ? FormattableString.Invariant($"X {x} mm") : FormattableString.Invariant($"Y {y} mm"); / 변수의 초기값을 지정합니다: input = invalidX && invalidY ? FormattableString.Inv
+L000065 |         var input = invalidX && invalidY ? FormattableString.Invariant($"X {x} mm, Y {y} mm") ⟦EOL⟧
+// 해설 L66: 함수·델리게이트 또는 객체 생성자를 호출합니다: FormattableString.Invariant($"X {x} mm") / 함수·델리게이트 또는 객체 생성자를 호출합니다: FormattableString.Invariant($"Y {y} mm") / 조건에 따라 결과식을 선택합니다: invalidX ? FormattableString.Invariant($"X {x} mm") : FormattableString.Invariant($"Y {y} mm")
+L000066 |             : invalidX ? FormattableString.Invariant($"X {x} mm") : FormattableString.Invariant($"Y {y} mm"); ⟦EOL⟧
+// 해설 L67: 함수·델리게이트 또는 객체 생성자를 호출합니다: range.ToString(CultureInfo.InvariantCulture) / 조건에 따라 결과식을 선택합니다: range == 0 ? "0" : $"±{range.ToString(CultureInfo.InvariantCulture)}" / 지역 변수를 선언합니다: var limit = range == 0 ? "0" : $"±{range.ToString(CultureInfo.InvariantCulture)}"; / 변수의 초기값을 지정합니다: limit = range == 0 ? "0" : $"±{range.ToString(CultureInfo.InvariantCulture)}"
+L000067 |         var limit = range == 0 ? "0" : $"±{range.ToString(CultureInfo.InvariantCulture)}"; ⟦EOL⟧
+// 해설 L68: 호출자에게 값 또는 제어를 반환합니다: return $"Shift Offset {input} 값이 허용 범위({limit} mm)를 벗어났습니다.\n" + $"Setting-Common-Test의 {RangeName} 값을 확인해 주세요.";
+L000068 |         return $"Shift Offset {input} 값이 허용 범위({limit} mm)를 벗어났습니다.\n" + ⟦EOL⟧
+// 해설 L69: 선언·서명/매개변수·접근 조건입니다 · string? Drilling.Common.Managers.CManualMofShiftOffset.RangeError(double, double, double?)
+L000069 |             $"Setting-Common-Test의 {RangeName} 값을 확인해 주세요."; ⟦EOL⟧
+// 해설 L70: 구문 블록 경계입니다 · 소속 RangeError.
+L000070 |     } ⟦EOL⟧
+// 해설 L71: 구문 블록 경계입니다.
+L000071 | } ⟦EOL⟧

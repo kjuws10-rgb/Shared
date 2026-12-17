@@ -1,6 +1,6 @@
 {
   "schema": "a3-diagram-spec-v1",
-  "sourceCommit": "9864b096b93ac57652014d5b64393d6f3bd50097",
+  "sourceCommit": "c685e8bb1d4a6561222c2760cabffde8882a1e21",
   "evidenceScope": "static_source_only",
   "runtimeValidated": false,
   "diagrams": [
@@ -50,10 +50,10 @@
         },
         {
           "id": "n4",
-          "label": "UI 표시와 장치 초기화 · Task·감시 완료는 별도",
+          "label": "주 화면과 장치 초기화 · 초기화 예약 ≠ 연결 완료",
           "lines": [
-            "UI 표시와 장치 초기화",
-            "Task·감시 완료는 별도"
+            "주 화면과 장치 초기화",
+            "초기화 예약 ≠ 연결 완료"
           ],
           "x": 430,
           "y": 315
@@ -359,9 +359,9 @@
         },
         {
           "id": "n7",
-          "label": "Manual MOF 성공 Shift · LastSuccessfulMof.json",
+          "label": "성공 Shift 이력 · 누적과 별도 · LastSuccessfulMof.json",
           "lines": [
-            "Manual MOF 성공 Shift",
+            "성공 Shift 이력 · 누적과 별도",
             "LastSuccessfulMof.json"
           ],
           "x": 430,
@@ -487,9 +487,9 @@
         },
         {
           "id": "n5",
-          "label": "모듈 전체 헤더 집계 · CONNECT는 Ready 아님",
+          "label": "실제 장치 응답 대조 · CONNECT는 Ready 아님",
           "lines": [
-            "모듈 전체 헤더 집계",
+            "실제 장치 응답 대조",
             "CONNECT는 Ready 아님"
           ],
           "x": 830,
@@ -650,9 +650,9 @@
         },
         {
           "id": "n5",
-          "label": "Dispatcher 예외 기록 · Handled 흡수 제거",
+          "label": "시작 예외 경로 기록 · Handled 흡수 제거",
           "lines": [
-            "Dispatcher 예외 기록",
+            "시작 예외 경로 기록",
             "Handled 흡수 제거"
           ],
           "x": 830,
@@ -733,14 +733,14 @@
     },
     {
       "id": "07-change",
-      "title": "12.11.1 변경 영향과 검증 범위",
+      "title": "12.17.0 변경 영향과 검증 범위",
       "nodes": [
         {
           "id": "n0",
-          "label": "c8fadf0b → 9864b096 · 원본 master Ver12.9.0",
+          "label": "9864b096 → c685e8bb · 원본 master Ver12.16.0",
           "lines": [
-            "c8fadf0b → 9864b096",
-            "원본 master Ver12.9.0"
+            "9864b096 → c685e8bb",
+            "원본 master Ver12.16.0"
           ],
           "x": 30,
           "y": 100,
@@ -750,10 +750,10 @@
         },
         {
           "id": "n1",
-          "label": "Native·직접검사·연결 검증 · UI 진입 정책과 수학 분리",
+          "label": "Shift·최종 보정·파워 · 범위와 재사용 조건",
           "lines": [
-            "Native·직접검사·연결 검증",
-            "UI 진입 정책과 수학 분리"
+            "Shift·최종 보정·파워",
+            "범위와 재사용 조건"
           ],
           "x": 430,
           "y": 100,
@@ -802,10 +802,10 @@
         },
         {
           "id": "n5",
-          "label": "현장 검증이 남은 경계 · 현재 위치·재검·축명·복구",
+          "label": "현장 검증이 남은 경계 · Head 경계·복구·재사용",
           "lines": [
             "현장 검증이 남은 경계",
-            "현재 위치·재검·축명·복구"
+            "Head 경계·복구·재사용"
           ],
           "x": 830,
           "y": 315,
@@ -1073,10 +1073,10 @@
         },
         {
           "id": "truth",
-          "label": "가공·Review 결과 원본 · CSV·Offset·Product와 별도 대조",
+          "label": "PowerCorrection.log · 표와 Recipe 저장 각각 확인",
           "lines": [
-            "가공·Review 결과 원본",
-            "CSV·Offset·Product와 별도 대조"
+            "PowerCorrection.log",
+            "표와 Recipe 저장 각각 확인"
           ],
           "x": 900,
           "y": 485
@@ -1443,5 +1443,5 @@
       }
     }
   ],
-  "documentVersion": "12.11.1"
+  "documentVersion": "12.17.0"
 }

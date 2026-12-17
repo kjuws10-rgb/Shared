@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
+| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
 | 원본 SHA256 | 7ee454661d0a5fd8db65ae8b34cb2b38f0dd5ffa7ecb1e31c9d2932a32e0cf66 |
 | 파일 분류 | code |
 | 원본 크기/행 | 18,102 bytes / 159 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/SidePanelsCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/UiHarness/SidePanelsCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -41,7 +41,7 @@
 
 ### MethodDeclaration `SidePanels` · L12–27
 
-[tests/ManualInspection/UiHarness/SidePanelsCases.cs:12–27](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/SidePanelsCases.cs#L12-L27)
+[tests/ManualInspection/UiHarness/SidePanelsCases.cs:12–27](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/UiHarness/SidePanelsCases.cs#L12-L27)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -122,7 +122,7 @@ flowchart TD
 
 ### MethodDeclaration `RunSidePanelLayoutChecks` · L29–120
 
-[tests/ManualInspection/UiHarness/SidePanelsCases.cs:29–120](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/SidePanelsCases.cs#L29-L120)
+[tests/ManualInspection/UiHarness/SidePanelsCases.cs:29–120](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/UiHarness/SidePanelsCases.cs#L29-L120)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -148,8 +148,8 @@ flowchart TD
 | 32 | Enumerable.Range(1,8).Select(i=>new CManualInspectionUiRevision{Id="R"+i,CreatedAt="11-24 12:00",Reason="합성 검증 적용 이력"}).ToArray | resolved | Drilling.UI.Views.CManualInspectionUiRevision[] System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiRevision>.ToArray<Drilling.UI.Views.CManualInspectionUiRevision>() |
 | 32 | Enumerable.Range(1,8).Select | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiRevision> System.Collections.Generic.IEnumerable<int>.Select<int, Drilling.UI.Views.CManualInspectionUiRevision>(System.Func<int, Drilling.UI.Views.CManualInspectionUiRevision>) |
 | 32 | Enumerable.Range | resolved | System.Collections.Generic.IEnumerable<int> System.Linq.Enumerable.Range(int, int) |
-| 32 | new CManualInspectionUiRevision | resolved | Drilling.UI.Views.CManualInspectionUiRevision.CManualInspectionUiRevision() · Drilling.UI/Views/CManualInspectionUiContract.cs:145 |
-| 33 | new | resolved | Drilling.UI.Views.CManualInspectionUiCandidateRow.CManualInspectionUiCandidateRow() · Drilling.UI/Views/CManualInspectionUiContract.cs:129 |
+| 32 | new CManualInspectionUiRevision | resolved | Drilling.UI.Views.CManualInspectionUiRevision.CManualInspectionUiRevision() · Drilling.UI/Views/CManualInspectionUiContract.cs:147 |
+| 33 | new | resolved | Drilling.UI.Views.CManualInspectionUiCandidateRow.CManualInspectionUiCandidateRow() · Drilling.UI/Views/CManualInspectionUiContract.cs:131 |
 | 34 | JsonSerializer.Serialize | resolved | string System.Text.Json.JsonSerializer.Serialize<System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint>>(System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint>, System.Text.Json.JsonSerializerOptions?) |
 | 34 | new FakeController | resolved | FakeController.FakeController(Drilling.UI.Views.CManualInspectionUiSnapshot) · tests/ManualInspection/UiHarness/Program.cs:15 |
 | 35 | new CManualInspectionView | resolved | Drilling.UI.Views.CManualInspectionView.CManualInspectionView() · Drilling.UI/Views/CManualInspectionView.xaml.cs:137 |
@@ -286,7 +286,7 @@ flowchart TD
 | 92 | Enumerable.Range(1,8).Select(i=>new CManualInspectionUiRevision{Id="LONG-R"+i,CreatedAt="11-24 12:00",Reason=string.Join(" · ",Enumerable.Repeat("합성 긴 적용 이력과 보정 근거",12))}).ToArray | resolved | Drilling.UI.Views.CManualInspectionUiRevision[] System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiRevision>.ToArray<Drilling.UI.Views.CManualInspectionUiRevision>() |
 | 92 | Enumerable.Range(1,8).Select | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiRevision> System.Collections.Generic.IEnumerable<int>.Select<int, Drilling.UI.Views.CManualInspectionUiRevision>(System.Func<int, Drilling.UI.Views.CManualInspectionUiRevision>) |
 | 92 | Enumerable.Range | resolved | System.Collections.Generic.IEnumerable<int> System.Linq.Enumerable.Range(int, int) |
-| 92 | new CManualInspectionUiRevision | resolved | Drilling.UI.Views.CManualInspectionUiRevision.CManualInspectionUiRevision() · Drilling.UI/Views/CManualInspectionUiContract.cs:145 |
+| 92 | new CManualInspectionUiRevision | resolved | Drilling.UI.Views.CManualInspectionUiRevision.CManualInspectionUiRevision() · Drilling.UI/Views/CManualInspectionUiContract.cs:147 |
 | 92 | string.Join | resolved | string string.Join(string?, System.Collections.Generic.IEnumerable<string?>) |
 | 92 | Enumerable.Repeat | resolved | System.Collections.Generic.IEnumerable<string> System.Linq.Enumerable.Repeat<string>(string, int) |
 | 93 | Choose | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -684,7 +684,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Named` · L38–38
 
-[tests/ManualInspection/UiHarness/SidePanelsCases.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/SidePanelsCases.cs#L38-L38)
+[tests/ManualInspection/UiHarness/SidePanelsCases.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/UiHarness/SidePanelsCases.cs#L38-L38)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -717,7 +717,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Choose` · L39–39
 
-[tests/ManualInspection/UiHarness/SidePanelsCases.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/SidePanelsCases.cs#L39-L39)
+[tests/ManualInspection/UiHarness/SidePanelsCases.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/UiHarness/SidePanelsCases.cs#L39-L39)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -754,7 +754,7 @@ flowchart TD
 
 ### LocalFunctionStatement `OpenBoth` · L40–40
 
-[tests/ManualInspection/UiHarness/SidePanelsCases.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/SidePanelsCases.cs#L40-L40)
+[tests/ManualInspection/UiHarness/SidePanelsCases.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/UiHarness/SidePanelsCases.cs#L40-L40)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -787,7 +787,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Fits` · L41–47
 
-[tests/ManualInspection/UiHarness/SidePanelsCases.cs:41–47](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/SidePanelsCases.cs#L41-L47)
+[tests/ManualInspection/UiHarness/SidePanelsCases.cs:41–47](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/UiHarness/SidePanelsCases.cs#L41-L47)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -847,7 +847,7 @@ flowchart TD
 
 ### LocalFunctionStatement `NoOuterScroll` · L48–48
 
-[tests/ManualInspection/UiHarness/SidePanelsCases.cs:48–48](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/SidePanelsCases.cs#L48-L48)
+[tests/ManualInspection/UiHarness/SidePanelsCases.cs:48–48](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/UiHarness/SidePanelsCases.cs#L48-L48)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -878,7 +878,7 @@ flowchart TD
 
 ### MethodDeclaration `RunSidePanelFirstLoadChecks` · L122–148
 
-[tests/ManualInspection/UiHarness/SidePanelsCases.cs:122–148](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/SidePanelsCases.cs#L122-L148)
+[tests/ManualInspection/UiHarness/SidePanelsCases.cs:122–148](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/UiHarness/SidePanelsCases.cs#L122-L148)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -896,7 +896,7 @@ flowchart TD
 | 124 | Snapshot(2).Points.Select(p=>p with{WorkingJudge="UNMEASURED",WorkingXUm=null,WorkingYUm=null,OriginalJudge="UNMEASURED",OriginalXUm=null,OriginalYUm=null, HasAppliedOffset=false,IsProxy=false,ReferenceKey="",CanUseImportedForCorrection=false,ReferenceFinalXUm=null,ReferenceFinalYUm=null,CanCopyReferenceState=true}).ToArray | resolved | Drilling.UI.Views.CManualInspectionUiPoint[] System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.ToArray<Drilling.UI.Views.CManualInspectionUiPoint>() |
 | 124 | Snapshot(2).Points.Select | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint> System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Select<Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiPoint>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiPoint>) |
 | 124 | Snapshot | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 126 | new CManualInspectionUiSnapshot | resolved | Drilling.UI.Views.CManualInspectionUiSnapshot.CManualInspectionUiSnapshot() · Drilling.UI/Views/CManualInspectionUiContract.cs:184 |
+| 126 | new CManualInspectionUiSnapshot | resolved | Drilling.UI.Views.CManualInspectionUiSnapshot.CManualInspectionUiSnapshot() · Drilling.UI/Views/CManualInspectionUiContract.cs:186 |
 | 127 | new FakeController | resolved | FakeController.FakeController(Drilling.UI.Views.CManualInspectionUiSnapshot) · tests/ManualInspection/UiHarness/Program.cs:15 |
 | 128 | new CManualInspectionView | resolved | Drilling.UI.Views.CManualInspectionView.CManualInspectionView() · Drilling.UI/Views/CManualInspectionView.xaml.cs:137 |
 | 129 | new Window | unresolved | None |
@@ -1051,7 +1051,7 @@ flowchart TD
 
 ### MethodDeclaration `RunSidePanelSourceChecks` · L150–158
 
-[tests/ManualInspection/UiHarness/SidePanelsCases.cs:150–158](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/SidePanelsCases.cs#L150-L158)
+[tests/ManualInspection/UiHarness/SidePanelsCases.cs:150–158](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/UiHarness/SidePanelsCases.cs#L150-L158)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

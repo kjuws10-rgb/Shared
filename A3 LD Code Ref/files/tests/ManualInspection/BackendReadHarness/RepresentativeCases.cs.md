@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
+| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
 | 원본 SHA256 | 8516f5169e7429c7413eff6dc50c2b8276bde154ecd4feb7fc43afe4e70a954c |
 | 파일 분류 | code |
 | 원본 크기/행 | 5,318 bytes / 60 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RepresentativeCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/BackendReadHarness/RepresentativeCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -33,7 +33,7 @@
 
 ### MethodDeclaration `RunRepresentativeChecks` · L7–59
 
-[tests/ManualInspection/BackendReadHarness/RepresentativeCases.cs:7–59](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RepresentativeCases.cs#L7-L59)
+[tests/ManualInspection/BackendReadHarness/RepresentativeCases.cs:7–59](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/BackendReadHarness/RepresentativeCases.cs#L7-L59)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -56,7 +56,7 @@
 | 12 | missing.Points.All | resolved | bool System.Collections.Generic.IEnumerable<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>.All<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>(System.Func<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, bool>) |
 | 12 | Reject | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 12 | Task.Run | resolved | System.Threading.Tasks.Task<Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET> System.Threading.Tasks.Task.Run<Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET>(System.Func<Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET>) |
-| 12 | Engine(missing).ResolveReferenceFinal | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.ResolveReferenceFinal(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:689 |
+| 12 | Engine(missing).ResolveReferenceFinal | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.ResolveReferenceFinal(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:691 |
 | 12 | Engine | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 13 | f.Review.CreateAllPlan | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 13 | plan.Points.Single | resolved | Drilling.Common.Review.ST_REVIEW_PLAN_POINT System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>.Single<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>(System.Func<Drilling.Common.Review.ST_REVIEW_PLAN_POINT, bool>) |
@@ -66,7 +66,7 @@
 | 16 | f.Backend.LoadAsync | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 16 | stored.Points.Single | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT System.Collections.Generic.IEnumerable<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>.Single<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>(System.Func<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, bool>) |
 | 17 | True | candidate | OverloadResolutionFailure |
-| 18 | Engine(stored).ResolveReferenceValue | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_REFERENCE_VALUE Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.ResolveReferenceValue(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:693 |
+| 18 | Engine(stored).ResolveReferenceValue | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_REFERENCE_VALUE Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.ResolveReferenceValue(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:695 |
 | 18 | Engine | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 18 | True | candidate | OverloadResolutionFailure |
 | 19 | f.Offsets.SaveNew | candidate | OverloadResolutionFailure |
@@ -76,7 +76,7 @@
 | 20 | initialized.Points.All | resolved | bool System.Collections.Generic.IEnumerable<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>.All<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>(System.Func<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, bool>) |
 | 21 | Reject | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 21 | Task.Run | resolved | System.Threading.Tasks.Task<Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET> System.Threading.Tasks.Task.Run<Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET>(System.Func<Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET>) |
-| 21 | Engine(initialized).ResolveReferenceFinal | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.ResolveReferenceFinal(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:689 |
+| 21 | Engine(initialized).ResolveReferenceFinal | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.ResolveReferenceFinal(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:691 |
 | 21 | Engine | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 23 | Check | candidate | OverloadResolutionFailure |
 | 25 | ExplicitFile | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -86,17 +86,17 @@
 | 27 | Engine | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 27 | Reject | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 27 | Task.Run | resolved | System.Threading.Tasks.Task<Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET> System.Threading.Tasks.Task.Run<Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET>(System.Func<Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET>) |
-| 27 | engine.ResolveReferenceFinal | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.ResolveReferenceFinal(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:689 |
+| 27 | engine.ResolveReferenceFinal | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.ResolveReferenceFinal(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:691 |
 | 28 | new ST_MANUAL_MEASUREMENT | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_MEASUREMENT.ST_MANUAL_MEASUREMENT(string, double?, double?, string, string, string, string) · Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:27 |
-| 29 | engine.RecordMeasurement | resolved | void Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.RecordMeasurement(string, Drilling.Common.Review.ManualInspection.ST_MANUAL_MEASUREMENT, string?) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:247 |
+| 29 | engine.RecordMeasurement | resolved | void Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.RecordMeasurement(string, Drilling.Common.Review.ManualInspection.ST_MANUAL_MEASUREMENT, string?) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:249 |
 | 29 | True | candidate | OverloadResolutionFailure |
-| 29 | engine.ResolveReferenceFinal | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.ResolveReferenceFinal(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:689 |
+| 29 | engine.ResolveReferenceFinal | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.ResolveReferenceFinal(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:691 |
 | 31 | Check | candidate | OverloadResolutionFailure |
 | 33 | ExplicitFile | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 33 | f.Backend.LoadAsync | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 34 | source.Points.First | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT System.Collections.Generic.IEnumerable<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>.First<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>(System.Func<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, bool>) |
 | 34 | True | candidate | OverloadResolutionFailure |
-| 35 | Engine(source).ResolveReferenceValue | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_REFERENCE_VALUE Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.ResolveReferenceValue(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:693 |
+| 35 | Engine(source).ResolveReferenceValue | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_REFERENCE_VALUE Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.ResolveReferenceValue(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:695 |
 | 35 | Engine | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 35 | True | candidate | OverloadResolutionFailure |
 | 36 | Reject | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -114,7 +114,7 @@
 | 46 | True | candidate | OverloadResolutionFailure |
 | 47 | Reject | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 47 | Task.Run | resolved | System.Threading.Tasks.Task<Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET> System.Threading.Tasks.Task.Run<Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET>(System.Func<Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET>) |
-| 47 | Engine(source).ResolveReferenceFinal | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.ResolveReferenceFinal(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:689 |
+| 47 | Engine(source).ResolveReferenceFinal | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.ResolveReferenceFinal(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:691 |
 | 47 | Engine | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 49 | Check | candidate | OverloadResolutionFailure |
 | 51 | new Fixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -126,7 +126,7 @@
 | 54 | new | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 55 | f.Backend.LoadAsync | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 55 | source.Points.Single | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT System.Collections.Generic.IEnumerable<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>.Single<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>(System.Func<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, bool>) |
-| 56 | Engine(source).ResolveReferenceValue | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_REFERENCE_VALUE Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.ResolveReferenceValue(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:693 |
+| 56 | Engine(source).ResolveReferenceValue | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_REFERENCE_VALUE Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.ResolveReferenceValue(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:695 |
 | 56 | Engine | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 57 | True | candidate | OverloadResolutionFailure |
 | 57 | Math.Abs | resolved | double System.Math.Abs(double) |

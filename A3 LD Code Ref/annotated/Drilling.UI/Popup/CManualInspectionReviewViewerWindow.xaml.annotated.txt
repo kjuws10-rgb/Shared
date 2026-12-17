@@ -1,6 +1,6 @@
 A3 LD Code Ref · 문서용 전체 주석 해설본
 원본: Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml
-Commit: 9864b096b93ac57652014d5b64393d6f3bd50097
+Commit: c685e8bb1d4a6561222c2760cabffde8882a1e21
 각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
 
 // 해설 L1: XAML UI 구조·속성·리소스 선언입니다: <Window x:Class="Drilling.UI.Popup.CManualInspectionReviewViewerWindow"
@@ -386,55 +386,75 @@ L000192 |                         <ColumnDefinition Width="*" /> ⟦EOL⟧
 L000193 |                         <ColumnDefinition Width="*" /> ⟦EOL⟧
 // 해설 L194: XAML UI 구조·속성·리소스 선언입니다: <ColumnDefinition Width="*" />
 L000194 |                         <ColumnDefinition Width="*" /> ⟦EOL⟧
-// 해설 L195: XAML UI 구조·속성·리소스 선언입니다: <ColumnDefinition Width="Auto" />
-L000195 |                         <ColumnDefinition Width="Auto" /> ⟦EOL⟧
-// 해설 L196: XAML 요소 범위를 닫습니다.
-L000196 |                     </Grid.ColumnDefinitions> ⟦EOL⟧
-// 해설 L197: XAML UI 구조·속성·리소스 선언입니다: <StackPanel VerticalAlignment="Center">
-L000197 |                     <StackPanel VerticalAlignment="Center"> ⟦EOL⟧
-// 해설 L198: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="STAGE Y POS (mm)" Style="{StaticResource MotionLabel}" />
-L000198 |                         <TextBlock Text="STAGE Y POS (mm)" Style="{StaticResource MotionLabel}" /> ⟦EOL⟧
-// 해설 L199: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Text="{Binding StageY}" Style="{StaticResource MotionValue}" />
-L000199 |                         <TextBlock Text="{Binding StageY}" Style="{StaticResource MotionValue}" /> ⟦EOL⟧
-// 해설 L200: XAML 요소 범위를 닫습니다.
-L000200 |                     </StackPanel> ⟦EOL⟧
-// 해설 L201: XAML UI 구조·속성·리소스 선언입니다: <StackPanel Grid.Column="1" VerticalAlignment="Center">
-L000201 |                     <StackPanel Grid.Column="1" VerticalAlignment="Center"> ⟦EOL⟧
-// 해설 L202: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="STAGE Y SPEED (mm/s)" Style="{StaticResource MotionLabel}" />
-L000202 |                         <TextBlock Text="STAGE Y SPEED (mm/s)" Style="{StaticResource MotionLabel}" /> ⟦EOL⟧
-// 해설 L203: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Text="{Binding StageYSpeed}" Style="{StaticResource MotionValue}" />
-L000203 |                         <TextBlock Text="{Binding StageYSpeed}" Style="{StaticResource MotionValue}" /> ⟦EOL⟧
-// 해설 L204: XAML 요소 범위를 닫습니다.
-L000204 |                     </StackPanel> ⟦EOL⟧
-// 해설 L205: XAML UI 구조·속성·리소스 선언입니다: <StackPanel Grid.Column="2" VerticalAlignment="Center">
-L000205 |                     <StackPanel Grid.Column="2" VerticalAlignment="Center"> ⟦EOL⟧
-// 해설 L206: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="REVIEW X POS (mm)" Style="{StaticResource MotionLabel}" />
-L000206 |                         <TextBlock Text="REVIEW X POS (mm)" Style="{StaticResource MotionLabel}" /> ⟦EOL⟧
-// 해설 L207: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Text="{Binding ReviewX}" Style="{StaticResource MotionValue}" />
-L000207 |                         <TextBlock Text="{Binding ReviewX}" Style="{StaticResource MotionValue}" /> ⟦EOL⟧
-// 해설 L208: XAML 요소 범위를 닫습니다.
-L000208 |                     </StackPanel> ⟦EOL⟧
-// 해설 L209: XAML UI 구조·속성·리소스 선언입니다: <StackPanel Grid.Column="3" VerticalAlignment="Center">
-L000209 |                     <StackPanel Grid.Column="3" VerticalAlignment="Center"> ⟦EOL⟧
-// 해설 L210: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="REVIEW X SPEED (mm/s)" Style="{StaticResource MotionLabel}" />
-L000210 |                         <TextBlock Text="REVIEW X SPEED (mm/s)" Style="{StaticResource MotionLabel}" /> ⟦EOL⟧
-// 해설 L211: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Text="{Binding ReviewXSpeed}" Style="{StaticResource MotionValue}" />
-L000211 |                         <TextBlock Text="{Binding ReviewXSpeed}" Style="{StaticResource MotionValue}" /> ⟦EOL⟧
-// 해설 L212: XAML 요소 범위를 닫습니다.
-L000212 |                     </StackPanel> ⟦EOL⟧
-// 해설 L213: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Grid.Column="4" Text="{Binding Mode}" Margin="14,0,0,0"
-L000213 |                     <TextBlock Grid.Column="4" Text="{Binding Mode}" Margin="14,0,0,0" ⟦EOL⟧
-// 해설 L214: XAML UI 구조·속성·리소스 선언입니다: VerticalAlignment="Center" FontSize="11" FontWeight="SemiBold"
-L000214 |                                VerticalAlignment="Center" FontSize="11" FontWeight="SemiBold" ⟦EOL⟧
-// 해설 L215: XAML UI 구조·속성·리소스 선언입니다: Foreground="{DynamicResource TextSecondaryBrush}" />
-L000215 |                                Foreground="{DynamicResource TextSecondaryBrush}" /> ⟦EOL⟧
-// 해설 L216: XAML 요소 범위를 닫습니다.
-L000216 |                 </Grid> ⟦EOL⟧
-// 해설 L217: XAML 요소 범위를 닫습니다.
-L000217 |             </Border> ⟦EOL⟧
+// 해설 L195: XAML UI 구조·속성·리소스 선언입니다: <ColumnDefinition Width="*" />
+L000195 |                         <ColumnDefinition Width="*" /> ⟦EOL⟧
+// 해설 L196: XAML UI 구조·속성·리소스 선언입니다: <ColumnDefinition Width="*" />
+L000196 |                         <ColumnDefinition Width="*" /> ⟦EOL⟧
+// 해설 L197: XAML UI 구조·속성·리소스 선언입니다: <ColumnDefinition Width="Auto" />
+L000197 |                         <ColumnDefinition Width="Auto" /> ⟦EOL⟧
+// 해설 L198: XAML 요소 범위를 닫습니다.
+L000198 |                     </Grid.ColumnDefinitions> ⟦EOL⟧
+// 해설 L199: XAML UI 구조·속성·리소스 선언입니다: <StackPanel VerticalAlignment="Center">
+L000199 |                     <StackPanel VerticalAlignment="Center"> ⟦EOL⟧
+// 해설 L200: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="STAGE Y APOS (mm)" Style="{StaticResource MotionLabel}" />
+L000200 |                         <TextBlock Text="STAGE Y APOS (mm)" Style="{StaticResource MotionLabel}" /> ⟦EOL⟧
+// 해설 L201: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Text="{Binding StageY}" Style="{StaticResource MotionValue}" />
+L000201 |                         <TextBlock Text="{Binding StageY}" Style="{StaticResource MotionValue}" /> ⟦EOL⟧
+// 해설 L202: XAML 요소 범위를 닫습니다.
+L000202 |                     </StackPanel> ⟦EOL⟧
+// 해설 L203: XAML UI 구조·속성·리소스 선언입니다: <StackPanel Grid.Column="1" VerticalAlignment="Center">
+L000203 |                     <StackPanel Grid.Column="1" VerticalAlignment="Center"> ⟦EOL⟧
+// 해설 L204: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="STAGE Y FPOS (mm)" Style="{StaticResource MotionLabel}" />
+L000204 |                         <TextBlock Text="STAGE Y FPOS (mm)" Style="{StaticResource MotionLabel}" /> ⟦EOL⟧
+// 해설 L205: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Text="{Binding StageYF}" Style="{StaticResource MotionValue}" />
+L000205 |                         <TextBlock Text="{Binding StageYF}" Style="{StaticResource MotionValue}" /> ⟦EOL⟧
+// 해설 L206: XAML 요소 범위를 닫습니다.
+L000206 |                     </StackPanel> ⟦EOL⟧
+// 해설 L207: XAML UI 구조·속성·리소스 선언입니다: <StackPanel Grid.Column="2" VerticalAlignment="Center">
+L000207 |                     <StackPanel Grid.Column="2" VerticalAlignment="Center"> ⟦EOL⟧
+// 해설 L208: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="STAGE Y SPEED (mm/s)" Style="{StaticResource MotionLabel}" />
+L000208 |                         <TextBlock Text="STAGE Y SPEED (mm/s)" Style="{StaticResource MotionLabel}" /> ⟦EOL⟧
+// 해설 L209: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Text="{Binding StageYSpeed}" Style="{StaticResource MotionValue}" />
+L000209 |                         <TextBlock Text="{Binding StageYSpeed}" Style="{StaticResource MotionValue}" /> ⟦EOL⟧
+// 해설 L210: XAML 요소 범위를 닫습니다.
+L000210 |                     </StackPanel> ⟦EOL⟧
+// 해설 L211: XAML UI 구조·속성·리소스 선언입니다: <StackPanel Grid.Column="3" VerticalAlignment="Center">
+L000211 |                     <StackPanel Grid.Column="3" VerticalAlignment="Center"> ⟦EOL⟧
+// 해설 L212: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="REVIEW X APOS (mm)" Style="{StaticResource MotionLabel}" />
+L000212 |                         <TextBlock Text="REVIEW X APOS (mm)" Style="{StaticResource MotionLabel}" /> ⟦EOL⟧
+// 해설 L213: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Text="{Binding ReviewX}" Style="{StaticResource MotionValue}" />
+L000213 |                         <TextBlock Text="{Binding ReviewX}" Style="{StaticResource MotionValue}" /> ⟦EOL⟧
+// 해설 L214: XAML 요소 범위를 닫습니다.
+L000214 |                     </StackPanel> ⟦EOL⟧
+// 해설 L215: XAML UI 구조·속성·리소스 선언입니다: <StackPanel Grid.Column="4" VerticalAlignment="Center">
+L000215 |                     <StackPanel Grid.Column="4" VerticalAlignment="Center"> ⟦EOL⟧
+// 해설 L216: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="REVIEW X FPOS (mm)" Style="{StaticResource MotionLabel}" />
+L000216 |                         <TextBlock Text="REVIEW X FPOS (mm)" Style="{StaticResource MotionLabel}" /> ⟦EOL⟧
+// 해설 L217: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Text="{Binding ReviewXF}" Style="{StaticResource MotionValue}" />
+L000217 |                         <TextBlock Text="{Binding ReviewXF}" Style="{StaticResource MotionValue}" /> ⟦EOL⟧
 // 해설 L218: XAML 요소 범위를 닫습니다.
-L000218 |         </Grid> ⟦EOL⟧
-// 해설 L219: XAML 요소 범위를 닫습니다.
-L000219 |     </Border> ⟦EOL⟧
-// 해설 L220: XAML 요소 범위를 닫습니다.
-L000220 | </Window> ⟦EOL⟧
+L000218 |                     </StackPanel> ⟦EOL⟧
+// 해설 L219: XAML UI 구조·속성·리소스 선언입니다: <StackPanel Grid.Column="5" VerticalAlignment="Center">
+L000219 |                     <StackPanel Grid.Column="5" VerticalAlignment="Center"> ⟦EOL⟧
+// 해설 L220: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="REVIEW X SPEED (mm/s)" Style="{StaticResource MotionLabel}" />
+L000220 |                         <TextBlock Text="REVIEW X SPEED (mm/s)" Style="{StaticResource MotionLabel}" /> ⟦EOL⟧
+// 해설 L221: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Text="{Binding ReviewXSpeed}" Style="{StaticResource MotionValue}" />
+L000221 |                         <TextBlock Text="{Binding ReviewXSpeed}" Style="{StaticResource MotionValue}" /> ⟦EOL⟧
+// 해설 L222: XAML 요소 범위를 닫습니다.
+L000222 |                     </StackPanel> ⟦EOL⟧
+// 해설 L223: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Grid.Column="6" Text="{Binding Mode}" Margin="14,0,0,0"
+L000223 |                     <TextBlock Grid.Column="6" Text="{Binding Mode}" Margin="14,0,0,0" ⟦EOL⟧
+// 해설 L224: XAML UI 구조·속성·리소스 선언입니다: VerticalAlignment="Center" FontSize="11" FontWeight="SemiBold"
+L000224 |                                VerticalAlignment="Center" FontSize="11" FontWeight="SemiBold" ⟦EOL⟧
+// 해설 L225: XAML UI 구조·속성·리소스 선언입니다: Foreground="{DynamicResource TextSecondaryBrush}" />
+L000225 |                                Foreground="{DynamicResource TextSecondaryBrush}" /> ⟦EOL⟧
+// 해설 L226: XAML 요소 범위를 닫습니다.
+L000226 |                 </Grid> ⟦EOL⟧
+// 해설 L227: XAML 요소 범위를 닫습니다.
+L000227 |             </Border> ⟦EOL⟧
+// 해설 L228: XAML 요소 범위를 닫습니다.
+L000228 |         </Grid> ⟦EOL⟧
+// 해설 L229: XAML 요소 범위를 닫습니다.
+L000229 |     </Border> ⟦EOL⟧
+// 해설 L230: XAML 요소 범위를 닫습니다.
+L000230 | </Window> ⟦EOL⟧

@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
-| 원본 SHA256 | 71b53c57cc61b41bc390045668d7c3d12d15ea7db282c75749b741836d516ca0 |
+| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
+| 원본 SHA256 | 30967b4ba4095ed40d5dbc8bf491b98128c8f6537cef96c55542bc4727cf5d42 |
 | 파일 분류 | code |
-| 원본 크기/행 | 4,880 bytes / 168 physical lines |
+| 원본 크기/행 | 5,306 bytes / 176 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -21,7 +21,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 타입 | 구분 | 원본 범위 | 선언/상속 |
 | --- | --- | --- | --- |
-| CPicoMotorMonitorView | ClassDeclaration | 10–168 | CPicoMotorMonitorView: UserControl |
+| CPicoMotorMonitorView | ClassDeclaration | 10–176 | CPicoMotorMonitorView: UserControl |
 
 ## 멤버 빠른 목록
 
@@ -33,17 +33,18 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | EndAllValueEdits | MethodDeclaration | L56–74 | void Drilling.UI.Views.CPicoMotorMonitorView.EndAllValueEdits(TextBox?) |
 | FindAncestor | MethodDeclaration | L76–90 | T? Drilling.UI.Views.CPicoMotorMonitorView.FindAncestor<T>(DependencyObject?) |
 | FindVisualChildren | MethodDeclaration | L92–108 | System.Collections.Generic.IEnumerable<T> Drilling.UI.Views.CPicoMotorMonitorView.FindVisualChildren<T>(DependencyObject) |
-| PicoJogButtonPreviewMouseDown | MethodDeclaration | L110–118 | void Drilling.UI.Views.CPicoMotorMonitorView.PicoJogButtonPreviewMouseDown(object, MouseButtonEventArgs) |
-| PicoJogButtonPreviewMouseUp | MethodDeclaration | L120–129 | void Drilling.UI.Views.CPicoMotorMonitorView.PicoJogButtonPreviewMouseUp(object, MouseButtonEventArgs) |
-| PicoJogButtonMouseLeave | MethodDeclaration | L131–138 | void Drilling.UI.Views.CPicoMotorMonitorView.PicoJogButtonMouseLeave(object, MouseEventArgs) |
-| StopPicoJog | MethodDeclaration | L140–146 | void Drilling.UI.Views.CPicoMotorMonitorView.StopPicoJog() |
-| OpenPicoValueInput | MethodDeclaration | L148–167 | void Drilling.UI.Views.CPicoMotorMonitorView.OpenPicoValueInput(object, RoutedEventArgs) |
+| DoeOperationLockClick | MethodDeclaration | L110–115 | void Drilling.UI.Views.CPicoMotorMonitorView.DoeOperationLockClick(object, RoutedEventArgs) |
+| PicoJogButtonPreviewMouseDown | MethodDeclaration | L117–125 | void Drilling.UI.Views.CPicoMotorMonitorView.PicoJogButtonPreviewMouseDown(object, MouseButtonEventArgs) |
+| PicoJogButtonPreviewMouseUp | MethodDeclaration | L127–136 | void Drilling.UI.Views.CPicoMotorMonitorView.PicoJogButtonPreviewMouseUp(object, MouseButtonEventArgs) |
+| PicoJogButtonMouseLeave | MethodDeclaration | L138–145 | void Drilling.UI.Views.CPicoMotorMonitorView.PicoJogButtonMouseLeave(object, MouseEventArgs) |
+| StopPicoJog | MethodDeclaration | L147–153 | void Drilling.UI.Views.CPicoMotorMonitorView.StopPicoJog() |
+| OpenPicoValueInput | MethodDeclaration | L155–175 | void Drilling.UI.Views.CPicoMotorMonitorView.OpenPicoValueInput(object, RoutedEventArgs) |
 
 ## 멤버별 상세 계약·호출·처리 해설
 
 ### ConstructorDeclaration `.ctor` · L12–15
 
-[Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs:12–15](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs#L12-L15)
+[Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs:12–15](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs#L12-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -70,7 +71,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `PicoMonitorPreviewMouseLeftButtonDown` · L17–44
 
-[Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs:17–44](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs#L17-L44)
+[Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs:17–44](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs#L17-L44)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -140,7 +141,7 @@ flowchart TD
 
 ### MethodDeclaration `PicoValueEditorLostKeyboardFocus` · L46–54
 
-[Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs:46–54](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs#L46-L54)
+[Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs:46–54](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs#L46-L54)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -180,7 +181,7 @@ flowchart TD
 
 ### MethodDeclaration `EndAllValueEdits` · L56–74
 
-[Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs:56–74](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs#L56-L74)
+[Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs:56–74](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs#L56-L74)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -199,7 +200,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs#L22-L22) | EndAllValueEdits | False |
+| [Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs#L22-L22) | EndAllValueEdits | False |
 
 호출하는 대상과 해석 범위:
 
@@ -241,7 +242,7 @@ flowchart TD
 
 ### MethodDeclaration `FindAncestor` · L76–90
 
-[Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs:76–90](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs#L76-L90)
+[Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs:76–90](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs#L76-L90)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -290,7 +291,7 @@ flowchart TD
 
 ### MethodDeclaration `FindVisualChildren` · L92–108
 
-[Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs:92–108](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs#L92-L108)
+[Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs:92–108](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs#L92-L108)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -346,9 +347,56 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `PicoJogButtonPreviewMouseDown` · L110–118
+### MethodDeclaration `DoeOperationLockClick` · L110–115
 
-[Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs:110–118](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs#L110-L118)
+[Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs:110–115](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs#L110-L115)
+
+| 항목 | 실제 추출 값 |
+| --- | --- |
+| 서명 | void Drilling.UI.Views.CPicoMotorMonitorView.DoeOperationLockClick(object, RoutedEventArgs) |
+| 접근/수식자 | Private / private |
+| 반환/값 타입 | void |
+| 소속 타입 | source:Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs:235:ClassDeclaration |
+
+입력 계약:
+
+| 이름 | 타입 | 전달 | 선택/기본값 |
+| --- | --- | --- | --- |
+| sender | object | None | False /  |
+| e | RoutedEventArgs | None | False /  |
+
+현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
+
+호출하는 대상과 해석 범위:
+
+| 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
+| --- | --- | --- | --- |
+| 114 | monitor.ToggleTiltLock | candidate | OverloadResolutionFailure |
+| 114 | Window.GetWindow | unresolved | None |
+
+본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
+
+| 원본 행 | 종류 | 주석 해설 |
+| --- | --- | --- |
+| 112 | assignment | 값을 대상에 대입합니다: e.Handled = true |
+| 113 | if | 조건에 따라 분기합니다: if (DataContext is CRootView root && root.CurrentScreen.Monitor is { IsPicoMotor: true } monitor) |
+| 114 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.ToggleTiltLock(Window.GetWindow(this)) |
+| 114 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this) |
+
+제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
+
+```mermaid
+flowchart TD
+ M["DoeOperationLockClick"]
+ N0["L113 if"]
+ M -->|포함| N0
+```
+
+변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
+
+### MethodDeclaration `PicoJogButtonPreviewMouseDown` · L117–125
+
+[Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs:117–125](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs#L117-L125)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -370,32 +418,32 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 114 | Mouse.Capture | unresolved | None |
-| 115 | monitor.PicoJogStartCommand.Execute | candidate | OverloadResolutionFailure |
+| 121 | Mouse.Capture | unresolved | None |
+| 122 | monitor.PicoJogStartCommand.Execute | candidate | OverloadResolutionFailure |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 112 | if | 조건에 따라 분기합니다: if (sender is Button { DataContext: { } parameter } button && DataContext is CRootView rootView && rootView.CurrentScreen.Monitor is { } monitor) |
-| 114 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Mouse.Capture(button) |
-| 115 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.PicoJogStartCommand.Execute(parameter) |
-| 116 | assignment | 값을 대상에 대입합니다: e.Handled = true |
+| 119 | if | 조건에 따라 분기합니다: if (sender is Button { DataContext: { } parameter } button && DataContext is CRootView rootView && rootView.CurrentScreen.Monitor is { IsDoeOperationUnlocked: true } monitor) |
+| 121 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Mouse.Capture(button) |
+| 122 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.PicoJogStartCommand.Execute(parameter) |
+| 123 | assignment | 값을 대상에 대입합니다: e.Handled = true |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["PicoJogButtonPreviewMouseDown"]
- N0["L112 if"]
+ N0["L119 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `PicoJogButtonPreviewMouseUp` · L120–129
+### MethodDeclaration `PicoJogButtonPreviewMouseUp` · L127–136
 
-[Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs:120–129](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs#L120-L129)
+[Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs:127–136](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs#L127-L136)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -417,32 +465,32 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 124 | button.ReleaseMouseCapture | unresolved | None |
-| 127 | StopPicoJog | resolved | void Drilling.UI.Views.CPicoMotorMonitorView.StopPicoJog() · Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs:140 |
+| 131 | button.ReleaseMouseCapture | unresolved | None |
+| 134 | StopPicoJog | resolved | void Drilling.UI.Views.CPicoMotorMonitorView.StopPicoJog() · Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs:147 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 122 | if | 조건에 따라 분기합니다: if (sender is Button button) |
-| 124 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: button.ReleaseMouseCapture() |
-| 127 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: StopPicoJog() |
-| 128 | assignment | 값을 대상에 대입합니다: e.Handled = true |
+| 129 | if | 조건에 따라 분기합니다: if (sender is Button button) |
+| 131 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: button.ReleaseMouseCapture() |
+| 134 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: StopPicoJog() |
+| 135 | assignment | 값을 대상에 대입합니다: e.Handled = true |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["PicoJogButtonPreviewMouseUp"]
- N0["L122 if"]
+ N0["L129 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `PicoJogButtonMouseLeave` · L131–138
+### MethodDeclaration `PicoJogButtonMouseLeave` · L138–145
 
-[Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs:131–138](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs#L131-L138)
+[Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs:138–145](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs#L138-L145)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -464,31 +512,31 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 135 | button.ReleaseMouseCapture | unresolved | None |
-| 136 | StopPicoJog | resolved | void Drilling.UI.Views.CPicoMotorMonitorView.StopPicoJog() · Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs:140 |
+| 142 | button.ReleaseMouseCapture | unresolved | None |
+| 143 | StopPicoJog | resolved | void Drilling.UI.Views.CPicoMotorMonitorView.StopPicoJog() · Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs:147 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 133 | if | 조건에 따라 분기합니다: if (sender is Button button && button.IsMouseCaptured) |
-| 135 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: button.ReleaseMouseCapture() |
-| 136 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: StopPicoJog() |
+| 140 | if | 조건에 따라 분기합니다: if (sender is Button button && button.IsMouseCaptured) |
+| 142 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: button.ReleaseMouseCapture() |
+| 143 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: StopPicoJog() |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["PicoJogButtonMouseLeave"]
- N0["L133 if"]
+ N0["L140 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `StopPicoJog` · L140–146
+### MethodDeclaration `StopPicoJog` · L147–153
 
-[Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs:140–146](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs#L140-L146)
+[Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs:147–153](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs#L147-L153)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -501,36 +549,36 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs#L127-L127) | StopPicoJog | False |
-| [Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs:136–136](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs#L136-L136) | StopPicoJog | False |
+| [Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs:134–134](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs#L134-L134) | StopPicoJog | False |
+| [Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs#L143-L143) | StopPicoJog | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 144 | monitor.PicoJogStopCommand.Execute | resolved | void Drilling.UI.Menu.CButtonCommand.Execute(object?) · Drilling.UI/Menu/CButtonCommand.cs:19 |
+| 151 | monitor.PicoJogStopCommand.Execute | resolved | void Drilling.UI.Menu.CButtonCommand.Execute(object?) · Drilling.UI/Menu/CButtonCommand.cs:19 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 142 | if | 조건에 따라 분기합니다: if (DataContext is CRootView rootView && rootView.CurrentScreen.Monitor is { } monitor) |
-| 144 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.PicoJogStopCommand.Execute(null) |
+| 149 | if | 조건에 따라 분기합니다: if (DataContext is CRootView rootView && rootView.CurrentScreen.Monitor is { } monitor) |
+| 151 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.PicoJogStopCommand.Execute(null) |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["StopPicoJog"]
- N0["L142 if"]
+ N0["L149 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `OpenPicoValueInput` · L148–167
+### MethodDeclaration `OpenPicoValueInput` · L155–175
 
-[Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs:148–167](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs#L148-L167)
+[Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs:155–175](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs#L155-L175)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -552,45 +600,45 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 156 | row.Parameter.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 158 | new CValueInputDialog | candidate | OverloadResolutionFailure |
-| 160 | Window.GetWindow | unresolved | None |
-| 162 | dialog.ShowDialog | unresolved | None |
+| 164 | row.Parameter.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 166 | new CValueInputDialog | candidate | OverloadResolutionFailure |
+| 168 | Window.GetWindow | unresolved | None |
+| 170 | dialog.ShowDialog | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 150 | if | 조건에 따라 분기합니다: if (sender is not Button { Tag: ST_MONITOR_PARAMETER_ROW row } button) |
-| 152 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 155 | assignment | 값을 대상에 대입합니다: e.Handled = true |
-| 156 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Parameter.Equals("Set Count", StringComparison.OrdinalIgnoreCase) |
-| 156 | local-declaration | 지역 변수를 선언합니다: var isCount = row.Parameter.Equals("Set Count", StringComparison.OrdinalIgnoreCase); |
-| 156 | variable-initializer | 변수의 초기값을 지정합니다: isCount = row.Parameter.Equals("Set Count", StringComparison.OrdinalIgnoreCase) |
-| 157 | local-declaration | 지역 변수를 선언합니다: var nonNegative = row.Parameter is "Set Velocity" or "Set Acceleration" or "Relative Move" &#124;&#124; isCount; |
-| 157 | variable-initializer | 변수의 초기값을 지정합니다: nonNegative = row.Parameter is "Set Velocity" or "Set Acceleration" or "Relative Move" &#124;&#124; isCount |
-| 158 | conditional-expression | 조건에 따라 결과식을 선택합니다: isCount ? EN_RECIPE_DATA_TYPE.Int : EN_RECIPE_DATA_TYPE.Double |
-| 158 | conditional-expression | 조건에 따라 결과식을 선택합니다: nonNegative ? (isCount ? 1 : 0) : 0 |
-| 158 | conditional-expression | 조건에 따라 결과식을 선택합니다: isCount ? 1 : 0 |
-| 158 | conditional-expression | 조건에 따라 결과식을 선택합니다: nonNegative ? int.MaxValue : 0 |
-| 158 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CValueInputDialog(row.Parameter, row.Value, isCount ? EN_RECIPE_DATA_TYPE.Int : EN_RECIPE_DATA_TYPE.Double, nonNegative ? (isCount ? 1 : 0) : 0, nonNegative ? int.MaxValue : 0) { Owner = Window.GetWindow(this) } |
-| 158 | local-declaration | 지역 변수를 선언합니다: var dialog = new CValueInputDialog(row.Parameter, row.Value, isCount ? EN_RECIPE_DATA_TYPE.Int : EN_RECIPE_DATA_TYPE.Double, nonNegative ? (isCount ? 1 : 0) : 0, nonNegative ? int.MaxValue : 0) { Owner = Window.GetWindow(this) }; |
-| 158 | variable-initializer | 변수의 초기값을 지정합니다: dialog = new CValueInputDialog(row.Parameter, row.Value, isCount ? EN_RECIPE_DATA_TYPE.Int : EN_RECIPE_DATA_TYPE.Double, nonNegative ? (isCount ? 1 : 0) : 0, nonNegative ? int.MaxValue : 0) { Owner = Window.GetWindow(this) } |
-| 160 | assignment | 값을 대상에 대입합니다: Owner = Window.GetWindow(this) |
-| 160 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this) |
-| 162 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() |
-| 162 | if | 조건에 따라 분기합니다: if (dialog.ShowDialog() == true) |
-| 164 | assignment | 값을 대상에 대입합니다: row.Value = dialog.ResultValue |
-| 165 | assignment | 값을 대상에 대입합니다: button.Content = dialog.ResultValue |
+| 157 | if | 조건에 따라 분기합니다: if (DataContext is not CRootView root &#124;&#124; root.CurrentScreen.Monitor?.IsDoeOperationUnlocked != true &#124;&#124; sender is not Button { Tag: ST_MONITOR_PARAMETER_ROW row } button) |
+| 160 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 163 | assignment | 값을 대상에 대입합니다: e.Handled = true |
+| 164 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Parameter.Equals("Set Count", StringComparison.OrdinalIgnoreCase) |
+| 164 | local-declaration | 지역 변수를 선언합니다: var isCount = row.Parameter.Equals("Set Count", StringComparison.OrdinalIgnoreCase); |
+| 164 | variable-initializer | 변수의 초기값을 지정합니다: isCount = row.Parameter.Equals("Set Count", StringComparison.OrdinalIgnoreCase) |
+| 165 | local-declaration | 지역 변수를 선언합니다: var nonNegative = row.Parameter is "Set Velocity" or "Set Acceleration" or "Relative Move" &#124;&#124; isCount; |
+| 165 | variable-initializer | 변수의 초기값을 지정합니다: nonNegative = row.Parameter is "Set Velocity" or "Set Acceleration" or "Relative Move" &#124;&#124; isCount |
+| 166 | conditional-expression | 조건에 따라 결과식을 선택합니다: isCount ? EN_RECIPE_DATA_TYPE.Int : EN_RECIPE_DATA_TYPE.Double |
+| 166 | conditional-expression | 조건에 따라 결과식을 선택합니다: nonNegative ? (isCount ? 1 : 0) : 0 |
+| 166 | conditional-expression | 조건에 따라 결과식을 선택합니다: isCount ? 1 : 0 |
+| 166 | conditional-expression | 조건에 따라 결과식을 선택합니다: nonNegative ? int.MaxValue : 0 |
+| 166 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CValueInputDialog(row.Parameter, row.Value, isCount ? EN_RECIPE_DATA_TYPE.Int : EN_RECIPE_DATA_TYPE.Double, nonNegative ? (isCount ? 1 : 0) : 0, nonNegative ? int.MaxValue : 0) { Owner = Window.GetWindow(this) } |
+| 166 | local-declaration | 지역 변수를 선언합니다: var dialog = new CValueInputDialog(row.Parameter, row.Value, isCount ? EN_RECIPE_DATA_TYPE.Int : EN_RECIPE_DATA_TYPE.Double, nonNegative ? (isCount ? 1 : 0) : 0, nonNegative ? int.MaxValue : 0) { Owner = Window.GetWindow(this) }; |
+| 166 | variable-initializer | 변수의 초기값을 지정합니다: dialog = new CValueInputDialog(row.Parameter, row.Value, isCount ? EN_RECIPE_DATA_TYPE.Int : EN_RECIPE_DATA_TYPE.Double, nonNegative ? (isCount ? 1 : 0) : 0, nonNegative ? int.MaxValue : 0) { Owner = Window.GetWindow(this) } |
+| 168 | assignment | 값을 대상에 대입합니다: Owner = Window.GetWindow(this) |
+| 168 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this) |
+| 170 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() |
+| 170 | if | 조건에 따라 분기합니다: if (dialog.ShowDialog() == true) |
+| 172 | assignment | 값을 대상에 대입합니다: row.Value = dialog.ResultValue |
+| 173 | assignment | 값을 대상에 대입합니다: button.Content = dialog.ResultValue |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["OpenPicoValueInput"]
- N0["L150 if"]
+ N0["L157 if"]
  M -->|포함| N0
- N1["L162 if"]
+ N1["L170 if"]
  M -->|포함| N1
 ```
 

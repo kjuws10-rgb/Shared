@@ -1,6 +1,6 @@
 A3 LD Code Ref · 문서용 전체 주석 해설본
 원본: Drilling.Common/Station/CStationManager.cs
-Commit: 9864b096b93ac57652014d5b64393d6f3bd50097
+Commit: c685e8bb1d4a6561222c2760cabffde8882a1e21
 각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
 
 // 해설 L1: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.Common.Station
@@ -633,495 +633,501 @@ L000328 |         IReadOnlyDictionary<string, string> Parameters,  ⟦EOL⟧
 // 해설 L329: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
 L000329 |         DateTimeOffset CreatedAt ⟦EOL⟧
 // 해설 L330: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000330 |     ); ⟦EOL⟧
-// 해설 L331: 타입의 구조/상속 선언입니다: public sealed record ST_HEAD_PREVIEW_DATA(int HeadNo, EN_HEAD_PROCESS_STATUS Status, int ShotCount);
-L000331 |     public sealed record ST_HEAD_PREVIEW_DATA(int HeadNo, EN_HEAD_PROCESS_STATUS Status, int ShotCount); ⟦EOL⟧
-// 해설 L332: 타입의 구조/상속 선언입니다: public sealed record ST_PROCESS_RESULT(bool IsSuccess, string Message, DateTimeOffset CompletedAt, string ResultCode = "");
-L000332 |     public sealed record ST_PROCESS_RESULT(bool IsSuccess, string Message, DateTimeOffset CompletedAt, string ResultCode = ""); ⟦EOL⟧
-// 해설 L333: 타입의 구조/상속 선언입니다: public sealed record ST_PROCESS_DISPLAY_ITEM(string Name, string Value, string Detail = "");
-L000333 |     public sealed record ST_PROCESS_DISPLAY_ITEM(string Name, string Value, string Detail = ""); ⟦EOL⟧
-// 해설 L334: 타입의 구조/상속 선언입니다: public sealed record ST_PROCESS_LOG_ITEM(DateTimeOffset OccurredAt, string Level, string Source, string Message);
-L000334 |     public sealed record ST_PROCESS_LOG_ITEM(DateTimeOffset OccurredAt, string Level, string Source, string Message); ⟦EOL⟧
-// 해설 L335: 타입의 구조/상속 선언입니다: public sealed record ST_PROCESS_STATISTICS(int TotalShots, int MoveCount, int LaserOnSegments, TimeSpan EstimatedTime, TimeSpan ElapsedTime, double ProgressPercent);
-L000335 |     public sealed record ST_PROCESS_STATISTICS(int TotalShots, int MoveCount, int LaserOnSegments, TimeSpan EstimatedTime, TimeSpan ElapsedTime, double ProgressPercent); ⟦EOL⟧
-// 해설 L336: 타입의 구조/상속 선언입니다: public sealed record ST_SCRIPT_BUILD_RESULT(string FileName, string FilePath, int TotalShots, DateTimeOffset CreatedAt, IReadOnlyList<ST_HEAD_SCRIPT_RESULT> HeadScripts)
-L000336 |     public sealed record ST_SCRIPT_BUILD_RESULT(string FileName, string FilePath, int TotalShots, DateTimeOffset CreatedAt, IReadOnlyList<ST_HEAD_SCRIPT_RESULT> HeadScripts) ⟦EOL⟧
-// 해설 L337: 구문 블록 경계입니다.
-L000337 |     { ⟦EOL⟧
-// 해설 L338: 선언·서명/매개변수·접근 조건입니다 · long Drilling.Common.Station.ST_SCRIPT_BUILD_RESULT.MofReadyRunId
-L000338 |         public long MofReadyRunId { get; init; } ⟦EOL⟧
-// 해설 L339: 구문 블록 경계입니다.
-L000339 |     } ⟦EOL⟧
-L000340 |  ⟦EOL⟧
-// 해설 L341: 타입의 구조/상속 선언입니다: public sealed record ST_HEAD_SCRIPT_RESULT(int HeadNo, int AutomationNo, int TaskNo, string FileName, string FilePath, int TotalShots, int TotalLines, DateTimeOffset CreatedAt);
-L000341 |     public sealed record ST_HEAD_SCRIPT_RESULT(int HeadNo, int AutomationNo, int TaskNo, string FileName, string FilePath, int TotalShots, int TotalLines, DateTimeOffset CreatedAt); ⟦EOL⟧
-// 해설 L342: 타입의 구조/상속 선언입니다: public enum EN_AEROTECH_PSO_MODE
-L000342 |     public enum EN_AEROTECH_PSO_MODE ⟦EOL⟧
-// 해설 L343: 구문 블록 경계입니다.
-L000343 |     { ⟦EOL⟧
-// 해설 L344: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.EN_AEROTECH_PSO_MODE.Unused
-L000344 |         Unused = 0, ⟦EOL⟧
-// 해설 L345: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.EN_AEROTECH_PSO_MODE.WindowMask
-L000345 |         WindowMask = 1, ⟦EOL⟧
-// 해설 L346: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.EN_AEROTECH_PSO_MODE.ExtSync
-L000346 |         ExtSync = 2, ⟦EOL⟧
-// 해설 L347: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.EN_AEROTECH_PSO_MODE.LaserMask
-L000347 |         LaserMask = 3, ⟦EOL⟧
-// 해설 L348: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.EN_AEROTECH_PSO_MODE.ExtSyncGalvo
-L000348 |         ExtSyncGalvo = 4 ⟦EOL⟧
-// 해설 L349: 구문 블록 경계입니다.
-L000349 |     } ⟦EOL⟧
-L000350 |  ⟦EOL⟧
-// 해설 L351: 타입의 구조/상속 선언입니다: public enum EN_AEROTECH_MODE
-L000351 |     public enum EN_AEROTECH_MODE ⟦EOL⟧
+L000330 |     ) ⟦EOL⟧
+// 해설 L331: 구문 블록 경계입니다.
+L000331 |     { ⟦EOL⟧
+// 해설 L332: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Station.ST_PROCESS_MODEL.IsAutoRun
+L000332 |         public bool IsAutoRun { get; init; } ⟦EOL⟧
+// 해설 L333: 구문 블록 경계입니다.
+L000333 |     } ⟦EOL⟧
+// 해설 L334: 타입의 구조/상속 선언입니다: public sealed record ST_HEAD_PREVIEW_DATA(int HeadNo, EN_HEAD_PROCESS_STATUS Status, int ShotCount);
+L000334 |     public sealed record ST_HEAD_PREVIEW_DATA(int HeadNo, EN_HEAD_PROCESS_STATUS Status, int ShotCount); ⟦EOL⟧
+// 해설 L335: 타입의 구조/상속 선언입니다: public sealed record ST_PROCESS_RESULT(bool IsSuccess, string Message, DateTimeOffset CompletedAt, string ResultCode = "");
+L000335 |     public sealed record ST_PROCESS_RESULT(bool IsSuccess, string Message, DateTimeOffset CompletedAt, string ResultCode = ""); ⟦EOL⟧
+// 해설 L336: 타입의 구조/상속 선언입니다: public sealed record ST_PROCESS_DISPLAY_ITEM(string Name, string Value, string Detail = "");
+L000336 |     public sealed record ST_PROCESS_DISPLAY_ITEM(string Name, string Value, string Detail = ""); ⟦EOL⟧
+// 해설 L337: 타입의 구조/상속 선언입니다: public sealed record ST_PROCESS_LOG_ITEM(DateTimeOffset OccurredAt, string Level, string Source, string Message);
+L000337 |     public sealed record ST_PROCESS_LOG_ITEM(DateTimeOffset OccurredAt, string Level, string Source, string Message); ⟦EOL⟧
+// 해설 L338: 타입의 구조/상속 선언입니다: public sealed record ST_PROCESS_STATISTICS(int TotalShots, int MoveCount, int LaserOnSegments, TimeSpan EstimatedTime, TimeSpan ElapsedTime, double ProgressPercent);
+L000338 |     public sealed record ST_PROCESS_STATISTICS(int TotalShots, int MoveCount, int LaserOnSegments, TimeSpan EstimatedTime, TimeSpan ElapsedTime, double ProgressPercent); ⟦EOL⟧
+// 해설 L339: 타입의 구조/상속 선언입니다: public sealed record ST_SCRIPT_BUILD_RESULT(string FileName, string FilePath, int TotalShots, DateTimeOffset CreatedAt, IReadOnlyList<ST_HEAD_SCRIPT_RESULT> HeadScripts)
+L000339 |     public sealed record ST_SCRIPT_BUILD_RESULT(string FileName, string FilePath, int TotalShots, DateTimeOffset CreatedAt, IReadOnlyList<ST_HEAD_SCRIPT_RESULT> HeadScripts) ⟦EOL⟧
+// 해설 L340: 구문 블록 경계입니다.
+L000340 |     { ⟦EOL⟧
+// 해설 L341: 선언·서명/매개변수·접근 조건입니다 · long Drilling.Common.Station.ST_SCRIPT_BUILD_RESULT.MofReadyRunId
+L000341 |         public long MofReadyRunId { get; init; } ⟦EOL⟧
+// 해설 L342: 구문 블록 경계입니다.
+L000342 |     } ⟦EOL⟧
+L000343 |  ⟦EOL⟧
+// 해설 L344: 타입의 구조/상속 선언입니다: public sealed record ST_HEAD_SCRIPT_RESULT(int HeadNo, int AutomationNo, int TaskNo, string FileName, string FilePath, int TotalShots, int TotalLines, DateTimeOffset CreatedAt);
+L000344 |     public sealed record ST_HEAD_SCRIPT_RESULT(int HeadNo, int AutomationNo, int TaskNo, string FileName, string FilePath, int TotalShots, int TotalLines, DateTimeOffset CreatedAt); ⟦EOL⟧
+// 해설 L345: 타입의 구조/상속 선언입니다: public enum EN_AEROTECH_PSO_MODE
+L000345 |     public enum EN_AEROTECH_PSO_MODE ⟦EOL⟧
+// 해설 L346: 구문 블록 경계입니다.
+L000346 |     { ⟦EOL⟧
+// 해설 L347: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.EN_AEROTECH_PSO_MODE.Unused
+L000347 |         Unused = 0, ⟦EOL⟧
+// 해설 L348: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.EN_AEROTECH_PSO_MODE.WindowMask
+L000348 |         WindowMask = 1, ⟦EOL⟧
+// 해설 L349: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.EN_AEROTECH_PSO_MODE.ExtSync
+L000349 |         ExtSync = 2, ⟦EOL⟧
+// 해설 L350: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.EN_AEROTECH_PSO_MODE.LaserMask
+L000350 |         LaserMask = 3, ⟦EOL⟧
+// 해설 L351: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.EN_AEROTECH_PSO_MODE.ExtSyncGalvo
+L000351 |         ExtSyncGalvo = 4 ⟦EOL⟧
 // 해설 L352: 구문 블록 경계입니다.
-L000352 |     { ⟦EOL⟧
-// 해설 L353: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.EN_AEROTECH_MODE.Mof
-L000353 |         Mof = 0, ⟦EOL⟧
-// 해설 L354: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.EN_AEROTECH_MODE.Ifov
-L000354 |         Ifov = 1, ⟦EOL⟧
-// 해설 L355: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.EN_AEROTECH_MODE.Scanner
-L000355 |         Scanner = 2 ⟦EOL⟧
-// 해설 L356: 구문 블록 경계입니다.
-L000356 |     } ⟦EOL⟧
-L000357 |  ⟦EOL⟧
-// 해설 L358: 타입의 구조/상속 선언입니다: public abstract class CAutomation1ScriptBase
-L000358 |     public abstract class CAutomation1ScriptBase ⟦EOL⟧
+L000352 |     } ⟦EOL⟧
+L000353 |  ⟦EOL⟧
+// 해설 L354: 타입의 구조/상속 선언입니다: public enum EN_AEROTECH_MODE
+L000354 |     public enum EN_AEROTECH_MODE ⟦EOL⟧
+// 해설 L355: 구문 블록 경계입니다.
+L000355 |     { ⟦EOL⟧
+// 해설 L356: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.EN_AEROTECH_MODE.Mof
+L000356 |         Mof = 0, ⟦EOL⟧
+// 해설 L357: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.EN_AEROTECH_MODE.Ifov
+L000357 |         Ifov = 1, ⟦EOL⟧
+// 해설 L358: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.EN_AEROTECH_MODE.Scanner
+L000358 |         Scanner = 2 ⟦EOL⟧
 // 해설 L359: 구문 블록 경계입니다.
-L000359 |     { ⟦EOL⟧
-// 해설 L360: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Station.CAutomation1ScriptBase.FileName
-L000360 |         public abstract string FileName { get; } ⟦EOL⟧
-// 해설 L361: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Station.CAutomation1ScriptBase.FilePath
-L000361 |         public abstract string FilePath { get; } ⟦EOL⟧
-// 해설 L362: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<string> Drilling.Common.Station.CAutomation1ScriptBase.Lines
-L000362 |         public abstract IReadOnlyList<string> Lines { get; } ⟦EOL⟧
-L000363 |  ⟦EOL⟧
-// 해설 L364: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.Clear()
-L000364 |         public abstract void Clear(); ⟦EOL⟧
-// 해설 L365: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.AddLine(string)
-L000365 |         public abstract void AddLine(string line); ⟦EOL⟧
-// 해설 L366: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.Start(string)
-L000366 |         public abstract void Start(string title = ""); ⟦EOL⟧
-// 해설 L367: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetDeviceNo(int)
-L000367 |         public abstract void SetDeviceNo(int deviceNo); ⟦EOL⟧
-// 해설 L368: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetNMarkDriveLaserControl(bool)
-L000368 |         public abstract void SetNMarkDriveLaserControl(bool use); ⟦EOL⟧
-// 해설 L369: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetScanPlannerStageEncoderMode(bool)
-L000369 |         public abstract void SetScanPlannerStageEncoderMode(bool use); ⟦EOL⟧
-// 해설 L370: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.DefaultSetting(double, int, int, bool)
-L000370 |         public abstract void DefaultSetting(double scannerAcc = 500000.0, int motionUpdateRate = 0, int executeLineCount = 110, bool resetPso = true); ⟦EOL⟧
-// 해설 L371: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.DefaultFigureScanSetting(int, int, bool)
-L000371 |         public abstract void DefaultFigureScanSetting(int motionUpdateRate = 100, int executeLineCount = 110, bool moveToCenter = true); ⟦EOL⟧
-// 해설 L372: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetAxis(string, string, string?)
-L000372 |         public abstract void SetAxis(string xAxis, string yAxis, string? laserAxis = null); ⟦EOL⟧
-// 해설 L373: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetStageAxis(string, string)
-L000373 |         public abstract void SetStageAxis(string xAxis, string yAxis); ⟦EOL⟧
-// 해설 L374: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetFrequency(double)
-L000374 |         public abstract void SetFrequency(double frequencyKhz); ⟦EOL⟧
-// 해설 L375: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetLaserPower(double, double, bool)
-L000375 |         public abstract void SetLaserPower(double powerPercent, double outputRate = 100.0, bool analogOutputUse = false); ⟦EOL⟧
-// 해설 L376: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetLaserPowerNoDelay(double, double)
-L000376 |         public abstract void SetLaserPowerNoDelay(double powerPercent, double outputRate = 100.0); ⟦EOL⟧
-// 해설 L377: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetPulseOnTimeLaserPower(double, double, double)
-L000377 |         public abstract void SetPulseOnTimeLaserPower(double powerPercent, double dutyPercent, double outputRate = 100.0); ⟦EOL⟧
-// 해설 L378: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetLaserMode(int)
-L000378 |         public abstract void SetLaserMode(int mode); ⟦EOL⟧
-// 해설 L379: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetLaserDelay(double, double)
-L000379 |         public abstract void SetLaserDelay(double onDelay, double offDelay); ⟦EOL⟧
-// 해설 L380: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetJumpSpeed(double)
-L000380 |         public abstract void SetJumpSpeed(double speedMeterPerSec); ⟦EOL⟧
-// 해설 L381: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetJumpSpeedRate(double, double)
-L000381 |         public abstract void SetJumpSpeedRate(double speedMeterPerSec, double rate = 1.0); ⟦EOL⟧
-// 해설 L382: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetMarkSpeed(double)
-L000382 |         public abstract void SetMarkSpeed(double speedMeterPerSec); ⟦EOL⟧
-// 해설 L383: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetStageSpeed(double, double)
-L000383 |         public abstract void SetStageSpeed(double speedX, double speedY); ⟦EOL⟧
-// 해설 L384: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetScannerAcc(double)
-L000384 |         public abstract void SetScannerAcc(double acc); ⟦EOL⟧
-// 해설 L385: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetMarkAcc(double)
-L000385 |         public abstract void SetMarkAcc(double acc); ⟦EOL⟧
-// 해설 L386: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetIFOV(bool)
-L000386 |         public abstract void SetIFOV(bool use); ⟦EOL⟧
-// 해설 L387: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetIFOVEmulatedQuadratureDivider()
-L000387 |         public abstract void SetIFOVEmulatedQuadratureDivider(); ⟦EOL⟧
-// 해설 L388: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetIFOVIO(bool)
-L000388 |         public abstract void SetIFOVIO(bool use = true); ⟦EOL⟧
-// 해설 L389: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetIFOVScaleXY()
-L000389 |         public abstract void SetIFOVScaleXY(); ⟦EOL⟧
-// 해설 L390: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetIFOVTime(long)
-L000390 |         public abstract void SetIFOVTime(long time); ⟦EOL⟧
-// 해설 L391: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetIFOVSize(double)
-L000391 |         public abstract void SetIFOVSize(double size); ⟦EOL⟧
-// 해설 L392: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetIFOVTrackingSpeed(long)
-L000392 |         public abstract void SetIFOVTrackingSpeed(long speed); ⟦EOL⟧
-// 해설 L393: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetIFOVTrackingAccel(long)
-L000393 |         public abstract void SetIFOVTrackingAccel(long acc); ⟦EOL⟧
-// 해설 L394: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetIFOVPair(string, string, bool, bool)
-L000394 |         public abstract void SetIFOVPair(string xStageAxis, string yStageAxis, bool xDirection, bool yDirection); ⟦EOL⟧
-// 해설 L395: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetIFOVSyncAxis()
-L000395 |         public abstract void SetIFOVSyncAxis(); ⟦EOL⟧
-// 해설 L396: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetMoveBlending(bool)
-L000396 |         public abstract void SetMoveBlending(bool use); ⟦EOL⟧
-// 해설 L397: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetAbsoluteMode()
-L000397 |         public abstract void SetAbsoluteMode(); ⟦EOL⟧
-// 해설 L398: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetIncrementalMode()
-L000398 |         public abstract void SetIncrementalMode(); ⟦EOL⟧
-// 해설 L399: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetWaitModeAuto()
-L000399 |         public abstract void SetWaitModeAuto(); ⟦EOL⟧
-// 해설 L400: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetMoveDelay(double, bool, bool)
-L000400 |         public abstract void SetMoveDelay(double delaySeconds, bool addTactTime = true, bool applyMinimumDelay = true); ⟦EOL⟧
-// 해설 L401: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetExecuteLineCount(int)
-L000401 |         public abstract void SetExecuteLineCount(int lineCount); ⟦EOL⟧
-// 해설 L402: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetScannerRotate(double)
-L000402 |         public abstract void SetScannerRotate(double angle); ⟦EOL⟧
-// 해설 L403: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetScannerRotate(string, double)
-L000403 |         public abstract void SetScannerRotate(string laserAxis, double angle); ⟦EOL⟧
-// 해설 L404: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetMoveUpdateRate(int)
-L000404 |         public abstract void SetMoveUpdateRate(int rate); ⟦EOL⟧
-// 해설 L405: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetCoordinatedAccelLimit(long, long)
-L000405 |         public abstract void SetCoordinatedAccelLimit(long acc, long arcAcc); ⟦EOL⟧
-// 해설 L406: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetTaskAccelLimit(long, long)
-L000406 |         public abstract void SetTaskAccelLimit(long acc, long arcAcc); ⟦EOL⟧
-// 해설 L407: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetScanTrajectoryFIRFilterX(long)
-L000407 |         public abstract void SetScanTrajectoryFIRFilterX(long delay); ⟦EOL⟧
-// 해설 L408: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetScanTrajectoryFIRFilterY(long)
-L000408 |         public abstract void SetScanTrajectoryFIRFilterY(long delay); ⟦EOL⟧
-// 해설 L409: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetStageTrajectoryFIRFilterX(long)
-L000409 |         public abstract void SetStageTrajectoryFIRFilterX(long delay); ⟦EOL⟧
-// 해설 L410: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetStageTrajectoryFIRFilterY(long)
-L000410 |         public abstract void SetStageTrajectoryFIRFilterY(long delay); ⟦EOL⟧
-// 해설 L411: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetProjection(string, double, double, double)
-L000411 |         public abstract void SetProjection(string axis, double offsetX, double offsetY, double offsetT); ⟦EOL⟧
-// 해설 L412: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetProjectionOff(string)
-L000412 |         public abstract void SetProjectionOff(string axis); ⟦EOL⟧
-// 해설 L413: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetGearing(string, string)
-L000413 |         public abstract void SetGearing(string masterAxis, string slaveAxis); ⟦EOL⟧
-// 해설 L414: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetGearingOff(string)
-L000414 |         public abstract void SetGearingOff(string slaveAxis = "AUTO"); ⟦EOL⟧
-// 해설 L415: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetSoftwareLimitSetup(bool)
-L000415 |         public abstract void SetSoftwareLimitSetup(bool use = true); ⟦EOL⟧
-// 해설 L416: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetAerotechEncoderReset(string, string)
-L000416 |         public abstract void SetAerotechEncoderReset(string axisX, string axisY); ⟦EOL⟧
-// 해설 L417: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetScanPlannerStageEncoder(string)
-L000417 |         public abstract void SetScanPlannerStageEncoder(string stageAxis); ⟦EOL⟧
-// 해설 L418: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetEmulatedQuadratureDividerX(int)
-L000418 |         public abstract void SetEmulatedQuadratureDividerX(int value); ⟦EOL⟧
-// 해설 L419: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetEmulatedQuadratureDividerY(int)
-L000419 |         public abstract void SetEmulatedQuadratureDividerY(int value); ⟦EOL⟧
-// 해설 L420: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetStageEmulatedQuadratureDivider(int, int)
-L000420 |         public abstract void SetStageEmulatedQuadratureDivider(int xValue, int yValue); ⟦EOL⟧
-// 해설 L421: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetPSO(double, double, double, double, Drilling.Common.Station.EN_AEROTECH_MODE, Drilling.Common.Station.EN_AEROTECH_PSO_MODE, double, double, int, double, bo
-L000421 |         public abstract void SetPSO( ⟦EOL⟧
-// 해설 L422: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetPSO(double, double, double, double, Drilling.Common.Station.EN_AEROTECH_MODE, Drilling.Common.Station.EN_AEROTECH_PSO_MODE, double, double, int, double, bo
-L000422 |             double pulseDistance,  ⟦EOL⟧
-// 해설 L423: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetPSO(double, double, double, double, Drilling.Common.Station.EN_AEROTECH_MODE, Drilling.Common.Station.EN_AEROTECH_PSO_MODE, double, double, int, double, bo
-L000423 |             double totalTime,  ⟦EOL⟧
+L000359 |     } ⟦EOL⟧
+L000360 |  ⟦EOL⟧
+// 해설 L361: 타입의 구조/상속 선언입니다: public abstract class CAutomation1ScriptBase
+L000361 |     public abstract class CAutomation1ScriptBase ⟦EOL⟧
+// 해설 L362: 구문 블록 경계입니다.
+L000362 |     { ⟦EOL⟧
+// 해설 L363: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Station.CAutomation1ScriptBase.FileName
+L000363 |         public abstract string FileName { get; } ⟦EOL⟧
+// 해설 L364: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Station.CAutomation1ScriptBase.FilePath
+L000364 |         public abstract string FilePath { get; } ⟦EOL⟧
+// 해설 L365: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<string> Drilling.Common.Station.CAutomation1ScriptBase.Lines
+L000365 |         public abstract IReadOnlyList<string> Lines { get; } ⟦EOL⟧
+L000366 |  ⟦EOL⟧
+// 해설 L367: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.Clear()
+L000367 |         public abstract void Clear(); ⟦EOL⟧
+// 해설 L368: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.AddLine(string)
+L000368 |         public abstract void AddLine(string line); ⟦EOL⟧
+// 해설 L369: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.Start(string)
+L000369 |         public abstract void Start(string title = ""); ⟦EOL⟧
+// 해설 L370: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetDeviceNo(int)
+L000370 |         public abstract void SetDeviceNo(int deviceNo); ⟦EOL⟧
+// 해설 L371: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetNMarkDriveLaserControl(bool)
+L000371 |         public abstract void SetNMarkDriveLaserControl(bool use); ⟦EOL⟧
+// 해설 L372: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetScanPlannerStageEncoderMode(bool)
+L000372 |         public abstract void SetScanPlannerStageEncoderMode(bool use); ⟦EOL⟧
+// 해설 L373: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.DefaultSetting(double, int, int, bool)
+L000373 |         public abstract void DefaultSetting(double scannerAcc = 500000.0, int motionUpdateRate = 0, int executeLineCount = 110, bool resetPso = true); ⟦EOL⟧
+// 해설 L374: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.DefaultFigureScanSetting(int, int, bool)
+L000374 |         public abstract void DefaultFigureScanSetting(int motionUpdateRate = 100, int executeLineCount = 110, bool moveToCenter = true); ⟦EOL⟧
+// 해설 L375: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetAxis(string, string, string?)
+L000375 |         public abstract void SetAxis(string xAxis, string yAxis, string? laserAxis = null); ⟦EOL⟧
+// 해설 L376: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetStageAxis(string, string)
+L000376 |         public abstract void SetStageAxis(string xAxis, string yAxis); ⟦EOL⟧
+// 해설 L377: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetFrequency(double)
+L000377 |         public abstract void SetFrequency(double frequencyKhz); ⟦EOL⟧
+// 해설 L378: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetLaserPower(double, double, bool)
+L000378 |         public abstract void SetLaserPower(double powerPercent, double outputRate = 100.0, bool analogOutputUse = false); ⟦EOL⟧
+// 해설 L379: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetLaserPowerNoDelay(double, double)
+L000379 |         public abstract void SetLaserPowerNoDelay(double powerPercent, double outputRate = 100.0); ⟦EOL⟧
+// 해설 L380: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetPulseOnTimeLaserPower(double, double, double)
+L000380 |         public abstract void SetPulseOnTimeLaserPower(double powerPercent, double dutyPercent, double outputRate = 100.0); ⟦EOL⟧
+// 해설 L381: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetLaserMode(int)
+L000381 |         public abstract void SetLaserMode(int mode); ⟦EOL⟧
+// 해설 L382: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetLaserDelay(double, double)
+L000382 |         public abstract void SetLaserDelay(double onDelay, double offDelay); ⟦EOL⟧
+// 해설 L383: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetJumpSpeed(double)
+L000383 |         public abstract void SetJumpSpeed(double speedMeterPerSec); ⟦EOL⟧
+// 해설 L384: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetJumpSpeedRate(double, double)
+L000384 |         public abstract void SetJumpSpeedRate(double speedMeterPerSec, double rate = 1.0); ⟦EOL⟧
+// 해설 L385: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetMarkSpeed(double)
+L000385 |         public abstract void SetMarkSpeed(double speedMeterPerSec); ⟦EOL⟧
+// 해설 L386: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetStageSpeed(double, double)
+L000386 |         public abstract void SetStageSpeed(double speedX, double speedY); ⟦EOL⟧
+// 해설 L387: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetScannerAcc(double)
+L000387 |         public abstract void SetScannerAcc(double acc); ⟦EOL⟧
+// 해설 L388: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetMarkAcc(double)
+L000388 |         public abstract void SetMarkAcc(double acc); ⟦EOL⟧
+// 해설 L389: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetIFOV(bool)
+L000389 |         public abstract void SetIFOV(bool use); ⟦EOL⟧
+// 해설 L390: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetIFOVEmulatedQuadratureDivider()
+L000390 |         public abstract void SetIFOVEmulatedQuadratureDivider(); ⟦EOL⟧
+// 해설 L391: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetIFOVIO(bool)
+L000391 |         public abstract void SetIFOVIO(bool use = true); ⟦EOL⟧
+// 해설 L392: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetIFOVScaleXY()
+L000392 |         public abstract void SetIFOVScaleXY(); ⟦EOL⟧
+// 해설 L393: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetIFOVTime(long)
+L000393 |         public abstract void SetIFOVTime(long time); ⟦EOL⟧
+// 해설 L394: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetIFOVSize(double)
+L000394 |         public abstract void SetIFOVSize(double size); ⟦EOL⟧
+// 해설 L395: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetIFOVTrackingSpeed(long)
+L000395 |         public abstract void SetIFOVTrackingSpeed(long speed); ⟦EOL⟧
+// 해설 L396: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetIFOVTrackingAccel(long)
+L000396 |         public abstract void SetIFOVTrackingAccel(long acc); ⟦EOL⟧
+// 해설 L397: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetIFOVPair(string, string, bool, bool)
+L000397 |         public abstract void SetIFOVPair(string xStageAxis, string yStageAxis, bool xDirection, bool yDirection); ⟦EOL⟧
+// 해설 L398: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetIFOVSyncAxis()
+L000398 |         public abstract void SetIFOVSyncAxis(); ⟦EOL⟧
+// 해설 L399: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetMoveBlending(bool)
+L000399 |         public abstract void SetMoveBlending(bool use); ⟦EOL⟧
+// 해설 L400: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetAbsoluteMode()
+L000400 |         public abstract void SetAbsoluteMode(); ⟦EOL⟧
+// 해설 L401: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetIncrementalMode()
+L000401 |         public abstract void SetIncrementalMode(); ⟦EOL⟧
+// 해설 L402: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetWaitModeAuto()
+L000402 |         public abstract void SetWaitModeAuto(); ⟦EOL⟧
+// 해설 L403: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetMoveDelay(double, bool, bool)
+L000403 |         public abstract void SetMoveDelay(double delaySeconds, bool addTactTime = true, bool applyMinimumDelay = true); ⟦EOL⟧
+// 해설 L404: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetExecuteLineCount(int)
+L000404 |         public abstract void SetExecuteLineCount(int lineCount); ⟦EOL⟧
+// 해설 L405: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetScannerRotate(double)
+L000405 |         public abstract void SetScannerRotate(double angle); ⟦EOL⟧
+// 해설 L406: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetScannerRotate(string, double)
+L000406 |         public abstract void SetScannerRotate(string laserAxis, double angle); ⟦EOL⟧
+// 해설 L407: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetMoveUpdateRate(int)
+L000407 |         public abstract void SetMoveUpdateRate(int rate); ⟦EOL⟧
+// 해설 L408: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetCoordinatedAccelLimit(long, long)
+L000408 |         public abstract void SetCoordinatedAccelLimit(long acc, long arcAcc); ⟦EOL⟧
+// 해설 L409: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetTaskAccelLimit(long, long)
+L000409 |         public abstract void SetTaskAccelLimit(long acc, long arcAcc); ⟦EOL⟧
+// 해설 L410: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetScanTrajectoryFIRFilterX(long)
+L000410 |         public abstract void SetScanTrajectoryFIRFilterX(long delay); ⟦EOL⟧
+// 해설 L411: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetScanTrajectoryFIRFilterY(long)
+L000411 |         public abstract void SetScanTrajectoryFIRFilterY(long delay); ⟦EOL⟧
+// 해설 L412: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetStageTrajectoryFIRFilterX(long)
+L000412 |         public abstract void SetStageTrajectoryFIRFilterX(long delay); ⟦EOL⟧
+// 해설 L413: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetStageTrajectoryFIRFilterY(long)
+L000413 |         public abstract void SetStageTrajectoryFIRFilterY(long delay); ⟦EOL⟧
+// 해설 L414: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetProjection(string, double, double, double)
+L000414 |         public abstract void SetProjection(string axis, double offsetX, double offsetY, double offsetT); ⟦EOL⟧
+// 해설 L415: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetProjectionOff(string)
+L000415 |         public abstract void SetProjectionOff(string axis); ⟦EOL⟧
+// 해설 L416: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetGearing(string, string)
+L000416 |         public abstract void SetGearing(string masterAxis, string slaveAxis); ⟦EOL⟧
+// 해설 L417: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetGearingOff(string)
+L000417 |         public abstract void SetGearingOff(string slaveAxis = "AUTO"); ⟦EOL⟧
+// 해설 L418: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetSoftwareLimitSetup(bool)
+L000418 |         public abstract void SetSoftwareLimitSetup(bool use = true); ⟦EOL⟧
+// 해설 L419: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetAerotechEncoderReset(string, string)
+L000419 |         public abstract void SetAerotechEncoderReset(string axisX, string axisY); ⟦EOL⟧
+// 해설 L420: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetScanPlannerStageEncoder(string)
+L000420 |         public abstract void SetScanPlannerStageEncoder(string stageAxis); ⟦EOL⟧
+// 해설 L421: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetEmulatedQuadratureDividerX(int)
+L000421 |         public abstract void SetEmulatedQuadratureDividerX(int value); ⟦EOL⟧
+// 해설 L422: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetEmulatedQuadratureDividerY(int)
+L000422 |         public abstract void SetEmulatedQuadratureDividerY(int value); ⟦EOL⟧
+// 해설 L423: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetStageEmulatedQuadratureDivider(int, int)
+L000423 |         public abstract void SetStageEmulatedQuadratureDivider(int xValue, int yValue); ⟦EOL⟧
 // 해설 L424: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetPSO(double, double, double, double, Drilling.Common.Station.EN_AEROTECH_MODE, Drilling.Common.Station.EN_AEROTECH_PSO_MODE, double, double, int, double, bo
-L000424 |             double laserOnTime,  ⟦EOL⟧
+L000424 |         public abstract void SetPSO( ⟦EOL⟧
 // 해설 L425: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetPSO(double, double, double, double, Drilling.Common.Station.EN_AEROTECH_MODE, Drilling.Common.Station.EN_AEROTECH_PSO_MODE, double, double, int, double, bo
-L000425 |             double delay,  ⟦EOL⟧
+L000425 |             double pulseDistance,  ⟦EOL⟧
 // 해설 L426: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetPSO(double, double, double, double, Drilling.Common.Station.EN_AEROTECH_MODE, Drilling.Common.Station.EN_AEROTECH_PSO_MODE, double, double, int, double, bo
-L000426 |             EN_AEROTECH_MODE mode,  ⟦EOL⟧
+L000426 |             double totalTime,  ⟦EOL⟧
 // 해설 L427: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetPSO(double, double, double, double, Drilling.Common.Station.EN_AEROTECH_MODE, Drilling.Common.Station.EN_AEROTECH_PSO_MODE, double, double, int, double, bo
-L000427 |             EN_AEROTECH_PSO_MODE psoMode,  ⟦EOL⟧
+L000427 |             double laserOnTime,  ⟦EOL⟧
 // 해설 L428: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetPSO(double, double, double, double, Drilling.Common.Station.EN_AEROTECH_MODE, Drilling.Common.Station.EN_AEROTECH_PSO_MODE, double, double, int, double, bo
-L000428 |             double frequencyKhz,  ⟦EOL⟧
+L000428 |             double delay,  ⟦EOL⟧
 // 해설 L429: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetPSO(double, double, double, double, Drilling.Common.Station.EN_AEROTECH_MODE, Drilling.Common.Station.EN_AEROTECH_PSO_MODE, double, double, int, double, bo
-L000429 |             double powerPercent,  ⟦EOL⟧
+L000429 |             EN_AEROTECH_MODE mode,  ⟦EOL⟧
 // 해설 L430: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetPSO(double, double, double, double, Drilling.Common.Station.EN_AEROTECH_MODE, Drilling.Common.Station.EN_AEROTECH_PSO_MODE, double, double, int, double, bo
-L000430 |             int windowMaskDirection,  ⟦EOL⟧
+L000430 |             EN_AEROTECH_PSO_MODE psoMode,  ⟦EOL⟧
 // 해설 L431: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetPSO(double, double, double, double, Drilling.Common.Station.EN_AEROTECH_MODE, Drilling.Common.Station.EN_AEROTECH_PSO_MODE, double, double, int, double, bo
-L000431 |             double markSpeed,  ⟦EOL⟧
+L000431 |             double frequencyKhz,  ⟦EOL⟧
 // 해설 L432: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetPSO(double, double, double, double, Drilling.Common.Station.EN_AEROTECH_MODE, Drilling.Common.Station.EN_AEROTECH_PSO_MODE, double, double, int, double, bo
-L000432 |             bool manual = false ⟦EOL⟧
+L000432 |             double powerPercent,  ⟦EOL⟧
 // 해설 L433: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetPSO(double, double, double, double, Drilling.Common.Station.EN_AEROTECH_MODE, Drilling.Common.Station.EN_AEROTECH_PSO_MODE, double, double, int, double, bo
-L000433 |         ); ⟦EOL⟧
-// 해설 L434: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetPSODistance(double)
-L000434 |         public abstract void SetPSODistance(double pulseDistance); ⟦EOL⟧
-// 해설 L435: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetPSOOnOff(bool)
-L000435 |         public abstract void SetPSOOnOff(bool on); ⟦EOL⟧
-// 해설 L436: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetPSOChangePower(double, double)
-L000436 |         public abstract void SetPSOChangePower(double frequencyKhz, double powerPercent); ⟦EOL⟧
-// 해설 L437: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetPSOFire(double, double, int, double, Drilling.Common.Station.EN_AEROTECH_MODE)
-L000437 |         public abstract void SetPSOFire(double totalTime, double laserOnTime, int count, double delay, EN_AEROTECH_MODE mode); ⟦EOL⟧
-// 해설 L438: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetPSOLaserWindowMask(bool, double, double)
-L000438 |         public abstract void SetPSOLaserWindowMask(bool on, double windowStartRange = 0, double windowEndRange = 0); ⟦EOL⟧
-// 해설 L439: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.DeclareEncoderVariable(string, bool)
-L000439 |         public abstract void DeclareEncoderVariable(string axis = "", bool useFeedback = false); ⟦EOL⟧
-// 해설 L440: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.InitDeclareVariable()
-L000440 |         public abstract void InitDeclareVariable(); ⟦EOL⟧
-// 해설 L441: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.InitDeclareVariableIFOV()
-L000441 |         public abstract void InitDeclareVariableIFOV(); ⟦EOL⟧
-// 해설 L442: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetWaitForEncoder(string, double, bool)
-L000442 |         public abstract void SetWaitForEncoder(string axis, double position, bool directionPlus = true); ⟦EOL⟧
-// 해설 L443: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetWaitForEncoder(string, bool, double, double, double)
-L000443 |         public abstract void SetWaitForEncoder(string axis, bool directionPlus, double position, double limit, double encoderScale = 1.0); ⟦EOL⟧
-// 해설 L444: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetWaitForEncoder2Axis(string, string, bool, double, double, double, double)
-L000444 |         public abstract void SetWaitForEncoder2Axis(string axisX, string axisY, bool inToOut, double posX, double posY, double limitX, double limitY); ⟦EOL⟧
-// 해설 L445: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetWaitForStartAxis2(string, string, bool, double, double, double, double)
-L000445 |         public abstract void SetWaitForStartAxis2(string axisX, string axisY, bool inToOut, double posX, double posY, double limitX, double limitY); ⟦EOL⟧
-// 해설 L446: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetEncoderScaleFactor(string, string, int)
-L000446 |         public abstract void SetEncoderScaleFactor(string galvoAxis, string encoderAxis, int scale); ⟦EOL⟧
-// 해설 L447: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetEncoderScaleFactor(string, string, bool)
-L000447 |         public abstract void SetEncoderScaleFactor(string galvoAxis, string encoderAxis, bool directionPlus); ⟦EOL⟧
-// 해설 L448: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetEncoderScaleFactor(string, string, double, double, bool)
-L000448 |         public abstract void SetEncoderScaleFactor(string galvoAxis, string encoderAxis, double encoderX, double encoderY, bool directionPlus); ⟦EOL⟧
-// 해설 L449: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetEncoderScaleFactorByPrimaryDivider(string, string, bool)
-L000449 |         public abstract void SetEncoderScaleFactorByPrimaryDivider(string galvoAxis, string encoderAxis, bool directionPlus); ⟦EOL⟧
-// 해설 L450: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.InitEncoderCount(string)
-L000450 |         public abstract void InitEncoderCount(string galvoAxis); ⟦EOL⟧
-// 해설 L451: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.EncoderNotFeedback(string)
-L000451 |         public abstract void EncoderNotFeedback(string axis); ⟦EOL⟧
-// 해설 L452: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.ReleaseEncoderScaleFactor(string)
-L000452 |         public abstract void ReleaseEncoderScaleFactor(string galvoAxis); ⟦EOL⟧
-// 해설 L453: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.LaserAuto()
-L000453 |         public abstract void LaserAuto(); ⟦EOL⟧
-// 해설 L454: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.LaserOn()
-L000454 |         public abstract void LaserOn(); ⟦EOL⟧
-// 해설 L455: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.LaserOff()
-L000455 |         public abstract void LaserOff(); ⟦EOL⟧
-// 해설 L456: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.PsoLaserControl(bool, bool)
-L000456 |         public abstract void PsoLaserControl(bool on, bool manual = false); ⟦EOL⟧
-// 해설 L457: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.LaserFire(bool)
-L000457 |         public abstract void LaserFire(bool on); ⟦EOL⟧
-// 해설 L458: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.Jump(double, double)
-L000458 |         public abstract void Jump(double x, double y); ⟦EOL⟧
-// 해설 L459: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.Mark(double, double)
-L000459 |         public abstract void Mark(double x, double y); ⟦EOL⟧
-// 해설 L460: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.GCodeMove(double, double)
-L000460 |         public abstract void GCodeMove(double x, double y); ⟦EOL⟧
-// 해설 L461: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.JumpRel(double, double)
-L000461 |         public abstract void JumpRel(double x, double y); ⟦EOL⟧
-// 해설 L462: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.MarkRel(double, double)
-L000462 |         public abstract void MarkRel(double x, double y); ⟦EOL⟧
-// 해설 L463: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.Arc(double, double, double, double, double, double, double)
-L000463 |         public abstract void Arc(double startX, double startY, double endX, double endY, double centerX, double centerY, double angle); ⟦EOL⟧
-// 해설 L464: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.JumpLinear(double, double)
-L000464 |         public abstract void JumpLinear(double x, double y); ⟦EOL⟧
-// 해설 L465: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.WaitMoveDone()
-L000465 |         public abstract void WaitMoveDone(); ⟦EOL⟧
-// 해설 L466: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.Dwell(double)
-L000466 |         public abstract void Dwell(double delay); ⟦EOL⟧
-// 해설 L467: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.EnableAxisPair()
-L000467 |         public abstract void EnableAxisPair(); ⟦EOL⟧
-// 해설 L468: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.DisableAxisPair()
-L000468 |         public abstract void DisableAxisPair(); ⟦EOL⟧
-// 해설 L469: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.FaultAckAxisPair()
-L000469 |         public abstract void FaultAckAxisPair(); ⟦EOL⟧
-// 해설 L470: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.HomeAxisPair()
-L000470 |         public abstract void HomeAxisPair(); ⟦EOL⟧
-// 해설 L471: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.OffsetClearAxisPair()
-L000471 |         public abstract void OffsetClearAxisPair(); ⟦EOL⟧
-// 해설 L472: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.OffsetSetAxisPair(double, double)
-L000472 |         public abstract void OffsetSetAxisPair(double x, double y); ⟦EOL⟧
-// 해설 L473: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetSignalLogTrigger(bool)
-L000473 |         public abstract void SetSignalLogTrigger(bool use); ⟦EOL⟧
-// 해설 L474: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.ProgramStart()
-L000474 |         public abstract void ProgramStart(); ⟦EOL⟧
-// 해설 L475: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.ProgramEnd()
-L000475 |         public abstract void ProgramEnd(); ⟦EOL⟧
-// 해설 L476: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.BufferedEnd()
-L000476 |         public abstract void BufferedEnd(); ⟦EOL⟧
-// 해설 L477: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.WaitInpos()
-L000477 |         public abstract void WaitInpos(); ⟦EOL⟧
-// 해설 L478: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetHomePos()
-L000478 |         public abstract void SetHomePos(); ⟦EOL⟧
-// 해설 L479: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetGalvoPosZero()
-L000479 |         public abstract void SetGalvoPosZero(); ⟦EOL⟧
-// 해설 L480: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.End(bool)
-L000480 |         public abstract void End(bool bufferedRun = false); ⟦EOL⟧
-// 해설 L481: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.ST_SCRIPT_BUILD_RESULT Drilling.Common.Station.CAutomation1ScriptBase.Save(System.Threading.CancellationToken)
-L000481 |         public abstract ST_SCRIPT_BUILD_RESULT Save(CancellationToken cancellationToken = default); ⟦EOL⟧
-// 해설 L482: 구문 블록 경계입니다.
-L000482 |     } ⟦EOL⟧
-L000483 |  ⟦EOL⟧
-// 해설 L484: 타입의 구조/상속 선언입니다: public abstract class CAutomationScriptFileBase
-L000484 |     public abstract class CAutomationScriptFileBase ⟦EOL⟧
+L000433 |             int windowMaskDirection,  ⟦EOL⟧
+// 해설 L434: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetPSO(double, double, double, double, Drilling.Common.Station.EN_AEROTECH_MODE, Drilling.Common.Station.EN_AEROTECH_PSO_MODE, double, double, int, double, bo
+L000434 |             double markSpeed,  ⟦EOL⟧
+// 해설 L435: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetPSO(double, double, double, double, Drilling.Common.Station.EN_AEROTECH_MODE, Drilling.Common.Station.EN_AEROTECH_PSO_MODE, double, double, int, double, bo
+L000435 |             bool manual = false ⟦EOL⟧
+// 해설 L436: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetPSO(double, double, double, double, Drilling.Common.Station.EN_AEROTECH_MODE, Drilling.Common.Station.EN_AEROTECH_PSO_MODE, double, double, int, double, bo
+L000436 |         ); ⟦EOL⟧
+// 해설 L437: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetPSODistance(double)
+L000437 |         public abstract void SetPSODistance(double pulseDistance); ⟦EOL⟧
+// 해설 L438: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetPSOOnOff(bool)
+L000438 |         public abstract void SetPSOOnOff(bool on); ⟦EOL⟧
+// 해설 L439: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetPSOChangePower(double, double)
+L000439 |         public abstract void SetPSOChangePower(double frequencyKhz, double powerPercent); ⟦EOL⟧
+// 해설 L440: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetPSOFire(double, double, int, double, Drilling.Common.Station.EN_AEROTECH_MODE)
+L000440 |         public abstract void SetPSOFire(double totalTime, double laserOnTime, int count, double delay, EN_AEROTECH_MODE mode); ⟦EOL⟧
+// 해설 L441: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetPSOLaserWindowMask(bool, double, double)
+L000441 |         public abstract void SetPSOLaserWindowMask(bool on, double windowStartRange = 0, double windowEndRange = 0); ⟦EOL⟧
+// 해설 L442: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.DeclareEncoderVariable(string, bool)
+L000442 |         public abstract void DeclareEncoderVariable(string axis = "", bool useFeedback = false); ⟦EOL⟧
+// 해설 L443: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.InitDeclareVariable()
+L000443 |         public abstract void InitDeclareVariable(); ⟦EOL⟧
+// 해설 L444: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.InitDeclareVariableIFOV()
+L000444 |         public abstract void InitDeclareVariableIFOV(); ⟦EOL⟧
+// 해설 L445: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetWaitForEncoder(string, double, bool)
+L000445 |         public abstract void SetWaitForEncoder(string axis, double position, bool directionPlus = true); ⟦EOL⟧
+// 해설 L446: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetWaitForEncoder(string, bool, double, double, double)
+L000446 |         public abstract void SetWaitForEncoder(string axis, bool directionPlus, double position, double limit, double encoderScale = 1.0); ⟦EOL⟧
+// 해설 L447: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetWaitForEncoder2Axis(string, string, bool, double, double, double, double)
+L000447 |         public abstract void SetWaitForEncoder2Axis(string axisX, string axisY, bool inToOut, double posX, double posY, double limitX, double limitY); ⟦EOL⟧
+// 해설 L448: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetWaitForStartAxis2(string, string, bool, double, double, double, double)
+L000448 |         public abstract void SetWaitForStartAxis2(string axisX, string axisY, bool inToOut, double posX, double posY, double limitX, double limitY); ⟦EOL⟧
+// 해설 L449: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetEncoderScaleFactor(string, string, int)
+L000449 |         public abstract void SetEncoderScaleFactor(string galvoAxis, string encoderAxis, int scale); ⟦EOL⟧
+// 해설 L450: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetEncoderScaleFactor(string, string, bool)
+L000450 |         public abstract void SetEncoderScaleFactor(string galvoAxis, string encoderAxis, bool directionPlus); ⟦EOL⟧
+// 해설 L451: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetEncoderScaleFactor(string, string, double, double, bool)
+L000451 |         public abstract void SetEncoderScaleFactor(string galvoAxis, string encoderAxis, double encoderX, double encoderY, bool directionPlus); ⟦EOL⟧
+// 해설 L452: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetEncoderScaleFactorByPrimaryDivider(string, string, bool)
+L000452 |         public abstract void SetEncoderScaleFactorByPrimaryDivider(string galvoAxis, string encoderAxis, bool directionPlus); ⟦EOL⟧
+// 해설 L453: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.InitEncoderCount(string)
+L000453 |         public abstract void InitEncoderCount(string galvoAxis); ⟦EOL⟧
+// 해설 L454: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.EncoderNotFeedback(string)
+L000454 |         public abstract void EncoderNotFeedback(string axis); ⟦EOL⟧
+// 해설 L455: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.ReleaseEncoderScaleFactor(string)
+L000455 |         public abstract void ReleaseEncoderScaleFactor(string galvoAxis); ⟦EOL⟧
+// 해설 L456: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.LaserAuto()
+L000456 |         public abstract void LaserAuto(); ⟦EOL⟧
+// 해설 L457: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.LaserOn()
+L000457 |         public abstract void LaserOn(); ⟦EOL⟧
+// 해설 L458: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.LaserOff()
+L000458 |         public abstract void LaserOff(); ⟦EOL⟧
+// 해설 L459: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.PsoLaserControl(bool, bool)
+L000459 |         public abstract void PsoLaserControl(bool on, bool manual = false); ⟦EOL⟧
+// 해설 L460: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.LaserFire(bool)
+L000460 |         public abstract void LaserFire(bool on); ⟦EOL⟧
+// 해설 L461: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.Jump(double, double)
+L000461 |         public abstract void Jump(double x, double y); ⟦EOL⟧
+// 해설 L462: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.Mark(double, double)
+L000462 |         public abstract void Mark(double x, double y); ⟦EOL⟧
+// 해설 L463: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.GCodeMove(double, double)
+L000463 |         public abstract void GCodeMove(double x, double y); ⟦EOL⟧
+// 해설 L464: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.JumpRel(double, double)
+L000464 |         public abstract void JumpRel(double x, double y); ⟦EOL⟧
+// 해설 L465: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.MarkRel(double, double)
+L000465 |         public abstract void MarkRel(double x, double y); ⟦EOL⟧
+// 해설 L466: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.Arc(double, double, double, double, double, double, double)
+L000466 |         public abstract void Arc(double startX, double startY, double endX, double endY, double centerX, double centerY, double angle); ⟦EOL⟧
+// 해설 L467: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.JumpLinear(double, double)
+L000467 |         public abstract void JumpLinear(double x, double y); ⟦EOL⟧
+// 해설 L468: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.WaitMoveDone()
+L000468 |         public abstract void WaitMoveDone(); ⟦EOL⟧
+// 해설 L469: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.Dwell(double)
+L000469 |         public abstract void Dwell(double delay); ⟦EOL⟧
+// 해설 L470: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.EnableAxisPair()
+L000470 |         public abstract void EnableAxisPair(); ⟦EOL⟧
+// 해설 L471: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.DisableAxisPair()
+L000471 |         public abstract void DisableAxisPair(); ⟦EOL⟧
+// 해설 L472: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.FaultAckAxisPair()
+L000472 |         public abstract void FaultAckAxisPair(); ⟦EOL⟧
+// 해설 L473: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.HomeAxisPair()
+L000473 |         public abstract void HomeAxisPair(); ⟦EOL⟧
+// 해설 L474: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.OffsetClearAxisPair()
+L000474 |         public abstract void OffsetClearAxisPair(); ⟦EOL⟧
+// 해설 L475: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.OffsetSetAxisPair(double, double)
+L000475 |         public abstract void OffsetSetAxisPair(double x, double y); ⟦EOL⟧
+// 해설 L476: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetSignalLogTrigger(bool)
+L000476 |         public abstract void SetSignalLogTrigger(bool use); ⟦EOL⟧
+// 해설 L477: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.ProgramStart()
+L000477 |         public abstract void ProgramStart(); ⟦EOL⟧
+// 해설 L478: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.ProgramEnd()
+L000478 |         public abstract void ProgramEnd(); ⟦EOL⟧
+// 해설 L479: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.BufferedEnd()
+L000479 |         public abstract void BufferedEnd(); ⟦EOL⟧
+// 해설 L480: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.WaitInpos()
+L000480 |         public abstract void WaitInpos(); ⟦EOL⟧
+// 해설 L481: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetHomePos()
+L000481 |         public abstract void SetHomePos(); ⟦EOL⟧
+// 해설 L482: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.SetGalvoPosZero()
+L000482 |         public abstract void SetGalvoPosZero(); ⟦EOL⟧
+// 해설 L483: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CAutomation1ScriptBase.End(bool)
+L000483 |         public abstract void End(bool bufferedRun = false); ⟦EOL⟧
+// 해설 L484: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.ST_SCRIPT_BUILD_RESULT Drilling.Common.Station.CAutomation1ScriptBase.Save(System.Threading.CancellationToken)
+L000484 |         public abstract ST_SCRIPT_BUILD_RESULT Save(CancellationToken cancellationToken = default); ⟦EOL⟧
 // 해설 L485: 구문 블록 경계입니다.
-L000485 |     { ⟦EOL⟧
-// 해설 L486: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Station.CAutomationScriptFileBase.ScriptFileName
-L000486 |         public abstract string ScriptFileName { get; } ⟦EOL⟧
-L000487 |  ⟦EOL⟧
-// 해설 L488: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.CAutomation1ScriptBase Drilling.Common.Station.CAutomationScriptFileBase.Create(string?)
-L000488 |         public abstract CAutomation1ScriptBase Create(string? fileName = null); ⟦EOL⟧
-// 해설 L489: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.ST_SCRIPT_BUILD_RESULT Drilling.Common.Station.CAutomationScriptFileBase.Build(Drilling.Common.Station.ST_PROCESS_MODEL, System.Threading.CancellationToken)
-L000489 |         public abstract ST_SCRIPT_BUILD_RESULT Build(ST_PROCESS_MODEL processModel, CancellationToken cancellationToken = default); ⟦EOL⟧
-// 해설 L490: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.ST_SCRIPT_BUILD_RESULT Drilling.Common.Station.CAutomationScriptFileBase.Build(Drilling.Common.Station.ST_PROCESS_MODEL, string, System.Threading.CancellationToken)
-L000490 |         public abstract ST_SCRIPT_BUILD_RESULT Build(ST_PROCESS_MODEL processModel, string subDirectoryName, CancellationToken cancellationToken = default); ⟦EOL⟧
-// 해설 L491: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.ST_SCRIPT_BUILD_RESULT Drilling.Common.Station.CAutomationScriptFileBase.LoadLatest(Drilling.Common.Station.ST_PROCESS_MODEL, string, System.Threading.CancellationToken)
-L000491 |         public abstract ST_SCRIPT_BUILD_RESULT LoadLatest(ST_PROCESS_MODEL processModel, string subDirectoryName, CancellationToken cancellationToken = default); ⟦EOL⟧
-// 해설 L492: 구문 블록 경계입니다.
-L000492 |     } ⟦EOL⟧
-L000493 |  ⟦EOL⟧
-// 해설 L494: 타입의 구조/상속 선언입니다: public sealed record ST_STATION_PROCESS_STATUS(
-L000494 |     public sealed record ST_STATION_PROCESS_STATUS( ⟦EOL⟧
-// 해설 L495: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000495 |         ST_PROCESS_MODEL? ProcessModel,  ⟦EOL⟧
-// 해설 L496: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000496 |         IReadOnlyList<ST_HEAD_PREVIEW_DATA> HeadPreviews,  ⟦EOL⟧
-// 해설 L497: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000497 |         EN_SCRIPT_STATUS ScriptStatus,  ⟦EOL⟧
+L000485 |     } ⟦EOL⟧
+L000486 |  ⟦EOL⟧
+// 해설 L487: 타입의 구조/상속 선언입니다: public abstract class CAutomationScriptFileBase
+L000487 |     public abstract class CAutomationScriptFileBase ⟦EOL⟧
+// 해설 L488: 구문 블록 경계입니다.
+L000488 |     { ⟦EOL⟧
+// 해설 L489: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Station.CAutomationScriptFileBase.ScriptFileName
+L000489 |         public abstract string ScriptFileName { get; } ⟦EOL⟧
+L000490 |  ⟦EOL⟧
+// 해설 L491: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.CAutomation1ScriptBase Drilling.Common.Station.CAutomationScriptFileBase.Create(string?)
+L000491 |         public abstract CAutomation1ScriptBase Create(string? fileName = null); ⟦EOL⟧
+// 해설 L492: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.ST_SCRIPT_BUILD_RESULT Drilling.Common.Station.CAutomationScriptFileBase.Build(Drilling.Common.Station.ST_PROCESS_MODEL, System.Threading.CancellationToken)
+L000492 |         public abstract ST_SCRIPT_BUILD_RESULT Build(ST_PROCESS_MODEL processModel, CancellationToken cancellationToken = default); ⟦EOL⟧
+// 해설 L493: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.ST_SCRIPT_BUILD_RESULT Drilling.Common.Station.CAutomationScriptFileBase.Build(Drilling.Common.Station.ST_PROCESS_MODEL, string, System.Threading.CancellationToken)
+L000493 |         public abstract ST_SCRIPT_BUILD_RESULT Build(ST_PROCESS_MODEL processModel, string subDirectoryName, CancellationToken cancellationToken = default); ⟦EOL⟧
+// 해설 L494: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.ST_SCRIPT_BUILD_RESULT Drilling.Common.Station.CAutomationScriptFileBase.LoadLatest(Drilling.Common.Station.ST_PROCESS_MODEL, string, System.Threading.CancellationToken)
+L000494 |         public abstract ST_SCRIPT_BUILD_RESULT LoadLatest(ST_PROCESS_MODEL processModel, string subDirectoryName, CancellationToken cancellationToken = default); ⟦EOL⟧
+// 해설 L495: 구문 블록 경계입니다.
+L000495 |     } ⟦EOL⟧
+L000496 |  ⟦EOL⟧
+// 해설 L497: 타입의 구조/상속 선언입니다: public sealed record ST_STATION_PROCESS_STATUS(
+L000497 |     public sealed record ST_STATION_PROCESS_STATUS( ⟦EOL⟧
 // 해설 L498: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000498 |         EN_PROCESS_STEP ProcessStep,  ⟦EOL⟧
+L000498 |         ST_PROCESS_MODEL? ProcessModel,  ⟦EOL⟧
 // 해설 L499: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000499 |         ST_PROCESS_RESULT? Result,  ⟦EOL⟧
+L000499 |         IReadOnlyList<ST_HEAD_PREVIEW_DATA> HeadPreviews,  ⟦EOL⟧
 // 해설 L500: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000500 |         IReadOnlyList<ST_PROCESS_DISPLAY_ITEM> ProcessSequence,  ⟦EOL⟧
+L000500 |         EN_SCRIPT_STATUS ScriptStatus,  ⟦EOL⟧
 // 해설 L501: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000501 |         IReadOnlyList<ST_PROCESS_DISPLAY_ITEM> CurrentStepDetails,  ⟦EOL⟧
+L000501 |         EN_PROCESS_STEP ProcessStep,  ⟦EOL⟧
 // 해설 L502: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000502 |         IReadOnlyList<ST_PROCESS_DISPLAY_ITEM> ProcessSummary,  ⟦EOL⟧
+L000502 |         ST_PROCESS_RESULT? Result,  ⟦EOL⟧
 // 해설 L503: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000503 |         IReadOnlyList<ST_PROCESS_LOG_ITEM> ProcessLogs,  ⟦EOL⟧
+L000503 |         IReadOnlyList<ST_PROCESS_DISPLAY_ITEM> ProcessSequence,  ⟦EOL⟧
 // 해설 L504: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000504 |         IReadOnlyList<ST_PROCESS_DISPLAY_ITEM> ScriptStatusItems,  ⟦EOL⟧
+L000504 |         IReadOnlyList<ST_PROCESS_DISPLAY_ITEM> CurrentStepDetails,  ⟦EOL⟧
 // 해설 L505: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000505 |         IReadOnlyList<ST_PROCESS_DISPLAY_ITEM> ScriptLifecycleItems,  ⟦EOL⟧
+L000505 |         IReadOnlyList<ST_PROCESS_DISPLAY_ITEM> ProcessSummary,  ⟦EOL⟧
 // 해설 L506: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000506 |         IReadOnlyList<ST_INTERLOCK_ITEM> InterlockItems,  ⟦EOL⟧
+L000506 |         IReadOnlyList<ST_PROCESS_LOG_ITEM> ProcessLogs,  ⟦EOL⟧
 // 해설 L507: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000507 |         ST_PROCESS_STATISTICS Statistics ⟦EOL⟧
+L000507 |         IReadOnlyList<ST_PROCESS_DISPLAY_ITEM> ScriptStatusItems,  ⟦EOL⟧
 // 해설 L508: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000508 |     ) ⟦EOL⟧
-// 해설 L509: 구문 블록 경계입니다.
-L000509 |     { ⟦EOL⟧
-// 해설 L510: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<string, ST_SEQUENCE_ACTION_STATUS>()
-L000510 |         public IReadOnlyDictionary<string, ST_SEQUENCE_ACTION_STATUS> SequenceActions { get; init; } = new Dictionary<string, ST_SEQUENCE_ACTION_STATUS>(); ⟦EOL⟧
-// 해설 L511: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.ST_STAGE_REQUEST_STATUS? Drilling.Common.Station.ST_STATION_PROCESS_STATUS.StageRequest
-L000511 |         public ST_STAGE_REQUEST_STATUS? StageRequest { get; init; } ⟦EOL⟧
-// 해설 L512: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.ST_ZERO_LINE_PREWAIT_STATUS? Drilling.Common.Station.ST_STATION_PROCESS_STATUS.ZeroLinePrewait
-L000512 |         public ST_ZERO_LINE_PREWAIT_STATUS? ZeroLinePrewait { get; init; } ⟦EOL⟧
-// 해설 L513: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_ZERO_LINE_CYCLE_STATUS? Drilling.Common.Station.ST_STATION_PROCESS_STATUS.ZeroLine
-L000513 |         public Review.ST_ZERO_LINE_CYCLE_STATUS? ZeroLine { get; init; } ⟦EOL⟧
-// 해설 L514: 구문 블록 경계입니다.
-L000514 |     } ⟦EOL⟧
-L000515 |  ⟦EOL⟧
-// 해설 L516: 타입의 구조/상속 선언입니다: public sealed record ST_STATION_STATUS(
-L000516 |     public sealed record ST_STATION_STATUS( ⟦EOL⟧
-// 해설 L517: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000517 |         EN_STATION_ID StationId,  ⟦EOL⟧
-// 해설 L518: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000518 |         string StationName,  ⟦EOL⟧
-// 해설 L519: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000519 |         EN_STATION_STATE State,  ⟦EOL⟧
+L000508 |         IReadOnlyList<ST_PROCESS_DISPLAY_ITEM> ScriptLifecycleItems,  ⟦EOL⟧
+// 해설 L509: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000509 |         IReadOnlyList<ST_INTERLOCK_ITEM> InterlockItems,  ⟦EOL⟧
+// 해설 L510: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000510 |         ST_PROCESS_STATISTICS Statistics ⟦EOL⟧
+// 해설 L511: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000511 |     ) ⟦EOL⟧
+// 해설 L512: 구문 블록 경계입니다.
+L000512 |     { ⟦EOL⟧
+// 해설 L513: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<string, ST_SEQUENCE_ACTION_STATUS>()
+L000513 |         public IReadOnlyDictionary<string, ST_SEQUENCE_ACTION_STATUS> SequenceActions { get; init; } = new Dictionary<string, ST_SEQUENCE_ACTION_STATUS>(); ⟦EOL⟧
+// 해설 L514: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.ST_STAGE_REQUEST_STATUS? Drilling.Common.Station.ST_STATION_PROCESS_STATUS.StageRequest
+L000514 |         public ST_STAGE_REQUEST_STATUS? StageRequest { get; init; } ⟦EOL⟧
+// 해설 L515: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.ST_ZERO_LINE_PREWAIT_STATUS? Drilling.Common.Station.ST_STATION_PROCESS_STATUS.ZeroLinePrewait
+L000515 |         public ST_ZERO_LINE_PREWAIT_STATUS? ZeroLinePrewait { get; init; } ⟦EOL⟧
+// 해설 L516: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_ZERO_LINE_CYCLE_STATUS? Drilling.Common.Station.ST_STATION_PROCESS_STATUS.ZeroLine
+L000516 |         public Review.ST_ZERO_LINE_CYCLE_STATUS? ZeroLine { get; init; } ⟦EOL⟧
+// 해설 L517: 구문 블록 경계입니다.
+L000517 |     } ⟦EOL⟧
+L000518 |  ⟦EOL⟧
+// 해설 L519: 타입의 구조/상속 선언입니다: public sealed record ST_STATION_STATUS(
+L000519 |     public sealed record ST_STATION_STATUS( ⟦EOL⟧
 // 해설 L520: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000520 |         EN_PROCESS_STEP ProcessStep,  ⟦EOL⟧
+L000520 |         EN_STATION_ID StationId,  ⟦EOL⟧
 // 해설 L521: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000521 |         EN_SCRIPT_STATUS ScriptStatus,  ⟦EOL⟧
+L000521 |         string StationName,  ⟦EOL⟧
 // 해설 L522: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000522 |         string LastMessage,  ⟦EOL⟧
+L000522 |         EN_STATION_STATE State,  ⟦EOL⟧
 // 해설 L523: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000523 |         DateTimeOffset ChangedAt ⟦EOL⟧
+L000523 |         EN_PROCESS_STEP ProcessStep,  ⟦EOL⟧
 // 해설 L524: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000524 |     ) ⟦EOL⟧
-// 해설 L525: 구문 블록 경계입니다.
-L000525 |     { ⟦EOL⟧
-// 해설 L526: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.EN_STATION_SEQUENCE? Drilling.Common.Station.ST_STATION_STATUS.ExplicitSequenceState
-L000526 |         public EN_STATION_SEQUENCE? ExplicitSequenceState { get; init; } ⟦EOL⟧
-// 해설 L527: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.EN_PROCESS_STEP? Drilling.Common.Station.ST_STATION_STATUS.ExplicitSequenceProcessStep
-L000527 |         public EN_PROCESS_STEP? ExplicitSequenceProcessStep { get; init; } ⟦EOL⟧
-L000528 |  ⟦EOL⟧
-// 해설 L529: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.EN_STATION_SEQUENCE Drilling.Common.Station.ST_STATION_STATUS.SequenceState
-L000529 |         public EN_STATION_SEQUENCE SequenceState ⟦EOL⟧
-// 해설 L530: 구문 블록 경계입니다 · 소속 SequenceState.
-L000530 |         { ⟦EOL⟧
-// 해설 L531: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.EN_STATION_SEQUENCE Drilling.Common.Station.ST_STATION_STATUS.SequenceState.get
-L000531 |             get ⟦EOL⟧
-// 해설 L532: 구문 블록 경계입니다 · 소속 get_SequenceState.
-L000532 |             { ⟦EOL⟧
-// 해설 L533: 함수·델리게이트 또는 객체 생성자를 호출합니다: ResolveSequenceState(ProcessStep) / 조건에 따라 결과식을 선택합니다: ExplicitSequenceState is { } sequenceState && ExplicitSequenceProcessStep == ProcessStep ? sequenceState : ResolveSequenceState(ProcessStep) / 호출자에게 값 또는 제어를 반환합니다: return ExplicitSequenceState is { } sequenceState && ExplicitSequenceProcessStep == ProcessStep ? sequenceState : ResolveSequenceState(ProcessStep);
-L000533 |                 return ExplicitSequenceState is { } sequenceState && ExplicitSequenceProcessStep == ProcessStep ? sequenceState : ResolveSequenceState(ProcessStep); ⟦EOL⟧
-// 해설 L534: 구문 블록 경계입니다 · 소속 get_SequenceState.
-L000534 |             } ⟦EOL⟧
-// 해설 L535: 구문 블록 경계입니다 · 소속 SequenceState.
-L000535 |         } ⟦EOL⟧
-L000536 |  ⟦EOL⟧
-// 해설 L537: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.ST_STATION_STATUS Drilling.Common.Station.ST_STATION_STATUS.WithSequenceState(Drilling.Common.Station.EN_STATION_SEQUENCE?)
-L000537 |         public ST_STATION_STATUS WithSequenceState(EN_STATION_SEQUENCE? sequenceState) ⟦EOL⟧
-// 해설 L538: 구문 블록 경계입니다 · 소속 WithSequenceState.
-L000538 |         { ⟦EOL⟧
-// 해설 L539: 함수·델리게이트 또는 객체 생성자를 호출합니다: ResolveSequenceState(ProcessStep) / 조건에 따라 분기합니다: if (sequenceState is null || sequenceState == ResolveSequenceState(ProcessStep))
-L000539 |             if (sequenceState is null || sequenceState == ResolveSequenceState(ProcessStep)) ⟦EOL⟧
-// 해설 L540: 구문 블록 경계입니다 · 소속 WithSequenceState.
-L000540 |             { ⟦EOL⟧
-// 해설 L541: 호출자에게 값 또는 제어를 반환합니다: return this with { ExplicitSequenceState = null, ExplicitSequenceProcessStep = null };
-L000541 |                 return this with ⟦EOL⟧
-// 해설 L542: 구문 블록 경계입니다 · 소속 WithSequenceState.
-L000542 |                 { ⟦EOL⟧
-// 해설 L543: 값을 대상에 대입합니다: ExplicitSequenceState = null
-L000543 |                     ExplicitSequenceState = null, ⟦EOL⟧
-// 해설 L544: 값을 대상에 대입합니다: ExplicitSequenceProcessStep = null
-L000544 |                     ExplicitSequenceProcessStep = null ⟦EOL⟧
+L000524 |         EN_SCRIPT_STATUS ScriptStatus,  ⟦EOL⟧
+// 해설 L525: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000525 |         string LastMessage,  ⟦EOL⟧
+// 해설 L526: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000526 |         DateTimeOffset ChangedAt ⟦EOL⟧
+// 해설 L527: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000527 |     ) ⟦EOL⟧
+// 해설 L528: 구문 블록 경계입니다.
+L000528 |     { ⟦EOL⟧
+// 해설 L529: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.EN_STATION_SEQUENCE? Drilling.Common.Station.ST_STATION_STATUS.ExplicitSequenceState
+L000529 |         public EN_STATION_SEQUENCE? ExplicitSequenceState { get; init; } ⟦EOL⟧
+// 해설 L530: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.EN_PROCESS_STEP? Drilling.Common.Station.ST_STATION_STATUS.ExplicitSequenceProcessStep
+L000530 |         public EN_PROCESS_STEP? ExplicitSequenceProcessStep { get; init; } ⟦EOL⟧
+L000531 |  ⟦EOL⟧
+// 해설 L532: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.EN_STATION_SEQUENCE Drilling.Common.Station.ST_STATION_STATUS.SequenceState
+L000532 |         public EN_STATION_SEQUENCE SequenceState ⟦EOL⟧
+// 해설 L533: 구문 블록 경계입니다 · 소속 SequenceState.
+L000533 |         { ⟦EOL⟧
+// 해설 L534: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.EN_STATION_SEQUENCE Drilling.Common.Station.ST_STATION_STATUS.SequenceState.get
+L000534 |             get ⟦EOL⟧
+// 해설 L535: 구문 블록 경계입니다 · 소속 get_SequenceState.
+L000535 |             { ⟦EOL⟧
+// 해설 L536: 함수·델리게이트 또는 객체 생성자를 호출합니다: ResolveSequenceState(ProcessStep) / 조건에 따라 결과식을 선택합니다: ExplicitSequenceState is { } sequenceState && ExplicitSequenceProcessStep == ProcessStep ? sequenceState : ResolveSequenceState(ProcessStep) / 호출자에게 값 또는 제어를 반환합니다: return ExplicitSequenceState is { } sequenceState && ExplicitSequenceProcessStep == ProcessStep ? sequenceState : ResolveSequenceState(ProcessStep);
+L000536 |                 return ExplicitSequenceState is { } sequenceState && ExplicitSequenceProcessStep == ProcessStep ? sequenceState : ResolveSequenceState(ProcessStep); ⟦EOL⟧
+// 해설 L537: 구문 블록 경계입니다 · 소속 get_SequenceState.
+L000537 |             } ⟦EOL⟧
+// 해설 L538: 구문 블록 경계입니다 · 소속 SequenceState.
+L000538 |         } ⟦EOL⟧
+L000539 |  ⟦EOL⟧
+// 해설 L540: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.ST_STATION_STATUS Drilling.Common.Station.ST_STATION_STATUS.WithSequenceState(Drilling.Common.Station.EN_STATION_SEQUENCE?)
+L000540 |         public ST_STATION_STATUS WithSequenceState(EN_STATION_SEQUENCE? sequenceState) ⟦EOL⟧
+// 해설 L541: 구문 블록 경계입니다 · 소속 WithSequenceState.
+L000541 |         { ⟦EOL⟧
+// 해설 L542: 함수·델리게이트 또는 객체 생성자를 호출합니다: ResolveSequenceState(ProcessStep) / 조건에 따라 분기합니다: if (sequenceState is null || sequenceState == ResolveSequenceState(ProcessStep))
+L000542 |             if (sequenceState is null || sequenceState == ResolveSequenceState(ProcessStep)) ⟦EOL⟧
+// 해설 L543: 구문 블록 경계입니다 · 소속 WithSequenceState.
+L000543 |             { ⟦EOL⟧
+// 해설 L544: 호출자에게 값 또는 제어를 반환합니다: return this with { ExplicitSequenceState = null, ExplicitSequenceProcessStep = null };
+L000544 |                 return this with ⟦EOL⟧
 // 해설 L545: 구문 블록 경계입니다 · 소속 WithSequenceState.
-L000545 |                 }; ⟦EOL⟧
-// 해설 L546: 구문 블록 경계입니다 · 소속 WithSequenceState.
-L000546 |             } ⟦EOL⟧
-L000547 |  ⟦EOL⟧
-// 해설 L548: 호출자에게 값 또는 제어를 반환합니다: return this with { ExplicitSequenceState = sequenceState, ExplicitSequenceProcessStep = ProcessStep };
-L000548 |             return this with ⟦EOL⟧
+L000545 |                 { ⟦EOL⟧
+// 해설 L546: 값을 대상에 대입합니다: ExplicitSequenceState = null
+L000546 |                     ExplicitSequenceState = null, ⟦EOL⟧
+// 해설 L547: 값을 대상에 대입합니다: ExplicitSequenceProcessStep = null
+L000547 |                     ExplicitSequenceProcessStep = null ⟦EOL⟧
+// 해설 L548: 구문 블록 경계입니다 · 소속 WithSequenceState.
+L000548 |                 }; ⟦EOL⟧
 // 해설 L549: 구문 블록 경계입니다 · 소속 WithSequenceState.
-L000549 |             { ⟦EOL⟧
-// 해설 L550: 값을 대상에 대입합니다: ExplicitSequenceState = sequenceState
-L000550 |                 ExplicitSequenceState = sequenceState, ⟦EOL⟧
-// 해설 L551: 값을 대상에 대입합니다: ExplicitSequenceProcessStep = ProcessStep
-L000551 |                 ExplicitSequenceProcessStep = ProcessStep ⟦EOL⟧
+L000549 |             } ⟦EOL⟧
+L000550 |  ⟦EOL⟧
+// 해설 L551: 호출자에게 값 또는 제어를 반환합니다: return this with { ExplicitSequenceState = sequenceState, ExplicitSequenceProcessStep = ProcessStep };
+L000551 |             return this with ⟦EOL⟧
 // 해설 L552: 구문 블록 경계입니다 · 소속 WithSequenceState.
-L000552 |             }; ⟦EOL⟧
-// 해설 L553: 구문 블록 경계입니다 · 소속 WithSequenceState.
-L000553 |         } ⟦EOL⟧
-L000554 |  ⟦EOL⟧
-// 해설 L555: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.EN_STATION_SEQUENCE Drilling.Common.Station.ST_STATION_STATUS.ResolveSequenceState(Drilling.Common.Station.EN_PROCESS_STEP)
-L000555 |         private static EN_STATION_SEQUENCE ResolveSequenceState(EN_PROCESS_STEP processStep) ⟦EOL⟧
-// 해설 L556: 구문 블록 경계입니다 · 소속 ResolveSequenceState.
-L000556 |         { ⟦EOL⟧
-// 해설 L557: 호출자에게 값 또는 제어를 반환합니다: return processStep switch { EN_PROCESS_STEP.Idle => EN_STATION_SEQUENCE.Ready, EN_PROCESS_STEP.PowerCheck => EN_STATION_SEQUENCE.PowerCheck, EN_PROCESS_STEP.Align => EN_STATION_SEQUENCE.Align, EN_PROCESS_STEP.Process => EN_STATION / 값별 결과식을 선택합니다: processStep switch { EN_PROCESS_STEP.Idle => EN_STATION_SEQUENCE.Ready, EN_PROCESS_STEP.PowerCheck => EN_STATION_SEQUENCE.PowerCheck, EN_PROCESS_STEP.Align => EN_STATION_SEQUENCE.Align, EN_PROCESS_STEP.Process => EN_STATION_SEQUEN
-L000557 |             return processStep switch ⟦EOL⟧
-// 해설 L558: 구문 블록 경계입니다 · 소속 ResolveSequenceState.
-L000558 |             { ⟦EOL⟧
-// 해설 L559: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.EN_STATION_SEQUENCE Drilling.Common.Station.ST_STATION_STATUS.ResolveSequenceState(Drilling.Common.Station.EN_PROCESS_STEP)
-L000559 |                 EN_PROCESS_STEP.Idle => EN_STATION_SEQUENCE.Ready, ⟦EOL⟧
-// 해설 L560: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.EN_STATION_SEQUENCE Drilling.Common.Station.ST_STATION_STATUS.ResolveSequenceState(Drilling.Common.Station.EN_PROCESS_STEP)
-L000560 |                 EN_PROCESS_STEP.PowerCheck => EN_STATION_SEQUENCE.PowerCheck, ⟦EOL⟧
-// 해설 L561: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.EN_STATION_SEQUENCE Drilling.Common.Station.ST_STATION_STATUS.ResolveSequenceState(Drilling.Common.Station.EN_PROCESS_STEP)
-L000561 |                 EN_PROCESS_STEP.Align => EN_STATION_SEQUENCE.Align, ⟦EOL⟧
+L000552 |             { ⟦EOL⟧
+// 해설 L553: 값을 대상에 대입합니다: ExplicitSequenceState = sequenceState
+L000553 |                 ExplicitSequenceState = sequenceState, ⟦EOL⟧
+// 해설 L554: 값을 대상에 대입합니다: ExplicitSequenceProcessStep = ProcessStep
+L000554 |                 ExplicitSequenceProcessStep = ProcessStep ⟦EOL⟧
+// 해설 L555: 구문 블록 경계입니다 · 소속 WithSequenceState.
+L000555 |             }; ⟦EOL⟧
+// 해설 L556: 구문 블록 경계입니다 · 소속 WithSequenceState.
+L000556 |         } ⟦EOL⟧
+L000557 |  ⟦EOL⟧
+// 해설 L558: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.EN_STATION_SEQUENCE Drilling.Common.Station.ST_STATION_STATUS.ResolveSequenceState(Drilling.Common.Station.EN_PROCESS_STEP)
+L000558 |         private static EN_STATION_SEQUENCE ResolveSequenceState(EN_PROCESS_STEP processStep) ⟦EOL⟧
+// 해설 L559: 구문 블록 경계입니다 · 소속 ResolveSequenceState.
+L000559 |         { ⟦EOL⟧
+// 해설 L560: 호출자에게 값 또는 제어를 반환합니다: return processStep switch { EN_PROCESS_STEP.Idle => EN_STATION_SEQUENCE.Ready, EN_PROCESS_STEP.PowerCheck => EN_STATION_SEQUENCE.PowerCheck, EN_PROCESS_STEP.Align => EN_STATION_SEQUENCE.Align, EN_PROCESS_STEP.Process => EN_STATION / 값별 결과식을 선택합니다: processStep switch { EN_PROCESS_STEP.Idle => EN_STATION_SEQUENCE.Ready, EN_PROCESS_STEP.PowerCheck => EN_STATION_SEQUENCE.PowerCheck, EN_PROCESS_STEP.Align => EN_STATION_SEQUENCE.Align, EN_PROCESS_STEP.Process => EN_STATION_SEQUEN
+L000560 |             return processStep switch ⟦EOL⟧
+// 해설 L561: 구문 블록 경계입니다 · 소속 ResolveSequenceState.
+L000561 |             { ⟦EOL⟧
 // 해설 L562: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.EN_STATION_SEQUENCE Drilling.Common.Station.ST_STATION_STATUS.ResolveSequenceState(Drilling.Common.Station.EN_PROCESS_STEP)
-L000562 |                 EN_PROCESS_STEP.Process => EN_STATION_SEQUENCE.Process, ⟦EOL⟧
+L000562 |                 EN_PROCESS_STEP.Idle => EN_STATION_SEQUENCE.Ready, ⟦EOL⟧
 // 해설 L563: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.EN_STATION_SEQUENCE Drilling.Common.Station.ST_STATION_STATUS.ResolveSequenceState(Drilling.Common.Station.EN_PROCESS_STEP)
-L000563 |                 EN_PROCESS_STEP.Inspection => EN_STATION_SEQUENCE.Inspection, ⟦EOL⟧
+L000563 |                 EN_PROCESS_STEP.PowerCheck => EN_STATION_SEQUENCE.PowerCheck, ⟦EOL⟧
 // 해설 L564: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.EN_STATION_SEQUENCE Drilling.Common.Station.ST_STATION_STATUS.ResolveSequenceState(Drilling.Common.Station.EN_PROCESS_STEP)
-L000564 |                 EN_PROCESS_STEP.Completed => EN_STATION_SEQUENCE.Complete, ⟦EOL⟧
+L000564 |                 EN_PROCESS_STEP.Align => EN_STATION_SEQUENCE.Align, ⟦EOL⟧
 // 해설 L565: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.EN_STATION_SEQUENCE Drilling.Common.Station.ST_STATION_STATUS.ResolveSequenceState(Drilling.Common.Station.EN_PROCESS_STEP)
-L000565 |                 EN_PROCESS_STEP.Stopped => EN_STATION_SEQUENCE.Stop, ⟦EOL⟧
+L000565 |                 EN_PROCESS_STEP.Process => EN_STATION_SEQUENCE.Process, ⟦EOL⟧
 // 해설 L566: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.EN_STATION_SEQUENCE Drilling.Common.Station.ST_STATION_STATUS.ResolveSequenceState(Drilling.Common.Station.EN_PROCESS_STEP)
-L000566 |                 EN_PROCESS_STEP.Error => EN_STATION_SEQUENCE.Error, ⟦EOL⟧
+L000566 |                 EN_PROCESS_STEP.Inspection => EN_STATION_SEQUENCE.Inspection, ⟦EOL⟧
 // 해설 L567: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.EN_STATION_SEQUENCE Drilling.Common.Station.ST_STATION_STATUS.ResolveSequenceState(Drilling.Common.Station.EN_PROCESS_STEP)
-L000567 |                 _ => EN_STATION_SEQUENCE.Error ⟦EOL⟧
-// 해설 L568: 구문 블록 경계입니다 · 소속 ResolveSequenceState.
-L000568 |             }; ⟦EOL⟧
-// 해설 L569: 구문 블록 경계입니다 · 소속 ResolveSequenceState.
-L000569 |         } ⟦EOL⟧
-// 해설 L570: 구문 블록 경계입니다.
-L000570 |     } ⟦EOL⟧
-L000571 |  ⟦EOL⟧
-// 해설 L572: 타입의 구조/상속 선언입니다: public sealed record ST_STATION_PROCESS_FLOW_ITEM(
-L000572 |     public sealed record ST_STATION_PROCESS_FLOW_ITEM( ⟦EOL⟧
-// 해설 L573: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000573 |         int Order,  ⟦EOL⟧
-// 해설 L574: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000574 |         string StepKey,  ⟦EOL⟧
-// 해설 L575: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000575 |         string StepName,  ⟦EOL⟧
+L000567 |                 EN_PROCESS_STEP.Completed => EN_STATION_SEQUENCE.Complete, ⟦EOL⟧
+// 해설 L568: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.EN_STATION_SEQUENCE Drilling.Common.Station.ST_STATION_STATUS.ResolveSequenceState(Drilling.Common.Station.EN_PROCESS_STEP)
+L000568 |                 EN_PROCESS_STEP.Stopped => EN_STATION_SEQUENCE.Stop, ⟦EOL⟧
+// 해설 L569: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.EN_STATION_SEQUENCE Drilling.Common.Station.ST_STATION_STATUS.ResolveSequenceState(Drilling.Common.Station.EN_PROCESS_STEP)
+L000569 |                 EN_PROCESS_STEP.Error => EN_STATION_SEQUENCE.Error, ⟦EOL⟧
+// 해설 L570: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.EN_STATION_SEQUENCE Drilling.Common.Station.ST_STATION_STATUS.ResolveSequenceState(Drilling.Common.Station.EN_PROCESS_STEP)
+L000570 |                 _ => EN_STATION_SEQUENCE.Error ⟦EOL⟧
+// 해설 L571: 구문 블록 경계입니다 · 소속 ResolveSequenceState.
+L000571 |             }; ⟦EOL⟧
+// 해설 L572: 구문 블록 경계입니다 · 소속 ResolveSequenceState.
+L000572 |         } ⟦EOL⟧
+// 해설 L573: 구문 블록 경계입니다.
+L000573 |     } ⟦EOL⟧
+L000574 |  ⟦EOL⟧
+// 해설 L575: 타입의 구조/상속 선언입니다: public sealed record ST_STATION_PROCESS_FLOW_ITEM(
+L000575 |     public sealed record ST_STATION_PROCESS_FLOW_ITEM( ⟦EOL⟧
 // 해설 L576: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000576 |         EN_STATION_STATE RunningState,  ⟦EOL⟧
+L000576 |         int Order,  ⟦EOL⟧
 // 해설 L577: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000577 |         EN_PROCESS_STEP RunningStep,  ⟦EOL⟧
+L000577 |         string StepKey,  ⟦EOL⟧
 // 해설 L578: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000578 |         EN_SCRIPT_STATUS ScriptStatus,  ⟦EOL⟧
+L000578 |         string StepName,  ⟦EOL⟧
 // 해설 L579: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000579 |         string OnSuccess,  ⟦EOL⟧
+L000579 |         EN_STATION_STATE RunningState,  ⟦EOL⟧
 // 해설 L580: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000580 |         string OnFail ⟦EOL⟧
+L000580 |         EN_PROCESS_STEP RunningStep,  ⟦EOL⟧
 // 해설 L581: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000581 |     ); ⟦EOL⟧
-// 해설 L582: 구문 블록 경계입니다.
-L000582 | } ⟦EOL⟧
+L000581 |         EN_SCRIPT_STATUS ScriptStatus,  ⟦EOL⟧
+// 해설 L582: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000582 |         string OnSuccess,  ⟦EOL⟧
+// 해설 L583: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000583 |         string OnFail ⟦EOL⟧
+// 해설 L584: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000584 |     ); ⟦EOL⟧
+// 해설 L585: 구문 블록 경계입니다.
+L000585 | } ⟦EOL⟧

@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
+| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
 | 원본 SHA256 | 26bd607097350d547d11848cf0e6ae606e5fc92f1b5562384740896eb3be9092 |
 | 파일 분류 | code |
 | 원본 크기/행 | 1,474 bytes / 53 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -40,7 +40,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_apply` · L9–9
 
-[Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs#L9-L9)
+[Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs#L9-L9)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -55,7 +55,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_running` · L10–10
 
-[Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs#L10-L10)
+[Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs#L10-L10)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -76,7 +76,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_savedFileName` · L11–11
 
-[Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs#L11-L11)
+[Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs#L11-L11)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -91,7 +91,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_error` · L12–12
 
-[Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs#L12-L12)
+[Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs#L12-L12)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -106,7 +106,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### ConstructorDeclaration `.ctor` · L14–19
 
-[Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs:14–19](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs#L14-L19)
+[Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs:14–19](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs#L14-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -125,7 +125,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs#L23-L23) | new COffsetApplyProgressDialog | False |
+| [Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs#L23-L23) | new COffsetApplyProgressDialog | False |
 
 호출하는 대상과 해석 범위:
 
@@ -145,7 +145,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `Apply` · L21–27
 
-[Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs:21–27](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs#L21-L27)
+[Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs:21–27](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs#L21-L27)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -187,7 +187,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `ApplyAfterRender` · L29–46
 
-[Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs:29–46](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs#L29-L46)
+[Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs:29–46](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs#L29-L46)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -246,7 +246,7 @@ flowchart TD
 
 ### MethodDeclaration `OnClosing` · L48–52
 
-[Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs:48–52](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs#L48-L52)
+[Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs:48–52](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs#L48-L52)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

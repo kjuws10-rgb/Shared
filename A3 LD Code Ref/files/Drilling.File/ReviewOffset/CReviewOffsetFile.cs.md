@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
-| 원본 SHA256 | 1c5b66dc144caf6d0f5fca8cf7d8610c8cd3a5ca9a51ba3e2612eb8a19dd67c2 |
+| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
+| 원본 SHA256 | aef7d4ad02e1f53926a11af2ad80ed3572de680b208e3c1f8deec7c4e15ccd5a |
 | 파일 분류 | code |
-| 원본 크기/행 | 52,311 bytes / 1,087 physical lines |
+| 원본 크기/행 | 53,587 bytes / 1,104 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -21,9 +21,10 @@
 
 | 타입 | 구분 | 원본 범위 | 선언/상속 |
 | --- | --- | --- | --- |
-| CReviewOffsetFile | ClassDeclaration | 10–1087 | CReviewOffsetFile: CReviewOffsetFileBase |
+| CReviewOffsetFile | ClassDeclaration | 10–1104 | CReviewOffsetFile: CReviewOffsetFileBase |
 | ST_APPLY_HISTORY_CACHE | RecordDeclaration | 58–62 | ST_APPLY_HISTORY_CACHE |
 | ST_RECIPE_APPLY_HISTORY_CACHE | RecordDeclaration | 64–65 | ST_RECIPE_APPLY_HISTORY_CACHE |
+| OffsetColumns | ClassDeclaration | 1001–1010 | OffsetColumns |
 
 ## 멤버 빠른 목록
 
@@ -82,21 +83,29 @@
 | RequireRecipeId | MethodDeclaration | L907–916 | string Drilling.File.ReviewOffset.CReviewOffsetFile.RequireRecipeId(string, string) |
 | CreateArchivePath | MethodDeclaration | L918–929 | string Drilling.File.ReviewOffset.CReviewOffsetFile.CreateArchivePath(string, string) |
 | ReadSnapshotFile | MethodDeclaration | L933–940 | Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA Drilling.File.ReviewOffset.CReviewOffsetFile.ReadSnapshotFile(string, string, System.Threading.CancellationToken) |
-| Load | MethodDeclaration | L942–984 | Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA Drilling.File.ReviewOffset.CReviewOffsetFile.Load(string, string, System.Threading.CancellationToken) |
-| GetRecipeOffsetDirectory | MethodDeclaration | L986–989 | string Drilling.File.ReviewOffset.CReviewOffsetFile.GetRecipeOffsetDirectory(string) |
-| ToOffsetRow | MethodDeclaration | L991–1033 | Drilling.Common.Review.ST_REVIEW_OFFSET_ROW Drilling.File.ReviewOffset.CReviewOffsetFile.ToOffsetRow(System.Collections.Generic.IReadOnlyDictionary<string, string>, int) |
-| Number | LocalFunctionStatement | L1005–1007 | double Number(string) |
-| ToCsvRow | MethodDeclaration | L1035–1047 | System.Collections.Generic.IReadOnlyDictionary<string, string> Drilling.File.ReviewOffset.CReviewOffsetFile.ToCsvRow(Drilling.Common.Review.ST_REVIEW_OFFSET_ROW) |
-| TryParseSavedAt | MethodDeclaration | L1049–1066 | System.DateTimeOffset? Drilling.File.ReviewOffset.CReviewOffsetFile.TryParseSavedAt(string) |
-| NormalizeRecipeId | MethodDeclaration | L1068–1071 | string Drilling.File.ReviewOffset.CReviewOffsetFile.NormalizeRecipeId(string) |
-| FormatDouble | MethodDeclaration | L1073–1076 | string Drilling.File.ReviewOffset.CReviewOffsetFile.FormatDouble(double) |
-| SanitizeFileName | MethodDeclaration | L1078–1086 | string Drilling.File.ReviewOffset.CReviewOffsetFile.SanitizeFileName(string) |
+| _lastParsed | FieldDeclaration | L942–942 | Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA? Drilling.File.ReviewOffset.CReviewOffsetFile._lastParsed |
+| Load | MethodDeclaration | L944–994 | Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA Drilling.File.ReviewOffset.CReviewOffsetFile.Load(string, string, System.Threading.CancellationToken) |
+| GetRecipeOffsetDirectory | MethodDeclaration | L996–999 | string Drilling.File.ReviewOffset.CReviewOffsetFile.GetRecipeOffsetDirectory(string) |
+| Cell | FieldDeclaration | L1003–1003 | int Drilling.File.ReviewOffset.CReviewOffsetFile.OffsetColumns.Cell |
+| Shot | FieldDeclaration | L1004–1004 | int Drilling.File.ReviewOffset.CReviewOffsetFile.OffsetColumns.Shot |
+| X | FieldDeclaration | L1005–1005 | int Drilling.File.ReviewOffset.CReviewOffsetFile.OffsetColumns.X |
+| Y | FieldDeclaration | L1006–1006 | int Drilling.File.ReviewOffset.CReviewOffsetFile.OffsetColumns.Y |
+| Space | FieldDeclaration | L1007–1007 | int Drilling.File.ReviewOffset.CReviewOffsetFile.OffsetColumns.Space |
+| State | FieldDeclaration | L1008–1008 | int Drilling.File.ReviewOffset.CReviewOffsetFile.OffsetColumns.State |
+| InitializedAt | FieldDeclaration | L1009–1009 | int Drilling.File.ReviewOffset.CReviewOffsetFile.OffsetColumns.InitializedAt |
+| ToOffsetRow | MethodDeclaration | L1012–1050 | Drilling.Common.Review.ST_REVIEW_OFFSET_ROW Drilling.File.ReviewOffset.CReviewOffsetFile.ToOffsetRow(Drilling.File.Parser.CCsvParser.CsvCursor, Drilling.File.ReviewOffset.CReviewOffsetFile.OffsetColumns, System.DateTimeOffset) |
+| Number | LocalFunctionStatement | L1020–1022 | double Number(System.ReadOnlySpan<char>, string) |
+| ToCsvRow | MethodDeclaration | L1052–1064 | System.Collections.Generic.IReadOnlyDictionary<string, string> Drilling.File.ReviewOffset.CReviewOffsetFile.ToCsvRow(Drilling.Common.Review.ST_REVIEW_OFFSET_ROW) |
+| TryParseSavedAt | MethodDeclaration | L1066–1083 | System.DateTimeOffset? Drilling.File.ReviewOffset.CReviewOffsetFile.TryParseSavedAt(string) |
+| NormalizeRecipeId | MethodDeclaration | L1085–1088 | string Drilling.File.ReviewOffset.CReviewOffsetFile.NormalizeRecipeId(string) |
+| FormatDouble | MethodDeclaration | L1090–1093 | string Drilling.File.ReviewOffset.CReviewOffsetFile.FormatDouble(double) |
+| SanitizeFileName | MethodDeclaration | L1095–1103 | string Drilling.File.ReviewOffset.CReviewOffsetFile.SanitizeFileName(string) |
 
 ## 멤버별 상세 계약·호출·처리 해설
 
 ### FieldDeclaration `ApplyHistoryDirectoryName` · L12–12
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L12-L12)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L12-L12)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -117,7 +126,7 @@
 
 ### FieldDeclaration `ApplyHistoryFileName` · L13–13
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L13-L13)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -138,7 +147,7 @@
 
 ### FieldDeclaration `Headers` · L14–23
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:14–23](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L14-L23)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:14–23](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L14-L23)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -159,7 +168,7 @@
 
 ### FieldDeclaration `RequiredHeaderGroups` · L25–31
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:25–31](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L25-L31)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:25–31](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L25-L31)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -180,7 +189,7 @@
 
 ### FieldDeclaration `ApplyHistoryHeaders` · L33–38
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:33–38](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L33-L38)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:33–38](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L33-L38)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -201,7 +210,7 @@
 
 ### FieldDeclaration `ApplyHistoryRequiredHeaderGroups` · L40–45
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:40–45](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L40-L45)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:40–45](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L40-L45)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -222,7 +231,7 @@
 
 ### FieldDeclaration `_applicationRoot` · L47–47
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L47-L47)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L47-L47)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -237,7 +246,7 @@
 
 ### FieldDeclaration `_recipeRoot` · L48–48
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:48–48](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L48-L48)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:48–48](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L48-L48)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -252,7 +261,7 @@
 
 ### FieldDeclaration `_now` · L49–49
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:49–49](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L49-L49)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:49–49](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L49-L49)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -267,7 +276,7 @@
 
 ### FieldDeclaration `StoreLocks` · L50–50
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:50–50](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L50-L50)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:50–50](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L50-L50)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -295,7 +304,7 @@
 
 ### FieldDeclaration `_fileLock` · L51–51
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:51–51](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L51-L51)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:51–51](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L51-L51)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -310,7 +319,7 @@
 
 ### FieldDeclaration `_displayCache` · L52–52
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L52-L52)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L52-L52)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -325,7 +334,7 @@
 
 ### FieldDeclaration `_applyHistoryCache` · L53–54
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:53–54](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L53-L54)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:53–54](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L53-L54)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -353,7 +362,7 @@
 
 ### FieldDeclaration `_recipeApplyHistoryCache` · L55–56
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:55–56](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L55-L56)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:55–56](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L55-L56)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -381,7 +390,7 @@
 
 ### ConstructorDeclaration `.ctor` · L67–74
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:67–74](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L67-L74)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:67–74](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L67-L74)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -401,22 +410,22 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CAppStartup.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CAppStartup.cs#L31-L31) | new CReviewOffsetFile | False |
-| [tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs#L99-L99) | new CReviewOffsetFile | False |
-| [tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs#L41-L41) | new CReviewOffsetFile | False |
-| [tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs#L105-L105) | new CReviewOffsetFile | False |
-| [tests/ManualInspection/BackendReadHarness/Program.cs:348–348](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/Program.cs#L348-L348) | new | False |
-| [tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs#L33-L33) | new CReviewOffsetFile | False |
-| [tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs#L44-L44) | new CReviewOffsetFile | False |
-| [tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs#L62-L62) | new CReviewOffsetFile | False |
-| [tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs#L70-L70) | new CReviewOffsetFile | False |
-| [tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs#L76-L76) | new CReviewOffsetFile | False |
-| [tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs#L84-L84) | new CReviewOffsetFile | False |
-| [tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs#L92-L92) | new CReviewOffsetFile | False |
-| [tests/ManualInspection/BridgeWriterHarness/Program.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/Program.cs#L21-L21) | new CReviewOffsetFile | False |
-| [tests/ManualInspection/BridgeWriterHarness/Program.cs:157–157](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/Program.cs#L157-L157) | new CReviewOffsetFile | False |
-| [tests/ManualInspection/BridgeWriterHarness/Program.cs:208–208](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/Program.cs#L208-L208) | new | False |
-| [tests/ManualInspection/ControllerHarness/FirstLoadStateCases.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/ControllerHarness/FirstLoadStateCases.cs#L118-L118) | new | False |
+| [Drilling.UI/CAppStartup.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/CAppStartup.cs#L38-L38) | new CReviewOffsetFile | False |
+| [tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs#L99-L99) | new CReviewOffsetFile | False |
+| [tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs#L41-L41) | new CReviewOffsetFile | False |
+| [tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs#L105-L105) | new CReviewOffsetFile | False |
+| [tests/ManualInspection/BackendReadHarness/Program.cs:348–348](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/BackendReadHarness/Program.cs#L348-L348) | new | False |
+| [tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs#L33-L33) | new CReviewOffsetFile | False |
+| [tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs#L44-L44) | new CReviewOffsetFile | False |
+| [tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs#L62-L62) | new CReviewOffsetFile | False |
+| [tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs#L70-L70) | new CReviewOffsetFile | False |
+| [tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs#L76-L76) | new CReviewOffsetFile | False |
+| [tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs#L84-L84) | new CReviewOffsetFile | False |
+| [tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs#L92-L92) | new CReviewOffsetFile | False |
+| [tests/ManualInspection/BridgeWriterHarness/Program.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/BridgeWriterHarness/Program.cs#L21-L21) | new CReviewOffsetFile | False |
+| [tests/ManualInspection/BridgeWriterHarness/Program.cs:157–157](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/BridgeWriterHarness/Program.cs#L157-L157) | new CReviewOffsetFile | False |
+| [tests/ManualInspection/BridgeWriterHarness/Program.cs:208–208](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/BridgeWriterHarness/Program.cs#L208-L208) | new | False |
+| [tests/ManualInspection/ControllerHarness/FirstLoadStateCases.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/ControllerHarness/FirstLoadStateCases.cs#L118-L118) | new | False |
 
 호출하는 대상과 해석 범위:
 
@@ -448,7 +457,7 @@
 
 ### PropertyDeclaration `RootPath` · L76–76
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L76-L76)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L76-L76)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -463,7 +472,7 @@
 
 ### MethodDeclaration `LoadLatestForDisplay` · L78–109
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:78–109](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L78-L109)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:78–109](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L78-L109)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -487,10 +496,10 @@
 | --- | --- | --- | --- |
 | 80 | _fileLock.WaitAsync(cancellationToken).ConfigureAwait | resolved | System.Runtime.CompilerServices.ConfiguredTaskAwaitable System.Threading.Tasks.Task.ConfigureAwait(bool) |
 | 80 | _fileLock.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.SemaphoreSlim.WaitAsync(System.Threading.CancellationToken) |
-| 83 | NormalizeRecipeId | resolved | string Drilling.File.ReviewOffset.CReviewOffsetFile.NormalizeRecipeId(string) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1068 |
+| 83 | NormalizeRecipeId | resolved | string Drilling.File.ReviewOffset.CReviewOffsetFile.NormalizeRecipeId(string) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1085 |
 | 84 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
 | 84 | ST_REVIEW_OFFSET_FILE_DATA.Empty | candidate | OverloadResolutionFailure |
-| 85 | GetRecipeOffsetDirectory | resolved | string Drilling.File.ReviewOffset.CReviewOffsetFile.GetRecipeOffsetDirectory(string) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:986 |
+| 85 | GetRecipeOffsetDirectory | resolved | string Drilling.File.ReviewOffset.CReviewOffsetFile.GetRecipeOffsetDirectory(string) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:996 |
 | 86 | Directory.Exists | resolved | bool System.IO.Directory.Exists(string?) |
 | 86 | EnumerateActiveFiles(directory).FirstOrDefault | resolved | string? System.Collections.Generic.IEnumerable<string>.FirstOrDefault<string>() |
 | 86 | EnumerateActiveFiles | resolved | System.Collections.Generic.IEnumerable<string> Drilling.File.ReviewOffset.CReviewOffsetFile.EnumerateActiveFiles(string) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:595 |
@@ -503,7 +512,7 @@
 | 100 | EnumerateActiveFiles | resolved | System.Collections.Generic.IEnumerable<string> Drilling.File.ReviewOffset.CReviewOffsetFile.EnumerateActiveFiles(string) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:595 |
 | 101 | ST_REVIEW_OFFSET_FILE_DATA.Empty | candidate | OverloadResolutionFailure |
 | 102 | new FileInfo | resolved | System.IO.FileInfo.FileInfo(string) |
-| 104 | Load | resolved | Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA Drilling.File.ReviewOffset.CReviewOffsetFile.Load(string, string, System.Threading.CancellationToken) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:942 |
+| 104 | Load | resolved | Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA Drilling.File.ReviewOffset.CReviewOffsetFile.Load(string, string, System.Threading.CancellationToken) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:944 |
 | 108 | _fileLock.Release | resolved | int System.Threading.SemaphoreSlim.Release() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
@@ -588,7 +597,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadLatest` · L111–125
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:111–125](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L111-L125)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:111–125](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L111-L125)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -650,7 +659,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadLatestCore` · L127–152
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:127–152](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L127-L152)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:127–152](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L127-L152)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -670,26 +679,26 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L119-L119) | LoadLatestCore | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:324–324](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L324-L324) | LoadLatestCore | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:369–369](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L369-L369) | LoadLatestCore | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L119-L119) | LoadLatestCore | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:324–324](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L324-L324) | LoadLatestCore | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:369–369](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L369-L369) | LoadLatestCore | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
 | 131 | cancellationToken.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
-| 133 | NormalizeRecipeId | resolved | string Drilling.File.ReviewOffset.CReviewOffsetFile.NormalizeRecipeId(string) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1068 |
+| 133 | NormalizeRecipeId | resolved | string Drilling.File.ReviewOffset.CReviewOffsetFile.NormalizeRecipeId(string) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1085 |
 | 134 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
 | 136 | ST_REVIEW_OFFSET_FILE_DATA.Empty | candidate | OverloadResolutionFailure |
-| 139 | GetRecipeOffsetDirectory | resolved | string Drilling.File.ReviewOffset.CReviewOffsetFile.GetRecipeOffsetDirectory(string) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:986 |
+| 139 | GetRecipeOffsetDirectory | resolved | string Drilling.File.ReviewOffset.CReviewOffsetFile.GetRecipeOffsetDirectory(string) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:996 |
 | 140 | Directory.Exists | resolved | bool System.IO.Directory.Exists(string?) |
 | 142 | ST_REVIEW_OFFSET_FILE_DATA.Empty | candidate | OverloadResolutionFailure |
 | 145 | EnumerateActiveFiles(directory).FirstOrDefault | resolved | string? System.Collections.Generic.IEnumerable<string>.FirstOrDefault<string>() |
 | 145 | EnumerateActiveFiles | resolved | System.Collections.Generic.IEnumerable<string> Drilling.File.ReviewOffset.CReviewOffsetFile.EnumerateActiveFiles(string) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:595 |
 | 146 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
 | 148 | ST_REVIEW_OFFSET_FILE_DATA.Empty | candidate | OverloadResolutionFailure |
-| 151 | Load | resolved | Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA Drilling.File.ReviewOffset.CReviewOffsetFile.Load(string, string, System.Threading.CancellationToken) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:942 |
+| 151 | Load | resolved | Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA Drilling.File.ReviewOffset.CReviewOffsetFile.Load(string, string, System.Threading.CancellationToken) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:944 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -738,7 +747,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveNew` · L154–158
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:154–158](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L154-L158)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:154–158](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L154-L158)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -773,7 +782,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveNewIfLatestUnchanged` · L160–163
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:160–163](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L160-L163)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:160–163](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L160-L163)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -814,7 +823,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveNewWithExpected` · L165–179
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:165–179](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L165-L179)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:165–179](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L165-L179)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -836,8 +845,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:158–158](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L158-L158) | SaveNewWithExpected | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:163–163](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L163-L163) | SaveNewWithExpected | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:158–158](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L158-L158) | SaveNewWithExpected | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:163–163](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L163-L163) | SaveNewWithExpected | False |
 
 호출하는 대상과 해석 범위:
 
@@ -888,7 +897,7 @@ flowchart TD
 
 ### MethodDeclaration `FindSourceApplication` · L181–202
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:181–202](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L181-L202)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:181–202](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L181-L202)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -961,7 +970,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveNewFromSource` · L204–210
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:204–210](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L204-L210)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:204–210](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L204-L210)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -998,7 +1007,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveNewFromSourceIfUnchanged` · L212–216
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:212–216](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L212-L216)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:212–216](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L212-L216)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1041,7 +1050,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveSourceWithExpected` · L218–289
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:218–289](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L218-L289)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:218–289](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L218-L289)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1065,8 +1074,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:210–210](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L210-L210) | SaveSourceWithExpected | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:215–216](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L215-L216) | SaveSourceWithExpected | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:210–210](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L210-L210) | SaveSourceWithExpected | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:215–216](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L215-L216) | SaveSourceWithExpected | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1186,7 +1195,7 @@ flowchart TD
 
 ### MethodDeclaration `FindCommittedSourceApplication` · L292–311
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:292–311](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L292-L311)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:292–311](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L292-L311)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1223,7 +1232,7 @@ flowchart TD
 | 300 | NormalizeSourceIdentity | resolved | string Drilling.File.ReviewOffset.CReviewOffsetFile.NormalizeSourceIdentity(string, bool) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:872 |
 | 301 | FindSourceApplicationAcrossHistory | resolved | Drilling.Common.Review.ST_REVIEW_OFFSET_SOURCE_APPLICATION? Drilling.File.ReviewOffset.CReviewOffsetFile.FindSourceApplicationAcrossHistory(string, string, System.Threading.CancellationToken) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:641 |
 | 303 | Path.Combine | resolved | string System.IO.Path.Combine(string, string) |
-| 303 | GetRecipeOffsetDirectory | resolved | string Drilling.File.ReviewOffset.CReviewOffsetFile.GetRecipeOffsetDirectory(string) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:986 |
+| 303 | GetRecipeOffsetDirectory | resolved | string Drilling.File.ReviewOffset.CReviewOffsetFile.GetRecipeOffsetDirectory(string) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:996 |
 | 304 | Directory.Exists | resolved | bool System.IO.Directory.Exists(string?) |
 | 305 | Directory.EnumerateFiles(archive, "*.csv", SearchOption.TopDirectoryOnly) .SelectMany(path => LoadApplyHistory(path, cancellationToken)) .Where(row => row.SourceResultFile.Equals(source, StringComparison.OrdinalIgnoreCase)) .OrderByDescending(row => row.AppliedAt).FirstOrDefault | resolved | Drilling.Common.Review.ST_REVIEW_OFFSET_SOURCE_APPLICATION? System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_OFFSET_SOURCE_APPLICATION>.FirstOrDefault<Drilling.Common.Review.ST_REVIEW_OFFSET_SOURCE_APPLICATION>() |
 | 305 | Directory.EnumerateFiles(archive, "*.csv", SearchOption.TopDirectoryOnly) .SelectMany(path => LoadApplyHistory(path, cancellationToken)) .Where(row => row.SourceResultFile.Equals(source, StringComparison.OrdinalIgnoreCase)) .OrderByDescending | resolved | System.Linq.IOrderedEnumerable<Drilling.Common.Review.ST_REVIEW_OFFSET_SOURCE_APPLICATION> System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_OFFSET_SOURCE_APPLICATION>.OrderByDescending<Drilling.Common.Review.ST_REVIEW_OFFSET_SOURCE_APPLICATION, System.DateTimeOffset>(System.Func<Drilling.Common.Review.ST_REVIEW_OFFSET_SOURCE_APPLICATION, System.DateTimeOffset>) |
@@ -1295,7 +1304,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveNewIfUnchanged` · L314–360
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:314–360](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L314-L360)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:314–360](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L314-L360)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1470,7 +1479,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Full` · L332–332
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:332–332](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L332-L332)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:332–332](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L332-L332)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1489,8 +1498,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:333–333](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L333-L333) | Full | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:333–333](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L333-L333) | Full | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:333–333](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L333-L333) | Full | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:333–333](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L333-L333) | Full | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1511,7 +1520,7 @@ flowchart TD
 
 ### MethodDeclaration `VerifyExpectedBasis` · L364–389
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:364–389](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L364-L389)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:364–389](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L364-L389)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1532,8 +1541,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:172–172](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L172-L172) | VerifyExpectedBasis | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:229–229](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L229-L229) | VerifyExpectedBasis | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:172–172](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L172-L172) | VerifyExpectedBasis | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:229–229](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L229-L229) | VerifyExpectedBasis | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1624,7 +1633,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Full` · L370–370
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:370–370](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L370-L370)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:370–370](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L370-L370)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1643,8 +1652,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:371–371](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L371-L371) | Full | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:371–371](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L371-L371) | Full | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:371–371](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L371-L371) | Full | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:371–371](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L371-L371) | Full | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1665,7 +1674,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveNewCore` · L391–451
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:391–451](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L391-L451)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:391–451](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L391-L451)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1687,33 +1696,33 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:173–173](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L173-L173) | SaveNewCore | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:241–245](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L241-L245) | SaveNewCore | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:339–339](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L339-L339) | SaveNewCore | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:173–173](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L173-L173) | SaveNewCore | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:241–245](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L241-L245) | SaveNewCore | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:339–339](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L339-L339) | SaveNewCore | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
 | 397 | cancellationToken.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
-| 399 | NormalizeRecipeId | resolved | string Drilling.File.ReviewOffset.CReviewOffsetFile.NormalizeRecipeId(string) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1068 |
+| 399 | NormalizeRecipeId | resolved | string Drilling.File.ReviewOffset.CReviewOffsetFile.NormalizeRecipeId(string) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1085 |
 | 400 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
 | 402 | new InvalidDataException | resolved | System.IO.InvalidDataException.InvalidDataException(string?) |
 | 406 | CReviewOffsetData.ValidateRows(rows, $"{normalizedRecipeId} (저장할 Review Offset)", token: cancellationToken) .Select(row => row with { ReviewOffsetX = WrittenValue(row.ReviewOffsetX), ReviewOffsetY = WrittenValue(row.ReviewOffsetY) }).ToArray | resolved | Drilling.Common.Review.ST_REVIEW_OFFSET_ROW[] System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_OFFSET_ROW>.ToArray<Drilling.Common.Review.ST_REVIEW_OFFSET_ROW>() |
 | 406 | CReviewOffsetData.ValidateRows(rows, $"{normalizedRecipeId} (저장할 Review Offset)", token: cancellationToken) .Select | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_OFFSET_ROW> System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_OFFSET_ROW>.Select<Drilling.Common.Review.ST_REVIEW_OFFSET_ROW, Drilling.Common.Review.ST_REVIEW_OFFSET_ROW>(System.Func<Drilling.Common.Review.ST_REVIEW_OFFSET_ROW, Drilling.Common.Review.ST_REVIEW_OFFSET_ROW>) |
-| 406 | CReviewOffsetData.ValidateRows | resolved | Drilling.Common.Review.ST_REVIEW_OFFSET_ROW[] Drilling.Common.Recipe.CReviewOffsetData.ValidateRows(System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_OFFSET_ROW>, string, System.Collections.Generic.IReadOnlyList<int>?, System.Threading.CancellationToken) · Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1164 |
+| 406 | CReviewOffsetData.ValidateRows | resolved | Drilling.Common.Review.ST_REVIEW_OFFSET_ROW[] Drilling.Common.Recipe.CReviewOffsetData.ValidateRows(System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_OFFSET_ROW>, string, System.Collections.Generic.IReadOnlyList<int>?, System.Threading.CancellationToken) · Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1213 |
 | 408 | WrittenValue | resolved | double Drilling.File.ReviewOffset.CReviewOffsetFile.WrittenValue(double) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:639 |
 | 408 | WrittenValue | resolved | double Drilling.File.ReviewOffset.CReviewOffsetFile.WrittenValue(double) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:639 |
 | 409 | rows.Any | candidate | OverloadResolutionFailure |
 | 410 | new InvalidDataException | resolved | System.IO.InvalidDataException.InvalidDataException(string?) |
 | 411 | (fixedSavedAt ?? _now()).ToLocalTime | resolved | System.DateTimeOffset System.DateTimeOffset.ToLocalTime() |
 | 411 | _now | resolved · 동적 구현 선택 가능 | System.DateTimeOffset System.Func<System.DateTimeOffset>.Invoke() |
-| 412 | GetRecipeOffsetDirectory | resolved | string Drilling.File.ReviewOffset.CReviewOffsetFile.GetRecipeOffsetDirectory(string) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:986 |
+| 412 | GetRecipeOffsetDirectory | resolved | string Drilling.File.ReviewOffset.CReviewOffsetFile.GetRecipeOffsetDirectory(string) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:996 |
 | 413 | Directory.CreateDirectory | resolved | System.IO.DirectoryInfo System.IO.Directory.CreateDirectory(string) |
 | 414 | EnumerateActiveFiles(directory).Select(Path.GetFileName).FirstOrDefault | resolved | string? System.Collections.Generic.IEnumerable<string?>.FirstOrDefault<string?>() |
 | 414 | EnumerateActiveFiles(directory).Select | resolved | System.Collections.Generic.IEnumerable<string?> System.Collections.Generic.IEnumerable<string>.Select<string, string?>(System.Func<string, string?>) |
 | 414 | EnumerateActiveFiles | resolved | System.Collections.Generic.IEnumerable<string> Drilling.File.ReviewOffset.CReviewOffsetFile.EnumerateActiveFiles(string) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:595 |
-| 415 | TryParseSavedAt | resolved | System.DateTimeOffset? Drilling.File.ReviewOffset.CReviewOffsetFile.TryParseSavedAt(string) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1049 |
+| 415 | TryParseSavedAt | resolved | System.DateTimeOffset? Drilling.File.ReviewOffset.CReviewOffsetFile.TryParseSavedAt(string) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1066 |
 | 416 | StringComparer.OrdinalIgnoreCase.Compare | resolved | int System.StringComparer.Compare(string?, string?) |
 | 417 | latestAt.Value.AddMilliseconds | resolved | System.DateTimeOffset System.DateTimeOffset.AddMilliseconds(double) |
 | 418 | StringComparer.OrdinalIgnoreCase.Compare | resolved | int System.StringComparer.Compare(string?, string?) |
@@ -1865,7 +1874,7 @@ flowchart TD
 
 ### MethodDeclaration `RollbackLatest` · L453–593
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:453–593](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L453-L593)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:453–593](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L453-L593)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1893,10 +1902,10 @@ flowchart TD
 | 461 | AcquireProcessLease(cancellationToken).ConfigureAwait | resolved | System.Runtime.CompilerServices.ConfiguredTaskAwaitable<System.IO.FileStream> System.Threading.Tasks.Task<System.IO.FileStream>.ConfigureAwait(bool) |
 | 461 | AcquireProcessLease | resolved | System.Threading.Tasks.Task<System.IO.FileStream> Drilling.File.ReviewOffset.CReviewOffsetFile.AcquireProcessLease(System.Threading.CancellationToken) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:602 |
 | 463 | cancellationToken.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
-| 464 | NormalizeRecipeId | resolved | string Drilling.File.ReviewOffset.CReviewOffsetFile.NormalizeRecipeId(string) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1068 |
+| 464 | NormalizeRecipeId | resolved | string Drilling.File.ReviewOffset.CReviewOffsetFile.NormalizeRecipeId(string) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1085 |
 | 465 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
 | 467 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 470 | GetRecipeOffsetDirectory | resolved | string Drilling.File.ReviewOffset.CReviewOffsetFile.GetRecipeOffsetDirectory(string) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:986 |
+| 470 | GetRecipeOffsetDirectory | resolved | string Drilling.File.ReviewOffset.CReviewOffsetFile.GetRecipeOffsetDirectory(string) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:996 |
 | 471 | Directory.Exists | resolved | bool System.IO.Directory.Exists(string?) |
 | 472 | EnumerateActiveFiles(directory).ToArray | resolved | string[] System.Collections.Generic.IEnumerable<string>.ToArray<string>() |
 | 472 | EnumerateActiveFiles | resolved | System.Collections.Generic.IEnumerable<string> Drilling.File.ReviewOffset.CReviewOffsetFile.EnumerateActiveFiles(string) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:595 |
@@ -1906,8 +1915,8 @@ flowchart TD
 | 482 | Path.GetFullPath | resolved | string System.IO.Path.GetFullPath(string) |
 | 483 | latestPath.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
 | 485 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 488 | Load | resolved | Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA Drilling.File.ReviewOffset.CReviewOffsetFile.Load(string, string, System.Threading.CancellationToken) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:942 |
-| 490 | Load | resolved | Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA Drilling.File.ReviewOffset.CReviewOffsetFile.Load(string, string, System.Threading.CancellationToken) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:942 |
+| 488 | Load | resolved | Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA Drilling.File.ReviewOffset.CReviewOffsetFile.Load(string, string, System.Threading.CancellationToken) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:944 |
+| 490 | Load | resolved | Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA Drilling.File.ReviewOffset.CReviewOffsetFile.Load(string, string, System.Threading.CancellationToken) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:944 |
 | 491 | ST_REVIEW_OFFSET_FILE_DATA.Empty | candidate | OverloadResolutionFailure |
 | 493 | Path.Combine | resolved | string System.IO.Path.Combine(string, string) |
 | 494 | Directory.CreateDirectory | resolved | System.IO.DirectoryInfo System.IO.Directory.CreateDirectory(string) |
@@ -2148,7 +2157,7 @@ flowchart TD
 
 ### MethodDeclaration `EnumerateActiveFiles` · L595–600
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:595–600](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L595-L600)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:595–600](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L595-L600)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2167,12 +2176,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L86-L86) | EnumerateActiveFiles | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L100-L100) | EnumerateActiveFiles | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L145-L145) | EnumerateActiveFiles | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:414–414](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L414-L414) | EnumerateActiveFiles | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:472–472](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L472-L472) | EnumerateActiveFiles | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:522–522](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L522-L522) | EnumerateActiveFiles | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L86-L86) | EnumerateActiveFiles | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L100-L100) | EnumerateActiveFiles | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L145-L145) | EnumerateActiveFiles | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:414–414](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L414-L414) | EnumerateActiveFiles | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:472–472](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L472-L472) | EnumerateActiveFiles | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:522–522](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L522-L522) | EnumerateActiveFiles | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2193,7 +2202,7 @@ flowchart TD
 
 ### MethodDeclaration `AcquireProcessLease` · L602–618
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:602–618](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L602-L618)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:602–618](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L602-L618)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2212,14 +2221,14 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L99-L99) | AcquireProcessLease | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L118-L118) | AcquireProcessLease | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:171–171](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L171-L171) | AcquireProcessLease | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:189–189](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L189-L189) | AcquireProcessLease | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:225–225](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L225-L225) | AcquireProcessLease | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:298–298](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L298-L298) | AcquireProcessLease | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:322–322](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L322-L322) | AcquireProcessLease | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:461–461](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L461-L461) | AcquireProcessLease | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L99-L99) | AcquireProcessLease | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L118-L118) | AcquireProcessLease | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:171–171](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L171-L171) | AcquireProcessLease | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:189–189](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L189-L189) | AcquireProcessLease | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:225–225](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L225-L225) | AcquireProcessLease | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:298–298](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L298-L298) | AcquireProcessLease | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:322–322](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L322-L322) | AcquireProcessLease | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:461–461](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L461-L461) | AcquireProcessLease | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2269,7 +2278,7 @@ flowchart TD
 
 ### MethodDeclaration `HistoryFingerprint` · L620–634
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:620–634](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L620-L634)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:620–634](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L620-L634)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2289,16 +2298,16 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:646–646](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L646-L646) | HistoryFingerprint | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:674–674](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L674-L674) | HistoryFingerprint | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:695–695](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L695-L695) | HistoryFingerprint | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:646–646](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L646-L646) | HistoryFingerprint | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:674–674](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L674-L674) | HistoryFingerprint | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:695–695](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L695-L695) | HistoryFingerprint | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
 | 622 | Path.Combine | resolved | string System.IO.Path.Combine(string, string) |
-| 622 | GetRecipeOffsetDirectory | resolved | string Drilling.File.ReviewOffset.CReviewOffsetFile.GetRecipeOffsetDirectory(string) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:986 |
+| 622 | GetRecipeOffsetDirectory | resolved | string Drilling.File.ReviewOffset.CReviewOffsetFile.GetRecipeOffsetDirectory(string) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:996 |
 | 623 | Directory.Exists | resolved | bool System.IO.Directory.Exists(string?) |
 | 624 | Directory.EnumerateFiles(directory, ApplyHistoryFileName, SearchOption.AllDirectories) .OrderBy(path => path, StringComparer.OrdinalIgnoreCase).ToArray | resolved | string[] System.Collections.Generic.IEnumerable<string>.ToArray<string>() |
 | 624 | Directory.EnumerateFiles(directory, ApplyHistoryFileName, SearchOption.AllDirectories) .OrderBy | resolved | System.Linq.IOrderedEnumerable<string> System.Collections.Generic.IEnumerable<string>.OrderBy<string, string>(System.Func<string, string>, System.Collections.Generic.IComparer<string>?) |
@@ -2356,7 +2365,7 @@ flowchart TD
 
 ### MethodDeclaration `OpenStableRead` · L636–636
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:636–636](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L636-L636)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:636–636](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L636-L636)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2375,12 +2384,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:327–327](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L327-L327) | OpenStableRead | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:379–379](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L379-L379) | OpenStableRead | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:431–431](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L431-L431) | OpenStableRead | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:638–638](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L638-L638) | OpenStableRead | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:716–716](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L716-L716) | OpenStableRead | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:948–948](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L948-L948) | OpenStableRead | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:327–327](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L327-L327) | OpenStableRead | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:379–379](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L379-L379) | OpenStableRead | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:431–431](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L431-L431) | OpenStableRead | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:638–638](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L638-L638) | OpenStableRead | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:716–716](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L716-L716) | OpenStableRead | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:950–950](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L950-L950) | OpenStableRead | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2398,7 +2407,7 @@ flowchart TD
 
 ### MethodDeclaration `Digest` · L637–637
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:637–637](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L637-L637)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:637–637](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L637-L637)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2417,12 +2426,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:328–328](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L328-L328) | Digest | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:382–382](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L382-L382) | Digest | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:431–431](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L431-L431) | Digest | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:638–638](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L638-L638) | Digest | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:717–717](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L717-L717) | Digest | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:949–949](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L949-L949) | Digest | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:328–328](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L328-L328) | Digest | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:382–382](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L382-L382) | Digest | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:431–431](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L431-L431) | Digest | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:638–638](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L638-L638) | Digest | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:717–717](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L717-L717) | Digest | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:951–951](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L951-L951) | Digest | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2444,7 +2453,7 @@ flowchart TD
 
 ### MethodDeclaration `FileDigest` · L638–638
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:638–638](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L638-L638)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:638–638](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L638-L638)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2463,8 +2472,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:631–631](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L631-L631) | FileDigest | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:838–838](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L838-L838) | FileDigest | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:631–631](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L631-L631) | FileDigest | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:838–838](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L838-L838) | FileDigest | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2487,7 +2496,7 @@ flowchart TD
 
 ### MethodDeclaration `WrittenValue` · L639–639
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:639–639](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L639-L639)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:639–639](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L639-L639)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2506,15 +2515,15 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:408–408](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L408-L408) | WrittenValue | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:408–408](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L408-L408) | WrittenValue | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:408–408](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L408-L408) | WrittenValue | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:408–408](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L408-L408) | WrittenValue | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
 | 639 | double.Parse | resolved | double double.Parse(string, System.IFormatProvider?) |
-| 639 | FormatDouble | resolved | string Drilling.File.ReviewOffset.CReviewOffsetFile.FormatDouble(double) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1073 |
+| 639 | FormatDouble | resolved | string Drilling.File.ReviewOffset.CReviewOffsetFile.FormatDouble(double) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1090 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -2527,7 +2536,7 @@ flowchart TD
 
 ### MethodDeclaration `FindSourceApplicationAcrossHistory` · L641–681
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:641–681](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L641-L681)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:641–681](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L641-L681)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2548,10 +2557,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:193–196](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L193-L196) | FindSourceApplicationAcrossHistory | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:232–235](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L232-L235) | FindSourceApplicationAcrossHistory | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:301–301](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L301-L301) | FindSourceApplicationAcrossHistory | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:336–336](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L336-L336) | FindSourceApplicationAcrossHistory | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:193–196](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L193-L196) | FindSourceApplicationAcrossHistory | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:232–235](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L232-L235) | FindSourceApplicationAcrossHistory | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:301–301](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L301-L301) | FindSourceApplicationAcrossHistory | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:336–336](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L336-L336) | FindSourceApplicationAcrossHistory | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2561,7 +2570,7 @@ flowchart TD
 | 647 | _recipeApplyHistoryCache.TryGetValue | resolved | bool System.Collections.Generic.Dictionary<string, Drilling.File.ReviewOffset.CReviewOffsetFile.ST_RECIPE_APPLY_HISTORY_CACHE>.TryGetValue(string, out Drilling.File.ReviewOffset.CReviewOffsetFile.ST_RECIPE_APPLY_HISTORY_CACHE) |
 | 650 | new Dictionary<string, ST_REVIEW_OFFSET_SOURCE_APPLICATION> | resolved | System.Collections.Generic.Dictionary<string, Drilling.Common.Review.ST_REVIEW_OFFSET_SOURCE_APPLICATION>.Dictionary(System.Collections.Generic.IEqualityComparer<string>?) |
 | 652 | Path.Combine | resolved | string System.IO.Path.Combine(string, string) |
-| 653 | GetRecipeOffsetDirectory | resolved | string Drilling.File.ReviewOffset.CReviewOffsetFile.GetRecipeOffsetDirectory(string) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:986 |
+| 653 | GetRecipeOffsetDirectory | resolved | string Drilling.File.ReviewOffset.CReviewOffsetFile.GetRecipeOffsetDirectory(string) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:996 |
 | 655 | Directory.Exists | resolved | bool System.IO.Directory.Exists(string?) |
 | 657 | Directory.EnumerateFiles | resolved | System.Collections.Generic.IEnumerable<string> System.IO.Directory.EnumerateFiles(string, string, System.IO.SearchOption) |
 | 662 | cancellationToken.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
@@ -2631,7 +2640,7 @@ flowchart TD
 
 ### MethodDeclaration `UpdateRecipeApplyHistoryCache` · L683–703
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:683–703](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L683-L703)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:683–703](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L683-L703)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2651,8 +2660,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:260–260](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L260-L260) | UpdateRecipeApplyHistoryCache | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:346–346](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L346-L346) | UpdateRecipeApplyHistoryCache | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:260–260](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L260-L260) | UpdateRecipeApplyHistoryCache | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:346–346](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L346-L346) | UpdateRecipeApplyHistoryCache | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2694,7 +2703,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadApplyHistory` · L705–782
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:705–782](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L705-L782)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:705–782](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L705-L782)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2714,11 +2723,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:249–249](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L249-L249) | LoadApplyHistory | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:306–306](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L306-L306) | LoadApplyHistory | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:343–343](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L343-L343) | LoadApplyHistory | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:498–498](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L498-L498) | LoadApplyHistory | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:663–663](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L663-L663) | LoadApplyHistory | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:249–249](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L249-L249) | LoadApplyHistory | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:306–306](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L306-L306) | LoadApplyHistory | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:343–343](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L343-L343) | LoadApplyHistory | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:498–498](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L498-L498) | LoadApplyHistory | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:663–663](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L663-L663) | LoadApplyHistory | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2842,7 +2851,7 @@ flowchart TD
 
 ### MethodDeclaration `AppendApplyHistory` · L784–795
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:784–795](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L784-L795)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:784–795](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L784-L795)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2864,8 +2873,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:255–259](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L255-L259) | AppendApplyHistory | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:345–345](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L345-L345) | AppendApplyHistory | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:255–259](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L255-L259) | AppendApplyHistory | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:345–345](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L345-L345) | AppendApplyHistory | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2889,7 +2898,7 @@ flowchart TD
 
 ### MethodDeclaration `WriteApplyHistory` · L797–824
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:797–824](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L797-L824)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:797–824](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L797-L824)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2910,10 +2919,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:508–508](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L508-L508) | WriteApplyHistory | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:517–517](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L517-L517) | WriteApplyHistory | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:556–556](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L556-L556) | WriteApplyHistory | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:794–794](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L794-L794) | WriteApplyHistory | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:508–508](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L508-L508) | WriteApplyHistory | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:517–517](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L517-L517) | WriteApplyHistory | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:556–556](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L556-L556) | WriteApplyHistory | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:794–794](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L794-L794) | WriteApplyHistory | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2980,7 +2989,7 @@ flowchart TD
 
 ### MethodDeclaration `UpdateApplyHistoryCache` · L826–847
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:826–847](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L826-L847)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:826–847](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L826-L847)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3000,8 +3009,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:780–780](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L780-L780) | UpdateApplyHistoryCache | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:815–815](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L815-L815) | UpdateApplyHistoryCache | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:780–780](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L780-L780) | UpdateApplyHistoryCache | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:815–815](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L815-L815) | UpdateApplyHistoryCache | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3047,7 +3056,7 @@ flowchart TD
 
 ### MethodDeclaration `ToApplyHistoryCsvRow` · L849–858
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:849–858](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L849-L858)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:849–858](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L849-L858)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3086,7 +3095,7 @@ flowchart TD
 
 ### MethodDeclaration `GetApplyHistoryPath` · L860–870
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:860–870](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L860-L870)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:860–870](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L860-L870)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3106,9 +3115,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:248–248](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L248-L248) | GetApplyHistoryPath | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:342–342](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L342-L342) | GetApplyHistoryPath | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:496–496](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L496-L496) | GetApplyHistoryPath | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:248–248](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L248-L248) | GetApplyHistoryPath | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:342–342](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L342-L342) | GetApplyHistoryPath | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:496–496](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L496-L496) | GetApplyHistoryPath | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3116,7 +3125,7 @@ flowchart TD
 | --- | --- | --- | --- |
 | 862 | appliedAt.ToLocalTime | resolved | System.DateTimeOffset System.DateTimeOffset.ToLocalTime() |
 | 863 | Path.Combine | resolved | string System.IO.Path.Combine(params System.ReadOnlySpan<string>) |
-| 864 | GetRecipeOffsetDirectory | resolved | string Drilling.File.ReviewOffset.CReviewOffsetFile.GetRecipeOffsetDirectory(string) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:986 |
+| 864 | GetRecipeOffsetDirectory | resolved | string Drilling.File.ReviewOffset.CReviewOffsetFile.GetRecipeOffsetDirectory(string) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:996 |
 | 866 | local.Year.ToString | resolved | string int.ToString(string?, System.IFormatProvider?) |
 | 867 | local.Month.ToString | resolved | string int.ToString(string?, System.IFormatProvider?) |
 | 868 | local.Day.ToString | resolved | string int.ToString(string?, System.IFormatProvider?) |
@@ -3139,7 +3148,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeSourceIdentity` · L872–897
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:872–897](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L872-L897)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:872–897](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L872-L897)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3159,10 +3168,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:192–192](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L192-L192) | NormalizeSourceIdentity | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:230–230](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L230-L230) | NormalizeSourceIdentity | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:300–300](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L300-L300) | NormalizeSourceIdentity | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:335–335](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L335-L335) | NormalizeSourceIdentity | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:192–192](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L192-L192) | NormalizeSourceIdentity | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:230–230](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L230-L230) | NormalizeSourceIdentity | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:300–300](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L300-L300) | NormalizeSourceIdentity | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:335–335](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L335-L335) | NormalizeSourceIdentity | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3228,7 +3237,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeStoredSourceIdentity` · L899–905
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:899–905](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L899-L905)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:899–905](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L899-L905)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3247,7 +3256,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:740–744](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L740-L744) | NormalizeStoredSourceIdentity | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:740–744](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L740-L744) | NormalizeStoredSourceIdentity | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3277,7 +3286,7 @@ flowchart TD
 
 ### MethodDeclaration `RequireRecipeId` · L907–916
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:907–916](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L907-L916)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:907–916](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L907-L916)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3297,17 +3306,17 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L191-L191) | RequireRecipeId | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:228–228](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L228-L228) | RequireRecipeId | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:299–299](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L299-L299) | RequireRecipeId | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:323–323](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L323-L323) | RequireRecipeId | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:366–366](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L366-L366) | RequireRecipeId | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L191-L191) | RequireRecipeId | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:228–228](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L228-L228) | RequireRecipeId | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:299–299](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L299-L299) | RequireRecipeId | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:323–323](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L323-L323) | RequireRecipeId | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:366–366](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L366-L366) | RequireRecipeId | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 909 | NormalizeRecipeId | resolved | string Drilling.File.ReviewOffset.CReviewOffsetFile.NormalizeRecipeId(string) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1068 |
+| 909 | NormalizeRecipeId | resolved | string Drilling.File.ReviewOffset.CReviewOffsetFile.NormalizeRecipeId(string) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1085 |
 | 910 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
 | 912 | new InvalidDataException | resolved | System.IO.InvalidDataException.InvalidDataException(string?) |
 
@@ -3337,7 +3346,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateArchivePath` · L918–929
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:918–929](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L918-L929)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:918–929](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L918-L929)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3357,7 +3366,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:495–495](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L495-L495) | CreateArchivePath | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:495–495](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L495-L495) | CreateArchivePath | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3403,7 +3412,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadSnapshotFile` · L933–940
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:933–940](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L933-L940)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:933–940](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L933-L940)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3431,9 +3440,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1300–1300](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1300-L1300) | Drilling.File.ReviewOffset.CReviewOffsetFile.ReadSnapshotFile | False |
-| [tests/ManualInspection/BackendReadHarness/OffsetCsvTransferCases.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/OffsetCsvTransferCases.cs#L32-L32) | CReviewOffsetFile.ReadSnapshotFile | False |
-| [tests/ManualInspection/BackendReadHarness/OffsetCsvTransferCases.cs:179–179](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/OffsetCsvTransferCases.cs#L179-L179) | CReviewOffsetFile.ReadSnapshotFile | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1328–1328](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1328-L1328) | Drilling.File.ReviewOffset.CReviewOffsetFile.ReadSnapshotFile | False |
+| [tests/ManualInspection/BackendReadHarness/OffsetCsvTransferCases.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/BackendReadHarness/OffsetCsvTransferCases.cs#L32-L32) | CReviewOffsetFile.ReadSnapshotFile | False |
+| [tests/ManualInspection/BackendReadHarness/OffsetCsvTransferCases.cs:179–179](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/BackendReadHarness/OffsetCsvTransferCases.cs#L179-L179) | CReviewOffsetFile.ReadSnapshotFile | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3445,7 +3454,7 @@ flowchart TD
 | 937 | Path.GetExtension(full).Equals | resolved | bool string.Equals(string?, System.StringComparison) |
 | 937 | Path.GetExtension | resolved | string? System.IO.Path.GetExtension(string?) |
 | 938 | new InvalidDataException | resolved | System.IO.InvalidDataException.InvalidDataException(string?) |
-| 939 | Load | resolved | Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA Drilling.File.ReviewOffset.CReviewOffsetFile.Load(string, string, System.Threading.CancellationToken) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:942 |
+| 939 | Load | resolved | Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA Drilling.File.ReviewOffset.CReviewOffsetFile.Load(string, string, System.Threading.CancellationToken) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:944 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -3479,9 +3488,24 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `Load` · L942–984
+### FieldDeclaration `_lastParsed` · L942–942
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:942–984](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L942-L984)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:942–942](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L942-L942)
+
+| 항목 | 실제 추출 값 |
+| --- | --- |
+| 서명 | Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA? Drilling.File.ReviewOffset.CReviewOffsetFile._lastParsed |
+| 접근/수식자 | Private / private, static |
+| 반환/값 타입 | Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA? |
+| 소속 타입 | source:Drilling.File/ReviewOffset/CReviewOffsetFile.cs:238:ClassDeclaration |
+
+현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
+
+변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
+
+### MethodDeclaration `Load` · L944–994
+
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:944–994](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L944-L994)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3502,115 +3526,134 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L104-L104) | Load | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:151–151](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L151-L151) | Load | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:488–488](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L488-L488) | Load | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:490–490](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L490-L490) | Load | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:939–939](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L939-L939) | Load | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L104-L104) | Load | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:151–151](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L151-L151) | Load | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:488–488](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L488-L488) | Load | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:490–490](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L490-L490) | Load | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:939–939](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L939-L939) | Load | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 948 | OpenStableRead | resolved | System.IO.FileStream Drilling.File.ReviewOffset.CReviewOffsetFile.OpenStableRead(string) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:636 |
-| 949 | Digest | resolved | string Drilling.File.ReviewOffset.CReviewOffsetFile.Digest(System.IO.Stream) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:637 |
-| 950 | CCsvParser.ValidateRequiredHeaders | resolved | void Drilling.File.Parser.CCsvParser.ValidateRequiredHeaders(string, string, System.Collections.Generic.IEnumerable<System.Collections.Generic.IEnumerable<string>>) · Drilling.File/Parser/CCsvParser.cs:280 |
-| 955 | new List<int> | resolved | System.Collections.Generic.List<int>.List() |
-| 956 | CCsvParser.ReadHeaders(path) .Any | resolved | bool System.Collections.Generic.IEnumerable<string>.Any<string>(System.Func<string, bool>) |
-| 956 | CCsvParser.ReadHeaders | resolved | System.Collections.Generic.IReadOnlyList<string> Drilling.File.Parser.CCsvParser.ReadHeaders(string) · Drilling.File/Parser/CCsvParser.cs:253 |
-| 957 | string.Equals | resolved | bool string.Equals(string?, string?, System.StringComparison) |
-| 957 | header.Trim | resolved | string string.Trim() |
-| 958 | CCsvParser.Read | resolved | System.Collections.Generic.IReadOnlyList<System.Collections.Generic.IReadOnlyDictionary<string, string>> Drilling.File.Parser.CCsvParser.Read(string, System.Collections.Generic.IList<int>?) · Drilling.File/Parser/CCsvParser.cs:15 |
-| 962 | token.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
-| 963 | ToOffsetRow | resolved | Drilling.Common.Review.ST_REVIEW_OFFSET_ROW Drilling.File.ReviewOffset.CReviewOffsetFile.ToOffsetRow(System.Collections.Generic.IReadOnlyDictionary<string, string>, int) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:991 |
-| 966 | new CReviewOffsetValidationException | resolved | Drilling.Common.Recipe.CReviewOffsetValidationException.CReviewOffsetValidationException(string, int, string) · Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1247 |
-| 969 | CReviewOffsetData.ValidateRows | resolved | Drilling.Common.Review.ST_REVIEW_OFFSET_ROW[] Drilling.Common.Recipe.CReviewOffsetData.ValidateRows(System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_OFFSET_ROW>, string, System.Collections.Generic.IReadOnlyList<int>?, System.Threading.CancellationToken) · Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1164 |
-| 970 | new FileInfo | resolved | System.IO.FileInfo.FileInfo(string) |
-| 971 | TryParseSavedAt | resolved | System.DateTimeOffset? Drilling.File.ReviewOffset.CReviewOffsetFile.TryParseSavedAt(string) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1049 |
-| 974 | rows.Select(row => row.IsMeasurementOffsetInitialized && !row.MeasurementInitializedAt.HasValue ? row with { MeasurementInitializedAt = savedAt } : row).ToArray | unresolved | None |
-| 974 | rows.Select | candidate | OverloadResolutionFailure |
-| 976 | new ST_REVIEW_OFFSET_FILE_DATA | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 983 | new CReviewOffsetValidationException | resolved | Drilling.Common.Recipe.CReviewOffsetValidationException.CReviewOffsetValidationException(string, int, string) · Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1247 |
+| 950 | OpenStableRead | resolved | System.IO.FileStream Drilling.File.ReviewOffset.CReviewOffsetFile.OpenStableRead(string) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:636 |
+| 951 | Digest | resolved | string Drilling.File.ReviewOffset.CReviewOffsetFile.Digest(System.IO.Stream) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:637 |
+| 952 | token.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
+| 953 | new FileInfo | resolved | System.IO.FileInfo.FileInfo(string) |
+| 954 | TryParseSavedAt | resolved | System.DateTimeOffset? Drilling.File.ReviewOffset.CReviewOffsetFile.TryParseSavedAt(string) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1066 |
+| 956 | Volatile.Read | resolved | Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA? System.Threading.Volatile.Read<Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA?>(ref readonly Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA?) |
+| 958 | cached.SavedAt.EqualsExact | resolved | bool System.DateTimeOffset.EqualsExact(System.DateTimeOffset) |
+| 960 | new CCsvParser.CsvCursor | resolved | Drilling.File.Parser.CCsvParser.CsvCursor.CsvCursor(string, string, System.Collections.Generic.IEnumerable<System.Collections.Generic.IEnumerable<string>>) · Drilling.File/Parser/CCsvParser.cs:351 |
+| 961 | new OffsetColumns | resolved | Drilling.File.ReviewOffset.CReviewOffsetFile.OffsetColumns.OffsetColumns(Drilling.File.Parser.CCsvParser.CsvCursor) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1001 |
+| 963 | new List<int> | resolved | System.Collections.Generic.List<int>.List() |
+| 964 | new List<ST_REVIEW_OFFSET_ROW> | resolved | System.Collections.Generic.List<Drilling.Common.Review.ST_REVIEW_OFFSET_ROW>.List() |
+| 966 | csv.Read | resolved | bool Drilling.File.Parser.CCsvParser.CsvCursor.Read() · Drilling.File/Parser/CCsvParser.cs:385 |
+| 968 | token.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
+| 974 | parsed.Add | resolved | void System.Collections.Generic.List<Drilling.Common.Review.ST_REVIEW_OFFSET_ROW>.Add(Drilling.Common.Review.ST_REVIEW_OFFSET_ROW) |
+| 974 | ToOffsetRow | resolved | Drilling.Common.Review.ST_REVIEW_OFFSET_ROW Drilling.File.ReviewOffset.CReviewOffsetFile.ToOffsetRow(Drilling.File.Parser.CCsvParser.CsvCursor, Drilling.File.ReviewOffset.CReviewOffsetFile.OffsetColumns, System.DateTimeOffset) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1012 |
+| 975 | lineNumbers.Add | resolved | void System.Collections.Generic.List<int>.Add(int) |
+| 979 | new CReviewOffsetValidationException | resolved | Drilling.Common.Recipe.CReviewOffsetValidationException.CReviewOffsetValidationException(string, int, string) · Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1322 |
+| 983 | CReviewOffsetData.FreezeRows | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_OFFSET_ROW> Drilling.Common.Recipe.CReviewOffsetData.FreezeRows(System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_OFFSET_ROW>, string, System.Collections.Generic.IReadOnlyList<int>?, System.Threading.CancellationToken) · Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1218 |
+| 984 | new ST_REVIEW_OFFSET_FILE_DATA | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
+| 990 | Volatile.Write | resolved | void System.Threading.Volatile.Write<Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA?>(ref Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA?, Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA?) |
+| 993 | new CReviewOffsetValidationException | resolved | Drilling.Common.Recipe.CReviewOffsetValidationException.CReviewOffsetValidationException(string, int, string) · Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1322 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 944 | try | 예외 처리 범위입니다: try |
-| 948 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: OpenStableRead(path) |
-| 948 | using-declaration | 정리할 자원을 선언합니다: using var immutable = OpenStableRead(path); |
-| 948 | variable-initializer | 변수의 초기값을 지정합니다: immutable = OpenStableRead(path) |
-| 949 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Digest(immutable) |
-| 949 | local-declaration | 지역 변수를 선언합니다: var contentSha256 = Digest(immutable); |
-| 949 | variable-initializer | 변수의 초기값을 지정합니다: contentSha256 = Digest(immutable) |
-| 950 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CCsvParser.ValidateRequiredHeaders( path, "Review Offset", RequiredHeaderGroups) |
-| 955 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<int>() |
-| 955 | local-declaration | 지역 변수를 선언합니다: var lineNumbers = new List<int>(); |
-| 955 | variable-initializer | 변수의 초기값을 지정합니다: lineNumbers = new List<int>() |
-| 956 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CCsvParser.ReadHeaders(path) |
-| 956 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CCsvParser.ReadHeaders(path) .Any(header => string.Equals(header.Trim(), "MEASUREMENT_STATE", StringComparison.OrdinalIgnoreCase)) |
-| 956 | local-declaration | 지역 변수를 선언합니다: var hasMeasurementState = CCsvParser.ReadHeaders(path) .Any(header => string.Equals(header.Trim(), "MEASUREMENT_STATE", StringComparison.OrdinalIgnoreCase)); |
-| 956 | variable-initializer | 변수의 초기값을 지정합니다: hasMeasurementState = CCsvParser.ReadHeaders(path) .Any(header => string.Equals(header.Trim(), "MEASUREMENT_STATE", StringComparison.OrdinalIgnoreCase)) |
-| 957 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Equals(header.Trim(), "MEASUREMENT_STATE", StringComparison.OrdinalIgnoreCase) |
-| 957 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: header.Trim() |
-| 958 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CCsvParser.Read(path, lineNumbers) |
-| 958 | local-declaration | 지역 변수를 선언합니다: var sourceRows = CCsvParser.Read(path, lineNumbers); |
-| 958 | variable-initializer | 변수의 초기값을 지정합니다: sourceRows = CCsvParser.Read(path, lineNumbers) |
-| 959 | local-declaration | 지역 변수를 선언합니다: var parsed = new ST_REVIEW_OFFSET_ROW[sourceRows.Count]; |
-| 959 | variable-initializer | 변수의 초기값을 지정합니다: parsed = new ST_REVIEW_OFFSET_ROW[sourceRows.Count] |
-| 960 | variable-initializer | 변수의 초기값을 지정합니다: index = 0 |
-| 960 | for | 초기화·조건·증감이 있는 반복입니다: for (var index = 0; index < sourceRows.Count; index++) |
-| 962 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested() |
-| 963 | assignment | 값을 대상에 대입합니다: parsed[index] = ToOffsetRow(sourceRows[index], lineNumbers[index]) |
-| 963 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ToOffsetRow(sourceRows[index], lineNumbers[index]) |
-| 963 | try | 예외 처리 범위입니다: try |
-| 964 | catch | 지정 예외를 처리합니다: catch (InvalidDataException error) |
-| 966 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewOffsetValidationException(path, lineNumbers[index], error.Message) |
-| 966 | throw | 예외를 발생/전달합니다: throw new CReviewOffsetValidationException(path, lineNumbers[index], error.Message); |
-| 969 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewOffsetData.ValidateRows(parsed, path, lineNumbers, token) |
-| 969 | local-declaration | 지역 변수를 선언합니다: var rows = CReviewOffsetData.ValidateRows(parsed, path, lineNumbers, token); |
-| 969 | variable-initializer | 변수의 초기값을 지정합니다: rows = CReviewOffsetData.ValidateRows(parsed, path, lineNumbers, token) |
-| 970 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new FileInfo(path) |
-| 970 | local-declaration | 지역 변수를 선언합니다: var fileInfo = new FileInfo(path); |
-| 970 | variable-initializer | 변수의 초기값을 지정합니다: fileInfo = new FileInfo(path) |
-| 971 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryParseSavedAt(fileInfo.Name) |
-| 971 | local-declaration | 지역 변수를 선언합니다: var savedAt = TryParseSavedAt(fileInfo.Name) ?? fileInfo.LastWriteTime; |
-| 971 | variable-initializer | 변수의 초기값을 지정합니다: savedAt = TryParseSavedAt(fileInfo.Name) ?? fileInfo.LastWriteTime |
-| 974 | assignment | 값을 대상에 대입합니다: rows = rows.Select(row => row.IsMeasurementOffsetInitialized && !row.MeasurementInitializedAt.HasValue ? row with { MeasurementInitializedAt = savedAt } : row).ToArray() |
-| 974 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Select(row => row.IsMeasurementOffsetInitialized && !row.MeasurementInitializedAt.HasValue ? row with { MeasurementInitializedAt = savedAt } : row).ToArray() |
-| 974 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Select(row => row.IsMeasurementOffsetInitialized && !row.MeasurementInitializedAt.HasValue ? row with { MeasurementInitializedAt = savedAt } : row) |
-| 974 | conditional-expression | 조건에 따라 결과식을 선택합니다: row.IsMeasurementOffsetInitialized && !row.MeasurementInitializedAt.HasValue ? row with { MeasurementInitializedAt = savedAt } : row |
-| 975 | assignment | 값을 대상에 대입합니다: MeasurementInitializedAt = savedAt |
-| 976 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_REVIEW_OFFSET_FILE_DATA( recipeId, fileInfo.FullName, fileInfo.Name, savedAt, rows) { ContentSha256 = contentSha256, HasMeasurementStateMetadata = hasMeasurementState } |
-| 976 | return | 호출자에게 값 또는 제어를 반환합니다: return new ST_REVIEW_OFFSET_FILE_DATA( recipeId, fileInfo.FullName, fileInfo.Name, savedAt, rows) { ContentSha256 = contentSha256, HasMeasurementStateMetadata = hasMeasurementState }; |
-| 981 | assignment | 값을 대상에 대입합니다: ContentSha256 = contentSha256 |
-| 981 | assignment | 값을 대상에 대입합니다: HasMeasurementStateMetadata = hasMeasurementState |
-| 983 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewOffsetValidationException(path, 0, error.Message) |
-| 983 | catch | 지정 예외를 처리합니다: catch (InvalidDataException error) |
-| 983 | throw | 예외를 발생/전달합니다: throw new CReviewOffsetValidationException(path, 0, error.Message); |
+| 946 | try | 예외 처리 범위입니다: try |
+| 950 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: OpenStableRead(path) |
+| 950 | using-declaration | 정리할 자원을 선언합니다: using var immutable = OpenStableRead(path); |
+| 950 | variable-initializer | 변수의 초기값을 지정합니다: immutable = OpenStableRead(path) |
+| 951 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Digest(immutable) |
+| 951 | local-declaration | 지역 변수를 선언합니다: var contentSha256 = Digest(immutable); |
+| 951 | variable-initializer | 변수의 초기값을 지정합니다: contentSha256 = Digest(immutable) |
+| 952 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested() |
+| 953 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new FileInfo(path) |
+| 953 | local-declaration | 지역 변수를 선언합니다: var fileInfo = new FileInfo(path); |
+| 953 | variable-initializer | 변수의 초기값을 지정합니다: fileInfo = new FileInfo(path) |
+| 954 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryParseSavedAt(fileInfo.Name) |
+| 954 | local-declaration | 지역 변수를 선언합니다: var savedAt = TryParseSavedAt(fileInfo.Name) ?? fileInfo.LastWriteTime; |
+| 954 | variable-initializer | 변수의 초기값을 지정합니다: savedAt = TryParseSavedAt(fileInfo.Name) ?? fileInfo.LastWriteTime |
+| 956 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Volatile.Read(ref _lastParsed) |
+| 956 | local-declaration | 지역 변수를 선언합니다: var cached = Volatile.Read(ref _lastParsed); |
+| 956 | variable-initializer | 변수의 초기값을 지정합니다: cached = Volatile.Read(ref _lastParsed) |
+| 957 | if | 조건에 따라 분기합니다: if (cached is not null && cached.FilePath == fileInfo.FullName && cached.RecipeId == recipeId && cached.SavedAt.EqualsExact(savedAt) && cached.ContentSha256 == contentSha256) |
+| 958 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cached.SavedAt.EqualsExact(savedAt) |
+| 959 | return | 호출자에게 값 또는 제어를 반환합니다: return cached; |
+| 960 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CCsvParser.CsvCursor(path, "Review Offset", RequiredHeaderGroups) |
+| 960 | local-declaration | 지역 변수를 선언합니다: var csv = new CCsvParser.CsvCursor(path, "Review Offset", RequiredHeaderGroups); |
+| 960 | variable-initializer | 변수의 초기값을 지정합니다: csv = new CCsvParser.CsvCursor(path, "Review Offset", RequiredHeaderGroups) |
+| 961 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new OffsetColumns(csv) |
+| 961 | local-declaration | 지역 변수를 선언합니다: var columns = new OffsetColumns(csv); |
+| 961 | variable-initializer | 변수의 초기값을 지정합니다: columns = new OffsetColumns(csv) |
+| 962 | local-declaration | 지역 변수를 선언합니다: var hasMeasurementState = columns.State >= 0; |
+| 962 | variable-initializer | 변수의 초기값을 지정합니다: hasMeasurementState = columns.State >= 0 |
+| 963 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<int>() |
+| 963 | local-declaration | 지역 변수를 선언합니다: var lineNumbers = new List<int>(); |
+| 963 | variable-initializer | 변수의 초기값을 지정합니다: lineNumbers = new List<int>() |
+| 964 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<ST_REVIEW_OFFSET_ROW>() |
+| 964 | local-declaration | 지역 변수를 선언합니다: var parsed = new List<ST_REVIEW_OFFSET_ROW>(); |
+| 964 | variable-initializer | 변수의 초기값을 지정합니다: parsed = new List<ST_REVIEW_OFFSET_ROW>() |
+| 965 | local-declaration | 지역 변수를 선언합니다: CReviewOffsetValidationException? invalid = null; |
+| 965 | variable-initializer | 변수의 초기값을 지정합니다: invalid = null |
+| 966 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: csv.Read() |
+| 966 | while | 조건을 먼저 확인하며 반복합니다: while (csv.Read()) |
+| 968 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested() |
+| 971 | continue | 다음 반복으로 진행합니다: continue; |
+| 971 | if | 조건에 따라 분기합니다: if (invalid is not null) |
+| 972 | try | 예외 처리 범위입니다: try |
+| 974 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: parsed.Add(ToOffsetRow(csv, columns, savedAt)) |
+| 974 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ToOffsetRow(csv, columns, savedAt) |
+| 975 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: lineNumbers.Add(csv.LineNumber) |
+| 977 | catch | 지정 예외를 처리합니다: catch (InvalidDataException error) |
+| 979 | assignment | 값을 대상에 대입합니다: invalid = new CReviewOffsetValidationException(path, csv.LineNumber, error.Message) |
+| 979 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewOffsetValidationException(path, csv.LineNumber, error.Message) |
+| 982 | if | 조건에 따라 분기합니다: if (invalid is not null) |
+| 982 | throw | 예외를 발생/전달합니다: throw invalid; |
+| 983 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewOffsetData.FreezeRows(parsed, path, lineNumbers, token) |
+| 983 | local-declaration | 지역 변수를 선언합니다: var rows = CReviewOffsetData.FreezeRows(parsed, path, lineNumbers, token); |
+| 983 | variable-initializer | 변수의 초기값을 지정합니다: rows = CReviewOffsetData.FreezeRows(parsed, path, lineNumbers, token) |
+| 984 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_REVIEW_OFFSET_FILE_DATA( recipeId, fileInfo.FullName, fileInfo.Name, savedAt, rows) { ContentSha256 = contentSha256, HasMeasurementStateMetadata = hasMeasurementState } |
+| 984 | local-declaration | 지역 변수를 선언합니다: var result = new ST_REVIEW_OFFSET_FILE_DATA( recipeId, fileInfo.FullName, fileInfo.Name, savedAt, rows) { ContentSha256 = contentSha256, HasMeasurementStateMetadata = hasMeasurementState }; |
+| 984 | variable-initializer | 변수의 초기값을 지정합니다: result = new ST_REVIEW_OFFSET_FILE_DATA( recipeId, fileInfo.FullName, fileInfo.Name, savedAt, rows) { ContentSha256 = contentSha256, HasMeasurementStateMetadata = hasMeasurementState } |
+| 989 | assignment | 값을 대상에 대입합니다: ContentSha256 = contentSha256 |
+| 989 | assignment | 값을 대상에 대입합니다: HasMeasurementStateMetadata = hasMeasurementState |
+| 990 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Volatile.Write(ref _lastParsed, result) |
+| 991 | return | 호출자에게 값 또는 제어를 반환합니다: return result; |
+| 993 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewOffsetValidationException(path, 0, error.Message) |
+| 993 | catch | 지정 예외를 처리합니다: catch (InvalidDataException error) |
+| 993 | throw | 예외를 발생/전달합니다: throw new CReviewOffsetValidationException(path, 0, error.Message); |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["Load"]
- N0["L944 try"]
+ N0["L946 try"]
  M -->|포함| N0
- N1["L960 for"]
+ N1["L957 if"]
  N0 -->|포함| N1
- N2["L963 try"]
- N1 -->|포함| N2
- N3["L964 catch"]
+ N2["L966 while"]
+ N0 -->|포함| N2
+ N3["L971 if"]
  N2 -->|포함| N3
- N4["L983 catch"]
- N0 -->|포함| N4
+ N4["L972 try"]
+ N2 -->|포함| N4
+ N5["L977 catch"]
+ N4 -->|포함| N5
+ N6["L982 if"]
+ N0 -->|포함| N6
+ N7["L993 catch"]
+ N0 -->|포함| N7
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `GetRecipeOffsetDirectory` · L986–989
+### MethodDeclaration `GetRecipeOffsetDirectory` · L996–999
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:986–989](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L986-L989)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:996–999](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L996-L999)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3629,39 +3672,235 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L85-L85) | GetRecipeOffsetDirectory | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L139-L139) | GetRecipeOffsetDirectory | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:303–303](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L303-L303) | GetRecipeOffsetDirectory | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:412–412](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L412-L412) | GetRecipeOffsetDirectory | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:470–470](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L470-L470) | GetRecipeOffsetDirectory | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:622–622](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L622-L622) | GetRecipeOffsetDirectory | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:653–653](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L653-L653) | GetRecipeOffsetDirectory | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:864–864](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L864-L864) | GetRecipeOffsetDirectory | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L85-L85) | GetRecipeOffsetDirectory | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L139-L139) | GetRecipeOffsetDirectory | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:303–303](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L303-L303) | GetRecipeOffsetDirectory | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:412–412](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L412-L412) | GetRecipeOffsetDirectory | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:470–470](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L470-L470) | GetRecipeOffsetDirectory | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:622–622](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L622-L622) | GetRecipeOffsetDirectory | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:653–653](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L653-L653) | GetRecipeOffsetDirectory | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:864–864](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L864-L864) | GetRecipeOffsetDirectory | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 988 | Path.Combine | resolved | string System.IO.Path.Combine(string, string) |
-| 988 | SanitizeFileName | resolved | string Drilling.File.ReviewOffset.CReviewOffsetFile.SanitizeFileName(string) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1078 |
+| 998 | Path.Combine | resolved | string System.IO.Path.Combine(string, string) |
+| 998 | SanitizeFileName | resolved | string Drilling.File.ReviewOffset.CReviewOffsetFile.SanitizeFileName(string) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1095 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 988 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(_recipeRoot, $"{SanitizeFileName(recipeId)}_reviewoffset") |
-| 988 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SanitizeFileName(recipeId) |
-| 988 | return | 호출자에게 값 또는 제어를 반환합니다: return Path.Combine(_recipeRoot, $"{SanitizeFileName(recipeId)}_reviewoffset"); |
+| 998 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(_recipeRoot, $"{SanitizeFileName(recipeId)}_reviewoffset") |
+| 998 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SanitizeFileName(recipeId) |
+| 998 | return | 호출자에게 값 또는 제어를 반환합니다: return Path.Combine(_recipeRoot, $"{SanitizeFileName(recipeId)}_reviewoffset"); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ToOffsetRow` · L991–1033
+### FieldDeclaration `Cell` · L1003–1003
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:991–1033](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L991-L1033)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1003–1003](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1003-L1003)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
-| 서명 | Drilling.Common.Review.ST_REVIEW_OFFSET_ROW Drilling.File.ReviewOffset.CReviewOffsetFile.ToOffsetRow(System.Collections.Generic.IReadOnlyDictionary<string, string>, int) |
+| 서명 | int Drilling.File.ReviewOffset.CReviewOffsetFile.OffsetColumns.Cell |
+| 접근/수식자 | Public / public, readonly |
+| 반환/값 타입 | int |
+| 소속 타입 | source:Drilling.File/ReviewOffset/CReviewOffsetFile.cs:46713:ClassDeclaration |
+
+현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
+
+호출하는 대상과 해석 범위:
+
+| 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
+| --- | --- | --- | --- |
+| 1003 | csv.Column | resolved | int Drilling.File.Parser.CCsvParser.CsvCursor.Column(string) · Drilling.File/Parser/CCsvParser.cs:366 |
+
+본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
+
+| 원본 행 | 종류 | 주석 해설 |
+| --- | --- | --- |
+| 1003 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: csv.Column("CELLID") |
+| 1003 | variable-initializer | 변수의 초기값을 지정합니다: Cell = csv.Column("CELLID") |
+
+변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
+
+### FieldDeclaration `Shot` · L1004–1004
+
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1004–1004](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1004-L1004)
+
+| 항목 | 실제 추출 값 |
+| --- | --- |
+| 서명 | int Drilling.File.ReviewOffset.CReviewOffsetFile.OffsetColumns.Shot |
+| 접근/수식자 | Public / public, readonly |
+| 반환/값 타입 | int |
+| 소속 타입 | source:Drilling.File/ReviewOffset/CReviewOffsetFile.cs:46713:ClassDeclaration |
+
+현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
+
+호출하는 대상과 해석 범위:
+
+| 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
+| --- | --- | --- | --- |
+| 1004 | csv.Column | resolved | int Drilling.File.Parser.CCsvParser.CsvCursor.Column(string) · Drilling.File/Parser/CCsvParser.cs:366 |
+
+본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
+
+| 원본 행 | 종류 | 주석 해설 |
+| --- | --- | --- |
+| 1004 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: csv.Column("SHOTID") |
+| 1004 | variable-initializer | 변수의 초기값을 지정합니다: Shot = csv.Column("SHOTID") |
+
+변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
+
+### FieldDeclaration `X` · L1005–1005
+
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1005–1005](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1005-L1005)
+
+| 항목 | 실제 추출 값 |
+| --- | --- |
+| 서명 | int Drilling.File.ReviewOffset.CReviewOffsetFile.OffsetColumns.X |
+| 접근/수식자 | Public / public, readonly |
+| 반환/값 타입 | int |
+| 소속 타입 | source:Drilling.File/ReviewOffset/CReviewOffsetFile.cs:46713:ClassDeclaration |
+
+현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
+
+호출하는 대상과 해석 범위:
+
+| 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
+| --- | --- | --- | --- |
+| 1005 | csv.Column | resolved | int Drilling.File.Parser.CCsvParser.CsvCursor.Column(string) · Drilling.File/Parser/CCsvParser.cs:366 |
+
+본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
+
+| 원본 행 | 종류 | 주석 해설 |
+| --- | --- | --- |
+| 1005 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: csv.Column("REVIEWOFFSETX") |
+| 1005 | variable-initializer | 변수의 초기값을 지정합니다: X = csv.Column("REVIEWOFFSETX") |
+
+변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
+
+### FieldDeclaration `Y` · L1006–1006
+
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1006–1006](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1006-L1006)
+
+| 항목 | 실제 추출 값 |
+| --- | --- |
+| 서명 | int Drilling.File.ReviewOffset.CReviewOffsetFile.OffsetColumns.Y |
+| 접근/수식자 | Public / public, readonly |
+| 반환/값 타입 | int |
+| 소속 타입 | source:Drilling.File/ReviewOffset/CReviewOffsetFile.cs:46713:ClassDeclaration |
+
+현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
+
+호출하는 대상과 해석 범위:
+
+| 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
+| --- | --- | --- | --- |
+| 1006 | csv.Column | resolved | int Drilling.File.Parser.CCsvParser.CsvCursor.Column(string) · Drilling.File/Parser/CCsvParser.cs:366 |
+
+본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
+
+| 원본 행 | 종류 | 주석 해설 |
+| --- | --- | --- |
+| 1006 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: csv.Column("REVIEWOFFSETY") |
+| 1006 | variable-initializer | 변수의 초기값을 지정합니다: Y = csv.Column("REVIEWOFFSETY") |
+
+변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
+
+### FieldDeclaration `Space` · L1007–1007
+
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1007–1007](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1007-L1007)
+
+| 항목 | 실제 추출 값 |
+| --- | --- |
+| 서명 | int Drilling.File.ReviewOffset.CReviewOffsetFile.OffsetColumns.Space |
+| 접근/수식자 | Public / public, readonly |
+| 반환/값 타입 | int |
+| 소속 타입 | source:Drilling.File/ReviewOffset/CReviewOffsetFile.cs:46713:ClassDeclaration |
+
+현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
+
+호출하는 대상과 해석 범위:
+
+| 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
+| --- | --- | --- | --- |
+| 1007 | csv.Column | resolved | int Drilling.File.Parser.CCsvParser.CsvCursor.Column(string) · Drilling.File/Parser/CCsvParser.cs:366 |
+
+본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
+
+| 원본 행 | 종류 | 주석 해설 |
+| --- | --- | --- |
+| 1007 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: csv.Column("COORDINATE_SPACE") |
+| 1007 | variable-initializer | 변수의 초기값을 지정합니다: Space = csv.Column("COORDINATE_SPACE") |
+
+변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
+
+### FieldDeclaration `State` · L1008–1008
+
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1008–1008](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1008-L1008)
+
+| 항목 | 실제 추출 값 |
+| --- | --- |
+| 서명 | int Drilling.File.ReviewOffset.CReviewOffsetFile.OffsetColumns.State |
+| 접근/수식자 | Public / public, readonly |
+| 반환/값 타입 | int |
+| 소속 타입 | source:Drilling.File/ReviewOffset/CReviewOffsetFile.cs:46713:ClassDeclaration |
+
+현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
+
+호출하는 대상과 해석 범위:
+
+| 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
+| --- | --- | --- | --- |
+| 1008 | csv.Column | resolved | int Drilling.File.Parser.CCsvParser.CsvCursor.Column(string) · Drilling.File/Parser/CCsvParser.cs:366 |
+
+본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
+
+| 원본 행 | 종류 | 주석 해설 |
+| --- | --- | --- |
+| 1008 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: csv.Column("MEASUREMENT_STATE") |
+| 1008 | variable-initializer | 변수의 초기값을 지정합니다: State = csv.Column("MEASUREMENT_STATE") |
+
+변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
+
+### FieldDeclaration `InitializedAt` · L1009–1009
+
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1009–1009](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1009-L1009)
+
+| 항목 | 실제 추출 값 |
+| --- | --- |
+| 서명 | int Drilling.File.ReviewOffset.CReviewOffsetFile.OffsetColumns.InitializedAt |
+| 접근/수식자 | Public / public, readonly |
+| 반환/값 타입 | int |
+| 소속 타입 | source:Drilling.File/ReviewOffset/CReviewOffsetFile.cs:46713:ClassDeclaration |
+
+현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
+
+호출하는 대상과 해석 범위:
+
+| 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
+| --- | --- | --- | --- |
+| 1009 | csv.Column | resolved | int Drilling.File.Parser.CCsvParser.CsvCursor.Column(string) · Drilling.File/Parser/CCsvParser.cs:366 |
+
+본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
+
+| 원본 행 | 종류 | 주석 해설 |
+| --- | --- | --- |
+| 1009 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: csv.Column("MEASUREMENT_INITIALIZED_AT") |
+| 1009 | variable-initializer | 변수의 초기값을 지정합니다: InitializedAt = csv.Column("MEASUREMENT_INITIALIZED_AT") |
+
+변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
+
+### MethodDeclaration `ToOffsetRow` · L1012–1050
+
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1012–1050](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1012-L1050)
+
+| 항목 | 실제 추출 값 |
+| --- | --- |
+| 서명 | Drilling.Common.Review.ST_REVIEW_OFFSET_ROW Drilling.File.ReviewOffset.CReviewOffsetFile.ToOffsetRow(Drilling.File.Parser.CCsvParser.CsvCursor, Drilling.File.ReviewOffset.CReviewOffsetFile.OffsetColumns, System.DateTimeOffset) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | Drilling.Common.Review.ST_REVIEW_OFFSET_ROW |
 | 소속 타입 | source:Drilling.File/ReviewOffset/CReviewOffsetFile.cs:238:ClassDeclaration |
@@ -3670,124 +3909,156 @@ flowchart TD
 
 | 이름 | 타입 | 전달 | 선택/기본값 |
 | --- | --- | --- | --- |
-| row | System.Collections.Generic.IReadOnlyDictionary<string, string> | None | False /  |
-| rowNo | int | None | False /  |
+| row | Drilling.File.Parser.CCsvParser.CsvCursor | None | False /  |
+| columns | Drilling.File.ReviewOffset.CReviewOffsetFile.OffsetColumns | None | False /  |
+| savedAt | System.DateTimeOffset | None | False /  |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:963–963](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L963-L963) | ToOffsetRow | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:974–974](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L974-L974) | ToOffsetRow | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 995 | CCsvParser.ReadRequiredInt | resolved | int Drilling.File.Parser.CCsvParser.ReadRequiredInt(string, string, int, string, bool) · Drilling.File/Parser/CCsvParser.cs:208 |
-| 996 | CCsvParser.Get | resolved | string Drilling.File.Parser.CCsvParser.Get(System.Collections.Generic.IReadOnlyDictionary<string, string>, string) · Drilling.File/Parser/CCsvParser.cs:168 |
-| 1000 | CCsvParser.RequireText( row, "Review Offset", rowNo, "SHOTID").Trim().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
-| 1000 | CCsvParser.RequireText( row, "Review Offset", rowNo, "SHOTID").Trim | resolved | string string.Trim() |
-| 1000 | CCsvParser.RequireText | resolved | string Drilling.File.Parser.CCsvParser.RequireText(System.Collections.Generic.IReadOnlyDictionary<string, string>, string, int, params string[]) · Drilling.File/Parser/CCsvParser.cs:187 |
-| 1008 | Number | resolved | double Number(string) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1005 |
-| 1009 | Number | resolved | double Number(string) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1005 |
-| 1010 | CCsvParser.Get(row, "COORDINATE_SPACE").Trim().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
-| 1010 | CCsvParser.Get(row, "COORDINATE_SPACE").Trim | resolved | string string.Trim() |
-| 1010 | CCsvParser.Get | resolved | string Drilling.File.Parser.CCsvParser.Get(System.Collections.Generic.IReadOnlyDictionary<string, string>, string) · Drilling.File/Parser/CCsvParser.cs:168 |
-| 1012 | new InvalidDataException | resolved | System.IO.InvalidDataException.InvalidDataException(string?) |
-| 1013 | CCsvParser.Get(row, "MEASUREMENT_STATE").Trim().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
-| 1013 | CCsvParser.Get(row, "MEASUREMENT_STATE").Trim | resolved | string string.Trim() |
-| 1013 | CCsvParser.Get | resolved | string Drilling.File.Parser.CCsvParser.Get(System.Collections.Generic.IReadOnlyDictionary<string, string>, string) · Drilling.File/Parser/CCsvParser.cs:168 |
-| 1015 | new InvalidDataException | resolved | System.IO.InvalidDataException.InvalidDataException(string?) |
-| 1017 | new InvalidDataException | resolved | System.IO.InvalidDataException.InvalidDataException(string?) |
-| 1018 | CCsvParser.Get(row, "MEASUREMENT_INITIALIZED_AT").Trim | resolved | string string.Trim() |
-| 1018 | CCsvParser.Get | resolved | string Drilling.File.Parser.CCsvParser.Get(System.Collections.Generic.IReadOnlyDictionary<string, string>, string) · Drilling.File/Parser/CCsvParser.cs:168 |
-| 1022 | DateTimeOffset.TryParseExact | resolved | bool System.DateTimeOffset.TryParseExact(string?, string?, System.IFormatProvider?, System.Globalization.DateTimeStyles, out System.DateTimeOffset) |
-| 1024 | new InvalidDataException | resolved | System.IO.InvalidDataException.InvalidDataException(string?) |
-| 1027 | new ST_REVIEW_OFFSET_ROW | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
+| 1016 | CCsvParser.ReadRequiredInt | resolved | int Drilling.File.Parser.CCsvParser.ReadRequiredInt(string, string, int, string, bool) · Drilling.File/Parser/CCsvParser.cs:208 |
+| 1016 | row.Field(columns.Cell).ToString | resolved · 동적 구현 선택 가능 | string System.ReadOnlySpan<char>.ToString() |
+| 1016 | row.Field | resolved | System.ReadOnlySpan<char> Drilling.File.Parser.CCsvParser.CsvCursor.Field(int) · Drilling.File/Parser/CCsvParser.cs:399 |
+| 1017 | row.Field(columns.Shot).Trim().ToString().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
+| 1017 | row.Field(columns.Shot).Trim().ToString | resolved · 동적 구현 선택 가능 | string System.ReadOnlySpan<char>.ToString() |
+| 1017 | row.Field(columns.Shot).Trim | resolved | System.ReadOnlySpan<char> System.ReadOnlySpan<char>.Trim() |
+| 1017 | row.Field | resolved | System.ReadOnlySpan<char> Drilling.File.Parser.CCsvParser.CsvCursor.Field(int) · Drilling.File/Parser/CCsvParser.cs:399 |
+| 1019 | new InvalidDataException | resolved | System.IO.InvalidDataException.InvalidDataException(string?) |
+| 1023 | Number | resolved | double Number(System.ReadOnlySpan<char>, string) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1020 |
+| 1023 | row.Field | resolved | System.ReadOnlySpan<char> Drilling.File.Parser.CCsvParser.CsvCursor.Field(int) · Drilling.File/Parser/CCsvParser.cs:399 |
+| 1024 | Number | resolved | double Number(System.ReadOnlySpan<char>, string) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1020 |
+| 1024 | row.Field | resolved | System.ReadOnlySpan<char> Drilling.File.Parser.CCsvParser.CsvCursor.Field(int) · Drilling.File/Parser/CCsvParser.cs:399 |
+| 1025 | row.Field(columns.Space).Trim | resolved | System.ReadOnlySpan<char> System.ReadOnlySpan<char>.Trim() |
+| 1025 | row.Field | resolved | System.ReadOnlySpan<char> Drilling.File.Parser.CCsvParser.CsvCursor.Field(int) · Drilling.File/Parser/CCsvParser.cs:399 |
+| 1026 | spaceText.ToString().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
+| 1026 | spaceText.ToString | resolved · 동적 구현 선택 가능 | string System.ReadOnlySpan<char>.ToString() |
+| 1028 | new InvalidDataException | resolved | System.IO.InvalidDataException.InvalidDataException(string?) |
+| 1029 | row.Field(columns.State).Trim | resolved | System.ReadOnlySpan<char> System.ReadOnlySpan<char>.Trim() |
+| 1029 | row.Field | resolved | System.ReadOnlySpan<char> Drilling.File.Parser.CCsvParser.CsvCursor.Field(int) · Drilling.File/Parser/CCsvParser.cs:399 |
+| 1030 | stateText.ToString().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
+| 1030 | stateText.ToString | resolved · 동적 구현 선택 가능 | string System.ReadOnlySpan<char>.ToString() |
+| 1032 | new InvalidDataException | resolved | System.IO.InvalidDataException.InvalidDataException(string?) |
+| 1034 | new InvalidDataException | resolved | System.IO.InvalidDataException.InvalidDataException(string?) |
+| 1035 | row.Field(columns.InitializedAt).Trim | resolved | System.ReadOnlySpan<char> System.ReadOnlySpan<char>.Trim() |
+| 1035 | row.Field | resolved | System.ReadOnlySpan<char> Drilling.File.Parser.CCsvParser.CsvCursor.Field(int) · Drilling.File/Parser/CCsvParser.cs:399 |
+| 1039 | DateTimeOffset.TryParseExact | resolved | bool System.DateTimeOffset.TryParseExact(System.ReadOnlySpan<char>, System.ReadOnlySpan<char>, System.IFormatProvider?, System.Globalization.DateTimeStyles, out System.DateTimeOffset) |
+| 1041 | new InvalidDataException | resolved | System.IO.InvalidDataException.InvalidDataException(string?) |
+| 1044 | new ST_REVIEW_OFFSET_ROW | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 995 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CCsvParser.ReadRequiredInt( CCsvParser.Get(row, "CELLID"), "Review Offset", rowNo, "CELLID") |
-| 995 | local-declaration | 지역 변수를 선언합니다: var cellId = CCsvParser.ReadRequiredInt( CCsvParser.Get(row, "CELLID"), "Review Offset", rowNo, "CELLID"); |
-| 995 | variable-initializer | 변수의 초기값을 지정합니다: cellId = CCsvParser.ReadRequiredInt( CCsvParser.Get(row, "CELLID"), "Review Offset", rowNo, "CELLID") |
-| 996 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CCsvParser.Get(row, "CELLID") |
-| 1000 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CCsvParser.RequireText( row, "Review Offset", rowNo, "SHOTID").Trim().ToUpperInvariant() |
-| 1000 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CCsvParser.RequireText( row, "Review Offset", rowNo, "SHOTID").Trim() |
-| 1000 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CCsvParser.RequireText( row, "Review Offset", rowNo, "SHOTID") |
-| 1000 | local-declaration | 지역 변수를 선언합니다: var shotId = CCsvParser.RequireText( row, "Review Offset", rowNo, "SHOTID").Trim().ToUpperInvariant(); |
-| 1000 | variable-initializer | 변수의 초기값을 지정합니다: shotId = CCsvParser.RequireText( row, "Review Offset", rowNo, "SHOTID").Trim().ToUpperInvariant() |
-| 1008 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Number("REVIEWOFFSETX") |
-| 1008 | local-declaration | 지역 변수를 선언합니다: var offsetX = Number("REVIEWOFFSETX"); |
-| 1008 | variable-initializer | 변수의 초기값을 지정합니다: offsetX = Number("REVIEWOFFSETX") |
-| 1009 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Number("REVIEWOFFSETY") |
-| 1009 | local-declaration | 지역 변수를 선언합니다: var offsetY = Number("REVIEWOFFSETY"); |
-| 1009 | variable-initializer | 변수의 초기값을 지정합니다: offsetY = Number("REVIEWOFFSETY") |
-| 1010 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CCsvParser.Get(row, "COORDINATE_SPACE").Trim().ToUpperInvariant() |
-| 1010 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CCsvParser.Get(row, "COORDINATE_SPACE").Trim() |
-| 1010 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CCsvParser.Get(row, "COORDINATE_SPACE") |
-| 1010 | local-declaration | 지역 변수를 선언합니다: var space = CCsvParser.Get(row, "COORDINATE_SPACE").Trim().ToUpperInvariant(); |
-| 1010 | variable-initializer | 변수의 초기값을 지정합니다: space = CCsvParser.Get(row, "COORDINATE_SPACE").Trim().ToUpperInvariant() |
-| 1011 | if | 조건에 따라 분기합니다: if (space is not ("" or "SCANNER" or "DESIGN")) |
-| 1012 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"Review Offset row {rowNo}: invalid COORDINATE_SPACE {space}.") |
-| 1012 | throw | 예외를 발생/전달합니다: throw new InvalidDataException($"Review Offset row {rowNo}: invalid COORDINATE_SPACE {space}."); |
-| 1013 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CCsvParser.Get(row, "MEASUREMENT_STATE").Trim().ToUpperInvariant() |
-| 1013 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CCsvParser.Get(row, "MEASUREMENT_STATE").Trim() |
-| 1013 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CCsvParser.Get(row, "MEASUREMENT_STATE") |
-| 1013 | local-declaration | 지역 변수를 선언합니다: var state = CCsvParser.Get(row, "MEASUREMENT_STATE").Trim().ToUpperInvariant(); |
-| 1013 | variable-initializer | 변수의 초기값을 지정합니다: state = CCsvParser.Get(row, "MEASUREMENT_STATE").Trim().ToUpperInvariant() |
-| 1014 | if | 조건에 따라 분기합니다: if (state is not ("" or "MEASURED" or "INITIALIZED")) |
-| 1015 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"Review Offset row {rowNo}: invalid MEASUREMENT_STATE {state}.") |
-| 1015 | throw | 예외를 발생/전달합니다: throw new InvalidDataException($"Review Offset row {rowNo}: invalid MEASUREMENT_STATE {state}."); |
-| 1016 | if | 조건에 따라 분기합니다: if (state == "INITIALIZED" && (offsetX != 0 &#124;&#124; offsetY != 0)) |
-| 1017 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"Review Offset row {rowNo}: 초기화된 측정 Offset은 X/Y 모두 0이어야 합니다.") |
-| 1017 | throw | 예외를 발생/전달합니다: throw new InvalidDataException($"Review Offset row {rowNo}: 초기화된 측정 Offset은 X/Y 모두 0이어야 합니다."); |
-| 1018 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CCsvParser.Get(row, "MEASUREMENT_INITIALIZED_AT").Trim() |
-| 1018 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CCsvParser.Get(row, "MEASUREMENT_INITIALIZED_AT") |
-| 1018 | local-declaration | 지역 변수를 선언합니다: var initializedAtText = CCsvParser.Get(row, "MEASUREMENT_INITIALIZED_AT").Trim(); |
-| 1018 | variable-initializer | 변수의 초기값을 지정합니다: initializedAtText = CCsvParser.Get(row, "MEASUREMENT_INITIALIZED_AT").Trim() |
-| 1019 | local-declaration | 지역 변수를 선언합니다: DateTimeOffset? initializedAt = null; |
-| 1019 | variable-initializer | 변수의 초기값을 지정합니다: initializedAt = null |
-| 1020 | if | 조건에 따라 분기합니다: if (initializedAtText.Length > 0) |
-| 1022 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: DateTimeOffset.TryParseExact(initializedAtText, "O", CultureInfo.InvariantCulture, DateTimeStyles.None, out var parsedAt) |
-| 1022 | if | 조건에 따라 분기합니다: if (state != "INITIALIZED" &#124;&#124; !DateTimeOffset.TryParseExact(initializedAtText, "O", CultureInfo.InvariantCulture, DateTimeStyles.None, out var parsedAt)) |
-| 1024 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"Review Offset row {rowNo}: invalid MEASUREMENT_INITIALIZED_AT.") |
-| 1024 | throw | 예외를 발생/전달합니다: throw new InvalidDataException($"Review Offset row {rowNo}: invalid MEASUREMENT_INITIALIZED_AT."); |
-| 1025 | assignment | 값을 대상에 대입합니다: initializedAt = parsedAt |
-| 1027 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_REVIEW_OFFSET_ROW(cellId, shotId, offsetX, offsetY) { IsDesignCoordinate = space == "DESIGN", IsMeasurementOffsetInitialized = state == "INITIALIZED", MeasurementInitializedAt = initializedAt } |
-| 1027 | return | 호출자에게 값 또는 제어를 반환합니다: return new ST_REVIEW_OFFSET_ROW(cellId, shotId, offsetX, offsetY) { IsDesignCoordinate = space == "DESIGN", IsMeasurementOffsetInitialized = state == "INITIALIZED", MeasurementInitializedAt = initializedAt }; |
-| 1029 | assignment | 값을 대상에 대입합니다: IsDesignCoordinate = space == "DESIGN" |
-| 1030 | assignment | 값을 대상에 대입합니다: IsMeasurementOffsetInitialized = state == "INITIALIZED" |
-| 1031 | assignment | 값을 대상에 대입합니다: MeasurementInitializedAt = initializedAt |
+| 1015 | local-declaration | 지역 변수를 선언합니다: var rowNo = row.LineNumber; |
+| 1015 | variable-initializer | 변수의 초기값을 지정합니다: rowNo = row.LineNumber |
+| 1016 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CCsvParser.ReadRequiredInt(row.Field(columns.Cell).ToString(), "Review Offset", rowNo, "CELLID") |
+| 1016 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Field(columns.Cell).ToString() |
+| 1016 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Field(columns.Cell) |
+| 1016 | local-declaration | 지역 변수를 선언합니다: var cellId = CCsvParser.ReadRequiredInt(row.Field(columns.Cell).ToString(), "Review Offset", rowNo, "CELLID"); |
+| 1016 | variable-initializer | 변수의 초기값을 지정합니다: cellId = CCsvParser.ReadRequiredInt(row.Field(columns.Cell).ToString(), "Review Offset", rowNo, "CELLID") |
+| 1017 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Field(columns.Shot).Trim().ToString().ToUpperInvariant() |
+| 1017 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Field(columns.Shot).Trim().ToString() |
+| 1017 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Field(columns.Shot).Trim() |
+| 1017 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Field(columns.Shot) |
+| 1017 | local-declaration | 지역 변수를 선언합니다: var shotId = row.Field(columns.Shot).Trim().ToString().ToUpperInvariant(); |
+| 1017 | variable-initializer | 변수의 초기값을 지정합니다: shotId = row.Field(columns.Shot).Trim().ToString().ToUpperInvariant() |
+| 1018 | if | 조건에 따라 분기합니다: if (shotId.Length == 0) |
+| 1019 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"Review Offset validation failed. Row {rowNo} / SHOTID cannot be empty.") |
+| 1019 | throw | 예외를 발생/전달합니다: throw new InvalidDataException($"Review Offset validation failed. Row {rowNo} / SHOTID cannot be empty."); |
+| 1023 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(row.Field(columns.X), "REVIEWOFFSETX") |
+| 1023 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Field(columns.X) |
+| 1023 | local-declaration | 지역 변수를 선언합니다: var offsetX = Number(row.Field(columns.X), "REVIEWOFFSETX"); |
+| 1023 | variable-initializer | 변수의 초기값을 지정합니다: offsetX = Number(row.Field(columns.X), "REVIEWOFFSETX") |
+| 1024 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(row.Field(columns.Y), "REVIEWOFFSETY") |
+| 1024 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Field(columns.Y) |
+| 1024 | local-declaration | 지역 변수를 선언합니다: var offsetY = Number(row.Field(columns.Y), "REVIEWOFFSETY"); |
+| 1024 | variable-initializer | 변수의 초기값을 지정합니다: offsetY = Number(row.Field(columns.Y), "REVIEWOFFSETY") |
+| 1025 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Field(columns.Space).Trim() |
+| 1025 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Field(columns.Space) |
+| 1025 | local-declaration | 지역 변수를 선언합니다: var spaceText = row.Field(columns.Space).Trim(); |
+| 1025 | variable-initializer | 변수의 초기값을 지정합니다: spaceText = row.Field(columns.Space).Trim() |
+| 1026 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: spaceText.ToString().ToUpperInvariant() |
+| 1026 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: spaceText.ToString() |
+| 1026 | local-declaration | 지역 변수를 선언합니다: var space = spaceText switch { "SCANNER" => "SCANNER", "DESIGN" => "DESIGN", _ => spaceText.ToString().ToUpperInvariant() }; |
+| 1026 | switch-expression | 값별 결과식을 선택합니다: spaceText switch { "SCANNER" => "SCANNER", "DESIGN" => "DESIGN", _ => spaceText.ToString().ToUpperInvariant() } |
+| 1026 | variable-initializer | 변수의 초기값을 지정합니다: space = spaceText switch { "SCANNER" => "SCANNER", "DESIGN" => "DESIGN", _ => spaceText.ToString().ToUpperInvariant() } |
+| 1027 | if | 조건에 따라 분기합니다: if (space is not ("" or "SCANNER" or "DESIGN")) |
+| 1028 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"Review Offset row {rowNo}: invalid COORDINATE_SPACE {space}.") |
+| 1028 | throw | 예외를 발생/전달합니다: throw new InvalidDataException($"Review Offset row {rowNo}: invalid COORDINATE_SPACE {space}."); |
+| 1029 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Field(columns.State).Trim() |
+| 1029 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Field(columns.State) |
+| 1029 | local-declaration | 지역 변수를 선언합니다: var stateText = row.Field(columns.State).Trim(); |
+| 1029 | variable-initializer | 변수의 초기값을 지정합니다: stateText = row.Field(columns.State).Trim() |
+| 1030 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: stateText.ToString().ToUpperInvariant() |
+| 1030 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: stateText.ToString() |
+| 1030 | local-declaration | 지역 변수를 선언합니다: var state = stateText switch { "MEASURED" => "MEASURED", "INITIALIZED" => "INITIALIZED", _ => stateText.ToString().ToUpperInvariant() }; |
+| 1030 | switch-expression | 값별 결과식을 선택합니다: stateText switch { "MEASURED" => "MEASURED", "INITIALIZED" => "INITIALIZED", _ => stateText.ToString().ToUpperInvariant() } |
+| 1030 | variable-initializer | 변수의 초기값을 지정합니다: state = stateText switch { "MEASURED" => "MEASURED", "INITIALIZED" => "INITIALIZED", _ => stateText.ToString().ToUpperInvariant() } |
+| 1031 | if | 조건에 따라 분기합니다: if (state is not ("" or "MEASURED" or "INITIALIZED")) |
+| 1032 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"Review Offset row {rowNo}: invalid MEASUREMENT_STATE {state}.") |
+| 1032 | throw | 예외를 발생/전달합니다: throw new InvalidDataException($"Review Offset row {rowNo}: invalid MEASUREMENT_STATE {state}."); |
+| 1033 | if | 조건에 따라 분기합니다: if (state == "INITIALIZED" && (offsetX != 0 &#124;&#124; offsetY != 0)) |
+| 1034 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"Review Offset row {rowNo}: 초기화된 측정 Offset은 X/Y 모두 0이어야 합니다.") |
+| 1034 | throw | 예외를 발생/전달합니다: throw new InvalidDataException($"Review Offset row {rowNo}: 초기화된 측정 Offset은 X/Y 모두 0이어야 합니다."); |
+| 1035 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Field(columns.InitializedAt).Trim() |
+| 1035 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Field(columns.InitializedAt) |
+| 1035 | local-declaration | 지역 변수를 선언합니다: var initializedAtText = row.Field(columns.InitializedAt).Trim(); |
+| 1035 | variable-initializer | 변수의 초기값을 지정합니다: initializedAtText = row.Field(columns.InitializedAt).Trim() |
+| 1036 | local-declaration | 지역 변수를 선언합니다: DateTimeOffset? initializedAt = null; |
+| 1036 | variable-initializer | 변수의 초기값을 지정합니다: initializedAt = null |
+| 1037 | if | 조건에 따라 분기합니다: if (initializedAtText.Length > 0) |
+| 1039 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: DateTimeOffset.TryParseExact(initializedAtText, "O", CultureInfo.InvariantCulture, DateTimeStyles.None, out var parsedAt) |
+| 1039 | if | 조건에 따라 분기합니다: if (state != "INITIALIZED" &#124;&#124; !DateTimeOffset.TryParseExact(initializedAtText, "O", CultureInfo.InvariantCulture, DateTimeStyles.None, out var parsedAt)) |
+| 1041 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"Review Offset row {rowNo}: invalid MEASUREMENT_INITIALIZED_AT.") |
+| 1041 | throw | 예외를 발생/전달합니다: throw new InvalidDataException($"Review Offset row {rowNo}: invalid MEASUREMENT_INITIALIZED_AT."); |
+| 1042 | assignment | 값을 대상에 대입합니다: initializedAt = parsedAt |
+| 1044 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_REVIEW_OFFSET_ROW(cellId, shotId, offsetX, offsetY) { IsDesignCoordinate = space == "DESIGN", IsMeasurementOffsetInitialized = state == "INITIALIZED", MeasurementInitializedAt = state == "INITIALIZED" ? initialize… |
+| 1044 | return | 호출자에게 값 또는 제어를 반환합니다: return new ST_REVIEW_OFFSET_ROW(cellId, shotId, offsetX, offsetY) { IsDesignCoordinate = space == "DESIGN", IsMeasurementOffsetInitialized = state == "INITIALIZED", MeasurementInitializedAt = state == "INITIALIZED" ? initializedAt |
+| 1046 | assignment | 값을 대상에 대입합니다: IsDesignCoordinate = space == "DESIGN" |
+| 1047 | assignment | 값을 대상에 대입합니다: IsMeasurementOffsetInitialized = state == "INITIALIZED" |
+| 1048 | assignment | 값을 대상에 대입합니다: MeasurementInitializedAt = state == "INITIALIZED" ? initializedAt ?? savedAt : null |
+| 1048 | conditional-expression | 조건에 따라 결과식을 선택합니다: state == "INITIALIZED" ? initializedAt ?? savedAt : null |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ToOffsetRow"]
- N0["L1011 if"]
+ N0["L1018 if"]
  M -->|포함| N0
- N1["L1014 if"]
+ N1["L1026 switch-expression"]
  M -->|포함| N1
- N2["L1016 if"]
+ N2["L1027 if"]
  M -->|포함| N2
- N3["L1020 if"]
+ N3["L1030 switch-expression"]
  M -->|포함| N3
- N4["L1022 if"]
- N3 -->|포함| N4
+ N4["L1031 if"]
+ M -->|포함| N4
+ N5["L1033 if"]
+ M -->|포함| N5
+ N6["L1037 if"]
+ M -->|포함| N6
+ N7["L1039 if"]
+ N6 -->|포함| N7
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `Number` · L1005–1007
+### LocalFunctionStatement `Number` · L1020–1022
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1005–1007](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1005-L1007)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1020–1022](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1020-L1022)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
-| 서명 | double Number(string) |
-| 접근/수식자 | Private /  |
+| 서명 | double Number(System.ReadOnlySpan<char>, string) |
+| 접근/수식자 | Private / static |
 | 반환/값 타입 | double |
 | 소속 타입 | source:Drilling.File/ReviewOffset/CReviewOffsetFile.cs:238:ClassDeclaration |
 
@@ -3795,40 +4066,39 @@ flowchart TD
 
 | 이름 | 타입 | 전달 | 선택/기본값 |
 | --- | --- | --- | --- |
+| field | System.ReadOnlySpan<char> | None | False /  |
 | name | string | None | False /  |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1008–1008](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1008-L1008) | Number | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1009–1009](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1009-L1009) | Number | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1023–1023](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1023-L1023) | Number | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1024–1024](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1024-L1024) | Number | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1005 | double.TryParse | resolved | bool double.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out double) |
-| 1005 | CCsvParser.Get | resolved | string Drilling.File.Parser.CCsvParser.Get(System.Collections.Generic.IReadOnlyDictionary<string, string>, string) · Drilling.File/Parser/CCsvParser.cs:168 |
-| 1007 | new InvalidDataException | resolved | System.IO.InvalidDataException.InvalidDataException(string?) |
-| 1007 | CCsvParser.Get | resolved | string Drilling.File.Parser.CCsvParser.Get(System.Collections.Generic.IReadOnlyDictionary<string, string>, string) · Drilling.File/Parser/CCsvParser.cs:168 |
+| 1020 | double.TryParse | resolved | bool double.TryParse(System.ReadOnlySpan<char>, System.Globalization.NumberStyles, System.IFormatProvider?, out double) |
+| 1022 | new InvalidDataException | resolved | System.IO.InvalidDataException.InvalidDataException(string?) |
+| 1022 | field.ToString | resolved · 동적 구현 선택 가능 | string System.ReadOnlySpan<char>.ToString() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1005 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CCsvParser.Get(row, name) |
-| 1005 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(CCsvParser.Get(row, name), NumberStyles.Float, CultureInfo.InvariantCulture, out var value) |
-| 1005 | conditional-expression | 조건에 따라 결과식을 선택합니다: double.TryParse(CCsvParser.Get(row, name), NumberStyles.Float, CultureInfo.InvariantCulture, out var value) ? value : throw new InvalidDataException($"{name} 값이 숫자가 아닙니다: '{CCsvParser.Get(row, name)}'.") |
-| 1007 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"{name} 값이 숫자가 아닙니다: '{CCsvParser.Get(row, name)}'.") |
-| 1007 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CCsvParser.Get(row, name) |
-| 1007 | throw | 예외를 발생/전달합니다: throw new InvalidDataException($"{name} 값이 숫자가 아닙니다: '{CCsvParser.Get(row, name)}'.") |
+| 1020 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(field, NumberStyles.Float, CultureInfo.InvariantCulture, out var value) |
+| 1020 | conditional-expression | 조건에 따라 결과식을 선택합니다: double.TryParse(field, NumberStyles.Float, CultureInfo.InvariantCulture, out var value) ? value : throw new InvalidDataException($"{name} 값이 숫자가 아닙니다: '{field.ToString()}'.") |
+| 1022 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"{name} 값이 숫자가 아닙니다: '{field.ToString()}'.") |
+| 1022 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: field.ToString() |
+| 1022 | throw | 예외를 발생/전달합니다: throw new InvalidDataException($"{name} 값이 숫자가 아닙니다: '{field.ToString()}'.") |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ToCsvRow` · L1035–1047
+### MethodDeclaration `ToCsvRow` · L1052–1064
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1035–1047](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1035-L1047)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1052–1064](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1052-L1064)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3849,38 +4119,38 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1037 | new Dictionary<string, string> | resolved | System.Collections.Generic.Dictionary<string, string>.Dictionary(System.Collections.Generic.IEqualityComparer<string>?) |
-| 1039 | row.CellId.ToString | resolved | string int.ToString(System.IFormatProvider?) |
-| 1041 | FormatDouble | resolved | string Drilling.File.ReviewOffset.CReviewOffsetFile.FormatDouble(double) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1073 |
-| 1042 | FormatDouble | resolved | string Drilling.File.ReviewOffset.CReviewOffsetFile.FormatDouble(double) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1073 |
-| 1045 | .ToString | unresolved | None |
+| 1054 | new Dictionary<string, string> | resolved | System.Collections.Generic.Dictionary<string, string>.Dictionary(System.Collections.Generic.IEqualityComparer<string>?) |
+| 1056 | row.CellId.ToString | resolved | string int.ToString(System.IFormatProvider?) |
+| 1058 | FormatDouble | resolved | string Drilling.File.ReviewOffset.CReviewOffsetFile.FormatDouble(double) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1090 |
+| 1059 | FormatDouble | resolved | string Drilling.File.ReviewOffset.CReviewOffsetFile.FormatDouble(double) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1090 |
+| 1062 | .ToString | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1037 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase) { ["CELLID"] = row.CellId.ToString(CultureInfo.InvariantCulture), ["SHOTID"] = row.ShotId, ["REVIEWOFFSETX"] = FormatDouble(row.ReviewOffsetX), ["REVIEWOFF… |
-| 1037 | return | 호출자에게 값 또는 제어를 반환합니다: return new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase) { ["CELLID"] = row.CellId.ToString(CultureInfo.InvariantCulture), ["SHOTID"] = row.ShotId, ["REVIEWOFFSETX"] = FormatDouble(row.ReviewOffsetX), ["REVIEWOFFSET |
-| 1039 | assignment | 값을 대상에 대입합니다: ["CELLID"] = row.CellId.ToString(CultureInfo.InvariantCulture) |
-| 1039 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: row.CellId.ToString(CultureInfo.InvariantCulture) |
-| 1040 | assignment | 값을 대상에 대입합니다: ["SHOTID"] = row.ShotId |
-| 1041 | assignment | 값을 대상에 대입합니다: ["REVIEWOFFSETX"] = FormatDouble(row.ReviewOffsetX) |
-| 1041 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: FormatDouble(row.ReviewOffsetX) |
-| 1042 | assignment | 값을 대상에 대입합니다: ["REVIEWOFFSETY"] = FormatDouble(row.ReviewOffsetY) |
-| 1042 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: FormatDouble(row.ReviewOffsetY) |
-| 1043 | assignment | 값을 대상에 대입합니다: ["COORDINATE_SPACE"] = row.IsDesignCoordinate ? "DESIGN" : "SCANNER" |
-| 1043 | conditional-expression | 조건에 따라 결과식을 선택합니다: row.IsDesignCoordinate ? "DESIGN" : "SCANNER" |
-| 1044 | assignment | 값을 대상에 대입합니다: ["MEASUREMENT_STATE"] = row.IsMeasurementOffsetInitialized ? "INITIALIZED" : "MEASURED" |
-| 1044 | conditional-expression | 조건에 따라 결과식을 선택합니다: row.IsMeasurementOffsetInitialized ? "INITIALIZED" : "MEASURED" |
-| 1045 | assignment | 값을 대상에 대입합니다: ["MEASUREMENT_INITIALIZED_AT"] = row.IsMeasurementOffsetInitialized ? row.MeasurementInitializedAt?.ToString("O", CultureInfo.InvariantCulture) ?? "" : "" |
-| 1045 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .ToString("O", CultureInfo.InvariantCulture) |
-| 1045 | conditional-expression | 조건에 따라 결과식을 선택합니다: row.IsMeasurementOffsetInitialized ? row.MeasurementInitializedAt?.ToString("O", CultureInfo.InvariantCulture) ?? "" : "" |
+| 1054 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase) { ["CELLID"] = row.CellId.ToString(CultureInfo.InvariantCulture), ["SHOTID"] = row.ShotId, ["REVIEWOFFSETX"] = FormatDouble(row.ReviewOffsetX), ["REVIEWOFF… |
+| 1054 | return | 호출자에게 값 또는 제어를 반환합니다: return new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase) { ["CELLID"] = row.CellId.ToString(CultureInfo.InvariantCulture), ["SHOTID"] = row.ShotId, ["REVIEWOFFSETX"] = FormatDouble(row.ReviewOffsetX), ["REVIEWOFFSET |
+| 1056 | assignment | 값을 대상에 대입합니다: ["CELLID"] = row.CellId.ToString(CultureInfo.InvariantCulture) |
+| 1056 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: row.CellId.ToString(CultureInfo.InvariantCulture) |
+| 1057 | assignment | 값을 대상에 대입합니다: ["SHOTID"] = row.ShotId |
+| 1058 | assignment | 값을 대상에 대입합니다: ["REVIEWOFFSETX"] = FormatDouble(row.ReviewOffsetX) |
+| 1058 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: FormatDouble(row.ReviewOffsetX) |
+| 1059 | assignment | 값을 대상에 대입합니다: ["REVIEWOFFSETY"] = FormatDouble(row.ReviewOffsetY) |
+| 1059 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: FormatDouble(row.ReviewOffsetY) |
+| 1060 | assignment | 값을 대상에 대입합니다: ["COORDINATE_SPACE"] = row.IsDesignCoordinate ? "DESIGN" : "SCANNER" |
+| 1060 | conditional-expression | 조건에 따라 결과식을 선택합니다: row.IsDesignCoordinate ? "DESIGN" : "SCANNER" |
+| 1061 | assignment | 값을 대상에 대입합니다: ["MEASUREMENT_STATE"] = row.IsMeasurementOffsetInitialized ? "INITIALIZED" : "MEASURED" |
+| 1061 | conditional-expression | 조건에 따라 결과식을 선택합니다: row.IsMeasurementOffsetInitialized ? "INITIALIZED" : "MEASURED" |
+| 1062 | assignment | 값을 대상에 대입합니다: ["MEASUREMENT_INITIALIZED_AT"] = row.IsMeasurementOffsetInitialized ? row.MeasurementInitializedAt?.ToString("O", CultureInfo.InvariantCulture) ?? "" : "" |
+| 1062 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .ToString("O", CultureInfo.InvariantCulture) |
+| 1062 | conditional-expression | 조건에 따라 결과식을 선택합니다: row.IsMeasurementOffsetInitialized ? row.MeasurementInitializedAt?.ToString("O", CultureInfo.InvariantCulture) ?? "" : "" |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `TryParseSavedAt` · L1049–1066
+### MethodDeclaration `TryParseSavedAt` · L1066–1083
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1049–1066](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1049-L1066)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1066–1083](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1066-L1083)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3899,47 +4169,47 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:415–415](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L415-L415) | TryParseSavedAt | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:971–971](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L971-L971) | TryParseSavedAt | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:415–415](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L415-L415) | TryParseSavedAt | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:954–954](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L954-L954) | TryParseSavedAt | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1051 | Path.GetFileNameWithoutExtension | resolved | string? System.IO.Path.GetFileNameWithoutExtension(string?) |
-| 1053 | name.EndsWith | resolved | bool string.EndsWith(string, System.StringComparison) |
-| 1058 | DateTimeOffset.TryParseExact | resolved | bool System.DateTimeOffset.TryParseExact(string?, string?, System.IFormatProvider?, System.Globalization.DateTimeStyles, out System.DateTimeOffset) |
+| 1068 | Path.GetFileNameWithoutExtension | resolved | string? System.IO.Path.GetFileNameWithoutExtension(string?) |
+| 1070 | name.EndsWith | resolved | bool string.EndsWith(string, System.StringComparison) |
+| 1075 | DateTimeOffset.TryParseExact | resolved | bool System.DateTimeOffset.TryParseExact(string?, string?, System.IFormatProvider?, System.Globalization.DateTimeStyles, out System.DateTimeOffset) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1051 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetFileNameWithoutExtension(fileName) |
-| 1051 | local-declaration | 지역 변수를 선언합니다: var name = Path.GetFileNameWithoutExtension(fileName); |
-| 1051 | variable-initializer | 변수의 초기값을 지정합니다: name = Path.GetFileNameWithoutExtension(fileName) |
-| 1052 | local-declaration | 지역 변수를 선언합니다: var marker = "_reviewoffset"; |
-| 1052 | variable-initializer | 변수의 초기값을 지정합니다: marker = "_reviewoffset" |
-| 1053 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: name.EndsWith(marker, StringComparison.OrdinalIgnoreCase) |
-| 1053 | if | 조건에 따라 분기합니다: if (name.EndsWith(marker, StringComparison.OrdinalIgnoreCase)) |
-| 1055 | assignment | 값을 대상에 대입합니다: name = name[..^marker.Length] |
-| 1058 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: DateTimeOffset.TryParseExact( name, "yyyyMMdd_HHmmss_fff", CultureInfo.InvariantCulture, DateTimeStyles.AssumeLocal, out var savedAt) |
-| 1058 | conditional-expression | 조건에 따라 결과식을 선택합니다: DateTimeOffset.TryParseExact( name, "yyyyMMdd_HHmmss_fff", CultureInfo.InvariantCulture, DateTimeStyles.AssumeLocal, out var savedAt) ? savedAt : null |
-| 1058 | return | 호출자에게 값 또는 제어를 반환합니다: return DateTimeOffset.TryParseExact( name, "yyyyMMdd_HHmmss_fff", CultureInfo.InvariantCulture, DateTimeStyles.AssumeLocal, out var savedAt) ? savedAt : null; |
+| 1068 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetFileNameWithoutExtension(fileName) |
+| 1068 | local-declaration | 지역 변수를 선언합니다: var name = Path.GetFileNameWithoutExtension(fileName); |
+| 1068 | variable-initializer | 변수의 초기값을 지정합니다: name = Path.GetFileNameWithoutExtension(fileName) |
+| 1069 | local-declaration | 지역 변수를 선언합니다: var marker = "_reviewoffset"; |
+| 1069 | variable-initializer | 변수의 초기값을 지정합니다: marker = "_reviewoffset" |
+| 1070 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: name.EndsWith(marker, StringComparison.OrdinalIgnoreCase) |
+| 1070 | if | 조건에 따라 분기합니다: if (name.EndsWith(marker, StringComparison.OrdinalIgnoreCase)) |
+| 1072 | assignment | 값을 대상에 대입합니다: name = name[..^marker.Length] |
+| 1075 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: DateTimeOffset.TryParseExact( name, "yyyyMMdd_HHmmss_fff", CultureInfo.InvariantCulture, DateTimeStyles.AssumeLocal, out var savedAt) |
+| 1075 | conditional-expression | 조건에 따라 결과식을 선택합니다: DateTimeOffset.TryParseExact( name, "yyyyMMdd_HHmmss_fff", CultureInfo.InvariantCulture, DateTimeStyles.AssumeLocal, out var savedAt) ? savedAt : null |
+| 1075 | return | 호출자에게 값 또는 제어를 반환합니다: return DateTimeOffset.TryParseExact( name, "yyyyMMdd_HHmmss_fff", CultureInfo.InvariantCulture, DateTimeStyles.AssumeLocal, out var savedAt) ? savedAt : null; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["TryParseSavedAt"]
- N0["L1053 if"]
+ N0["L1070 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `NormalizeRecipeId` · L1068–1071
+### MethodDeclaration `NormalizeRecipeId` · L1085–1088
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1068–1071](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1068-L1071)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1085–1088](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1085-L1088)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3958,32 +4228,30 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L83-L83) | NormalizeRecipeId | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:133–133](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L133-L133) | NormalizeRecipeId | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:399–399](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L399-L399) | NormalizeRecipeId | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:464–464](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L464-L464) | NormalizeRecipeId | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:909–909](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L909-L909) | NormalizeRecipeId | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L83-L83) | NormalizeRecipeId | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:133–133](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L133-L133) | NormalizeRecipeId | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:399–399](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L399-L399) | NormalizeRecipeId | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:464–464](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L464-L464) | NormalizeRecipeId | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:909–909](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L909-L909) | NormalizeRecipeId | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1070 | Path.GetFileNameWithoutExtension | resolved | string? System.IO.Path.GetFileNameWithoutExtension(string?) |
-| 1070 | .Trim | resolved | string string.Trim() |
+| 1087 | CRecipeId.FromName | resolved | string Drilling.Common.Recipe.CRecipeId.FromName(string?) · Drilling.Common/Recipe/CRecipeId.cs:6 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1070 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetFileNameWithoutExtension(value?.Trim() ?? "") |
-| 1070 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .Trim() |
-| 1070 | return | 호출자에게 값 또는 제어를 반환합니다: return Path.GetFileNameWithoutExtension(value?.Trim() ?? ""); |
+| 1087 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeId.FromName(value) |
+| 1087 | return | 호출자에게 값 또는 제어를 반환합니다: return CRecipeId.FromName(value); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `FormatDouble` · L1073–1076
+### MethodDeclaration `FormatDouble` · L1090–1093
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1073–1076](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1073-L1076)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1090–1093](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1090-L1093)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4002,28 +4270,28 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:639–639](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L639-L639) | FormatDouble | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1041–1041](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1041-L1041) | FormatDouble | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1042–1042](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1042-L1042) | FormatDouble | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:639–639](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L639-L639) | FormatDouble | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1058–1058](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1058-L1058) | FormatDouble | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1059–1059](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1059-L1059) | FormatDouble | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1075 | value.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
+| 1092 | value.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1075 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.ToString("0.000000", CultureInfo.InvariantCulture) |
-| 1075 | return | 호출자에게 값 또는 제어를 반환합니다: return value.ToString("0.000000", CultureInfo.InvariantCulture); |
+| 1092 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.ToString("0.000000", CultureInfo.InvariantCulture) |
+| 1092 | return | 호출자에게 값 또는 제어를 반환합니다: return value.ToString("0.000000", CultureInfo.InvariantCulture); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `SanitizeFileName` · L1078–1086
+### MethodDeclaration `SanitizeFileName` · L1095–1103
 
-[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1078–1086](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1078-L1086)
+[Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1095–1103](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1095-L1103)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4042,36 +4310,36 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:988–988](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L988-L988) | SanitizeFileName | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:998–998](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L998-L998) | SanitizeFileName | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1080 | Path.GetInvalidFileNameChars | resolved | char[] System.IO.Path.GetInvalidFileNameChars() |
-| 1081 | new string | resolved | string.String(char[]?) |
-| 1081 | value .Select(character => invalidChars.Contains(character) ? '_' : character) .ToArray | resolved | char[] System.Collections.Generic.IEnumerable<char>.ToArray<char>() |
-| 1081 | value .Select | resolved | System.Collections.Generic.IEnumerable<char> System.Collections.Generic.IEnumerable<char>.Select<char, char>(System.Func<char, char>) |
-| 1082 | invalidChars.Contains | resolved | bool System.ReadOnlySpan<char>.Contains<char>(char) |
-| 1085 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
+| 1097 | Path.GetInvalidFileNameChars | resolved | char[] System.IO.Path.GetInvalidFileNameChars() |
+| 1098 | new string | resolved | string.String(char[]?) |
+| 1098 | value .Select(character => invalidChars.Contains(character) ? '_' : character) .ToArray | resolved | char[] System.Collections.Generic.IEnumerable<char>.ToArray<char>() |
+| 1098 | value .Select | resolved | System.Collections.Generic.IEnumerable<char> System.Collections.Generic.IEnumerable<char>.Select<char, char>(System.Func<char, char>) |
+| 1099 | invalidChars.Contains | resolved | bool System.ReadOnlySpan<char>.Contains<char>(char) |
+| 1102 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1080 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetInvalidFileNameChars() |
-| 1080 | local-declaration | 지역 변수를 선언합니다: var invalidChars = Path.GetInvalidFileNameChars(); |
-| 1080 | variable-initializer | 변수의 초기값을 지정합니다: invalidChars = Path.GetInvalidFileNameChars() |
-| 1081 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value .Select(character => invalidChars.Contains(character) ? '_' : character) |
-| 1081 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new string(value .Select(character => invalidChars.Contains(character) ? '_' : character) .ToArray()) |
-| 1081 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value .Select(character => invalidChars.Contains(character) ? '_' : character) .ToArray() |
-| 1081 | local-declaration | 지역 변수를 선언합니다: var sanitized = new string(value .Select(character => invalidChars.Contains(character) ? '_' : character) .ToArray()); |
-| 1081 | variable-initializer | 변수의 초기값을 지정합니다: sanitized = new string(value .Select(character => invalidChars.Contains(character) ? '_' : character) .ToArray()) |
-| 1082 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: invalidChars.Contains(character) |
-| 1082 | conditional-expression | 조건에 따라 결과식을 선택합니다: invalidChars.Contains(character) ? '_' : character |
-| 1085 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(sanitized) |
-| 1085 | conditional-expression | 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(sanitized) ? "UNLINKED" : sanitized |
-| 1085 | return | 호출자에게 값 또는 제어를 반환합니다: return string.IsNullOrWhiteSpace(sanitized) ? "UNLINKED" : sanitized; |
+| 1097 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetInvalidFileNameChars() |
+| 1097 | local-declaration | 지역 변수를 선언합니다: var invalidChars = Path.GetInvalidFileNameChars(); |
+| 1097 | variable-initializer | 변수의 초기값을 지정합니다: invalidChars = Path.GetInvalidFileNameChars() |
+| 1098 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value .Select(character => invalidChars.Contains(character) ? '_' : character) |
+| 1098 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new string(value .Select(character => invalidChars.Contains(character) ? '_' : character) .ToArray()) |
+| 1098 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value .Select(character => invalidChars.Contains(character) ? '_' : character) .ToArray() |
+| 1098 | local-declaration | 지역 변수를 선언합니다: var sanitized = new string(value .Select(character => invalidChars.Contains(character) ? '_' : character) .ToArray()); |
+| 1098 | variable-initializer | 변수의 초기값을 지정합니다: sanitized = new string(value .Select(character => invalidChars.Contains(character) ? '_' : character) .ToArray()) |
+| 1099 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: invalidChars.Contains(character) |
+| 1099 | conditional-expression | 조건에 따라 결과식을 선택합니다: invalidChars.Contains(character) ? '_' : character |
+| 1102 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(sanitized) |
+| 1102 | conditional-expression | 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(sanitized) ? "UNLINKED" : sanitized |
+| 1102 | return | 호출자에게 값 또는 제어를 반환합니다: return string.IsNullOrWhiteSpace(sanitized) ? "UNLINKED" : sanitized; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 

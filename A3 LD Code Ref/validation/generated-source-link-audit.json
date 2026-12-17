@@ -1,15 +1,54 @@
 {
-  "schemaVersion": "a3-generated-source-link-audit/1",
-  "sourceCommit": "9864b096b93ac57652014d5b64393d6f3bd50097",
-  "passed": true,
+  "sourceCommit": "c685e8bb1d4a6561222c2760cabffde8882a1e21",
   "counts": {
-    "generatedMarkdownFiles": 869,
-    "activeSourceUrlOccurrences": 42468,
-    "activeConfigDataSourceUrlOccurrences": 0,
-    "fencedEvidenceSourceUrlOccurrences": 0,
-    "fencedEvidenceConfigDataUrlOccurrences": 0
+    "tracked": 876,
+    "text": 804,
+    "markdown_generated": 897,
+    "local_links_generated": 7336,
+    "html": 900,
+    "local_images_generated": 1807,
+    "svg_generated": 901,
+    "source_occurrences_generated": 88510,
+    "anchored": 87496,
+    "fences": 31698,
+    "markdown_manual": 23,
+    "local_links_manual": 204,
+    "source_occurrences_manual": 1614,
+    "local_images_manual": 27,
+    "linked_source_labels": 644,
+    "svg_manual": 24,
+    "unique_source_citations": 36516,
+    "distinct_svg_targets": 925
   },
-  "currentConfigDataFiles": 0,
   "errors": [],
-  "scope": "Current generated files/root/offline Markdown navigation source URLs and exact tracked inventory; source URLs inside code fences remain inherited source evidence and are counted separately. Full source URL line bounds and manual/HTML links are covered by the one full validator. No output or original edits."
+  "flags": [
+    [
+      "check text version",
+      "manual/architecture/README.md",
+      11
+    ],
+    [
+      "check text version",
+      "manual/architecture/README.md",
+      22
+    ],
+    [
+      "check text version",
+      "manual/review/12-16-review.md",
+      3
+    ],
+    [
+      "no visible SHA",
+      "manual/review/12-16-review.svg",
+      1
+    ],
+    [
+      "stale SVG text",
+      "manual/architecture/diagrams/07-change.svg",
+      1
+    ]
+  ],
+  "passed": true,
+  "mode": "generated",
+  "scope": "Static active source citations, local navigation and SVG XML. Literal citations in source code fences counted separately. Warnings are for manual inspection."
 }

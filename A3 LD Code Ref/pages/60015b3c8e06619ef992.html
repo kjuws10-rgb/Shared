@@ -1,20 +1,20 @@
-<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Drilling.UI/Views/CMonitorView.xaml.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/Drilling.UI/Views/CMonitorView.xaml.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs">Git 원본</a></p><h1>Drilling.UI/Views/CMonitorView.xaml.cs</h1>
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Drilling.UI/Views/CMonitorView.xaml.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/Drilling.UI/Views/CMonitorView.xaml.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs">Git 원본</a></p><h1>Drilling.UI/Views/CMonitorView.xaml.cs</h1>
 <table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
 <tr><td>원본 저장소</td><td>https://github.com/kjuws10-rgb/A3Drilling.git</td></tr>
-<tr><td>원본 Commit</td><td>9864b096b93ac57652014d5b64393d6f3bd50097</td></tr>
-<tr><td>원본 SHA256</td><td>3d30db4b5ffd9fcaa554a84e2c0c7b6cb47fc823ac952e45e01a95392036a045</td></tr>
+<tr><td>원본 Commit</td><td>c685e8bb1d4a6561222c2760cabffde8882a1e21</td></tr>
+<tr><td>원본 SHA256</td><td>971a663e2595a274c629938de179d013351eb989455e54a37b566cc660cec994</td></tr>
 <tr><td>파일 분류</td><td>code</td></tr>
-<tr><td>원본 크기/행</td><td>19,006 bytes / 603 physical lines</td></tr>
+<tr><td>원본 크기/행</td><td>19,518 bytes / 615 physical lines</td></tr>
 <tr><td>인코딩</td><td>utf-8-sig</td></tr>
 <tr><td>검토 범위</td><td>구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다.</td></tr>
-<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs">고정 Commit 원본</a></td></tr>
+<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs">고정 Commit 원본</a></td></tr>
 </tbody></table>
 <h2>파일의 역할과 읽는 순서</h2>
 <p>WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트와 코드 비하인드, RootView의 조립 경로를 함께 추적합니다.</p>
 <p><img alt="파일 관계도" src="../diagrams/files/60015b3c8e06619ef992.svg"></p>
 <h2>네임스페이스·타입·상속</h2>
 <table><thead><tr><th>타입</th><th>구분</th><th>원본 범위</th><th>선언/상속</th></tr></thead><tbody>
-<tr><td>CMonitorView</td><td>ClassDeclaration</td><td>10–603</td><td>CMonitorView: UserControl</td></tr>
+<tr><td>CMonitorView</td><td>ClassDeclaration</td><td>10–615</td><td>CMonitorView: UserControl</td></tr>
 </tbody></table>
 <h2>멤버 빠른 목록</h2>
 <table><thead><tr><th>이름</th><th>종류</th><th>범위</th><th>서명</th></tr></thead><tbody>
@@ -25,45 +25,46 @@
 <tr><td>MonitorViewLoaded</td><td>MethodDeclaration</td><td>L21–55</td><td>void Drilling.UI.Views.CMonitorView.MonitorViewLoaded(object, RoutedEventArgs)</td></tr>
 <tr><td>RootViewCurrentScreenChanged</td><td>MethodDeclaration</td><td>L57–71</td><td>void Drilling.UI.Views.CMonitorView.RootViewCurrentScreenChanged(object?, System.EventArgs)</td></tr>
 <tr><td>MonitorViewPreviewKeyDown</td><td>MethodDeclaration</td><td>L73–86</td><td>void Drilling.UI.Views.CMonitorView.MonitorViewPreviewKeyDown(object, KeyEventArgs)</td></tr>
-<tr><td>MonitorViewUnloaded</td><td>MethodDeclaration</td><td>L88–104</td><td>void Drilling.UI.Views.CMonitorView.MonitorViewUnloaded(object, RoutedEventArgs)</td></tr>
-<tr><td>XpsMultiMoveGrid_PreviewMouseWheel</td><td>MethodDeclaration</td><td>L106–118</td><td>void Drilling.UI.Views.CMonitorView.XpsMultiMoveGrid_PreviewMouseWheel(object, MouseWheelEventArgs)</td></tr>
-<tr><td>OuterScrollViewer_PreviewMouseWheel</td><td>MethodDeclaration</td><td>L120–136</td><td>void Drilling.UI.Views.CMonitorView.OuterScrollViewer_PreviewMouseWheel(object, MouseWheelEventArgs)</td></tr>
-<tr><td>CoordinateCellPreviewLabel_MouseMove</td><td>MethodDeclaration</td><td>L138–149</td><td>void Drilling.UI.Views.CMonitorView.CoordinateCellPreviewLabel_MouseMove(object, MouseEventArgs)</td></tr>
-<tr><td>CoordinateCellPreviewLabel_MouseLeave</td><td>MethodDeclaration</td><td>L151–154</td><td>void Drilling.UI.Views.CMonitorView.CoordinateCellPreviewLabel_MouseLeave(object, MouseEventArgs)</td></tr>
-<tr><td>CoordinateShotMap_MouseLeftButtonDown</td><td>MethodDeclaration</td><td>L156–167</td><td>void Drilling.UI.Views.CMonitorView.CoordinateShotMap_MouseLeftButtonDown(object, MouseButtonEventArgs)</td></tr>
-<tr><td>CoordinateShotCoordinateGrid_SelectionChanged</td><td>MethodDeclaration</td><td>L169–186</td><td>void Drilling.UI.Views.CMonitorView.CoordinateShotCoordinateGrid_SelectionChanged(object, SelectionChangedEventArgs)</td></tr>
-<tr><td>PositionCoordinateGlassPreviewHoverTip</td><td>MethodDeclaration</td><td>L188–209</td><td>void Drilling.UI.Views.CMonitorView.PositionCoordinateGlassPreviewHoverTip(Point)</td></tr>
-<tr><td>HideCoordinateGlassPreviewHoverTip</td><td>MethodDeclaration</td><td>L211–215</td><td>void Drilling.UI.Views.CMonitorView.HideCoordinateGlassPreviewHoverTip()</td></tr>
-<tr><td>AttenuatorScrollViewer_ScrollChanged</td><td>MethodDeclaration</td><td>L217–225</td><td>void Drilling.UI.Views.CMonitorView.AttenuatorScrollViewer_ScrollChanged(object, ScrollChangedEventArgs)</td></tr>
-<tr><td>MelsecGrid_SizeChanged</td><td>MethodDeclaration</td><td>L227–246</td><td>void Drilling.UI.Views.CMonitorView.MelsecGrid_SizeChanged(object, SizeChangedEventArgs)</td></tr>
-<tr><td>CloseOpenComboBoxes</td><td>MethodDeclaration</td><td>L248–259</td><td>void Drilling.UI.Views.CMonitorView.CloseOpenComboBoxes(DependencyObject)</td></tr>
-<tr><td>OpenPowerMeterSettingInput</td><td>MethodDeclaration</td><td>L261–283</td><td>void Drilling.UI.Views.CMonitorView.OpenPowerMeterSettingInput(object, RoutedEventArgs)</td></tr>
-<tr><td>PowerMeterSettingSelection_PreviewMouseDown</td><td>MethodDeclaration</td><td>L285–292</td><td>void Drilling.UI.Views.CMonitorView.PowerMeterSettingSelection_PreviewMouseDown(object, MouseButtonEventArgs)</td></tr>
-<tr><td>PowerMeterSettingSelection_PreviewKeyDown</td><td>MethodDeclaration</td><td>L294–306</td><td>void Drilling.UI.Views.CMonitorView.PowerMeterSettingSelection_PreviewKeyDown(object, KeyEventArgs)</td></tr>
-<tr><td>PowerMeterSettingSelection_PreviewMouseWheel</td><td>MethodDeclaration</td><td>L308–315</td><td>void Drilling.UI.Views.CMonitorView.PowerMeterSettingSelection_PreviewMouseWheel(object, MouseWheelEventArgs)</td></tr>
-<tr><td>PowerMeterSettingSelection_DropDownOpened</td><td>MethodDeclaration</td><td>L317–326</td><td>void Drilling.UI.Views.CMonitorView.PowerMeterSettingSelection_DropDownOpened(object, System.EventArgs)</td></tr>
-<tr><td>IsPowerMeterSettingSelectionKey</td><td>MethodDeclaration</td><td>L328–344</td><td>bool Drilling.UI.Views.CMonitorView.IsPowerMeterSettingSelectionKey(Key)</td></tr>
-<tr><td>OpenLaserSettingInput</td><td>MethodDeclaration</td><td>L346–363</td><td>void Drilling.UI.Views.CMonitorView.OpenLaserSettingInput(object, RoutedEventArgs)</td></tr>
-<tr><td>OpenMotorOperationInput</td><td>MethodDeclaration</td><td>L365–382</td><td>void Drilling.UI.Views.CMonitorView.OpenMotorOperationInput(object, RoutedEventArgs)</td></tr>
-<tr><td>OpenXpsMultiMoveTargetInput</td><td>MethodDeclaration</td><td>L384–400</td><td>void Drilling.UI.Views.CMonitorView.OpenXpsMultiMoveTargetInput(object, RoutedEventArgs)</td></tr>
-<tr><td>StartXpsJogNegative</td><td>MethodDeclaration</td><td>L402–406</td><td>void Drilling.UI.Views.CMonitorView.StartXpsJogNegative(object, MouseButtonEventArgs)</td></tr>
-<tr><td>StartXpsJogPositive</td><td>MethodDeclaration</td><td>L408–412</td><td>void Drilling.UI.Views.CMonitorView.StartXpsJogPositive(object, MouseButtonEventArgs)</td></tr>
-<tr><td>StopXpsJog</td><td>MethodDeclaration</td><td>L414–418</td><td>void Drilling.UI.Views.CMonitorView.StopXpsJog(object, MouseButtonEventArgs)</td></tr>
-<tr><td>StopXpsJogOnMouseLeave</td><td>MethodDeclaration</td><td>L420–423</td><td>void Drilling.UI.Views.CMonitorView.StopXpsJogOnMouseLeave(object, MouseEventArgs)</td></tr>
-<tr><td>StopXpsJogOnLostMouseCapture</td><td>MethodDeclaration</td><td>L425–428</td><td>void Drilling.UI.Views.CMonitorView.StopXpsJogOnLostMouseCapture(object, MouseEventArgs)</td></tr>
-<tr><td>StopXpsJogOnLostKeyboardFocus</td><td>MethodDeclaration</td><td>L430–433</td><td>void Drilling.UI.Views.CMonitorView.StopXpsJogOnLostKeyboardFocus(object, KeyboardFocusChangedEventArgs)</td></tr>
-<tr><td>ExecuteXpsJogEvent</td><td>MethodDeclaration</td><td>L435–461</td><td>System.Threading.Tasks.Task Drilling.UI.Views.CMonitorView.ExecuteXpsJogEvent(bool?)</td></tr>
-<tr><td>GetMonitorMenu</td><td>MethodDeclaration</td><td>L463–466</td><td>Drilling.UI.Menu.Menus.CMenuMonitor? Drilling.UI.Views.CMonitorView.GetMonitorMenu()</td></tr>
-<tr><td>OpenAttenuatorPositionInput</td><td>MethodDeclaration</td><td>L468–487</td><td>void Drilling.UI.Views.CMonitorView.OpenAttenuatorPositionInput(object, RoutedEventArgs)</td></tr>
-<tr><td>OpenBetTableInput</td><td>MethodDeclaration</td><td>L489–529</td><td>void Drilling.UI.Views.CMonitorView.OpenBetTableInput(object, RoutedEventArgs)</td></tr>
-<tr><td>OpenBetPositionInput</td><td>MethodDeclaration</td><td>L531–548</td><td>void Drilling.UI.Views.CMonitorView.OpenBetPositionInput(object, RoutedEventArgs)</td></tr>
-<tr><td>OpenMelsecWriteInput</td><td>MethodDeclaration</td><td>L550–571</td><td>void Drilling.UI.Views.CMonitorView.OpenMelsecWriteInput(object, RoutedEventArgs)</td></tr>
-<tr><td>MelsecWriteSelectionPreviewInput</td><td>MethodDeclaration</td><td>L573–583</td><td>void Drilling.UI.Views.CMonitorView.MelsecWriteSelectionPreviewInput(object, RoutedEventArgs)</td></tr>
-<tr><td>EnsureMelsecWriteInputUnlocked</td><td>MethodDeclaration</td><td>L585–601</td><td>bool Drilling.UI.Views.CMonitorView.EnsureMelsecWriteInputUnlocked(RoutedEventArgs)</td></tr>
+<tr><td>MonitorViewUnloaded</td><td>MethodDeclaration</td><td>L88–105</td><td>void Drilling.UI.Views.CMonitorView.MonitorViewUnloaded(object, RoutedEventArgs)</td></tr>
+<tr><td>XpsMultiMoveGrid_PreviewMouseWheel</td><td>MethodDeclaration</td><td>L107–119</td><td>void Drilling.UI.Views.CMonitorView.XpsMultiMoveGrid_PreviewMouseWheel(object, MouseWheelEventArgs)</td></tr>
+<tr><td>OuterScrollViewer_PreviewMouseWheel</td><td>MethodDeclaration</td><td>L121–137</td><td>void Drilling.UI.Views.CMonitorView.OuterScrollViewer_PreviewMouseWheel(object, MouseWheelEventArgs)</td></tr>
+<tr><td>CoordinateCellPreviewLabel_MouseMove</td><td>MethodDeclaration</td><td>L139–150</td><td>void Drilling.UI.Views.CMonitorView.CoordinateCellPreviewLabel_MouseMove(object, MouseEventArgs)</td></tr>
+<tr><td>CoordinateCellPreviewLabel_MouseLeave</td><td>MethodDeclaration</td><td>L152–155</td><td>void Drilling.UI.Views.CMonitorView.CoordinateCellPreviewLabel_MouseLeave(object, MouseEventArgs)</td></tr>
+<tr><td>CoordinateShotMap_MouseLeftButtonDown</td><td>MethodDeclaration</td><td>L157–168</td><td>void Drilling.UI.Views.CMonitorView.CoordinateShotMap_MouseLeftButtonDown(object, MouseButtonEventArgs)</td></tr>
+<tr><td>CoordinateShotCoordinateGrid_SelectionChanged</td><td>MethodDeclaration</td><td>L170–187</td><td>void Drilling.UI.Views.CMonitorView.CoordinateShotCoordinateGrid_SelectionChanged(object, SelectionChangedEventArgs)</td></tr>
+<tr><td>PositionCoordinateGlassPreviewHoverTip</td><td>MethodDeclaration</td><td>L189–210</td><td>void Drilling.UI.Views.CMonitorView.PositionCoordinateGlassPreviewHoverTip(Point)</td></tr>
+<tr><td>HideCoordinateGlassPreviewHoverTip</td><td>MethodDeclaration</td><td>L212–216</td><td>void Drilling.UI.Views.CMonitorView.HideCoordinateGlassPreviewHoverTip()</td></tr>
+<tr><td>AttenuatorScrollViewer_ScrollChanged</td><td>MethodDeclaration</td><td>L218–226</td><td>void Drilling.UI.Views.CMonitorView.AttenuatorScrollViewer_ScrollChanged(object, ScrollChangedEventArgs)</td></tr>
+<tr><td>MelsecGrid_SizeChanged</td><td>MethodDeclaration</td><td>L228–247</td><td>void Drilling.UI.Views.CMonitorView.MelsecGrid_SizeChanged(object, SizeChangedEventArgs)</td></tr>
+<tr><td>CloseOpenComboBoxes</td><td>MethodDeclaration</td><td>L249–260</td><td>void Drilling.UI.Views.CMonitorView.CloseOpenComboBoxes(DependencyObject)</td></tr>
+<tr><td>OpenPowerMeterSettingInput</td><td>MethodDeclaration</td><td>L262–284</td><td>void Drilling.UI.Views.CMonitorView.OpenPowerMeterSettingInput(object, RoutedEventArgs)</td></tr>
+<tr><td>PowerMeterSettingSelection_PreviewMouseDown</td><td>MethodDeclaration</td><td>L286–293</td><td>void Drilling.UI.Views.CMonitorView.PowerMeterSettingSelection_PreviewMouseDown(object, MouseButtonEventArgs)</td></tr>
+<tr><td>PowerMeterSettingSelection_PreviewKeyDown</td><td>MethodDeclaration</td><td>L295–307</td><td>void Drilling.UI.Views.CMonitorView.PowerMeterSettingSelection_PreviewKeyDown(object, KeyEventArgs)</td></tr>
+<tr><td>PowerMeterSettingSelection_PreviewMouseWheel</td><td>MethodDeclaration</td><td>L309–316</td><td>void Drilling.UI.Views.CMonitorView.PowerMeterSettingSelection_PreviewMouseWheel(object, MouseWheelEventArgs)</td></tr>
+<tr><td>PowerMeterSettingSelection_DropDownOpened</td><td>MethodDeclaration</td><td>L318–327</td><td>void Drilling.UI.Views.CMonitorView.PowerMeterSettingSelection_DropDownOpened(object, System.EventArgs)</td></tr>
+<tr><td>IsPowerMeterSettingSelectionKey</td><td>MethodDeclaration</td><td>L329–345</td><td>bool Drilling.UI.Views.CMonitorView.IsPowerMeterSettingSelectionKey(Key)</td></tr>
+<tr><td>OpenLaserSettingInput</td><td>MethodDeclaration</td><td>L347–364</td><td>void Drilling.UI.Views.CMonitorView.OpenLaserSettingInput(object, RoutedEventArgs)</td></tr>
+<tr><td>XpsOperationLockClick</td><td>MethodDeclaration</td><td>L366–371</td><td>void Drilling.UI.Views.CMonitorView.XpsOperationLockClick(object, RoutedEventArgs)</td></tr>
+<tr><td>OpenMotorOperationInput</td><td>MethodDeclaration</td><td>L373–394</td><td>void Drilling.UI.Views.CMonitorView.OpenMotorOperationInput(object, RoutedEventArgs)</td></tr>
+<tr><td>OpenXpsMultiMoveTargetInput</td><td>MethodDeclaration</td><td>L396–412</td><td>void Drilling.UI.Views.CMonitorView.OpenXpsMultiMoveTargetInput(object, RoutedEventArgs)</td></tr>
+<tr><td>StartXpsJogNegative</td><td>MethodDeclaration</td><td>L414–418</td><td>void Drilling.UI.Views.CMonitorView.StartXpsJogNegative(object, MouseButtonEventArgs)</td></tr>
+<tr><td>StartXpsJogPositive</td><td>MethodDeclaration</td><td>L420–424</td><td>void Drilling.UI.Views.CMonitorView.StartXpsJogPositive(object, MouseButtonEventArgs)</td></tr>
+<tr><td>StopXpsJog</td><td>MethodDeclaration</td><td>L426–430</td><td>void Drilling.UI.Views.CMonitorView.StopXpsJog(object, MouseButtonEventArgs)</td></tr>
+<tr><td>StopXpsJogOnMouseLeave</td><td>MethodDeclaration</td><td>L432–435</td><td>void Drilling.UI.Views.CMonitorView.StopXpsJogOnMouseLeave(object, MouseEventArgs)</td></tr>
+<tr><td>StopXpsJogOnLostMouseCapture</td><td>MethodDeclaration</td><td>L437–440</td><td>void Drilling.UI.Views.CMonitorView.StopXpsJogOnLostMouseCapture(object, MouseEventArgs)</td></tr>
+<tr><td>StopXpsJogOnLostKeyboardFocus</td><td>MethodDeclaration</td><td>L442–445</td><td>void Drilling.UI.Views.CMonitorView.StopXpsJogOnLostKeyboardFocus(object, KeyboardFocusChangedEventArgs)</td></tr>
+<tr><td>ExecuteXpsJogEvent</td><td>MethodDeclaration</td><td>L447–473</td><td>System.Threading.Tasks.Task Drilling.UI.Views.CMonitorView.ExecuteXpsJogEvent(bool?)</td></tr>
+<tr><td>GetMonitorMenu</td><td>MethodDeclaration</td><td>L475–478</td><td>Drilling.UI.Menu.Menus.CMenuMonitor? Drilling.UI.Views.CMonitorView.GetMonitorMenu()</td></tr>
+<tr><td>OpenAttenuatorPositionInput</td><td>MethodDeclaration</td><td>L480–499</td><td>void Drilling.UI.Views.CMonitorView.OpenAttenuatorPositionInput(object, RoutedEventArgs)</td></tr>
+<tr><td>OpenBetTableInput</td><td>MethodDeclaration</td><td>L501–541</td><td>void Drilling.UI.Views.CMonitorView.OpenBetTableInput(object, RoutedEventArgs)</td></tr>
+<tr><td>OpenBetPositionInput</td><td>MethodDeclaration</td><td>L543–560</td><td>void Drilling.UI.Views.CMonitorView.OpenBetPositionInput(object, RoutedEventArgs)</td></tr>
+<tr><td>OpenMelsecWriteInput</td><td>MethodDeclaration</td><td>L562–583</td><td>void Drilling.UI.Views.CMonitorView.OpenMelsecWriteInput(object, RoutedEventArgs)</td></tr>
+<tr><td>MelsecWriteSelectionPreviewInput</td><td>MethodDeclaration</td><td>L585–595</td><td>void Drilling.UI.Views.CMonitorView.MelsecWriteSelectionPreviewInput(object, RoutedEventArgs)</td></tr>
+<tr><td>EnsureMelsecWriteInputUnlocked</td><td>MethodDeclaration</td><td>L597–613</td><td>bool Drilling.UI.Views.CMonitorView.EnsureMelsecWriteInputUnlocked(RoutedEventArgs)</td></tr>
 </tbody></table>
 <h2>멤버별 상세 계약·호출·처리 해설</h2>
 <h3 id="L12">FieldDeclaration <code>_hostWindow</code> · L12–12</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L12-L12">Drilling.UI/Views/CMonitorView.xaml.cs:12–12</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L12-L12">Drilling.UI/Views/CMonitorView.xaml.cs:12–12</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Window? Drilling.UI.Views.CMonitorView._hostWindow</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -73,7 +74,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L13">FieldDeclaration <code>_rootView</code> · L13–13</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L13-L13">Drilling.UI/Views/CMonitorView.xaml.cs:13–13</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L13-L13">Drilling.UI/Views/CMonitorView.xaml.cs:13–13</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.UI.CRootView? Drilling.UI.Views.CMonitorView._rootView</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -83,7 +84,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L14">FieldDeclaration <code>_monitorMenu</code> · L14–14</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L14-L14">Drilling.UI/Views/CMonitorView.xaml.cs:14–14</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L14-L14">Drilling.UI/Views/CMonitorView.xaml.cs:14–14</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.UI.Menu.Menus.CMenuMonitor? Drilling.UI.Views.CMonitorView._monitorMenu</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -93,7 +94,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L16">ConstructorDeclaration <code>.ctor</code> · L16–19</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L16-L19">Drilling.UI/Views/CMonitorView.xaml.cs:16–19</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L16-L19">Drilling.UI/Views/CMonitorView.xaml.cs:16–19</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.UI.Views.CMonitorView.CMonitorView()</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -111,7 +112,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L21">MethodDeclaration <code>MonitorViewLoaded</code> · L21–55</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L21-L55">Drilling.UI/Views/CMonitorView.xaml.cs:21–55</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L21-L55">Drilling.UI/Views/CMonitorView.xaml.cs:21–55</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CMonitorView.MonitorViewLoaded(object, RoutedEventArgs)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -171,7 +172,7 @@
  M --&gt;|포함| N5</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L57">MethodDeclaration <code>RootViewCurrentScreenChanged</code> · L57–71</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L57-L71">Drilling.UI/Views/CMonitorView.xaml.cs:57–71</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L57-L71">Drilling.UI/Views/CMonitorView.xaml.cs:57–71</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CMonitorView.RootViewCurrentScreenChanged(object?, System.EventArgs)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -186,7 +187,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>66</td><td>.HideAndLockMelsecWrite</td><td>resolved</td><td>void Drilling.UI.Menu.Menus.CMenuMonitor.HideAndLockMelsecWrite() · Drilling.UI/Menu/Menus/CMenuMonitor.cs:732</td></tr>
+<tr><td>66</td><td>.HideAndLockMelsecWrite</td><td>resolved</td><td>void Drilling.UI.Menu.Menus.CMenuMonitor.HideAndLockMelsecWrite() · Drilling.UI/Menu/Menus/CMenuMonitor.cs:740</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
@@ -206,7 +207,7 @@
  M --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L73">MethodDeclaration <code>MonitorViewPreviewKeyDown</code> · L73–86</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L73-L86">Drilling.UI/Views/CMonitorView.xaml.cs:73–86</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L73-L86">Drilling.UI/Views/CMonitorView.xaml.cs:73–86</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CMonitorView.MonitorViewPreviewKeyDown(object, KeyEventArgs)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -221,7 +222,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>84</td><td>monitor.ToggleMelsecWriteLockVisibility</td><td>resolved</td><td>void Drilling.UI.Menu.Menus.CMenuMonitor.ToggleMelsecWriteLockVisibility() · Drilling.UI/Menu/Menus/CMenuMonitor.cs:713</td></tr>
+<tr><td>84</td><td>monitor.ToggleMelsecWriteLockVisibility</td><td>resolved</td><td>void Drilling.UI.Menu.Menus.CMenuMonitor.ToggleMelsecWriteLockVisibility() · Drilling.UI/Menu/Menus/CMenuMonitor.cs:721</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
@@ -240,8 +241,8 @@
  N0[&quot;L77 if&quot;]
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L88">MethodDeclaration <code>MonitorViewUnloaded</code> · L88–104</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L88-L104">Drilling.UI/Views/CMonitorView.xaml.cs:88–104</a></p>
+<h3 id="L88">MethodDeclaration <code>MonitorViewUnloaded</code> · L88–105</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L88-L105">Drilling.UI/Views/CMonitorView.xaml.cs:88–105</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CMonitorView.MonitorViewUnloaded(object, RoutedEventArgs)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -256,7 +257,8 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>102</td><td>.HideAndLockMelsecWrite</td><td>resolved</td><td>void Drilling.UI.Menu.Menus.CMenuMonitor.HideAndLockMelsecWrite() · Drilling.UI/Menu/Menus/CMenuMonitor.cs:732</td></tr>
+<tr><td>102</td><td>.HideAndLockMelsecWrite</td><td>resolved</td><td>void Drilling.UI.Menu.Menus.CMenuMonitor.HideAndLockMelsecWrite() · Drilling.UI/Menu/Menus/CMenuMonitor.cs:740</td></tr>
+<tr><td>103</td><td>.LockTiltOperation</td><td>resolved</td><td>void Drilling.UI.Menu.Menus.CMenuMonitor.LockTiltOperation() · Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:66</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
@@ -267,7 +269,8 @@
 <tr><td>98</td><td>compound-assignment-or-event-subscription</td><td>복합 대입 또는 이벤트 구독/해지 표현입니다: _rootView.CurrentScreenChanged -= RootViewCurrentScreenChanged</td></tr>
 <tr><td>99</td><td>assignment</td><td>값을 대상에 대입합니다: _rootView = null</td></tr>
 <tr><td>102</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: .HideAndLockMelsecWrite()</td></tr>
-<tr><td>103</td><td>assignment</td><td>값을 대상에 대입합니다: _monitorMenu = null</td></tr>
+<tr><td>103</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: .LockTiltOperation()</td></tr>
+<tr><td>104</td><td>assignment</td><td>값을 대상에 대입합니다: _monitorMenu = null</td></tr>
 </tbody></table>
 <p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
 <pre data-language="mermaid"><code>flowchart TD
@@ -277,8 +280,8 @@
  N1[&quot;L96 if&quot;]
  M --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L106">MethodDeclaration <code>XpsMultiMoveGrid_PreviewMouseWheel</code> · L106–118</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L106-L118">Drilling.UI/Views/CMonitorView.xaml.cs:106–118</a></p>
+<h3 id="L107">MethodDeclaration <code>XpsMultiMoveGrid_PreviewMouseWheel</code> · L107–119</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L107-L119">Drilling.UI/Views/CMonitorView.xaml.cs:107–119</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CMonitorView.XpsMultiMoveGrid_PreviewMouseWheel(object, MouseWheelEventArgs)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -293,29 +296,29 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>116</td><td>scrollViewer.ScrollToVerticalOffset</td><td>unresolved</td><td>None</td></tr>
+<tr><td>117</td><td>scrollViewer.ScrollToVerticalOffset</td><td>unresolved</td><td>None</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>108</td><td>local-declaration</td><td>지역 변수를 선언합니다: var scrollViewer = XpsOperationScrollViewer;</td></tr>
-<tr><td>108</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: scrollViewer = XpsOperationScrollViewer</td></tr>
-<tr><td>109</td><td>local-declaration</td><td>지역 변수를 선언합니다: var canScrollUp = e.Delta &gt; 0 &amp;&amp; scrollViewer.VerticalOffset &gt; 0;</td></tr>
-<tr><td>109</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: canScrollUp = e.Delta &gt; 0 &amp;&amp; scrollViewer.VerticalOffset &gt; 0</td></tr>
-<tr><td>110</td><td>local-declaration</td><td>지역 변수를 선언합니다: var canScrollDown = e.Delta &lt; 0 &amp;&amp; scrollViewer.VerticalOffset &lt; scrollViewer.ScrollableHeight;</td></tr>
-<tr><td>110</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: canScrollDown = e.Delta &lt; 0 &amp;&amp; scrollViewer.VerticalOffset &lt; scrollViewer.ScrollableHeight</td></tr>
-<tr><td>111</td><td>if</td><td>조건에 따라 분기합니다: if (!canScrollUp &amp;&amp; !canScrollDown)</td></tr>
-<tr><td>113</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
-<tr><td>116</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: scrollViewer.ScrollToVerticalOffset(scrollViewer.VerticalOffset - (e.Delta / 3.0))</td></tr>
-<tr><td>117</td><td>assignment</td><td>값을 대상에 대입합니다: e.Handled = true</td></tr>
+<tr><td>109</td><td>local-declaration</td><td>지역 변수를 선언합니다: var scrollViewer = XpsOperationScrollViewer;</td></tr>
+<tr><td>109</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: scrollViewer = XpsOperationScrollViewer</td></tr>
+<tr><td>110</td><td>local-declaration</td><td>지역 변수를 선언합니다: var canScrollUp = e.Delta &gt; 0 &amp;&amp; scrollViewer.VerticalOffset &gt; 0;</td></tr>
+<tr><td>110</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: canScrollUp = e.Delta &gt; 0 &amp;&amp; scrollViewer.VerticalOffset &gt; 0</td></tr>
+<tr><td>111</td><td>local-declaration</td><td>지역 변수를 선언합니다: var canScrollDown = e.Delta &lt; 0 &amp;&amp; scrollViewer.VerticalOffset &lt; scrollViewer.ScrollableHeight;</td></tr>
+<tr><td>111</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: canScrollDown = e.Delta &lt; 0 &amp;&amp; scrollViewer.VerticalOffset &lt; scrollViewer.ScrollableHeight</td></tr>
+<tr><td>112</td><td>if</td><td>조건에 따라 분기합니다: if (!canScrollUp &amp;&amp; !canScrollDown)</td></tr>
+<tr><td>114</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
+<tr><td>117</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: scrollViewer.ScrollToVerticalOffset(scrollViewer.VerticalOffset - (e.Delta / 3.0))</td></tr>
+<tr><td>118</td><td>assignment</td><td>값을 대상에 대입합니다: e.Handled = true</td></tr>
 </tbody></table>
 <p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
 <pre data-language="mermaid"><code>flowchart TD
  M[&quot;XpsMultiMoveGrid_PreviewMouseWheel&quot;]
- N0[&quot;L111 if&quot;]
+ N0[&quot;L112 if&quot;]
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L120">MethodDeclaration <code>OuterScrollViewer_PreviewMouseWheel</code> · L120–136</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L120-L136">Drilling.UI/Views/CMonitorView.xaml.cs:120–136</a></p>
+<h3 id="L121">MethodDeclaration <code>OuterScrollViewer_PreviewMouseWheel</code> · L121–137</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L121-L137">Drilling.UI/Views/CMonitorView.xaml.cs:121–137</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CMonitorView.OuterScrollViewer_PreviewMouseWheel(object, MouseWheelEventArgs)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -330,31 +333,31 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>134</td><td>scrollViewer.ScrollToVerticalOffset</td><td>unresolved</td><td>None</td></tr>
+<tr><td>135</td><td>scrollViewer.ScrollToVerticalOffset</td><td>unresolved</td><td>None</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>122</td><td>if</td><td>조건에 따라 분기합니다: if (sender is not ScrollViewer scrollViewer)</td></tr>
-<tr><td>124</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
-<tr><td>127</td><td>local-declaration</td><td>지역 변수를 선언합니다: var canScrollUp = e.Delta &gt; 0 &amp;&amp; scrollViewer.VerticalOffset &gt; 0;</td></tr>
-<tr><td>127</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: canScrollUp = e.Delta &gt; 0 &amp;&amp; scrollViewer.VerticalOffset &gt; 0</td></tr>
-<tr><td>128</td><td>local-declaration</td><td>지역 변수를 선언합니다: var canScrollDown = e.Delta &lt; 0 &amp;&amp; scrollViewer.VerticalOffset &lt; scrollViewer.ScrollableHeight;</td></tr>
-<tr><td>128</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: canScrollDown = e.Delta &lt; 0 &amp;&amp; scrollViewer.VerticalOffset &lt; scrollViewer.ScrollableHeight</td></tr>
-<tr><td>129</td><td>if</td><td>조건에 따라 분기합니다: if (!canScrollUp &amp;&amp; !canScrollDown)</td></tr>
-<tr><td>131</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
-<tr><td>134</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: scrollViewer.ScrollToVerticalOffset(scrollViewer.VerticalOffset - (e.Delta / 3.0))</td></tr>
-<tr><td>135</td><td>assignment</td><td>값을 대상에 대입합니다: e.Handled = true</td></tr>
+<tr><td>123</td><td>if</td><td>조건에 따라 분기합니다: if (sender is not ScrollViewer scrollViewer)</td></tr>
+<tr><td>125</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
+<tr><td>128</td><td>local-declaration</td><td>지역 변수를 선언합니다: var canScrollUp = e.Delta &gt; 0 &amp;&amp; scrollViewer.VerticalOffset &gt; 0;</td></tr>
+<tr><td>128</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: canScrollUp = e.Delta &gt; 0 &amp;&amp; scrollViewer.VerticalOffset &gt; 0</td></tr>
+<tr><td>129</td><td>local-declaration</td><td>지역 변수를 선언합니다: var canScrollDown = e.Delta &lt; 0 &amp;&amp; scrollViewer.VerticalOffset &lt; scrollViewer.ScrollableHeight;</td></tr>
+<tr><td>129</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: canScrollDown = e.Delta &lt; 0 &amp;&amp; scrollViewer.VerticalOffset &lt; scrollViewer.ScrollableHeight</td></tr>
+<tr><td>130</td><td>if</td><td>조건에 따라 분기합니다: if (!canScrollUp &amp;&amp; !canScrollDown)</td></tr>
+<tr><td>132</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
+<tr><td>135</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: scrollViewer.ScrollToVerticalOffset(scrollViewer.VerticalOffset - (e.Delta / 3.0))</td></tr>
+<tr><td>136</td><td>assignment</td><td>값을 대상에 대입합니다: e.Handled = true</td></tr>
 </tbody></table>
 <p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
 <pre data-language="mermaid"><code>flowchart TD
  M[&quot;OuterScrollViewer_PreviewMouseWheel&quot;]
- N0[&quot;L122 if&quot;]
+ N0[&quot;L123 if&quot;]
  M --&gt;|포함| N0
- N1[&quot;L129 if&quot;]
+ N1[&quot;L130 if&quot;]
  M --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L138">MethodDeclaration <code>CoordinateCellPreviewLabel_MouseMove</code> · L138–149</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L138-L149">Drilling.UI/Views/CMonitorView.xaml.cs:138–149</a></p>
+<h3 id="L139">MethodDeclaration <code>CoordinateCellPreviewLabel_MouseMove</code> · L139–150</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L139-L150">Drilling.UI/Views/CMonitorView.xaml.cs:139–150</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CMonitorView.CoordinateCellPreviewLabel_MouseMove(object, MouseEventArgs)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -369,28 +372,28 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>142</td><td>HideCoordinateGlassPreviewHoverTip</td><td>resolved</td><td>void Drilling.UI.Views.CMonitorView.HideCoordinateGlassPreviewHoverTip() · Drilling.UI/Views/CMonitorView.xaml.cs:211</td></tr>
-<tr><td>148</td><td>PositionCoordinateGlassPreviewHoverTip</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
-<tr><td>148</td><td>e.GetPosition</td><td>unresolved</td><td>None</td></tr>
+<tr><td>143</td><td>HideCoordinateGlassPreviewHoverTip</td><td>resolved</td><td>void Drilling.UI.Views.CMonitorView.HideCoordinateGlassPreviewHoverTip() · Drilling.UI/Views/CMonitorView.xaml.cs:212</td></tr>
+<tr><td>149</td><td>PositionCoordinateGlassPreviewHoverTip</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>149</td><td>e.GetPosition</td><td>unresolved</td><td>None</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>140</td><td>if</td><td>조건에 따라 분기합니다: if (sender is not FrameworkElement { DataContext: ST_CELL_PREVIEW_LABEL label })</td></tr>
-<tr><td>142</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: HideCoordinateGlassPreviewHoverTip()</td></tr>
-<tr><td>143</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
-<tr><td>146</td><td>assignment</td><td>값을 대상에 대입합니다: CoordinateGlassPreviewHoverTipText.Text = label.DisplayText</td></tr>
-<tr><td>147</td><td>assignment</td><td>값을 대상에 대입합니다: CoordinateGlassPreviewHoverTip.Visibility = Visibility.Visible</td></tr>
-<tr><td>148</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: PositionCoordinateGlassPreviewHoverTip(e.GetPosition(CoordinateGlassPreviewViewport))</td></tr>
-<tr><td>148</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: e.GetPosition(CoordinateGlassPreviewViewport)</td></tr>
+<tr><td>141</td><td>if</td><td>조건에 따라 분기합니다: if (sender is not FrameworkElement { DataContext: ST_CELL_PREVIEW_LABEL label })</td></tr>
+<tr><td>143</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: HideCoordinateGlassPreviewHoverTip()</td></tr>
+<tr><td>144</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
+<tr><td>147</td><td>assignment</td><td>값을 대상에 대입합니다: CoordinateGlassPreviewHoverTipText.Text = label.DisplayText</td></tr>
+<tr><td>148</td><td>assignment</td><td>값을 대상에 대입합니다: CoordinateGlassPreviewHoverTip.Visibility = Visibility.Visible</td></tr>
+<tr><td>149</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: PositionCoordinateGlassPreviewHoverTip(e.GetPosition(CoordinateGlassPreviewViewport))</td></tr>
+<tr><td>149</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: e.GetPosition(CoordinateGlassPreviewViewport)</td></tr>
 </tbody></table>
 <p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
 <pre data-language="mermaid"><code>flowchart TD
  M[&quot;CoordinateCellPreviewLabel_MouseMove&quot;]
- N0[&quot;L140 if&quot;]
+ N0[&quot;L141 if&quot;]
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L151">MethodDeclaration <code>CoordinateCellPreviewLabel_MouseLeave</code> · L151–154</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L151-L154">Drilling.UI/Views/CMonitorView.xaml.cs:151–154</a></p>
+<h3 id="L152">MethodDeclaration <code>CoordinateCellPreviewLabel_MouseLeave</code> · L152–155</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L152-L155">Drilling.UI/Views/CMonitorView.xaml.cs:152–155</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CMonitorView.CoordinateCellPreviewLabel_MouseLeave(object, MouseEventArgs)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -405,15 +408,15 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>153</td><td>HideCoordinateGlassPreviewHoverTip</td><td>resolved</td><td>void Drilling.UI.Views.CMonitorView.HideCoordinateGlassPreviewHoverTip() · Drilling.UI/Views/CMonitorView.xaml.cs:211</td></tr>
+<tr><td>154</td><td>HideCoordinateGlassPreviewHoverTip</td><td>resolved</td><td>void Drilling.UI.Views.CMonitorView.HideCoordinateGlassPreviewHoverTip() · Drilling.UI/Views/CMonitorView.xaml.cs:212</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>153</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: HideCoordinateGlassPreviewHoverTip()</td></tr>
+<tr><td>154</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: HideCoordinateGlassPreviewHoverTip()</td></tr>
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L156">MethodDeclaration <code>CoordinateShotMap_MouseLeftButtonDown</code> · L156–167</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L156-L167">Drilling.UI/Views/CMonitorView.xaml.cs:156–167</a></p>
+<h3 id="L157">MethodDeclaration <code>CoordinateShotMap_MouseLeftButtonDown</code> · L157–168</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L157-L168">Drilling.UI/Views/CMonitorView.xaml.cs:157–168</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CMonitorView.CoordinateShotMap_MouseLeftButtonDown(object, MouseButtonEventArgs)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, async</td></tr>
@@ -428,30 +431,30 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>164</td><td>e.GetPosition</td><td>unresolved</td><td>None</td></tr>
-<tr><td>166</td><td>monitor.SelectCoordinateShotAt</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>165</td><td>e.GetPosition</td><td>unresolved</td><td>None</td></tr>
+<tr><td>167</td><td>monitor.SelectCoordinateShotAt</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>158</td><td>local-declaration</td><td>지역 변수를 선언합니다: var monitor = _rootView?.CurrentScreen.Monitor ?? _monitorMenu;</td></tr>
-<tr><td>158</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: monitor = _rootView?.CurrentScreen.Monitor ?? _monitorMenu</td></tr>
-<tr><td>159</td><td>if</td><td>조건에 따라 분기합니다: if (sender is not FrameworkElement shotMap || monitor is null)</td></tr>
-<tr><td>161</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
-<tr><td>164</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: e.GetPosition(shotMap)</td></tr>
-<tr><td>164</td><td>local-declaration</td><td>지역 변수를 선언합니다: var point = e.GetPosition(shotMap);</td></tr>
-<tr><td>164</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: point = e.GetPosition(shotMap)</td></tr>
-<tr><td>165</td><td>assignment</td><td>값을 대상에 대입합니다: e.Handled = true</td></tr>
-<tr><td>166</td><td>await</td><td>비동기 완료를 기다립니다: await monitor.SelectCoordinateShotAt(point.X, point.Y)</td></tr>
-<tr><td>166</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.SelectCoordinateShotAt(point.X, point.Y)</td></tr>
+<tr><td>159</td><td>local-declaration</td><td>지역 변수를 선언합니다: var monitor = _rootView?.CurrentScreen.Monitor ?? _monitorMenu;</td></tr>
+<tr><td>159</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: monitor = _rootView?.CurrentScreen.Monitor ?? _monitorMenu</td></tr>
+<tr><td>160</td><td>if</td><td>조건에 따라 분기합니다: if (sender is not FrameworkElement shotMap || monitor is null)</td></tr>
+<tr><td>162</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
+<tr><td>165</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: e.GetPosition(shotMap)</td></tr>
+<tr><td>165</td><td>local-declaration</td><td>지역 변수를 선언합니다: var point = e.GetPosition(shotMap);</td></tr>
+<tr><td>165</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: point = e.GetPosition(shotMap)</td></tr>
+<tr><td>166</td><td>assignment</td><td>값을 대상에 대입합니다: e.Handled = true</td></tr>
+<tr><td>167</td><td>await</td><td>비동기 완료를 기다립니다: await monitor.SelectCoordinateShotAt(point.X, point.Y)</td></tr>
+<tr><td>167</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.SelectCoordinateShotAt(point.X, point.Y)</td></tr>
 </tbody></table>
 <p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
 <pre data-language="mermaid"><code>flowchart TD
  M[&quot;CoordinateShotMap_MouseLeftButtonDown&quot;]
- N0[&quot;L159 if&quot;]
+ N0[&quot;L160 if&quot;]
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L169">MethodDeclaration <code>CoordinateShotCoordinateGrid_SelectionChanged</code> · L169–186</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L169-L186">Drilling.UI/Views/CMonitorView.xaml.cs:169–186</a></p>
+<h3 id="L170">MethodDeclaration <code>CoordinateShotCoordinateGrid_SelectionChanged</code> · L170–187</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L170-L187">Drilling.UI/Views/CMonitorView.xaml.cs:170–187</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CMonitorView.CoordinateShotCoordinateGrid_SelectionChanged(object, SelectionChangedEventArgs)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, async</td></tr>
@@ -466,33 +469,33 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>179</td><td>grid.ScrollIntoView</td><td>unresolved</td><td>None</td></tr>
-<tr><td>180</td><td>ReferenceEquals</td><td>resolved</td><td>bool object.ReferenceEquals(object?, object?)</td></tr>
-<tr><td>185</td><td>monitor.SelectCoordinateShotFromGrid</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.SelectCoordinateShotFromGrid(string) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:2923</td></tr>
+<tr><td>180</td><td>grid.ScrollIntoView</td><td>unresolved</td><td>None</td></tr>
+<tr><td>181</td><td>ReferenceEquals</td><td>resolved</td><td>bool object.ReferenceEquals(object?, object?)</td></tr>
+<tr><td>186</td><td>monitor.SelectCoordinateShotFromGrid</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.SelectCoordinateShotFromGrid(string) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:2986</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>171</td><td>local-declaration</td><td>지역 변수를 선언합니다: var monitor = _rootView?.CurrentScreen.Monitor ?? _monitorMenu;</td></tr>
-<tr><td>171</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: monitor = _rootView?.CurrentScreen.Monitor ?? _monitorMenu</td></tr>
-<tr><td>172</td><td>if</td><td>조건에 따라 분기합니다: if (sender is not DataGrid grid || grid.SelectedItem is not ST_MONITOR_COORDINATE_SHOT_COORDINATE_ROW row || monitor is null)</td></tr>
-<tr><td>176</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
-<tr><td>179</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: grid.ScrollIntoView(row)</td></tr>
-<tr><td>180</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(row, monitor.CoordinateSelectedShotCoordinateRow)</td></tr>
-<tr><td>180</td><td>if</td><td>조건에 따라 분기합니다: if (ReferenceEquals(row, monitor.CoordinateSelectedShotCoordinateRow))</td></tr>
-<tr><td>182</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
-<tr><td>185</td><td>await</td><td>비동기 완료를 기다립니다: await monitor.SelectCoordinateShotFromGrid(row.ShotKey)</td></tr>
-<tr><td>185</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.SelectCoordinateShotFromGrid(row.ShotKey)</td></tr>
+<tr><td>172</td><td>local-declaration</td><td>지역 변수를 선언합니다: var monitor = _rootView?.CurrentScreen.Monitor ?? _monitorMenu;</td></tr>
+<tr><td>172</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: monitor = _rootView?.CurrentScreen.Monitor ?? _monitorMenu</td></tr>
+<tr><td>173</td><td>if</td><td>조건에 따라 분기합니다: if (sender is not DataGrid grid || grid.SelectedItem is not ST_MONITOR_COORDINATE_SHOT_COORDINATE_ROW row || monitor is null)</td></tr>
+<tr><td>177</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
+<tr><td>180</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: grid.ScrollIntoView(row)</td></tr>
+<tr><td>181</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(row, monitor.CoordinateSelectedShotCoordinateRow)</td></tr>
+<tr><td>181</td><td>if</td><td>조건에 따라 분기합니다: if (ReferenceEquals(row, monitor.CoordinateSelectedShotCoordinateRow))</td></tr>
+<tr><td>183</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
+<tr><td>186</td><td>await</td><td>비동기 완료를 기다립니다: await monitor.SelectCoordinateShotFromGrid(row.ShotKey)</td></tr>
+<tr><td>186</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.SelectCoordinateShotFromGrid(row.ShotKey)</td></tr>
 </tbody></table>
 <p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
 <pre data-language="mermaid"><code>flowchart TD
  M[&quot;CoordinateShotCoordinateGrid_SelectionChanged&quot;]
- N0[&quot;L172 if&quot;]
+ N0[&quot;L173 if&quot;]
  M --&gt;|포함| N0
- N1[&quot;L180 if&quot;]
+ N1[&quot;L181 if&quot;]
  M --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L188">MethodDeclaration <code>PositionCoordinateGlassPreviewHoverTip</code> · L188–209</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L188-L209">Drilling.UI/Views/CMonitorView.xaml.cs:188–209</a></p>
+<h3 id="L189">MethodDeclaration <code>PositionCoordinateGlassPreviewHoverTip</code> · L189–210</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L189-L210">Drilling.UI/Views/CMonitorView.xaml.cs:189–210</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CMonitorView.PositionCoordinateGlassPreviewHoverTip(Point)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -506,50 +509,50 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>193</td><td>CoordinateGlassPreviewHoverTip.Measure</td><td>unresolved</td><td>None</td></tr>
-<tr><td>193</td><td>new Size</td><td>unresolved</td><td>None</td></tr>
-<tr><td>199</td><td>Math.Clamp</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
-<tr><td>199</td><td>Math.Max</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
-<tr><td>204</td><td>Math.Clamp</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
-<tr><td>204</td><td>Math.Max</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>194</td><td>CoordinateGlassPreviewHoverTip.Measure</td><td>unresolved</td><td>None</td></tr>
+<tr><td>194</td><td>new Size</td><td>unresolved</td><td>None</td></tr>
+<tr><td>200</td><td>Math.Clamp</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>200</td><td>Math.Max</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>205</td><td>Math.Clamp</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>205</td><td>Math.Max</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>190</td><td>local-declaration</td><td>지역 변수를 선언합니다: const double margin = 4.0;</td></tr>
-<tr><td>190</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: margin = 4.0</td></tr>
-<tr><td>191</td><td>local-declaration</td><td>지역 변수를 선언합니다: const double offsetX = 12.0;</td></tr>
-<tr><td>191</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: offsetX = 12.0</td></tr>
-<tr><td>192</td><td>local-declaration</td><td>지역 변수를 선언합니다: const double offsetY = 14.0;</td></tr>
-<tr><td>192</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: offsetY = 14.0</td></tr>
-<tr><td>193</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CoordinateGlassPreviewHoverTip.Measure(new Size(double.PositiveInfinity, double.PositiveInfinity))</td></tr>
-<tr><td>193</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Size(double.PositiveInfinity, double.PositiveInfinity)</td></tr>
-<tr><td>194</td><td>local-declaration</td><td>지역 변수를 선언합니다: var tipSize = CoordinateGlassPreviewHoverTip.DesiredSize;</td></tr>
-<tr><td>194</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: tipSize = CoordinateGlassPreviewHoverTip.DesiredSize</td></tr>
-<tr><td>195</td><td>local-declaration</td><td>지역 변수를 선언합니다: var x = pointer.X + offsetX;</td></tr>
-<tr><td>195</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: x = pointer.X + offsetX</td></tr>
-<tr><td>196</td><td>local-declaration</td><td>지역 변수를 선언합니다: var y = pointer.Y + offsetY;</td></tr>
-<tr><td>196</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: y = pointer.Y + offsetY</td></tr>
-<tr><td>197</td><td>if</td><td>조건에 따라 분기합니다: if (CoordinateGlassPreviewViewport.ActualWidth &gt; 0)</td></tr>
-<tr><td>199</td><td>assignment</td><td>값을 대상에 대입합니다: x = Math.Clamp(x, margin, Math.Max(margin, CoordinateGlassPreviewViewport.ActualWidth - tipSize.Width - margin))</td></tr>
-<tr><td>199</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp(x, margin, Math.Max(margin, CoordinateGlassPreviewViewport.ActualWidth - tipSize.Width - margin))</td></tr>
-<tr><td>199</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(margin, CoordinateGlassPreviewViewport.ActualWidth - tipSize.Width - margin)</td></tr>
-<tr><td>202</td><td>if</td><td>조건에 따라 분기합니다: if (CoordinateGlassPreviewViewport.ActualHeight &gt; 0)</td></tr>
-<tr><td>204</td><td>assignment</td><td>값을 대상에 대입합니다: y = Math.Clamp(y, margin, Math.Max(margin, CoordinateGlassPreviewViewport.ActualHeight - tipSize.Height - margin))</td></tr>
-<tr><td>204</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp(y, margin, Math.Max(margin, CoordinateGlassPreviewViewport.ActualHeight - tipSize.Height - margin))</td></tr>
-<tr><td>204</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(margin, CoordinateGlassPreviewViewport.ActualHeight - tipSize.Height - margin)</td></tr>
-<tr><td>207</td><td>assignment</td><td>값을 대상에 대입합니다: CoordinateGlassPreviewHoverTipTranslateTransform.X = x</td></tr>
-<tr><td>208</td><td>assignment</td><td>값을 대상에 대입합니다: CoordinateGlassPreviewHoverTipTranslateTransform.Y = y</td></tr>
+<tr><td>191</td><td>local-declaration</td><td>지역 변수를 선언합니다: const double margin = 4.0;</td></tr>
+<tr><td>191</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: margin = 4.0</td></tr>
+<tr><td>192</td><td>local-declaration</td><td>지역 변수를 선언합니다: const double offsetX = 12.0;</td></tr>
+<tr><td>192</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: offsetX = 12.0</td></tr>
+<tr><td>193</td><td>local-declaration</td><td>지역 변수를 선언합니다: const double offsetY = 14.0;</td></tr>
+<tr><td>193</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: offsetY = 14.0</td></tr>
+<tr><td>194</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CoordinateGlassPreviewHoverTip.Measure(new Size(double.PositiveInfinity, double.PositiveInfinity))</td></tr>
+<tr><td>194</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Size(double.PositiveInfinity, double.PositiveInfinity)</td></tr>
+<tr><td>195</td><td>local-declaration</td><td>지역 변수를 선언합니다: var tipSize = CoordinateGlassPreviewHoverTip.DesiredSize;</td></tr>
+<tr><td>195</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: tipSize = CoordinateGlassPreviewHoverTip.DesiredSize</td></tr>
+<tr><td>196</td><td>local-declaration</td><td>지역 변수를 선언합니다: var x = pointer.X + offsetX;</td></tr>
+<tr><td>196</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: x = pointer.X + offsetX</td></tr>
+<tr><td>197</td><td>local-declaration</td><td>지역 변수를 선언합니다: var y = pointer.Y + offsetY;</td></tr>
+<tr><td>197</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: y = pointer.Y + offsetY</td></tr>
+<tr><td>198</td><td>if</td><td>조건에 따라 분기합니다: if (CoordinateGlassPreviewViewport.ActualWidth &gt; 0)</td></tr>
+<tr><td>200</td><td>assignment</td><td>값을 대상에 대입합니다: x = Math.Clamp(x, margin, Math.Max(margin, CoordinateGlassPreviewViewport.ActualWidth - tipSize.Width - margin))</td></tr>
+<tr><td>200</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp(x, margin, Math.Max(margin, CoordinateGlassPreviewViewport.ActualWidth - tipSize.Width - margin))</td></tr>
+<tr><td>200</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(margin, CoordinateGlassPreviewViewport.ActualWidth - tipSize.Width - margin)</td></tr>
+<tr><td>203</td><td>if</td><td>조건에 따라 분기합니다: if (CoordinateGlassPreviewViewport.ActualHeight &gt; 0)</td></tr>
+<tr><td>205</td><td>assignment</td><td>값을 대상에 대입합니다: y = Math.Clamp(y, margin, Math.Max(margin, CoordinateGlassPreviewViewport.ActualHeight - tipSize.Height - margin))</td></tr>
+<tr><td>205</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp(y, margin, Math.Max(margin, CoordinateGlassPreviewViewport.ActualHeight - tipSize.Height - margin))</td></tr>
+<tr><td>205</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(margin, CoordinateGlassPreviewViewport.ActualHeight - tipSize.Height - margin)</td></tr>
+<tr><td>208</td><td>assignment</td><td>값을 대상에 대입합니다: CoordinateGlassPreviewHoverTipTranslateTransform.X = x</td></tr>
+<tr><td>209</td><td>assignment</td><td>값을 대상에 대입합니다: CoordinateGlassPreviewHoverTipTranslateTransform.Y = y</td></tr>
 </tbody></table>
 <p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
 <pre data-language="mermaid"><code>flowchart TD
  M[&quot;PositionCoordinateGlassPreviewHoverTip&quot;]
- N0[&quot;L197 if&quot;]
+ N0[&quot;L198 if&quot;]
  M --&gt;|포함| N0
- N1[&quot;L202 if&quot;]
+ N1[&quot;L203 if&quot;]
  M --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L211">MethodDeclaration <code>HideCoordinateGlassPreviewHoverTip</code> · L211–215</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L211-L215">Drilling.UI/Views/CMonitorView.xaml.cs:211–215</a></p>
+<h3 id="L212">MethodDeclaration <code>HideCoordinateGlassPreviewHoverTip</code> · L212–216</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L212-L216">Drilling.UI/Views/CMonitorView.xaml.cs:212–216</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CMonitorView.HideCoordinateGlassPreviewHoverTip()</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -558,17 +561,17 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L142-L142">Drilling.UI/Views/CMonitorView.xaml.cs:142–142</a></td><td>HideCoordinateGlassPreviewHoverTip</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L153-L153">Drilling.UI/Views/CMonitorView.xaml.cs:153–153</a></td><td>HideCoordinateGlassPreviewHoverTip</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L143-L143">Drilling.UI/Views/CMonitorView.xaml.cs:143–143</a></td><td>HideCoordinateGlassPreviewHoverTip</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L154-L154">Drilling.UI/Views/CMonitorView.xaml.cs:154–154</a></td><td>HideCoordinateGlassPreviewHoverTip</td><td>False</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>213</td><td>assignment</td><td>값을 대상에 대입합니다: CoordinateGlassPreviewHoverTip.Visibility = Visibility.Collapsed</td></tr>
-<tr><td>214</td><td>assignment</td><td>값을 대상에 대입합니다: CoordinateGlassPreviewHoverTipText.Text = &quot;&quot;</td></tr>
+<tr><td>214</td><td>assignment</td><td>값을 대상에 대입합니다: CoordinateGlassPreviewHoverTip.Visibility = Visibility.Collapsed</td></tr>
+<tr><td>215</td><td>assignment</td><td>값을 대상에 대입합니다: CoordinateGlassPreviewHoverTipText.Text = &quot;&quot;</td></tr>
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L217">MethodDeclaration <code>AttenuatorScrollViewer_ScrollChanged</code> · L217–225</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L217-L225">Drilling.UI/Views/CMonitorView.xaml.cs:217–225</a></p>
+<h3 id="L218">MethodDeclaration <code>AttenuatorScrollViewer_ScrollChanged</code> · L218–226</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L218-L226">Drilling.UI/Views/CMonitorView.xaml.cs:218–226</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CMonitorView.AttenuatorScrollViewer_ScrollChanged(object, ScrollChangedEventArgs)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -583,22 +586,22 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>224</td><td>CloseOpenComboBoxes</td><td>resolved</td><td>void Drilling.UI.Views.CMonitorView.CloseOpenComboBoxes(DependencyObject) · Drilling.UI/Views/CMonitorView.xaml.cs:248</td></tr>
+<tr><td>225</td><td>CloseOpenComboBoxes</td><td>resolved</td><td>void Drilling.UI.Views.CMonitorView.CloseOpenComboBoxes(DependencyObject) · Drilling.UI/Views/CMonitorView.xaml.cs:249</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>219</td><td>if</td><td>조건에 따라 분기합니다: if (e.VerticalChange == 0 || sender is not DependencyObject root)</td></tr>
-<tr><td>221</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
-<tr><td>224</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CloseOpenComboBoxes(root)</td></tr>
+<tr><td>220</td><td>if</td><td>조건에 따라 분기합니다: if (e.VerticalChange == 0 || sender is not DependencyObject root)</td></tr>
+<tr><td>222</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
+<tr><td>225</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CloseOpenComboBoxes(root)</td></tr>
 </tbody></table>
 <p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
 <pre data-language="mermaid"><code>flowchart TD
  M[&quot;AttenuatorScrollViewer_ScrollChanged&quot;]
- N0[&quot;L219 if&quot;]
+ N0[&quot;L220 if&quot;]
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L227">MethodDeclaration <code>MelsecGrid_SizeChanged</code> · L227–246</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L227-L246">Drilling.UI/Views/CMonitorView.xaml.cs:227–246</a></p>
+<h3 id="L228">MethodDeclaration <code>MelsecGrid_SizeChanged</code> · L228–247</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L228-L247">Drilling.UI/Views/CMonitorView.xaml.cs:228–247</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CMonitorView.MelsecGrid_SizeChanged(object, SizeChangedEventArgs)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -613,36 +616,36 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>245</td><td>new DataGridLength</td><td>unresolved</td><td>None</td></tr>
-<tr><td>245</td><td>Math.Max</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>246</td><td>new DataGridLength</td><td>unresolved</td><td>None</td></tr>
+<tr><td>246</td><td>Math.Max</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>229</td><td>if</td><td>조건에 따라 분기합니다: if (sender is not DataGrid grid || grid.Columns.Count == 0)</td></tr>
-<tr><td>231</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
-<tr><td>234</td><td>local-declaration</td><td>지역 변수를 선언합니다: var fixedColumnsWidth = 0.0;</td></tr>
-<tr><td>234</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: fixedColumnsWidth = 0.0</td></tr>
-<tr><td>235</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: index = 1</td></tr>
-<tr><td>235</td><td>for</td><td>초기화·조건·증감이 있는 반복입니다: for (var index = 1; index &lt; grid.Columns.Count; index++)</td></tr>
-<tr><td>237</td><td>compound-assignment-or-event-subscription</td><td>복합 대입 또는 이벤트 구독/해지 표현입니다: fixedColumnsWidth += grid.Columns[index].Width.Value</td></tr>
-<tr><td>240</td><td>local-declaration</td><td>지역 변수를 선언합니다: const double minimumIdWidth = 160.0;</td></tr>
-<tr><td>240</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: minimumIdWidth = 160.0</td></tr>
-<tr><td>241</td><td>local-declaration</td><td>지역 변수를 선언합니다: var availableIdWidth = grid.ActualWidth - fixedColumnsWidth - SystemParameters.VerticalScrollBarWidth - 2.0;</td></tr>
-<tr><td>241</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: availableIdWidth = grid.ActualWidth - fixedColumnsWidth - SystemParameters.VerticalScrollBarWidth - 2.0</td></tr>
-<tr><td>245</td><td>assignment</td><td>값을 대상에 대입합니다: grid.Columns[0].Width = new DataGridLength(Math.Max(minimumIdWidth, availableIdWidth))</td></tr>
-<tr><td>245</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new DataGridLength(Math.Max(minimumIdWidth, availableIdWidth))</td></tr>
-<tr><td>245</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(minimumIdWidth, availableIdWidth)</td></tr>
+<tr><td>230</td><td>if</td><td>조건에 따라 분기합니다: if (sender is not DataGrid grid || grid.Columns.Count == 0)</td></tr>
+<tr><td>232</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
+<tr><td>235</td><td>local-declaration</td><td>지역 변수를 선언합니다: var fixedColumnsWidth = 0.0;</td></tr>
+<tr><td>235</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: fixedColumnsWidth = 0.0</td></tr>
+<tr><td>236</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: index = 1</td></tr>
+<tr><td>236</td><td>for</td><td>초기화·조건·증감이 있는 반복입니다: for (var index = 1; index &lt; grid.Columns.Count; index++)</td></tr>
+<tr><td>238</td><td>compound-assignment-or-event-subscription</td><td>복합 대입 또는 이벤트 구독/해지 표현입니다: fixedColumnsWidth += grid.Columns[index].Width.Value</td></tr>
+<tr><td>241</td><td>local-declaration</td><td>지역 변수를 선언합니다: const double minimumIdWidth = 160.0;</td></tr>
+<tr><td>241</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: minimumIdWidth = 160.0</td></tr>
+<tr><td>242</td><td>local-declaration</td><td>지역 변수를 선언합니다: var availableIdWidth = grid.ActualWidth - fixedColumnsWidth - SystemParameters.VerticalScrollBarWidth - 2.0;</td></tr>
+<tr><td>242</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: availableIdWidth = grid.ActualWidth - fixedColumnsWidth - SystemParameters.VerticalScrollBarWidth - 2.0</td></tr>
+<tr><td>246</td><td>assignment</td><td>값을 대상에 대입합니다: grid.Columns[0].Width = new DataGridLength(Math.Max(minimumIdWidth, availableIdWidth))</td></tr>
+<tr><td>246</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new DataGridLength(Math.Max(minimumIdWidth, availableIdWidth))</td></tr>
+<tr><td>246</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(minimumIdWidth, availableIdWidth)</td></tr>
 </tbody></table>
 <p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
 <pre data-language="mermaid"><code>flowchart TD
  M[&quot;MelsecGrid_SizeChanged&quot;]
- N0[&quot;L229 if&quot;]
+ N0[&quot;L230 if&quot;]
  M --&gt;|포함| N0
- N1[&quot;L235 for&quot;]
+ N1[&quot;L236 for&quot;]
  M --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L248">MethodDeclaration <code>CloseOpenComboBoxes</code> · L248–259</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L248-L259">Drilling.UI/Views/CMonitorView.xaml.cs:248–259</a></p>
+<h3 id="L249">MethodDeclaration <code>CloseOpenComboBoxes</code> · L249–260</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L249-L260">Drilling.UI/Views/CMonitorView.xaml.cs:249–260</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CMonitorView.CloseOpenComboBoxes(DependencyObject)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -655,34 +658,34 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L224-L224">Drilling.UI/Views/CMonitorView.xaml.cs:224–224</a></td><td>CloseOpenComboBoxes</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L225-L225">Drilling.UI/Views/CMonitorView.xaml.cs:225–225</a></td><td>CloseOpenComboBoxes</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>255</td><td>VisualTreeHelper.GetChildrenCount</td><td>unresolved</td><td>None</td></tr>
-<tr><td>257</td><td>CloseOpenComboBoxes</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
-<tr><td>257</td><td>VisualTreeHelper.GetChild</td><td>unresolved</td><td>None</td></tr>
+<tr><td>256</td><td>VisualTreeHelper.GetChildrenCount</td><td>unresolved</td><td>None</td></tr>
+<tr><td>258</td><td>CloseOpenComboBoxes</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>258</td><td>VisualTreeHelper.GetChild</td><td>unresolved</td><td>None</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>250</td><td>if</td><td>조건에 따라 분기합니다: if (root is ComboBox { IsDropDownOpen: true } comboBox)</td></tr>
-<tr><td>252</td><td>assignment</td><td>값을 대상에 대입합니다: comboBox.IsDropDownOpen = false</td></tr>
-<tr><td>255</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: VisualTreeHelper.GetChildrenCount(root)</td></tr>
-<tr><td>255</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: index = 0</td></tr>
-<tr><td>255</td><td>for</td><td>초기화·조건·증감이 있는 반복입니다: for (var index = 0; index &lt; VisualTreeHelper.GetChildrenCount(root); index++)</td></tr>
-<tr><td>257</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CloseOpenComboBoxes(VisualTreeHelper.GetChild(root, index))</td></tr>
-<tr><td>257</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: VisualTreeHelper.GetChild(root, index)</td></tr>
+<tr><td>251</td><td>if</td><td>조건에 따라 분기합니다: if (root is ComboBox { IsDropDownOpen: true } comboBox)</td></tr>
+<tr><td>253</td><td>assignment</td><td>값을 대상에 대입합니다: comboBox.IsDropDownOpen = false</td></tr>
+<tr><td>256</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: VisualTreeHelper.GetChildrenCount(root)</td></tr>
+<tr><td>256</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: index = 0</td></tr>
+<tr><td>256</td><td>for</td><td>초기화·조건·증감이 있는 반복입니다: for (var index = 0; index &lt; VisualTreeHelper.GetChildrenCount(root); index++)</td></tr>
+<tr><td>258</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CloseOpenComboBoxes(VisualTreeHelper.GetChild(root, index))</td></tr>
+<tr><td>258</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: VisualTreeHelper.GetChild(root, index)</td></tr>
 </tbody></table>
 <p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
 <pre data-language="mermaid"><code>flowchart TD
  M[&quot;CloseOpenComboBoxes&quot;]
- N0[&quot;L250 if&quot;]
+ N0[&quot;L251 if&quot;]
  M --&gt;|포함| N0
- N1[&quot;L255 for&quot;]
+ N1[&quot;L256 for&quot;]
  M --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L261">MethodDeclaration <code>OpenPowerMeterSettingInput</code> · L261–283</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L261-L283">Drilling.UI/Views/CMonitorView.xaml.cs:261–283</a></p>
+<h3 id="L262">MethodDeclaration <code>OpenPowerMeterSettingInput</code> · L262–284</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L262-L284">Drilling.UI/Views/CMonitorView.xaml.cs:262–284</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CMonitorView.OpenPowerMeterSettingInput(object, RoutedEventArgs)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -697,44 +700,44 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>269</td><td>GetMonitorMenu</td><td>resolved</td><td>Drilling.UI.Menu.Menus.CMenuMonitor? Drilling.UI.Views.CMonitorView.GetMonitorMenu() · Drilling.UI/Views/CMonitorView.xaml.cs:463</td></tr>
-<tr><td>270</td><td>.TryNotifyPowerMeterTuneLocked</td><td>resolved</td><td>bool Drilling.UI.Menu.Menus.CMenuMonitor.TryNotifyPowerMeterTuneLocked(string) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:6063</td></tr>
-<tr><td>275</td><td>new CValueInputDialog</td><td>resolved</td><td>Drilling.UI.Popup.CValueInputDialog.CValueInputDialog(string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, double, double) · Drilling.UI/Popup/CValueInputDialog.xaml.cs:18</td></tr>
-<tr><td>277</td><td>Window.GetWindow</td><td>unresolved</td><td>None</td></tr>
-<tr><td>279</td><td>dialog.ShowDialog</td><td>unresolved</td><td>None</td></tr>
+<tr><td>270</td><td>GetMonitorMenu</td><td>resolved</td><td>Drilling.UI.Menu.Menus.CMenuMonitor? Drilling.UI.Views.CMonitorView.GetMonitorMenu() · Drilling.UI/Views/CMonitorView.xaml.cs:475</td></tr>
+<tr><td>271</td><td>.TryNotifyPowerMeterTuneLocked</td><td>resolved</td><td>bool Drilling.UI.Menu.Menus.CMenuMonitor.TryNotifyPowerMeterTuneLocked(string) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:6141</td></tr>
+<tr><td>276</td><td>new CValueInputDialog</td><td>resolved</td><td>Drilling.UI.Popup.CValueInputDialog.CValueInputDialog(string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, double, double) · Drilling.UI/Popup/CValueInputDialog.xaml.cs:18</td></tr>
+<tr><td>278</td><td>Window.GetWindow</td><td>unresolved</td><td>None</td></tr>
+<tr><td>280</td><td>dialog.ShowDialog</td><td>unresolved</td><td>None</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>263</td><td>if</td><td>조건에 따라 분기합니다: if (sender is not FrameworkElement { DataContext: ST_PWM_SETTING_ROW row } || row.UsesSelectionEditor)</td></tr>
-<tr><td>265</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
-<tr><td>268</td><td>assignment</td><td>값을 대상에 대입합니다: e.Handled = true</td></tr>
-<tr><td>269</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: GetMonitorMenu()</td></tr>
-<tr><td>269</td><td>local-declaration</td><td>지역 변수를 선언합니다: var monitor = GetMonitorMenu();</td></tr>
-<tr><td>269</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: monitor = GetMonitorMenu()</td></tr>
-<tr><td>270</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: .TryNotifyPowerMeterTuneLocked(&quot;SETTING 변경&quot;)</td></tr>
-<tr><td>270</td><td>if</td><td>조건에 따라 분기합니다: if (monitor?.TryNotifyPowerMeterTuneLocked(&quot;SETTING 변경&quot;) == true)</td></tr>
-<tr><td>272</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
-<tr><td>275</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CValueInputDialog(row.Parameter, row.Value, row.DataType, 0, 0) { Owner = Window.GetWindow(this) }</td></tr>
-<tr><td>275</td><td>local-declaration</td><td>지역 변수를 선언합니다: var dialog = new CValueInputDialog(row.Parameter, row.Value, row.DataType, 0, 0) { Owner = Window.GetWindow(this) };</td></tr>
-<tr><td>275</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: dialog = new CValueInputDialog(row.Parameter, row.Value, row.DataType, 0, 0) { Owner = Window.GetWindow(this) }</td></tr>
-<tr><td>277</td><td>assignment</td><td>값을 대상에 대입합니다: Owner = Window.GetWindow(this)</td></tr>
-<tr><td>277</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)</td></tr>
-<tr><td>279</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog()</td></tr>
-<tr><td>279</td><td>if</td><td>조건에 따라 분기합니다: if (dialog.ShowDialog() == true)</td></tr>
-<tr><td>281</td><td>assignment</td><td>값을 대상에 대입합니다: row.Value = dialog.ResultValue</td></tr>
+<tr><td>264</td><td>if</td><td>조건에 따라 분기합니다: if (sender is not FrameworkElement { DataContext: ST_PWM_SETTING_ROW row } || row.UsesSelectionEditor)</td></tr>
+<tr><td>266</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
+<tr><td>269</td><td>assignment</td><td>값을 대상에 대입합니다: e.Handled = true</td></tr>
+<tr><td>270</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: GetMonitorMenu()</td></tr>
+<tr><td>270</td><td>local-declaration</td><td>지역 변수를 선언합니다: var monitor = GetMonitorMenu();</td></tr>
+<tr><td>270</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: monitor = GetMonitorMenu()</td></tr>
+<tr><td>271</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: .TryNotifyPowerMeterTuneLocked(&quot;SETTING 변경&quot;)</td></tr>
+<tr><td>271</td><td>if</td><td>조건에 따라 분기합니다: if (monitor?.TryNotifyPowerMeterTuneLocked(&quot;SETTING 변경&quot;) == true)</td></tr>
+<tr><td>273</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
+<tr><td>276</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CValueInputDialog(row.Parameter, row.Value, row.DataType, 0, 0) { Owner = Window.GetWindow(this) }</td></tr>
+<tr><td>276</td><td>local-declaration</td><td>지역 변수를 선언합니다: var dialog = new CValueInputDialog(row.Parameter, row.Value, row.DataType, 0, 0) { Owner = Window.GetWindow(this) };</td></tr>
+<tr><td>276</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: dialog = new CValueInputDialog(row.Parameter, row.Value, row.DataType, 0, 0) { Owner = Window.GetWindow(this) }</td></tr>
+<tr><td>278</td><td>assignment</td><td>값을 대상에 대입합니다: Owner = Window.GetWindow(this)</td></tr>
+<tr><td>278</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)</td></tr>
+<tr><td>280</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog()</td></tr>
+<tr><td>280</td><td>if</td><td>조건에 따라 분기합니다: if (dialog.ShowDialog() == true)</td></tr>
+<tr><td>282</td><td>assignment</td><td>값을 대상에 대입합니다: row.Value = dialog.ResultValue</td></tr>
 </tbody></table>
 <p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
 <pre data-language="mermaid"><code>flowchart TD
  M[&quot;OpenPowerMeterSettingInput&quot;]
- N0[&quot;L263 if&quot;]
+ N0[&quot;L264 if&quot;]
  M --&gt;|포함| N0
- N1[&quot;L270 if&quot;]
+ N1[&quot;L271 if&quot;]
  M --&gt;|포함| N1
- N2[&quot;L279 if&quot;]
+ N2[&quot;L280 if&quot;]
  M --&gt;|포함| N2</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L285">MethodDeclaration <code>PowerMeterSettingSelection_PreviewMouseDown</code> · L285–292</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L285-L292">Drilling.UI/Views/CMonitorView.xaml.cs:285–292</a></p>
+<h3 id="L286">MethodDeclaration <code>PowerMeterSettingSelection_PreviewMouseDown</code> · L286–293</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L286-L293">Drilling.UI/Views/CMonitorView.xaml.cs:286–293</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CMonitorView.PowerMeterSettingSelection_PreviewMouseDown(object, MouseButtonEventArgs)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -749,26 +752,26 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>287</td><td>GetMonitorMenu</td><td>resolved</td><td>Drilling.UI.Menu.Menus.CMenuMonitor? Drilling.UI.Views.CMonitorView.GetMonitorMenu() · Drilling.UI/Views/CMonitorView.xaml.cs:463</td></tr>
-<tr><td>288</td><td>.TryNotifyPowerMeterTuneLocked</td><td>resolved</td><td>bool Drilling.UI.Menu.Menus.CMenuMonitor.TryNotifyPowerMeterTuneLocked(string) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:6063</td></tr>
+<tr><td>288</td><td>GetMonitorMenu</td><td>resolved</td><td>Drilling.UI.Menu.Menus.CMenuMonitor? Drilling.UI.Views.CMonitorView.GetMonitorMenu() · Drilling.UI/Views/CMonitorView.xaml.cs:475</td></tr>
+<tr><td>289</td><td>.TryNotifyPowerMeterTuneLocked</td><td>resolved</td><td>bool Drilling.UI.Menu.Menus.CMenuMonitor.TryNotifyPowerMeterTuneLocked(string) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:6141</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>287</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: GetMonitorMenu()</td></tr>
-<tr><td>287</td><td>local-declaration</td><td>지역 변수를 선언합니다: var monitor = GetMonitorMenu();</td></tr>
-<tr><td>287</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: monitor = GetMonitorMenu()</td></tr>
-<tr><td>288</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: .TryNotifyPowerMeterTuneLocked(&quot;SETTING 변경&quot;)</td></tr>
-<tr><td>288</td><td>if</td><td>조건에 따라 분기합니다: if (monitor?.TryNotifyPowerMeterTuneLocked(&quot;SETTING 변경&quot;) == true)</td></tr>
-<tr><td>290</td><td>assignment</td><td>값을 대상에 대입합니다: e.Handled = true</td></tr>
+<tr><td>288</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: GetMonitorMenu()</td></tr>
+<tr><td>288</td><td>local-declaration</td><td>지역 변수를 선언합니다: var monitor = GetMonitorMenu();</td></tr>
+<tr><td>288</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: monitor = GetMonitorMenu()</td></tr>
+<tr><td>289</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: .TryNotifyPowerMeterTuneLocked(&quot;SETTING 변경&quot;)</td></tr>
+<tr><td>289</td><td>if</td><td>조건에 따라 분기합니다: if (monitor?.TryNotifyPowerMeterTuneLocked(&quot;SETTING 변경&quot;) == true)</td></tr>
+<tr><td>291</td><td>assignment</td><td>값을 대상에 대입합니다: e.Handled = true</td></tr>
 </tbody></table>
 <p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
 <pre data-language="mermaid"><code>flowchart TD
  M[&quot;PowerMeterSettingSelection_PreviewMouseDown&quot;]
- N0[&quot;L288 if&quot;]
+ N0[&quot;L289 if&quot;]
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L294">MethodDeclaration <code>PowerMeterSettingSelection_PreviewKeyDown</code> · L294–306</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L294-L306">Drilling.UI/Views/CMonitorView.xaml.cs:294–306</a></p>
+<h3 id="L295">MethodDeclaration <code>PowerMeterSettingSelection_PreviewKeyDown</code> · L295–307</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L295-L307">Drilling.UI/Views/CMonitorView.xaml.cs:295–307</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CMonitorView.PowerMeterSettingSelection_PreviewKeyDown(object, KeyEventArgs)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -783,32 +786,32 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>296</td><td>IsPowerMeterSettingSelectionKey</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
-<tr><td>301</td><td>GetMonitorMenu</td><td>resolved</td><td>Drilling.UI.Menu.Menus.CMenuMonitor? Drilling.UI.Views.CMonitorView.GetMonitorMenu() · Drilling.UI/Views/CMonitorView.xaml.cs:463</td></tr>
-<tr><td>302</td><td>.TryNotifyPowerMeterTuneLocked</td><td>resolved</td><td>bool Drilling.UI.Menu.Menus.CMenuMonitor.TryNotifyPowerMeterTuneLocked(string) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:6063</td></tr>
+<tr><td>297</td><td>IsPowerMeterSettingSelectionKey</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>302</td><td>GetMonitorMenu</td><td>resolved</td><td>Drilling.UI.Menu.Menus.CMenuMonitor? Drilling.UI.Views.CMonitorView.GetMonitorMenu() · Drilling.UI/Views/CMonitorView.xaml.cs:475</td></tr>
+<tr><td>303</td><td>.TryNotifyPowerMeterTuneLocked</td><td>resolved</td><td>bool Drilling.UI.Menu.Menus.CMenuMonitor.TryNotifyPowerMeterTuneLocked(string) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:6141</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>296</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: IsPowerMeterSettingSelectionKey(e.Key)</td></tr>
-<tr><td>296</td><td>if</td><td>조건에 따라 분기합니다: if (!IsPowerMeterSettingSelectionKey(e.Key))</td></tr>
-<tr><td>298</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
-<tr><td>301</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: GetMonitorMenu()</td></tr>
-<tr><td>301</td><td>local-declaration</td><td>지역 변수를 선언합니다: var monitor = GetMonitorMenu();</td></tr>
-<tr><td>301</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: monitor = GetMonitorMenu()</td></tr>
-<tr><td>302</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: .TryNotifyPowerMeterTuneLocked(&quot;SETTING 변경&quot;)</td></tr>
-<tr><td>302</td><td>if</td><td>조건에 따라 분기합니다: if (monitor?.TryNotifyPowerMeterTuneLocked(&quot;SETTING 변경&quot;) == true)</td></tr>
-<tr><td>304</td><td>assignment</td><td>값을 대상에 대입합니다: e.Handled = true</td></tr>
+<tr><td>297</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: IsPowerMeterSettingSelectionKey(e.Key)</td></tr>
+<tr><td>297</td><td>if</td><td>조건에 따라 분기합니다: if (!IsPowerMeterSettingSelectionKey(e.Key))</td></tr>
+<tr><td>299</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
+<tr><td>302</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: GetMonitorMenu()</td></tr>
+<tr><td>302</td><td>local-declaration</td><td>지역 변수를 선언합니다: var monitor = GetMonitorMenu();</td></tr>
+<tr><td>302</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: monitor = GetMonitorMenu()</td></tr>
+<tr><td>303</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: .TryNotifyPowerMeterTuneLocked(&quot;SETTING 변경&quot;)</td></tr>
+<tr><td>303</td><td>if</td><td>조건에 따라 분기합니다: if (monitor?.TryNotifyPowerMeterTuneLocked(&quot;SETTING 변경&quot;) == true)</td></tr>
+<tr><td>305</td><td>assignment</td><td>값을 대상에 대입합니다: e.Handled = true</td></tr>
 </tbody></table>
 <p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
 <pre data-language="mermaid"><code>flowchart TD
  M[&quot;PowerMeterSettingSelection_PreviewKeyDown&quot;]
- N0[&quot;L296 if&quot;]
+ N0[&quot;L297 if&quot;]
  M --&gt;|포함| N0
- N1[&quot;L302 if&quot;]
+ N1[&quot;L303 if&quot;]
  M --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L308">MethodDeclaration <code>PowerMeterSettingSelection_PreviewMouseWheel</code> · L308–315</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L308-L315">Drilling.UI/Views/CMonitorView.xaml.cs:308–315</a></p>
+<h3 id="L309">MethodDeclaration <code>PowerMeterSettingSelection_PreviewMouseWheel</code> · L309–316</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L309-L316">Drilling.UI/Views/CMonitorView.xaml.cs:309–316</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CMonitorView.PowerMeterSettingSelection_PreviewMouseWheel(object, MouseWheelEventArgs)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -823,26 +826,26 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>310</td><td>GetMonitorMenu</td><td>resolved</td><td>Drilling.UI.Menu.Menus.CMenuMonitor? Drilling.UI.Views.CMonitorView.GetMonitorMenu() · Drilling.UI/Views/CMonitorView.xaml.cs:463</td></tr>
-<tr><td>311</td><td>.TryNotifyPowerMeterTuneLocked</td><td>resolved</td><td>bool Drilling.UI.Menu.Menus.CMenuMonitor.TryNotifyPowerMeterTuneLocked(string) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:6063</td></tr>
+<tr><td>311</td><td>GetMonitorMenu</td><td>resolved</td><td>Drilling.UI.Menu.Menus.CMenuMonitor? Drilling.UI.Views.CMonitorView.GetMonitorMenu() · Drilling.UI/Views/CMonitorView.xaml.cs:475</td></tr>
+<tr><td>312</td><td>.TryNotifyPowerMeterTuneLocked</td><td>resolved</td><td>bool Drilling.UI.Menu.Menus.CMenuMonitor.TryNotifyPowerMeterTuneLocked(string) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:6141</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>310</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: GetMonitorMenu()</td></tr>
-<tr><td>310</td><td>local-declaration</td><td>지역 변수를 선언합니다: var monitor = GetMonitorMenu();</td></tr>
-<tr><td>310</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: monitor = GetMonitorMenu()</td></tr>
-<tr><td>311</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: .TryNotifyPowerMeterTuneLocked(&quot;SETTING 변경&quot;)</td></tr>
-<tr><td>311</td><td>if</td><td>조건에 따라 분기합니다: if (monitor?.TryNotifyPowerMeterTuneLocked(&quot;SETTING 변경&quot;) == true)</td></tr>
-<tr><td>313</td><td>assignment</td><td>값을 대상에 대입합니다: e.Handled = true</td></tr>
+<tr><td>311</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: GetMonitorMenu()</td></tr>
+<tr><td>311</td><td>local-declaration</td><td>지역 변수를 선언합니다: var monitor = GetMonitorMenu();</td></tr>
+<tr><td>311</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: monitor = GetMonitorMenu()</td></tr>
+<tr><td>312</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: .TryNotifyPowerMeterTuneLocked(&quot;SETTING 변경&quot;)</td></tr>
+<tr><td>312</td><td>if</td><td>조건에 따라 분기합니다: if (monitor?.TryNotifyPowerMeterTuneLocked(&quot;SETTING 변경&quot;) == true)</td></tr>
+<tr><td>314</td><td>assignment</td><td>값을 대상에 대입합니다: e.Handled = true</td></tr>
 </tbody></table>
 <p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
 <pre data-language="mermaid"><code>flowchart TD
  M[&quot;PowerMeterSettingSelection_PreviewMouseWheel&quot;]
- N0[&quot;L311 if&quot;]
+ N0[&quot;L312 if&quot;]
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L317">MethodDeclaration <code>PowerMeterSettingSelection_DropDownOpened</code> · L317–326</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L317-L326">Drilling.UI/Views/CMonitorView.xaml.cs:317–326</a></p>
+<h3 id="L318">MethodDeclaration <code>PowerMeterSettingSelection_DropDownOpened</code> · L318–327</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L318-L327">Drilling.UI/Views/CMonitorView.xaml.cs:318–327</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CMonitorView.PowerMeterSettingSelection_DropDownOpened(object, System.EventArgs)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -857,27 +860,27 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>319</td><td>GetMonitorMenu</td><td>resolved</td><td>Drilling.UI.Menu.Menus.CMenuMonitor? Drilling.UI.Views.CMonitorView.GetMonitorMenu() · Drilling.UI/Views/CMonitorView.xaml.cs:463</td></tr>
-<tr><td>320</td><td>.TryNotifyPowerMeterTuneLocked</td><td>resolved</td><td>bool Drilling.UI.Menu.Menus.CMenuMonitor.TryNotifyPowerMeterTuneLocked(string) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:6063</td></tr>
+<tr><td>320</td><td>GetMonitorMenu</td><td>resolved</td><td>Drilling.UI.Menu.Menus.CMenuMonitor? Drilling.UI.Views.CMonitorView.GetMonitorMenu() · Drilling.UI/Views/CMonitorView.xaml.cs:475</td></tr>
+<tr><td>321</td><td>.TryNotifyPowerMeterTuneLocked</td><td>resolved</td><td>bool Drilling.UI.Menu.Menus.CMenuMonitor.TryNotifyPowerMeterTuneLocked(string) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:6141</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>319</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: GetMonitorMenu()</td></tr>
-<tr><td>319</td><td>local-declaration</td><td>지역 변수를 선언합니다: var monitor = GetMonitorMenu();</td></tr>
-<tr><td>319</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: monitor = GetMonitorMenu()</td></tr>
-<tr><td>320</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: .TryNotifyPowerMeterTuneLocked(&quot;SETTING 변경&quot;)</td></tr>
-<tr><td>320</td><td>if</td><td>조건에 따라 분기합니다: if (monitor?.TryNotifyPowerMeterTuneLocked(&quot;SETTING 변경&quot;) != true || sender is not ComboBox comboBox)</td></tr>
-<tr><td>322</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
-<tr><td>325</td><td>assignment</td><td>값을 대상에 대입합니다: comboBox.IsDropDownOpen = false</td></tr>
+<tr><td>320</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: GetMonitorMenu()</td></tr>
+<tr><td>320</td><td>local-declaration</td><td>지역 변수를 선언합니다: var monitor = GetMonitorMenu();</td></tr>
+<tr><td>320</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: monitor = GetMonitorMenu()</td></tr>
+<tr><td>321</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: .TryNotifyPowerMeterTuneLocked(&quot;SETTING 변경&quot;)</td></tr>
+<tr><td>321</td><td>if</td><td>조건에 따라 분기합니다: if (monitor?.TryNotifyPowerMeterTuneLocked(&quot;SETTING 변경&quot;) != true || sender is not ComboBox comboBox)</td></tr>
+<tr><td>323</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
+<tr><td>326</td><td>assignment</td><td>값을 대상에 대입합니다: comboBox.IsDropDownOpen = false</td></tr>
 </tbody></table>
 <p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
 <pre data-language="mermaid"><code>flowchart TD
  M[&quot;PowerMeterSettingSelection_DropDownOpened&quot;]
- N0[&quot;L320 if&quot;]
+ N0[&quot;L321 if&quot;]
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L328">MethodDeclaration <code>IsPowerMeterSettingSelectionKey</code> · L328–344</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L328-L344">Drilling.UI/Views/CMonitorView.xaml.cs:328–344</a></p>
+<h3 id="L329">MethodDeclaration <code>IsPowerMeterSettingSelectionKey</code> · L329–345</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L329-L345">Drilling.UI/Views/CMonitorView.xaml.cs:329–345</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Views.CMonitorView.IsPowerMeterSettingSelectionKey(Key)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -891,27 +894,27 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>330</td><td>switch</td><td>값에 따라 분기합니다: switch (key)</td></tr>
-<tr><td>332</td><td>case</td><td>분기값/패턴의 구간입니다: case Key.Enter:</td></tr>
-<tr><td>333</td><td>case</td><td>분기값/패턴의 구간입니다: case Key.Space:</td></tr>
-<tr><td>334</td><td>case</td><td>분기값/패턴의 구간입니다: case Key.Up:</td></tr>
-<tr><td>335</td><td>case</td><td>분기값/패턴의 구간입니다: case Key.Down:</td></tr>
-<tr><td>336</td><td>case</td><td>분기값/패턴의 구간입니다: case Key.PageUp:</td></tr>
-<tr><td>337</td><td>case</td><td>분기값/패턴의 구간입니다: case Key.PageDown:</td></tr>
-<tr><td>338</td><td>case</td><td>분기값/패턴의 구간입니다: case Key.Home:</td></tr>
-<tr><td>339</td><td>case</td><td>분기값/패턴의 구간입니다: case Key.End:</td></tr>
-<tr><td>340</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return true;</td></tr>
-<tr><td>341</td><td>case</td><td>분기값/패턴의 구간입니다: default:</td></tr>
-<tr><td>342</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return false;</td></tr>
+<tr><td>331</td><td>switch</td><td>값에 따라 분기합니다: switch (key)</td></tr>
+<tr><td>333</td><td>case</td><td>분기값/패턴의 구간입니다: case Key.Enter:</td></tr>
+<tr><td>334</td><td>case</td><td>분기값/패턴의 구간입니다: case Key.Space:</td></tr>
+<tr><td>335</td><td>case</td><td>분기값/패턴의 구간입니다: case Key.Up:</td></tr>
+<tr><td>336</td><td>case</td><td>분기값/패턴의 구간입니다: case Key.Down:</td></tr>
+<tr><td>337</td><td>case</td><td>분기값/패턴의 구간입니다: case Key.PageUp:</td></tr>
+<tr><td>338</td><td>case</td><td>분기값/패턴의 구간입니다: case Key.PageDown:</td></tr>
+<tr><td>339</td><td>case</td><td>분기값/패턴의 구간입니다: case Key.Home:</td></tr>
+<tr><td>340</td><td>case</td><td>분기값/패턴의 구간입니다: case Key.End:</td></tr>
+<tr><td>341</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return true;</td></tr>
+<tr><td>342</td><td>case</td><td>분기값/패턴의 구간입니다: default:</td></tr>
+<tr><td>343</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return false;</td></tr>
 </tbody></table>
 <p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
 <pre data-language="mermaid"><code>flowchart TD
  M[&quot;IsPowerMeterSettingSelectionKey&quot;]
- N0[&quot;L330 switch&quot;]
+ N0[&quot;L331 switch&quot;]
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L346">MethodDeclaration <code>OpenLaserSettingInput</code> · L346–363</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L346-L363">Drilling.UI/Views/CMonitorView.xaml.cs:346–363</a></p>
+<h3 id="L347">MethodDeclaration <code>OpenLaserSettingInput</code> · L347–364</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L347-L364">Drilling.UI/Views/CMonitorView.xaml.cs:347–364</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CMonitorView.OpenLaserSettingInput(object, RoutedEventArgs)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -926,35 +929,69 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>354</td><td>new CValueInputDialog</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
-<tr><td>356</td><td>Window.GetWindow</td><td>unresolved</td><td>None</td></tr>
-<tr><td>358</td><td>dialog.ShowDialog</td><td>unresolved</td><td>None</td></tr>
+<tr><td>355</td><td>new CValueInputDialog</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>357</td><td>Window.GetWindow</td><td>unresolved</td><td>None</td></tr>
+<tr><td>359</td><td>dialog.ShowDialog</td><td>unresolved</td><td>None</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>348</td><td>if</td><td>조건에 따라 분기합니다: if (sender is not Button { DataContext: ST_MONITOR_LASER_CONTROL_ROW row } button || !row.CanCommand)</td></tr>
-<tr><td>350</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
-<tr><td>353</td><td>assignment</td><td>값을 대상에 대입합니다: e.Handled = true</td></tr>
-<tr><td>354</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CValueInputDialog(row.CurrentLabel, row.Setting.Value, EN_RECIPE_DATA_TYPE.Int, 0, int.MaxValue) { Owner = Window.GetWindow(this) }</td></tr>
-<tr><td>354</td><td>local-declaration</td><td>지역 변수를 선언합니다: var dialog = new CValueInputDialog(row.CurrentLabel, row.Setting.Value, EN_RECIPE_DATA_TYPE.Int, 0, int.MaxValue) { Owner = Window.GetWindow(this) };</td></tr>
-<tr><td>354</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: dialog = new CValueInputDialog(row.CurrentLabel, row.Setting.Value, EN_RECIPE_DATA_TYPE.Int, 0, int.MaxValue) { Owner = Window.GetWindow(this) }</td></tr>
-<tr><td>356</td><td>assignment</td><td>값을 대상에 대입합니다: Owner = Window.GetWindow(this)</td></tr>
-<tr><td>356</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)</td></tr>
-<tr><td>358</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog()</td></tr>
-<tr><td>358</td><td>if</td><td>조건에 따라 분기합니다: if (dialog.ShowDialog() == true)</td></tr>
-<tr><td>360</td><td>assignment</td><td>값을 대상에 대입합니다: row.Setting.Value = dialog.ResultValue</td></tr>
-<tr><td>361</td><td>assignment</td><td>값을 대상에 대입합니다: button.Content = dialog.ResultValue</td></tr>
+<tr><td>349</td><td>if</td><td>조건에 따라 분기합니다: if (sender is not Button { DataContext: ST_MONITOR_LASER_CONTROL_ROW row } button || !row.CanCommand)</td></tr>
+<tr><td>351</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
+<tr><td>354</td><td>assignment</td><td>값을 대상에 대입합니다: e.Handled = true</td></tr>
+<tr><td>355</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CValueInputDialog(row.CurrentLabel, row.Setting.Value, EN_RECIPE_DATA_TYPE.Int, 0, int.MaxValue) { Owner = Window.GetWindow(this) }</td></tr>
+<tr><td>355</td><td>local-declaration</td><td>지역 변수를 선언합니다: var dialog = new CValueInputDialog(row.CurrentLabel, row.Setting.Value, EN_RECIPE_DATA_TYPE.Int, 0, int.MaxValue) { Owner = Window.GetWindow(this) };</td></tr>
+<tr><td>355</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: dialog = new CValueInputDialog(row.CurrentLabel, row.Setting.Value, EN_RECIPE_DATA_TYPE.Int, 0, int.MaxValue) { Owner = Window.GetWindow(this) }</td></tr>
+<tr><td>357</td><td>assignment</td><td>값을 대상에 대입합니다: Owner = Window.GetWindow(this)</td></tr>
+<tr><td>357</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)</td></tr>
+<tr><td>359</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog()</td></tr>
+<tr><td>359</td><td>if</td><td>조건에 따라 분기합니다: if (dialog.ShowDialog() == true)</td></tr>
+<tr><td>361</td><td>assignment</td><td>값을 대상에 대입합니다: row.Setting.Value = dialog.ResultValue</td></tr>
+<tr><td>362</td><td>assignment</td><td>값을 대상에 대입합니다: button.Content = dialog.ResultValue</td></tr>
 </tbody></table>
 <p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
 <pre data-language="mermaid"><code>flowchart TD
  M[&quot;OpenLaserSettingInput&quot;]
- N0[&quot;L348 if&quot;]
+ N0[&quot;L349 if&quot;]
  M --&gt;|포함| N0
- N1[&quot;L358 if&quot;]
+ N1[&quot;L359 if&quot;]
  M --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L365">MethodDeclaration <code>OpenMotorOperationInput</code> · L365–382</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L365-L382">Drilling.UI/Views/CMonitorView.xaml.cs:365–382</a></p>
+<h3 id="L366">MethodDeclaration <code>XpsOperationLockClick</code> · L366–371</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L366-L371">Drilling.UI/Views/CMonitorView.xaml.cs:366–371</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.UI.Views.CMonitorView.XpsOperationLockClick(object, RoutedEventArgs)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Views/CMonitorView.xaml.cs:235:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>sender</td><td>object</td><td>None</td><td>False /</td></tr>
+<tr><td>e</td><td>RoutedEventArgs</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>369</td><td>GetMonitorMenu</td><td>resolved</td><td>Drilling.UI.Menu.Menus.CMenuMonitor? Drilling.UI.Views.CMonitorView.GetMonitorMenu() · Drilling.UI/Views/CMonitorView.xaml.cs:475</td></tr>
+<tr><td>370</td><td>monitor.ToggleTiltLock</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>370</td><td>Window.GetWindow</td><td>unresolved</td><td>None</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>368</td><td>assignment</td><td>값을 대상에 대입합니다: e.Handled = true</td></tr>
+<tr><td>369</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: GetMonitorMenu()</td></tr>
+<tr><td>369</td><td>if</td><td>조건에 따라 분기합니다: if (GetMonitorMenu() is { IsMotor: true } monitor)</td></tr>
+<tr><td>370</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.ToggleTiltLock(Window.GetWindow(this))</td></tr>
+<tr><td>370</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;XpsOperationLockClick&quot;]
+ N0[&quot;L369 if&quot;]
+ M --&gt;|포함| N0</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L373">MethodDeclaration <code>OpenMotorOperationInput</code> · L373–394</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L373-L394">Drilling.UI/Views/CMonitorView.xaml.cs:373–394</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CMonitorView.OpenMotorOperationInput(object, RoutedEventArgs)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -969,35 +1006,48 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>373</td><td>new CValueInputDialog</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
-<tr><td>375</td><td>Window.GetWindow</td><td>unresolved</td><td>None</td></tr>
-<tr><td>377</td><td>dialog.ShowDialog</td><td>unresolved</td><td>None</td></tr>
+<tr><td>381</td><td>GetMonitorMenu</td><td>resolved</td><td>Drilling.UI.Menu.Menus.CMenuMonitor? Drilling.UI.Views.CMonitorView.GetMonitorMenu() · Drilling.UI/Views/CMonitorView.xaml.cs:475</td></tr>
+<tr><td>384</td><td>monitor.XpsInputMaximum</td><td>resolved</td><td>double Drilling.UI.Menu.Menus.CMenuMonitor.XpsInputMaximum(string) · Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:120</td></tr>
+<tr><td>385</td><td>new CValueInputDialog</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>387</td><td>Window.GetWindow</td><td>unresolved</td><td>None</td></tr>
+<tr><td>389</td><td>dialog.ShowDialog</td><td>unresolved</td><td>None</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>367</td><td>if</td><td>조건에 따라 분기합니다: if (sender is not Button { Tag: ST_MONITOR_PARAMETER_ROW row } button)</td></tr>
-<tr><td>369</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
-<tr><td>372</td><td>assignment</td><td>값을 대상에 대입합니다: e.Handled = true</td></tr>
-<tr><td>373</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CValueInputDialog(row.Parameter, row.Value, EN_RECIPE_DATA_TYPE.Double, 0, 0) { Owner = Window.GetWindow(this) }</td></tr>
-<tr><td>373</td><td>local-declaration</td><td>지역 변수를 선언합니다: var dialog = new CValueInputDialog(row.Parameter, row.Value, EN_RECIPE_DATA_TYPE.Double, 0, 0) { Owner = Window.GetWindow(this) };</td></tr>
-<tr><td>373</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: dialog = new CValueInputDialog(row.Parameter, row.Value, EN_RECIPE_DATA_TYPE.Double, 0, 0) { Owner = Window.GetWindow(this) }</td></tr>
-<tr><td>375</td><td>assignment</td><td>값을 대상에 대입합니다: Owner = Window.GetWindow(this)</td></tr>
-<tr><td>375</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)</td></tr>
-<tr><td>377</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog()</td></tr>
-<tr><td>377</td><td>if</td><td>조건에 따라 분기합니다: if (dialog.ShowDialog() == true)</td></tr>
-<tr><td>379</td><td>assignment</td><td>값을 대상에 대입합니다: row.Value = dialog.ResultValue</td></tr>
-<tr><td>380</td><td>assignment</td><td>값을 대상에 대입합니다: button.Content = dialog.ResultValue</td></tr>
+<tr><td>375</td><td>if</td><td>조건에 따라 분기합니다: if (sender is not Button { Tag: ST_MONITOR_PARAMETER_ROW row } button)</td></tr>
+<tr><td>377</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
+<tr><td>380</td><td>assignment</td><td>값을 대상에 대입합니다: e.Handled = true</td></tr>
+<tr><td>381</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: GetMonitorMenu()</td></tr>
+<tr><td>381</td><td>local-declaration</td><td>지역 변수를 선언합니다: var monitor = GetMonitorMenu();</td></tr>
+<tr><td>381</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: monitor = GetMonitorMenu()</td></tr>
+<tr><td>382</td><td>if</td><td>조건에 따라 분기합니다: if (monitor is { IsMotor: true, IsXpsOperationUnlocked: false })</td></tr>
+<tr><td>383</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
+<tr><td>384</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.XpsInputMaximum(row.Parameter)</td></tr>
+<tr><td>384</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: monitor?.IsMotor == true ? monitor.XpsInputMaximum(row.Parameter) : 0.0</td></tr>
+<tr><td>384</td><td>local-declaration</td><td>지역 변수를 선언합니다: var max = monitor?.IsMotor == true ? monitor.XpsInputMaximum(row.Parameter) : 0.0;</td></tr>
+<tr><td>384</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: max = monitor?.IsMotor == true ? monitor.XpsInputMaximum(row.Parameter) : 0.0</td></tr>
+<tr><td>385</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CValueInputDialog(row.Parameter, row.Value, EN_RECIPE_DATA_TYPE.Double, 0, max) { Owner = Window.GetWindow(this) }</td></tr>
+<tr><td>385</td><td>local-declaration</td><td>지역 변수를 선언합니다: var dialog = new CValueInputDialog(row.Parameter, row.Value, EN_RECIPE_DATA_TYPE.Double, 0, max) { Owner = Window.GetWindow(this) };</td></tr>
+<tr><td>385</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: dialog = new CValueInputDialog(row.Parameter, row.Value, EN_RECIPE_DATA_TYPE.Double, 0, max) { Owner = Window.GetWindow(this) }</td></tr>
+<tr><td>387</td><td>assignment</td><td>값을 대상에 대입합니다: Owner = Window.GetWindow(this)</td></tr>
+<tr><td>387</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)</td></tr>
+<tr><td>389</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog()</td></tr>
+<tr><td>389</td><td>if</td><td>조건에 따라 분기합니다: if (dialog.ShowDialog() == true)</td></tr>
+<tr><td>391</td><td>assignment</td><td>값을 대상에 대입합니다: row.Value = dialog.ResultValue</td></tr>
+<tr><td>392</td><td>assignment</td><td>값을 대상에 대입합니다: button.Content = dialog.ResultValue</td></tr>
 </tbody></table>
 <p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
 <pre data-language="mermaid"><code>flowchart TD
  M[&quot;OpenMotorOperationInput&quot;]
- N0[&quot;L367 if&quot;]
+ N0[&quot;L375 if&quot;]
  M --&gt;|포함| N0
- N1[&quot;L377 if&quot;]
- M --&gt;|포함| N1</code></pre>
+ N1[&quot;L382 if&quot;]
+ M --&gt;|포함| N1
+ N2[&quot;L389 if&quot;]
+ M --&gt;|포함| N2</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L384">MethodDeclaration <code>OpenXpsMultiMoveTargetInput</code> · L384–400</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L384-L400">Drilling.UI/Views/CMonitorView.xaml.cs:384–400</a></p>
+<h3 id="L396">MethodDeclaration <code>OpenXpsMultiMoveTargetInput</code> · L396–412</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L396-L412">Drilling.UI/Views/CMonitorView.xaml.cs:396–412</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CMonitorView.OpenXpsMultiMoveTargetInput(object, RoutedEventArgs)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1012,34 +1062,34 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>392</td><td>new CValueInputDialog</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
-<tr><td>394</td><td>Window.GetWindow</td><td>unresolved</td><td>None</td></tr>
-<tr><td>396</td><td>dialog.ShowDialog</td><td>unresolved</td><td>None</td></tr>
+<tr><td>404</td><td>new CValueInputDialog</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>406</td><td>Window.GetWindow</td><td>unresolved</td><td>None</td></tr>
+<tr><td>408</td><td>dialog.ShowDialog</td><td>unresolved</td><td>None</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>386</td><td>if</td><td>조건에 따라 분기합니다: if (sender is not Button { Tag: ST_MONITOR_MULTI_MOVE_AXIS_ROW row })</td></tr>
-<tr><td>388</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
-<tr><td>391</td><td>assignment</td><td>값을 대상에 대입합니다: e.Handled = true</td></tr>
-<tr><td>392</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CValueInputDialog($&quot;Axis {row.Axis} Target Position&quot;, row.TargetPosition, EN_RECIPE_DATA_TYPE.Double, 0, 0) { Owner = Window.GetWindow(this) }</td></tr>
-<tr><td>392</td><td>local-declaration</td><td>지역 변수를 선언합니다: var dialog = new CValueInputDialog($&quot;Axis {row.Axis} Target Position&quot;, row.TargetPosition, EN_RECIPE_DATA_TYPE.Double, 0, 0) { Owner = Window.GetWindow(this) };</td></tr>
-<tr><td>392</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: dialog = new CValueInputDialog($&quot;Axis {row.Axis} Target Position&quot;, row.TargetPosition, EN_RECIPE_DATA_TYPE.Double, 0, 0) { Owner = Window.GetWindow(this) }</td></tr>
-<tr><td>394</td><td>assignment</td><td>값을 대상에 대입합니다: Owner = Window.GetWindow(this)</td></tr>
-<tr><td>394</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)</td></tr>
-<tr><td>396</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog()</td></tr>
-<tr><td>396</td><td>if</td><td>조건에 따라 분기합니다: if (dialog.ShowDialog() == true)</td></tr>
-<tr><td>398</td><td>assignment</td><td>값을 대상에 대입합니다: row.TargetPosition = dialog.ResultValue</td></tr>
+<tr><td>398</td><td>if</td><td>조건에 따라 분기합니다: if (sender is not Button { Tag: ST_MONITOR_MULTI_MOVE_AXIS_ROW row })</td></tr>
+<tr><td>400</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
+<tr><td>403</td><td>assignment</td><td>값을 대상에 대입합니다: e.Handled = true</td></tr>
+<tr><td>404</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CValueInputDialog($&quot;Axis {row.Axis} Target Position&quot;, row.TargetPosition, EN_RECIPE_DATA_TYPE.Double, 0, 0) { Owner = Window.GetWindow(this) }</td></tr>
+<tr><td>404</td><td>local-declaration</td><td>지역 변수를 선언합니다: var dialog = new CValueInputDialog($&quot;Axis {row.Axis} Target Position&quot;, row.TargetPosition, EN_RECIPE_DATA_TYPE.Double, 0, 0) { Owner = Window.GetWindow(this) };</td></tr>
+<tr><td>404</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: dialog = new CValueInputDialog($&quot;Axis {row.Axis} Target Position&quot;, row.TargetPosition, EN_RECIPE_DATA_TYPE.Double, 0, 0) { Owner = Window.GetWindow(this) }</td></tr>
+<tr><td>406</td><td>assignment</td><td>값을 대상에 대입합니다: Owner = Window.GetWindow(this)</td></tr>
+<tr><td>406</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)</td></tr>
+<tr><td>408</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog()</td></tr>
+<tr><td>408</td><td>if</td><td>조건에 따라 분기합니다: if (dialog.ShowDialog() == true)</td></tr>
+<tr><td>410</td><td>assignment</td><td>값을 대상에 대입합니다: row.TargetPosition = dialog.ResultValue</td></tr>
 </tbody></table>
 <p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
 <pre data-language="mermaid"><code>flowchart TD
  M[&quot;OpenXpsMultiMoveTargetInput&quot;]
- N0[&quot;L386 if&quot;]
+ N0[&quot;L398 if&quot;]
  M --&gt;|포함| N0
- N1[&quot;L396 if&quot;]
+ N1[&quot;L408 if&quot;]
  M --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L402">MethodDeclaration <code>StartXpsJogNegative</code> · L402–406</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L402-L406">Drilling.UI/Views/CMonitorView.xaml.cs:402–406</a></p>
+<h3 id="L414">MethodDeclaration <code>StartXpsJogNegative</code> · L414–418</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L414-L418">Drilling.UI/Views/CMonitorView.xaml.cs:414–418</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CMonitorView.StartXpsJogNegative(object, MouseButtonEventArgs)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, async</td></tr>
@@ -1054,17 +1104,17 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>405</td><td>ExecuteXpsJogEvent</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Views.CMonitorView.ExecuteXpsJogEvent(bool?) · Drilling.UI/Views/CMonitorView.xaml.cs:435</td></tr>
+<tr><td>417</td><td>ExecuteXpsJogEvent</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Views.CMonitorView.ExecuteXpsJogEvent(bool?) · Drilling.UI/Views/CMonitorView.xaml.cs:447</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>404</td><td>assignment</td><td>값을 대상에 대입합니다: e.Handled = true</td></tr>
-<tr><td>405</td><td>await</td><td>비동기 완료를 기다립니다: await ExecuteXpsJogEvent(positive: false)</td></tr>
-<tr><td>405</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteXpsJogEvent(positive: false)</td></tr>
+<tr><td>416</td><td>assignment</td><td>값을 대상에 대입합니다: e.Handled = true</td></tr>
+<tr><td>417</td><td>await</td><td>비동기 완료를 기다립니다: await ExecuteXpsJogEvent(positive: false)</td></tr>
+<tr><td>417</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteXpsJogEvent(positive: false)</td></tr>
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L408">MethodDeclaration <code>StartXpsJogPositive</code> · L408–412</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L408-L412">Drilling.UI/Views/CMonitorView.xaml.cs:408–412</a></p>
+<h3 id="L420">MethodDeclaration <code>StartXpsJogPositive</code> · L420–424</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L420-L424">Drilling.UI/Views/CMonitorView.xaml.cs:420–424</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CMonitorView.StartXpsJogPositive(object, MouseButtonEventArgs)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, async</td></tr>
@@ -1079,17 +1129,17 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>411</td><td>ExecuteXpsJogEvent</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Views.CMonitorView.ExecuteXpsJogEvent(bool?) · Drilling.UI/Views/CMonitorView.xaml.cs:435</td></tr>
+<tr><td>423</td><td>ExecuteXpsJogEvent</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Views.CMonitorView.ExecuteXpsJogEvent(bool?) · Drilling.UI/Views/CMonitorView.xaml.cs:447</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>410</td><td>assignment</td><td>값을 대상에 대입합니다: e.Handled = true</td></tr>
-<tr><td>411</td><td>await</td><td>비동기 완료를 기다립니다: await ExecuteXpsJogEvent(positive: true)</td></tr>
-<tr><td>411</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteXpsJogEvent(positive: true)</td></tr>
+<tr><td>422</td><td>assignment</td><td>값을 대상에 대입합니다: e.Handled = true</td></tr>
+<tr><td>423</td><td>await</td><td>비동기 완료를 기다립니다: await ExecuteXpsJogEvent(positive: true)</td></tr>
+<tr><td>423</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteXpsJogEvent(positive: true)</td></tr>
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L414">MethodDeclaration <code>StopXpsJog</code> · L414–418</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L414-L418">Drilling.UI/Views/CMonitorView.xaml.cs:414–418</a></p>
+<h3 id="L426">MethodDeclaration <code>StopXpsJog</code> · L426–430</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L426-L430">Drilling.UI/Views/CMonitorView.xaml.cs:426–430</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CMonitorView.StopXpsJog(object, MouseButtonEventArgs)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, async</td></tr>
@@ -1104,17 +1154,17 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>417</td><td>ExecuteXpsJogEvent</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Views.CMonitorView.ExecuteXpsJogEvent(bool?) · Drilling.UI/Views/CMonitorView.xaml.cs:435</td></tr>
+<tr><td>429</td><td>ExecuteXpsJogEvent</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Views.CMonitorView.ExecuteXpsJogEvent(bool?) · Drilling.UI/Views/CMonitorView.xaml.cs:447</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>416</td><td>assignment</td><td>값을 대상에 대입합니다: e.Handled = true</td></tr>
-<tr><td>417</td><td>await</td><td>비동기 완료를 기다립니다: await ExecuteXpsJogEvent(positive: null)</td></tr>
-<tr><td>417</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteXpsJogEvent(positive: null)</td></tr>
+<tr><td>428</td><td>assignment</td><td>값을 대상에 대입합니다: e.Handled = true</td></tr>
+<tr><td>429</td><td>await</td><td>비동기 완료를 기다립니다: await ExecuteXpsJogEvent(positive: null)</td></tr>
+<tr><td>429</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteXpsJogEvent(positive: null)</td></tr>
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L420">MethodDeclaration <code>StopXpsJogOnMouseLeave</code> · L420–423</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L420-L423">Drilling.UI/Views/CMonitorView.xaml.cs:420–423</a></p>
+<h3 id="L432">MethodDeclaration <code>StopXpsJogOnMouseLeave</code> · L432–435</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L432-L435">Drilling.UI/Views/CMonitorView.xaml.cs:432–435</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CMonitorView.StopXpsJogOnMouseLeave(object, MouseEventArgs)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, async</td></tr>
@@ -1129,16 +1179,16 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>422</td><td>ExecuteXpsJogEvent</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Views.CMonitorView.ExecuteXpsJogEvent(bool?) · Drilling.UI/Views/CMonitorView.xaml.cs:435</td></tr>
+<tr><td>434</td><td>ExecuteXpsJogEvent</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Views.CMonitorView.ExecuteXpsJogEvent(bool?) · Drilling.UI/Views/CMonitorView.xaml.cs:447</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>422</td><td>await</td><td>비동기 완료를 기다립니다: await ExecuteXpsJogEvent(positive: null)</td></tr>
-<tr><td>422</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteXpsJogEvent(positive: null)</td></tr>
+<tr><td>434</td><td>await</td><td>비동기 완료를 기다립니다: await ExecuteXpsJogEvent(positive: null)</td></tr>
+<tr><td>434</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteXpsJogEvent(positive: null)</td></tr>
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L425">MethodDeclaration <code>StopXpsJogOnLostMouseCapture</code> · L425–428</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L425-L428">Drilling.UI/Views/CMonitorView.xaml.cs:425–428</a></p>
+<h3 id="L437">MethodDeclaration <code>StopXpsJogOnLostMouseCapture</code> · L437–440</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L437-L440">Drilling.UI/Views/CMonitorView.xaml.cs:437–440</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CMonitorView.StopXpsJogOnLostMouseCapture(object, MouseEventArgs)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, async</td></tr>
@@ -1153,16 +1203,16 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>427</td><td>ExecuteXpsJogEvent</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Views.CMonitorView.ExecuteXpsJogEvent(bool?) · Drilling.UI/Views/CMonitorView.xaml.cs:435</td></tr>
+<tr><td>439</td><td>ExecuteXpsJogEvent</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Views.CMonitorView.ExecuteXpsJogEvent(bool?) · Drilling.UI/Views/CMonitorView.xaml.cs:447</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>427</td><td>await</td><td>비동기 완료를 기다립니다: await ExecuteXpsJogEvent(positive: null)</td></tr>
-<tr><td>427</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteXpsJogEvent(positive: null)</td></tr>
+<tr><td>439</td><td>await</td><td>비동기 완료를 기다립니다: await ExecuteXpsJogEvent(positive: null)</td></tr>
+<tr><td>439</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteXpsJogEvent(positive: null)</td></tr>
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L430">MethodDeclaration <code>StopXpsJogOnLostKeyboardFocus</code> · L430–433</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L430-L433">Drilling.UI/Views/CMonitorView.xaml.cs:430–433</a></p>
+<h3 id="L442">MethodDeclaration <code>StopXpsJogOnLostKeyboardFocus</code> · L442–445</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L442-L445">Drilling.UI/Views/CMonitorView.xaml.cs:442–445</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CMonitorView.StopXpsJogOnLostKeyboardFocus(object, KeyboardFocusChangedEventArgs)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, async</td></tr>
@@ -1177,16 +1227,16 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>432</td><td>ExecuteXpsJogEvent</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Views.CMonitorView.ExecuteXpsJogEvent(bool?) · Drilling.UI/Views/CMonitorView.xaml.cs:435</td></tr>
+<tr><td>444</td><td>ExecuteXpsJogEvent</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Views.CMonitorView.ExecuteXpsJogEvent(bool?) · Drilling.UI/Views/CMonitorView.xaml.cs:447</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>432</td><td>await</td><td>비동기 완료를 기다립니다: await ExecuteXpsJogEvent(positive: null)</td></tr>
-<tr><td>432</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteXpsJogEvent(positive: null)</td></tr>
+<tr><td>444</td><td>await</td><td>비동기 완료를 기다립니다: await ExecuteXpsJogEvent(positive: null)</td></tr>
+<tr><td>444</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteXpsJogEvent(positive: null)</td></tr>
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L435">MethodDeclaration <code>ExecuteXpsJogEvent</code> · L435–461</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L435-L461">Drilling.UI/Views/CMonitorView.xaml.cs:435–461</a></p>
+<h3 id="L447">MethodDeclaration <code>ExecuteXpsJogEvent</code> · L447–473</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L447-L473">Drilling.UI/Views/CMonitorView.xaml.cs:447–473</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Threading.Tasks.Task Drilling.UI.Views.CMonitorView.ExecuteXpsJogEvent(bool?)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, async</td></tr>
@@ -1199,54 +1249,54 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L405-L405">Drilling.UI/Views/CMonitorView.xaml.cs:405–405</a></td><td>ExecuteXpsJogEvent</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L411-L411">Drilling.UI/Views/CMonitorView.xaml.cs:411–411</a></td><td>ExecuteXpsJogEvent</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L417-L417">Drilling.UI/Views/CMonitorView.xaml.cs:417–417</a></td><td>ExecuteXpsJogEvent</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L422-L422">Drilling.UI/Views/CMonitorView.xaml.cs:422–422</a></td><td>ExecuteXpsJogEvent</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L427-L427">Drilling.UI/Views/CMonitorView.xaml.cs:427–427</a></td><td>ExecuteXpsJogEvent</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L432-L432">Drilling.UI/Views/CMonitorView.xaml.cs:432–432</a></td><td>ExecuteXpsJogEvent</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L417-L417">Drilling.UI/Views/CMonitorView.xaml.cs:417–417</a></td><td>ExecuteXpsJogEvent</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L423-L423">Drilling.UI/Views/CMonitorView.xaml.cs:423–423</a></td><td>ExecuteXpsJogEvent</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L429-L429">Drilling.UI/Views/CMonitorView.xaml.cs:429–429</a></td><td>ExecuteXpsJogEvent</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L434-L434">Drilling.UI/Views/CMonitorView.xaml.cs:434–434</a></td><td>ExecuteXpsJogEvent</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L439-L439">Drilling.UI/Views/CMonitorView.xaml.cs:439–439</a></td><td>ExecuteXpsJogEvent</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L444-L444">Drilling.UI/Views/CMonitorView.xaml.cs:444–444</a></td><td>ExecuteXpsJogEvent</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>437</td><td>GetMonitorMenu</td><td>resolved</td><td>Drilling.UI.Menu.Menus.CMenuMonitor? Drilling.UI.Views.CMonitorView.GetMonitorMenu() · Drilling.UI/Views/CMonitorView.xaml.cs:463</td></tr>
-<tr><td>446</td><td>monitor.StartXpsJog</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.StartXpsJog(bool) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:5153</td></tr>
-<tr><td>450</td><td>monitor.StopXpsJog</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.StopXpsJog() · Drilling.UI/Menu/Menus/CMenuMonitor.cs:5223</td></tr>
-<tr><td>459</td><td>monitor.ReportXpsJogFailure</td><td>resolved</td><td>void Drilling.UI.Menu.Menus.CMenuMonitor.ReportXpsJogFailure(System.Exception) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:5259</td></tr>
+<tr><td>449</td><td>GetMonitorMenu</td><td>resolved</td><td>Drilling.UI.Menu.Menus.CMenuMonitor? Drilling.UI.Views.CMonitorView.GetMonitorMenu() · Drilling.UI/Views/CMonitorView.xaml.cs:475</td></tr>
+<tr><td>458</td><td>monitor.StartXpsJog</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.StartXpsJog(bool) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:5199</td></tr>
+<tr><td>462</td><td>monitor.StopXpsJog</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.StopXpsJog() · Drilling.UI/Menu/Menus/CMenuMonitor.cs:5282</td></tr>
+<tr><td>471</td><td>monitor.ReportXpsJogFailure</td><td>resolved</td><td>void Drilling.UI.Menu.Menus.CMenuMonitor.ReportXpsJogFailure(System.Exception) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:5318</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>437</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: GetMonitorMenu()</td></tr>
-<tr><td>437</td><td>if</td><td>조건에 따라 분기합니다: if (GetMonitorMenu()is not { } monitor)</td></tr>
-<tr><td>439</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
-<tr><td>442</td><td>try</td><td>예외 처리 범위입니다: try</td></tr>
-<tr><td>444</td><td>if</td><td>조건에 따라 분기합니다: if (positive.HasValue)</td></tr>
-<tr><td>446</td><td>await</td><td>비동기 완료를 기다립니다: await monitor.StartXpsJog(positive.Value)</td></tr>
-<tr><td>446</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.StartXpsJog(positive.Value)</td></tr>
-<tr><td>448</td><td>else</td><td>앞 조건이 거짓인 경로입니다: else</td></tr>
-<tr><td>450</td><td>await</td><td>비동기 완료를 기다립니다: await monitor.StopXpsJog()</td></tr>
-<tr><td>450</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.StopXpsJog()</td></tr>
-<tr><td>453</td><td>catch</td><td>지정 예외를 처리합니다: catch (OperationCanceledException) when (positive.HasValue)</td></tr>
-<tr><td>457</td><td>catch</td><td>지정 예외를 처리합니다: catch (Exception exception)</td></tr>
-<tr><td>459</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.ReportXpsJogFailure(exception)</td></tr>
+<tr><td>449</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: GetMonitorMenu()</td></tr>
+<tr><td>449</td><td>if</td><td>조건에 따라 분기합니다: if (GetMonitorMenu()is not { } monitor)</td></tr>
+<tr><td>451</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
+<tr><td>454</td><td>try</td><td>예외 처리 범위입니다: try</td></tr>
+<tr><td>456</td><td>if</td><td>조건에 따라 분기합니다: if (positive.HasValue)</td></tr>
+<tr><td>458</td><td>await</td><td>비동기 완료를 기다립니다: await monitor.StartXpsJog(positive.Value)</td></tr>
+<tr><td>458</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.StartXpsJog(positive.Value)</td></tr>
+<tr><td>460</td><td>else</td><td>앞 조건이 거짓인 경로입니다: else</td></tr>
+<tr><td>462</td><td>await</td><td>비동기 완료를 기다립니다: await monitor.StopXpsJog()</td></tr>
+<tr><td>462</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.StopXpsJog()</td></tr>
+<tr><td>465</td><td>catch</td><td>지정 예외를 처리합니다: catch (OperationCanceledException) when (positive.HasValue)</td></tr>
+<tr><td>469</td><td>catch</td><td>지정 예외를 처리합니다: catch (Exception exception)</td></tr>
+<tr><td>471</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.ReportXpsJogFailure(exception)</td></tr>
 </tbody></table>
 <p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
 <pre data-language="mermaid"><code>flowchart TD
  M[&quot;ExecuteXpsJogEvent&quot;]
- N0[&quot;L437 if&quot;]
+ N0[&quot;L449 if&quot;]
  M --&gt;|포함| N0
- N1[&quot;L442 try&quot;]
+ N1[&quot;L454 try&quot;]
  M --&gt;|포함| N1
- N2[&quot;L444 if&quot;]
+ N2[&quot;L456 if&quot;]
  N1 --&gt;|포함| N2
- N3[&quot;L448 else&quot;]
+ N3[&quot;L460 else&quot;]
  N2 --&gt;|포함| N3
- N4[&quot;L453 catch&quot;]
+ N4[&quot;L465 catch&quot;]
  N1 --&gt;|포함| N4
- N5[&quot;L457 catch&quot;]
+ N5[&quot;L469 catch&quot;]
  N1 --&gt;|포함| N5</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L463">MethodDeclaration <code>GetMonitorMenu</code> · L463–466</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L463-L466">Drilling.UI/Views/CMonitorView.xaml.cs:463–466</a></p>
+<h3 id="L475">MethodDeclaration <code>GetMonitorMenu</code> · L475–478</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L475-L478">Drilling.UI/Views/CMonitorView.xaml.cs:475–478</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.UI.Menu.Menus.CMenuMonitor? Drilling.UI.Views.CMonitorView.GetMonitorMenu()</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1255,22 +1305,24 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L269-L269">Drilling.UI/Views/CMonitorView.xaml.cs:269–269</a></td><td>GetMonitorMenu</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L287-L287">Drilling.UI/Views/CMonitorView.xaml.cs:287–287</a></td><td>GetMonitorMenu</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L301-L301">Drilling.UI/Views/CMonitorView.xaml.cs:301–301</a></td><td>GetMonitorMenu</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L310-L310">Drilling.UI/Views/CMonitorView.xaml.cs:310–310</a></td><td>GetMonitorMenu</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L319-L319">Drilling.UI/Views/CMonitorView.xaml.cs:319–319</a></td><td>GetMonitorMenu</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L437-L437">Drilling.UI/Views/CMonitorView.xaml.cs:437–437</a></td><td>GetMonitorMenu</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L587-L587">Drilling.UI/Views/CMonitorView.xaml.cs:587–587</a></td><td>GetMonitorMenu</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L270-L270">Drilling.UI/Views/CMonitorView.xaml.cs:270–270</a></td><td>GetMonitorMenu</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L288-L288">Drilling.UI/Views/CMonitorView.xaml.cs:288–288</a></td><td>GetMonitorMenu</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L302-L302">Drilling.UI/Views/CMonitorView.xaml.cs:302–302</a></td><td>GetMonitorMenu</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L311-L311">Drilling.UI/Views/CMonitorView.xaml.cs:311–311</a></td><td>GetMonitorMenu</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L320-L320">Drilling.UI/Views/CMonitorView.xaml.cs:320–320</a></td><td>GetMonitorMenu</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L369-L369">Drilling.UI/Views/CMonitorView.xaml.cs:369–369</a></td><td>GetMonitorMenu</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L381-L381">Drilling.UI/Views/CMonitorView.xaml.cs:381–381</a></td><td>GetMonitorMenu</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L449-L449">Drilling.UI/Views/CMonitorView.xaml.cs:449–449</a></td><td>GetMonitorMenu</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L599-L599">Drilling.UI/Views/CMonitorView.xaml.cs:599–599</a></td><td>GetMonitorMenu</td><td>False</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>465</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: DataContext is CRootView rootView ? rootView.CurrentScreen.Monitor : null</td></tr>
-<tr><td>465</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return DataContext is CRootView rootView ? rootView.CurrentScreen.Monitor : null;</td></tr>
+<tr><td>477</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: DataContext is CRootView rootView ? rootView.CurrentScreen.Monitor : null</td></tr>
+<tr><td>477</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return DataContext is CRootView rootView ? rootView.CurrentScreen.Monitor : null;</td></tr>
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L468">MethodDeclaration <code>OpenAttenuatorPositionInput</code> · L468–487</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L468-L487">Drilling.UI/Views/CMonitorView.xaml.cs:468–487</a></p>
+<h3 id="L480">MethodDeclaration <code>OpenAttenuatorPositionInput</code> · L480–499</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L480-L499">Drilling.UI/Views/CMonitorView.xaml.cs:480–499</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CMonitorView.OpenAttenuatorPositionInput(object, RoutedEventArgs)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1285,42 +1337,42 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>477</td><td>string.Equals</td><td>resolved</td><td>bool string.Equals(string?, string?, System.StringComparison)</td></tr>
-<tr><td>478</td><td>new CValueInputDialog</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
-<tr><td>480</td><td>Window.GetWindow</td><td>unresolved</td><td>None</td></tr>
-<tr><td>482</td><td>dialog.ShowDialog</td><td>unresolved</td><td>None</td></tr>
+<tr><td>489</td><td>string.Equals</td><td>resolved</td><td>bool string.Equals(string?, string?, System.StringComparison)</td></tr>
+<tr><td>490</td><td>new CValueInputDialog</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>492</td><td>Window.GetWindow</td><td>unresolved</td><td>None</td></tr>
+<tr><td>494</td><td>dialog.ShowDialog</td><td>unresolved</td><td>None</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>470</td><td>if</td><td>조건에 따라 분기합니다: if (sender is not Button { Tag: ST_MONITOR_PARAMETER_ROW row } button)</td></tr>
-<tr><td>472</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
-<tr><td>475</td><td>assignment</td><td>값을 대상에 대입합니다: e.Handled = true</td></tr>
-<tr><td>476</td><td>local-declaration</td><td>지역 변수를 선언합니다: var parameter = row.Parameter ?? string.Empty;</td></tr>
-<tr><td>476</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: parameter = row.Parameter ?? string.Empty</td></tr>
-<tr><td>477</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: string.Equals(parameter, &quot;Home Type&quot;, StringComparison.OrdinalIgnoreCase)</td></tr>
-<tr><td>477</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: string.Equals(parameter, &quot;Home Type&quot;, StringComparison.OrdinalIgnoreCase) ? EN_RECIPE_DATA_TYPE.Int : EN_RECIPE_DATA_TYPE.Double</td></tr>
-<tr><td>477</td><td>local-declaration</td><td>지역 변수를 선언합니다: var dataType = string.Equals(parameter, &quot;Home Type&quot;, StringComparison.OrdinalIgnoreCase) ? EN_RECIPE_DATA_TYPE.Int : EN_RECIPE_DATA_TYPE.Double;</td></tr>
-<tr><td>477</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: dataType = string.Equals(parameter, &quot;Home Type&quot;, StringComparison.OrdinalIgnoreCase) ? EN_RECIPE_DATA_TYPE.Int : EN_RECIPE_DATA_TYPE.Double</td></tr>
-<tr><td>478</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CValueInputDialog(parameter, row.Value, dataType, 0, 0) { Owner = Window.GetWindow(this) }</td></tr>
-<tr><td>478</td><td>local-declaration</td><td>지역 변수를 선언합니다: var dialog = new CValueInputDialog(parameter, row.Value, dataType, 0, 0) { Owner = Window.GetWindow(this) };</td></tr>
-<tr><td>478</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: dialog = new CValueInputDialog(parameter, row.Value, dataType, 0, 0) { Owner = Window.GetWindow(this) }</td></tr>
-<tr><td>480</td><td>assignment</td><td>값을 대상에 대입합니다: Owner = Window.GetWindow(this)</td></tr>
-<tr><td>480</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)</td></tr>
-<tr><td>482</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog()</td></tr>
-<tr><td>482</td><td>if</td><td>조건에 따라 분기합니다: if (dialog.ShowDialog() == true)</td></tr>
-<tr><td>484</td><td>assignment</td><td>값을 대상에 대입합니다: row.Value = dialog.ResultValue</td></tr>
-<tr><td>485</td><td>assignment</td><td>값을 대상에 대입합니다: button.Content = dialog.ResultValue</td></tr>
+<tr><td>482</td><td>if</td><td>조건에 따라 분기합니다: if (sender is not Button { Tag: ST_MONITOR_PARAMETER_ROW row } button)</td></tr>
+<tr><td>484</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
+<tr><td>487</td><td>assignment</td><td>값을 대상에 대입합니다: e.Handled = true</td></tr>
+<tr><td>488</td><td>local-declaration</td><td>지역 변수를 선언합니다: var parameter = row.Parameter ?? string.Empty;</td></tr>
+<tr><td>488</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: parameter = row.Parameter ?? string.Empty</td></tr>
+<tr><td>489</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: string.Equals(parameter, &quot;Home Type&quot;, StringComparison.OrdinalIgnoreCase)</td></tr>
+<tr><td>489</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: string.Equals(parameter, &quot;Home Type&quot;, StringComparison.OrdinalIgnoreCase) ? EN_RECIPE_DATA_TYPE.Int : EN_RECIPE_DATA_TYPE.Double</td></tr>
+<tr><td>489</td><td>local-declaration</td><td>지역 변수를 선언합니다: var dataType = string.Equals(parameter, &quot;Home Type&quot;, StringComparison.OrdinalIgnoreCase) ? EN_RECIPE_DATA_TYPE.Int : EN_RECIPE_DATA_TYPE.Double;</td></tr>
+<tr><td>489</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: dataType = string.Equals(parameter, &quot;Home Type&quot;, StringComparison.OrdinalIgnoreCase) ? EN_RECIPE_DATA_TYPE.Int : EN_RECIPE_DATA_TYPE.Double</td></tr>
+<tr><td>490</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CValueInputDialog(parameter, row.Value, dataType, 0, 0) { Owner = Window.GetWindow(this) }</td></tr>
+<tr><td>490</td><td>local-declaration</td><td>지역 변수를 선언합니다: var dialog = new CValueInputDialog(parameter, row.Value, dataType, 0, 0) { Owner = Window.GetWindow(this) };</td></tr>
+<tr><td>490</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: dialog = new CValueInputDialog(parameter, row.Value, dataType, 0, 0) { Owner = Window.GetWindow(this) }</td></tr>
+<tr><td>492</td><td>assignment</td><td>값을 대상에 대입합니다: Owner = Window.GetWindow(this)</td></tr>
+<tr><td>492</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)</td></tr>
+<tr><td>494</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog()</td></tr>
+<tr><td>494</td><td>if</td><td>조건에 따라 분기합니다: if (dialog.ShowDialog() == true)</td></tr>
+<tr><td>496</td><td>assignment</td><td>값을 대상에 대입합니다: row.Value = dialog.ResultValue</td></tr>
+<tr><td>497</td><td>assignment</td><td>값을 대상에 대입합니다: button.Content = dialog.ResultValue</td></tr>
 </tbody></table>
 <p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
 <pre data-language="mermaid"><code>flowchart TD
  M[&quot;OpenAttenuatorPositionInput&quot;]
- N0[&quot;L470 if&quot;]
+ N0[&quot;L482 if&quot;]
  M --&gt;|포함| N0
- N1[&quot;L482 if&quot;]
+ N1[&quot;L494 if&quot;]
  M --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L489">MethodDeclaration <code>OpenBetTableInput</code> · L489–529</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L489-L529">Drilling.UI/Views/CMonitorView.xaml.cs:489–529</a></p>
+<h3 id="L501">MethodDeclaration <code>OpenBetTableInput</code> · L501–541</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L501-L541">Drilling.UI/Views/CMonitorView.xaml.cs:501–541</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CMonitorView.OpenBetTableInput(object, RoutedEventArgs)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1335,58 +1387,58 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>506</td><td>new CValueInputDialog</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
-<tr><td>508</td><td>Window.GetWindow</td><td>unresolved</td><td>None</td></tr>
-<tr><td>510</td><td>dialog.ShowDialog</td><td>unresolved</td><td>None</td></tr>
+<tr><td>518</td><td>new CValueInputDialog</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>520</td><td>Window.GetWindow</td><td>unresolved</td><td>None</td></tr>
+<tr><td>522</td><td>dialog.ShowDialog</td><td>unresolved</td><td>None</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>491</td><td>if</td><td>조건에 따라 분기합니다: if (sender is not Button { DataContext: ST_MONITOR_BET_TABLE_ROW row, Tag: string field } button)</td></tr>
-<tr><td>493</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
-<tr><td>496</td><td>assignment</td><td>값을 대상에 대입합니다: e.Handled = true</td></tr>
-<tr><td>497</td><td>local-declaration</td><td>지역 변수를 선언합니다: var currentValue = field switch { &quot;DESCRIPTION&quot; =&gt; row.Description, &quot;DIV&quot; =&gt; row.Div, &quot;MAG&quot; =&gt; row.Mag, _ =&gt; &quot;&quot; };</td></tr>
-<tr><td>497</td><td>switch-expression</td><td>값별 결과식을 선택합니다: field switch { &quot;DESCRIPTION&quot; =&gt; row.Description, &quot;DIV&quot; =&gt; row.Div, &quot;MAG&quot; =&gt; row.Mag, _ =&gt; &quot;&quot; }</td></tr>
-<tr><td>497</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: currentValue = field switch { &quot;DESCRIPTION&quot; =&gt; row.Description, &quot;DIV&quot; =&gt; row.Div, &quot;MAG&quot; =&gt; row.Mag, _ =&gt; &quot;&quot; }</td></tr>
-<tr><td>504</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: field == &quot;DESCRIPTION&quot; ? EN_RECIPE_DATA_TYPE.String : EN_RECIPE_DATA_TYPE.Int</td></tr>
-<tr><td>504</td><td>local-declaration</td><td>지역 변수를 선언합니다: var dataType = field == &quot;DESCRIPTION&quot; ? EN_RECIPE_DATA_TYPE.String : EN_RECIPE_DATA_TYPE.Int;</td></tr>
-<tr><td>504</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: dataType = field == &quot;DESCRIPTION&quot; ? EN_RECIPE_DATA_TYPE.String : EN_RECIPE_DATA_TYPE.Int</td></tr>
-<tr><td>505</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: field is &quot;DIV&quot; or &quot;MAG&quot; ? 4500 : 0</td></tr>
-<tr><td>505</td><td>local-declaration</td><td>지역 변수를 선언합니다: var max = field is &quot;DIV&quot; or &quot;MAG&quot; ? 4500 : 0;</td></tr>
-<tr><td>505</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: max = field is &quot;DIV&quot; or &quot;MAG&quot; ? 4500 : 0</td></tr>
-<tr><td>506</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CValueInputDialog(field, currentValue, dataType, 0, max) { Owner = Window.GetWindow(this) }</td></tr>
-<tr><td>506</td><td>local-declaration</td><td>지역 변수를 선언합니다: var dialog = new CValueInputDialog(field, currentValue, dataType, 0, max) { Owner = Window.GetWindow(this) };</td></tr>
-<tr><td>506</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: dialog = new CValueInputDialog(field, currentValue, dataType, 0, max) { Owner = Window.GetWindow(this) }</td></tr>
-<tr><td>508</td><td>assignment</td><td>값을 대상에 대입합니다: Owner = Window.GetWindow(this)</td></tr>
-<tr><td>508</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)</td></tr>
-<tr><td>510</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog()</td></tr>
-<tr><td>510</td><td>if</td><td>조건에 따라 분기합니다: if (dialog.ShowDialog() != true)</td></tr>
-<tr><td>512</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
-<tr><td>515</td><td>switch</td><td>값에 따라 분기합니다: switch (field)</td></tr>
-<tr><td>517</td><td>case</td><td>분기값/패턴의 구간입니다: case &quot;DESCRIPTION&quot;:</td></tr>
-<tr><td>518</td><td>assignment</td><td>값을 대상에 대입합니다: row.Description = dialog.ResultValue</td></tr>
-<tr><td>519</td><td>break</td><td>해당 반복/분기 구간을 종료합니다: break;</td></tr>
-<tr><td>520</td><td>case</td><td>분기값/패턴의 구간입니다: case &quot;DIV&quot;:</td></tr>
-<tr><td>521</td><td>assignment</td><td>값을 대상에 대입합니다: row.Div = dialog.ResultValue</td></tr>
-<tr><td>522</td><td>break</td><td>해당 반복/분기 구간을 종료합니다: break;</td></tr>
-<tr><td>523</td><td>case</td><td>분기값/패턴의 구간입니다: case &quot;MAG&quot;:</td></tr>
-<tr><td>524</td><td>assignment</td><td>값을 대상에 대입합니다: row.Mag = dialog.ResultValue</td></tr>
-<tr><td>525</td><td>break</td><td>해당 반복/분기 구간을 종료합니다: break;</td></tr>
-<tr><td>528</td><td>assignment</td><td>값을 대상에 대입합니다: button.Content = dialog.ResultValue</td></tr>
+<tr><td>503</td><td>if</td><td>조건에 따라 분기합니다: if (sender is not Button { DataContext: ST_MONITOR_BET_TABLE_ROW row, Tag: string field } button)</td></tr>
+<tr><td>505</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
+<tr><td>508</td><td>assignment</td><td>값을 대상에 대입합니다: e.Handled = true</td></tr>
+<tr><td>509</td><td>local-declaration</td><td>지역 변수를 선언합니다: var currentValue = field switch { &quot;DESCRIPTION&quot; =&gt; row.Description, &quot;DIV&quot; =&gt; row.Div, &quot;MAG&quot; =&gt; row.Mag, _ =&gt; &quot;&quot; };</td></tr>
+<tr><td>509</td><td>switch-expression</td><td>값별 결과식을 선택합니다: field switch { &quot;DESCRIPTION&quot; =&gt; row.Description, &quot;DIV&quot; =&gt; row.Div, &quot;MAG&quot; =&gt; row.Mag, _ =&gt; &quot;&quot; }</td></tr>
+<tr><td>509</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: currentValue = field switch { &quot;DESCRIPTION&quot; =&gt; row.Description, &quot;DIV&quot; =&gt; row.Div, &quot;MAG&quot; =&gt; row.Mag, _ =&gt; &quot;&quot; }</td></tr>
+<tr><td>516</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: field == &quot;DESCRIPTION&quot; ? EN_RECIPE_DATA_TYPE.String : EN_RECIPE_DATA_TYPE.Int</td></tr>
+<tr><td>516</td><td>local-declaration</td><td>지역 변수를 선언합니다: var dataType = field == &quot;DESCRIPTION&quot; ? EN_RECIPE_DATA_TYPE.String : EN_RECIPE_DATA_TYPE.Int;</td></tr>
+<tr><td>516</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: dataType = field == &quot;DESCRIPTION&quot; ? EN_RECIPE_DATA_TYPE.String : EN_RECIPE_DATA_TYPE.Int</td></tr>
+<tr><td>517</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: field is &quot;DIV&quot; or &quot;MAG&quot; ? 4500 : 0</td></tr>
+<tr><td>517</td><td>local-declaration</td><td>지역 변수를 선언합니다: var max = field is &quot;DIV&quot; or &quot;MAG&quot; ? 4500 : 0;</td></tr>
+<tr><td>517</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: max = field is &quot;DIV&quot; or &quot;MAG&quot; ? 4500 : 0</td></tr>
+<tr><td>518</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CValueInputDialog(field, currentValue, dataType, 0, max) { Owner = Window.GetWindow(this) }</td></tr>
+<tr><td>518</td><td>local-declaration</td><td>지역 변수를 선언합니다: var dialog = new CValueInputDialog(field, currentValue, dataType, 0, max) { Owner = Window.GetWindow(this) };</td></tr>
+<tr><td>518</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: dialog = new CValueInputDialog(field, currentValue, dataType, 0, max) { Owner = Window.GetWindow(this) }</td></tr>
+<tr><td>520</td><td>assignment</td><td>값을 대상에 대입합니다: Owner = Window.GetWindow(this)</td></tr>
+<tr><td>520</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)</td></tr>
+<tr><td>522</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog()</td></tr>
+<tr><td>522</td><td>if</td><td>조건에 따라 분기합니다: if (dialog.ShowDialog() != true)</td></tr>
+<tr><td>524</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
+<tr><td>527</td><td>switch</td><td>값에 따라 분기합니다: switch (field)</td></tr>
+<tr><td>529</td><td>case</td><td>분기값/패턴의 구간입니다: case &quot;DESCRIPTION&quot;:</td></tr>
+<tr><td>530</td><td>assignment</td><td>값을 대상에 대입합니다: row.Description = dialog.ResultValue</td></tr>
+<tr><td>531</td><td>break</td><td>해당 반복/분기 구간을 종료합니다: break;</td></tr>
+<tr><td>532</td><td>case</td><td>분기값/패턴의 구간입니다: case &quot;DIV&quot;:</td></tr>
+<tr><td>533</td><td>assignment</td><td>값을 대상에 대입합니다: row.Div = dialog.ResultValue</td></tr>
+<tr><td>534</td><td>break</td><td>해당 반복/분기 구간을 종료합니다: break;</td></tr>
+<tr><td>535</td><td>case</td><td>분기값/패턴의 구간입니다: case &quot;MAG&quot;:</td></tr>
+<tr><td>536</td><td>assignment</td><td>값을 대상에 대입합니다: row.Mag = dialog.ResultValue</td></tr>
+<tr><td>537</td><td>break</td><td>해당 반복/분기 구간을 종료합니다: break;</td></tr>
+<tr><td>540</td><td>assignment</td><td>값을 대상에 대입합니다: button.Content = dialog.ResultValue</td></tr>
 </tbody></table>
 <p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
 <pre data-language="mermaid"><code>flowchart TD
  M[&quot;OpenBetTableInput&quot;]
- N0[&quot;L491 if&quot;]
+ N0[&quot;L503 if&quot;]
  M --&gt;|포함| N0
- N1[&quot;L497 switch-expression&quot;]
+ N1[&quot;L509 switch-expression&quot;]
  M --&gt;|포함| N1
- N2[&quot;L510 if&quot;]
+ N2[&quot;L522 if&quot;]
  M --&gt;|포함| N2
- N3[&quot;L515 switch&quot;]
+ N3[&quot;L527 switch&quot;]
  M --&gt;|포함| N3</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L531">MethodDeclaration <code>OpenBetPositionInput</code> · L531–548</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L531-L548">Drilling.UI/Views/CMonitorView.xaml.cs:531–548</a></p>
+<h3 id="L543">MethodDeclaration <code>OpenBetPositionInput</code> · L543–560</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L543-L560">Drilling.UI/Views/CMonitorView.xaml.cs:543–560</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CMonitorView.OpenBetPositionInput(object, RoutedEventArgs)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1401,35 +1453,35 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>539</td><td>new CValueInputDialog</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
-<tr><td>541</td><td>Window.GetWindow</td><td>unresolved</td><td>None</td></tr>
-<tr><td>543</td><td>dialog.ShowDialog</td><td>unresolved</td><td>None</td></tr>
+<tr><td>551</td><td>new CValueInputDialog</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>553</td><td>Window.GetWindow</td><td>unresolved</td><td>None</td></tr>
+<tr><td>555</td><td>dialog.ShowDialog</td><td>unresolved</td><td>None</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>533</td><td>if</td><td>조건에 따라 분기합니다: if (sender is not Button { Tag: ST_MONITOR_PARAMETER_ROW row } button)</td></tr>
-<tr><td>535</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
-<tr><td>538</td><td>assignment</td><td>값을 대상에 대입합니다: e.Handled = true</td></tr>
-<tr><td>539</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CValueInputDialog(row.Parameter, row.Value, EN_RECIPE_DATA_TYPE.Int, 0, 4500) { Owner = Window.GetWindow(this) }</td></tr>
-<tr><td>539</td><td>local-declaration</td><td>지역 변수를 선언합니다: var dialog = new CValueInputDialog(row.Parameter, row.Value, EN_RECIPE_DATA_TYPE.Int, 0, 4500) { Owner = Window.GetWindow(this) };</td></tr>
-<tr><td>539</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: dialog = new CValueInputDialog(row.Parameter, row.Value, EN_RECIPE_DATA_TYPE.Int, 0, 4500) { Owner = Window.GetWindow(this) }</td></tr>
-<tr><td>541</td><td>assignment</td><td>값을 대상에 대입합니다: Owner = Window.GetWindow(this)</td></tr>
-<tr><td>541</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)</td></tr>
-<tr><td>543</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog()</td></tr>
-<tr><td>543</td><td>if</td><td>조건에 따라 분기합니다: if (dialog.ShowDialog() == true)</td></tr>
-<tr><td>545</td><td>assignment</td><td>값을 대상에 대입합니다: row.Value = dialog.ResultValue</td></tr>
-<tr><td>546</td><td>assignment</td><td>값을 대상에 대입합니다: button.Content = dialog.ResultValue</td></tr>
+<tr><td>545</td><td>if</td><td>조건에 따라 분기합니다: if (sender is not Button { Tag: ST_MONITOR_PARAMETER_ROW row } button)</td></tr>
+<tr><td>547</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
+<tr><td>550</td><td>assignment</td><td>값을 대상에 대입합니다: e.Handled = true</td></tr>
+<tr><td>551</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CValueInputDialog(row.Parameter, row.Value, EN_RECIPE_DATA_TYPE.Int, 0, 4500) { Owner = Window.GetWindow(this) }</td></tr>
+<tr><td>551</td><td>local-declaration</td><td>지역 변수를 선언합니다: var dialog = new CValueInputDialog(row.Parameter, row.Value, EN_RECIPE_DATA_TYPE.Int, 0, 4500) { Owner = Window.GetWindow(this) };</td></tr>
+<tr><td>551</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: dialog = new CValueInputDialog(row.Parameter, row.Value, EN_RECIPE_DATA_TYPE.Int, 0, 4500) { Owner = Window.GetWindow(this) }</td></tr>
+<tr><td>553</td><td>assignment</td><td>값을 대상에 대입합니다: Owner = Window.GetWindow(this)</td></tr>
+<tr><td>553</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)</td></tr>
+<tr><td>555</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog()</td></tr>
+<tr><td>555</td><td>if</td><td>조건에 따라 분기합니다: if (dialog.ShowDialog() == true)</td></tr>
+<tr><td>557</td><td>assignment</td><td>값을 대상에 대입합니다: row.Value = dialog.ResultValue</td></tr>
+<tr><td>558</td><td>assignment</td><td>값을 대상에 대입합니다: button.Content = dialog.ResultValue</td></tr>
 </tbody></table>
 <p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
 <pre data-language="mermaid"><code>flowchart TD
  M[&quot;OpenBetPositionInput&quot;]
- N0[&quot;L533 if&quot;]
+ N0[&quot;L545 if&quot;]
  M --&gt;|포함| N0
- N1[&quot;L543 if&quot;]
+ N1[&quot;L555 if&quot;]
  M --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L550">MethodDeclaration <code>OpenMelsecWriteInput</code> · L550–571</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L550-L571">Drilling.UI/Views/CMonitorView.xaml.cs:550–571</a></p>
+<h3 id="L562">MethodDeclaration <code>OpenMelsecWriteInput</code> · L562–583</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L562-L583">Drilling.UI/Views/CMonitorView.xaml.cs:562–583</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CMonitorView.OpenMelsecWriteInput(object, RoutedEventArgs)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1444,42 +1496,42 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>558</td><td>EnsureMelsecWriteInputUnlocked</td><td>resolved</td><td>bool Drilling.UI.Views.CMonitorView.EnsureMelsecWriteInputUnlocked(RoutedEventArgs) · Drilling.UI/Views/CMonitorView.xaml.cs:585</td></tr>
-<tr><td>563</td><td>new CValueInputDialog</td><td>resolved</td><td>Drilling.UI.Popup.CValueInputDialog.CValueInputDialog(string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, double, double) · Drilling.UI/Popup/CValueInputDialog.xaml.cs:18</td></tr>
-<tr><td>565</td><td>Window.GetWindow</td><td>unresolved</td><td>None</td></tr>
-<tr><td>567</td><td>dialog.ShowDialog</td><td>unresolved</td><td>None</td></tr>
-<tr><td>567</td><td>EnsureMelsecWriteInputUnlocked</td><td>resolved</td><td>bool Drilling.UI.Views.CMonitorView.EnsureMelsecWriteInputUnlocked(RoutedEventArgs) · Drilling.UI/Views/CMonitorView.xaml.cs:585</td></tr>
+<tr><td>570</td><td>EnsureMelsecWriteInputUnlocked</td><td>resolved</td><td>bool Drilling.UI.Views.CMonitorView.EnsureMelsecWriteInputUnlocked(RoutedEventArgs) · Drilling.UI/Views/CMonitorView.xaml.cs:597</td></tr>
+<tr><td>575</td><td>new CValueInputDialog</td><td>resolved</td><td>Drilling.UI.Popup.CValueInputDialog.CValueInputDialog(string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, double, double) · Drilling.UI/Popup/CValueInputDialog.xaml.cs:18</td></tr>
+<tr><td>577</td><td>Window.GetWindow</td><td>unresolved</td><td>None</td></tr>
+<tr><td>579</td><td>dialog.ShowDialog</td><td>unresolved</td><td>None</td></tr>
+<tr><td>579</td><td>EnsureMelsecWriteInputUnlocked</td><td>resolved</td><td>bool Drilling.UI.Views.CMonitorView.EnsureMelsecWriteInputUnlocked(RoutedEventArgs) · Drilling.UI/Views/CMonitorView.xaml.cs:597</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>552</td><td>if</td><td>조건에 따라 분기합니다: if (sender is not Button { DataContext: ST_MONITOR_MELSEC_ROW row } || !row.CanWrite || row.UsesWriteSelection)</td></tr>
-<tr><td>554</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
-<tr><td>557</td><td>assignment</td><td>값을 대상에 대입합니다: e.Handled = true</td></tr>
-<tr><td>558</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: EnsureMelsecWriteInputUnlocked(e)</td></tr>
-<tr><td>558</td><td>if</td><td>조건에 따라 분기합니다: if (!EnsureMelsecWriteInputUnlocked(e))</td></tr>
-<tr><td>560</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
-<tr><td>563</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CValueInputDialog($&quot;{row.Id} Write Value&quot;, row.WriteValue, row.WriteInputType, 0, 0) { Owner = Window.GetWindow(this) }</td></tr>
-<tr><td>563</td><td>local-declaration</td><td>지역 변수를 선언합니다: var dialog = new CValueInputDialog($&quot;{row.Id} Write Value&quot;, row.WriteValue, row.WriteInputType, 0, 0) { Owner = Window.GetWindow(this) };</td></tr>
-<tr><td>563</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: dialog = new CValueInputDialog($&quot;{row.Id} Write Value&quot;, row.WriteValue, row.WriteInputType, 0, 0) { Owner = Window.GetWindow(this) }</td></tr>
-<tr><td>565</td><td>assignment</td><td>값을 대상에 대입합니다: Owner = Window.GetWindow(this)</td></tr>
-<tr><td>565</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)</td></tr>
-<tr><td>567</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog()</td></tr>
-<tr><td>567</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: EnsureMelsecWriteInputUnlocked(e)</td></tr>
-<tr><td>567</td><td>if</td><td>조건에 따라 분기합니다: if (dialog.ShowDialog() == true &amp;&amp; EnsureMelsecWriteInputUnlocked(e))</td></tr>
-<tr><td>569</td><td>assignment</td><td>값을 대상에 대입합니다: row.WriteValue = dialog.ResultValue</td></tr>
+<tr><td>564</td><td>if</td><td>조건에 따라 분기합니다: if (sender is not Button { DataContext: ST_MONITOR_MELSEC_ROW row } || !row.CanWrite || row.UsesWriteSelection)</td></tr>
+<tr><td>566</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
+<tr><td>569</td><td>assignment</td><td>값을 대상에 대입합니다: e.Handled = true</td></tr>
+<tr><td>570</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: EnsureMelsecWriteInputUnlocked(e)</td></tr>
+<tr><td>570</td><td>if</td><td>조건에 따라 분기합니다: if (!EnsureMelsecWriteInputUnlocked(e))</td></tr>
+<tr><td>572</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
+<tr><td>575</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CValueInputDialog($&quot;{row.Id} Write Value&quot;, row.WriteValue, row.WriteInputType, 0, 0) { Owner = Window.GetWindow(this) }</td></tr>
+<tr><td>575</td><td>local-declaration</td><td>지역 변수를 선언합니다: var dialog = new CValueInputDialog($&quot;{row.Id} Write Value&quot;, row.WriteValue, row.WriteInputType, 0, 0) { Owner = Window.GetWindow(this) };</td></tr>
+<tr><td>575</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: dialog = new CValueInputDialog($&quot;{row.Id} Write Value&quot;, row.WriteValue, row.WriteInputType, 0, 0) { Owner = Window.GetWindow(this) }</td></tr>
+<tr><td>577</td><td>assignment</td><td>값을 대상에 대입합니다: Owner = Window.GetWindow(this)</td></tr>
+<tr><td>577</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)</td></tr>
+<tr><td>579</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog()</td></tr>
+<tr><td>579</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: EnsureMelsecWriteInputUnlocked(e)</td></tr>
+<tr><td>579</td><td>if</td><td>조건에 따라 분기합니다: if (dialog.ShowDialog() == true &amp;&amp; EnsureMelsecWriteInputUnlocked(e))</td></tr>
+<tr><td>581</td><td>assignment</td><td>값을 대상에 대입합니다: row.WriteValue = dialog.ResultValue</td></tr>
 </tbody></table>
 <p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
 <pre data-language="mermaid"><code>flowchart TD
  M[&quot;OpenMelsecWriteInput&quot;]
- N0[&quot;L552 if&quot;]
+ N0[&quot;L564 if&quot;]
  M --&gt;|포함| N0
- N1[&quot;L558 if&quot;]
+ N1[&quot;L570 if&quot;]
  M --&gt;|포함| N1
- N2[&quot;L567 if&quot;]
+ N2[&quot;L579 if&quot;]
  M --&gt;|포함| N2</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L573">MethodDeclaration <code>MelsecWriteSelectionPreviewInput</code> · L573–583</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L573-L583">Drilling.UI/Views/CMonitorView.xaml.cs:573–583</a></p>
+<h3 id="L585">MethodDeclaration <code>MelsecWriteSelectionPreviewInput</code> · L585–595</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L585-L595">Drilling.UI/Views/CMonitorView.xaml.cs:585–595</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CMonitorView.MelsecWriteSelectionPreviewInput(object, RoutedEventArgs)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1494,22 +1546,22 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>582</td><td>EnsureMelsecWriteInputUnlocked</td><td>resolved</td><td>bool Drilling.UI.Views.CMonitorView.EnsureMelsecWriteInputUnlocked(RoutedEventArgs) · Drilling.UI/Views/CMonitorView.xaml.cs:585</td></tr>
+<tr><td>594</td><td>EnsureMelsecWriteInputUnlocked</td><td>resolved</td><td>bool Drilling.UI.Views.CMonitorView.EnsureMelsecWriteInputUnlocked(RoutedEventArgs) · Drilling.UI/Views/CMonitorView.xaml.cs:597</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>576</td><td>if</td><td>조건에 따라 분기합니다: if (e is KeyEventArgs key &amp;&amp; key.Key is Key.Tab or Key.Escape or Key.LeftShift or Key.RightShift or Key.LeftCtrl or Key.RightCtrl or Key.LeftAlt or Key.RightAlt)</td></tr>
-<tr><td>579</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
-<tr><td>582</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: EnsureMelsecWriteInputUnlocked(e)</td></tr>
+<tr><td>588</td><td>if</td><td>조건에 따라 분기합니다: if (e is KeyEventArgs key &amp;&amp; key.Key is Key.Tab or Key.Escape or Key.LeftShift or Key.RightShift or Key.LeftCtrl or Key.RightCtrl or Key.LeftAlt or Key.RightAlt)</td></tr>
+<tr><td>591</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
+<tr><td>594</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: EnsureMelsecWriteInputUnlocked(e)</td></tr>
 </tbody></table>
 <p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
 <pre data-language="mermaid"><code>flowchart TD
  M[&quot;MelsecWriteSelectionPreviewInput&quot;]
- N0[&quot;L576 if&quot;]
+ N0[&quot;L588 if&quot;]
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L585">MethodDeclaration <code>EnsureMelsecWriteInputUnlocked</code> · L585–601</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L585-L601">Drilling.UI/Views/CMonitorView.xaml.cs:585–601</a></p>
+<h3 id="L597">MethodDeclaration <code>EnsureMelsecWriteInputUnlocked</code> · L597–613</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L597-L613">Drilling.UI/Views/CMonitorView.xaml.cs:597–613</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Views.CMonitorView.EnsureMelsecWriteInputUnlocked(RoutedEventArgs)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1522,35 +1574,35 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L558-L558">Drilling.UI/Views/CMonitorView.xaml.cs:558–558</a></td><td>EnsureMelsecWriteInputUnlocked</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L567-L567">Drilling.UI/Views/CMonitorView.xaml.cs:567–567</a></td><td>EnsureMelsecWriteInputUnlocked</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L582-L582">Drilling.UI/Views/CMonitorView.xaml.cs:582–582</a></td><td>EnsureMelsecWriteInputUnlocked</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L570-L570">Drilling.UI/Views/CMonitorView.xaml.cs:570–570</a></td><td>EnsureMelsecWriteInputUnlocked</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L579-L579">Drilling.UI/Views/CMonitorView.xaml.cs:579–579</a></td><td>EnsureMelsecWriteInputUnlocked</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L594-L594">Drilling.UI/Views/CMonitorView.xaml.cs:594–594</a></td><td>EnsureMelsecWriteInputUnlocked</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>587</td><td>GetMonitorMenu</td><td>resolved</td><td>Drilling.UI.Menu.Menus.CMenuMonitor? Drilling.UI.Views.CMonitorView.GetMonitorMenu() · Drilling.UI/Views/CMonitorView.xaml.cs:463</td></tr>
-<tr><td>596</td><td>CRecipeConfirmDialog.ShowWarning</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
-<tr><td>598</td><td>Window.GetWindow</td><td>unresolved</td><td>None</td></tr>
+<tr><td>599</td><td>GetMonitorMenu</td><td>resolved</td><td>Drilling.UI.Menu.Menus.CMenuMonitor? Drilling.UI.Views.CMonitorView.GetMonitorMenu() · Drilling.UI/Views/CMonitorView.xaml.cs:475</td></tr>
+<tr><td>608</td><td>CRecipeConfirmDialog.ShowWarning</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>610</td><td>Window.GetWindow</td><td>unresolved</td><td>None</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>587</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: GetMonitorMenu()</td></tr>
-<tr><td>587</td><td>local-declaration</td><td>지역 변수를 선언합니다: var monitor = GetMonitorMenu();</td></tr>
-<tr><td>587</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: monitor = GetMonitorMenu()</td></tr>
-<tr><td>588</td><td>if</td><td>조건에 따라 분기합니다: if (monitor?.IsMelsecWriteUnlocked == true)</td></tr>
-<tr><td>590</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return true;</td></tr>
-<tr><td>593</td><td>assignment</td><td>값을 대상에 대입합니다: e.Handled = true</td></tr>
-<tr><td>594</td><td>if</td><td>조건에 따라 분기합니다: if (monitor is not null)</td></tr>
-<tr><td>596</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowWarning(&quot;MELSEC WRITE LOCK&quot;, &quot;WRITE LOCK 상태에서는 값을 입력하거나 변경할 수 없습니다.\nWRITE UNLOCK 후 다시 입력해 주세요.&quot;, Window.GetWindow(this))</td></tr>
-<tr><td>598</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)</td></tr>
-<tr><td>600</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return false;</td></tr>
+<tr><td>599</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: GetMonitorMenu()</td></tr>
+<tr><td>599</td><td>local-declaration</td><td>지역 변수를 선언합니다: var monitor = GetMonitorMenu();</td></tr>
+<tr><td>599</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: monitor = GetMonitorMenu()</td></tr>
+<tr><td>600</td><td>if</td><td>조건에 따라 분기합니다: if (monitor?.IsMelsecWriteUnlocked == true)</td></tr>
+<tr><td>602</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return true;</td></tr>
+<tr><td>605</td><td>assignment</td><td>값을 대상에 대입합니다: e.Handled = true</td></tr>
+<tr><td>606</td><td>if</td><td>조건에 따라 분기합니다: if (monitor is not null)</td></tr>
+<tr><td>608</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowWarning(&quot;MELSEC WRITE LOCK&quot;, &quot;WRITE LOCK 상태에서는 값을 입력하거나 변경할 수 없습니다.\nWRITE UNLOCK 후 다시 입력해 주세요.&quot;, Window.GetWindow(this))</td></tr>
+<tr><td>610</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)</td></tr>
+<tr><td>612</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return false;</td></tr>
 </tbody></table>
 <p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
 <pre data-language="mermaid"><code>flowchart TD
  M[&quot;EnsureMelsecWriteInputUnlocked&quot;]
- N0[&quot;L588 if&quot;]
+ N0[&quot;L600 if&quot;]
  M --&gt;|포함| N0
- N1[&quot;L594 if&quot;]
+ N1[&quot;L606 if&quot;]
  M --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h2>구문·바인딩 한계</h2>

@@ -1,0 +1,245 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: Drilling.Common/Recipe/CManualShiftOffsetState.cs
+Commit: c685e8bb1d4a6561222c2760cabffde8882a1e21
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System;
+L000001 | using System; ⟦EOL⟧
+// 해설 L2: 네임스페이스 또는 자원 사용 선언입니다: using System.Collections.Generic;
+L000002 | using System.Collections.Generic; ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using System.Globalization;
+L000003 | using System.Globalization; ⟦EOL⟧
+L000004 |  ⟦EOL⟧
+// 해설 L5: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.Common.Recipe;
+L000005 | namespace Drilling.Common.Recipe; ⟦EOL⟧
+L000006 |  ⟦EOL⟧
+// 해설 L7: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000007 | /// <summary>One frozen, logical Shift request in mm; Total is relative to the recipe origin.</summary> ⟦EOL⟧
+// 해설 L8: 타입의 구조/상속 선언입니다: public sealed record ST_MANUAL_SHIFT_OFFSET_RUN(
+L000008 | public sealed record ST_MANUAL_SHIFT_OFFSET_RUN( ⟦EOL⟧
+// 해설 L9: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000009 |     Guid RunId, ⟦EOL⟧
+// 해설 L10: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000010 |     string RecipeId, ⟦EOL⟧
+// 해설 L11: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000011 |     bool IsRelative, ⟦EOL⟧
+// 해설 L12: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000012 |     double InputX, ⟦EOL⟧
+// 해설 L13: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000013 |     double InputY, ⟦EOL⟧
+// 해설 L14: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000014 |     double BaseX, ⟦EOL⟧
+// 해설 L15: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000015 |     double BaseY, ⟦EOL⟧
+// 해설 L16: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000016 |     double TotalX, ⟦EOL⟧
+// 해설 L17: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000017 |     double TotalY); ⟦EOL⟧
+L000018 |  ⟦EOL⟧
+// 해설 L19: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000019 | /// <summary>App-memory totals per recipe, with one pending machining request across all recipes.</summary> ⟦EOL⟧
+// 해설 L20: 타입의 구조/상속 선언입니다: public sealed class CManualShiftOffsetState
+L000020 | public sealed class CManualShiftOffsetState ⟦EOL⟧
+// 해설 L21: 구문 블록 경계입니다.
+L000021 | { ⟦EOL⟧
+// 해설 L22: 변수의 초기값을 지정합니다: RunIdParameter = "MANUAL_SHIFT_RUN_ID"
+L000022 |     public const string RunIdParameter = "MANUAL_SHIFT_RUN_ID"; ⟦EOL⟧
+// 해설 L23: 함수·델리게이트 또는 객체 생성자를 호출합니다: new() / 변수의 초기값을 지정합니다: _sync = new()
+L000023 |     private readonly object _sync = new(); ⟦EOL⟧
+// 해설 L24: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(StringComparer.OrdinalIgnoreCase) / 변수의 초기값을 지정합니다: _totals = new(StringComparer.OrdinalIgnoreCase)
+L000024 |     private readonly Dictionary<string, (double X, double Y)> _totals = new(StringComparer.OrdinalIgnoreCase); ⟦EOL⟧
+// 해설 L25: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Recipe.ST_MANUAL_SHIFT_OFFSET_RUN? Drilling.Common.Recipe.CManualShiftOffsetState._pending
+L000025 |     private ST_MANUAL_SHIFT_OFFSET_RUN? _pending; ⟦EOL⟧
+L000026 |  ⟦EOL⟧
+// 해설 L27: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Recipe.CManualShiftOffsetState.IsPending
+L000027 |     public bool IsPending ⟦EOL⟧
+// 해설 L28: 구문 블록 경계입니다 · 소속 IsPending.
+L000028 |     { ⟦EOL⟧
+// 해설 L29: 공유 상태의 임계 구역에 진입합니다: lock (_sync) / 호출자에게 값 또는 제어를 반환합니다: return _pending is not null;
+L000029 |         get { lock (_sync) return _pending is not null; } ⟦EOL⟧
+// 해설 L30: 구문 블록 경계입니다 · 소속 IsPending.
+L000030 |     } ⟦EOL⟧
+L000031 |  ⟦EOL⟧
+// 해설 L32: 선언·서명/매개변수·접근 조건입니다 · (double X, double Y) Drilling.Common.Recipe.CManualShiftOffsetState.GetTotal(string)
+L000032 |     public (double X, double Y) GetTotal(string recipeId) ⟦EOL⟧
+// 해설 L33: 구문 블록 경계입니다 · 소속 GetTotal.
+L000033 |     { ⟦EOL⟧
+// 해설 L34: 공유 상태의 임계 구역에 진입합니다: lock (_sync)
+L000034 |         lock (_sync) ⟦EOL⟧
+// 해설 L35: 구문 블록 경계입니다 · 소속 GetTotal.
+L000035 |         { ⟦EOL⟧
+// 해설 L36: 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeRecipeId(recipeId) / 지역 변수를 선언합니다: var key = NormalizeRecipeId(recipeId); / 변수의 초기값을 지정합니다: key = NormalizeRecipeId(recipeId)
+L000036 |             var key = NormalizeRecipeId(recipeId); ⟦EOL⟧
+// 해설 L37: 함수·델리게이트 또는 객체 생성자를 호출합니다: _totals.TryGetValue(key, out var total) / 조건에 따라 결과식을 선택합니다: _totals.TryGetValue(key, out var total) ? total : (0.0, 0.0) / 호출자에게 값 또는 제어를 반환합니다: return _totals.TryGetValue(key, out var total) ? total : (0.0, 0.0);
+L000037 |             return _totals.TryGetValue(key, out var total) ? total : (0.0, 0.0); ⟦EOL⟧
+// 해설 L38: 구문 블록 경계입니다 · 소속 GetTotal.
+L000038 |         } ⟦EOL⟧
+// 해설 L39: 구문 블록 경계입니다 · 소속 GetTotal.
+L000039 |     } ⟦EOL⟧
+L000040 |  ⟦EOL⟧
+// 해설 L41: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000041 |     /// <summary>Read-only preview of committed totals. It does not reserve or consume a run.</summary> ⟦EOL⟧
+// 해설 L42: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Recipe.ST_MANUAL_SHIFT_OFFSET_RUN Drilling.Common.Recipe.CManualShiftOffsetState.Preview(string, bool, double, double)
+L000042 |     public ST_MANUAL_SHIFT_OFFSET_RUN Preview(string recipeId, bool relative, double inputX, double inputY) ⟦EOL⟧
+// 해설 L43: 구문 블록 경계입니다 · 소속 Preview.
+L000043 |     { ⟦EOL⟧
+// 해설 L44: 공유 상태의 임계 구역에 진입합니다: lock (_sync)
+L000044 |         lock (_sync) ⟦EOL⟧
+// 해설 L45: 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateRun(Guid.Empty, recipeId, relative, inputX, inputY) / 호출자에게 값 또는 제어를 반환합니다: return CreateRun(Guid.Empty, recipeId, relative, inputX, inputY);
+L000045 |             return CreateRun(Guid.Empty, recipeId, relative, inputX, inputY); ⟦EOL⟧
+// 해설 L46: 구문 블록 경계입니다 · 소속 Preview.
+L000046 |     } ⟦EOL⟧
+L000047 |  ⟦EOL⟧
+// 해설 L48: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Recipe.ST_MANUAL_SHIFT_OFFSET_RUN Drilling.Common.Recipe.CManualShiftOffsetState.Begin(string, bool, double, double)
+L000048 |     public ST_MANUAL_SHIFT_OFFSET_RUN Begin(string recipeId, bool relative, double inputX, double inputY) ⟦EOL⟧
+// 해설 L49: 구문 블록 경계입니다 · 소속 Begin.
+L000049 |     { ⟦EOL⟧
+// 해설 L50: 공유 상태의 임계 구역에 진입합니다: lock (_sync)
+L000050 |         lock (_sync) ⟦EOL⟧
+// 해설 L51: 구문 블록 경계입니다 · 소속 Begin.
+L000051 |         { ⟦EOL⟧
+// 해설 L52: 조건에 따라 분기합니다: if (_pending is not null)
+L000052 |             if (_pending is not null) ⟦EOL⟧
+// 해설 L53: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("A manual Shift request is already pending.") / 예외를 발생/전달합니다: throw new InvalidOperationException("A manual Shift request is already pending.");
+L000053 |                 throw new InvalidOperationException("A manual Shift request is already pending."); ⟦EOL⟧
+L000054 |  ⟦EOL⟧
+// 해설 L55: 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateRun(Guid.NewGuid(), recipeId, relative, inputX, inputY) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Guid.NewGuid() / 지역 변수를 선언합니다: var run = CreateRun(Guid.NewGuid(), recipeId, relative, inputX, inputY); / 변수의 초기값을 지정합니다: run = CreateRun(Guid.NewGuid(), recipeId, relative, inputX, inputY)
+L000055 |             var run = CreateRun(Guid.NewGuid(), recipeId, relative, inputX, inputY); ⟦EOL⟧
+// 해설 L56: 값을 대상에 대입합니다: _pending = run
+L000056 |             _pending = run; ⟦EOL⟧
+// 해설 L57: 호출자에게 값 또는 제어를 반환합니다: return run;
+L000057 |             return run; ⟦EOL⟧
+// 해설 L58: 구문 블록 경계입니다 · 소속 Begin.
+L000058 |         } ⟦EOL⟧
+// 해설 L59: 구문 블록 경계입니다 · 소속 Begin.
+L000059 |     } ⟦EOL⟧
+L000060 |  ⟦EOL⟧
+// 해설 L61: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000061 |     /// <summary>Commit only after successful machining. A stale or altered request cannot commit.</summary> ⟦EOL⟧
+// 해설 L62: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Recipe.CManualShiftOffsetState.Commit(Drilling.Common.Recipe.ST_MANUAL_SHIFT_OFFSET_RUN)
+L000062 |     public bool Commit(ST_MANUAL_SHIFT_OFFSET_RUN run) ⟦EOL⟧
+// 해설 L63: 구문 블록 경계입니다 · 소속 Commit.
+L000063 |     { ⟦EOL⟧
+// 해설 L64: 공유 상태의 임계 구역에 진입합니다: lock (_sync)
+L000064 |         lock (_sync) ⟦EOL⟧
+// 해설 L65: 구문 블록 경계입니다 · 소속 Commit.
+L000065 |         { ⟦EOL⟧
+// 해설 L66: 함수·델리게이트 또는 객체 생성자를 호출합니다: MatchesPending(run) / 조건에 따라 분기합니다: if (!MatchesPending(run)) / 호출자에게 값 또는 제어를 반환합니다: return false;
+L000066 |             if (!MatchesPending(run)) return false; ⟦EOL⟧
+// 해설 L67: 지역 변수를 선언합니다: var accepted = _pending!; / 변수의 초기값을 지정합니다: accepted = _pending!
+L000067 |             var accepted = _pending!; ⟦EOL⟧
+// 해설 L68: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000068 |             // Store the frozen, serialized total; adding Input again here would double-apply REL. ⟦EOL⟧
+// 해설 L69: 값을 대상에 대입합니다: _totals[accepted.RecipeId] = (accepted.TotalX, accepted.TotalY)
+L000069 |             _totals[accepted.RecipeId] = (accepted.TotalX, accepted.TotalY); ⟦EOL⟧
+// 해설 L70: 값을 대상에 대입합니다: _pending = null
+L000070 |             _pending = null; ⟦EOL⟧
+// 해설 L71: 호출자에게 값 또는 제어를 반환합니다: return true;
+L000071 |             return true; ⟦EOL⟧
+// 해설 L72: 구문 블록 경계입니다 · 소속 Commit.
+L000072 |         } ⟦EOL⟧
+// 해설 L73: 구문 블록 경계입니다 · 소속 Commit.
+L000073 |     } ⟦EOL⟧
+L000074 |  ⟦EOL⟧
+// 해설 L75: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000075 |     /// <summary>Release a cancelled/failed request without advancing its committed total.</summary> ⟦EOL⟧
+// 해설 L76: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Recipe.CManualShiftOffsetState.Cancel(Drilling.Common.Recipe.ST_MANUAL_SHIFT_OFFSET_RUN)
+L000076 |     public bool Cancel(ST_MANUAL_SHIFT_OFFSET_RUN run) ⟦EOL⟧
+// 해설 L77: 구문 블록 경계입니다 · 소속 Cancel.
+L000077 |     { ⟦EOL⟧
+// 해설 L78: 공유 상태의 임계 구역에 진입합니다: lock (_sync)
+L000078 |         lock (_sync) ⟦EOL⟧
+// 해설 L79: 구문 블록 경계입니다 · 소속 Cancel.
+L000079 |         { ⟦EOL⟧
+// 해설 L80: 함수·델리게이트 또는 객체 생성자를 호출합니다: MatchesPending(run) / 조건에 따라 분기합니다: if (!MatchesPending(run)) / 호출자에게 값 또는 제어를 반환합니다: return false;
+L000080 |             if (!MatchesPending(run)) return false; ⟦EOL⟧
+// 해설 L81: 값을 대상에 대입합니다: _pending = null
+L000081 |             _pending = null; ⟦EOL⟧
+// 해설 L82: 호출자에게 값 또는 제어를 반환합니다: return true;
+L000082 |             return true; ⟦EOL⟧
+// 해설 L83: 구문 블록 경계입니다 · 소속 Cancel.
+L000083 |         } ⟦EOL⟧
+// 해설 L84: 구문 블록 경계입니다 · 소속 Cancel.
+L000084 |     } ⟦EOL⟧
+L000085 |  ⟦EOL⟧
+// 해설 L86: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Recipe.ST_MANUAL_SHIFT_OFFSET_RUN Drilling.Common.Recipe.CManualShiftOffsetState.CreateRun(System.Guid, string, bool, double, double)
+L000086 |     private ST_MANUAL_SHIFT_OFFSET_RUN CreateRun(Guid id, string recipeId, bool relative, double inputX, double inputY) ⟦EOL⟧
+// 해설 L87: 구문 블록 경계입니다 · 소속 CreateRun.
+L000087 |     { ⟦EOL⟧
+// 해설 L88: 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeRecipeId(recipeId) / 지역 변수를 선언합니다: var key = NormalizeRecipeId(recipeId); / 변수의 초기값을 지정합니다: key = NormalizeRecipeId(recipeId)
+L000088 |         var key = NormalizeRecipeId(recipeId); ⟦EOL⟧
+// 해설 L89: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(inputX) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentOutOfRangeException(nameof(inputX), "Shift X must be finite.") / 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(inputX) / 조건에 따라 분기합니다: if (!double.IsFinite(inputX)) / 예외를 발생/전달합니다: throw new ArgumentOutOfRangeException(nameof(inputX), "Shift X must be finite.");
+L000089 |         if (!double.IsFinite(inputX)) throw new ArgumentOutOfRangeException(nameof(inputX), "Shift X must be finite."); ⟦EOL⟧
+// 해설 L90: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(inputY) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentOutOfRangeException(nameof(inputY), "Shift Y must be finite.") / 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(inputY) / 조건에 따라 분기합니다: if (!double.IsFinite(inputY)) / 예외를 발생/전달합니다: throw new ArgumentOutOfRangeException(nameof(inputY), "Shift Y must be finite.");
+L000090 |         if (!double.IsFinite(inputY)) throw new ArgumentOutOfRangeException(nameof(inputY), "Shift Y must be finite."); ⟦EOL⟧
+L000091 |  ⟦EOL⟧
+// 해설 L92: 함수·델리게이트 또는 객체 생성자를 호출합니다: _totals.TryGetValue(key, out var total) / 조건에 따라 결과식을 선택합니다: _totals.TryGetValue(key, out var total) ? total : (X: 0.0, Y: 0.0) / 지역 변수를 선언합니다: var basis = _totals.TryGetValue(key, out var total) ? total : (X: 0.0, Y: 0.0); / 변수의 초기값을 지정합니다: basis = _totals.TryGetValue(key, out var total) ? total : (X: 0.0, Y: 0.0)
+L000092 |         var basis = _totals.TryGetValue(key, out var total) ? total : (X: 0.0, Y: 0.0); ⟦EOL⟧
+// 해설 L93: 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeTotal(relative ? basis.X + inputX : inputX) / 조건에 따라 결과식을 선택합니다: relative ? basis.X + inputX : inputX / 지역 변수를 선언합니다: var totalX = NormalizeTotal(relative ? basis.X + inputX : inputX); / 변수의 초기값을 지정합니다: totalX = NormalizeTotal(relative ? basis.X + inputX : inputX)
+L000093 |         var totalX = NormalizeTotal(relative ? basis.X + inputX : inputX); ⟦EOL⟧
+// 해설 L94: 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeTotal(relative ? basis.Y + inputY : inputY) / 조건에 따라 결과식을 선택합니다: relative ? basis.Y + inputY : inputY / 지역 변수를 선언합니다: var totalY = NormalizeTotal(relative ? basis.Y + inputY : inputY); / 변수의 초기값을 지정합니다: totalY = NormalizeTotal(relative ? basis.Y + inputY : inputY)
+L000094 |         var totalY = NormalizeTotal(relative ? basis.Y + inputY : inputY); ⟦EOL⟧
+// 해설 L95: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(id, key, relative, inputX, inputY, basis.X, basis.Y, totalX, totalY) / 호출자에게 값 또는 제어를 반환합니다: return new(id, key, relative, inputX, inputY, basis.X, basis.Y, totalX, totalY);
+L000095 |         return new(id, key, relative, inputX, inputY, basis.X, basis.Y, totalX, totalY); ⟦EOL⟧
+// 해설 L96: 구문 블록 경계입니다 · 소속 CreateRun.
+L000096 |     } ⟦EOL⟧
+L000097 |  ⟦EOL⟧
+// 해설 L98: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Recipe.CManualShiftOffsetState.NormalizeRecipeId(string)
+L000098 |     private static string NormalizeRecipeId(string recipeId) ⟦EOL⟧
+// 해설 L99: 구문 블록 경계입니다 · 소속 NormalizeRecipeId.
+L000099 |     { ⟦EOL⟧
+// 해설 L100: 함수·델리게이트 또는 객체 생성자를 호출합니다: .Trim() / 지역 변수를 선언합니다: var key = recipeId?.Trim(); / 변수의 초기값을 지정합니다: key = recipeId?.Trim()
+L000100 |         var key = recipeId?.Trim(); ⟦EOL⟧
+// 해설 L101: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrEmpty(key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentException("Recipe ID is required.", nameof(recipeId)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(recipeId) / 조건에 따라 분기합니다: if (string.IsNullOrEmpty(key)) / 예외를 발생/전달합니다: throw new ArgumentException("Recipe ID is required.", nameof(recipeId));
+L000101 |         if (string.IsNullOrEmpty(key)) throw new ArgumentException("Recipe ID is required.", nameof(recipeId)); ⟦EOL⟧
+// 해설 L102: 호출자에게 값 또는 제어를 반환합니다: return key;
+L000102 |         return key; ⟦EOL⟧
+// 해설 L103: 구문 블록 경계입니다 · 소속 NormalizeRecipeId.
+L000103 |     } ⟦EOL⟧
+L000104 |  ⟦EOL⟧
+// 해설 L105: 선언·서명/매개변수·접근 조건입니다 · double Drilling.Common.Recipe.CManualShiftOffsetState.NormalizeTotal(double)
+L000105 |     private static double NormalizeTotal(double value) ⟦EOL⟧
+// 해설 L106: 구문 블록 경계입니다 · 소속 NormalizeTotal.
+L000106 |     { ⟦EOL⟧
+// 해설 L107: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(value) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentOutOfRangeException(nameof(value), "Total Shift must be finite.") / 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(value) / 조건에 따라 분기합니다: if (!double.IsFinite(value)) / 예외를 발생/전달합니다: throw new ArgumentOutOfRangeException(nameof(value), "Total Shift must be finite.");
+L000107 |         if (!double.IsFinite(value)) throw new ArgumentOutOfRangeException(nameof(value), "Total Shift must be finite."); ⟦EOL⟧
+// 해설 L108: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000108 |         // Match the existing SHIFT_OFFSET_X/Y request serialization, rather than a different rounding rule. ⟦EOL⟧
+// 해설 L109: 함수·델리게이트 또는 객체 생성자를 호출합니다: value.ToString("0.000000", CultureInfo.InvariantCulture) / 지역 변수를 선언합니다: var text = value.ToString("0.000000", CultureInfo.InvariantCulture); / 변수의 초기값을 지정합니다: text = value.ToString("0.000000", CultureInfo.InvariantCulture)
+L000109 |         var text = value.ToString("0.000000", CultureInfo.InvariantCulture); ⟦EOL⟧
+// 해설 L110: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out var normalized) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(normalized) / 조건에 따라 분기합니다: if (!double.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out var normalized) || !double.IsFinite(normalized))
+L000110 |         if (!double.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out var normalized) || !double.IsFinite(normalized)) ⟦EOL⟧
+// 해설 L111: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentOutOfRangeException(nameof(value), "Serialized total Shift must be finite.") / 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(value) / 예외를 발생/전달합니다: throw new ArgumentOutOfRangeException(nameof(value), "Serialized total Shift must be finite.");
+L000111 |             throw new ArgumentOutOfRangeException(nameof(value), "Serialized total Shift must be finite."); ⟦EOL⟧
+// 해설 L112: 호출자에게 값 또는 제어를 반환합니다: return normalized;
+L000112 |         return normalized; ⟦EOL⟧
+// 해설 L113: 구문 블록 경계입니다 · 소속 NormalizeTotal.
+L000113 |     } ⟦EOL⟧
+L000114 |  ⟦EOL⟧
+// 해설 L115: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Recipe.CManualShiftOffsetState.MatchesPending(Drilling.Common.Recipe.ST_MANUAL_SHIFT_OFFSET_RUN?)
+L000115 |     private bool MatchesPending(ST_MANUAL_SHIFT_OFFSET_RUN? run) ⟦EOL⟧
+// 해설 L116: 구문 블록 경계입니다 · 소속 MatchesPending.
+L000116 |     { ⟦EOL⟧
+// 해설 L117: 지역 변수를 선언합니다: var expected = _pending; / 변수의 초기값을 지정합니다: expected = _pending
+L000117 |         var expected = _pending; ⟦EOL⟧
+// 해설 L118: 호출자에게 값 또는 제어를 반환합니다: return expected is not null && run is not null && run.RunId != Guid.Empty && run.RunId == expected.RunId && string.Equals(run.RecipeId, expected.RecipeId, StringComparison.Ordinal) && run.IsRelative == expected.IsRelative && SameB
+L000118 |         return expected is not null && run is not null && run.RunId != Guid.Empty ⟦EOL⟧
+// 해설 L119: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Recipe.CManualShiftOffsetState.MatchesPending(Drilling.Common.Recipe.ST_MANUAL_SHIFT_OFFSET_RUN?)
+L000119 |             && run.RunId == expected.RunId ⟦EOL⟧
+// 해설 L120: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Equals(run.RecipeId, expected.RecipeId, StringComparison.Ordinal)
+L000120 |             && string.Equals(run.RecipeId, expected.RecipeId, StringComparison.Ordinal) ⟦EOL⟧
+// 해설 L121: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Recipe.CManualShiftOffsetState.MatchesPending(Drilling.Common.Recipe.ST_MANUAL_SHIFT_OFFSET_RUN?)
+L000121 |             && run.IsRelative == expected.IsRelative ⟦EOL⟧
+// 해설 L122: 함수·델리게이트 또는 객체 생성자를 호출합니다: SameBits(run.InputX, expected.InputX) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SameBits(run.InputY, expected.InputY)
+L000122 |             && SameBits(run.InputX, expected.InputX) && SameBits(run.InputY, expected.InputY) ⟦EOL⟧
+// 해설 L123: 함수·델리게이트 또는 객체 생성자를 호출합니다: SameBits(run.BaseX, expected.BaseX) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SameBits(run.BaseY, expected.BaseY)
+L000123 |             && SameBits(run.BaseX, expected.BaseX) && SameBits(run.BaseY, expected.BaseY) ⟦EOL⟧
+// 해설 L124: 함수·델리게이트 또는 객체 생성자를 호출합니다: SameBits(run.TotalX, expected.TotalX) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SameBits(run.TotalY, expected.TotalY)
+L000124 |             && SameBits(run.TotalX, expected.TotalX) && SameBits(run.TotalY, expected.TotalY); ⟦EOL⟧
+// 해설 L125: 구문 블록 경계입니다 · 소속 MatchesPending.
+L000125 |     } ⟦EOL⟧
+L000126 |  ⟦EOL⟧
+// 해설 L127: 함수·델리게이트 또는 객체 생성자를 호출합니다: BitConverter.DoubleToInt64Bits(left) / 함수·델리게이트 또는 객체 생성자를 호출합니다: BitConverter.DoubleToInt64Bits(right)
+L000127 |     private static bool SameBits(double left, double right) => BitConverter.DoubleToInt64Bits(left) == BitConverter.DoubleToInt64Bits(right); ⟦EOL⟧
+// 해설 L128: 구문 블록 경계입니다.
+L000128 | } ⟦EOL⟧

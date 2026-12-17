@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
-| 원본 SHA256 | ea8a53ba31ba60168205bdf115d46ce9515e5e2975f8836af0ec73ef95dcd5e2 |
+| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
+| 원본 SHA256 | 2e3987634b3afa57f2ff544a7cbd094306797f8bc8c6fc4a52d3ce51a3e7ff12 |
 | 파일 분류 | code |
-| 원본 크기/행 | 11,431 bytes / 276 physical lines |
+| 원본 크기/행 | 12,877 bytes / 306 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -23,8 +23,8 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | --- | --- | --- | --- |
 | EN_DEFAULT_RESTART_CHOICE | EnumDeclaration | 8–8 | EN_DEFAULT_RESTART_CHOICE |
 | EN_GLASS_DATA_SOURCE_CHOICE | EnumDeclaration | 9–9 | EN_GLASS_DATA_SOURCE_CHOICE |
-| CRecipeConfirmDialog | ClassDeclaration | 11–269 | CRecipeConfirmDialog: Window |
-| EN_REVIEW_RESUME_CHOICE | EnumDeclaration | 271–276 | EN_REVIEW_RESUME_CHOICE |
+| CRecipeConfirmDialog | ClassDeclaration | 11–299 | CRecipeConfirmDialog: Window |
+| EN_REVIEW_RESUME_CHOICE | EnumDeclaration | 301–306 | EN_REVIEW_RESUME_CHOICE |
 
 ## 멤버 빠른 목록
 
@@ -48,29 +48,31 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | CreateRecipeFolderRename | MethodDeclaration | L104–115 | Drilling.UI.Popup.CRecipeConfirmDialog Drilling.UI.Popup.CRecipeConfirmDialog.CreateRecipeFolderRename(string, string) |
 | ShowRecipeFolderDelete | MethodDeclaration | L117–117 | bool Drilling.UI.Popup.CRecipeConfirmDialog.ShowRecipeFolderDelete(string, string) |
 | ShowRecipeFolderAction | MethodDeclaration | L118–126 | bool Drilling.UI.Popup.CRecipeConfirmDialog.ShowRecipeFolderAction(string, string, string, bool) |
-| ShowCompletion | MethodDeclaration | L128–131 | void Drilling.UI.Popup.CRecipeConfirmDialog.ShowCompletion(string, string, Window?) |
-| ShowWarning | MethodDeclaration | L133–136 | void Drilling.UI.Popup.CRecipeConfirmDialog.ShowWarning(string, string, Window?) |
-| ShowReviewResumeChoice | MethodDeclaration | L138–152 | Drilling.UI.Popup.EN_REVIEW_RESUME_CHOICE Drilling.UI.Popup.CRecipeConfirmDialog.ShowReviewResumeChoice(string) |
-| ShowFineRetryChoice | MethodDeclaration | L154–159 | Drilling.UI.Popup.EN_REVIEW_RESUME_CHOICE Drilling.UI.Popup.CRecipeConfirmDialog.ShowFineRetryChoice(string) |
-| ShowDefaultRestartChoice | MethodDeclaration | L161–166 | Drilling.UI.Popup.EN_DEFAULT_RESTART_CHOICE Drilling.UI.Popup.CRecipeConfirmDialog.ShowDefaultRestartChoice(string) |
-| CreateDefaultRestartChoice | MethodDeclaration | L168–178 | Drilling.UI.Popup.CRecipeConfirmDialog Drilling.UI.Popup.CRecipeConfirmDialog.CreateDefaultRestartChoice(string) |
-| CreateFineRetryChoice | MethodDeclaration | L180–188 | Drilling.UI.Popup.CRecipeConfirmDialog Drilling.UI.Popup.CRecipeConfirmDialog.CreateFineRetryChoice(string) |
-| ShowMessage | MethodDeclaration | L190–199 | void Drilling.UI.Popup.CRecipeConfirmDialog.ShowMessage(string, string, bool, Window?) |
-| CreateOffsetApplyConfirmation | MethodDeclaration | L201–224 | Drilling.UI.Popup.CRecipeConfirmDialog Drilling.UI.Popup.CRecipeConfirmDialog.CreateOffsetApplyConfirmation(string, bool) |
-| .ctor | ConstructorDeclaration | L226–241 | Drilling.UI.Popup.CRecipeConfirmDialog.CRecipeConfirmDialog(string, string, string, bool) |
-| OnKeyDown | MethodDeclaration | L243–251 | void Drilling.UI.Popup.CRecipeConfirmDialog.OnKeyDown(KeyEventArgs) |
-| OnConfirmClicked | MethodDeclaration | L253–256 | void Drilling.UI.Popup.CRecipeConfirmDialog.OnConfirmClicked(object, RoutedEventArgs) |
-| OnCancelClicked | MethodDeclaration | L258–262 | void Drilling.UI.Popup.CRecipeConfirmDialog.OnCancelClicked(object, RoutedEventArgs) |
-| OnAbortClicked | MethodDeclaration | L264–268 | void Drilling.UI.Popup.CRecipeConfirmDialog.OnAbortClicked(object, RoutedEventArgs) |
-| Cancel | EnumMemberDeclaration | L273–273 | Drilling.UI.Popup.EN_REVIEW_RESUME_CHOICE.Cancel |
-| Resume | EnumMemberDeclaration | L274–274 | Drilling.UI.Popup.EN_REVIEW_RESUME_CHOICE.Resume |
-| Restart | EnumMemberDeclaration | L275–275 | Drilling.UI.Popup.EN_REVIEW_RESUME_CHOICE.Restart |
+| PostPowerLogWarning | MethodDeclaration | L129–143 | void Drilling.UI.Popup.CRecipeConfirmDialog.PostPowerLogWarning(string) |
+| ShowCompletion | MethodDeclaration | L145–148 | void Drilling.UI.Popup.CRecipeConfirmDialog.ShowCompletion(string, string, Window?) |
+| ShowWarning | MethodDeclaration | L150–153 | void Drilling.UI.Popup.CRecipeConfirmDialog.ShowWarning(string, string, Window?) |
+| ShowStartupFailure | MethodDeclaration | L155–166 | void Drilling.UI.Popup.CRecipeConfirmDialog.ShowStartupFailure(string, System.Action) |
+| ShowReviewResumeChoice | MethodDeclaration | L168–182 | Drilling.UI.Popup.EN_REVIEW_RESUME_CHOICE Drilling.UI.Popup.CRecipeConfirmDialog.ShowReviewResumeChoice(string) |
+| ShowFineRetryChoice | MethodDeclaration | L184–189 | Drilling.UI.Popup.EN_REVIEW_RESUME_CHOICE Drilling.UI.Popup.CRecipeConfirmDialog.ShowFineRetryChoice(string) |
+| ShowDefaultRestartChoice | MethodDeclaration | L191–196 | Drilling.UI.Popup.EN_DEFAULT_RESTART_CHOICE Drilling.UI.Popup.CRecipeConfirmDialog.ShowDefaultRestartChoice(string) |
+| CreateDefaultRestartChoice | MethodDeclaration | L198–208 | Drilling.UI.Popup.CRecipeConfirmDialog Drilling.UI.Popup.CRecipeConfirmDialog.CreateDefaultRestartChoice(string) |
+| CreateFineRetryChoice | MethodDeclaration | L210–218 | Drilling.UI.Popup.CRecipeConfirmDialog Drilling.UI.Popup.CRecipeConfirmDialog.CreateFineRetryChoice(string) |
+| ShowMessage | MethodDeclaration | L220–229 | void Drilling.UI.Popup.CRecipeConfirmDialog.ShowMessage(string, string, bool, Window?) |
+| CreateOffsetApplyConfirmation | MethodDeclaration | L231–254 | Drilling.UI.Popup.CRecipeConfirmDialog Drilling.UI.Popup.CRecipeConfirmDialog.CreateOffsetApplyConfirmation(string, bool) |
+| .ctor | ConstructorDeclaration | L256–271 | Drilling.UI.Popup.CRecipeConfirmDialog.CRecipeConfirmDialog(string, string, string, bool) |
+| OnKeyDown | MethodDeclaration | L273–281 | void Drilling.UI.Popup.CRecipeConfirmDialog.OnKeyDown(KeyEventArgs) |
+| OnConfirmClicked | MethodDeclaration | L283–286 | void Drilling.UI.Popup.CRecipeConfirmDialog.OnConfirmClicked(object, RoutedEventArgs) |
+| OnCancelClicked | MethodDeclaration | L288–292 | void Drilling.UI.Popup.CRecipeConfirmDialog.OnCancelClicked(object, RoutedEventArgs) |
+| OnAbortClicked | MethodDeclaration | L294–298 | void Drilling.UI.Popup.CRecipeConfirmDialog.OnAbortClicked(object, RoutedEventArgs) |
+| Cancel | EnumMemberDeclaration | L303–303 | Drilling.UI.Popup.EN_REVIEW_RESUME_CHOICE.Cancel |
+| Resume | EnumMemberDeclaration | L304–304 | Drilling.UI.Popup.EN_REVIEW_RESUME_CHOICE.Resume |
+| Restart | EnumMemberDeclaration | L305–305 | Drilling.UI.Popup.EN_REVIEW_RESUME_CHOICE.Restart |
 
 ## 멤버별 상세 계약·호출·처리 해설
 
 ### EnumMemberDeclaration `Cancel` · L8–8
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:8–8](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L8-L8)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:8–8](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L8-L8)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -85,7 +87,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### EnumMemberDeclaration `AllFromStart` · L8–8
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:8–8](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L8-L8)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:8–8](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L8-L8)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -100,7 +102,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### EnumMemberDeclaration `InspectionFromStart` · L8–8
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:8–8](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L8-L8)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:8–8](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L8-L8)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -115,7 +117,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### EnumMemberDeclaration `Cancel` · L9–9
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L9-L9)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L9-L9)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -130,7 +132,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### EnumMemberDeclaration `Dummy` · L9–9
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L9-L9)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L9-L9)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -145,7 +147,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### EnumMemberDeclaration `StagePcData` · L9–9
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L9-L9)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L9-L9)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -160,7 +162,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_alternateSelected` · L13–13
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L13-L13)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -175,7 +177,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `ShowConfirmation` · L14–21
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:14–21](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L14-L21)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:14–21](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L14-L21)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -217,7 +219,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `ShowReinspectionBeamChoice` · L23–27
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:23–27](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L23-L27)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:23–27](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L23-L27)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -257,7 +259,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `CreateReinspectionBeamChoice` · L29–41
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:29–41](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L29-L41)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:29–41](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L29-L41)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -312,7 +314,7 @@ flowchart TD
 
 ### MethodDeclaration `ShowDuplicateOffsetConfirmation` · L43–52
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:43–52](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L43-L52)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:43–52](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L43-L52)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -357,7 +359,7 @@ flowchart TD
 
 ### MethodDeclaration `ShowSavedResultLoadConfirmation` · L54–62
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:54–62](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L54-L62)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:54–62](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L54-L62)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -398,7 +400,7 @@ flowchart TD
 
 ### MethodDeclaration `ShowRecipeFolderCopy` · L64–72
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:64–72](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L64-L72)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:64–72](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L64-L72)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -439,7 +441,7 @@ flowchart TD
 
 ### MethodDeclaration `ShowGlassDataSourceChoice` · L74–95
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:74–95](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L74-L95)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:74–95](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L74-L95)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -485,7 +487,7 @@ flowchart TD
 
 ### MethodDeclaration `ShowRecipeFolderRename` · L98–102
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:98–102](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L98-L102)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:98–102](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L98-L102)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -526,7 +528,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateRecipeFolderRename` · L104–115
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:104–115](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L104-L115)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:104–115](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L104-L115)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -584,7 +586,7 @@ flowchart TD
 
 ### MethodDeclaration `ShowRecipeFolderDelete` · L117–117
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L117-L117)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L117-L117)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -618,7 +620,7 @@ flowchart TD
 
 ### MethodDeclaration `ShowRecipeFolderAction` · L118–126
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:118–126](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L118-L126)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:118–126](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L118-L126)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -659,9 +661,71 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ShowCompletion` · L128–131
+### MethodDeclaration `PostPowerLogWarning` · L129–143
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:128–131](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L128-L131)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:129–143](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L129-L143)
+
+| 항목 | 실제 추출 값 |
+| --- | --- |
+| 서명 | void Drilling.UI.Popup.CRecipeConfirmDialog.PostPowerLogWarning(string) |
+| 접근/수식자 | Internal / internal, static |
+| 반환/값 타입 | void |
+| 소속 타입 | source:Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:337:ClassDeclaration |
+
+입력 계약:
+
+| 이름 | 타입 | 전달 | 선택/기본값 |
+| --- | --- | --- | --- |
+| message | string | None | False /  |
+
+현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
+
+호출하는 대상과 해석 범위:
+
+| 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
+| --- | --- | --- | --- |
+| 133 | dispatcher.BeginInvoke | unresolved | None |
+| 133 | new Action | unresolved | None |
+| 136 | ShowWarning | candidate | OverloadResolutionFailure |
+| 140 | System.Diagnostics.Debug.WriteLine | resolved | void System.Diagnostics.Debug.WriteLine(object?) |
+
+본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
+
+| 원본 행 | 종류 | 주석 해설 |
+| --- | --- | --- |
+| 131 | local-declaration | 지역 변수를 선언합니다: var dispatcher = Application.Current?.Dispatcher; |
+| 131 | variable-initializer | 변수의 초기값을 지정합니다: dispatcher = Application.Current?.Dispatcher |
+| 132 | if | 조건에 따라 분기합니다: if (dispatcher is null &#124;&#124; dispatcher.HasShutdownStarted &#124;&#124; dispatcher.HasShutdownFinished) |
+| 132 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 133 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: dispatcher.BeginInvoke(new Action(() => { if (dispatcher.HasShutdownStarted &#124;&#124; Application.Current?.MainWindow is not { IsLoaded: true } owner) return; try { ShowWarning("파워 측정 로그 저장 실패", message, owner); } catch (Invali… |
+| 133 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Action(() => { if (dispatcher.HasShutdownStarted &#124;&#124; Application.Current?.MainWindow is not { IsLoaded: true } owner) return; try { ShowWarning("파워 측정 로그 저장 실패", message, owner); } catch (InvalidOperationException err… |
+| 135 | if | 조건에 따라 분기합니다: if (dispatcher.HasShutdownStarted &#124;&#124; Application.Current?.MainWindow is not { IsLoaded: true } owner) |
+| 135 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 136 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ShowWarning("파워 측정 로그 저장 실패", message, owner) |
+| 136 | try | 예외 처리 범위입니다: try |
+| 137 | catch | 지정 예외를 처리합니다: catch (InvalidOperationException error) |
+| 140 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: System.Diagnostics.Debug.WriteLine(error) |
+
+제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
+
+```mermaid
+flowchart TD
+ M["PostPowerLogWarning"]
+ N0["L132 if"]
+ M -->|포함| N0
+ N1["L135 if"]
+ M -->|포함| N1
+ N2["L136 try"]
+ M -->|포함| N2
+ N3["L137 catch"]
+ N2 -->|포함| N3
+```
+
+변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
+
+### MethodDeclaration `ShowCompletion` · L145–148
+
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:145–148](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L145-L148)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -684,19 +748,19 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 130 | ShowMessage | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
+| 147 | ShowMessage | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 130 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ShowMessage(title, message, useDangerStyle: false, owner) |
+| 147 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ShowMessage(title, message, useDangerStyle: false, owner) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ShowWarning` · L133–136
+### MethodDeclaration `ShowWarning` · L150–153
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:133–136](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L133-L136)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:150–153](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L150-L153)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -719,19 +783,64 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 135 | ShowMessage | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
+| 152 | ShowMessage | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 135 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ShowMessage(title, message, useDangerStyle: true, owner) |
+| 152 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ShowMessage(title, message, useDangerStyle: true, owner) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ShowReviewResumeChoice` · L138–152
+### MethodDeclaration `ShowStartupFailure` · L155–166
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:138–152](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L138-L152)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:155–166](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L155-L166)
+
+| 항목 | 실제 추출 값 |
+| --- | --- |
+| 서명 | void Drilling.UI.Popup.CRecipeConfirmDialog.ShowStartupFailure(string, System.Action) |
+| 접근/수식자 | Internal / internal, static |
+| 반환/값 타입 | void |
+| 소속 타입 | source:Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:337:ClassDeclaration |
+
+입력 계약:
+
+| 이름 | 타입 | 전달 | 선택/기본값 |
+| --- | --- | --- | --- |
+| message | string | None | False /  |
+| onRendered | System.Action | None | False /  |
+
+현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
+
+호출하는 대상과 해석 범위:
+
+| 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
+| --- | --- | --- | --- |
+| 158 | new CRecipeConfirmDialog | candidate | NotCreatable |
+| 162 | onRendered | resolved · 동적 구현 선택 가능 | void System.Action.Invoke() |
+| 164 | Grid.SetColumnSpan | unresolved | None |
+| 165 | dialog.ShowDialog | unresolved | None |
+
+본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
+
+| 원본 행 | 종류 | 주석 해설 |
+| --- | --- | --- |
+| 158 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CRecipeConfirmDialog("프로그램 초기화 실패", message, "확인 후 종료") { WindowStartupLocation = WindowStartupLocation.CenterScreen } |
+| 158 | local-declaration | 지역 변수를 선언합니다: var dialog = new CRecipeConfirmDialog("프로그램 초기화 실패", message, "확인 후 종료") { WindowStartupLocation = WindowStartupLocation.CenterScreen }; |
+| 158 | variable-initializer | 변수의 초기값을 지정합니다: dialog = new CRecipeConfirmDialog("프로그램 초기화 실패", message, "확인 후 종료") { WindowStartupLocation = WindowStartupLocation.CenterScreen } |
+| 160 | assignment | 값을 대상에 대입합니다: WindowStartupLocation = WindowStartupLocation.CenterScreen |
+| 162 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: onRendered() |
+| 162 | compound-assignment-or-event-subscription | 복합 대입 또는 이벤트 구독/해지 표현입니다: dialog.ContentRendered += (_, _) => onRendered() |
+| 163 | assignment | 값을 대상에 대입합니다: dialog.CancelButton.Visibility = Visibility.Collapsed |
+| 164 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Grid.SetColumnSpan(dialog.ConfirmButton, 3) |
+| 165 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() |
+
+변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
+
+### MethodDeclaration `ShowReviewResumeChoice` · L168–182
+
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:168–182](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L168-L182)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -752,40 +861,40 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 140 | new CRecipeConfirmDialog | candidate | NotCreatable |
-| 145 | dialog.ShowDialog | unresolved | None |
+| 170 | new CRecipeConfirmDialog | candidate | NotCreatable |
+| 175 | dialog.ShowDialog | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 140 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CRecipeConfirmDialog("미완료 Review 확인", message, "이어서 검사", useDangerStyle: false) { Owner = Application.Current?.MainWindow } |
-| 140 | local-declaration | 지역 변수를 선언합니다: var dialog = new CRecipeConfirmDialog("미완료 Review 확인", message, "이어서 검사", useDangerStyle: false) { Owner = Application.Current?.MainWindow }; |
-| 140 | variable-initializer | 변수의 초기값을 지정합니다: dialog = new CRecipeConfirmDialog("미완료 Review 확인", message, "이어서 검사", useDangerStyle: false) { Owner = Application.Current?.MainWindow } |
-| 142 | assignment | 값을 대상에 대입합니다: Owner = Application.Current?.MainWindow |
-| 144 | assignment | 값을 대상에 대입합니다: dialog.CancelButton.Content = "처음부터" |
-| 145 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() |
-| 145 | local-declaration | 지역 변수를 선언합니다: var result = dialog.ShowDialog(); |
-| 145 | variable-initializer | 변수의 초기값을 지정합니다: result = dialog.ShowDialog() |
-| 146 | if | 조건에 따라 분기합니다: if (result == true) |
-| 148 | return | 호출자에게 값 또는 제어를 반환합니다: return EN_REVIEW_RESUME_CHOICE.Resume; |
-| 151 | conditional-expression | 조건에 따라 결과식을 선택합니다: dialog._alternateSelected ? EN_REVIEW_RESUME_CHOICE.Restart : EN_REVIEW_RESUME_CHOICE.Cancel |
-| 151 | return | 호출자에게 값 또는 제어를 반환합니다: return dialog._alternateSelected ? EN_REVIEW_RESUME_CHOICE.Restart : EN_REVIEW_RESUME_CHOICE.Cancel; |
+| 170 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CRecipeConfirmDialog("미완료 Review 확인", message, "이어서 검사", useDangerStyle: false) { Owner = Application.Current?.MainWindow } |
+| 170 | local-declaration | 지역 변수를 선언합니다: var dialog = new CRecipeConfirmDialog("미완료 Review 확인", message, "이어서 검사", useDangerStyle: false) { Owner = Application.Current?.MainWindow }; |
+| 170 | variable-initializer | 변수의 초기값을 지정합니다: dialog = new CRecipeConfirmDialog("미완료 Review 확인", message, "이어서 검사", useDangerStyle: false) { Owner = Application.Current?.MainWindow } |
+| 172 | assignment | 값을 대상에 대입합니다: Owner = Application.Current?.MainWindow |
+| 174 | assignment | 값을 대상에 대입합니다: dialog.CancelButton.Content = "처음부터" |
+| 175 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() |
+| 175 | local-declaration | 지역 변수를 선언합니다: var result = dialog.ShowDialog(); |
+| 175 | variable-initializer | 변수의 초기값을 지정합니다: result = dialog.ShowDialog() |
+| 176 | if | 조건에 따라 분기합니다: if (result == true) |
+| 178 | return | 호출자에게 값 또는 제어를 반환합니다: return EN_REVIEW_RESUME_CHOICE.Resume; |
+| 181 | conditional-expression | 조건에 따라 결과식을 선택합니다: dialog._alternateSelected ? EN_REVIEW_RESUME_CHOICE.Restart : EN_REVIEW_RESUME_CHOICE.Cancel |
+| 181 | return | 호출자에게 값 또는 제어를 반환합니다: return dialog._alternateSelected ? EN_REVIEW_RESUME_CHOICE.Restart : EN_REVIEW_RESUME_CHOICE.Cancel; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ShowReviewResumeChoice"]
- N0["L146 if"]
+ N0["L176 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ShowFineRetryChoice` · L154–159
+### MethodDeclaration `ShowFineRetryChoice` · L184–189
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:154–159](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L154-L159)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:184–189](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L184-L189)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -806,28 +915,28 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 156 | CreateFineRetryChoice | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 157 | dialog.ShowDialog | unresolved | None |
+| 186 | CreateFineRetryChoice | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
+| 187 | dialog.ShowDialog | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 156 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateFineRetryChoice(message) |
-| 156 | local-declaration | 지역 변수를 선언합니다: var dialog = CreateFineRetryChoice(message); |
-| 156 | variable-initializer | 변수의 초기값을 지정합니다: dialog = CreateFineRetryChoice(message) |
-| 157 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() |
-| 157 | local-declaration | 지역 변수를 선언합니다: var result = dialog.ShowDialog(); |
-| 157 | variable-initializer | 변수의 초기값을 지정합니다: result = dialog.ShowDialog() |
-| 158 | conditional-expression | 조건에 따라 결과식을 선택합니다: result == true ? EN_REVIEW_RESUME_CHOICE.Resume : dialog._alternateSelected ? EN_REVIEW_RESUME_CHOICE.Restart : EN_REVIEW_RESUME_CHOICE.Cancel |
-| 158 | conditional-expression | 조건에 따라 결과식을 선택합니다: dialog._alternateSelected ? EN_REVIEW_RESUME_CHOICE.Restart : EN_REVIEW_RESUME_CHOICE.Cancel |
-| 158 | return | 호출자에게 값 또는 제어를 반환합니다: return result == true ? EN_REVIEW_RESUME_CHOICE.Resume : dialog._alternateSelected ? EN_REVIEW_RESUME_CHOICE.Restart : EN_REVIEW_RESUME_CHOICE.Cancel; |
+| 186 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateFineRetryChoice(message) |
+| 186 | local-declaration | 지역 변수를 선언합니다: var dialog = CreateFineRetryChoice(message); |
+| 186 | variable-initializer | 변수의 초기값을 지정합니다: dialog = CreateFineRetryChoice(message) |
+| 187 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() |
+| 187 | local-declaration | 지역 변수를 선언합니다: var result = dialog.ShowDialog(); |
+| 187 | variable-initializer | 변수의 초기값을 지정합니다: result = dialog.ShowDialog() |
+| 188 | conditional-expression | 조건에 따라 결과식을 선택합니다: result == true ? EN_REVIEW_RESUME_CHOICE.Resume : dialog._alternateSelected ? EN_REVIEW_RESUME_CHOICE.Restart : EN_REVIEW_RESUME_CHOICE.Cancel |
+| 188 | conditional-expression | 조건에 따라 결과식을 선택합니다: dialog._alternateSelected ? EN_REVIEW_RESUME_CHOICE.Restart : EN_REVIEW_RESUME_CHOICE.Cancel |
+| 188 | return | 호출자에게 값 또는 제어를 반환합니다: return result == true ? EN_REVIEW_RESUME_CHOICE.Resume : dialog._alternateSelected ? EN_REVIEW_RESUME_CHOICE.Restart : EN_REVIEW_RESUME_CHOICE.Cancel; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ShowDefaultRestartChoice` · L161–166
+### MethodDeclaration `ShowDefaultRestartChoice` · L191–196
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:161–166](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L161-L166)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:191–196](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L191-L196)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -848,28 +957,28 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 163 | CreateDefaultRestartChoice | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 164 | dialog.ShowDialog | unresolved | None |
+| 193 | CreateDefaultRestartChoice | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
+| 194 | dialog.ShowDialog | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 163 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateDefaultRestartChoice(message) |
-| 163 | local-declaration | 지역 변수를 선언합니다: var dialog = CreateDefaultRestartChoice(message); |
-| 163 | variable-initializer | 변수의 초기값을 지정합니다: dialog = CreateDefaultRestartChoice(message) |
-| 164 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() |
-| 164 | local-declaration | 지역 변수를 선언합니다: var result = dialog.ShowDialog(); |
-| 164 | variable-initializer | 변수의 초기값을 지정합니다: result = dialog.ShowDialog() |
-| 165 | conditional-expression | 조건에 따라 결과식을 선택합니다: result == true ? EN_DEFAULT_RESTART_CHOICE.InspectionFromStart : dialog._alternateSelected ? EN_DEFAULT_RESTART_CHOICE.AllFromStart : EN_DEFAULT_RESTART_CHOICE.Cancel |
-| 165 | conditional-expression | 조건에 따라 결과식을 선택합니다: dialog._alternateSelected ? EN_DEFAULT_RESTART_CHOICE.AllFromStart : EN_DEFAULT_RESTART_CHOICE.Cancel |
-| 165 | return | 호출자에게 값 또는 제어를 반환합니다: return result == true ? EN_DEFAULT_RESTART_CHOICE.InspectionFromStart : dialog._alternateSelected ? EN_DEFAULT_RESTART_CHOICE.AllFromStart : EN_DEFAULT_RESTART_CHOICE.Cancel; |
+| 193 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateDefaultRestartChoice(message) |
+| 193 | local-declaration | 지역 변수를 선언합니다: var dialog = CreateDefaultRestartChoice(message); |
+| 193 | variable-initializer | 변수의 초기값을 지정합니다: dialog = CreateDefaultRestartChoice(message) |
+| 194 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() |
+| 194 | local-declaration | 지역 변수를 선언합니다: var result = dialog.ShowDialog(); |
+| 194 | variable-initializer | 변수의 초기값을 지정합니다: result = dialog.ShowDialog() |
+| 195 | conditional-expression | 조건에 따라 결과식을 선택합니다: result == true ? EN_DEFAULT_RESTART_CHOICE.InspectionFromStart : dialog._alternateSelected ? EN_DEFAULT_RESTART_CHOICE.AllFromStart : EN_DEFAULT_RESTART_CHOICE.Cancel |
+| 195 | conditional-expression | 조건에 따라 결과식을 선택합니다: dialog._alternateSelected ? EN_DEFAULT_RESTART_CHOICE.AllFromStart : EN_DEFAULT_RESTART_CHOICE.Cancel |
+| 195 | return | 호출자에게 값 또는 제어를 반환합니다: return result == true ? EN_DEFAULT_RESTART_CHOICE.InspectionFromStart : dialog._alternateSelected ? EN_DEFAULT_RESTART_CHOICE.AllFromStart : EN_DEFAULT_RESTART_CHOICE.Cancel; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `CreateDefaultRestartChoice` · L168–178
+### MethodDeclaration `CreateDefaultRestartChoice` · L198–208
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:168–178](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L168-L178)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:198–208](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L198-L208)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -890,43 +999,43 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 171 | new CRecipeConfirmDialog | candidate | NotCreatable |
-| 174 | new GridLength | unresolved | None |
-| 175 | new GridLength | unresolved | None |
+| 201 | new CRecipeConfirmDialog | candidate | NotCreatable |
+| 204 | new GridLength | unresolved | None |
+| 205 | new GridLength | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 170 | local-declaration | 지역 변수를 선언합니다: var owner = Application.Current?.MainWindow; |
-| 170 | variable-initializer | 변수의 초기값을 지정합니다: owner = Application.Current?.MainWindow |
-| 171 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CRecipeConfirmDialog("Default 전체 실행 재시작", message, "검사부터 다시", useDangerStyle: false) |
-| 171 | local-declaration | 지역 변수를 선언합니다: var dialog = new CRecipeConfirmDialog("Default 전체 실행 재시작", message, "검사부터 다시", useDangerStyle: false); |
-| 171 | variable-initializer | 변수의 초기값을 지정합니다: dialog = new CRecipeConfirmDialog("Default 전체 실행 재시작", message, "검사부터 다시", useDangerStyle: false) |
-| 172 | assignment | 값을 대상에 대입합니다: dialog.Owner = owner |
-| 172 | if | 조건에 따라 분기합니다: if (owner is not null) |
-| 173 | assignment | 값을 대상에 대입합니다: dialog.CancelButton.Content = "처음부터" |
-| 174 | assignment | 값을 대상에 대입합니다: dialog.AbortGap.Width = new GridLength(12) |
-| 174 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new GridLength(12) |
-| 175 | assignment | 값을 대상에 대입합니다: dialog.AbortColumn.Width = new GridLength(1, GridUnitType.Star) |
-| 175 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new GridLength(1, GridUnitType.Star) |
-| 176 | assignment | 값을 대상에 대입합니다: dialog.AbortButton.Visibility = Visibility.Visible |
-| 177 | return | 호출자에게 값 또는 제어를 반환합니다: return dialog; |
+| 200 | local-declaration | 지역 변수를 선언합니다: var owner = Application.Current?.MainWindow; |
+| 200 | variable-initializer | 변수의 초기값을 지정합니다: owner = Application.Current?.MainWindow |
+| 201 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CRecipeConfirmDialog("Default 전체 실행 재시작", message, "검사부터 다시", useDangerStyle: false) |
+| 201 | local-declaration | 지역 변수를 선언합니다: var dialog = new CRecipeConfirmDialog("Default 전체 실행 재시작", message, "검사부터 다시", useDangerStyle: false); |
+| 201 | variable-initializer | 변수의 초기값을 지정합니다: dialog = new CRecipeConfirmDialog("Default 전체 실행 재시작", message, "검사부터 다시", useDangerStyle: false) |
+| 202 | assignment | 값을 대상에 대입합니다: dialog.Owner = owner |
+| 202 | if | 조건에 따라 분기합니다: if (owner is not null) |
+| 203 | assignment | 값을 대상에 대입합니다: dialog.CancelButton.Content = "처음부터" |
+| 204 | assignment | 값을 대상에 대입합니다: dialog.AbortGap.Width = new GridLength(12) |
+| 204 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new GridLength(12) |
+| 205 | assignment | 값을 대상에 대입합니다: dialog.AbortColumn.Width = new GridLength(1, GridUnitType.Star) |
+| 205 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new GridLength(1, GridUnitType.Star) |
+| 206 | assignment | 값을 대상에 대입합니다: dialog.AbortButton.Visibility = Visibility.Visible |
+| 207 | return | 호출자에게 값 또는 제어를 반환합니다: return dialog; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["CreateDefaultRestartChoice"]
- N0["L172 if"]
+ N0["L202 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `CreateFineRetryChoice` · L180–188
+### MethodDeclaration `CreateFineRetryChoice` · L210–218
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:180–188](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L180-L188)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:210–218](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L210-L218)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -947,36 +1056,36 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 183 | new CRecipeConfirmDialog | candidate | NotCreatable |
+| 213 | new CRecipeConfirmDialog | candidate | NotCreatable |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 182 | local-declaration | 지역 변수를 선언합니다: var owner = Application.Current?.MainWindow; |
-| 182 | variable-initializer | 변수의 초기값을 지정합니다: owner = Application.Current?.MainWindow |
-| 183 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CRecipeConfirmDialog("FINE NG 재검사", message, "NG 라인부터", useDangerStyle: false) |
-| 183 | local-declaration | 지역 변수를 선언합니다: var dialog = new CRecipeConfirmDialog("FINE NG 재검사", message, "NG 라인부터", useDangerStyle: false); |
-| 183 | variable-initializer | 변수의 초기값을 지정합니다: dialog = new CRecipeConfirmDialog("FINE NG 재검사", message, "NG 라인부터", useDangerStyle: false) |
-| 184 | if | 조건에 따라 분기합니다: if (owner is not null) |
-| 185 | assignment | 값을 대상에 대입합니다: dialog.Owner = owner |
-| 186 | assignment | 값을 대상에 대입합니다: dialog.CancelButton.Content = "처음부터" |
-| 187 | return | 호출자에게 값 또는 제어를 반환합니다: return dialog; |
+| 212 | local-declaration | 지역 변수를 선언합니다: var owner = Application.Current?.MainWindow; |
+| 212 | variable-initializer | 변수의 초기값을 지정합니다: owner = Application.Current?.MainWindow |
+| 213 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CRecipeConfirmDialog("FINE NG 재검사", message, "NG 라인부터", useDangerStyle: false) |
+| 213 | local-declaration | 지역 변수를 선언합니다: var dialog = new CRecipeConfirmDialog("FINE NG 재검사", message, "NG 라인부터", useDangerStyle: false); |
+| 213 | variable-initializer | 변수의 초기값을 지정합니다: dialog = new CRecipeConfirmDialog("FINE NG 재검사", message, "NG 라인부터", useDangerStyle: false) |
+| 214 | if | 조건에 따라 분기합니다: if (owner is not null) |
+| 215 | assignment | 값을 대상에 대입합니다: dialog.Owner = owner |
+| 216 | assignment | 값을 대상에 대입합니다: dialog.CancelButton.Content = "처음부터" |
+| 217 | return | 호출자에게 값 또는 제어를 반환합니다: return dialog; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["CreateFineRetryChoice"]
- N0["L184 if"]
+ N0["L214 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ShowMessage` · L190–199
+### MethodDeclaration `ShowMessage` · L220–229
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:190–199](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L190-L199)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:220–229](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L220-L229)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1000,27 +1109,27 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 192 | new CRecipeConfirmDialog | candidate | NotCreatable |
-| 197 | Grid.SetColumnSpan | unresolved | None |
-| 198 | dialog.ShowDialog | unresolved | None |
+| 222 | new CRecipeConfirmDialog | candidate | NotCreatable |
+| 227 | Grid.SetColumnSpan | unresolved | None |
+| 228 | dialog.ShowDialog | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 192 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CRecipeConfirmDialog(title, message, "확인", useDangerStyle) { Owner = owner ?? Application.Current?.MainWindow } |
-| 192 | local-declaration | 지역 변수를 선언합니다: var dialog = new CRecipeConfirmDialog(title, message, "확인", useDangerStyle) { Owner = owner ?? Application.Current?.MainWindow }; |
-| 192 | variable-initializer | 변수의 초기값을 지정합니다: dialog = new CRecipeConfirmDialog(title, message, "확인", useDangerStyle) { Owner = owner ?? Application.Current?.MainWindow } |
-| 194 | assignment | 값을 대상에 대입합니다: Owner = owner ?? Application.Current?.MainWindow |
-| 196 | assignment | 값을 대상에 대입합니다: dialog.CancelButton.Visibility = Visibility.Collapsed |
-| 197 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Grid.SetColumnSpan(dialog.ConfirmButton, 3) |
-| 198 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() |
+| 222 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CRecipeConfirmDialog(title, message, "확인", useDangerStyle) { Owner = owner ?? Application.Current?.MainWindow } |
+| 222 | local-declaration | 지역 변수를 선언합니다: var dialog = new CRecipeConfirmDialog(title, message, "확인", useDangerStyle) { Owner = owner ?? Application.Current?.MainWindow }; |
+| 222 | variable-initializer | 변수의 초기값을 지정합니다: dialog = new CRecipeConfirmDialog(title, message, "확인", useDangerStyle) { Owner = owner ?? Application.Current?.MainWindow } |
+| 224 | assignment | 값을 대상에 대입합니다: Owner = owner ?? Application.Current?.MainWindow |
+| 226 | assignment | 값을 대상에 대입합니다: dialog.CancelButton.Visibility = Visibility.Collapsed |
+| 227 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Grid.SetColumnSpan(dialog.ConfirmButton, 3) |
+| 228 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `CreateOffsetApplyConfirmation` · L201–224
+### MethodDeclaration `CreateOffsetApplyConfirmation` · L231–254
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:201–224](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L201-L224)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:231–254](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L231-L254)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1042,53 +1151,53 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 204 | new CRecipeConfirmDialog | candidate | NotCreatable |
-| 205 | dialog.MessageText.Inlines.Clear | unresolved | None |
-| 206 | new Run | unresolved | None |
-| 211 | methods.SetResourceReference | unresolved | None |
-| 212 | dialog.MessageText.Inlines.Add | unresolved | None |
-| 213 | dialog.MessageText.Inlines.Add | unresolved | None |
-| 213 | new Run | unresolved | None |
-| 214 | dialog.MessageText.Inlines.Add | unresolved | None |
-| 214 | new Run | unresolved | None |
-| 222 | dialog.MessageText.Inlines.Add | unresolved | None |
-| 222 | new Run | unresolved | None |
+| 234 | new CRecipeConfirmDialog | candidate | NotCreatable |
+| 235 | dialog.MessageText.Inlines.Clear | unresolved | None |
+| 236 | new Run | unresolved | None |
+| 241 | methods.SetResourceReference | unresolved | None |
+| 242 | dialog.MessageText.Inlines.Add | unresolved | None |
+| 243 | dialog.MessageText.Inlines.Add | unresolved | None |
+| 243 | new Run | unresolved | None |
+| 244 | dialog.MessageText.Inlines.Add | unresolved | None |
+| 244 | new Run | unresolved | None |
+| 252 | dialog.MessageText.Inlines.Add | unresolved | None |
+| 252 | new Run | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 203 | conditional-expression | 조건에 따라 결과식을 선택합니다: accumulate ? "누적" : "갱신" |
-| 203 | local-declaration | 지역 변수를 선언합니다: var mode = accumulate ? "누적" : "갱신"; |
-| 203 | variable-initializer | 변수의 초기값을 지정합니다: mode = accumulate ? "누적" : "갱신" |
-| 204 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CRecipeConfirmDialog("OFFSET 적용", "", "적용", useDangerStyle: false) |
-| 204 | local-declaration | 지역 변수를 선언합니다: var dialog = new CRecipeConfirmDialog("OFFSET 적용", "", "적용", useDangerStyle: false); |
-| 204 | variable-initializer | 변수의 초기값을 지정합니다: dialog = new CRecipeConfirmDialog("OFFSET 적용", "", "적용", useDangerStyle: false) |
-| 205 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.MessageText.Inlines.Clear() |
-| 206 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Run($"계산 방식: {calculationMethod}\n적용 방식: {mode}") { FontWeight = FontWeights.Bold, FontSize = 18 } |
-| 206 | local-declaration | 지역 변수를 선언합니다: var methods = new Run($"계산 방식: {calculationMethod}\n적용 방식: {mode}") { FontWeight = FontWeights.Bold, FontSize = 18 }; |
-| 206 | variable-initializer | 변수의 초기값을 지정합니다: methods = new Run($"계산 방식: {calculationMethod}\n적용 방식: {mode}") { FontWeight = FontWeights.Bold, FontSize = 18 } |
-| 208 | assignment | 값을 대상에 대입합니다: FontWeight = FontWeights.Bold |
-| 209 | assignment | 값을 대상에 대입합니다: FontSize = 18 |
-| 211 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: methods.SetResourceReference(TextElement.ForegroundProperty, "TextPrimaryBrush") |
-| 212 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.MessageText.Inlines.Add(methods) |
-| 213 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.MessageText.Inlines.Add(new Run("\n\n")) |
-| 213 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Run("\n\n") |
-| 214 | conditional-expression | 조건에 따라 결과식을 선택합니다: accumulate ? "기존 OFFSET에 현재 계산된 값을 더하여 누적합니다." : "계산 대상 SHOT의 기존 OFFSET만 현재 미리보기 값으로 덮어씁니다.\n나머지 SHOT의 기존 OFFSET은 유지합니다." |
-| 214 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.MessageText.Inlines.Add(new Run(accumulate ? "기존 OFFSET에 현재 계산된 값을 더하여 누적합니다." : "계산 대상 SHOT의 기존 OFFSET만 현재 미리보기 값으로 덮어씁니다.\n나머지 SHOT의 기존 OFFSET은 유지합니다.") { Foreground = Brushes.Red, FontWeight = FontWeights.SemiB… |
-| 214 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Run(accumulate ? "기존 OFFSET에 현재 계산된 값을 더하여 누적합니다." : "계산 대상 SHOT의 기존 OFFSET만 현재 미리보기 값으로 덮어씁니다.\n나머지 SHOT의 기존 OFFSET은 유지합니다.") { Foreground = Brushes.Red, FontWeight = FontWeights.SemiBold, FontSize = 16 } |
-| 218 | assignment | 값을 대상에 대입합니다: Foreground = Brushes.Red |
-| 219 | assignment | 값을 대상에 대입합니다: FontWeight = FontWeights.SemiBold |
-| 220 | assignment | 값을 대상에 대입합니다: FontSize = 16 |
-| 222 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.MessageText.Inlines.Add(new Run("\n\n현재 미리보기 값을 새 Review Offset으로 적용하시겠습니까?")) |
-| 222 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Run("\n\n현재 미리보기 값을 새 Review Offset으로 적용하시겠습니까?") |
-| 223 | return | 호출자에게 값 또는 제어를 반환합니다: return dialog; |
+| 233 | conditional-expression | 조건에 따라 결과식을 선택합니다: accumulate ? "누적" : "갱신" |
+| 233 | local-declaration | 지역 변수를 선언합니다: var mode = accumulate ? "누적" : "갱신"; |
+| 233 | variable-initializer | 변수의 초기값을 지정합니다: mode = accumulate ? "누적" : "갱신" |
+| 234 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CRecipeConfirmDialog("OFFSET 적용", "", "적용", useDangerStyle: false) |
+| 234 | local-declaration | 지역 변수를 선언합니다: var dialog = new CRecipeConfirmDialog("OFFSET 적용", "", "적용", useDangerStyle: false); |
+| 234 | variable-initializer | 변수의 초기값을 지정합니다: dialog = new CRecipeConfirmDialog("OFFSET 적용", "", "적용", useDangerStyle: false) |
+| 235 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.MessageText.Inlines.Clear() |
+| 236 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Run($"계산 방식: {calculationMethod}\n적용 방식: {mode}") { FontWeight = FontWeights.Bold, FontSize = 18 } |
+| 236 | local-declaration | 지역 변수를 선언합니다: var methods = new Run($"계산 방식: {calculationMethod}\n적용 방식: {mode}") { FontWeight = FontWeights.Bold, FontSize = 18 }; |
+| 236 | variable-initializer | 변수의 초기값을 지정합니다: methods = new Run($"계산 방식: {calculationMethod}\n적용 방식: {mode}") { FontWeight = FontWeights.Bold, FontSize = 18 } |
+| 238 | assignment | 값을 대상에 대입합니다: FontWeight = FontWeights.Bold |
+| 239 | assignment | 값을 대상에 대입합니다: FontSize = 18 |
+| 241 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: methods.SetResourceReference(TextElement.ForegroundProperty, "TextPrimaryBrush") |
+| 242 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.MessageText.Inlines.Add(methods) |
+| 243 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.MessageText.Inlines.Add(new Run("\n\n")) |
+| 243 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Run("\n\n") |
+| 244 | conditional-expression | 조건에 따라 결과식을 선택합니다: accumulate ? "기존 OFFSET에 현재 계산된 값을 더하여 누적합니다." : "계산 대상 SHOT의 기존 OFFSET만 현재 미리보기 값으로 덮어씁니다.\n나머지 SHOT의 기존 OFFSET은 유지합니다." |
+| 244 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.MessageText.Inlines.Add(new Run(accumulate ? "기존 OFFSET에 현재 계산된 값을 더하여 누적합니다." : "계산 대상 SHOT의 기존 OFFSET만 현재 미리보기 값으로 덮어씁니다.\n나머지 SHOT의 기존 OFFSET은 유지합니다.") { Foreground = Brushes.Red, FontWeight = FontWeights.SemiB… |
+| 244 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Run(accumulate ? "기존 OFFSET에 현재 계산된 값을 더하여 누적합니다." : "계산 대상 SHOT의 기존 OFFSET만 현재 미리보기 값으로 덮어씁니다.\n나머지 SHOT의 기존 OFFSET은 유지합니다.") { Foreground = Brushes.Red, FontWeight = FontWeights.SemiBold, FontSize = 16 } |
+| 248 | assignment | 값을 대상에 대입합니다: Foreground = Brushes.Red |
+| 249 | assignment | 값을 대상에 대입합니다: FontWeight = FontWeights.SemiBold |
+| 250 | assignment | 값을 대상에 대입합니다: FontSize = 16 |
+| 252 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.MessageText.Inlines.Add(new Run("\n\n현재 미리보기 값을 새 Review Offset으로 적용하시겠습니까?")) |
+| 252 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Run("\n\n현재 미리보기 값을 새 Review Offset으로 적용하시겠습니까?") |
+| 253 | return | 호출자에게 값 또는 제어를 반환합니다: return dialog; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### ConstructorDeclaration `.ctor` · L226–241
+### ConstructorDeclaration `.ctor` · L256–271
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:226–241](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L226-L241)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:256–271](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L256-L271)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1112,42 +1221,42 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 228 | InitializeComponent | unresolved | None |
-| 229 | Math.Max | candidate | OverloadResolutionFailure |
-| 236 | ConfirmButton.SetResourceReference | unresolved | None |
-| 237 | ConfirmButton.SetResourceReference | unresolved | None |
-| 240 | ConfirmButton.Focus | unresolved | None |
+| 258 | InitializeComponent | unresolved | None |
+| 259 | Math.Max | candidate | OverloadResolutionFailure |
+| 266 | ConfirmButton.SetResourceReference | unresolved | None |
+| 267 | ConfirmButton.SetResourceReference | unresolved | None |
+| 270 | ConfirmButton.Focus | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 228 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: InitializeComponent() |
-| 229 | assignment | 값을 대상에 대입합니다: MaxHeight = Math.Max(MinHeight, SystemParameters.WorkArea.Height - 40) |
-| 229 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(MinHeight, SystemParameters.WorkArea.Height - 40) |
-| 230 | assignment | 값을 대상에 대입합니다: Title = title |
-| 231 | assignment | 값을 대상에 대입합니다: TitleText.Text = title |
-| 232 | assignment | 값을 대상에 대입합니다: MessageText.Text = message |
-| 233 | assignment | 값을 대상에 대입합니다: ConfirmButton.Content = confirmText |
-| 234 | if | 조건에 따라 분기합니다: if (!useDangerStyle) |
-| 236 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ConfirmButton.SetResourceReference(Control.BackgroundProperty, "ButtonSuccessBrush") |
-| 237 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ConfirmButton.SetResourceReference(Control.BorderBrushProperty, "ButtonSuccessBorderBrush") |
-| 240 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ConfirmButton.Focus() |
+| 258 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: InitializeComponent() |
+| 259 | assignment | 값을 대상에 대입합니다: MaxHeight = Math.Max(MinHeight, SystemParameters.WorkArea.Height - 40) |
+| 259 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(MinHeight, SystemParameters.WorkArea.Height - 40) |
+| 260 | assignment | 값을 대상에 대입합니다: Title = title |
+| 261 | assignment | 값을 대상에 대입합니다: TitleText.Text = title |
+| 262 | assignment | 값을 대상에 대입합니다: MessageText.Text = message |
+| 263 | assignment | 값을 대상에 대입합니다: ConfirmButton.Content = confirmText |
+| 264 | if | 조건에 따라 분기합니다: if (!useDangerStyle) |
+| 266 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ConfirmButton.SetResourceReference(Control.BackgroundProperty, "ButtonSuccessBrush") |
+| 267 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ConfirmButton.SetResourceReference(Control.BorderBrushProperty, "ButtonSuccessBorderBrush") |
+| 270 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ConfirmButton.Focus() |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M[".ctor"]
- N0["L234 if"]
+ N0["L264 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `OnKeyDown` · L243–251
+### MethodDeclaration `OnKeyDown` · L273–281
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:243–251](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L243-L251)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:273–281](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L273-L281)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1168,31 +1277,31 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 245 | base.OnKeyDown | unresolved | None |
+| 275 | base.OnKeyDown | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 245 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: base.OnKeyDown(e) |
-| 246 | if | 조건에 따라 분기합니다: if (e.Key == Key.Escape) |
-| 248 | assignment | 값을 대상에 대입합니다: _alternateSelected = false |
-| 249 | assignment | 값을 대상에 대입합니다: DialogResult = false |
+| 275 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: base.OnKeyDown(e) |
+| 276 | if | 조건에 따라 분기합니다: if (e.Key == Key.Escape) |
+| 278 | assignment | 값을 대상에 대입합니다: _alternateSelected = false |
+| 279 | assignment | 값을 대상에 대입합니다: DialogResult = false |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["OnKeyDown"]
- N0["L246 if"]
+ N0["L276 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `OnConfirmClicked` · L253–256
+### MethodDeclaration `OnConfirmClicked` · L283–286
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:253–256](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L253-L256)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:283–286](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L283-L286)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1214,13 +1323,13 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 255 | assignment | 값을 대상에 대입합니다: DialogResult = true |
+| 285 | assignment | 값을 대상에 대입합니다: DialogResult = true |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `OnCancelClicked` · L258–262
+### MethodDeclaration `OnCancelClicked` · L288–292
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:258–262](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L258-L262)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:288–292](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L288-L292)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1242,14 +1351,14 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 260 | assignment | 값을 대상에 대입합니다: _alternateSelected = true |
-| 261 | assignment | 값을 대상에 대입합니다: DialogResult = false |
+| 290 | assignment | 값을 대상에 대입합니다: _alternateSelected = true |
+| 291 | assignment | 값을 대상에 대입합니다: DialogResult = false |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `OnAbortClicked` · L264–268
+### MethodDeclaration `OnAbortClicked` · L294–298
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:264–268](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L264-L268)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:294–298](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L294-L298)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1271,51 +1380,51 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 266 | assignment | 값을 대상에 대입합니다: _alternateSelected = false |
-| 267 | assignment | 값을 대상에 대입합니다: DialogResult = false |
+| 296 | assignment | 값을 대상에 대입합니다: _alternateSelected = false |
+| 297 | assignment | 값을 대상에 대입합니다: DialogResult = false |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `Cancel` · L273–273
+### EnumMemberDeclaration `Cancel` · L303–303
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:273–273](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L273-L273)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:303–303](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L303-L303)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Popup.EN_REVIEW_RESUME_CHOICE.Cancel |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.UI.Popup.EN_REVIEW_RESUME_CHOICE |
-| 소속 타입 | source:Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:10902:EnumDeclaration |
+| 소속 타입 | source:Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:12260:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `Resume` · L274–274
+### EnumMemberDeclaration `Resume` · L304–304
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:274–274](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L274-L274)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:304–304](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L304-L304)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Popup.EN_REVIEW_RESUME_CHOICE.Resume |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.UI.Popup.EN_REVIEW_RESUME_CHOICE |
-| 소속 타입 | source:Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:10902:EnumDeclaration |
+| 소속 타입 | source:Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:12260:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `Restart` · L275–275
+### EnumMemberDeclaration `Restart` · L305–305
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:275–275](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L275-L275)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:305–305](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L305-L305)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Popup.EN_REVIEW_RESUME_CHOICE.Restart |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.UI.Popup.EN_REVIEW_RESUME_CHOICE |
-| 소속 타입 | source:Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:10902:EnumDeclaration |
+| 소속 타입 | source:Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:12260:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 

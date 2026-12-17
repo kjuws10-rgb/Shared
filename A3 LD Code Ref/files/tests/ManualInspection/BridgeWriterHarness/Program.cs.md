@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
+| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
 | 원본 SHA256 | a90e6db6db9ca0b89841043af8aec7d74ba1108e69ece79060b5d43a6a5ef522 |
 | 파일 분류 | code |
 | 원본 크기/행 | 19,747 bytes / 217 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/Program.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/BridgeWriterHarness/Program.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -52,7 +52,7 @@
 
 ### FieldDeclaration `Results` · L10–10
 
-[tests/ManualInspection/BridgeWriterHarness/Program.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/Program.cs#L10-L10)
+[tests/ManualInspection/BridgeWriterHarness/Program.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/BridgeWriterHarness/Program.cs#L10-L10)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -73,7 +73,7 @@
 
 ### FieldDeclaration `Failed` · L11–11
 
-[tests/ManualInspection/BridgeWriterHarness/Program.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/Program.cs#L11-L11)
+[tests/ManualInspection/BridgeWriterHarness/Program.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/BridgeWriterHarness/Program.cs#L11-L11)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -88,7 +88,7 @@
 
 ### FieldDeclaration `OptionalSourcePlan` · L12–12
 
-[tests/ManualInspection/BridgeWriterHarness/Program.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/Program.cs#L12-L12)
+[tests/ManualInspection/BridgeWriterHarness/Program.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/BridgeWriterHarness/Program.cs#L12-L12)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -103,7 +103,7 @@
 
 ### FieldDeclaration `WorkRoot` · L13–13
 
-[tests/ManualInspection/BridgeWriterHarness/Program.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/Program.cs#L13-L13)
+[tests/ManualInspection/BridgeWriterHarness/Program.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/BridgeWriterHarness/Program.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -137,7 +137,7 @@
 
 ### FieldDeclaration `FixedTime` · L14–14
 
-[tests/ManualInspection/BridgeWriterHarness/Program.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/Program.cs#L14-L14)
+[tests/ManualInspection/BridgeWriterHarness/Program.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/BridgeWriterHarness/Program.cs#L14-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -167,7 +167,7 @@
 
 ### MethodDeclaration `Main` · L16–200
 
-[tests/ManualInspection/BridgeWriterHarness/Program.cs:16–200](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/Program.cs#L16-L200)
+[tests/ManualInspection/BridgeWriterHarness/Program.cs:16–200](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/BridgeWriterHarness/Program.cs#L16-L200)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -305,15 +305,15 @@
 | 108 | File.ReadAllText | unresolved | None |
 | 109 | CShotCoordinatePlanBuilder.Build | resolved | Drilling.Common.Recipe.ST_SHOT_COORDINATE_PLAN Drilling.Common.Recipe.CShotCoordinatePlanBuilder.Build(System.Collections.Generic.IReadOnlyDictionary<string, string>) · Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:11 |
 | 109 | new List<(ST_HEAD_SHOT_POINT Point, ST_MANUAL_FIELD_RESULT Field)> | resolved | System.Collections.Generic.List<(Drilling.Common.Recipe.ST_HEAD_SHOT_POINT Point, Drilling.Common.Review.ManualInspection.ST_MANUAL_FIELD_RESULT Field)>.List() |
-| 110 | CRecipeShotMaskingPlan.Build | resolved | Drilling.Common.Recipe.CRecipeShotMaskingPlan Drilling.Common.Recipe.CRecipeShotMaskingPlan.Build(System.Collections.Generic.IReadOnlyDictionary<string, string>) · Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:836 |
+| 110 | CRecipeShotMaskingPlan.Build | resolved | Drilling.Common.Recipe.CRecipeShotMaskingPlan Drilling.Common.Recipe.CRecipeShotMaskingPlan.Build(System.Collections.Generic.IReadOnlyDictionary<string, string>) · Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:879 |
 | 111 | plan.Shots.Where | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.Recipe.ST_HEAD_SHOT_POINT> System.Collections.Generic.IEnumerable<Drilling.Common.Recipe.ST_HEAD_SHOT_POINT>.Where<Drilling.Common.Recipe.ST_HEAD_SHOT_POINT>(System.Func<Drilling.Common.Recipe.ST_HEAD_SHOT_POINT, bool>) |
 | 113 | CReviewShotNameFormatter.ToMatrixName | candidate | OverloadResolutionFailure |
 | 114 | p.TryGetValue | resolved | bool System.Collections.Generic.Dictionary<string, string>.TryGetValue(string, out string) |
 | 114 | double.Parse | resolved | double double.Parse(string, System.IFormatProvider?) |
 | 115 | p.TryGetValue | resolved | bool System.Collections.Generic.Dictionary<string, string>.TryGetValue(string, out string) |
 | 115 | double.Parse | resolved | double double.Parse(string, System.IFormatProvider?) |
-| 116 | CReviewOffsetData.ToDesign | resolved | (double X, double Y) Drilling.Common.Recipe.CReviewOffsetData.ToDesign(System.Collections.Generic.IReadOnlyDictionary<string, string>, int, double, double, bool) · Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1239 |
-| 116 | CReviewOffsetData.IsDesignCoordinate | resolved | bool Drilling.Common.Recipe.CReviewOffsetData.IsDesignCoordinate(System.Collections.Generic.IReadOnlyDictionary<string, string>, string) · Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1228 |
+| 116 | CReviewOffsetData.ToDesign | resolved | (double X, double Y) Drilling.Common.Recipe.CReviewOffsetData.ToDesign(System.Collections.Generic.IReadOnlyDictionary<string, string>, int, double, double, bool) · Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1314 |
+| 116 | CReviewOffsetData.IsDesignCoordinate | resolved | bool Drilling.Common.Recipe.CReviewOffsetData.IsDesignCoordinate(System.Collections.Generic.IReadOnlyDictionary<string, string>, string) · Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1303 |
 | 117 | new ST_MANUAL_OFFSET | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET.ST_MANUAL_OFFSET(double, double) · Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:6 |
 | 118 | double.Parse | resolved | double double.Parse(string, System.IFormatProvider?) |
 | 119 | CManualInspectionCoordinateBridge.EvaluateField | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_FIELD_RESULT Drilling.Common.Review.CManualInspectionCoordinateBridge.EvaluateField(Drilling.Common.Recipe.ST_HEAD_SHOT_POINT, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET, System.Collections.Generic.IReadOnlyDictionary<string, string>, Drilling.Common.Review.ManualInspection.ST_MANUAL_LIMITS) · Drilling.Common/Review/CManualInspectionCoordinateBridge.cs:58 |
@@ -333,7 +333,7 @@
 | 128 | outputs.Add | resolved | void System.Collections.Generic.List<(Drilling.Common.Recipe.ST_HEAD_SHOT_POINT Point, Drilling.Common.Review.ManualInspection.ST_MANUAL_FIELD_RESULT Field)>.Add((Drilling.Common.Recipe.ST_HEAD_SHOT_POINT Point, Drilling.Common.Review.ManualInspection.ST_MANUAL_FIELD_RESULT Field)) |
 | 130 | outputs.Where(o => !masking.EvaluateShot(o.Point).ShouldSkipLaser).ToArray | resolved | (Drilling.Common.Recipe.ST_HEAD_SHOT_POINT Point, Drilling.Common.Review.ManualInspection.ST_MANUAL_FIELD_RESULT Field)[] System.Collections.Generic.IEnumerable<(Drilling.Common.Recipe.ST_HEAD_SHOT_POINT Point, Drilling.Common.Review.ManualInspection.ST_MANUAL_FIELD_RESULT Field)>.ToArray<(Drilling.Common.Recipe.ST_HEAD_SHOT_POINT Point, Drilling.Common.Review.ManualInspection.ST_MANUAL_FIELD_RESULT Field)>() |
 | 130 | outputs.Where | resolved | System.Collections.Generic.IEnumerable<(Drilling.Common.Recipe.ST_HEAD_SHOT_POINT Point, Drilling.Common.Review.ManualInspection.ST_MANUAL_FIELD_RESULT Field)> System.Collections.Generic.IEnumerable<(Drilling.Common.Recipe.ST_HEAD_SHOT_POINT Point, Drilling.Common.Review.ManualInspection.ST_MANUAL_FIELD_RESULT Field)>.Where<(Drilling.Common.Recipe.ST_HEAD_SHOT_POINT Point, Drilling.Common.Review.ManualInspection.ST_MANUAL_FIELD_RESULT Field)>(System.Func<(Drilling.Common.Recipe.ST_HEAD_SHOT_POINT Point, Drilling.Common.Review.ManualInspection.ST_MANUAL_FIELD_RESULT Field), bool>) |
-| 130 | masking.EvaluateShot | resolved | Drilling.Common.Recipe.ST_RECIPE_SHOT_MASKING_RESULT Drilling.Common.Recipe.CRecipeShotMaskingPlan.EvaluateShot(Drilling.Common.Recipe.ST_HEAD_SHOT_POINT) · Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:876 |
+| 130 | masking.EvaluateShot | resolved | Drilling.Common.Recipe.ST_RECIPE_SHOT_MASKING_RESULT Drilling.Common.Recipe.CRecipeShotMaskingPlan.EvaluateShot(Drilling.Common.Recipe.ST_HEAD_SHOT_POINT) · Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:919 |
 | 132 | outputs.Count | resolved | int System.Collections.Generic.IEnumerable<(Drilling.Common.Recipe.ST_HEAD_SHOT_POINT Point, Drilling.Common.Review.ManualInspection.ST_MANUAL_FIELD_RESULT Field)>.Count<(Drilling.Common.Recipe.ST_HEAD_SHOT_POINT Point, Drilling.Common.Review.ManualInspection.ST_MANUAL_FIELD_RESULT Field)>(System.Func<(Drilling.Common.Recipe.ST_HEAD_SHOT_POINT Point, Drilling.Common.Review.ManualInspection.ST_MANUAL_FIELD_RESULT Field), bool>) |
 | 132 | outputs.Max | resolved | double System.Collections.Generic.IEnumerable<(Drilling.Common.Recipe.ST_HEAD_SHOT_POINT Point, Drilling.Common.Review.ManualInspection.ST_MANUAL_FIELD_RESULT Field)>.Max<(Drilling.Common.Recipe.ST_HEAD_SHOT_POINT Point, Drilling.Common.Review.ManualInspection.ST_MANUAL_FIELD_RESULT Field)>(System.Func<(Drilling.Common.Recipe.ST_HEAD_SHOT_POINT Point, Drilling.Common.Review.ManualInspection.ST_MANUAL_FIELD_RESULT Field), double>) |
 | 132 | Math.Abs | resolved | double System.Math.Abs(double) |
@@ -1098,7 +1098,7 @@ flowchart TD
 
 ### MethodDeclaration `Parameters` · L202–203
 
-[tests/ManualInspection/BridgeWriterHarness/Program.cs:202–203](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/Program.cs#L202-L203)
+[tests/ManualInspection/BridgeWriterHarness/Program.cs:202–203](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/BridgeWriterHarness/Program.cs#L202-L203)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1143,7 +1143,7 @@ flowchart TD
 
 ### MethodDeclaration `Flip` · L204–204
 
-[tests/ManualInspection/BridgeWriterHarness/Program.cs:204–204](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/Program.cs#L204-L204)
+[tests/ManualInspection/BridgeWriterHarness/Program.cs:204–204](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/BridgeWriterHarness/Program.cs#L204-L204)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1191,7 +1191,7 @@ flowchart TD
 
 ### MethodDeclaration `IsOn` · L205–205
 
-[tests/ManualInspection/BridgeWriterHarness/Program.cs:205–205](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/Program.cs#L205-L205)
+[tests/ManualInspection/BridgeWriterHarness/Program.cs:205–205](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/BridgeWriterHarness/Program.cs#L205-L205)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1229,7 +1229,7 @@ flowchart TD
 
 ### MethodDeclaration `Shot` · L206–206
 
-[tests/ManualInspection/BridgeWriterHarness/Program.cs:206–206](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/Program.cs#L206-L206)
+[tests/ManualInspection/BridgeWriterHarness/Program.cs:206–206](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/BridgeWriterHarness/Program.cs#L206-L206)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1255,7 +1255,7 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 206 | new | resolved | Drilling.Common.Recipe.ST_HEAD_SHOT_POINT.ST_HEAD_SHOT_POINT(int, string, int, int, int, int, int, int, int, double, double, double, double, double, double, double, double, double, double, double, double, double, double, double, double, double, double, double, double, double) · Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1375 |
+| 206 | new | resolved | Drilling.Common.Recipe.ST_HEAD_SHOT_POINT.ST_HEAD_SHOT_POINT(int, string, int, int, int, int, int, int, int, double, double, double, double, double, double, double, double, double, double, double, double, double, double, double, double, double, double, double, double, double) · Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1450 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -1267,7 +1267,7 @@ flowchart TD
 
 ### MethodDeclaration `Rows` · L207–207
 
-[tests/ManualInspection/BridgeWriterHarness/Program.cs:207–207](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/Program.cs#L207-L207)
+[tests/ManualInspection/BridgeWriterHarness/Program.cs:207–207](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/BridgeWriterHarness/Program.cs#L207-L207)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1302,7 +1302,7 @@ flowchart TD
 
 ### MethodDeclaration `Fixture` · L208–208
 
-[tests/ManualInspection/BridgeWriterHarness/Program.cs:208–208](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/Program.cs#L208-L208)
+[tests/ManualInspection/BridgeWriterHarness/Program.cs:208–208](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/BridgeWriterHarness/Program.cs#L208-L208)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1342,7 +1342,7 @@ flowchart TD
 
 ### MethodDeclaration `Source` · L209–209
 
-[tests/ManualInspection/BridgeWriterHarness/Program.cs:209–209](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/Program.cs#L209-L209)
+[tests/ManualInspection/BridgeWriterHarness/Program.cs:209–209](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/BridgeWriterHarness/Program.cs#L209-L209)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1385,7 +1385,7 @@ flowchart TD
 
 ### MethodDeclaration `ActiveCount` · L210–210
 
-[tests/ManualInspection/BridgeWriterHarness/Program.cs:210–210](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/Program.cs#L210-L210)
+[tests/ManualInspection/BridgeWriterHarness/Program.cs:210–210](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/BridgeWriterHarness/Program.cs#L210-L210)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1422,7 +1422,7 @@ flowchart TD
 
 ### MethodDeclaration `Near` · L211–211
 
-[tests/ManualInspection/BridgeWriterHarness/Program.cs:211–211](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/Program.cs#L211-L211)
+[tests/ManualInspection/BridgeWriterHarness/Program.cs:211–211](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/BridgeWriterHarness/Program.cs#L211-L211)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1472,7 +1472,7 @@ flowchart TD
 
 ### MethodDeclaration `True` · L212–212
 
-[tests/ManualInspection/BridgeWriterHarness/Program.cs:212–212](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/Program.cs#L212-L212)
+[tests/ManualInspection/BridgeWriterHarness/Program.cs:212–212](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/BridgeWriterHarness/Program.cs#L212-L212)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1516,7 +1516,7 @@ flowchart TD
 
 ### MethodDeclaration `Throws` · L213–213
 
-[tests/ManualInspection/BridgeWriterHarness/Program.cs:213–213](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/Program.cs#L213-L213)
+[tests/ManualInspection/BridgeWriterHarness/Program.cs:213–213](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/BridgeWriterHarness/Program.cs#L213-L213)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1571,7 +1571,7 @@ flowchart TD
 
 ### MethodDeclaration `ThrowsAsync` · L214–214
 
-[tests/ManualInspection/BridgeWriterHarness/Program.cs:214–214](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/Program.cs#L214-L214)
+[tests/ManualInspection/BridgeWriterHarness/Program.cs:214–214](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/BridgeWriterHarness/Program.cs#L214-L214)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1627,7 +1627,7 @@ flowchart TD
 
 ### MethodDeclaration `Check` · L215–215
 
-[tests/ManualInspection/BridgeWriterHarness/Program.cs:215–215](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/Program.cs#L215-L215)
+[tests/ManualInspection/BridgeWriterHarness/Program.cs:215–215](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/BridgeWriterHarness/Program.cs#L215-L215)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1664,7 +1664,7 @@ flowchart TD
 
 ### MethodDeclaration `CheckAsync` · L216–216
 
-[tests/ManualInspection/BridgeWriterHarness/Program.cs:216–216](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/Program.cs#L216-L216)
+[tests/ManualInspection/BridgeWriterHarness/Program.cs:216–216](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/BridgeWriterHarness/Program.cs#L216-L216)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

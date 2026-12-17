@@ -1,6 +1,6 @@
 A3 LD Code Ref · 문서용 전체 주석 해설본
 원본: Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs
-Commit: 9864b096b93ac57652014d5b64393d6f3bd50097
+Commit: c685e8bb1d4a6561222c2760cabffde8882a1e21
 각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
 
 // 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.Globalization;
@@ -32,74 +32,118 @@ L000014 | public partial class CReviewShiftOffsetDialog : Window ⟦EOL⟧
 L000015 | { ⟦EOL⟧
 // 해설 L16: 변수의 초기값을 지정합니다: _choice = EN_REVIEW_SHIFT_OFFSET_CHOICE.Cancel
 L000016 |     private EN_REVIEW_SHIFT_OFFSET_CHOICE _choice = EN_REVIEW_SHIFT_OFFSET_CHOICE.Cancel; ⟦EOL⟧
-L000017 |  ⟦EOL⟧
-// 해설 L18: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CReviewShiftOffsetDialog.CReviewShiftOffsetDialog(Drilling.Common.Station.ST_MANUAL_MOF_COMPLETION, string)
-L000018 |     private CReviewShiftOffsetDialog(ST_MANUAL_MOF_COMPLETION completion, string context) ⟦EOL⟧
-// 해설 L19: 구문 블록 경계입니다 · 소속 .ctor.
-L000019 |     { ⟦EOL⟧
-// 해설 L20: 함수·델리게이트 또는 객체 생성자를 호출합니다: InitializeComponent()
-L000020 |         InitializeComponent(); ⟦EOL⟧
-// 해설 L21: 값을 대상에 대입합니다: ContextText.Text = context
-L000021 |         ContextText.Text = context; ⟦EOL⟧
-// 해설 L22: 값을 대상에 대입합니다: CompletedAtText.Text = completion.CompletedAt.ToLocalTime().ToString("yyyy-MM-dd HH:mm:ss", CultureInfo.InvariantCulture) / 함수·델리게이트 또는 객체 생성자를 호출합니다: completion.CompletedAt.ToLocalTime().ToString("yyyy-MM-dd HH:mm:ss", CultureInfo.InvariantCulture) / 함수·델리게이트 또는 객체 생성자를 호출합니다: completion.CompletedAt.ToLocalTime()
-L000022 |         CompletedAtText.Text = completion.CompletedAt.ToLocalTime().ToString("yyyy-MM-dd HH:mm:ss", CultureInfo.InvariantCulture); ⟦EOL⟧
-// 해설 L23: 값을 대상에 대입합니다: ShiftXText.Text = $"{completion.ShiftOffsetX:+0.000000;-0.000000;0.000000} mm"
-L000023 |         ShiftXText.Text = $"{completion.ShiftOffsetX:+0.000000;-0.000000;0.000000} mm"; ⟦EOL⟧
-// 해설 L24: 값을 대상에 대입합니다: ShiftYText.Text = $"{completion.ShiftOffsetY:+0.000000;-0.000000;0.000000} mm"
-L000024 |         ShiftYText.Text = $"{completion.ShiftOffsetY:+0.000000;-0.000000;0.000000} mm"; ⟦EOL⟧
-// 해설 L25: 구문 블록 경계입니다 · 소속 .ctor.
-L000025 |     } ⟦EOL⟧
-L000026 |  ⟦EOL⟧
-// 해설 L27: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.EN_REVIEW_SHIFT_OFFSET_CHOICE Drilling.UI.Popup.CReviewShiftOffsetDialog.Show(Drilling.Common.Station.ST_MANUAL_MOF_COMPLETION, string)
-L000027 |     public static EN_REVIEW_SHIFT_OFFSET_CHOICE Show(ST_MANUAL_MOF_COMPLETION completion, string context) ⟦EOL⟧
-// 해설 L28: 구문 블록 경계입니다 · 소속 Show.
-L000028 |     { ⟦EOL⟧
-// 해설 L29: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewShiftOffsetDialog(completion, context) { Owner = Application.Current?.MainWindow } / 지역 변수를 선언합니다: var dialog = new CReviewShiftOffsetDialog(completion, context) { Owner = Application.Current?.MainWindow }; / 변수의 초기값을 지정합니다: dialog = new CReviewShiftOffsetDialog(completion, context) { Owner = Application.Current?.MainWindow }
-L000029 |         var dialog = new CReviewShiftOffsetDialog(completion, context) ⟦EOL⟧
-// 해설 L30: 구문 블록 경계입니다 · 소속 Show.
-L000030 |         { ⟦EOL⟧
-// 해설 L31: 값을 대상에 대입합니다: Owner = Application.Current?.MainWindow
-L000031 |             Owner = Application.Current?.MainWindow ⟦EOL⟧
-// 해설 L32: 구문 블록 경계입니다 · 소속 Show.
-L000032 |         }; ⟦EOL⟧
-// 해설 L33: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog()
-L000033 |         dialog.ShowDialog(); ⟦EOL⟧
-// 해설 L34: 호출자에게 값 또는 제어를 반환합니다: return dialog._choice;
-L000034 |         return dialog._choice; ⟦EOL⟧
-// 해설 L35: 구문 블록 경계입니다 · 소속 Show.
-L000035 |     } ⟦EOL⟧
-L000036 |  ⟦EOL⟧
-// 해설 L37: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CReviewShiftOffsetDialog.OnApplyClicked(object, RoutedEventArgs)
-L000037 |     private void OnApplyClicked(object sender, RoutedEventArgs e) ⟦EOL⟧
-// 해설 L38: 구문 블록 경계입니다 · 소속 OnApplyClicked.
-L000038 |     { ⟦EOL⟧
-// 해설 L39: 값을 대상에 대입합니다: _choice = EN_REVIEW_SHIFT_OFFSET_CHOICE.Apply
-L000039 |         _choice = EN_REVIEW_SHIFT_OFFSET_CHOICE.Apply; ⟦EOL⟧
-// 해설 L40: 값을 대상에 대입합니다: DialogResult = true
-L000040 |         DialogResult = true; ⟦EOL⟧
-// 해설 L41: 구문 블록 경계입니다 · 소속 OnApplyClicked.
-L000041 |     } ⟦EOL⟧
-L000042 |  ⟦EOL⟧
-// 해설 L43: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CReviewShiftOffsetDialog.OnWithoutShiftClicked(object, RoutedEventArgs)
-L000043 |     private void OnWithoutShiftClicked(object sender, RoutedEventArgs e) ⟦EOL⟧
-// 해설 L44: 구문 블록 경계입니다 · 소속 OnWithoutShiftClicked.
-L000044 |     { ⟦EOL⟧
-// 해설 L45: 값을 대상에 대입합니다: _choice = EN_REVIEW_SHIFT_OFFSET_CHOICE.WithoutShift
-L000045 |         _choice = EN_REVIEW_SHIFT_OFFSET_CHOICE.WithoutShift; ⟦EOL⟧
-// 해설 L46: 값을 대상에 대입합니다: DialogResult = true
-L000046 |         DialogResult = true; ⟦EOL⟧
-// 해설 L47: 구문 블록 경계입니다 · 소속 OnWithoutShiftClicked.
-L000047 |     } ⟦EOL⟧
-L000048 |  ⟦EOL⟧
-// 해설 L49: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CReviewShiftOffsetDialog.OnCancelClicked(object, RoutedEventArgs)
-L000049 |     private void OnCancelClicked(object sender, RoutedEventArgs e) ⟦EOL⟧
-// 해설 L50: 구문 블록 경계입니다 · 소속 OnCancelClicked.
-L000050 |     { ⟦EOL⟧
-// 해설 L51: 값을 대상에 대입합니다: _choice = EN_REVIEW_SHIFT_OFFSET_CHOICE.Cancel
-L000051 |         _choice = EN_REVIEW_SHIFT_OFFSET_CHOICE.Cancel; ⟦EOL⟧
-// 해설 L52: 값을 대상에 대입합니다: DialogResult = false
-L000052 |         DialogResult = false; ⟦EOL⟧
-// 해설 L53: 구문 블록 경계입니다 · 소속 OnCancelClicked.
-L000053 |     } ⟦EOL⟧
-// 해설 L54: 구문 블록 경계입니다.
-L000054 | } ⟦EOL⟧
+// 해설 L17: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Popup.CReviewShiftOffsetDialog._canApplyHistory
+L000017 |     private readonly bool _canApplyHistory; ⟦EOL⟧
+L000018 |  ⟦EOL⟧
+// 해설 L19: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CReviewShiftOffsetDialog.CReviewShiftOffsetDialog(Drilling.Common.Station.ST_MANUAL_MOF_COMPLETION, string, string?)
+L000019 |     private CReviewShiftOffsetDialog(ST_MANUAL_MOF_COMPLETION completion, string context, string? recipeId) ⟦EOL⟧
+// 해설 L20: 구문 블록 경계입니다 · 소속 .ctor.
+L000020 |     { ⟦EOL⟧
+// 해설 L21: 함수·델리게이트 또는 객체 생성자를 호출합니다: InitializeComponent()
+L000021 |         InitializeComponent(); ⟦EOL⟧
+// 해설 L22: 함수·델리게이트 또는 객체 생성자를 호출합니다: .Trim() / 지역 변수를 선언합니다: var sourceRecipe = completion.RecipeId?.Trim() ?? ""; / 변수의 초기값을 지정합니다: sourceRecipe = completion.RecipeId?.Trim() ?? ""
+L000022 |         var sourceRecipe = completion.RecipeId?.Trim() ?? ""; ⟦EOL⟧
+// 해설 L23: 함수·델리게이트 또는 객체 생성자를 호출합니다: .Trim() / 지역 변수를 선언합니다: var selectedRecipe = recipeId?.Trim() ?? ""; / 변수의 초기값을 지정합니다: selectedRecipe = recipeId?.Trim() ?? ""
+L000023 |         var selectedRecipe = recipeId?.Trim() ?? ""; ⟦EOL⟧
+// 해설 L24: 지역 변수를 선언합니다: var sourceKnown = sourceRecipe.Length > 0; / 변수의 초기값을 지정합니다: sourceKnown = sourceRecipe.Length > 0
+L000024 |         var sourceKnown = sourceRecipe.Length > 0; ⟦EOL⟧
+// 해설 L25: 지역 변수를 선언합니다: var selectedKnown = selectedRecipe.Length > 0; / 변수의 초기값을 지정합니다: selectedKnown = selectedRecipe.Length > 0
+L000025 |         var selectedKnown = selectedRecipe.Length > 0; ⟦EOL⟧
+// 해설 L26: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Equals(sourceRecipe, selectedRecipe, StringComparison.OrdinalIgnoreCase) / 지역 변수를 선언합니다: var mismatch = sourceKnown && selectedKnown && !string.Equals(sourceRecipe, selectedRecipe, StringComparison.OrdinalIgnoreCase); / 변수의 초기값을 지정합니다: mismatch = sourceKnown && selectedKnown && !string.Equals(sourceRecipe, selectedRecipe, StringComparison.OrdinalIgnoreCase)
+L000026 |         var mismatch = sourceKnown && selectedKnown && !string.Equals(sourceRecipe, selectedRecipe, StringComparison.OrdinalIgnoreCase); ⟦EOL⟧
+// 해설 L27: 값을 대상에 대입합니다: _canApplyHistory = !mismatch
+L000027 |         _canApplyHistory = !mismatch; ⟦EOL⟧
+// 해설 L28: 값을 대상에 대입합니다: ApplyShiftButton.IsEnabled = _canApplyHistory
+L000028 |         ApplyShiftButton.IsEnabled = _canApplyHistory; ⟦EOL⟧
+// 해설 L29: 조건에 따라 결과식을 선택합니다: sourceKnown ? sourceRecipe : "기록 없음" / 지역 변수를 선언합니다: var recipeContext = $"가공 Recipe {(sourceKnown ? sourceRecipe : "기록 없음")}\n" + $"검사 Recipe {(selectedKnown ? selectedRecipe : "미선택")}"; / 변수의 초기값을 지정합니다: recipeContext = $"가공 Recipe {(sourceKnown ? sourceRecipe : "기록 없음")}\n" + $"검사 Recipe {(selectedKnown ? selectedRecipe : "미선택")}"
+L000029 |         var recipeContext = $"가공 Recipe  {(sourceKnown ? sourceRecipe : "기록 없음")}\n" + ⟦EOL⟧
+// 해설 L30: 조건에 따라 결과식을 선택합니다: selectedKnown ? selectedRecipe : "미선택"
+L000030 |                             $"검사 Recipe  {(selectedKnown ? selectedRecipe : "미선택")}"; ⟦EOL⟧
+// 해설 L31: 조건에 따라 결과식을 선택합니다: !sourceKnown ? "이전 가공 이력에는 Recipe가 없어 일치 여부를 확인할 수 없습니다. 적용 전에 확인해 주세요." : mismatch ? "가공 Recipe와 검사 Recipe가 달라 해당 Shift를 적용할 수 없습니다." : !selectedKnown ? "검사 Recipe가 없어 일치 여부를 확인할 수 없습니다." : "가공 Recipe와 검사 Recipe가 일치합니다." / 지역 변수를 선언합니다: var historyNotice = !sourceKnown ? "이전 가공 이력에는 Recipe가 없어 일치 여부를 확인할 수 없습니다. 적용 전에 확인해 주세요." : mismatch ? "가공 Recipe와 검사 Recipe가 달라 해당 Shift를 적용할 수 없습니다." : !selectedKnown ? "검사 Recipe가 없어 일치 여부를 확인할 수 없습니다." : "가공 Recipe와 검사 Reci / 변수의 초기값을 지정합니다: historyNotice = !sourceKnown ? "이전
+L000031 |         var historyNotice = !sourceKnown ⟦EOL⟧
+// 해설 L32: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CReviewShiftOffsetDialog.CReviewShiftOffsetDialog(Drilling.Common.Station.ST_MANUAL_MOF_COMPLETION, string, string?)
+L000032 |             ? "이전 가공 이력에는 Recipe가 없어 일치 여부를 확인할 수 없습니다. 적용 전에 확인해 주세요." ⟦EOL⟧
+// 해설 L33: 조건에 따라 결과식을 선택합니다: mismatch ? "가공 Recipe와 검사 Recipe가 달라 해당 Shift를 적용할 수 없습니다." : !selectedKnown ? "검사 Recipe가 없어 일치 여부를 확인할 수 없습니다." : "가공 Recipe와 검사 Recipe가 일치합니다."
+L000033 |             : mismatch ⟦EOL⟧
+// 해설 L34: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CReviewShiftOffsetDialog.CReviewShiftOffsetDialog(Drilling.Common.Station.ST_MANUAL_MOF_COMPLETION, string, string?)
+L000034 |                 ? "가공 Recipe와 검사 Recipe가 달라 해당 Shift를 적용할 수 없습니다." ⟦EOL⟧
+// 해설 L35: 조건에 따라 결과식을 선택합니다: !selectedKnown ? "검사 Recipe가 없어 일치 여부를 확인할 수 없습니다." : "가공 Recipe와 검사 Recipe가 일치합니다."
+L000035 |                 : !selectedKnown ⟦EOL⟧
+// 해설 L36: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CReviewShiftOffsetDialog.CReviewShiftOffsetDialog(Drilling.Common.Station.ST_MANUAL_MOF_COMPLETION, string, string?)
+L000036 |                     ? "검사 Recipe가 없어 일치 여부를 확인할 수 없습니다." ⟦EOL⟧
+// 해설 L37: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CReviewShiftOffsetDialog.CReviewShiftOffsetDialog(Drilling.Common.Station.ST_MANUAL_MOF_COMPLETION, string, string?)
+L000037 |                     : "가공 Recipe와 검사 Recipe가 일치합니다."; ⟦EOL⟧
+// 해설 L38: 값을 대상에 대입합니다: ContextText.Text = $"{context}\n\n{recipeContext}\n{historyNotice}"
+L000038 |         ContextText.Text = $"{context}\n\n{recipeContext}\n{historyNotice}"; ⟦EOL⟧
+// 해설 L39: 값을 대상에 대입합니다: ApplyShiftButton.ToolTip = mismatch ? "미적용 검사를 선택하거나 취소해 주세요." : "최근 완료한 수동 가공의 누적 Shift를 검사에 적용합니다." / 조건에 따라 결과식을 선택합니다: mismatch ? "미적용 검사를 선택하거나 취소해 주세요." : "최근 완료한 수동 가공의 누적 Shift를 검사에 적용합니다."
+L000039 |         ApplyShiftButton.ToolTip = mismatch ⟦EOL⟧
+// 해설 L40: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CReviewShiftOffsetDialog.CReviewShiftOffsetDialog(Drilling.Common.Station.ST_MANUAL_MOF_COMPLETION, string, string?)
+L000040 |             ? "미적용 검사를 선택하거나 취소해 주세요." ⟦EOL⟧
+// 해설 L41: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CReviewShiftOffsetDialog.CReviewShiftOffsetDialog(Drilling.Common.Station.ST_MANUAL_MOF_COMPLETION, string, string?)
+L000041 |             : "최근 완료한 수동 가공의 누적 Shift를 검사에 적용합니다."; ⟦EOL⟧
+// 해설 L42: 값을 대상에 대입합니다: CompletedAtText.Text = completion.CompletedAt.ToLocalTime().ToString("yyyy-MM-dd HH:mm:ss", CultureInfo.InvariantCulture) / 함수·델리게이트 또는 객체 생성자를 호출합니다: completion.CompletedAt.ToLocalTime().ToString("yyyy-MM-dd HH:mm:ss", CultureInfo.InvariantCulture) / 함수·델리게이트 또는 객체 생성자를 호출합니다: completion.CompletedAt.ToLocalTime()
+L000042 |         CompletedAtText.Text = completion.CompletedAt.ToLocalTime().ToString("yyyy-MM-dd HH:mm:ss", CultureInfo.InvariantCulture); ⟦EOL⟧
+// 해설 L43: 값을 대상에 대입합니다: ShiftXText.Text = $"{completion.ShiftOffsetX:+0.000000;-0.000000;0.000000} mm"
+L000043 |         ShiftXText.Text = $"{completion.ShiftOffsetX:+0.000000;-0.000000;0.000000} mm"; ⟦EOL⟧
+// 해설 L44: 값을 대상에 대입합니다: ShiftYText.Text = $"{completion.ShiftOffsetY:+0.000000;-0.000000;0.000000} mm"
+L000044 |         ShiftYText.Text = $"{completion.ShiftOffsetY:+0.000000;-0.000000;0.000000} mm"; ⟦EOL⟧
+// 해설 L45: 구문 블록 경계입니다 · 소속 .ctor.
+L000045 |     } ⟦EOL⟧
+L000046 |  ⟦EOL⟧
+// 해설 L47: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.EN_REVIEW_SHIFT_OFFSET_CHOICE Drilling.UI.Popup.CReviewShiftOffsetDialog.Show(Drilling.Common.Station.ST_MANUAL_MOF_COMPLETION, string, string?)
+L000047 |     public static EN_REVIEW_SHIFT_OFFSET_CHOICE Show(ST_MANUAL_MOF_COMPLETION completion, string context, string? recipeId = null) ⟦EOL⟧
+// 해설 L48: 구문 블록 경계입니다 · 소속 Show.
+L000048 |     { ⟦EOL⟧
+// 해설 L49: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewShiftOffsetDialog(completion, context, recipeId) { Owner = Application.Current?.MainWindow } / 지역 변수를 선언합니다: var dialog = new CReviewShiftOffsetDialog(completion, context, recipeId) { Owner = Application.Current?.MainWindow }; / 변수의 초기값을 지정합니다: dialog = new CReviewShiftOffsetDialog(completion, context, recipeId) { Owner = Application.Current?.MainWindow }
+L000049 |         var dialog = new CReviewShiftOffsetDialog(completion, context, recipeId) ⟦EOL⟧
+// 해설 L50: 구문 블록 경계입니다 · 소속 Show.
+L000050 |         { ⟦EOL⟧
+// 해설 L51: 값을 대상에 대입합니다: Owner = Application.Current?.MainWindow
+L000051 |             Owner = Application.Current?.MainWindow ⟦EOL⟧
+// 해설 L52: 구문 블록 경계입니다 · 소속 Show.
+L000052 |         }; ⟦EOL⟧
+// 해설 L53: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog()
+L000053 |         dialog.ShowDialog(); ⟦EOL⟧
+// 해설 L54: 호출자에게 값 또는 제어를 반환합니다: return dialog._choice;
+L000054 |         return dialog._choice; ⟦EOL⟧
+// 해설 L55: 구문 블록 경계입니다 · 소속 Show.
+L000055 |     } ⟦EOL⟧
+L000056 |  ⟦EOL⟧
+// 해설 L57: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CReviewShiftOffsetDialog.OnApplyClicked(object, RoutedEventArgs)
+L000057 |     private void OnApplyClicked(object sender, RoutedEventArgs e) ⟦EOL⟧
+// 해설 L58: 구문 블록 경계입니다 · 소속 OnApplyClicked.
+L000058 |     { ⟦EOL⟧
+// 해설 L59: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000059 |         // @보호 [리뷰검사] 검증 - 알려진 다른 레시피 이력은 UI 상태와 무관하게 적용 선택을 차단한다. ⟦EOL⟧
+// 해설 L60: 조건에 따라 분기합니다: if (!_canApplyHistory) / 호출자에게 값 또는 제어를 반환합니다: return;
+L000060 |         if (!_canApplyHistory) return; ⟦EOL⟧
+// 해설 L61: 값을 대상에 대입합니다: _choice = EN_REVIEW_SHIFT_OFFSET_CHOICE.Apply
+L000061 |         _choice = EN_REVIEW_SHIFT_OFFSET_CHOICE.Apply; ⟦EOL⟧
+// 해설 L62: 값을 대상에 대입합니다: DialogResult = true
+L000062 |         DialogResult = true; ⟦EOL⟧
+// 해설 L63: 구문 블록 경계입니다 · 소속 OnApplyClicked.
+L000063 |     } ⟦EOL⟧
+L000064 |  ⟦EOL⟧
+// 해설 L65: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CReviewShiftOffsetDialog.OnWithoutShiftClicked(object, RoutedEventArgs)
+L000065 |     private void OnWithoutShiftClicked(object sender, RoutedEventArgs e) ⟦EOL⟧
+// 해설 L66: 구문 블록 경계입니다 · 소속 OnWithoutShiftClicked.
+L000066 |     { ⟦EOL⟧
+// 해설 L67: 값을 대상에 대입합니다: _choice = EN_REVIEW_SHIFT_OFFSET_CHOICE.WithoutShift
+L000067 |         _choice = EN_REVIEW_SHIFT_OFFSET_CHOICE.WithoutShift; ⟦EOL⟧
+// 해설 L68: 값을 대상에 대입합니다: DialogResult = true
+L000068 |         DialogResult = true; ⟦EOL⟧
+// 해설 L69: 구문 블록 경계입니다 · 소속 OnWithoutShiftClicked.
+L000069 |     } ⟦EOL⟧
+L000070 |  ⟦EOL⟧
+// 해설 L71: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CReviewShiftOffsetDialog.OnCancelClicked(object, RoutedEventArgs)
+L000071 |     private void OnCancelClicked(object sender, RoutedEventArgs e) ⟦EOL⟧
+// 해설 L72: 구문 블록 경계입니다 · 소속 OnCancelClicked.
+L000072 |     { ⟦EOL⟧
+// 해설 L73: 값을 대상에 대입합니다: _choice = EN_REVIEW_SHIFT_OFFSET_CHOICE.Cancel
+L000073 |         _choice = EN_REVIEW_SHIFT_OFFSET_CHOICE.Cancel; ⟦EOL⟧
+// 해설 L74: 값을 대상에 대입합니다: DialogResult = false
+L000074 |         DialogResult = false; ⟦EOL⟧
+// 해설 L75: 구문 블록 경계입니다 · 소속 OnCancelClicked.
+L000075 |     } ⟦EOL⟧
+// 해설 L76: 구문 블록 경계입니다.
+L000076 | } ⟦EOL⟧

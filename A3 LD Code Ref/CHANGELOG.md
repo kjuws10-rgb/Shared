@@ -1,5 +1,13 @@
 # 코드 레퍼런스 변경 이력
 
+## 2026-12-17 · 12.17.0 · 가공 좌표, 검사 결과, 파워 기록
+
+원본 9864b096b93ac57652014d5b64393d6f3bd50097 → c685e8bb1d4a6561222c2760cabffde8882a1e21, Ver 12.16.0. 4개 커밋과 97개 변경 파일을 확인했습니다. 수동 Shift 확정과 자동 가공의 파일 재사용, 최종 보정 파일의 읽기·표시·가공 준비, 기동 시점과 장치별 응답, 파워 로그를 추적했습니다.
+
+[수동 Shift](manual/architecture/12-16-process.md) · [Review 보정](manual/review/12-16-review.md) · [시작과 파워](manual/architecture/12-16-runtime.md) · [검증](validation/README.md)
+
+전체 문서를 다시 생성했습니다. 직전 검증 파일은 history에 원본 바이트로 보존했습니다. 이번 버전의 증거는 manifest와 검증 목차에서 연결된 항목을 사용합니다.
+
 ## 2026-12-11 · 12.11.1 · 검사 결과 편집·자동 예고·연결 축 검증
 
 원본 `c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9` → `9864b096b93ac57652014d5b64393d6f3bd50097`(Ver12.9.0),1Commit·24파일(+710/-347,신규2)을 반영했습니다. 직접 검사점 작업 gate, native 방식 자동 계산, live/saved preview 분리, X/Y복사 판정 승계, 재검사 NG 전체 미반영, 적용 진행 창, Automation1 실제 축명 검증·서버 peer 상태를 추적했습니다. 좌표식/Mask·CSV writer·Product 계약은 이번 diff에서 바뀌지 않았습니다.

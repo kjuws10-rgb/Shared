@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
+| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
 | 원본 SHA256 | 6da296b355cb2620ed7f6805a7955141d19336c261f9989fcefb4a8f4a1d5764 |
 | 파일 분류 | code |
 | 원본 크기/행 | 13,314 bytes / 150 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/ControllerHarness/CellOverviewCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/ControllerHarness/CellOverviewCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -35,7 +35,7 @@
 
 ### MethodDeclaration `RunCellOverviewChecks` · L8–137
 
-[tests/ManualInspection/ControllerHarness/CellOverviewCases.cs:8–137](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/ControllerHarness/CellOverviewCases.cs#L8-L137)
+[tests/ManualInspection/ControllerHarness/CellOverviewCases.cs:8–137](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/ControllerHarness/CellOverviewCases.cs#L8-L137)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -137,10 +137,10 @@
 | 79 | Loaded | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 79 | Archive | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 79 | OpenFile | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 80 | new CManualInspectionUiRequest | resolved | Drilling.UI.Views.CManualInspectionUiRequest.CManualInspectionUiRequest() · Drilling.UI/Views/CManualInspectionUiContract.cs:290 |
+| 80 | new CManualInspectionUiRequest | resolved | Drilling.UI.Views.CManualInspectionUiRequest.CManualInspectionUiRequest() · Drilling.UI/Views/CManualInspectionUiContract.cs:292 |
 | 81 | Do | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 82 | Throws | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 82 | c.ExecuteAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.ExecuteAsync(Drilling.UI.Views.EN_MANUAL_INSPECTION_UI_ACTION, Drilling.UI.Views.CManualInspectionUiRequest, System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:375 |
+| 82 | c.ExecuteAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.ExecuteAsync(Drilling.UI.Views.EN_MANUAL_INSPECTION_UI_ACTION, Drilling.UI.Views.CManualInspectionUiRequest, System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:426 |
 | 82 | True | candidate | OverloadResolutionFailure |
 | 84 | Check | candidate | OverloadResolutionFailure |
 | 86 | Loaded | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -190,7 +190,7 @@
 | 112 | nativeSession.All | unresolved | None |
 | 112 | File.ReadAllText | unresolved | None |
 | 113 | new FakeBackend | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 113 | new CManualInspectionController | resolved | Drilling.UI.Menu.Menus.CManualInspectionController.CManualInspectionController(Drilling.UI.Menu.Menus.IManualInspectionBackend, System.Action<string>?, System.TimeProvider?, System.Func<Drilling.Common.Review.ST_REVIEW_RESULT_LEVEL_SETTINGS>?) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:96 |
+| 113 | new CManualInspectionController | resolved | Drilling.UI.Menu.Menus.CManualInspectionController.CManualInspectionController(Drilling.UI.Menu.Menus.IManualInspectionBackend, System.Action<string>?, System.TimeProvider?, System.Func<Drilling.Common.Review.ST_REVIEW_RESULT_LEVEL_SETTINGS>?) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:134 |
 | 113 | Do | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 114 | True | candidate | OverloadResolutionFailure |
 | 115 | Do | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -613,7 +613,7 @@ flowchart TD
 
 ### MethodDeclaration `OpenFile` · L138–138
 
-[tests/ManualInspection/ControllerHarness/CellOverviewCases.cs:138–138](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/ControllerHarness/CellOverviewCases.cs#L138-L138)
+[tests/ManualInspection/ControllerHarness/CellOverviewCases.cs:138–138](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/ControllerHarness/CellOverviewCases.cs#L138-L138)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -648,7 +648,7 @@ flowchart TD
 
 ### MethodDeclaration `Archive` · L139–149
 
-[tests/ManualInspection/ControllerHarness/CellOverviewCases.cs:139–149](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/ControllerHarness/CellOverviewCases.cs#L139-L149)
+[tests/ManualInspection/ControllerHarness/CellOverviewCases.cs:139–149](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/ControllerHarness/CellOverviewCases.cs#L139-L149)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

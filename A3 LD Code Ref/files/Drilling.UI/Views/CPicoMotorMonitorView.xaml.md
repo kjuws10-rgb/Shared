@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
-| 원본 SHA256 | 1d757532f556e72828c082d869aa3231926671bebe787342c5796c4b4e4a968d |
+| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
+| 원본 SHA256 | 7e3d629ffbe0547e955aae0e00265c6014df41df482b57f0d825ad6581c522b3 |
 | 파일 분류 | code |
-| 원본 크기/행 | 58,158 bytes / 899 physical lines |
+| 원본 크기/행 | 49,658 bytes / 763 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CPicoMotorMonitorView.xaml) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CPicoMotorMonitorView.xaml) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -22,112 +22,110 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | 항목 | 추출 값 |
 | --- | --- |
 | 코드 비하인드 후보 | Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs |
-| 이름 있는 요소 | InputBorder |
-| 이벤트 개수 | 11 |
-| Binding 표현 개수 | 80 |
+| 이름 있는 요소 | InputBorder, DoeOperationLockButton |
+| 이벤트 개수 | 12 |
+| Binding 표현 개수 | 76 |
 
 이름 있는 요소는 WPF가 필드를 생성할 수 있는 XAML 선언입니다. 문서 추출기는 WPF 생성 코드를 만들거나 로드하지 않으므로 C# 원문 멤버 수에 합산하지 않습니다.
 
 | 요소 이름 | 원본 범위 |
 | --- | --- |
-| InputBorder | L163–163 |
+| InputBorder | L171–171 |
+| DoeOperationLockButton | L228–228 |
 
 | 이벤트 | 핸들러 이름 | 원본 범위 | 해석 |
 | --- | --- | --- | --- |
 | PreviewMouseLeftButtonDown | PicoMonitorPreviewMouseLeftButtonDown | L5–5 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| LostKeyboardFocus | PicoValueEditorLostKeyboardFocus | L141–141 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | OpenPicoValueInput | L449–449 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | OpenPicoValueInput | L515–515 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| PreviewMouseDown | PicoJogButtonPreviewMouseDown | L640–640 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| PreviewMouseUp | PicoJogButtonPreviewMouseUp | L641–641 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| MouseLeave | PicoJogButtonMouseLeave | L642–642 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | OpenPicoValueInput | L727–727 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | OpenPicoValueInput | L744–744 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | OpenPicoValueInput | L857–857 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | OpenPicoValueInput | L865–865 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| LostKeyboardFocus | PicoValueEditorLostKeyboardFocus | L149–149 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | DoeOperationLockClick | L229–229 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | OpenPicoValueInput | L364–364 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | OpenPicoValueInput | L408–408 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| PreviewMouseDown | PicoJogButtonPreviewMouseDown | L509–509 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| PreviewMouseUp | PicoJogButtonPreviewMouseUp | L510–510 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| MouseLeave | PicoJogButtonMouseLeave | L511–511 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | OpenPicoValueInput | L594–594 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | OpenPicoValueInput | L611–611 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | OpenPicoValueInput | L722–722 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | OpenPicoValueInput | L730–730 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
 
 | Binding 표현 | 원본 범위 |
 | --- | --- |
-| {Binding IconGeometry} | L184–184 |
-| {Binding Label} | L193–193 |
-| {Binding IconGeometry} | L212–212 |
-| {Binding Label} | L221–221 |
-| {Binding CurrentScreen.Monitor.IsPicoMotor, Converter={StaticResource BooleanToVisibilityConverter}} | L231–231 |
-| {Binding CurrentScreen.Monitor.StatusRows} | L250–250 |
-| {Binding Item} | L257–257 |
-| {Binding Value} | L258–258 |
-| {Binding Unit} | L259–259 |
-| {Binding State} | L260–260 |
-| {Binding CurrentScreen.Monitor.PicoConnectionButtons} | L292–292 |
-| {Binding BackgroundBrush} | L302–302 |
-| {Binding BorderBrush} | L303–303 |
-| {Binding DataContext.CurrentScreen.Monitor.ExecuteOperationCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L304–304 |
-| {Binding} | L305–305 |
-| {Binding IconGeometry} | L314–314 |
-| {Binding Label} | L323–323 |
-| {Binding CurrentScreen.Monitor.PicoMotorSelectButtons} | L347–347 |
-| {Binding BackgroundBrush} | L358–358 |
-| {Binding BorderBrush} | L359–359 |
-| {Binding DataContext.CurrentScreen.Monitor.ExecuteOperationCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L360–360 |
-| {Binding} | L361–361 |
-| {Binding IconGeometry} | L370–370 |
-| {Binding Label} | L379–379 |
-| {Binding CurrentScreen.Monitor.OperationFields[0].Value} | L429–429 |
-| {Binding CurrentScreen.Monitor.OperationFields[1].Value} | L447–447 |
-| {Binding CurrentScreen.Monitor.OperationFields[1]} | L448–448 |
-| {Binding CurrentScreen.Monitor.ExecuteOperationCommand} | L460–460 |
-| {Binding CurrentScreen.Monitor.OperationFields[2].Value} | L495–495 |
-| {Binding CurrentScreen.Monitor.OperationFields[3].Value} | L513–513 |
-| {Binding CurrentScreen.Monitor.OperationFields[3]} | L514–514 |
-| {Binding CurrentScreen.Monitor.ExecuteOperationCommand} | L525–525 |
-| {Binding CurrentScreen.Monitor.PicoMotionStopButtons} | L589–589 |
-| {Binding BackgroundBrush} | L594–594 |
-| {Binding BorderBrush} | L595–595 |
-| {Binding DataContext.CurrentScreen.Monitor.ExecuteOperationCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L596–596 |
-| {Binding} | L597–597 |
-| {Binding} | L598–598 |
-| {Binding CurrentScreen.Monitor.PicoMotionMoveButtons} | L606–606 |
-| {Binding BackgroundBrush} | L616–616 |
-| {Binding BorderBrush} | L617–617 |
-| {Binding DataContext.CurrentScreen.Monitor.ExecuteOperationCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L618–618 |
-| {Binding} | L619–619 |
-| {Binding} | L620–620 |
-| {Binding CurrentScreen.Monitor.PicoMotionJogButtons} | L628–628 |
-| {Binding BackgroundBrush} | L638–638 |
-| {Binding BorderBrush} | L639–639 |
-| {Binding} | L643–643 |
-| {Binding CurrentScreen.Monitor.PicoMotionRelButtons} | L651–651 |
-| {Binding BackgroundBrush} | L661–661 |
-| {Binding BorderBrush} | L663–663 |
-| {Binding DataContext.CurrentScreen.Monitor.ExecuteOperationCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L664–664 |
-| {Binding} | L665–665 |
-| {Binding} | L666–666 |
-| {Binding CurrentScreen.Monitor.OperationFields[4].Value} | L707–707 |
-| {Binding CurrentScreen.Monitor.OperationFields[6].Value} | L725–725 |
-| {Binding CurrentScreen.Monitor.OperationFields[6]} | L726–726 |
-| {Binding CurrentScreen.Monitor.OperationFields[5].Value} | L742–742 |
-| {Binding CurrentScreen.Monitor.OperationFields[5]} | L743–743 |
-| {Binding CurrentScreen.Monitor.ParameterRows} | L777–777 |
-| {Binding Parameter} | L784–784 |
-| {Binding Value} | L785–785 |
-| {Binding State} | L786–786 |
-| {Binding CurrentScreen.Monitor.PicoAllMotorSelectButtons} | L823–823 |
-| {Binding BackgroundBrush} | L837–837 |
-| {Binding BorderBrush} | L838–838 |
-| {Binding DataContext.CurrentScreen.Monitor.ExecuteOperationCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L839–839 |
-| {Binding} | L840–840 |
-| {Binding} | L841–841 |
-| {Binding CurrentScreen.Monitor.OperationFields[7].Value} | L850–850 |
-| {Binding CurrentScreen.Monitor.OperationFields[8].Value} | L855–855 |
-| {Binding CurrentScreen.Monitor.OperationFields[8]} | L856–856 |
-| {Binding CurrentScreen.Monitor.OperationFields[9].Value} | L863–863 |
-| {Binding CurrentScreen.Monitor.OperationFields[9]} | L864–864 |
-| {Binding CurrentScreen.Monitor.PicoAllMotorCommandButtons} | L874–874 |
-| {Binding BackgroundBrush} | L884–884 |
-| {Binding BorderBrush} | L885–885 |
-| {Binding DataContext.CurrentScreen.Monitor.ExecuteOperationCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L886–886 |
-| {Binding} | L887–887 |
-| {Binding} | L888–888 |
+| {Binding CurrentScreen.Monitor.IsDoeOperationUnlocked, FallbackValue=False} | L9–9 |
+| {Binding CurrentScreen.Monitor.IsPicoMotor, Converter={StaticResource BooleanToVisibilityConverter}} | L186–186 |
+| {Binding CurrentScreen.Monitor.StatusRows} | L205–205 |
+| {Binding Item} | L212–212 |
+| {Binding Value} | L213–213 |
+| {Binding Unit} | L214–214 |
+| {Binding State} | L215–215 |
+| {Binding CurrentScreen.Monitor.TiltLockText} | L229–229 |
+| {Binding CurrentScreen.Monitor.PicoConnectionButtons} | L251–251 |
+| {Binding BackgroundBrush} | L261–261 |
+| {Binding BorderBrush} | L262–262 |
+| {Binding DataContext.CurrentScreen.Monitor.ExecuteOperationCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L263–263 |
+| {Binding} | L264–264 |
+| {Binding Label} | L265–265 |
+| {Binding CurrentScreen.Monitor.PicoMotorSelectButtons} | L284–284 |
+| {Binding BackgroundBrush} | L295–295 |
+| {Binding BorderBrush} | L296–296 |
+| {Binding DataContext.CurrentScreen.Monitor.ExecuteOperationCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L297–297 |
+| {Binding} | L298–298 |
+| {Binding Label} | L299–299 |
+| {Binding CurrentScreen.Monitor.OperationFields[0].Value} | L344–344 |
+| {Binding CurrentScreen.Monitor.OperationFields[1].Value} | L362–362 |
+| {Binding CurrentScreen.Monitor.OperationFields[1]} | L363–363 |
+| {Binding CurrentScreen.Monitor.ExecuteOperationCommand} | L375–375 |
+| {Binding CurrentScreen.Monitor.OperationFields[2].Value} | L388–388 |
+| {Binding CurrentScreen.Monitor.OperationFields[3].Value} | L406–406 |
+| {Binding CurrentScreen.Monitor.OperationFields[3]} | L407–407 |
+| {Binding CurrentScreen.Monitor.ExecuteOperationCommand} | L418–418 |
+| {Binding CurrentScreen.Monitor.PicoMotionStopButtons} | L460–460 |
+| {Binding BackgroundBrush} | L465–465 |
+| {Binding BorderBrush} | L466–466 |
+| {Binding DataContext.CurrentScreen.Monitor.ExecuteOperationCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L467–467 |
+| {Binding} | L468–468 |
+| {Binding Label} | L469–469 |
+| {Binding CurrentScreen.Monitor.PicoMotionMoveButtons} | L476–476 |
+| {Binding BackgroundBrush} | L486–486 |
+| {Binding BorderBrush} | L487–487 |
+| {Binding DataContext.CurrentScreen.Monitor.ExecuteOperationCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L488–488 |
+| {Binding} | L489–489 |
+| {Binding Label} | L490–490 |
+| {Binding CurrentScreen.Monitor.PicoMotionJogButtons} | L497–497 |
+| {Binding BackgroundBrush} | L507–507 |
+| {Binding BorderBrush} | L508–508 |
+| {Binding Label} | L512–512 |
+| {Binding CurrentScreen.Monitor.PicoMotionRelButtons} | L519–519 |
+| {Binding BackgroundBrush} | L529–529 |
+| {Binding BorderBrush} | L531–531 |
+| {Binding DataContext.CurrentScreen.Monitor.ExecuteOperationCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L532–532 |
+| {Binding} | L533–533 |
+| {Binding Label} | L534–534 |
+| {Binding CurrentScreen.Monitor.OperationFields[4].Value} | L574–574 |
+| {Binding CurrentScreen.Monitor.OperationFields[6].Value} | L592–592 |
+| {Binding CurrentScreen.Monitor.OperationFields[6]} | L593–593 |
+| {Binding CurrentScreen.Monitor.OperationFields[5].Value} | L609–609 |
+| {Binding CurrentScreen.Monitor.OperationFields[5]} | L610–610 |
+| {Binding CurrentScreen.Monitor.ParameterRows} | L644–644 |
+| {Binding Parameter} | L651–651 |
+| {Binding Value} | L652–652 |
+| {Binding State} | L653–653 |
+| {Binding CurrentScreen.Monitor.PicoAllMotorSelectButtons} | L689–689 |
+| {Binding BackgroundBrush} | L703–703 |
+| {Binding BorderBrush} | L704–704 |
+| {Binding DataContext.CurrentScreen.Monitor.ExecuteOperationCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L705–705 |
+| {Binding} | L706–706 |
+| {Binding Label} | L707–707 |
+| {Binding CurrentScreen.Monitor.OperationFields[7].Value} | L715–715 |
+| {Binding CurrentScreen.Monitor.OperationFields[8].Value} | L720–720 |
+| {Binding CurrentScreen.Monitor.OperationFields[8]} | L721–721 |
+| {Binding CurrentScreen.Monitor.OperationFields[9].Value} | L728–728 |
+| {Binding CurrentScreen.Monitor.OperationFields[9]} | L729–729 |
+| {Binding CurrentScreen.Monitor.PicoAllMotorCommandButtons} | L739–739 |
+| {Binding BackgroundBrush} | L749–749 |
+| {Binding BorderBrush} | L750–750 |
+| {Binding DataContext.CurrentScreen.Monitor.ExecuteOperationCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L751–751 |
+| {Binding} | L752–752 |
+| {Binding Label} | L753–753 |
 
 ## 원문 전체 주석 해설본
 

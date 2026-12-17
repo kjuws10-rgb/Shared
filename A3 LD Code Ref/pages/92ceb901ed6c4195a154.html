@@ -1,20 +1,20 @@
-<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs">Git 원본</a></p><h1>Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs</h1>
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs">Git 원본</a></p><h1>Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs</h1>
 <table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
 <tr><td>원본 저장소</td><td>https://github.com/kjuws10-rgb/A3Drilling.git</td></tr>
-<tr><td>원본 Commit</td><td>9864b096b93ac57652014d5b64393d6f3bd50097</td></tr>
-<tr><td>원본 SHA256</td><td>4a10ad637016acc81c177ca548bddec24992543b451d01d76aa06a6299dde561</td></tr>
+<tr><td>원본 Commit</td><td>c685e8bb1d4a6561222c2760cabffde8882a1e21</td></tr>
+<tr><td>원본 SHA256</td><td>bc6bf5515af41aeedeea9aac29c47e0339a6977906e7cc3c8e17bf83d7d191f0</td></tr>
 <tr><td>파일 분류</td><td>code</td></tr>
-<tr><td>원본 크기/행</td><td>12,510 bytes / 261 physical lines</td></tr>
+<tr><td>원본 크기/행</td><td>13,005 bytes / 265 physical lines</td></tr>
 <tr><td>인코딩</td><td>utf-8-sig</td></tr>
 <tr><td>검토 범위</td><td>구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다.</td></tr>
-<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs">고정 Commit 원본</a></td></tr>
+<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs">고정 Commit 원본</a></td></tr>
 </tbody></table>
 <h2>파일의 역할과 읽는 순서</h2>
 <p>WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트와 코드 비하인드, RootView의 조립 경로를 함께 추적합니다.</p>
 <p><img alt="파일 관계도" src="../diagrams/files/92ceb901ed6c4195a154.svg"></p>
 <h2>네임스페이스·타입·상속</h2>
 <table><thead><tr><th>타입</th><th>구분</th><th>원본 범위</th><th>선언/상속</th></tr></thead><tbody>
-<tr><td>CManualInspectionSampleView</td><td>ClassDeclaration</td><td>7–261</td><td>CManualInspectionSampleView</td></tr>
+<tr><td>CManualInspectionSampleView</td><td>ClassDeclaration</td><td>7–265</td><td>CManualInspectionSampleView</td></tr>
 </tbody></table>
 <h2>멤버 빠른 목록</h2>
 <table><thead><tr><th>이름</th><th>종류</th><th>범위</th><th>서명</th></tr></thead><tbody>
@@ -36,16 +36,16 @@
 <tr><td>OffsetReplacePreview_Click</td><td>MethodDeclaration</td><td>L126–127</td><td>void Drilling.UI.Views.CManualInspectionSampleView.OffsetReplacePreview_Click(object, RoutedEventArgs)</td></tr>
 <tr><td>OffsetAccumulatePreview_Click</td><td>MethodDeclaration</td><td>L129–130</td><td>void Drilling.UI.Views.CManualInspectionSampleView.OffsetAccumulatePreview_Click(object, RoutedEventArgs)</td></tr>
 <tr><td>ShowSampleOffsetWritePreview</td><td>MethodDeclaration</td><td>L132–162</td><td>System.Threading.Tasks.Task Drilling.UI.Views.CManualInspectionSampleView.ShowSampleOffsetWritePreview(Drilling.UI.Views.ENSampleOffsetApplyMode)</td></tr>
-<tr><td>OffsetApply_Click</td><td>MethodDeclaration</td><td>L164–201</td><td>void Drilling.UI.Views.CManualInspectionSampleView.OffsetApply_Click(object, RoutedEventArgs)</td></tr>
-<tr><td>OffsetRollback_Click</td><td>MethodDeclaration</td><td>L203–203</td><td>void Drilling.UI.Views.CManualInspectionSampleView.OffsetRollback_Click(object, RoutedEventArgs)</td></tr>
-<tr><td>OffsetInit_Click</td><td>MethodDeclaration</td><td>L204–204</td><td>void Drilling.UI.Views.CManualInspectionSampleView.OffsetInit_Click(object, RoutedEventArgs)</td></tr>
-<tr><td>RunSampleOffsetHistoryAction</td><td>MethodDeclaration</td><td>L206–231</td><td>System.Threading.Tasks.Task Drilling.UI.Views.CManualInspectionSampleView.RunSampleOffsetHistoryAction(bool)</td></tr>
-<tr><td>OverlaySampleOffsetWritePreview</td><td>MethodDeclaration</td><td>L233–244</td><td>Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.OverlaySampleOffsetWritePreview(System.Collections.Generic.IEnumerable&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt;, Drilling.UI.Views.CSampleOffsetApplyPreview)</td></tr>
-<tr><td>OverlaySampleOffsetPreview</td><td>MethodDeclaration</td><td>L246–260</td><td>Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.OverlaySampleOffsetPreview(System.Collections.Generic.IEnumerable&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt;, System.Collections.Generic.IReadOnlyDictionary&lt;Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CManualInspectionUiOffset&gt;)</td></tr>
+<tr><td>OffsetApply_Click</td><td>MethodDeclaration</td><td>L164–203</td><td>void Drilling.UI.Views.CManualInspectionSampleView.OffsetApply_Click(object, RoutedEventArgs)</td></tr>
+<tr><td>OffsetRollback_Click</td><td>MethodDeclaration</td><td>L205–205</td><td>void Drilling.UI.Views.CManualInspectionSampleView.OffsetRollback_Click(object, RoutedEventArgs)</td></tr>
+<tr><td>OffsetInit_Click</td><td>MethodDeclaration</td><td>L206–206</td><td>void Drilling.UI.Views.CManualInspectionSampleView.OffsetInit_Click(object, RoutedEventArgs)</td></tr>
+<tr><td>RunSampleOffsetHistoryAction</td><td>MethodDeclaration</td><td>L208–235</td><td>System.Threading.Tasks.Task Drilling.UI.Views.CManualInspectionSampleView.RunSampleOffsetHistoryAction(bool)</td></tr>
+<tr><td>OverlaySampleOffsetWritePreview</td><td>MethodDeclaration</td><td>L237–248</td><td>Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.OverlaySampleOffsetWritePreview(System.Collections.Generic.IEnumerable&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt;, Drilling.UI.Views.CSampleOffsetApplyPreview)</td></tr>
+<tr><td>OverlaySampleOffsetPreview</td><td>MethodDeclaration</td><td>L250–264</td><td>Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.OverlaySampleOffsetPreview(System.Collections.Generic.IEnumerable&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt;, System.Collections.Generic.IReadOnlyDictionary&lt;Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CManualInspectionUiOffset&gt;)</td></tr>
 </tbody></table>
 <h2>멤버별 상세 계약·호출·처리 해설</h2>
 <h3 id="L9">FieldDeclaration <code>_offsetCalculation</code> · L9–9</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L9-L9">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:9–9</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L9-L9">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:9–9</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Threading.CancellationTokenSource? Drilling.UI.Views.CManualInspectionSampleView._offsetCalculation</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -55,7 +55,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L10">FieldDeclaration <code>_offsetPreview</code> · L10–10</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L10-L10">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:10–10</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L10-L10">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:10–10</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>(Drilling.UI.Views.CSampleReviewResultFrame Frame, System.Collections.Generic.IReadOnlyDictionary&lt;Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CManualInspectionUiOffset&gt; Values)? Drilling.UI.Views.CManualInspectionSampleView._offsetPreview</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -65,7 +65,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L12">FieldDeclaration <code>_liveOffsetPreview</code> · L12–12</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L12-L12">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:12–12</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L12-L12">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:12–12</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>(Drilling.UI.Views.CSampleReviewResultFrame Frame, System.Collections.Generic.IReadOnlyDictionary&lt;Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CManualInspectionUiOffset&gt; Values)? Drilling.UI.Views.CManualInspectionSampleView._liveOffsetPreview</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -75,7 +75,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L13">FieldDeclaration <code>_offsetWritePreview</code> · L13–13</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L13-L13">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:13–13</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L13-L13">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:13–13</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.UI.Views.CSampleOffsetApplyPreview? Drilling.UI.Views.CManualInspectionSampleView._offsetWritePreview</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -85,7 +85,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L14">FieldDeclaration <code>_offsetWriteBusy</code> · L14–14</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L14-L14">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:14–14</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L14-L14">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:14–14</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Views.CManualInspectionSampleView._offsetWriteBusy</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -95,7 +95,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L15">FieldDeclaration <code>_offsetCalculationAttempt</code> · L15–15</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L15-L15">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:15–15</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L15-L15">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:15–15</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>(Drilling.UI.Views.CSampleReviewResultFrame Frame, Drilling.UI.Views.ENSampleOffsetMethod Method)? Drilling.UI.Views.CManualInspectionSampleView._offsetCalculationAttempt</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -105,7 +105,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L16">FieldDeclaration <code>_liveOffsetCalculationAttempt</code> · L16–16</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L16-L16">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:16–16</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L16-L16">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:16–16</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.UI.Views.CSampleReviewResultFrame? Drilling.UI.Views.CManualInspectionSampleView._liveOffsetCalculationAttempt</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -115,7 +115,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L18">MethodDeclaration <code>SavedSampleOffsetPreview</code> · L18–21</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L18-L21">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:18–21</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L18-L21">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:18–21</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Collections.Generic.IReadOnlyDictionary&lt;Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CManualInspectionUiOffset&gt;? Drilling.UI.Views.CManualInspectionSampleView.SavedSampleOffsetPreview()</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -124,13 +124,13 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L24-L24">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:24–24</a></td><td>SavedSampleOffsetPreview</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1217-L1217">Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1217–1217</a></td><td>SavedSampleOffsetPreview</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L24-L24">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:24–24</a></td><td>SavedSampleOffsetPreview</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1306-L1306">Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1306–1306</a></td><td>SavedSampleOffsetPreview</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
 <tr><td>20</td><td>ReferenceEquals</td><td>resolved</td><td>bool object.ReferenceEquals(object?, object?)</td></tr>
-<tr><td>20</td><td>CurrentLoadedSampleResult</td><td>resolved</td><td>Drilling.UI.Views.CSampleReviewResultFrame? Drilling.UI.Views.CManualInspectionSampleView.CurrentLoadedSampleResult() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1101</td></tr>
+<tr><td>20</td><td>CurrentLoadedSampleResult</td><td>resolved</td><td>Drilling.UI.Views.CSampleReviewResultFrame? Drilling.UI.Views.CManualInspectionSampleView.CurrentLoadedSampleResult() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1190</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
@@ -140,7 +140,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L23">MethodDeclaration <code>CurrentSampleOffsetPreview</code> · L23–24</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L23-L24">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:23–24</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L23-L24">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:23–24</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Collections.Generic.IReadOnlyDictionary&lt;Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CManualInspectionUiOffset&gt;? Drilling.UI.Views.CManualInspectionSampleView.CurrentSampleOffsetPreview()</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -149,12 +149,12 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L27-L27">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:27–27</a></td><td>CurrentSampleOffsetPreview</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L65-L65">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:65–65</a></td><td>CurrentSampleOffsetPreview</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L136-L136">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:136–136</a></td><td>CurrentSampleOffsetPreview</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L148-L148">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:148–148</a></td><td>CurrentSampleOffsetPreview</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L211-L211">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:211–211</a></td><td>CurrentSampleOffsetPreview</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1215-L1215">Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1215–1215</a></td><td>CurrentSampleOffsetPreview</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L27-L27">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:27–27</a></td><td>CurrentSampleOffsetPreview</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L65-L65">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:65–65</a></td><td>CurrentSampleOffsetPreview</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L136-L136">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:136–136</a></td><td>CurrentSampleOffsetPreview</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L148-L148">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:148–148</a></td><td>CurrentSampleOffsetPreview</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L214-L214">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:214–214</a></td><td>CurrentSampleOffsetPreview</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1304-L1304">Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1304–1304</a></td><td>CurrentSampleOffsetPreview</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -167,7 +167,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L26">MethodDeclaration <code>CurrentSampleOffsetWritePreview</code> · L26–27</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L26-L27">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:26–27</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L26-L27">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:26–27</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.UI.Views.CSampleOffsetApplyPreview? Drilling.UI.Views.CManualInspectionSampleView.CurrentSampleOffsetWritePreview()</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -176,10 +176,11 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L36-L36">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:36–36</a></td><td>CurrentSampleOffsetWritePreview</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L168-L168">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:168–168</a></td><td>CurrentSampleOffsetWritePreview</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L179-L179">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:179–179</a></td><td>CurrentSampleOffsetWritePreview</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1207-L1207">Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1207–1207</a></td><td>CurrentSampleOffsetWritePreview</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L36-L36">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:36–36</a></td><td>CurrentSampleOffsetWritePreview</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L168-L168">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:168–168</a></td><td>CurrentSampleOffsetWritePreview</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L176-L176">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:176–176</a></td><td>CurrentSampleOffsetWritePreview</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L181-L181">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:181–181</a></td><td>CurrentSampleOffsetWritePreview</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1296-L1296">Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1296–1296</a></td><td>CurrentSampleOffsetWritePreview</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -192,7 +193,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L29">MethodDeclaration <code>CurrentLiveSampleOffsetPreview</code> · L29–30</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L29-L30">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:29–30</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L29-L30">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:29–30</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Collections.Generic.IReadOnlyDictionary&lt;Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CManualInspectionUiOffset&gt;? Drilling.UI.Views.CManualInspectionSampleView.CurrentLiveSampleOffsetPreview()</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -201,12 +202,12 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1216-L1216">Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1216–1216</a></td><td>CurrentLiveSampleOffsetPreview</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1305-L1305">Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1305–1305</a></td><td>CurrentLiveSampleOffsetPreview</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
 <tr><td>30</td><td>ReferenceEquals</td><td>resolved</td><td>bool object.ReferenceEquals(object?, object?)</td></tr>
-<tr><td>30</td><td>CurrentLiveSampleResult</td><td>resolved</td><td>Drilling.UI.Views.CSampleReviewResultFrame? Drilling.UI.Views.CManualInspectionSampleView.CurrentLiveSampleResult() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1104</td></tr>
+<tr><td>30</td><td>CurrentLiveSampleResult</td><td>resolved</td><td>Drilling.UI.Views.CSampleReviewResultFrame? Drilling.UI.Views.CManualInspectionSampleView.CurrentLiveSampleResult() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1193</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
@@ -216,7 +217,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L32">MethodDeclaration <code>UpdateSampleOffsetControls</code> · L32–43</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L32-L43">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:32–43</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L32-L43">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:32–43</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CManualInspectionSampleView.UpdateSampleOffsetControls(Drilling.UI.Views.CSampleReviewResultFrame?, bool)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -230,11 +231,11 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L65-L65">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:65–65</a></td><td>UpdateSampleOffsetControls</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L144-L144">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:144–144</a></td><td>UpdateSampleOffsetControls</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L172-L172">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:172–172</a></td><td>UpdateSampleOffsetControls</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L211-L211">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:211–211</a></td><td>UpdateSampleOffsetControls</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1369-L1369">Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1369–1369</a></td><td>UpdateSampleOffsetControls</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L65-L65">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:65–65</a></td><td>UpdateSampleOffsetControls</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L144-L144">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:144–144</a></td><td>UpdateSampleOffsetControls</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L172-L172">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:172–172</a></td><td>UpdateSampleOffsetControls</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L214-L214">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:214–214</a></td><td>UpdateSampleOffsetControls</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1461-L1461">Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1461–1461</a></td><td>UpdateSampleOffsetControls</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -264,7 +265,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L45">MethodDeclaration <code>EnsureSampleOffsetPreviewAsync</code> · L45–102</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L45-L102">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:45–102</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L45-L102">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:45–102</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Threading.Tasks.Task Drilling.UI.Views.CManualInspectionSampleView.EnsureSampleOffsetPreviewAsync()</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, async</td></tr>
@@ -273,13 +274,13 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1076-L1076">Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1076–1076</a></td><td>EnsureSampleOffsetPreviewAsync</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1382-L1382">Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1382–1382</a></td><td>EnsureSampleOffsetPreviewAsync</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1165-L1165">Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1165–1165</a></td><td>EnsureSampleOffsetPreviewAsync</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1474-L1474">Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1474–1474</a></td><td>EnsureSampleOffsetPreviewAsync</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>49</td><td>CurrentLiveSampleResult</td><td>resolved</td><td>Drilling.UI.Views.CSampleReviewResultFrame? Drilling.UI.Views.CManualInspectionSampleView.CurrentLiveSampleResult() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1104</td></tr>
-<tr><td>50</td><td>CurrentLoadedSampleResult</td><td>resolved</td><td>Drilling.UI.Views.CSampleReviewResultFrame? Drilling.UI.Views.CManualInspectionSampleView.CurrentLoadedSampleResult() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1101</td></tr>
+<tr><td>49</td><td>CurrentLiveSampleResult</td><td>resolved</td><td>Drilling.UI.Views.CSampleReviewResultFrame? Drilling.UI.Views.CManualInspectionSampleView.CurrentLiveSampleResult() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1193</td></tr>
+<tr><td>50</td><td>CurrentLoadedSampleResult</td><td>resolved</td><td>Drilling.UI.Views.CSampleReviewResultFrame? Drilling.UI.Views.CManualInspectionSampleView.CurrentLoadedSampleResult() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1190</td></tr>
 <tr><td>53</td><td>ReferenceEquals</td><td>resolved</td><td>bool object.ReferenceEquals(object?, object?)</td></tr>
 <tr><td>59</td><td>ReferenceEquals</td><td>resolved</td><td>bool object.ReferenceEquals(object?, object?)</td></tr>
 <tr><td>62</td><td>new CancellationTokenSource</td><td>resolved</td><td>System.Threading.CancellationTokenSource.CancellationTokenSource()</td></tr>
@@ -288,14 +289,14 @@
 <tr><td>68</td><td>provider.CalculateSampleOffsetPreviewAsync</td><td>resolved · 동적 구현 선택 가능</td><td>System.Threading.Tasks.Task&lt;System.Collections.Generic.IReadOnlyDictionary&lt;Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CManualInspectionUiOffset&gt;&gt; Drilling.UI.Views.ISampleInspectionPreviewProvider.CalculateSampleOffsetPreviewAsync(Drilling.UI.Views.CSampleReviewResultFrame, Drilling.UI.Views.ENSampleOffsetMethod, System.Threading.CancellationToken) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:132</td></tr>
 <tr><td>70</td><td>ReferenceEquals</td><td>resolved</td><td>bool object.ReferenceEquals(object?, object?)</td></tr>
 <tr><td>73</td><td>ReferenceEquals</td><td>resolved</td><td>bool object.ReferenceEquals(object?, object?)</td></tr>
-<tr><td>73</td><td>CurrentLiveSampleResult</td><td>resolved</td><td>Drilling.UI.Views.CSampleReviewResultFrame? Drilling.UI.Views.CManualInspectionSampleView.CurrentLiveSampleResult() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1104</td></tr>
+<tr><td>73</td><td>CurrentLiveSampleResult</td><td>resolved</td><td>Drilling.UI.Views.CSampleReviewResultFrame? Drilling.UI.Views.CManualInspectionSampleView.CurrentLiveSampleResult() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1193</td></tr>
 <tr><td>78</td><td>ReferenceEquals</td><td>resolved</td><td>bool object.ReferenceEquals(object?, object?)</td></tr>
-<tr><td>78</td><td>CurrentLoadedSampleResult</td><td>resolved</td><td>Drilling.UI.Views.CSampleReviewResultFrame? Drilling.UI.Views.CManualInspectionSampleView.CurrentLoadedSampleResult() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1101</td></tr>
-<tr><td>82</td><td>SetResultMode</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionSampleView.SetResultMode(bool) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:720</td></tr>
+<tr><td>78</td><td>CurrentLoadedSampleResult</td><td>resolved</td><td>Drilling.UI.Views.CSampleReviewResultFrame? Drilling.UI.Views.CManualInspectionSampleView.CurrentLoadedSampleResult() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1190</td></tr>
+<tr><td>82</td><td>SetResultMode</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionSampleView.SetResultMode(bool) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:764</td></tr>
 <tr><td>91</td><td>CRecipeConfirmDialog.ShowWarning</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
 <tr><td>91</td><td>Window.GetWindow</td><td>unresolved</td><td>None</td></tr>
 <tr><td>96</td><td>ReferenceEquals</td><td>resolved</td><td>bool object.ReferenceEquals(object?, object?)</td></tr>
-<tr><td>99</td><td>RefreshMaps</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionSampleView.RefreshMaps() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1198</td></tr>
+<tr><td>99</td><td>RefreshMaps</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionSampleView.RefreshMaps() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1287</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
@@ -404,7 +405,7 @@
  N17 --&gt;|포함| N18</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L104">MethodDeclaration <code>ClearSampleOffsetPreview</code> · L104–113</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L104-L113">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:104–113</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L104-L113">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:104–113</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CManualInspectionSampleView.ClearSampleOffsetPreview()</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -413,14 +414,14 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L216-L216">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:216–216</a></td><td>ClearSampleOffsetPreview</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L217-L217">Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:217–217</a></td><td>ClearSampleOffsetPreview</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L225-L225">Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:225–225</a></td><td>ClearSampleOffsetPreview</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L149-L149">Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:149–149</a></td><td>view.ClearSampleOffsetPreview</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L166-L166">Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:166–166</a></td><td>ClearSampleOffsetPreview</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L253-L253">Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:253–253</a></td><td>ClearSampleOffsetPreview</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L409-L409">Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:409–409</a></td><td>ClearSampleOffsetPreview</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1081-L1081">Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1081–1081</a></td><td>ClearSampleOffsetPreview</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L220-L220">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:220–220</a></td><td>ClearSampleOffsetPreview</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L219-L219">Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:219–219</a></td><td>ClearSampleOffsetPreview</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L227-L227">Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:227–227</a></td><td>ClearSampleOffsetPreview</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L158-L158">Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:158–158</a></td><td>view.ClearSampleOffsetPreview</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L183-L183">Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:183–183</a></td><td>ClearSampleOffsetPreview</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L297-L297">Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:297–297</a></td><td>ClearSampleOffsetPreview</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L453-L453">Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:453–453</a></td><td>ClearSampleOffsetPreview</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1170-L1170">Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1170–1170</a></td><td>ClearSampleOffsetPreview</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -438,7 +439,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L115">MethodDeclaration <code>ClearLiveSampleOffsetPreview</code> · L115–124</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L115-L124">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:115–124</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L115-L124">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:115–124</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CManualInspectionSampleView.ClearLiveSampleOffsetPreview()</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -447,7 +448,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L238-L238">Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:238–238</a></td><td>ClearLiveSampleOffsetPreview</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L240-L240">Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:240–240</a></td><td>ClearLiveSampleOffsetPreview</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -468,7 +469,7 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L126">MethodDeclaration <code>OffsetReplacePreview_Click</code> · L126–127</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L126-L127">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:126–127</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L126-L127">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:126–127</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CManualInspectionSampleView.OffsetReplacePreview_Click(object, RoutedEventArgs)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, async</td></tr>
@@ -492,7 +493,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L129">MethodDeclaration <code>OffsetAccumulatePreview_Click</code> · L129–130</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L129-L130">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:129–130</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L129-L130">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:129–130</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CManualInspectionSampleView.OffsetAccumulatePreview_Click(object, RoutedEventArgs)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, async</td></tr>
@@ -516,7 +517,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L132">MethodDeclaration <code>ShowSampleOffsetWritePreview</code> · L132–162</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L132-L162">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:132–162</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L132-L162">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:132–162</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Threading.Tasks.Task Drilling.UI.Views.CManualInspectionSampleView.ShowSampleOffsetWritePreview(Drilling.UI.Views.ENSampleOffsetApplyMode)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, async</td></tr>
@@ -529,25 +530,25 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L127-L127">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:127–127</a></td><td>ShowSampleOffsetWritePreview</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L130-L130">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:130–130</a></td><td>ShowSampleOffsetWritePreview</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L127-L127">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:127–127</a></td><td>ShowSampleOffsetWritePreview</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L130-L130">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:130–130</a></td><td>ShowSampleOffsetWritePreview</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>135</td><td>CurrentLoadedSampleResult</td><td>resolved</td><td>Drilling.UI.Views.CSampleReviewResultFrame? Drilling.UI.Views.CManualInspectionSampleView.CurrentLoadedSampleResult() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1101</td></tr>
+<tr><td>135</td><td>CurrentLoadedSampleResult</td><td>resolved</td><td>Drilling.UI.Views.CSampleReviewResultFrame? Drilling.UI.Views.CManualInspectionSampleView.CurrentLoadedSampleResult() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1190</td></tr>
 <tr><td>136</td><td>CurrentSampleOffsetPreview</td><td>resolved</td><td>System.Collections.Generic.IReadOnlyDictionary&lt;Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CManualInspectionUiOffset&gt;? Drilling.UI.Views.CManualInspectionSampleView.CurrentSampleOffsetPreview() · Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:23</td></tr>
-<tr><td>140</td><td>RefreshMaps</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionSampleView.RefreshMaps() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1198</td></tr>
+<tr><td>140</td><td>RefreshMaps</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionSampleView.RefreshMaps() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1287</td></tr>
 <tr><td>144</td><td>UpdateSampleOffsetControls</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionSampleView.UpdateSampleOffsetControls(Drilling.UI.Views.CSampleReviewResultFrame?, bool) · Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:32</td></tr>
 <tr><td>147</td><td>provider.BuildSampleOffsetApplyPreviewAsync</td><td>resolved · 동적 구현 선택 가능</td><td>System.Threading.Tasks.Task&lt;Drilling.UI.Views.CSampleOffsetApplyPreview&gt; Drilling.UI.Views.ISampleInspectionPreviewProvider.BuildSampleOffsetApplyPreviewAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.IReadOnlyDictionary&lt;Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CManualInspectionUiOffset&gt;, Drilling.UI.Views.ENSampleOffsetApplyMode) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:134</td></tr>
 <tr><td>148</td><td>ReferenceEquals</td><td>resolved</td><td>bool object.ReferenceEquals(object?, object?)</td></tr>
-<tr><td>148</td><td>CurrentLoadedSampleResult</td><td>resolved</td><td>Drilling.UI.Views.CSampleReviewResultFrame? Drilling.UI.Views.CManualInspectionSampleView.CurrentLoadedSampleResult() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1101</td></tr>
+<tr><td>148</td><td>CurrentLoadedSampleResult</td><td>resolved</td><td>Drilling.UI.Views.CSampleReviewResultFrame? Drilling.UI.Views.CManualInspectionSampleView.CurrentLoadedSampleResult() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1190</td></tr>
 <tr><td>148</td><td>ReferenceEquals</td><td>resolved</td><td>bool object.ReferenceEquals(object?, object?)</td></tr>
 <tr><td>148</td><td>CurrentSampleOffsetPreview</td><td>resolved</td><td>System.Collections.Generic.IReadOnlyDictionary&lt;Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CManualInspectionUiOffset&gt;? Drilling.UI.Views.CManualInspectionSampleView.CurrentSampleOffsetPreview() · Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:23</td></tr>
-<tr><td>150</td><td>SetOffsetCollapsed</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionSampleView.SetOffsetCollapsed(bool) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:736</td></tr>
-<tr><td>151</td><td>SetOffsetMode</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionSampleView.SetOffsetMode(bool) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:728</td></tr>
+<tr><td>150</td><td>SetOffsetCollapsed</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionSampleView.SetOffsetCollapsed(bool) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:780</td></tr>
+<tr><td>151</td><td>SetOffsetMode</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionSampleView.SetOffsetMode(bool) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:772</td></tr>
 <tr><td>155</td><td>CRecipeConfirmDialog.ShowWarning</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
 <tr><td>155</td><td>Window.GetWindow</td><td>unresolved</td><td>None</td></tr>
-<tr><td>160</td><td>RefreshMaps</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionSampleView.RefreshMaps() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1198</td></tr>
+<tr><td>160</td><td>RefreshMaps</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionSampleView.RefreshMaps() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1287</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
@@ -604,11 +605,11 @@
  N7[&quot;L160 if&quot;]
  N6 --&gt;|포함| N7</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L164">MethodDeclaration <code>OffsetApply_Click</code> · L164–201</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L164-L201">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:164–201</a></p>
+<h3 id="L164">MethodDeclaration <code>OffsetApply_Click</code> · L164–203</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L164-L203">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:164–203</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CManualInspectionSampleView.OffsetApply_Click(object, RoutedEventArgs)</td></tr>
-<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, async</td></tr>
 <tr><td>반환/값 타입</td><td>void</td></tr>
 <tr><td>소속 타입</td><td>source:Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:115:ClassDeclaration</td></tr>
 </tbody></table>
@@ -620,25 +621,31 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>168</td><td>CurrentLoadedSampleResult</td><td>resolved</td><td>Drilling.UI.Views.CSampleReviewResultFrame? Drilling.UI.Views.CManualInspectionSampleView.CurrentLoadedSampleResult() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1101</td></tr>
+<tr><td>168</td><td>CurrentLoadedSampleResult</td><td>resolved</td><td>Drilling.UI.Views.CSampleReviewResultFrame? Drilling.UI.Views.CManualInspectionSampleView.CurrentLoadedSampleResult() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1190</td></tr>
 <tr><td>168</td><td>CurrentSampleOffsetWritePreview</td><td>resolved</td><td>Drilling.UI.Views.CSampleOffsetApplyPreview? Drilling.UI.Views.CManualInspectionSampleView.CurrentSampleOffsetWritePreview() · Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:26</td></tr>
 <tr><td>172</td><td>UpdateSampleOffsetControls</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionSampleView.UpdateSampleOffsetControls(Drilling.UI.Views.CSampleReviewResultFrame?, bool) · Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:32</td></tr>
-<tr><td>175</td><td>CRecipeConfirmDialog.CreateOffsetApplyConfirmation</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
-<tr><td>177</td><td>Window.GetWindow</td><td>unresolved</td><td>None</td></tr>
-<tr><td>178</td><td>dialog.ShowDialog</td><td>unresolved</td><td>None</td></tr>
-<tr><td>178</td><td>ReferenceEquals</td><td>resolved</td><td>bool object.ReferenceEquals(object?, object?)</td></tr>
-<tr><td>179</td><td>ReferenceEquals</td><td>resolved</td><td>bool object.ReferenceEquals(object?, object?)</td></tr>
-<tr><td>179</td><td>CurrentLoadedSampleResult</td><td>resolved</td><td>Drilling.UI.Views.CSampleReviewResultFrame? Drilling.UI.Views.CManualInspectionSampleView.CurrentLoadedSampleResult() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1101</td></tr>
-<tr><td>179</td><td>ReferenceEquals</td><td>resolved</td><td>bool object.ReferenceEquals(object?, object?)</td></tr>
-<tr><td>179</td><td>CurrentSampleOffsetWritePreview</td><td>resolved</td><td>Drilling.UI.Views.CSampleOffsetApplyPreview? Drilling.UI.Views.CManualInspectionSampleView.CurrentSampleOffsetWritePreview() · Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:26</td></tr>
-<tr><td>181</td><td>COffsetApplyProgressDialog.Apply</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
-<tr><td>181</td><td>Window.GetWindow</td><td>unresolved</td><td>None</td></tr>
-<tr><td>182</td><td>provider.SaveSampleOffsetApplyPreviewAsync</td><td>resolved · 동적 구현 선택 가능</td><td>System.Threading.Tasks.Task&lt;string?&gt; Drilling.UI.Views.ISampleInspectionPreviewProvider.SaveSampleOffsetApplyPreviewAsync(Drilling.UI.Views.CSampleReviewResultFrame, Drilling.UI.Views.CSampleOffsetApplyPreview) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:136</td></tr>
-<tr><td>191</td><td>CRecipeConfirmDialog.ShowWarning</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
-<tr><td>191</td><td>Window.GetWindow</td><td>unresolved</td><td>None</td></tr>
-<tr><td>197</td><td>Refresh</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionSampleView.Refresh() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:238</td></tr>
-<tr><td>200</td><td>CRecipeConfirmDialog.ShowCompletion</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
-<tr><td>200</td><td>Window.GetWindow</td><td>unresolved</td><td>None</td></tr>
+<tr><td>175</td><td>ReadyForInspectionConfirmationAsync</td><td>resolved</td><td>System.Threading.Tasks.Task&lt;bool&gt; Drilling.UI.Views.CManualInspectionSampleView.ReadyForInspectionConfirmationAsync() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1068</td></tr>
+<tr><td>175</td><td>ReferenceEquals</td><td>resolved</td><td>bool object.ReferenceEquals(object?, object?)</td></tr>
+<tr><td>176</td><td>ReferenceEquals</td><td>resolved</td><td>bool object.ReferenceEquals(object?, object?)</td></tr>
+<tr><td>176</td><td>CurrentLoadedSampleResult</td><td>resolved</td><td>Drilling.UI.Views.CSampleReviewResultFrame? Drilling.UI.Views.CManualInspectionSampleView.CurrentLoadedSampleResult() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1190</td></tr>
+<tr><td>176</td><td>ReferenceEquals</td><td>resolved</td><td>bool object.ReferenceEquals(object?, object?)</td></tr>
+<tr><td>176</td><td>CurrentSampleOffsetWritePreview</td><td>resolved</td><td>Drilling.UI.Views.CSampleOffsetApplyPreview? Drilling.UI.Views.CManualInspectionSampleView.CurrentSampleOffsetWritePreview() · Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:26</td></tr>
+<tr><td>177</td><td>CRecipeConfirmDialog.CreateOffsetApplyConfirmation</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>179</td><td>Window.GetWindow</td><td>unresolved</td><td>None</td></tr>
+<tr><td>180</td><td>dialog.ShowDialog</td><td>unresolved</td><td>None</td></tr>
+<tr><td>180</td><td>ReferenceEquals</td><td>resolved</td><td>bool object.ReferenceEquals(object?, object?)</td></tr>
+<tr><td>181</td><td>ReferenceEquals</td><td>resolved</td><td>bool object.ReferenceEquals(object?, object?)</td></tr>
+<tr><td>181</td><td>CurrentLoadedSampleResult</td><td>resolved</td><td>Drilling.UI.Views.CSampleReviewResultFrame? Drilling.UI.Views.CManualInspectionSampleView.CurrentLoadedSampleResult() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1190</td></tr>
+<tr><td>181</td><td>ReferenceEquals</td><td>resolved</td><td>bool object.ReferenceEquals(object?, object?)</td></tr>
+<tr><td>181</td><td>CurrentSampleOffsetWritePreview</td><td>resolved</td><td>Drilling.UI.Views.CSampleOffsetApplyPreview? Drilling.UI.Views.CManualInspectionSampleView.CurrentSampleOffsetWritePreview() · Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:26</td></tr>
+<tr><td>183</td><td>COffsetApplyProgressDialog.Apply</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>183</td><td>Window.GetWindow</td><td>unresolved</td><td>None</td></tr>
+<tr><td>184</td><td>provider.SaveSampleOffsetApplyPreviewAsync</td><td>resolved · 동적 구현 선택 가능</td><td>System.Threading.Tasks.Task&lt;string?&gt; Drilling.UI.Views.ISampleInspectionPreviewProvider.SaveSampleOffsetApplyPreviewAsync(Drilling.UI.Views.CSampleReviewResultFrame, Drilling.UI.Views.CSampleOffsetApplyPreview) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:136</td></tr>
+<tr><td>193</td><td>CRecipeConfirmDialog.ShowWarning</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>193</td><td>Window.GetWindow</td><td>unresolved</td><td>None</td></tr>
+<tr><td>199</td><td>Refresh</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionSampleView.Refresh() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:265</td></tr>
+<tr><td>202</td><td>CRecipeConfirmDialog.ShowCompletion</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>202</td><td>Window.GetWindow</td><td>unresolved</td><td>None</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
@@ -653,39 +660,48 @@
 <tr><td>171</td><td>assignment</td><td>값을 대상에 대입합니다: ResultEditFilesPanel.IsEnabled = false</td></tr>
 <tr><td>172</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: UpdateSampleOffsetControls(frame, showingPreview: true)</td></tr>
 <tr><td>173</td><td>try</td><td>예외 처리 범위입니다: try</td></tr>
-<tr><td>175</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.CreateOffsetApplyConfirmation( frame.OffsetMethodLabel, preview.Mode == ENSampleOffsetApplyMode.Accumulate)</td></tr>
-<tr><td>175</td><td>local-declaration</td><td>지역 변수를 선언합니다: var dialog = CRecipeConfirmDialog.CreateOffsetApplyConfirmation( frame.OffsetMethodLabel, preview.Mode == ENSampleOffsetApplyMode.Accumulate);</td></tr>
-<tr><td>175</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: dialog = CRecipeConfirmDialog.CreateOffsetApplyConfirmation( frame.OffsetMethodLabel, preview.Mode == ENSampleOffsetApplyMode.Accumulate)</td></tr>
-<tr><td>177</td><td>assignment</td><td>값을 대상에 대입합니다: dialog.Owner = Window.GetWindow(this)</td></tr>
-<tr><td>177</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)</td></tr>
-<tr><td>178</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog()</td></tr>
-<tr><td>178</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(provider, InspectionPreviewProvider)</td></tr>
-<tr><td>178</td><td>if</td><td>조건에 따라 분기합니다: if (dialog.ShowDialog() != true || !IsLoaded || !ReferenceEquals(provider, InspectionPreviewProvider) || !ReferenceEquals(frame, CurrentLoadedSampleResult()) || !ReferenceEquals(preview, CurrentSampleOffsetWritePreview()))</td></tr>
-<tr><td>179</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(frame, CurrentLoadedSampleResult())</td></tr>
-<tr><td>179</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentLoadedSampleResult()</td></tr>
-<tr><td>179</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(preview, CurrentSampleOffsetWritePreview())</td></tr>
-<tr><td>179</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentSampleOffsetWritePreview()</td></tr>
-<tr><td>179</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
-<tr><td>181</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)</td></tr>
-<tr><td>181</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: COffsetApplyProgressDialog.Apply(Window.GetWindow(this), () =&gt; provider.SaveSampleOffsetApplyPreviewAsync(frame, preview))</td></tr>
-<tr><td>181</td><td>if</td><td>조건에 따라 분기합니다: if (COffsetApplyProgressDialog.Apply(Window.GetWindow(this), () =&gt; provider.SaveSampleOffsetApplyPreviewAsync(frame, preview)) is not null)</td></tr>
-<tr><td>182</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: provider.SaveSampleOffsetApplyPreviewAsync(frame, preview)</td></tr>
-<tr><td>184</td><td>assignment</td><td>값을 대상에 대입합니다: _offsetWritePreview = null</td></tr>
-<tr><td>185</td><td>assignment</td><td>값을 대상에 대입합니다: applied = true</td></tr>
-<tr><td>188</td><td>catch</td><td>지정 예외를 처리합니다: catch (Exception error)</td></tr>
-<tr><td>190</td><td>assignment</td><td>값을 대상에 대입합니다: _offsetWritePreview = null</td></tr>
-<tr><td>191</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowWarning(&quot;OFFSET 적용&quot;, error.Message, Window.GetWindow(this))</td></tr>
-<tr><td>191</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)</td></tr>
-<tr><td>191</td><td>if</td><td>조건에 따라 분기합니다: if (IsLoaded)</td></tr>
-<tr><td>193</td><td>finally</td><td>종료 정리 구간입니다: finally</td></tr>
-<tr><td>195</td><td>assignment</td><td>값을 대상에 대입합니다: _offsetWriteBusy = false</td></tr>
-<tr><td>196</td><td>assignment</td><td>값을 대상에 대입합니다: InspectionModeSelector.IsEnabled = ResultEditFilesPanel.IsEnabled = true</td></tr>
-<tr><td>196</td><td>assignment</td><td>값을 대상에 대입합니다: ResultEditFilesPanel.IsEnabled = true</td></tr>
-<tr><td>197</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Refresh()</td></tr>
-<tr><td>197</td><td>if</td><td>조건에 따라 분기합니다: if (IsLoaded)</td></tr>
-<tr><td>199</td><td>if</td><td>조건에 따라 분기합니다: if (applied &amp;&amp; IsLoaded)</td></tr>
-<tr><td>200</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowCompletion(&quot;OFFSET 적용 완료&quot;, &quot;OFFSET 적용이 완료되었습니다.&quot;, Window.GetWindow(this))</td></tr>
-<tr><td>200</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)</td></tr>
+<tr><td>175</td><td>await</td><td>비동기 완료를 기다립니다: await ReadyForInspectionConfirmationAsync()</td></tr>
+<tr><td>175</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ReadyForInspectionConfirmationAsync()</td></tr>
+<tr><td>175</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(provider, InspectionPreviewProvider)</td></tr>
+<tr><td>175</td><td>if</td><td>조건에 따라 분기합니다: if (!await ReadyForInspectionConfirmationAsync() || !ReferenceEquals(provider, InspectionPreviewProvider) || !ReferenceEquals(frame, CurrentLoadedSampleResult()) || !ReferenceEquals(preview, CurrentSampleOffsetWritePreview()…)</td></tr>
+<tr><td>176</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(frame, CurrentLoadedSampleResult())</td></tr>
+<tr><td>176</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentLoadedSampleResult()</td></tr>
+<tr><td>176</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(preview, CurrentSampleOffsetWritePreview())</td></tr>
+<tr><td>176</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentSampleOffsetWritePreview()</td></tr>
+<tr><td>176</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
+<tr><td>177</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.CreateOffsetApplyConfirmation( frame.OffsetMethodLabel, preview.Mode == ENSampleOffsetApplyMode.Accumulate)</td></tr>
+<tr><td>177</td><td>local-declaration</td><td>지역 변수를 선언합니다: var dialog = CRecipeConfirmDialog.CreateOffsetApplyConfirmation( frame.OffsetMethodLabel, preview.Mode == ENSampleOffsetApplyMode.Accumulate);</td></tr>
+<tr><td>177</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: dialog = CRecipeConfirmDialog.CreateOffsetApplyConfirmation( frame.OffsetMethodLabel, preview.Mode == ENSampleOffsetApplyMode.Accumulate)</td></tr>
+<tr><td>179</td><td>assignment</td><td>값을 대상에 대입합니다: dialog.Owner = Window.GetWindow(this)</td></tr>
+<tr><td>179</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)</td></tr>
+<tr><td>180</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog()</td></tr>
+<tr><td>180</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(provider, InspectionPreviewProvider)</td></tr>
+<tr><td>180</td><td>if</td><td>조건에 따라 분기합니다: if (dialog.ShowDialog() != true || !IsLoaded || !ReferenceEquals(provider, InspectionPreviewProvider) || !ReferenceEquals(frame, CurrentLoadedSampleResult()) || !ReferenceEquals(preview, CurrentSampleOffsetWritePreview()))</td></tr>
+<tr><td>181</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(frame, CurrentLoadedSampleResult())</td></tr>
+<tr><td>181</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentLoadedSampleResult()</td></tr>
+<tr><td>181</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(preview, CurrentSampleOffsetWritePreview())</td></tr>
+<tr><td>181</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentSampleOffsetWritePreview()</td></tr>
+<tr><td>181</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
+<tr><td>183</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)</td></tr>
+<tr><td>183</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: COffsetApplyProgressDialog.Apply(Window.GetWindow(this), () =&gt; provider.SaveSampleOffsetApplyPreviewAsync(frame, preview))</td></tr>
+<tr><td>183</td><td>if</td><td>조건에 따라 분기합니다: if (COffsetApplyProgressDialog.Apply(Window.GetWindow(this), () =&gt; provider.SaveSampleOffsetApplyPreviewAsync(frame, preview)) is not null)</td></tr>
+<tr><td>184</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: provider.SaveSampleOffsetApplyPreviewAsync(frame, preview)</td></tr>
+<tr><td>186</td><td>assignment</td><td>값을 대상에 대입합니다: _offsetWritePreview = null</td></tr>
+<tr><td>187</td><td>assignment</td><td>값을 대상에 대입합니다: applied = true</td></tr>
+<tr><td>190</td><td>catch</td><td>지정 예외를 처리합니다: catch (Exception error)</td></tr>
+<tr><td>192</td><td>assignment</td><td>값을 대상에 대입합니다: _offsetWritePreview = null</td></tr>
+<tr><td>193</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowWarning(&quot;OFFSET 적용&quot;, error.Message, Window.GetWindow(this))</td></tr>
+<tr><td>193</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)</td></tr>
+<tr><td>193</td><td>if</td><td>조건에 따라 분기합니다: if (IsLoaded)</td></tr>
+<tr><td>195</td><td>finally</td><td>종료 정리 구간입니다: finally</td></tr>
+<tr><td>197</td><td>assignment</td><td>값을 대상에 대입합니다: _offsetWriteBusy = false</td></tr>
+<tr><td>198</td><td>assignment</td><td>값을 대상에 대입합니다: InspectionModeSelector.IsEnabled = ResultEditFilesPanel.IsEnabled = true</td></tr>
+<tr><td>198</td><td>assignment</td><td>값을 대상에 대입합니다: ResultEditFilesPanel.IsEnabled = true</td></tr>
+<tr><td>199</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Refresh()</td></tr>
+<tr><td>199</td><td>if</td><td>조건에 따라 분기합니다: if (IsLoaded)</td></tr>
+<tr><td>201</td><td>if</td><td>조건에 따라 분기합니다: if (applied &amp;&amp; IsLoaded)</td></tr>
+<tr><td>202</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowCompletion(&quot;OFFSET 적용 완료&quot;, &quot;OFFSET 적용이 완료되었습니다.&quot;, Window.GetWindow(this))</td></tr>
+<tr><td>202</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)</td></tr>
 </tbody></table>
 <p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
 <pre data-language="mermaid"><code>flowchart TD
@@ -694,23 +710,25 @@
  M --&gt;|포함| N0
  N1[&quot;L173 try&quot;]
  M --&gt;|포함| N1
- N2[&quot;L178 if&quot;]
+ N2[&quot;L175 if&quot;]
  N1 --&gt;|포함| N2
- N3[&quot;L181 if&quot;]
+ N3[&quot;L180 if&quot;]
  N1 --&gt;|포함| N3
- N4[&quot;L188 catch&quot;]
+ N4[&quot;L183 if&quot;]
  N1 --&gt;|포함| N4
- N5[&quot;L191 if&quot;]
- N4 --&gt;|포함| N5
- N6[&quot;L193 finally&quot;]
- N1 --&gt;|포함| N6
- N7[&quot;L197 if&quot;]
- N6 --&gt;|포함| N7
+ N5[&quot;L190 catch&quot;]
+ N1 --&gt;|포함| N5
+ N6[&quot;L193 if&quot;]
+ N5 --&gt;|포함| N6
+ N7[&quot;L195 finally&quot;]
+ N1 --&gt;|포함| N7
  N8[&quot;L199 if&quot;]
- M --&gt;|포함| N8</code></pre>
+ N7 --&gt;|포함| N8
+ N9[&quot;L201 if&quot;]
+ M --&gt;|포함| N9</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L203">MethodDeclaration <code>OffsetRollback_Click</code> · L203–203</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L203-L203">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:203–203</a></p>
+<h3 id="L205">MethodDeclaration <code>OffsetRollback_Click</code> · L205–205</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L205-L205">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:205–205</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CManualInspectionSampleView.OffsetRollback_Click(object, RoutedEventArgs)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, async</td></tr>
@@ -725,16 +743,16 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>203</td><td>RunSampleOffsetHistoryAction</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Views.CManualInspectionSampleView.RunSampleOffsetHistoryAction(bool) · Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:206</td></tr>
+<tr><td>205</td><td>RunSampleOffsetHistoryAction</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Views.CManualInspectionSampleView.RunSampleOffsetHistoryAction(bool) · Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:208</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>203</td><td>await</td><td>비동기 완료를 기다립니다: await RunSampleOffsetHistoryAction(false)</td></tr>
-<tr><td>203</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: RunSampleOffsetHistoryAction(false)</td></tr>
+<tr><td>205</td><td>await</td><td>비동기 완료를 기다립니다: await RunSampleOffsetHistoryAction(false)</td></tr>
+<tr><td>205</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: RunSampleOffsetHistoryAction(false)</td></tr>
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L204">MethodDeclaration <code>OffsetInit_Click</code> · L204–204</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L204-L204">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:204–204</a></p>
+<h3 id="L206">MethodDeclaration <code>OffsetInit_Click</code> · L206–206</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L206-L206">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:206–206</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CManualInspectionSampleView.OffsetInit_Click(object, RoutedEventArgs)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, async</td></tr>
@@ -749,16 +767,16 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>204</td><td>RunSampleOffsetHistoryAction</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Views.CManualInspectionSampleView.RunSampleOffsetHistoryAction(bool) · Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:206</td></tr>
+<tr><td>206</td><td>RunSampleOffsetHistoryAction</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Views.CManualInspectionSampleView.RunSampleOffsetHistoryAction(bool) · Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:208</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>204</td><td>await</td><td>비동기 완료를 기다립니다: await RunSampleOffsetHistoryAction(true)</td></tr>
-<tr><td>204</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: RunSampleOffsetHistoryAction(true)</td></tr>
+<tr><td>206</td><td>await</td><td>비동기 완료를 기다립니다: await RunSampleOffsetHistoryAction(true)</td></tr>
+<tr><td>206</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: RunSampleOffsetHistoryAction(true)</td></tr>
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L206">MethodDeclaration <code>RunSampleOffsetHistoryAction</code> · L206–231</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L206-L231">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:206–231</a></p>
+<h3 id="L208">MethodDeclaration <code>RunSampleOffsetHistoryAction</code> · L208–235</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L208-L235">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:208–235</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Threading.Tasks.Task Drilling.UI.Views.CManualInspectionSampleView.RunSampleOffsetHistoryAction(bool)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, async</td></tr>
@@ -771,71 +789,80 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L203-L203">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:203–203</a></td><td>RunSampleOffsetHistoryAction</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L204-L204">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:204–204</a></td><td>RunSampleOffsetHistoryAction</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L205-L205">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:205–205</a></td><td>RunSampleOffsetHistoryAction</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L206-L206">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:206–206</a></td><td>RunSampleOffsetHistoryAction</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>211</td><td>UpdateSampleOffsetControls</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionSampleView.UpdateSampleOffsetControls(Drilling.UI.Views.CSampleReviewResultFrame?, bool) · Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:32</td></tr>
-<tr><td>211</td><td>CurrentLoadedSampleResult</td><td>resolved</td><td>Drilling.UI.Views.CSampleReviewResultFrame? Drilling.UI.Views.CManualInspectionSampleView.CurrentLoadedSampleResult() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1101</td></tr>
-<tr><td>211</td><td>CurrentSampleOffsetPreview</td><td>resolved</td><td>System.Collections.Generic.IReadOnlyDictionary&lt;Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CManualInspectionUiOffset&gt;? Drilling.UI.Views.CManualInspectionSampleView.CurrentSampleOffsetPreview() · Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:23</td></tr>
-<tr><td>214</td><td>provider.RunSampleOffsetHistoryActionAsync</td><td>resolved · 동적 구현 선택 가능</td><td>System.Threading.Tasks.Task&lt;bool&gt; Drilling.UI.Views.ISampleInspectionPreviewProvider.RunSampleOffsetHistoryActionAsync(bool) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:137</td></tr>
-<tr><td>216</td><td>ClearSampleOffsetPreview</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionSampleView.ClearSampleOffsetPreview() · Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:104</td></tr>
-<tr><td>217</td><td>SetOffsetCollapsed</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionSampleView.SetOffsetCollapsed(bool) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:736</td></tr>
-<tr><td>218</td><td>SetOffsetMode</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionSampleView.SetOffsetMode(bool) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:728</td></tr>
-<tr><td>223</td><td>CRecipeConfirmDialog.ShowWarning</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
-<tr><td>223</td><td>Window.GetWindow</td><td>unresolved</td><td>None</td></tr>
-<tr><td>229</td><td>Refresh</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionSampleView.Refresh() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:238</td></tr>
+<tr><td>214</td><td>UpdateSampleOffsetControls</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionSampleView.UpdateSampleOffsetControls(Drilling.UI.Views.CSampleReviewResultFrame?, bool) · Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:32</td></tr>
+<tr><td>214</td><td>CurrentLoadedSampleResult</td><td>resolved</td><td>Drilling.UI.Views.CSampleReviewResultFrame? Drilling.UI.Views.CManualInspectionSampleView.CurrentLoadedSampleResult() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1190</td></tr>
+<tr><td>214</td><td>CurrentSampleOffsetPreview</td><td>resolved</td><td>System.Collections.Generic.IReadOnlyDictionary&lt;Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CManualInspectionUiOffset&gt;? Drilling.UI.Views.CManualInspectionSampleView.CurrentSampleOffsetPreview() · Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:23</td></tr>
+<tr><td>217</td><td>ReadyForInspectionConfirmationAsync</td><td>resolved</td><td>System.Threading.Tasks.Task&lt;bool&gt; Drilling.UI.Views.CManualInspectionSampleView.ReadyForInspectionConfirmationAsync() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1068</td></tr>
+<tr><td>217</td><td>ReferenceEquals</td><td>resolved</td><td>bool object.ReferenceEquals(object?, object?)</td></tr>
+<tr><td>218</td><td>provider.RunSampleOffsetHistoryActionAsync</td><td>resolved · 동적 구현 선택 가능</td><td>System.Threading.Tasks.Task&lt;bool&gt; Drilling.UI.Views.ISampleInspectionPreviewProvider.RunSampleOffsetHistoryActionAsync(bool) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:137</td></tr>
+<tr><td>220</td><td>ClearSampleOffsetPreview</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionSampleView.ClearSampleOffsetPreview() · Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:104</td></tr>
+<tr><td>221</td><td>SetOffsetCollapsed</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionSampleView.SetOffsetCollapsed(bool) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:780</td></tr>
+<tr><td>222</td><td>SetOffsetMode</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionSampleView.SetOffsetMode(bool) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:772</td></tr>
+<tr><td>227</td><td>CRecipeConfirmDialog.ShowWarning</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>227</td><td>Window.GetWindow</td><td>unresolved</td><td>None</td></tr>
+<tr><td>233</td><td>Refresh</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionSampleView.Refresh() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:265</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>208</td><td>if</td><td>조건에 따라 분기합니다: if (_offsetWriteBusy || InspectionPreviewProvider is not { } provider)</td></tr>
-<tr><td>208</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
-<tr><td>209</td><td>assignment</td><td>값을 대상에 대입합니다: _offsetWriteBusy = true</td></tr>
-<tr><td>210</td><td>assignment</td><td>값을 대상에 대입합니다: InspectionModeSelector.IsEnabled = ResultEditFilesPanel.IsEnabled = false</td></tr>
-<tr><td>210</td><td>assignment</td><td>값을 대상에 대입합니다: ResultEditFilesPanel.IsEnabled = false</td></tr>
-<tr><td>211</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: UpdateSampleOffsetControls(CurrentLoadedSampleResult(), CurrentSampleOffsetPreview() is not null)</td></tr>
-<tr><td>211</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentLoadedSampleResult()</td></tr>
-<tr><td>211</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentSampleOffsetPreview()</td></tr>
-<tr><td>212</td><td>try</td><td>예외 처리 범위입니다: try</td></tr>
-<tr><td>214</td><td>await</td><td>비동기 완료를 기다립니다: await provider.RunSampleOffsetHistoryActionAsync(initialize)</td></tr>
-<tr><td>214</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: provider.RunSampleOffsetHistoryActionAsync(initialize)</td></tr>
-<tr><td>214</td><td>if</td><td>조건에 따라 분기합니다: if (await provider.RunSampleOffsetHistoryActionAsync(initialize))</td></tr>
-<tr><td>216</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ClearSampleOffsetPreview()</td></tr>
-<tr><td>217</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SetOffsetCollapsed(false)</td></tr>
-<tr><td>218</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SetOffsetMode(false)</td></tr>
-<tr><td>221</td><td>catch</td><td>지정 예외를 처리합니다: catch (Exception error)</td></tr>
-<tr><td>223</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowWarning(initialize ? &quot;OFFSET INIT&quot; : &quot;OFFSET 롤백&quot;, error.Message, Window.GetWindow(this))</td></tr>
-<tr><td>223</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)</td></tr>
-<tr><td>223</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: initialize ? &quot;OFFSET INIT&quot; : &quot;OFFSET 롤백&quot;</td></tr>
-<tr><td>223</td><td>if</td><td>조건에 따라 분기합니다: if (IsLoaded)</td></tr>
-<tr><td>225</td><td>finally</td><td>종료 정리 구간입니다: finally</td></tr>
-<tr><td>227</td><td>assignment</td><td>값을 대상에 대입합니다: _offsetWriteBusy = false</td></tr>
-<tr><td>228</td><td>assignment</td><td>값을 대상에 대입합니다: InspectionModeSelector.IsEnabled = ResultEditFilesPanel.IsEnabled = true</td></tr>
-<tr><td>228</td><td>assignment</td><td>값을 대상에 대입합니다: ResultEditFilesPanel.IsEnabled = true</td></tr>
-<tr><td>229</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Refresh()</td></tr>
-<tr><td>229</td><td>if</td><td>조건에 따라 분기합니다: if (IsLoaded)</td></tr>
+<tr><td>210</td><td>if</td><td>조건에 따라 분기합니다: if (_offsetWriteBusy || _sampleStartClickInProgress || _sampleResultPending || InspectionPreviewProvider is not { IsSampleReviewActive: false } provider)</td></tr>
+<tr><td>211</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
+<tr><td>212</td><td>assignment</td><td>값을 대상에 대입합니다: _offsetWriteBusy = true</td></tr>
+<tr><td>213</td><td>assignment</td><td>값을 대상에 대입합니다: InspectionModeSelector.IsEnabled = ResultEditFilesPanel.IsEnabled = false</td></tr>
+<tr><td>213</td><td>assignment</td><td>값을 대상에 대입합니다: ResultEditFilesPanel.IsEnabled = false</td></tr>
+<tr><td>214</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: UpdateSampleOffsetControls(CurrentLoadedSampleResult(), CurrentSampleOffsetPreview() is not null)</td></tr>
+<tr><td>214</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentLoadedSampleResult()</td></tr>
+<tr><td>214</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentSampleOffsetPreview()</td></tr>
+<tr><td>215</td><td>try</td><td>예외 처리 범위입니다: try</td></tr>
+<tr><td>217</td><td>await</td><td>비동기 완료를 기다립니다: await ReadyForInspectionConfirmationAsync()</td></tr>
+<tr><td>217</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ReadyForInspectionConfirmationAsync()</td></tr>
+<tr><td>217</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(provider, InspectionPreviewProvider)</td></tr>
+<tr><td>217</td><td>if</td><td>조건에 따라 분기합니다: if (!await ReadyForInspectionConfirmationAsync() || !ReferenceEquals(provider, InspectionPreviewProvider))</td></tr>
+<tr><td>217</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
+<tr><td>218</td><td>await</td><td>비동기 완료를 기다립니다: await provider.RunSampleOffsetHistoryActionAsync(initialize)</td></tr>
+<tr><td>218</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: provider.RunSampleOffsetHistoryActionAsync(initialize)</td></tr>
+<tr><td>218</td><td>if</td><td>조건에 따라 분기합니다: if (await provider.RunSampleOffsetHistoryActionAsync(initialize))</td></tr>
+<tr><td>220</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ClearSampleOffsetPreview()</td></tr>
+<tr><td>221</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SetOffsetCollapsed(false)</td></tr>
+<tr><td>222</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SetOffsetMode(false)</td></tr>
+<tr><td>225</td><td>catch</td><td>지정 예외를 처리합니다: catch (Exception error)</td></tr>
+<tr><td>227</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowWarning(initialize ? &quot;OFFSET INIT&quot; : &quot;OFFSET 롤백&quot;, error.Message, Window.GetWindow(this))</td></tr>
+<tr><td>227</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)</td></tr>
+<tr><td>227</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: initialize ? &quot;OFFSET INIT&quot; : &quot;OFFSET 롤백&quot;</td></tr>
+<tr><td>227</td><td>if</td><td>조건에 따라 분기합니다: if (IsLoaded)</td></tr>
+<tr><td>229</td><td>finally</td><td>종료 정리 구간입니다: finally</td></tr>
+<tr><td>231</td><td>assignment</td><td>값을 대상에 대입합니다: _offsetWriteBusy = false</td></tr>
+<tr><td>232</td><td>assignment</td><td>값을 대상에 대입합니다: InspectionModeSelector.IsEnabled = ResultEditFilesPanel.IsEnabled = true</td></tr>
+<tr><td>232</td><td>assignment</td><td>값을 대상에 대입합니다: ResultEditFilesPanel.IsEnabled = true</td></tr>
+<tr><td>233</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Refresh()</td></tr>
+<tr><td>233</td><td>if</td><td>조건에 따라 분기합니다: if (IsLoaded)</td></tr>
 </tbody></table>
 <p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
 <pre data-language="mermaid"><code>flowchart TD
  M[&quot;RunSampleOffsetHistoryAction&quot;]
- N0[&quot;L208 if&quot;]
+ N0[&quot;L210 if&quot;]
  M --&gt;|포함| N0
- N1[&quot;L212 try&quot;]
+ N1[&quot;L215 try&quot;]
  M --&gt;|포함| N1
- N2[&quot;L214 if&quot;]
+ N2[&quot;L217 if&quot;]
  N1 --&gt;|포함| N2
- N3[&quot;L221 catch&quot;]
+ N3[&quot;L218 if&quot;]
  N1 --&gt;|포함| N3
- N4[&quot;L223 if&quot;]
- N3 --&gt;|포함| N4
- N5[&quot;L225 finally&quot;]
- N1 --&gt;|포함| N5
- N6[&quot;L229 if&quot;]
- N5 --&gt;|포함| N6</code></pre>
+ N4[&quot;L225 catch&quot;]
+ N1 --&gt;|포함| N4
+ N5[&quot;L227 if&quot;]
+ N4 --&gt;|포함| N5
+ N6[&quot;L229 finally&quot;]
+ N1 --&gt;|포함| N6
+ N7[&quot;L233 if&quot;]
+ N6 --&gt;|포함| N7</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L233">MethodDeclaration <code>OverlaySampleOffsetWritePreview</code> · L233–244</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L233-L244">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:233–244</a></p>
+<h3 id="L237">MethodDeclaration <code>OverlaySampleOffsetWritePreview</code> · L237–248</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L237-L248">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:237–248</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.OverlaySampleOffsetWritePreview(System.Collections.Generic.IEnumerable&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt;, Drilling.UI.Views.CSampleOffsetApplyPreview)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -849,32 +876,32 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1208-L1208">Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1208–1208</a></td><td>OverlaySampleOffsetWritePreview</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1297-L1297">Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1297–1297</a></td><td>OverlaySampleOffsetWritePreview</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>234</td><td>points.Select(point =&gt; { var value = preview.Offsets.GetValueOrDefault(SamplePointId(point)); return point with { BaseXUm = value?.XUm ?? 0, BaseYUm = value?.YUm ?? 0, HasAppliedOffset = value is { IsInitialized: false }, IsMeasurementOffsetInitialized = value?.IsInitialized == true }; }).ToArray</td><td>resolved</td><td>Drilling.UI.Views.CManualInspectionUiPoint[] System.Collections.Generic.IEnumerable&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt;.ToArray&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt;()</td></tr>
-<tr><td>234</td><td>points.Select</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt; System.Collections.Generic.IEnumerable&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt;.Select&lt;Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiPoint&gt;(System.Func&lt;Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiPoint&gt;)</td></tr>
-<tr><td>236</td><td>preview.Offsets.GetValueOrDefault</td><td>resolved</td><td>Drilling.UI.Views.CSampleOffsetDisplayValue? System.Collections.Generic.IReadOnlyDictionary&lt;Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CSampleOffsetDisplayValue&gt;.GetValueOrDefault&lt;Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CSampleOffsetDisplayValue&gt;(Drilling.UI.Views.CSampleReviewPointId)</td></tr>
-<tr><td>236</td><td>SamplePointId</td><td>resolved</td><td>Drilling.UI.Views.CSampleReviewPointId Drilling.UI.Views.CManualInspectionSampleView.SamplePointId(Drilling.UI.Views.CManualInspectionUiPoint) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1098</td></tr>
+<tr><td>238</td><td>points.Select(point =&gt; { var value = preview.Offsets.GetValueOrDefault(SamplePointId(point)); return point with { BaseXUm = value?.XUm ?? 0, BaseYUm = value?.YUm ?? 0, HasAppliedOffset = value is { IsInitialized: false }, IsMeasurementOffsetInitialized = value?.IsInitialized == true }; }).ToArray</td><td>resolved</td><td>Drilling.UI.Views.CManualInspectionUiPoint[] System.Collections.Generic.IEnumerable&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt;.ToArray&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt;()</td></tr>
+<tr><td>238</td><td>points.Select</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt; System.Collections.Generic.IEnumerable&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt;.Select&lt;Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiPoint&gt;(System.Func&lt;Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiPoint&gt;)</td></tr>
+<tr><td>240</td><td>preview.Offsets.GetValueOrDefault</td><td>resolved</td><td>Drilling.UI.Views.CSampleOffsetDisplayValue? System.Collections.Generic.IReadOnlyDictionary&lt;Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CSampleOffsetDisplayValue&gt;.GetValueOrDefault&lt;Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CSampleOffsetDisplayValue&gt;(Drilling.UI.Views.CSampleReviewPointId)</td></tr>
+<tr><td>240</td><td>SamplePointId</td><td>resolved</td><td>Drilling.UI.Views.CSampleReviewPointId Drilling.UI.Views.CManualInspectionSampleView.SamplePointId(Drilling.UI.Views.CManualInspectionUiPoint) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1187</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>234</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point =&gt; { var value = preview.Offsets.GetValueOrDefault(SamplePointId(point)); return point with { BaseXUm = value?.XUm ?? 0, BaseYUm = value?.YUm ?? 0, HasAppliedOffset = value is { IsInitialized: false }…</td></tr>
-<tr><td>234</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point =&gt; { var value = preview.Offsets.GetValueOrDefault(SamplePointId(point)); return point with { BaseXUm = value?.XUm ?? 0, BaseYUm = value?.YUm ?? 0, HasAppliedOffset = value is { IsInitialized: false }…</td></tr>
-<tr><td>236</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: preview.Offsets.GetValueOrDefault(SamplePointId(point))</td></tr>
-<tr><td>236</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SamplePointId(point)</td></tr>
-<tr><td>236</td><td>local-declaration</td><td>지역 변수를 선언합니다: var value = preview.Offsets.GetValueOrDefault(SamplePointId(point));</td></tr>
-<tr><td>236</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: value = preview.Offsets.GetValueOrDefault(SamplePointId(point))</td></tr>
-<tr><td>237</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return point with { BaseXUm = value?.XUm ?? 0, BaseYUm = value?.YUm ?? 0, HasAppliedOffset = value is { IsInitialized: false }, IsMeasurementOffsetInitialized = value?.IsInitialized == true };</td></tr>
-<tr><td>239</td><td>assignment</td><td>값을 대상에 대입합니다: BaseXUm = value?.XUm ?? 0</td></tr>
-<tr><td>240</td><td>assignment</td><td>값을 대상에 대입합니다: BaseYUm = value?.YUm ?? 0</td></tr>
-<tr><td>241</td><td>assignment</td><td>값을 대상에 대입합니다: HasAppliedOffset = value is { IsInitialized: false }</td></tr>
-<tr><td>242</td><td>assignment</td><td>값을 대상에 대입합니다: IsMeasurementOffsetInitialized = value?.IsInitialized == true</td></tr>
+<tr><td>238</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point =&gt; { var value = preview.Offsets.GetValueOrDefault(SamplePointId(point)); return point with { BaseXUm = value?.XUm ?? 0, BaseYUm = value?.YUm ?? 0, HasAppliedOffset = value is { IsInitialized: false }…</td></tr>
+<tr><td>238</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point =&gt; { var value = preview.Offsets.GetValueOrDefault(SamplePointId(point)); return point with { BaseXUm = value?.XUm ?? 0, BaseYUm = value?.YUm ?? 0, HasAppliedOffset = value is { IsInitialized: false }…</td></tr>
+<tr><td>240</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: preview.Offsets.GetValueOrDefault(SamplePointId(point))</td></tr>
+<tr><td>240</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SamplePointId(point)</td></tr>
+<tr><td>240</td><td>local-declaration</td><td>지역 변수를 선언합니다: var value = preview.Offsets.GetValueOrDefault(SamplePointId(point));</td></tr>
+<tr><td>240</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: value = preview.Offsets.GetValueOrDefault(SamplePointId(point))</td></tr>
+<tr><td>241</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return point with { BaseXUm = value?.XUm ?? 0, BaseYUm = value?.YUm ?? 0, HasAppliedOffset = value is { IsInitialized: false }, IsMeasurementOffsetInitialized = value?.IsInitialized == true };</td></tr>
+<tr><td>243</td><td>assignment</td><td>값을 대상에 대입합니다: BaseXUm = value?.XUm ?? 0</td></tr>
+<tr><td>244</td><td>assignment</td><td>값을 대상에 대입합니다: BaseYUm = value?.YUm ?? 0</td></tr>
+<tr><td>245</td><td>assignment</td><td>값을 대상에 대입합니다: HasAppliedOffset = value is { IsInitialized: false }</td></tr>
+<tr><td>246</td><td>assignment</td><td>값을 대상에 대입합니다: IsMeasurementOffsetInitialized = value?.IsInitialized == true</td></tr>
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L246">MethodDeclaration <code>OverlaySampleOffsetPreview</code> · L246–260</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L246-L260">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:246–260</a></p>
+<h3 id="L250">MethodDeclaration <code>OverlaySampleOffsetPreview</code> · L250–264</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L250-L264">Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:250–264</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.OverlaySampleOffsetPreview(System.Collections.Generic.IEnumerable&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt;, System.Collections.Generic.IReadOnlyDictionary&lt;Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CManualInspectionUiOffset&gt;)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -888,39 +915,39 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1222-L1222">Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1222–1222</a></td><td>OverlaySampleOffsetPreview</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1311-L1311">Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1311–1311</a></td><td>OverlaySampleOffsetPreview</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>247</td><td>points.Select(point =&gt; { var value = point.IsMasked ? null : preview.GetValueOrDefault(SamplePointId(point)); if (value is null) return point; return point with { WorkingJudge = value is null ? &quot;UNMEASURED&quot; : &quot;OK&quot;, WorkingXUm = value?.XUm, WorkingYUm = value?.YUm, IsMeasurementOffsetInitialized = false, IsMeasurementStateCleared = false, IsProxy = …</td><td>resolved</td><td>Drilling.UI.Views.CManualInspectionUiPoint[] System.Collections.Generic.IEnumerable&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt;.ToArray&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt;()</td></tr>
-<tr><td>247</td><td>points.Select</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt; System.Collections.Generic.IEnumerable&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt;.Select&lt;Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiPoint&gt;(System.Func&lt;Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiPoint&gt;)</td></tr>
-<tr><td>249</td><td>preview.GetValueOrDefault</td><td>resolved</td><td>Drilling.UI.Views.CManualInspectionUiOffset? System.Collections.Generic.IReadOnlyDictionary&lt;Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CManualInspectionUiOffset&gt;.GetValueOrDefault&lt;Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CManualInspectionUiOffset&gt;(Drilling.UI.Views.CSampleReviewPointId)</td></tr>
-<tr><td>249</td><td>SamplePointId</td><td>resolved</td><td>Drilling.UI.Views.CSampleReviewPointId Drilling.UI.Views.CManualInspectionSampleView.SamplePointId(Drilling.UI.Views.CManualInspectionUiPoint) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1098</td></tr>
+<tr><td>251</td><td>points.Select(point =&gt; { var value = point.IsMasked ? null : preview.GetValueOrDefault(SamplePointId(point)); if (value is null) return point; return point with { WorkingJudge = value is null ? &quot;UNMEASURED&quot; : &quot;OK&quot;, WorkingXUm = value?.XUm, WorkingYUm = value?.YUm, IsMeasurementOffsetInitialized = false, IsMeasurementStateCleared = false, IsProxy = …</td><td>resolved</td><td>Drilling.UI.Views.CManualInspectionUiPoint[] System.Collections.Generic.IEnumerable&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt;.ToArray&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt;()</td></tr>
+<tr><td>251</td><td>points.Select</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt; System.Collections.Generic.IEnumerable&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt;.Select&lt;Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiPoint&gt;(System.Func&lt;Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiPoint&gt;)</td></tr>
+<tr><td>253</td><td>preview.GetValueOrDefault</td><td>resolved</td><td>Drilling.UI.Views.CManualInspectionUiOffset? System.Collections.Generic.IReadOnlyDictionary&lt;Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CManualInspectionUiOffset&gt;.GetValueOrDefault&lt;Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CManualInspectionUiOffset&gt;(Drilling.UI.Views.CSampleReviewPointId)</td></tr>
+<tr><td>253</td><td>SamplePointId</td><td>resolved</td><td>Drilling.UI.Views.CSampleReviewPointId Drilling.UI.Views.CManualInspectionSampleView.SamplePointId(Drilling.UI.Views.CManualInspectionUiPoint) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1187</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>247</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point =&gt; { var value = point.IsMasked ? null : preview.GetValueOrDefault(SamplePointId(point)); if (value is null) return point; return point with { WorkingJudge = value is null ? &quot;UNMEASURED&quot; : &quot;OK&quot;, Worki…</td></tr>
-<tr><td>247</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point =&gt; { var value = point.IsMasked ? null : preview.GetValueOrDefault(SamplePointId(point)); if (value is null) return point; return point with { WorkingJudge = value is null ? &quot;UNMEASURED&quot; : &quot;OK&quot;, Worki…</td></tr>
-<tr><td>249</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: preview.GetValueOrDefault(SamplePointId(point))</td></tr>
-<tr><td>249</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SamplePointId(point)</td></tr>
-<tr><td>249</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: point.IsMasked ? null : preview.GetValueOrDefault(SamplePointId(point))</td></tr>
-<tr><td>249</td><td>local-declaration</td><td>지역 변수를 선언합니다: var value = point.IsMasked ? null : preview.GetValueOrDefault(SamplePointId(point));</td></tr>
-<tr><td>249</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: value = point.IsMasked ? null : preview.GetValueOrDefault(SamplePointId(point))</td></tr>
-<tr><td>250</td><td>if</td><td>조건에 따라 분기합니다: if (value is null)</td></tr>
-<tr><td>250</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return point;</td></tr>
-<tr><td>251</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return point with { WorkingJudge = value is null ? &quot;UNMEASURED&quot; : &quot;OK&quot;, WorkingXUm = value?.XUm, WorkingYUm = value?.YUm, IsMeasurementOffsetInitialized = false, IsMeasurementStateCleared = false, IsProxy = false };</td></tr>
-<tr><td>253</td><td>assignment</td><td>값을 대상에 대입합니다: WorkingJudge = value is null ? &quot;UNMEASURED&quot; : &quot;OK&quot;</td></tr>
-<tr><td>253</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: value is null ? &quot;UNMEASURED&quot; : &quot;OK&quot;</td></tr>
-<tr><td>254</td><td>assignment</td><td>값을 대상에 대입합니다: WorkingXUm = value?.XUm</td></tr>
-<tr><td>255</td><td>assignment</td><td>값을 대상에 대입합니다: WorkingYUm = value?.YUm</td></tr>
-<tr><td>256</td><td>assignment</td><td>값을 대상에 대입합니다: IsMeasurementOffsetInitialized = false</td></tr>
-<tr><td>257</td><td>assignment</td><td>값을 대상에 대입합니다: IsMeasurementStateCleared = false</td></tr>
-<tr><td>258</td><td>assignment</td><td>값을 대상에 대입합니다: IsProxy = false</td></tr>
+<tr><td>251</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point =&gt; { var value = point.IsMasked ? null : preview.GetValueOrDefault(SamplePointId(point)); if (value is null) return point; return point with { WorkingJudge = value is null ? &quot;UNMEASURED&quot; : &quot;OK&quot;, Worki…</td></tr>
+<tr><td>251</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point =&gt; { var value = point.IsMasked ? null : preview.GetValueOrDefault(SamplePointId(point)); if (value is null) return point; return point with { WorkingJudge = value is null ? &quot;UNMEASURED&quot; : &quot;OK&quot;, Worki…</td></tr>
+<tr><td>253</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: preview.GetValueOrDefault(SamplePointId(point))</td></tr>
+<tr><td>253</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SamplePointId(point)</td></tr>
+<tr><td>253</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: point.IsMasked ? null : preview.GetValueOrDefault(SamplePointId(point))</td></tr>
+<tr><td>253</td><td>local-declaration</td><td>지역 변수를 선언합니다: var value = point.IsMasked ? null : preview.GetValueOrDefault(SamplePointId(point));</td></tr>
+<tr><td>253</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: value = point.IsMasked ? null : preview.GetValueOrDefault(SamplePointId(point))</td></tr>
+<tr><td>254</td><td>if</td><td>조건에 따라 분기합니다: if (value is null)</td></tr>
+<tr><td>254</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return point;</td></tr>
+<tr><td>255</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return point with { WorkingJudge = value is null ? &quot;UNMEASURED&quot; : &quot;OK&quot;, WorkingXUm = value?.XUm, WorkingYUm = value?.YUm, IsMeasurementOffsetInitialized = false, IsMeasurementStateCleared = false, IsProxy = false };</td></tr>
+<tr><td>257</td><td>assignment</td><td>값을 대상에 대입합니다: WorkingJudge = value is null ? &quot;UNMEASURED&quot; : &quot;OK&quot;</td></tr>
+<tr><td>257</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: value is null ? &quot;UNMEASURED&quot; : &quot;OK&quot;</td></tr>
+<tr><td>258</td><td>assignment</td><td>값을 대상에 대입합니다: WorkingXUm = value?.XUm</td></tr>
+<tr><td>259</td><td>assignment</td><td>값을 대상에 대입합니다: WorkingYUm = value?.YUm</td></tr>
+<tr><td>260</td><td>assignment</td><td>값을 대상에 대입합니다: IsMeasurementOffsetInitialized = false</td></tr>
+<tr><td>261</td><td>assignment</td><td>값을 대상에 대입합니다: IsMeasurementStateCleared = false</td></tr>
+<tr><td>262</td><td>assignment</td><td>값을 대상에 대입합니다: IsProxy = false</td></tr>
 </tbody></table>
 <p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
 <pre data-language="mermaid"><code>flowchart TD
  M[&quot;OverlaySampleOffsetPreview&quot;]
- N0[&quot;L250 if&quot;]
+ N0[&quot;L254 if&quot;]
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h2>구문·바인딩 한계</h2>

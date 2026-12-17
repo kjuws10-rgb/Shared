@@ -1,6 +1,6 @@
 A3 LD Code Ref · 문서용 전체 주석 해설본
 원본: Drilling.UI/Popup/CAutoReviewMonitorDialog.xaml
-Commit: 9864b096b93ac57652014d5b64393d6f3bd50097
+Commit: c685e8bb1d4a6561222c2760cabffde8882a1e21
 각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
 
 // 해설 L1: XAML UI 구조·속성·리소스 선언입니다: <Window x:Class="Drilling.UI.Popup.CAutoReviewMonitorDialog"
@@ -85,173 +85,177 @@ L000039 |                 <Grid Margin="0,7,0,0"><Grid.ColumnDefinitions><Column
 L000040 |                     <TextBlock Text="{Binding Tolerance}" Foreground="{DynamicResource TextSecondaryBrush}" FontSize="12" /> ⟦EOL⟧
 // 해설 L41: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <StackPanel Grid.Column="1" Orientation="Horizontal" DataContext="{Binding Preview}">
 L000041 |                     <StackPanel Grid.Column="1" Orientation="Horizontal" DataContext="{Binding Preview}"> ⟦EOL⟧
-// 해설 L42: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Text="Stage Y  " /><TextBlock Text="{Binding StageY}" FontWeight="Bold" /><TextBlock Text="  mm     Review X  " />
-L000042 |                         <TextBlock Text="Stage Y  " /><TextBlock Text="{Binding StageY}" FontWeight="Bold" /><TextBlock Text="  mm     Review X  " /> ⟦EOL⟧
-// 해설 L43: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Text="{Binding ReviewX}" FontWeight="Bold" /><TextBlock Text="  mm    " /><TextBlock Text="{Binding Mode}" />
-L000043 |                         <TextBlock Text="{Binding ReviewX}" FontWeight="Bold" /><TextBlock Text="  mm    " /><TextBlock Text="{Binding Mode}" /> ⟦EOL⟧
-// 해설 L44: XAML 요소 범위를 닫습니다.
-L000044 |                     </StackPanel> ⟦EOL⟧
-// 해설 L45: XAML 요소 범위를 닫습니다.
-L000045 |                 </Grid> ⟦EOL⟧
-// 해설 L46: XAML UI 구조·속성·리소스 선언입니다: <DockPanel Margin="0,7,0,0">
-L000046 |                 <DockPanel Margin="0,7,0,0"> ⟦EOL⟧
-// 해설 L47: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="REVIEW LEVEL"
-L000047 |                     <TextBlock Text="REVIEW LEVEL" ⟦EOL⟧
-// 해설 L48: XAML UI 구조·속성·리소스 선언입니다: FontSize="11"
-L000048 |                                FontSize="11" ⟦EOL⟧
-// 해설 L49: XAML UI 구조·속성·리소스 선언입니다: FontWeight="Bold"
-L000049 |                                FontWeight="Bold" ⟦EOL⟧
-// 해설 L50: XAML UI 구조·속성·리소스 선언입니다: VerticalAlignment="Center"
-L000050 |                                VerticalAlignment="Center" ⟦EOL⟧
-// 해설 L51: XAML UI 구조·속성·리소스 선언입니다: Margin="0,0,10,0" />
-L000051 |                                Margin="0,0,10,0" /> ⟦EOL⟧
-// 해설 L52: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <ItemsControl ItemsSource="{Binding ReviewLevelLegendItems}">
-L000052 |                     <ItemsControl ItemsSource="{Binding ReviewLevelLegendItems}"> ⟦EOL⟧
-// 해설 L53: XAML UI 구조·속성·리소스 선언입니다: <ItemsControl.ItemsPanel>
-L000053 |                         <ItemsControl.ItemsPanel> ⟦EOL⟧
-// 해설 L54: XAML UI 구조·속성·리소스 선언입니다: <ItemsPanelTemplate><StackPanel Orientation="Horizontal" /></ItemsPanelTemplate>
-L000054 |                             <ItemsPanelTemplate><StackPanel Orientation="Horizontal" /></ItemsPanelTemplate> ⟦EOL⟧
-// 해설 L55: XAML 요소 범위를 닫습니다.
-L000055 |                         </ItemsControl.ItemsPanel> ⟦EOL⟧
-// 해설 L56: XAML UI 구조·속성·리소스 선언입니다: <ItemsControl.ItemTemplate>
-L000056 |                         <ItemsControl.ItemTemplate> ⟦EOL⟧
-// 해설 L57: XAML UI 구조·속성·리소스 선언입니다: <DataTemplate>
-L000057 |                             <DataTemplate> ⟦EOL⟧
-// 해설 L58: XAML UI 구조·속성·리소스 선언입니다: <StackPanel Orientation="Horizontal" Margin="0,0,12,0">
-L000058 |                                 <StackPanel Orientation="Horizontal" Margin="0,0,12,0"> ⟦EOL⟧
-// 해설 L59: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Border Width="10" Height="10" Background="{Binding ColorBrush}" Margin="0,0,4,0" VerticalAlignment="Center" />
-L000059 |                                     <Border Width="10" Height="10" Background="{Binding ColorBrush}" Margin="0,0,4,0" VerticalAlignment="Center" /> ⟦EOL⟧
-// 해설 L60: XAML UI 구조·속성·리소스 선언입니다: <TextBlock FontSize="10" VerticalAlignment="Center">
-L000060 |                                     <TextBlock FontSize="10" VerticalAlignment="Center"> ⟦EOL⟧
-// 해설 L61: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Run Text="{Binding Name}" FontWeight="Bold" /><Run Text="  " /><Run Text="{Binding RangeText}" />
-L000061 |                                         <Run Text="{Binding Name}" FontWeight="Bold" /><Run Text="  " /><Run Text="{Binding RangeText}" /> ⟦EOL⟧
-// 해설 L62: XAML 요소 범위를 닫습니다.
-L000062 |                                     </TextBlock> ⟦EOL⟧
-// 해설 L63: XAML 요소 범위를 닫습니다.
-L000063 |                                 </StackPanel> ⟦EOL⟧
+// 해설 L42: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Text="Stage Y APos  " /><TextBlock Text="{Binding StageY}" FontWeight="Bold" /><TextBlock Text="  mm   FPos  " />
+L000042 |                         <TextBlock Text="Stage Y APos  " /><TextBlock Text="{Binding StageY}" FontWeight="Bold" /><TextBlock Text="  mm   FPos  " /> ⟦EOL⟧
+// 해설 L43: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Text="{Binding StageYF}" FontWeight="Bold" /><TextBlock Text="  mm     Review X APos  " />
+L000043 |                         <TextBlock Text="{Binding StageYF}" FontWeight="Bold" /><TextBlock Text="  mm     Review X APos  " /> ⟦EOL⟧
+// 해설 L44: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Text="{Binding ReviewX}" FontWeight="Bold" /><TextBlock Text="  mm   FPos  " />
+L000044 |                         <TextBlock Text="{Binding ReviewX}" FontWeight="Bold" /><TextBlock Text="  mm   FPos  " /> ⟦EOL⟧
+// 해설 L45: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Text="{Binding ReviewXF}" FontWeight="Bold" /><TextBlock Text="  mm    " /><TextBlock Text="{Binding Mode}" />
+L000045 |                         <TextBlock Text="{Binding ReviewXF}" FontWeight="Bold" /><TextBlock Text="  mm    " /><TextBlock Text="{Binding Mode}" /> ⟦EOL⟧
+// 해설 L46: XAML 요소 범위를 닫습니다.
+L000046 |                     </StackPanel> ⟦EOL⟧
+// 해설 L47: XAML 요소 범위를 닫습니다.
+L000047 |                 </Grid> ⟦EOL⟧
+// 해설 L48: XAML UI 구조·속성·리소스 선언입니다: <DockPanel Margin="0,7,0,0">
+L000048 |                 <DockPanel Margin="0,7,0,0"> ⟦EOL⟧
+// 해설 L49: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="REVIEW LEVEL"
+L000049 |                     <TextBlock Text="REVIEW LEVEL" ⟦EOL⟧
+// 해설 L50: XAML UI 구조·속성·리소스 선언입니다: FontSize="11"
+L000050 |                                FontSize="11" ⟦EOL⟧
+// 해설 L51: XAML UI 구조·속성·리소스 선언입니다: FontWeight="Bold"
+L000051 |                                FontWeight="Bold" ⟦EOL⟧
+// 해설 L52: XAML UI 구조·속성·리소스 선언입니다: VerticalAlignment="Center"
+L000052 |                                VerticalAlignment="Center" ⟦EOL⟧
+// 해설 L53: XAML UI 구조·속성·리소스 선언입니다: Margin="0,0,10,0" />
+L000053 |                                Margin="0,0,10,0" /> ⟦EOL⟧
+// 해설 L54: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <ItemsControl ItemsSource="{Binding ReviewLevelLegendItems}">
+L000054 |                     <ItemsControl ItemsSource="{Binding ReviewLevelLegendItems}"> ⟦EOL⟧
+// 해설 L55: XAML UI 구조·속성·리소스 선언입니다: <ItemsControl.ItemsPanel>
+L000055 |                         <ItemsControl.ItemsPanel> ⟦EOL⟧
+// 해설 L56: XAML UI 구조·속성·리소스 선언입니다: <ItemsPanelTemplate><StackPanel Orientation="Horizontal" /></ItemsPanelTemplate>
+L000056 |                             <ItemsPanelTemplate><StackPanel Orientation="Horizontal" /></ItemsPanelTemplate> ⟦EOL⟧
+// 해설 L57: XAML 요소 범위를 닫습니다.
+L000057 |                         </ItemsControl.ItemsPanel> ⟦EOL⟧
+// 해설 L58: XAML UI 구조·속성·리소스 선언입니다: <ItemsControl.ItemTemplate>
+L000058 |                         <ItemsControl.ItemTemplate> ⟦EOL⟧
+// 해설 L59: XAML UI 구조·속성·리소스 선언입니다: <DataTemplate>
+L000059 |                             <DataTemplate> ⟦EOL⟧
+// 해설 L60: XAML UI 구조·속성·리소스 선언입니다: <StackPanel Orientation="Horizontal" Margin="0,0,12,0">
+L000060 |                                 <StackPanel Orientation="Horizontal" Margin="0,0,12,0"> ⟦EOL⟧
+// 해설 L61: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Border Width="10" Height="10" Background="{Binding ColorBrush}" Margin="0,0,4,0" VerticalAlignment="Center" />
+L000061 |                                     <Border Width="10" Height="10" Background="{Binding ColorBrush}" Margin="0,0,4,0" VerticalAlignment="Center" /> ⟦EOL⟧
+// 해설 L62: XAML UI 구조·속성·리소스 선언입니다: <TextBlock FontSize="10" VerticalAlignment="Center">
+L000062 |                                     <TextBlock FontSize="10" VerticalAlignment="Center"> ⟦EOL⟧
+// 해설 L63: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Run Text="{Binding Name}" FontWeight="Bold" /><Run Text="  " /><Run Text="{Binding RangeText}" />
+L000063 |                                         <Run Text="{Binding Name}" FontWeight="Bold" /><Run Text="  " /><Run Text="{Binding RangeText}" /> ⟦EOL⟧
 // 해설 L64: XAML 요소 범위를 닫습니다.
-L000064 |                             </DataTemplate> ⟦EOL⟧
+L000064 |                                     </TextBlock> ⟦EOL⟧
 // 해설 L65: XAML 요소 범위를 닫습니다.
-L000065 |                         </ItemsControl.ItemTemplate> ⟦EOL⟧
+L000065 |                                 </StackPanel> ⟦EOL⟧
 // 해설 L66: XAML 요소 범위를 닫습니다.
-L000066 |                     </ItemsControl> ⟦EOL⟧
+L000066 |                             </DataTemplate> ⟦EOL⟧
 // 해설 L67: XAML 요소 범위를 닫습니다.
-L000067 |                 </DockPanel> ⟦EOL⟧
+L000067 |                         </ItemsControl.ItemTemplate> ⟦EOL⟧
 // 해설 L68: XAML 요소 범위를 닫습니다.
-L000068 |             </StackPanel> ⟦EOL⟧
+L000068 |                     </ItemsControl> ⟦EOL⟧
 // 해설 L69: XAML 요소 범위를 닫습니다.
-L000069 |         </Border> ⟦EOL⟧
-// 해설 L70: XAML UI 구조·속성·리소스 선언입니다: <Grid Grid.Row="1"><Grid.ColumnDefinitions><ColumnDefinition Width="11*" /><ColumnDefinition Width="12*" /></Grid.ColumnDefinitions>
-L000070 |         <Grid Grid.Row="1"><Grid.ColumnDefinitions><ColumnDefinition Width="11*" /><ColumnDefinition Width="12*" /></Grid.ColumnDefinitions> ⟦EOL⟧
-// 해설 L71: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <views:CFineGlassPreviewView x:Name="MonitorPreview" DataContext="{Binding Preview}" />
-L000071 |             <views:CFineGlassPreviewView x:Name="MonitorPreview" DataContext="{Binding Preview}" /> ⟦EOL⟧
-// 해설 L72: XAML UI 구조·속성·리소스 선언입니다: <Border Grid.Column="1" Style="{StaticResource PanelBorder}" Padding="10">
-L000072 |             <Border Grid.Column="1" Style="{StaticResource PanelBorder}" Padding="10"> ⟦EOL⟧
-// 해설 L73: XAML UI 구조·속성·리소스 선언입니다: <Grid><Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="*" /></Grid.RowDefinitions>
-L000073 |                 <Grid><Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="*" /></Grid.RowDefinitions> ⟦EOL⟧
-// 해설 L74: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Text="{Binding FocusText}" TextWrapping="Wrap" Foreground="#196FD1" FontWeight="SemiBold" Margin="0,0,0,8" />
-L000074 |                     <TextBlock Text="{Binding FocusText}" TextWrapping="Wrap" Foreground="#196FD1" FontWeight="SemiBold" Margin="0,0,0,8" /> ⟦EOL⟧
-// 해설 L75: XAML UI 구조·속성·리소스 선언입니다: <TabControl Grid.Row="1" x:Name="MonitorTabs">
-L000075 |                     <TabControl Grid.Row="1" x:Name="MonitorTabs"> ⟦EOL⟧
-// 해설 L76: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TabItem Header="NG"><DataGrid x:Name="NgGrid" Style="{StaticResource MonitorGrid}" ItemsSource="{Binding NgResults}" SelectedItem="{Binding SelectedNg}">
-L000076 |                         <TabItem Header="NG"><DataGrid x:Name="NgGrid" Style="{StaticResource MonitorGrid}" ItemsSource="{Binding NgResults}" SelectedItem="{Binding SelectedNg}"> ⟦EOL⟧
-// 해설 L77: XAML UI 구조·속성·리소스 선언입니다: <DataGrid.Columns>
-L000077 |                             <DataGrid.Columns> ⟦EOL⟧
-// 해설 L78: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="LINE" Binding="{Binding LineNo}" Width="48" />
-L000078 |                                 <DataGridTextColumn Header="LINE" Binding="{Binding LineNo}" Width="48" /> ⟦EOL⟧
-// 해설 L79: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="HEAD" Binding="{Binding Head}" Width="70" />
-L000079 |                                 <DataGridTextColumn Header="HEAD" Binding="{Binding Head}" Width="70" /> ⟦EOL⟧
-// 해설 L80: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="CELL" Binding="{Binding Cell}" Width="65" />
-L000080 |                                 <DataGridTextColumn Header="CELL" Binding="{Binding Cell}" Width="65" /> ⟦EOL⟧
-// 해설 L81: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="SHOT" Binding="{Binding Shot}" Width="50" />
-L000081 |                                 <DataGridTextColumn Header="SHOT" Binding="{Binding Shot}" Width="50" /> ⟦EOL⟧
-// 해설 L82: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="BEAM" Binding="{Binding Beam}" Width="48" />
-L000082 |                                 <DataGridTextColumn Header="BEAM" Binding="{Binding Beam}" Width="48" /> ⟦EOL⟧
-// 해설 L83: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="Recv Target−Hole&#10;X / Y (mm)" Binding="{Binding Received}" Width="125" />
-L000083 |                                 <DataGridTextColumn Header="Recv Target−Hole&#10;X / Y (mm)" Binding="{Binding Received}" Width="125" /> ⟦EOL⟧
-// 해설 L84: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="Vision Flip Convert&#10;X / Y (mm)" Binding="{Binding Converted}" Width="132" />
-L000084 |                                 <DataGridTextColumn Header="Vision Flip Convert&#10;X / Y (mm)" Binding="{Binding Converted}" Width="132" /> ⟦EOL⟧
-// 해설 L85: XAML UI 구조·속성·리소스 선언입니다: <DataGridTemplateColumn Header="LEVEL" Width="62" CellTemplate="{StaticResource ReviewLevelCellTemplate}" />
-L000085 |                                 <DataGridTemplateColumn Header="LEVEL" Width="62" CellTemplate="{StaticResource ReviewLevelCellTemplate}" /> ⟦EOL⟧
-// 해설 L86: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="초과량 / 원인" Binding="{Binding Excess}" Width="150" />
-L000086 |                                 <DataGridTextColumn Header="초과량 / 원인" Binding="{Binding Excess}" Width="150" /> ⟦EOL⟧
-// 해설 L87: XAML 요소 범위를 닫습니다.
-L000087 |                             </DataGrid.Columns> ⟦EOL⟧
-// 해설 L88: XAML 요소 범위를 닫습니다.
-L000088 |                         </DataGrid></TabItem> ⟦EOL⟧
-// 해설 L89: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TabItem Header="LINE SUMMARY"><DataGrid x:Name="LineGrid" Style="{StaticResource MonitorGrid}" ItemsSource="{Binding Preview.Lines}" MouseDoubleClick="LineDoubleClicked">
-L000089 |                         <TabItem Header="LINE SUMMARY"><DataGrid x:Name="LineGrid" Style="{StaticResource MonitorGrid}" ItemsSource="{Binding Preview.Lines}" MouseDoubleClick="LineDoubleClicked"> ⟦EOL⟧
-// 해설 L90: XAML UI 구조·속성·리소스 선언입니다: <DataGrid.Columns>
-L000090 |                             <DataGrid.Columns> ⟦EOL⟧
-// 해설 L91: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="LINE" Binding="{Binding OrderNo}" Width="48" />
-L000091 |                                 <DataGridTextColumn Header="LINE" Binding="{Binding OrderNo}" Width="48" /> ⟦EOL⟧
-// 해설 L92: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="STATE" Binding="{Binding StateText}" Width="85" />
-L000092 |                                 <DataGridTextColumn Header="STATE" Binding="{Binding StateText}" Width="85" /> ⟦EOL⟧
-// 해설 L93: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="검사 / 전체 · NG" Binding="{Binding ResultSummary}" Width="180" />
-L000093 |                                 <DataGridTextColumn Header="검사 / 전체 · NG" Binding="{Binding ResultSummary}" Width="180" /> ⟦EOL⟧
-// 해설 L94: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="X Min" Binding="{Binding Statistics[0].Minimum}" Width="70" />
-L000094 |                                 <DataGridTextColumn Header="X Min" Binding="{Binding Statistics[0].Minimum}" Width="70" /> ⟦EOL⟧
-// 해설 L95: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="X Max" Binding="{Binding Statistics[0].Maximum}" Width="70" />
-L000095 |                                 <DataGridTextColumn Header="X Max" Binding="{Binding Statistics[0].Maximum}" Width="70" /> ⟦EOL⟧
-// 해설 L96: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="X Avg" Binding="{Binding Statistics[0].Average}" Width="70" />
-L000096 |                                 <DataGridTextColumn Header="X Avg" Binding="{Binding Statistics[0].Average}" Width="70" /> ⟦EOL⟧
-// 해설 L97: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="Y Min" Binding="{Binding Statistics[1].Minimum}" Width="70" />
-L000097 |                                 <DataGridTextColumn Header="Y Min" Binding="{Binding Statistics[1].Minimum}" Width="70" /> ⟦EOL⟧
-// 해설 L98: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="Y Max" Binding="{Binding Statistics[1].Maximum}" Width="70" />
-L000098 |                                 <DataGridTextColumn Header="Y Max" Binding="{Binding Statistics[1].Maximum}" Width="70" /> ⟦EOL⟧
-// 해설 L99: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="Y Avg" Binding="{Binding Statistics[1].Average}" Width="70" />
-L000099 |                                 <DataGridTextColumn Header="Y Avg" Binding="{Binding Statistics[1].Average}" Width="70" /> ⟦EOL⟧
-// 해설 L100: XAML 요소 범위를 닫습니다.
-L000100 |                             </DataGrid.Columns> ⟦EOL⟧
-// 해설 L101: XAML 요소 범위를 닫습니다.
-L000101 |                         </DataGrid></TabItem> ⟦EOL⟧
-// 해설 L102: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TabItem Header="RESULT" Visibility="{Binding FinalVisibility}"><DataGrid x:Name="FinalGrid" Style="{StaticResource MonitorGrid}" ItemsSource="{Binding FinalResults}">
-L000102 |                         <TabItem Header="RESULT" Visibility="{Binding FinalVisibility}"><DataGrid x:Name="FinalGrid" Style="{StaticResource MonitorGrid}" ItemsSource="{Binding FinalResults}"> ⟦EOL⟧
-// 해설 L103: XAML UI 구조·속성·리소스 선언입니다: <DataGrid.Columns>
-L000103 |                             <DataGrid.Columns> ⟦EOL⟧
-// 해설 L104: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="LINE" Binding="{Binding LineNo}" Width="48" />
-L000104 |                                 <DataGridTextColumn Header="LINE" Binding="{Binding LineNo}" Width="48" /> ⟦EOL⟧
-// 해설 L105: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="HEAD" Binding="{Binding Head}" Width="70" />
-L000105 |                                 <DataGridTextColumn Header="HEAD" Binding="{Binding Head}" Width="70" /> ⟦EOL⟧
-// 해설 L106: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="CELL" Binding="{Binding Cell}" Width="65" />
-L000106 |                                 <DataGridTextColumn Header="CELL" Binding="{Binding Cell}" Width="65" /> ⟦EOL⟧
-// 해설 L107: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="SHOT" Binding="{Binding Shot}" Width="50" />
-L000107 |                                 <DataGridTextColumn Header="SHOT" Binding="{Binding Shot}" Width="50" /> ⟦EOL⟧
-// 해설 L108: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="BEAM" Binding="{Binding Beam}" Width="48" />
-L000108 |                                 <DataGridTextColumn Header="BEAM" Binding="{Binding Beam}" Width="48" /> ⟦EOL⟧
-// 해설 L109: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="Recv Target−Hole&#10;X / Y (mm)" Binding="{Binding Received}" Width="125" />
-L000109 |                                 <DataGridTextColumn Header="Recv Target−Hole&#10;X / Y (mm)" Binding="{Binding Received}" Width="125" /> ⟦EOL⟧
-// 해설 L110: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="Vision Flip Convert&#10;X / Y (mm)" Binding="{Binding Converted}" Width="132" />
-L000110 |                                 <DataGridTextColumn Header="Vision Flip Convert&#10;X / Y (mm)" Binding="{Binding Converted}" Width="132" /> ⟦EOL⟧
-// 해설 L111: XAML UI 구조·속성·리소스 선언입니다: <DataGridTemplateColumn Header="LEVEL" Width="62" CellTemplate="{StaticResource ReviewLevelCellTemplate}" />
-L000111 |                                 <DataGridTemplateColumn Header="LEVEL" Width="62" CellTemplate="{StaticResource ReviewLevelCellTemplate}" /> ⟦EOL⟧
-// 해설 L112: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="RESULT" Binding="{Binding Judge}" Width="75" />
-L000112 |                                 <DataGridTextColumn Header="RESULT" Binding="{Binding Judge}" Width="75" /> ⟦EOL⟧
-// 해설 L113: XAML 요소 범위를 닫습니다.
-L000113 |                             </DataGrid.Columns> ⟦EOL⟧
-// 해설 L114: XAML 요소 범위를 닫습니다.
-L000114 |                         </DataGrid></TabItem> ⟦EOL⟧
+L000069 |                 </DockPanel> ⟦EOL⟧
+// 해설 L70: XAML 요소 범위를 닫습니다.
+L000070 |             </StackPanel> ⟦EOL⟧
+// 해설 L71: XAML 요소 범위를 닫습니다.
+L000071 |         </Border> ⟦EOL⟧
+// 해설 L72: XAML UI 구조·속성·리소스 선언입니다: <Grid Grid.Row="1"><Grid.ColumnDefinitions><ColumnDefinition Width="11*" /><ColumnDefinition Width="12*" /></Grid.ColumnDefinitions>
+L000072 |         <Grid Grid.Row="1"><Grid.ColumnDefinitions><ColumnDefinition Width="11*" /><ColumnDefinition Width="12*" /></Grid.ColumnDefinitions> ⟦EOL⟧
+// 해설 L73: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <views:CFineGlassPreviewView x:Name="MonitorPreview" DataContext="{Binding Preview}" />
+L000073 |             <views:CFineGlassPreviewView x:Name="MonitorPreview" DataContext="{Binding Preview}" /> ⟦EOL⟧
+// 해설 L74: XAML UI 구조·속성·리소스 선언입니다: <Border Grid.Column="1" Style="{StaticResource PanelBorder}" Padding="10">
+L000074 |             <Border Grid.Column="1" Style="{StaticResource PanelBorder}" Padding="10"> ⟦EOL⟧
+// 해설 L75: XAML UI 구조·속성·리소스 선언입니다: <Grid><Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="*" /></Grid.RowDefinitions>
+L000075 |                 <Grid><Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="*" /></Grid.RowDefinitions> ⟦EOL⟧
+// 해설 L76: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Text="{Binding FocusText}" TextWrapping="Wrap" Foreground="#196FD1" FontWeight="SemiBold" Margin="0,0,0,8" />
+L000076 |                     <TextBlock Text="{Binding FocusText}" TextWrapping="Wrap" Foreground="#196FD1" FontWeight="SemiBold" Margin="0,0,0,8" /> ⟦EOL⟧
+// 해설 L77: XAML UI 구조·속성·리소스 선언입니다: <TabControl Grid.Row="1" x:Name="MonitorTabs">
+L000077 |                     <TabControl Grid.Row="1" x:Name="MonitorTabs"> ⟦EOL⟧
+// 해설 L78: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TabItem Header="NG"><DataGrid x:Name="NgGrid" Style="{StaticResource MonitorGrid}" ItemsSource="{Binding NgResults}" SelectedItem="{Binding SelectedNg}">
+L000078 |                         <TabItem Header="NG"><DataGrid x:Name="NgGrid" Style="{StaticResource MonitorGrid}" ItemsSource="{Binding NgResults}" SelectedItem="{Binding SelectedNg}"> ⟦EOL⟧
+// 해설 L79: XAML UI 구조·속성·리소스 선언입니다: <DataGrid.Columns>
+L000079 |                             <DataGrid.Columns> ⟦EOL⟧
+// 해설 L80: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="LINE" Binding="{Binding LineNo}" Width="48" />
+L000080 |                                 <DataGridTextColumn Header="LINE" Binding="{Binding LineNo}" Width="48" /> ⟦EOL⟧
+// 해설 L81: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="HEAD" Binding="{Binding Head}" Width="70" />
+L000081 |                                 <DataGridTextColumn Header="HEAD" Binding="{Binding Head}" Width="70" /> ⟦EOL⟧
+// 해설 L82: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="CELL" Binding="{Binding Cell}" Width="65" />
+L000082 |                                 <DataGridTextColumn Header="CELL" Binding="{Binding Cell}" Width="65" /> ⟦EOL⟧
+// 해설 L83: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="SHOT" Binding="{Binding Shot}" Width="50" />
+L000083 |                                 <DataGridTextColumn Header="SHOT" Binding="{Binding Shot}" Width="50" /> ⟦EOL⟧
+// 해설 L84: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="BEAM" Binding="{Binding Beam}" Width="48" />
+L000084 |                                 <DataGridTextColumn Header="BEAM" Binding="{Binding Beam}" Width="48" /> ⟦EOL⟧
+// 해설 L85: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="Recv Target−Hole&#10;X / Y (mm)" Binding="{Binding Received}" Width="125" />
+L000085 |                                 <DataGridTextColumn Header="Recv Target−Hole&#10;X / Y (mm)" Binding="{Binding Received}" Width="125" /> ⟦EOL⟧
+// 해설 L86: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="Vision Flip Convert&#10;X / Y (mm)" Binding="{Binding Converted}" Width="132" />
+L000086 |                                 <DataGridTextColumn Header="Vision Flip Convert&#10;X / Y (mm)" Binding="{Binding Converted}" Width="132" /> ⟦EOL⟧
+// 해설 L87: XAML UI 구조·속성·리소스 선언입니다: <DataGridTemplateColumn Header="LEVEL" Width="62" CellTemplate="{StaticResource ReviewLevelCellTemplate}" />
+L000087 |                                 <DataGridTemplateColumn Header="LEVEL" Width="62" CellTemplate="{StaticResource ReviewLevelCellTemplate}" /> ⟦EOL⟧
+// 해설 L88: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="초과량 / 원인" Binding="{Binding Excess}" Width="150" />
+L000088 |                                 <DataGridTextColumn Header="초과량 / 원인" Binding="{Binding Excess}" Width="150" /> ⟦EOL⟧
+// 해설 L89: XAML 요소 범위를 닫습니다.
+L000089 |                             </DataGrid.Columns> ⟦EOL⟧
+// 해설 L90: XAML 요소 범위를 닫습니다.
+L000090 |                         </DataGrid></TabItem> ⟦EOL⟧
+// 해설 L91: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TabItem Header="LINE SUMMARY"><DataGrid x:Name="LineGrid" Style="{StaticResource MonitorGrid}" ItemsSource="{Binding Preview.Lines}" MouseDoubleClick="LineDoubleClicked">
+L000091 |                         <TabItem Header="LINE SUMMARY"><DataGrid x:Name="LineGrid" Style="{StaticResource MonitorGrid}" ItemsSource="{Binding Preview.Lines}" MouseDoubleClick="LineDoubleClicked"> ⟦EOL⟧
+// 해설 L92: XAML UI 구조·속성·리소스 선언입니다: <DataGrid.Columns>
+L000092 |                             <DataGrid.Columns> ⟦EOL⟧
+// 해설 L93: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="LINE" Binding="{Binding OrderNo}" Width="48" />
+L000093 |                                 <DataGridTextColumn Header="LINE" Binding="{Binding OrderNo}" Width="48" /> ⟦EOL⟧
+// 해설 L94: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="STATE" Binding="{Binding StateText}" Width="85" />
+L000094 |                                 <DataGridTextColumn Header="STATE" Binding="{Binding StateText}" Width="85" /> ⟦EOL⟧
+// 해설 L95: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="검사 / 전체 · NG" Binding="{Binding ResultSummary}" Width="180" />
+L000095 |                                 <DataGridTextColumn Header="검사 / 전체 · NG" Binding="{Binding ResultSummary}" Width="180" /> ⟦EOL⟧
+// 해설 L96: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="X Min" Binding="{Binding Statistics[0].Minimum}" Width="70" />
+L000096 |                                 <DataGridTextColumn Header="X Min" Binding="{Binding Statistics[0].Minimum}" Width="70" /> ⟦EOL⟧
+// 해설 L97: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="X Max" Binding="{Binding Statistics[0].Maximum}" Width="70" />
+L000097 |                                 <DataGridTextColumn Header="X Max" Binding="{Binding Statistics[0].Maximum}" Width="70" /> ⟦EOL⟧
+// 해설 L98: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="X Avg" Binding="{Binding Statistics[0].Average}" Width="70" />
+L000098 |                                 <DataGridTextColumn Header="X Avg" Binding="{Binding Statistics[0].Average}" Width="70" /> ⟦EOL⟧
+// 해설 L99: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="Y Min" Binding="{Binding Statistics[1].Minimum}" Width="70" />
+L000099 |                                 <DataGridTextColumn Header="Y Min" Binding="{Binding Statistics[1].Minimum}" Width="70" /> ⟦EOL⟧
+// 해설 L100: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="Y Max" Binding="{Binding Statistics[1].Maximum}" Width="70" />
+L000100 |                                 <DataGridTextColumn Header="Y Max" Binding="{Binding Statistics[1].Maximum}" Width="70" /> ⟦EOL⟧
+// 해설 L101: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="Y Avg" Binding="{Binding Statistics[1].Average}" Width="70" />
+L000101 |                                 <DataGridTextColumn Header="Y Avg" Binding="{Binding Statistics[1].Average}" Width="70" /> ⟦EOL⟧
+// 해설 L102: XAML 요소 범위를 닫습니다.
+L000102 |                             </DataGrid.Columns> ⟦EOL⟧
+// 해설 L103: XAML 요소 범위를 닫습니다.
+L000103 |                         </DataGrid></TabItem> ⟦EOL⟧
+// 해설 L104: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TabItem Header="RESULT" Visibility="{Binding FinalVisibility}"><DataGrid x:Name="FinalGrid" Style="{StaticResource MonitorGrid}" ItemsSource="{Binding FinalResults}">
+L000104 |                         <TabItem Header="RESULT" Visibility="{Binding FinalVisibility}"><DataGrid x:Name="FinalGrid" Style="{StaticResource MonitorGrid}" ItemsSource="{Binding FinalResults}"> ⟦EOL⟧
+// 해설 L105: XAML UI 구조·속성·리소스 선언입니다: <DataGrid.Columns>
+L000105 |                             <DataGrid.Columns> ⟦EOL⟧
+// 해설 L106: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="LINE" Binding="{Binding LineNo}" Width="48" />
+L000106 |                                 <DataGridTextColumn Header="LINE" Binding="{Binding LineNo}" Width="48" /> ⟦EOL⟧
+// 해설 L107: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="HEAD" Binding="{Binding Head}" Width="70" />
+L000107 |                                 <DataGridTextColumn Header="HEAD" Binding="{Binding Head}" Width="70" /> ⟦EOL⟧
+// 해설 L108: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="CELL" Binding="{Binding Cell}" Width="65" />
+L000108 |                                 <DataGridTextColumn Header="CELL" Binding="{Binding Cell}" Width="65" /> ⟦EOL⟧
+// 해설 L109: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="SHOT" Binding="{Binding Shot}" Width="50" />
+L000109 |                                 <DataGridTextColumn Header="SHOT" Binding="{Binding Shot}" Width="50" /> ⟦EOL⟧
+// 해설 L110: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="BEAM" Binding="{Binding Beam}" Width="48" />
+L000110 |                                 <DataGridTextColumn Header="BEAM" Binding="{Binding Beam}" Width="48" /> ⟦EOL⟧
+// 해설 L111: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="Recv Target−Hole&#10;X / Y (mm)" Binding="{Binding Received}" Width="125" />
+L000111 |                                 <DataGridTextColumn Header="Recv Target−Hole&#10;X / Y (mm)" Binding="{Binding Received}" Width="125" /> ⟦EOL⟧
+// 해설 L112: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="Vision Flip Convert&#10;X / Y (mm)" Binding="{Binding Converted}" Width="132" />
+L000112 |                                 <DataGridTextColumn Header="Vision Flip Convert&#10;X / Y (mm)" Binding="{Binding Converted}" Width="132" /> ⟦EOL⟧
+// 해설 L113: XAML UI 구조·속성·리소스 선언입니다: <DataGridTemplateColumn Header="LEVEL" Width="62" CellTemplate="{StaticResource ReviewLevelCellTemplate}" />
+L000113 |                                 <DataGridTemplateColumn Header="LEVEL" Width="62" CellTemplate="{StaticResource ReviewLevelCellTemplate}" /> ⟦EOL⟧
+// 해설 L114: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="RESULT" Binding="{Binding Judge}" Width="75" />
+L000114 |                                 <DataGridTextColumn Header="RESULT" Binding="{Binding Judge}" Width="75" /> ⟦EOL⟧
 // 해설 L115: XAML 요소 범위를 닫습니다.
-L000115 |                     </TabControl> ⟦EOL⟧
+L000115 |                             </DataGrid.Columns> ⟦EOL⟧
 // 해설 L116: XAML 요소 범위를 닫습니다.
-L000116 |                 </Grid> ⟦EOL⟧
+L000116 |                         </DataGrid></TabItem> ⟦EOL⟧
 // 해설 L117: XAML 요소 범위를 닫습니다.
-L000117 |             </Border> ⟦EOL⟧
+L000117 |                     </TabControl> ⟦EOL⟧
 // 해설 L118: XAML 요소 범위를 닫습니다.
-L000118 |         </Grid> ⟦EOL⟧
-// 해설 L119: XAML UI 구조·속성·리소스 선언입니다: <Border Grid.Row="2" Style="{StaticResource PanelBorder}" Padding="10" Margin="0,10,0,0"><StackPanel>
-L000119 |         <Border Grid.Row="2" Style="{StaticResource PanelBorder}" Padding="10" Margin="0,10,0,0"><StackPanel> ⟦EOL⟧
-// 해설 L120: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Text="{Binding OffsetStatus}" FontWeight="SemiBold" TextWrapping="Wrap" />
-L000120 |             <TextBlock Text="{Binding OffsetStatus}" FontWeight="SemiBold" TextWrapping="Wrap" /> ⟦EOL⟧
-// 해설 L121: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Text="{Binding ResultFile}" TextWrapping="Wrap" Foreground="{DynamicResource TextSecondaryBrush}" FontSize="11" Margin="0,3,0,0" />
-L000121 |             <TextBlock Text="{Binding ResultFile}" TextWrapping="Wrap" Foreground="{DynamicResource TextSecondaryBrush}" FontSize="11" Margin="0,3,0,0" /> ⟦EOL⟧
-// 해설 L122: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="AUTO: FINE 누적 보정은 다음 Glass의 스크립트 생성 때 사용 · 이 창을 닫아도 검사는 계속됩니다."
-L000122 |             <TextBlock Text="AUTO: FINE 누적 보정은 다음 Glass의 스크립트 생성 때 사용 · 이 창을 닫아도 검사는 계속됩니다." ⟦EOL⟧
-// 해설 L123: XAML UI 구조·속성·리소스 선언입니다: Foreground="{DynamicResource TextSecondaryBrush}" FontSize="11" Margin="0,3,0,0" />
-L000123 |                        Foreground="{DynamicResource TextSecondaryBrush}" FontSize="11" Margin="0,3,0,0" /> ⟦EOL⟧
-// 해설 L124: XAML 요소 범위를 닫습니다.
-L000124 |         </StackPanel></Border> ⟦EOL⟧
-// 해설 L125: XAML 요소 범위를 닫습니다.
-L000125 |     </Grid> ⟦EOL⟧
+L000118 |                 </Grid> ⟦EOL⟧
+// 해설 L119: XAML 요소 범위를 닫습니다.
+L000119 |             </Border> ⟦EOL⟧
+// 해설 L120: XAML 요소 범위를 닫습니다.
+L000120 |         </Grid> ⟦EOL⟧
+// 해설 L121: XAML UI 구조·속성·리소스 선언입니다: <Border Grid.Row="2" Style="{StaticResource PanelBorder}" Padding="10" Margin="0,10,0,0"><StackPanel>
+L000121 |         <Border Grid.Row="2" Style="{StaticResource PanelBorder}" Padding="10" Margin="0,10,0,0"><StackPanel> ⟦EOL⟧
+// 해설 L122: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Text="{Binding OffsetStatus}" FontWeight="SemiBold" TextWrapping="Wrap" />
+L000122 |             <TextBlock Text="{Binding OffsetStatus}" FontWeight="SemiBold" TextWrapping="Wrap" /> ⟦EOL⟧
+// 해설 L123: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Text="{Binding ResultFile}" TextWrapping="Wrap" Foreground="{DynamicResource TextSecondaryBrush}" FontSize="11" Margin="0,3,0,0" />
+L000123 |             <TextBlock Text="{Binding ResultFile}" TextWrapping="Wrap" Foreground="{DynamicResource TextSecondaryBrush}" FontSize="11" Margin="0,3,0,0" /> ⟦EOL⟧
+// 해설 L124: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="AUTO: FINE 누적 보정은 다음 Glass의 스크립트 생성 때 사용 · 이 창을 닫아도 검사는 계속됩니다."
+L000124 |             <TextBlock Text="AUTO: FINE 누적 보정은 다음 Glass의 스크립트 생성 때 사용 · 이 창을 닫아도 검사는 계속됩니다." ⟦EOL⟧
+// 해설 L125: XAML UI 구조·속성·리소스 선언입니다: Foreground="{DynamicResource TextSecondaryBrush}" FontSize="11" Margin="0,3,0,0" />
+L000125 |                        Foreground="{DynamicResource TextSecondaryBrush}" FontSize="11" Margin="0,3,0,0" /> ⟦EOL⟧
 // 해설 L126: XAML 요소 범위를 닫습니다.
-L000126 | </Window> ⟦EOL⟧
+L000126 |         </StackPanel></Border> ⟦EOL⟧
+// 해설 L127: XAML 요소 범위를 닫습니다.
+L000127 |     </Grid> ⟦EOL⟧
+// 해설 L128: XAML 요소 범위를 닫습니다.
+L000128 | </Window> ⟦EOL⟧

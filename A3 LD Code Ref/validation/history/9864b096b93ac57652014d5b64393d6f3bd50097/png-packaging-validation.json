@@ -1,0 +1,55 @@
+{
+  "passed": true,
+  "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f",
+  "scope": "Binary packaging repair before first commit/push. Source/RAG/annotation/HTML/SVG unchanged. Full text diff-check already passed; targeted text and index-byte checks below.",
+  "initialObservation": {
+    "path": "A3 LD Code Ref/validation/tool-audit.desktop.png",
+    "workingSha256": "d12098b16a3ff8949b4f5be5194f0005fc312f2d6e7e38727216a3e81f011e5b",
+    "indexSha256": "e73c8658c586668e8a16aefef101df3a3a362028ab8efc6e5ad0ef3b9014b2d0",
+    "sameBytes": false,
+    "workingHeader": "89504e470d0a1a0a",
+    "indexHeader": "89504e470a1a0a00"
+  },
+  "rule": "*.png -text",
+  "images": [
+    {
+      "path": "A3 LD Code Ref/validation/integrated-flow-offline.png",
+      "workingEqualsGitIndex": true,
+      "sha256": "256f6a51eda9a870d652ce7b6a03659c4db48493046280eefa25c87cf3af6c80",
+      "pngHeader": "89504e470d0a1a0a"
+    },
+    {
+      "path": "A3 LD Code Ref/validation/manual-inspection-offline.png",
+      "workingEqualsGitIndex": true,
+      "sha256": "01ba23863116fe7883ec1a6c51c790e10c06e4c45c06950dfb38212d84195ec4",
+      "pngHeader": "89504e470d0a1a0a"
+    },
+    {
+      "path": "A3 LD Code Ref/validation/review-offset-offline.png",
+      "workingEqualsGitIndex": true,
+      "sha256": "9f6427dfb547254e4362cda7db309abef68415010c3aefd756029403ca58a25d",
+      "pngHeader": "89504e470d0a1a0a"
+    },
+    {
+      "path": "A3 LD Code Ref/validation/tool-audit.desktop.png",
+      "workingEqualsGitIndex": true,
+      "sha256": "d12098b16a3ff8949b4f5be5194f0005fc312f2d6e7e38727216a3e81f011e5b",
+      "pngHeader": "89504e470d0a1a0a"
+    },
+    {
+      "path": "A3 LD Code Ref/validation/tool-audit.mobile320.png",
+      "workingEqualsGitIndex": true,
+      "sha256": "67a3609036e3430ddfce84600c04bda3884ebd486e197d8bcde827638097e55f",
+      "pngHeader": "89504e470d0a1a0a"
+    },
+    {
+      "path": "A3 LD Code Ref/validation/tool-audit.mobile768.png",
+      "workingEqualsGitIndex": true,
+      "sha256": "54c3a1f42920494389cb6c7d7d5e515c1590e9aacf3c4e6f83ea4ce51be113aa",
+      "pngHeader": "89504e470d0a1a0a"
+    }
+  ],
+  "imageCount": 6,
+  "sourceRepositoryModified": false,
+  "publishedBeforeRepair": false
+}

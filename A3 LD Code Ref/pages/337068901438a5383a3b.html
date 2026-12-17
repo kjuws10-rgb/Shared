@@ -1,0 +1,920 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Drilling.Common/Interface/CPowerMeasureEvidence.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/Drilling.Common/Interface/CPowerMeasureEvidence.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs">Git 원본</a></p><h1>Drilling.Common/Interface/CPowerMeasureEvidence.cs</h1>
+<table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
+<tr><td>원본 저장소</td><td>https://github.com/kjuws10-rgb/A3Drilling.git</td></tr>
+<tr><td>원본 Commit</td><td>c685e8bb1d4a6561222c2760cabffde8882a1e21</td></tr>
+<tr><td>원본 SHA256</td><td>5d6f5542ef6b1b74f29d456f3641655cef8a27eec5f16738172230d4404fb8ee</td></tr>
+<tr><td>파일 분류</td><td>code</td></tr>
+<tr><td>원본 크기/행</td><td>8,650 bytes / 152 physical lines</td></tr>
+<tr><td>인코딩</td><td>utf-8-sig</td></tr>
+<tr><td>검토 범위</td><td>구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다.</td></tr>
+<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs">고정 Commit 원본</a></td></tr>
+</tbody></table>
+<h2>파일의 역할과 읽는 순서</h2>
+<p>외부 통신과 장치 인터페이스를 연결합니다. 요청 생성·전송·수신·장치 실행을 같은 의미로 합치지 않습니다.</p>
+<p><img alt="파일 관계도" src="../diagrams/files/337068901438a5383a3b.svg"></p>
+<h2>네임스페이스·타입·상속</h2>
+<table><thead><tr><th>타입</th><th>구분</th><th>원본 범위</th><th>선언/상속</th></tr></thead><tbody>
+<tr><td>ST_POWER_MEASURE_REFERENCE</td><td>RecordDeclaration</td><td>7–7</td><td>ST_POWER_MEASURE_REFERENCE</td></tr>
+<tr><td>ST_POWER_CORRECTION_DECISION</td><td>RecordDeclaration</td><td>10–20</td><td>ST_POWER_CORRECTION_DECISION</td></tr>
+<tr><td>ST_POWER_MEASURE_TRACE</td><td>RecordDeclaration</td><td>23–33</td><td>ST_POWER_MEASURE_TRACE</td></tr>
+<tr><td>CPowerMeasureEvidence</td><td>ClassDeclaration</td><td>36–96</td><td>CPowerMeasureEvidence</td></tr>
+<tr><td>CPowerMeasureEvidenceWriter</td><td>ClassDeclaration</td><td>102–152</td><td>CPowerMeasureEvidenceWriter</td></tr>
+<tr><td>Delivery</td><td>RecordDeclaration</td><td>104–104</td><td>Delivery</td></tr>
+</tbody></table>
+<h2>멤버 빠른 목록</h2>
+<table><thead><tr><th>이름</th><th>종류</th><th>범위</th><th>서명</th></tr></thead><tbody>
+<tr><td>RequestedDeltaAngle</td><td>PropertyDeclaration</td><td>L15–15</td><td>double Drilling.Common.Interface.ST_POWER_CORRECTION_DECISION.RequestedDeltaAngle</td></tr>
+<tr><td>WasClamped</td><td>PropertyDeclaration</td><td>L16–16</td><td>bool Drilling.Common.Interface.ST_POWER_CORRECTION_DECISION.WasClamped</td></tr>
+<tr><td>SlopeRole</td><td>PropertyDeclaration</td><td>L17–18</td><td>string Drilling.Common.Interface.ST_POWER_CORRECTION_DECISION.SlopeRole</td></tr>
+<tr><td>SlopeRoleOverride</td><td>PropertyDeclaration</td><td>L19–19</td><td>string? Drilling.Common.Interface.ST_POWER_CORRECTION_DECISION.SlopeRoleOverride</td></tr>
+<tr><td>get_SlopeRoleOverride</td><td>GetAccessorDeclaration</td><td>L19–19</td><td>string? Drilling.Common.Interface.ST_POWER_CORRECTION_DECISION.SlopeRoleOverride.get</td></tr>
+<tr><td>set_SlopeRoleOverride</td><td>InitAccessorDeclaration</td><td>L19–19</td><td>void Drilling.Common.Interface.ST_POWER_CORRECTION_DECISION.SlopeRoleOverride.init</td></tr>
+<tr><td>RequestedAngle</td><td>PropertyDeclaration</td><td>L27–27</td><td>double? Drilling.Common.Interface.ST_POWER_MEASURE_TRACE.RequestedAngle</td></tr>
+<tr><td>get_RequestedAngle</td><td>GetAccessorDeclaration</td><td>L27–27</td><td>double? Drilling.Common.Interface.ST_POWER_MEASURE_TRACE.RequestedAngle.get</td></tr>
+<tr><td>set_RequestedAngle</td><td>InitAccessorDeclaration</td><td>L27–27</td><td>void Drilling.Common.Interface.ST_POWER_MEASURE_TRACE.RequestedAngle.init</td></tr>
+<tr><td>ActualAngle</td><td>PropertyDeclaration</td><td>L28–28</td><td>double? Drilling.Common.Interface.ST_POWER_MEASURE_TRACE.ActualAngle</td></tr>
+<tr><td>get_ActualAngle</td><td>GetAccessorDeclaration</td><td>L28–28</td><td>double? Drilling.Common.Interface.ST_POWER_MEASURE_TRACE.ActualAngle.get</td></tr>
+<tr><td>set_ActualAngle</td><td>InitAccessorDeclaration</td><td>L28–28</td><td>void Drilling.Common.Interface.ST_POWER_MEASURE_TRACE.ActualAngle.init</td></tr>
+<tr><td>Measurement</td><td>PropertyDeclaration</td><td>L29–29</td><td>Drilling.Common.Interface.ST_POWER_MEASURE_SAMPLE? Drilling.Common.Interface.ST_POWER_MEASURE_TRACE.Measurement</td></tr>
+<tr><td>get_Measurement</td><td>GetAccessorDeclaration</td><td>L29–29</td><td>Drilling.Common.Interface.ST_POWER_MEASURE_SAMPLE? Drilling.Common.Interface.ST_POWER_MEASURE_TRACE.Measurement.get</td></tr>
+<tr><td>set_Measurement</td><td>InitAccessorDeclaration</td><td>L29–29</td><td>void Drilling.Common.Interface.ST_POWER_MEASURE_TRACE.Measurement.init</td></tr>
+<tr><td>Decision</td><td>PropertyDeclaration</td><td>L30–30</td><td>Drilling.Common.Interface.ST_POWER_CORRECTION_DECISION? Drilling.Common.Interface.ST_POWER_MEASURE_TRACE.Decision</td></tr>
+<tr><td>get_Decision</td><td>GetAccessorDeclaration</td><td>L30–30</td><td>Drilling.Common.Interface.ST_POWER_CORRECTION_DECISION? Drilling.Common.Interface.ST_POWER_MEASURE_TRACE.Decision.get</td></tr>
+<tr><td>set_Decision</td><td>InitAccessorDeclaration</td><td>L30–30</td><td>void Drilling.Common.Interface.ST_POWER_MEASURE_TRACE.Decision.init</td></tr>
+<tr><td>Start</td><td>PropertyDeclaration</td><td>L31–31</td><td>Drilling.Common.Interface.ST_POWER_MEASURE_START? Drilling.Common.Interface.ST_POWER_MEASURE_TRACE.Start</td></tr>
+<tr><td>get_Start</td><td>GetAccessorDeclaration</td><td>L31–31</td><td>Drilling.Common.Interface.ST_POWER_MEASURE_START? Drilling.Common.Interface.ST_POWER_MEASURE_TRACE.Start.get</td></tr>
+<tr><td>set_Start</td><td>InitAccessorDeclaration</td><td>L31–31</td><td>void Drilling.Common.Interface.ST_POWER_MEASURE_TRACE.Start.init</td></tr>
+<tr><td>ReferenceAngleBasis</td><td>PropertyDeclaration</td><td>L32–32</td><td>string Drilling.Common.Interface.ST_POWER_MEASURE_TRACE.ReferenceAngleBasis</td></tr>
+<tr><td>get_ReferenceAngleBasis</td><td>GetAccessorDeclaration</td><td>L32–32</td><td>string Drilling.Common.Interface.ST_POWER_MEASURE_TRACE.ReferenceAngleBasis.get</td></tr>
+<tr><td>set_ReferenceAngleBasis</td><td>InitAccessorDeclaration</td><td>L32–32</td><td>void Drilling.Common.Interface.ST_POWER_MEASURE_TRACE.ReferenceAngleBasis.init</td></tr>
+<tr><td>SchemaVersion</td><td>FieldDeclaration</td><td>L38–38</td><td>string Drilling.Common.Interface.CPowerMeasureEvidence.SchemaVersion</td></tr>
+<tr><td>FieldNames</td><td>PropertyDeclaration</td><td>L39–45</td><td>System.Collections.Generic.IReadOnlyList&lt;string&gt; Drilling.Common.Interface.CPowerMeasureEvidence.FieldNames</td></tr>
+<tr><td>get_FieldNames</td><td>GetAccessorDeclaration</td><td>L39–39</td><td>System.Collections.Generic.IReadOnlyList&lt;string&gt; Drilling.Common.Interface.CPowerMeasureEvidence.FieldNames.get</td></tr>
+<tr><td>Slope</td><td>MethodDeclaration</td><td>L47–52</td><td>double? Drilling.Common.Interface.CPowerMeasureEvidence.Slope(Drilling.Common.Interface.ST_POWER_MEASURE_REFERENCE, Drilling.Common.Interface.ST_POWER_MEASURE_REFERENCE?)</td></tr>
+<tr><td>CsvHeaders</td><td>PropertyDeclaration</td><td>L55–55</td><td>System.Collections.Generic.IReadOnlyList&lt;string&gt; Drilling.Common.Interface.CPowerMeasureEvidence.CsvHeaders</td></tr>
+<tr><td>CsvValues</td><td>MethodDeclaration</td><td>L56–57</td><td>System.Collections.Generic.IReadOnlyList&lt;string&gt; Drilling.Common.Interface.CPowerMeasureEvidence.CsvValues(Drilling.Common.Interface.ST_POWER_MEASURE_TRACE, string, bool)</td></tr>
+<tr><td>FieldValues</td><td>MethodDeclaration</td><td>L59–84</td><td>System.Collections.Generic.IReadOnlyList&lt;string&gt; Drilling.Common.Interface.CPowerMeasureEvidence.FieldValues(Drilling.Common.Interface.ST_POWER_MEASURE_TRACE, string, bool)</td></tr>
+<tr><td>Format</td><td>MethodDeclaration</td><td>L86–93</td><td>string Drilling.Common.Interface.CPowerMeasureEvidence.Format(Drilling.Common.Interface.ST_POWER_MEASURE_TRACE, string, bool)</td></tr>
+<tr><td>Number</td><td>MethodDeclaration</td><td>L95–95</td><td>string Drilling.Common.Interface.CPowerMeasureEvidence.Number(double)</td></tr>
+<tr><td>_queue</td><td>FieldDeclaration</td><td>L105–105</td><td>System.Threading.Channels.Channel&lt;Drilling.Common.Interface.CPowerMeasureEvidenceWriter.Delivery&gt; Drilling.Common.Interface.CPowerMeasureEvidenceWriter._queue</td></tr>
+<tr><td>_stateSink</td><td>FieldDeclaration</td><td>L106–106</td><td>System.Action&lt;string, string&gt;? Drilling.Common.Interface.CPowerMeasureEvidenceWriter._stateSink</td></tr>
+<tr><td>_completion</td><td>FieldDeclaration</td><td>L107–107</td><td>System.Threading.Tasks.Task Drilling.Common.Interface.CPowerMeasureEvidenceWriter._completion</td></tr>
+<tr><td>_dropped</td><td>FieldDeclaration</td><td>L108–108</td><td>int Drilling.Common.Interface.CPowerMeasureEvidenceWriter._dropped</td></tr>
+<tr><td>_sinkFailures</td><td>FieldDeclaration</td><td>L108–108</td><td>int Drilling.Common.Interface.CPowerMeasureEvidenceWriter._sinkFailures</td></tr>
+<tr><td>DroppedCount</td><td>PropertyDeclaration</td><td>L109–109</td><td>int Drilling.Common.Interface.CPowerMeasureEvidenceWriter.DroppedCount</td></tr>
+<tr><td>SinkFailureCount</td><td>PropertyDeclaration</td><td>L110–110</td><td>int Drilling.Common.Interface.CPowerMeasureEvidenceWriter.SinkFailureCount</td></tr>
+<tr><td>DrainTimedOut</td><td>PropertyDeclaration</td><td>L111–111</td><td>bool Drilling.Common.Interface.CPowerMeasureEvidenceWriter.DrainTimedOut</td></tr>
+<tr><td>get_DrainTimedOut</td><td>GetAccessorDeclaration</td><td>L111–111</td><td>bool Drilling.Common.Interface.CPowerMeasureEvidenceWriter.DrainTimedOut.get</td></tr>
+<tr><td>set_DrainTimedOut</td><td>SetAccessorDeclaration</td><td>L111–111</td><td>void Drilling.Common.Interface.CPowerMeasureEvidenceWriter.DrainTimedOut.set</td></tr>
+<tr><td>.ctor</td><td>ConstructorDeclaration</td><td>L113–132</td><td>Drilling.Common.Interface.CPowerMeasureEvidenceWriter.CPowerMeasureEvidenceWriter(System.Action&lt;Drilling.Common.Interface.ST_POWER_MEASURE_TRACE&gt;, int, System.Action&lt;string, string&gt;?)</td></tr>
+<tr><td>Enqueue</td><td>MethodDeclaration</td><td>L134–137</td><td>void Drilling.Common.Interface.CPowerMeasureEvidenceWriter.Enqueue(Drilling.Common.Interface.ST_POWER_MEASURE_TRACE)</td></tr>
+<tr><td>EnqueueState</td><td>MethodDeclaration</td><td>L139–142</td><td>void Drilling.Common.Interface.CPowerMeasureEvidenceWriter.EnqueueState(string, string)</td></tr>
+<tr><td>CompleteAsync</td><td>MethodDeclaration</td><td>L145–151</td><td>System.Threading.Tasks.Task&lt;bool&gt; Drilling.Common.Interface.CPowerMeasureEvidenceWriter.CompleteAsync(System.TimeSpan)</td></tr>
+</tbody></table>
+<h2>멤버별 상세 계약·호출·처리 해설</h2>
+<h3 id="L15">PropertyDeclaration <code>RequestedDeltaAngle</code> · L15–15</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L15-L15">Drilling.Common/Interface/CPowerMeasureEvidence.cs:15–15</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>double Drilling.Common.Interface.ST_POWER_CORRECTION_DECISION.RequestedDeltaAngle</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>double</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:443:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L16">PropertyDeclaration <code>WasClamped</code> · L16–16</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L16-L16">Drilling.Common/Interface/CPowerMeasureEvidence.cs:16–16</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>bool Drilling.Common.Interface.ST_POWER_CORRECTION_DECISION.WasClamped</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>bool</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:443:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L17">PropertyDeclaration <code>SlopeRole</code> · L17–18</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L17-L18">Drilling.Common/Interface/CPowerMeasureEvidence.cs:17–18</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.Common.Interface.ST_POWER_CORRECTION_DECISION.SlopeRole</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:443:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>17</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: !SlopeWPerDegree.HasValue ? &quot;UNAVAILABLE&quot; : SlopeRoleOverride ?? (Method is &quot;BRACKET&quot; or &quot;SECANT&quot; ? &quot;ANGLE_ESTIMATE&quot; : &quot;OBSERVATION_ONLY&quot;)</td></tr>
+<tr><td>18</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: Method is &quot;BRACKET&quot; or &quot;SECANT&quot; ? &quot;ANGLE_ESTIMATE&quot; : &quot;OBSERVATION_ONLY&quot;</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L19">PropertyDeclaration <code>SlopeRoleOverride</code> · L19–19</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L19-L19">Drilling.Common/Interface/CPowerMeasureEvidence.cs:19–19</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string? Drilling.Common.Interface.ST_POWER_CORRECTION_DECISION.SlopeRoleOverride</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>string?</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:443:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L19">GetAccessorDeclaration <code>get_SlopeRoleOverride</code> · L19–19</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L19-L19">Drilling.Common/Interface/CPowerMeasureEvidence.cs:19–19</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string? Drilling.Common.Interface.ST_POWER_CORRECTION_DECISION.SlopeRoleOverride.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>string?</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:443:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L19">InitAccessorDeclaration <code>set_SlopeRoleOverride</code> · L19–19</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L19-L19">Drilling.Common/Interface/CPowerMeasureEvidence.cs:19–19</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.Common.Interface.ST_POWER_CORRECTION_DECISION.SlopeRoleOverride.init</td></tr>
+<tr><td>접근/수식자</td><td>Public / init</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:443:RecordDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>string?</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L27">PropertyDeclaration <code>RequestedAngle</code> · L27–27</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L27-L27">Drilling.Common/Interface/CPowerMeasureEvidence.cs:27–27</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>double? Drilling.Common.Interface.ST_POWER_MEASURE_TRACE.RequestedAngle</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>double?</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:1214:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L27">GetAccessorDeclaration <code>get_RequestedAngle</code> · L27–27</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L27-L27">Drilling.Common/Interface/CPowerMeasureEvidence.cs:27–27</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>double? Drilling.Common.Interface.ST_POWER_MEASURE_TRACE.RequestedAngle.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>double?</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:1214:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L27">InitAccessorDeclaration <code>set_RequestedAngle</code> · L27–27</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L27-L27">Drilling.Common/Interface/CPowerMeasureEvidence.cs:27–27</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.Common.Interface.ST_POWER_MEASURE_TRACE.RequestedAngle.init</td></tr>
+<tr><td>접근/수식자</td><td>Public / init</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:1214:RecordDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>double?</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L28">PropertyDeclaration <code>ActualAngle</code> · L28–28</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L28-L28">Drilling.Common/Interface/CPowerMeasureEvidence.cs:28–28</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>double? Drilling.Common.Interface.ST_POWER_MEASURE_TRACE.ActualAngle</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>double?</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:1214:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L28">GetAccessorDeclaration <code>get_ActualAngle</code> · L28–28</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L28-L28">Drilling.Common/Interface/CPowerMeasureEvidence.cs:28–28</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>double? Drilling.Common.Interface.ST_POWER_MEASURE_TRACE.ActualAngle.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>double?</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:1214:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L28">InitAccessorDeclaration <code>set_ActualAngle</code> · L28–28</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L28-L28">Drilling.Common/Interface/CPowerMeasureEvidence.cs:28–28</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.Common.Interface.ST_POWER_MEASURE_TRACE.ActualAngle.init</td></tr>
+<tr><td>접근/수식자</td><td>Public / init</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:1214:RecordDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>double?</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L29">PropertyDeclaration <code>Measurement</code> · L29–29</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L29-L29">Drilling.Common/Interface/CPowerMeasureEvidence.cs:29–29</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Interface.ST_POWER_MEASURE_SAMPLE? Drilling.Common.Interface.ST_POWER_MEASURE_TRACE.Measurement</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.Common.Interface.ST_POWER_MEASURE_SAMPLE?</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:1214:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L29">GetAccessorDeclaration <code>get_Measurement</code> · L29–29</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L29-L29">Drilling.Common/Interface/CPowerMeasureEvidence.cs:29–29</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Interface.ST_POWER_MEASURE_SAMPLE? Drilling.Common.Interface.ST_POWER_MEASURE_TRACE.Measurement.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.Common.Interface.ST_POWER_MEASURE_SAMPLE?</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:1214:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L29">InitAccessorDeclaration <code>set_Measurement</code> · L29–29</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L29-L29">Drilling.Common/Interface/CPowerMeasureEvidence.cs:29–29</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.Common.Interface.ST_POWER_MEASURE_TRACE.Measurement.init</td></tr>
+<tr><td>접근/수식자</td><td>Public / init</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:1214:RecordDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>Drilling.Common.Interface.ST_POWER_MEASURE_SAMPLE?</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L30">PropertyDeclaration <code>Decision</code> · L30–30</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L30-L30">Drilling.Common/Interface/CPowerMeasureEvidence.cs:30–30</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Interface.ST_POWER_CORRECTION_DECISION? Drilling.Common.Interface.ST_POWER_MEASURE_TRACE.Decision</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.Common.Interface.ST_POWER_CORRECTION_DECISION?</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:1214:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L30">GetAccessorDeclaration <code>get_Decision</code> · L30–30</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L30-L30">Drilling.Common/Interface/CPowerMeasureEvidence.cs:30–30</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Interface.ST_POWER_CORRECTION_DECISION? Drilling.Common.Interface.ST_POWER_MEASURE_TRACE.Decision.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.Common.Interface.ST_POWER_CORRECTION_DECISION?</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:1214:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L30">InitAccessorDeclaration <code>set_Decision</code> · L30–30</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L30-L30">Drilling.Common/Interface/CPowerMeasureEvidence.cs:30–30</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.Common.Interface.ST_POWER_MEASURE_TRACE.Decision.init</td></tr>
+<tr><td>접근/수식자</td><td>Public / init</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:1214:RecordDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>Drilling.Common.Interface.ST_POWER_CORRECTION_DECISION?</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L31">PropertyDeclaration <code>Start</code> · L31–31</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L31-L31">Drilling.Common/Interface/CPowerMeasureEvidence.cs:31–31</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Interface.ST_POWER_MEASURE_START? Drilling.Common.Interface.ST_POWER_MEASURE_TRACE.Start</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.Common.Interface.ST_POWER_MEASURE_START?</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:1214:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L31">GetAccessorDeclaration <code>get_Start</code> · L31–31</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L31-L31">Drilling.Common/Interface/CPowerMeasureEvidence.cs:31–31</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Interface.ST_POWER_MEASURE_START? Drilling.Common.Interface.ST_POWER_MEASURE_TRACE.Start.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.Common.Interface.ST_POWER_MEASURE_START?</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:1214:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L31">InitAccessorDeclaration <code>set_Start</code> · L31–31</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L31-L31">Drilling.Common/Interface/CPowerMeasureEvidence.cs:31–31</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.Common.Interface.ST_POWER_MEASURE_TRACE.Start.init</td></tr>
+<tr><td>접근/수식자</td><td>Public / init</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:1214:RecordDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>Drilling.Common.Interface.ST_POWER_MEASURE_START?</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L32">PropertyDeclaration <code>ReferenceAngleBasis</code> · L32–32</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L32-L32">Drilling.Common/Interface/CPowerMeasureEvidence.cs:32–32</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.Common.Interface.ST_POWER_MEASURE_TRACE.ReferenceAngleBasis</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:1214:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L32">GetAccessorDeclaration <code>get_ReferenceAngleBasis</code> · L32–32</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L32-L32">Drilling.Common/Interface/CPowerMeasureEvidence.cs:32–32</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.Common.Interface.ST_POWER_MEASURE_TRACE.ReferenceAngleBasis.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:1214:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L32">InitAccessorDeclaration <code>set_ReferenceAngleBasis</code> · L32–32</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L32-L32">Drilling.Common/Interface/CPowerMeasureEvidence.cs:32–32</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.Common.Interface.ST_POWER_MEASURE_TRACE.ReferenceAngleBasis.init</td></tr>
+<tr><td>접근/수식자</td><td>Public / init</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:1214:RecordDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>string</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L38">FieldDeclaration <code>SchemaVersion</code> · L38–38</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L38-L38">Drilling.Common/Interface/CPowerMeasureEvidence.cs:38–38</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.Common.Interface.CPowerMeasureEvidence.SchemaVersion</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, const</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:1956:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>38</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: SchemaVersion = &quot;12.11.0&quot;</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L39">PropertyDeclaration <code>FieldNames</code> · L39–45</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L39-L45">Drilling.Common/Interface/CPowerMeasureEvidence.cs:39–45</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Collections.Generic.IReadOnlyList&lt;string&gt; Drilling.Common.Interface.CPowerMeasureEvidence.FieldNames</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, static</td></tr>
+<tr><td>반환/값 타입</td><td>System.Collections.Generic.IReadOnlyList&lt;string&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:1956:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>39</td><td>Array.AsReadOnly</td><td>resolved</td><td>System.Collections.ObjectModel.ReadOnlyCollection&lt;string&gt; System.Array.AsReadOnly&lt;string&gt;(string[])</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>39</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Array.AsReadOnly(new[] { &quot;SchemaVersion&quot;, &quot;RunId&quot;, &quot;Sequence&quot;, &quot;TimestampUtc&quot;, &quot;Elapsed_ms&quot;, &quot;Recipe&quot;, &quot;Origin&quot;, &quot;Head&quot;, &quot;Sensor&quot;, &quot;Simulation&quot;, &quot;Event&quot;, &quot;Attempt&quot;, &quot;Target_W&quot;, &quot;Tolerance_W&quot;, &quot;Requested_ATT_deg&quot;, &quot;Actual…</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L39">GetAccessorDeclaration <code>get_FieldNames</code> · L39–39</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L39-L39">Drilling.Common/Interface/CPowerMeasureEvidence.cs:39–39</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Collections.Generic.IReadOnlyList&lt;string&gt; Drilling.Common.Interface.CPowerMeasureEvidence.FieldNames.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>System.Collections.Generic.IReadOnlyList&lt;string&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:1956:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L47">MethodDeclaration <code>Slope</code> · L47–52</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L47-L52">Drilling.Common/Interface/CPowerMeasureEvidence.cs:47–52</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>double? Drilling.Common.Interface.CPowerMeasureEvidence.Slope(Drilling.Common.Interface.ST_POWER_MEASURE_REFERENCE, Drilling.Common.Interface.ST_POWER_MEASURE_REFERENCE?)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, static</td></tr>
+<tr><td>반환/값 타입</td><td>double?</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:1956:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>first</td><td>Drilling.Common.Interface.ST_POWER_MEASURE_REFERENCE</td><td>None</td><td>False /</td></tr>
+<tr><td>second</td><td>Drilling.Common.Interface.ST_POWER_MEASURE_REFERENCE?</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureService.cs#L279-L279">Drilling.Common/Interface/CPowerMeasureService.cs:279–279</a></td><td>CPowerMeasureEvidence.Slope</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureService.cs#L427-L427">Drilling.Common/Interface/CPowerMeasureService.cs:427–427</a></td><td>CPowerMeasureEvidence.Slope</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L47-L47">Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:47–47</a></td><td>CPowerMeasureEvidence.Slope</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L60-L60">Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:60–60</a></td><td>CPowerMeasureEvidence.Slope</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>51</td><td>double.IsFinite</td><td>resolved</td><td>bool double.IsFinite(double)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>49</td><td>if</td><td>조건에 따라 분기합니다: if (second is null || second.Angle == first.Angle)</td></tr>
+<tr><td>49</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return null;</td></tr>
+<tr><td>50</td><td>local-declaration</td><td>지역 변수를 선언합니다: var value = (second.Power - first.Power) / (second.Angle - first.Angle);</td></tr>
+<tr><td>50</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: value = (second.Power - first.Power) / (second.Angle - first.Angle)</td></tr>
+<tr><td>51</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(value)</td></tr>
+<tr><td>51</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: double.IsFinite(value) ? value : null</td></tr>
+<tr><td>51</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return double.IsFinite(value) ? value : null;</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;Slope&quot;]
+ N0[&quot;L49 if&quot;]
+ M --&gt;|포함| N0</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L55">PropertyDeclaration <code>CsvHeaders</code> · L55–55</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L55-L55">Drilling.Common/Interface/CPowerMeasureEvidence.cs:55–55</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Collections.Generic.IReadOnlyList&lt;string&gt; Drilling.Common.Interface.CPowerMeasureEvidence.CsvHeaders</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, static</td></tr>
+<tr><td>반환/값 타입</td><td>System.Collections.Generic.IReadOnlyList&lt;string&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:1956:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L56">MethodDeclaration <code>CsvValues</code> · L56–57</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L56-L57">Drilling.Common/Interface/CPowerMeasureEvidence.cs:56–57</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Collections.Generic.IReadOnlyList&lt;string&gt; Drilling.Common.Interface.CPowerMeasureEvidence.CsvValues(Drilling.Common.Interface.ST_POWER_MEASURE_TRACE, string, bool)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, static</td></tr>
+<tr><td>반환/값 타입</td><td>System.Collections.Generic.IReadOnlyList&lt;string&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:1956:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>trace</td><td>Drilling.Common.Interface.ST_POWER_MEASURE_TRACE</td><td>None</td><td>False /</td></tr>
+<tr><td>recipeId</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>simulation</td><td>bool</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>57</td><td>FieldValues</td><td>resolved</td><td>System.Collections.Generic.IReadOnlyList&lt;string&gt; Drilling.Common.Interface.CPowerMeasureEvidence.FieldValues(Drilling.Common.Interface.ST_POWER_MEASURE_TRACE, string, bool) · Drilling.Common/Interface/CPowerMeasureEvidence.cs:59</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>57</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: FieldValues(trace, recipeId, simulation)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L59">MethodDeclaration <code>FieldValues</code> · L59–84</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L59-L84">Drilling.Common/Interface/CPowerMeasureEvidence.cs:59–84</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Collections.Generic.IReadOnlyList&lt;string&gt; Drilling.Common.Interface.CPowerMeasureEvidence.FieldValues(Drilling.Common.Interface.ST_POWER_MEASURE_TRACE, string, bool)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, static</td></tr>
+<tr><td>반환/값 타입</td><td>System.Collections.Generic.IReadOnlyList&lt;string&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:1956:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>trace</td><td>Drilling.Common.Interface.ST_POWER_MEASURE_TRACE</td><td>None</td><td>False /</td></tr>
+<tr><td>recipeId</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>simulation</td><td>bool</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L57-L57">Drilling.Common/Interface/CPowerMeasureEvidence.cs:57–57</a></td><td>FieldValues</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L88-L88">Drilling.Common/Interface/CPowerMeasureEvidence.cs:88–88</a></td><td>FieldValues</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>66</td><td>trace.AtUtc.ToString</td><td>resolved</td><td>string System.DateTimeOffset.ToString(string?, System.IFormatProvider?)</td></tr>
+<tr><td>69</td><td>string.Join</td><td>resolved</td><td>string string.Join&lt;string&gt;(char, System.Collections.Generic.IEnumerable&lt;string&gt;)</td></tr>
+<tr><td>69</td><td>measured.Readings.Select</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;string&gt; System.Collections.Generic.IEnumerable&lt;double&gt;.Select&lt;double, string&gt;(System.Func&lt;double, string&gt;)</td></tr>
+<tr><td>75</td><td>.ToString</td><td>resolved</td><td>string System.DateTimeOffset.ToString(string?, System.IFormatProvider?)</td></tr>
+<tr><td>79</td><td>Array.AsReadOnly</td><td>resolved</td><td>System.Collections.ObjectModel.ReadOnlyCollection&lt;string&gt; System.Array.AsReadOnly&lt;string&gt;(string[])</td></tr>
+<tr><td>79</td><td>fields.Select(value =&gt; value switch { null =&gt; &quot;&quot;, double number =&gt; Number(number), bool flag =&gt; flag ? &quot;true&quot; : &quot;false&quot;, _ =&gt; Convert.ToString(value, CultureInfo.InvariantCulture) ?? &quot;&quot; }).ToArray</td><td>resolved</td><td>string[] System.Collections.Generic.IEnumerable&lt;string&gt;.ToArray&lt;string&gt;()</td></tr>
+<tr><td>79</td><td>fields.Select</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;string&gt; System.Collections.Generic.IEnumerable&lt;object?&gt;.Select&lt;object?, string&gt;(System.Func&lt;object?, string&gt;)</td></tr>
+<tr><td>81</td><td>Number</td><td>resolved</td><td>string Drilling.Common.Interface.CPowerMeasureEvidence.Number(double) · Drilling.Common/Interface/CPowerMeasureEvidence.cs:95</td></tr>
+<tr><td>82</td><td>Convert.ToString</td><td>resolved</td><td>string? System.Convert.ToString(object?, System.IFormatProvider?)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>61</td><td>local-declaration</td><td>지역 변수를 선언합니다: var decision = trace.Decision;</td></tr>
+<tr><td>61</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: decision = trace.Decision</td></tr>
+<tr><td>62</td><td>local-declaration</td><td>지역 변수를 선언합니다: var first = decision?.Reference1 ?? trace.Start?.Reference1;</td></tr>
+<tr><td>62</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: first = decision?.Reference1 ?? trace.Start?.Reference1</td></tr>
+<tr><td>63</td><td>local-declaration</td><td>지역 변수를 선언합니다: var second = decision?.Reference2 ?? trace.Start?.Reference2;</td></tr>
+<tr><td>63</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: second = decision?.Reference2 ?? trace.Start?.Reference2</td></tr>
+<tr><td>64</td><td>local-declaration</td><td>지역 변수를 선언합니다: object?[] fields = [ SchemaVersion, trace.RunId, trace.Sequence, trace.AtUtc.ToString(&quot;O&quot;, CultureInfo.InvariantCulture), trace.ElapsedMs, recipeId, trace.Origin, trace.HeadNo, trace.PowerMeterNo, simulation, trace.Event, trace.At</td></tr>
+<tr><td>64</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: fields = [ SchemaVersion, trace.RunId, trace.Sequence, trace.AtUtc.ToString(&quot;O&quot;, CultureInfo.InvariantCulture), trace.ElapsedMs, recipeId, trace.Origin, trace.HeadNo, trace.PowerMeterNo, simulation, trace.Event, trace.Attempt, tra</td></tr>
+<tr><td>66</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: trace.AtUtc.ToString(&quot;O&quot;, CultureInfo.InvariantCulture)</td></tr>
+<tr><td>69</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(&#x27;|&#x27;, measured.Readings.Select(Number))</td></tr>
+<tr><td>69</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: measured.Readings.Select(Number)</td></tr>
+<tr><td>69</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: trace.Measurement is { } measured ? string.Join(&#x27;|&#x27;, measured.Readings.Select(Number)) : null</td></tr>
+<tr><td>71</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: first is not null &amp;&amp; second is not null ? second.Angle - first.Angle : null</td></tr>
+<tr><td>72</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: first is not null &amp;&amp; second is not null ? second.Power - first.Power : null</td></tr>
+<tr><td>75</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: .ToString(&quot;O&quot;, CultureInfo.InvariantCulture)</td></tr>
+<tr><td>76</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: trace.Start is { } start ? start.SlopeWPerDegree.HasValue ? &quot;TABLE_INTERPOLATION&quot; : &quot;UNAVAILABLE&quot; : null</td></tr>
+<tr><td>76</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: start.SlopeWPerDegree.HasValue ? &quot;TABLE_INTERPOLATION&quot; : &quot;UNAVAILABLE&quot;</td></tr>
+<tr><td>79</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Array.AsReadOnly(fields.Select(value =&gt; value switch { null =&gt; &quot;&quot;, double number =&gt; Number(number), bool flag =&gt; flag ? &quot;true&quot; : &quot;false&quot;, _ =&gt; Convert.ToString(value, CultureInfo.InvariantCulture) ?? &quot;&quot; }).ToArray())</td></tr>
+<tr><td>79</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: fields.Select(value =&gt; value switch { null =&gt; &quot;&quot;, double number =&gt; Number(number), bool flag =&gt; flag ? &quot;true&quot; : &quot;false&quot;, _ =&gt; Convert.ToString(value, CultureInfo.InvariantCulture) ?? &quot;&quot; }).ToArray()</td></tr>
+<tr><td>79</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: fields.Select(value =&gt; value switch { null =&gt; &quot;&quot;, double number =&gt; Number(number), bool flag =&gt; flag ? &quot;true&quot; : &quot;false&quot;, _ =&gt; Convert.ToString(value, CultureInfo.InvariantCulture) ?? &quot;&quot; })</td></tr>
+<tr><td>79</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return Array.AsReadOnly(fields.Select(value =&gt; value switch { null =&gt; &quot;&quot;, double number =&gt; Number(number), bool flag =&gt; flag ? &quot;true&quot; : &quot;false&quot;, _ =&gt; Convert.ToString(value, CultureInfo.InvariantCulture) ?? &quot;&quot; }).ToArray());</td></tr>
+<tr><td>79</td><td>switch-expression</td><td>값별 결과식을 선택합니다: value switch { null =&gt; &quot;&quot;, double number =&gt; Number(number), bool flag =&gt; flag ? &quot;true&quot; : &quot;false&quot;, _ =&gt; Convert.ToString(value, CultureInfo.InvariantCulture) ?? &quot;&quot; }</td></tr>
+<tr><td>81</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Number(number)</td></tr>
+<tr><td>81</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: flag ? &quot;true&quot; : &quot;false&quot;</td></tr>
+<tr><td>82</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToString(value, CultureInfo.InvariantCulture)</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;FieldValues&quot;]
+ N0[&quot;L79 switch-expression&quot;]
+ M --&gt;|포함| N0</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L86">MethodDeclaration <code>Format</code> · L86–93</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L86-L93">Drilling.Common/Interface/CPowerMeasureEvidence.cs:86–93</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.Common.Interface.CPowerMeasureEvidence.Format(Drilling.Common.Interface.ST_POWER_MEASURE_TRACE, string, bool)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, static</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:1956:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>trace</td><td>Drilling.Common.Interface.ST_POWER_MEASURE_TRACE</td><td>None</td><td>False /</td></tr>
+<tr><td>recipeId</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>simulation</td><td>bool</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureRun.cs#L247-L247">Drilling.Common/Interface/CPowerMeasureRun.cs:247–247</a></td><td>CPowerMeasureEvidence.Format</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>88</td><td>FieldValues</td><td>resolved</td><td>System.Collections.Generic.IReadOnlyList&lt;string&gt; Drilling.Common.Interface.CPowerMeasureEvidence.FieldValues(Drilling.Common.Interface.ST_POWER_MEASURE_TRACE, string, bool) · Drilling.Common/Interface/CPowerMeasureEvidence.cs:59</td></tr>
+<tr><td>90</td><td>string.Join</td><td>resolved</td><td>string string.Join(string?, System.Collections.Generic.IEnumerable&lt;string?&gt;)</td></tr>
+<tr><td>90</td><td>FieldNames.Select((name, index) =&gt; (name, value: values[index])) .Where(pair =&gt; pair.name != &quot;Readings_W&quot; &amp;&amp; pair.value.Length &gt; 0) .Select</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;string&gt; System.Collections.Generic.IEnumerable&lt;(string name, string value)&gt;.Select&lt;(string name, string value), string&gt;(System.Func&lt;(string name, string value), string&gt;)</td></tr>
+<tr><td>90</td><td>FieldNames.Select((name, index) =&gt; (name, value: values[index])) .Where</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;(string name, string value)&gt; System.Collections.Generic.IEnumerable&lt;(string name, string value)&gt;.Where&lt;(string name, string value)&gt;(System.Func&lt;(string name, string value), bool&gt;)</td></tr>
+<tr><td>90</td><td>FieldNames.Select</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;(string name, string value)&gt; System.Collections.Generic.IEnumerable&lt;string&gt;.Select&lt;string, (string name, string value)&gt;(System.Func&lt;string, int, (string name, string value)&gt;)</td></tr>
+<tr><td>92</td><td>pair.value.Replace(&quot;\r&quot;, &quot;\\r&quot;).Replace</td><td>resolved</td><td>string string.Replace(string, string?)</td></tr>
+<tr><td>92</td><td>pair.value.Replace</td><td>resolved</td><td>string string.Replace(string, string?)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>88</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: FieldValues(trace, recipeId, simulation)</td></tr>
+<tr><td>88</td><td>local-declaration</td><td>지역 변수를 선언합니다: var values = FieldValues(trace, recipeId, simulation);</td></tr>
+<tr><td>88</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: values = FieldValues(trace, recipeId, simulation)</td></tr>
+<tr><td>90</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: FieldNames.Select((name, index) =&gt; (name, value: values[index]))</td></tr>
+<tr><td>90</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: FieldNames.Select((name, index) =&gt; (name, value: values[index])) .Where(pair =&gt; pair.name != &quot;Readings_W&quot; &amp;&amp; pair.value.Length &gt; 0)</td></tr>
+<tr><td>90</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(&quot;; &quot;, FieldNames.Select((name, index) =&gt; (name, value: values[index])) .Where(pair =&gt; pair.name != &quot;Readings_W&quot; &amp;&amp; pair.value.Length &gt; 0) .Select(pair =&gt; pair.name + &quot;=&quot; + pair.value.Replace(&quot;\r&quot;, &quot;\\r&quot;).Repl…</td></tr>
+<tr><td>90</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: FieldNames.Select((name, index) =&gt; (name, value: values[index])) .Where(pair =&gt; pair.name != &quot;Readings_W&quot; &amp;&amp; pair.value.Length &gt; 0) .Select(pair =&gt; pair.name + &quot;=&quot; + pair.value.Replace(&quot;\r&quot;, &quot;\\r&quot;).Replace(&quot;\n&quot;, &quot;\\n&quot;))</td></tr>
+<tr><td>90</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return string.Join(&quot;; &quot;, FieldNames.Select((name, index) =&gt; (name, value: values[index])) .Where(pair =&gt; pair.name != &quot;Readings_W&quot; &amp;&amp; pair.value.Length &gt; 0) .Select(pair =&gt; pair.name + &quot;=&quot; + pair.value.Replace(&quot;\r&quot;, &quot;\\r&quot;).Replace</td></tr>
+<tr><td>92</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: pair.value.Replace(&quot;\r&quot;, &quot;\\r&quot;).Replace(&quot;\n&quot;, &quot;\\n&quot;)</td></tr>
+<tr><td>92</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: pair.value.Replace(&quot;\r&quot;, &quot;\\r&quot;)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L95">MethodDeclaration <code>Number</code> · L95–95</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L95-L95">Drilling.Common/Interface/CPowerMeasureEvidence.cs:95–95</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.Common.Interface.CPowerMeasureEvidence.Number(double)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:1956:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>double</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L81-L81">Drilling.Common/Interface/CPowerMeasureEvidence.cs:81–81</a></td><td>Number</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>95</td><td>value.ToString</td><td>resolved</td><td>string double.ToString(string?, System.IFormatProvider?)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>95</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: value.ToString(&quot;R&quot;, CultureInfo.InvariantCulture)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L105">FieldDeclaration <code>_queue</code> · L105–105</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L105-L105">Drilling.Common/Interface/CPowerMeasureEvidence.cs:105–105</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Threading.Channels.Channel&lt;Drilling.Common.Interface.CPowerMeasureEvidenceWriter.Delivery&gt; Drilling.Common.Interface.CPowerMeasureEvidenceWriter._queue</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, readonly</td></tr>
+<tr><td>반환/값 타입</td><td>System.Threading.Channels.Channel&lt;Drilling.Common.Interface.CPowerMeasureEvidenceWriter.Delivery&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:6269:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L106">FieldDeclaration <code>_stateSink</code> · L106–106</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L106-L106">Drilling.Common/Interface/CPowerMeasureEvidence.cs:106–106</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Action&lt;string, string&gt;? Drilling.Common.Interface.CPowerMeasureEvidenceWriter._stateSink</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, readonly</td></tr>
+<tr><td>반환/값 타입</td><td>System.Action&lt;string, string&gt;?</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:6269:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L107">FieldDeclaration <code>_completion</code> · L107–107</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L107-L107">Drilling.Common/Interface/CPowerMeasureEvidence.cs:107–107</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Threading.Tasks.Task Drilling.Common.Interface.CPowerMeasureEvidenceWriter._completion</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, readonly</td></tr>
+<tr><td>반환/값 타입</td><td>System.Threading.Tasks.Task</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:6269:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L108">FieldDeclaration <code>_dropped</code> · L108–108</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L108-L108">Drilling.Common/Interface/CPowerMeasureEvidence.cs:108–108</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>int Drilling.Common.Interface.CPowerMeasureEvidenceWriter._dropped</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>int</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:6269:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L108">FieldDeclaration <code>_sinkFailures</code> · L108–108</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L108-L108">Drilling.Common/Interface/CPowerMeasureEvidence.cs:108–108</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>int Drilling.Common.Interface.CPowerMeasureEvidenceWriter._sinkFailures</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>int</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:6269:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L109">PropertyDeclaration <code>DroppedCount</code> · L109–109</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L109-L109">Drilling.Common/Interface/CPowerMeasureEvidence.cs:109–109</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>int Drilling.Common.Interface.CPowerMeasureEvidenceWriter.DroppedCount</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>int</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:6269:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>109</td><td>Volatile.Read</td><td>resolved</td><td>int System.Threading.Volatile.Read(ref readonly int)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>109</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Volatile.Read(ref _dropped)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L110">PropertyDeclaration <code>SinkFailureCount</code> · L110–110</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L110-L110">Drilling.Common/Interface/CPowerMeasureEvidence.cs:110–110</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>int Drilling.Common.Interface.CPowerMeasureEvidenceWriter.SinkFailureCount</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>int</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:6269:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>110</td><td>Volatile.Read</td><td>resolved</td><td>int System.Threading.Volatile.Read(ref readonly int)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>110</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Volatile.Read(ref _sinkFailures)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L111">PropertyDeclaration <code>DrainTimedOut</code> · L111–111</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L111-L111">Drilling.Common/Interface/CPowerMeasureEvidence.cs:111–111</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>bool Drilling.Common.Interface.CPowerMeasureEvidenceWriter.DrainTimedOut</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>bool</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:6269:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L111">GetAccessorDeclaration <code>get_DrainTimedOut</code> · L111–111</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L111-L111">Drilling.Common/Interface/CPowerMeasureEvidence.cs:111–111</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>bool Drilling.Common.Interface.CPowerMeasureEvidenceWriter.DrainTimedOut.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>bool</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:6269:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L111">SetAccessorDeclaration <code>set_DrainTimedOut</code> · L111–111</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L111-L111">Drilling.Common/Interface/CPowerMeasureEvidence.cs:111–111</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.Common.Interface.CPowerMeasureEvidenceWriter.DrainTimedOut.set</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, set</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:6269:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>bool</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L113">ConstructorDeclaration <code>.ctor</code> · L113–132</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L113-L132">Drilling.Common/Interface/CPowerMeasureEvidence.cs:113–132</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Interface.CPowerMeasureEvidenceWriter.CPowerMeasureEvidenceWriter(System.Action&lt;Drilling.Common.Interface.ST_POWER_MEASURE_TRACE&gt;, int, System.Action&lt;string, string&gt;?)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:6269:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>sink</td><td>System.Action&lt;Drilling.Common.Interface.ST_POWER_MEASURE_TRACE&gt;</td><td>None</td><td>False /</td></tr>
+<tr><td>capacity</td><td>int</td><td>None</td><td>True / 256</td></tr>
+<tr><td>stateSink</td><td>System.Action&lt;string, string&gt;?</td><td>None</td><td>True / null</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureRun.cs#L27-L27">Drilling.Common/Interface/CPowerMeasureRun.cs:27–27</a></td><td>new</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>115</td><td>ArgumentNullException.ThrowIfNull</td><td>resolved</td><td>void System.ArgumentNullException.ThrowIfNull(object?, string?)</td></tr>
+<tr><td>116</td><td>new ArgumentOutOfRangeException</td><td>resolved</td><td>System.ArgumentOutOfRangeException.ArgumentOutOfRangeException(string?)</td></tr>
+<tr><td>116</td><td>nameof</td><td>unresolved</td><td>None</td></tr>
+<tr><td>118</td><td>Channel.CreateBounded&lt;Delivery&gt;</td><td>resolved</td><td>System.Threading.Channels.Channel&lt;Drilling.Common.Interface.CPowerMeasureEvidenceWriter.Delivery&gt; System.Threading.Channels.Channel.CreateBounded&lt;Drilling.Common.Interface.CPowerMeasureEvidenceWriter.Delivery&gt;(System.Threading.Channels.BoundedChannelOptions)</td></tr>
+<tr><td>118</td><td>new BoundedChannelOptions</td><td>resolved</td><td>System.Threading.Channels.BoundedChannelOptions.BoundedChannelOptions(int)</td></tr>
+<tr><td>120</td><td>Task.Run</td><td>resolved</td><td>System.Threading.Tasks.Task System.Threading.Tasks.Task.Run(System.Func&lt;System.Threading.Tasks.Task?&gt;)</td></tr>
+<tr><td>122</td><td>_queue.Reader.ReadAllAsync().ConfigureAwait</td><td>resolved</td><td>System.Runtime.CompilerServices.ConfiguredCancelableAsyncEnumerable&lt;Drilling.Common.Interface.CPowerMeasureEvidenceWriter.Delivery&gt; System.Collections.Generic.IAsyncEnumerable&lt;Drilling.Common.Interface.CPowerMeasureEvidenceWriter.Delivery&gt;.ConfigureAwait&lt;Drilling.Common.Interface.CPowerMeasureEvidenceWriter.Delivery&gt;(bool)</td></tr>
+<tr><td>122</td><td>_queue.Reader.ReadAllAsync</td><td>resolved · 동적 구현 선택 가능</td><td>System.Collections.Generic.IAsyncEnumerable&lt;Drilling.Common.Interface.CPowerMeasureEvidenceWriter.Delivery&gt; System.Threading.Channels.ChannelReader&lt;Drilling.Common.Interface.CPowerMeasureEvidenceWriter.Delivery&gt;.ReadAllAsync(System.Threading.CancellationToken)</td></tr>
+<tr><td>126</td><td>sink</td><td>resolved · 동적 구현 선택 가능</td><td>void System.Action&lt;Drilling.Common.Interface.ST_POWER_MEASURE_TRACE&gt;.Invoke(Drilling.Common.Interface.ST_POWER_MEASURE_TRACE)</td></tr>
+<tr><td>127</td><td>.Invoke</td><td>resolved · 동적 구현 선택 가능</td><td>void System.Action&lt;string, string&gt;.Invoke(string, string)</td></tr>
+<tr><td>129</td><td>Interlocked.Increment</td><td>resolved</td><td>int System.Threading.Interlocked.Increment(ref int)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>115</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ArgumentNullException.ThrowIfNull(sink)</td></tr>
+<tr><td>116</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentOutOfRangeException(nameof(capacity))</td></tr>
+<tr><td>116</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(capacity)</td></tr>
+<tr><td>116</td><td>if</td><td>조건에 따라 분기합니다: if (capacity &lt; 1)</td></tr>
+<tr><td>116</td><td>throw</td><td>예외를 발생/전달합니다: throw new ArgumentOutOfRangeException(nameof(capacity));</td></tr>
+<tr><td>117</td><td>assignment</td><td>값을 대상에 대입합니다: _stateSink = stateSink</td></tr>
+<tr><td>118</td><td>assignment</td><td>값을 대상에 대입합니다: _queue = Channel.CreateBounded&lt;Delivery&gt;(new BoundedChannelOptions(capacity) { SingleReader = true, SingleWriter = false, FullMode = BoundedChannelFullMode.Wait })</td></tr>
+<tr><td>118</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Channel.CreateBounded&lt;Delivery&gt;(new BoundedChannelOptions(capacity) { SingleReader = true, SingleWriter = false, FullMode = BoundedChannelFullMode.Wait })</td></tr>
+<tr><td>118</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new BoundedChannelOptions(capacity) { SingleReader = true, SingleWriter = false, FullMode = BoundedChannelFullMode.Wait }</td></tr>
+<tr><td>119</td><td>assignment</td><td>값을 대상에 대입합니다: SingleReader = true</td></tr>
+<tr><td>119</td><td>assignment</td><td>값을 대상에 대입합니다: SingleWriter = false</td></tr>
+<tr><td>119</td><td>assignment</td><td>값을 대상에 대입합니다: FullMode = BoundedChannelFullMode.Wait</td></tr>
+<tr><td>120</td><td>assignment</td><td>값을 대상에 대입합니다: _completion = Task.Run(async () =&gt; { await foreach (var entry in _queue.Reader.ReadAllAsync().ConfigureAwait(false)) { try { if (entry.Trace is { } trace) sink(trace); else _stateSink?.Invoke(entry.State!, entry.Message!); } catch</td></tr>
+<tr><td>120</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(async () =&gt; { await foreach (var entry in _queue.Reader.ReadAllAsync().ConfigureAwait(false)) { try { if (entry.Trace is { } trace) sink(trace); else _stateSink?.Invoke(entry.State!, entry.Message!); } catch { I…</td></tr>
+<tr><td>122</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _queue.Reader.ReadAllAsync().ConfigureAwait(false)</td></tr>
+<tr><td>122</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _queue.Reader.ReadAllAsync()</td></tr>
+<tr><td>122</td><td>foreach</td><td>컬렉션 요소를 순회합니다: foreach (var entry in _queue.Reader.ReadAllAsync().ConfigureAwait(false))</td></tr>
+<tr><td>124</td><td>try</td><td>예외 처리 범위입니다: try</td></tr>
+<tr><td>126</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: sink(trace)</td></tr>
+<tr><td>126</td><td>if</td><td>조건에 따라 분기합니다: if (entry.Trace is { } trace)</td></tr>
+<tr><td>127</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: .Invoke(entry.State!, entry.Message!)</td></tr>
+<tr><td>127</td><td>else</td><td>앞 조건이 거짓인 경로입니다: else</td></tr>
+<tr><td>129</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Interlocked.Increment(ref _sinkFailures)</td></tr>
+<tr><td>129</td><td>catch</td><td>지정 예외를 처리합니다: catch</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;.ctor&quot;]
+ N0[&quot;L116 if&quot;]
+ M --&gt;|포함| N0
+ N1[&quot;L122 foreach&quot;]
+ M --&gt;|포함| N1
+ N2[&quot;L124 try&quot;]
+ N1 --&gt;|포함| N2
+ N3[&quot;L126 if&quot;]
+ N2 --&gt;|포함| N3
+ N4[&quot;L127 else&quot;]
+ N3 --&gt;|포함| N4
+ N5[&quot;L129 catch&quot;]
+ N2 --&gt;|포함| N5</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L134">MethodDeclaration <code>Enqueue</code> · L134–137</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L134-L137">Drilling.Common/Interface/CPowerMeasureEvidence.cs:134–137</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.Common.Interface.CPowerMeasureEvidenceWriter.Enqueue(Drilling.Common.Interface.ST_POWER_MEASURE_TRACE)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:6269:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>entry</td><td>Drilling.Common.Interface.ST_POWER_MEASURE_TRACE</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>136</td><td>_queue.Writer.TryWrite</td><td>resolved</td><td>bool System.Threading.Channels.ChannelWriter&lt;Drilling.Common.Interface.CPowerMeasureEvidenceWriter.Delivery&gt;.TryWrite(Drilling.Common.Interface.CPowerMeasureEvidenceWriter.Delivery)</td></tr>
+<tr><td>136</td><td>new</td><td>resolved</td><td>Drilling.Common.Interface.CPowerMeasureEvidenceWriter.Delivery.Delivery(Drilling.Common.Interface.ST_POWER_MEASURE_TRACE?, string?, string?) · Drilling.Common/Interface/CPowerMeasureEvidence.cs:104</td></tr>
+<tr><td>136</td><td>Interlocked.Increment</td><td>resolved</td><td>int System.Threading.Interlocked.Increment(ref int)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>136</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _queue.Writer.TryWrite(new(entry))</td></tr>
+<tr><td>136</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(entry)</td></tr>
+<tr><td>136</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Interlocked.Increment(ref _dropped)</td></tr>
+<tr><td>136</td><td>if</td><td>조건에 따라 분기합니다: if (!_queue.Writer.TryWrite(new(entry)))</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;Enqueue&quot;]
+ N0[&quot;L136 if&quot;]
+ M --&gt;|포함| N0</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L139">MethodDeclaration <code>EnqueueState</code> · L139–142</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L139-L142">Drilling.Common/Interface/CPowerMeasureEvidence.cs:139–142</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.Common.Interface.CPowerMeasureEvidenceWriter.EnqueueState(string, string)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:6269:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>state</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>message</td><td>string</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureRun.cs#L238-L238">Drilling.Common/Interface/CPowerMeasureRun.cs:238–238</a></td><td>EvidenceWriter.EnqueueState</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>141</td><td>_queue.Writer.TryWrite</td><td>resolved</td><td>bool System.Threading.Channels.ChannelWriter&lt;Drilling.Common.Interface.CPowerMeasureEvidenceWriter.Delivery&gt;.TryWrite(Drilling.Common.Interface.CPowerMeasureEvidenceWriter.Delivery)</td></tr>
+<tr><td>141</td><td>new</td><td>resolved</td><td>Drilling.Common.Interface.CPowerMeasureEvidenceWriter.Delivery.Delivery(Drilling.Common.Interface.ST_POWER_MEASURE_TRACE?, string?, string?) · Drilling.Common/Interface/CPowerMeasureEvidence.cs:104</td></tr>
+<tr><td>141</td><td>Interlocked.Increment</td><td>resolved</td><td>int System.Threading.Interlocked.Increment(ref int)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>141</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _queue.Writer.TryWrite(new(null, state, message))</td></tr>
+<tr><td>141</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(null, state, message)</td></tr>
+<tr><td>141</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Interlocked.Increment(ref _dropped)</td></tr>
+<tr><td>141</td><td>if</td><td>조건에 따라 분기합니다: if (!_queue.Writer.TryWrite(new(null, state, message)))</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;EnqueueState&quot;]
+ N0[&quot;L141 if&quot;]
+ M --&gt;|포함| N0</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L145">MethodDeclaration <code>CompleteAsync</code> · L145–151</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L145-L151">Drilling.Common/Interface/CPowerMeasureEvidence.cs:145–151</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Threading.Tasks.Task&lt;bool&gt; Drilling.Common.Interface.CPowerMeasureEvidenceWriter.CompleteAsync(System.TimeSpan)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, async</td></tr>
+<tr><td>반환/값 타입</td><td>System.Threading.Tasks.Task&lt;bool&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/CPowerMeasureEvidence.cs:6269:ClassDeclaration</td></tr>
+</tbody></table>
+<p>원본 XML 주석:</p>
+<pre data-language="xml"><code>/// &lt;summary&gt;Called after device cleanup. A stalled sink may continue in the background after the bounded wait.&lt;/summary&gt;</code></pre>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>timeout</td><td>System.TimeSpan</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureRun.cs#L192-L192">Drilling.Common/Interface/CPowerMeasureRun.cs:192–192</a></td><td>_evidenceWriter.CompleteAsync</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>147</td><td>new ArgumentOutOfRangeException</td><td>resolved</td><td>System.ArgumentOutOfRangeException.ArgumentOutOfRangeException(string?)</td></tr>
+<tr><td>147</td><td>nameof</td><td>unresolved</td><td>None</td></tr>
+<tr><td>148</td><td>_queue.Writer.TryComplete</td><td>resolved · 동적 구현 선택 가능</td><td>bool System.Threading.Channels.ChannelWriter&lt;Drilling.Common.Interface.CPowerMeasureEvidenceWriter.Delivery&gt;.TryComplete(System.Exception?)</td></tr>
+<tr><td>149</td><td>_completion.WaitAsync(timeout).ConfigureAwait</td><td>resolved</td><td>System.Runtime.CompilerServices.ConfiguredTaskAwaitable System.Threading.Tasks.Task.ConfigureAwait(bool)</td></tr>
+<tr><td>149</td><td>_completion.WaitAsync</td><td>resolved</td><td>System.Threading.Tasks.Task System.Threading.Tasks.Task.WaitAsync(System.TimeSpan)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>147</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentOutOfRangeException(nameof(timeout))</td></tr>
+<tr><td>147</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(timeout)</td></tr>
+<tr><td>147</td><td>if</td><td>조건에 따라 분기합니다: if (timeout &lt;= TimeSpan.Zero || timeout == Timeout.InfiniteTimeSpan)</td></tr>
+<tr><td>147</td><td>throw</td><td>예외를 발생/전달합니다: throw new ArgumentOutOfRangeException(nameof(timeout));</td></tr>
+<tr><td>148</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _queue.Writer.TryComplete()</td></tr>
+<tr><td>149</td><td>await</td><td>비동기 완료를 기다립니다: await _completion.WaitAsync(timeout).ConfigureAwait(false)</td></tr>
+<tr><td>149</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _completion.WaitAsync(timeout).ConfigureAwait(false)</td></tr>
+<tr><td>149</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _completion.WaitAsync(timeout)</td></tr>
+<tr><td>149</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return true;</td></tr>
+<tr><td>149</td><td>try</td><td>예외 처리 범위입니다: try</td></tr>
+<tr><td>150</td><td>assignment</td><td>값을 대상에 대입합니다: DrainTimedOut = true</td></tr>
+<tr><td>150</td><td>catch</td><td>지정 예외를 처리합니다: catch (TimeoutException)</td></tr>
+<tr><td>150</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return false;</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;CompleteAsync&quot;]
+ N0[&quot;L147 if&quot;]
+ M --&gt;|포함| N0
+ N1[&quot;L149 try&quot;]
+ M --&gt;|포함| N1
+ N2[&quot;L150 catch&quot;]
+ N1 --&gt;|포함| N2</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h2>구문·바인딩 한계</h2>
+<p>전체 WPF/벤더 SDK/프로젝트별 빌드 조건을 로드한 정식 빌드가 아닙니다. <code>resolved</code>는 이 부분 컴파일에서의 심볼 연결이며 virtual/interface/delegate/이벤트/Reflection/XAML의 실제 런타임 구현을 확정하지 않습니다. <code>candidate</code>와 <code>unresolved</code>는 후속 확인 대상으로 남깁니다.</p>
+<h2>원문 전체 주석 해설본</h2>
+<p><a href="../annotated/Drilling.Common/Interface/CPowerMeasureEvidence.cs.annotated.txt">원본 모든 행과 행별 해설 보기</a></p>
+<p>원본을 빠뜨리거나 임의로 줄이지 않았습니다. <code>L000001 |</code> 표시는 원본 행 번호, <code>// 해설</code>은 별도 설명입니다. 실행용 소스가 아닌 문서입니다.</p>
+<h2>수정·재검증 체크</h2>
+<p>• 원본 Commit과 현재 작업 파일 SHA가 같은지 먼저 확인합니다. 다르면 이 문서를 과거 버전 자료로 취급합니다.</p>
+<p>• 선언·직접 호출·이벤트/인터페이스 경계·설정 소비를 함께 확인합니다. 정적 연결의 빈 곳을 정상 경로로 추정하지 않습니다.</p>
+<p>• 저장 형식/단위/식별자·재시도·취소·예외·롤백에 영향을 주는 변경은 상세 해설장과 호출자를 다시 검토합니다.</p>
+<p>• 도구의 구문 추출과 별도 정적 추적 해설, 실제 빌드·시뮬레이션·실장비 검증 결과를 분리합니다.</p></main></html>

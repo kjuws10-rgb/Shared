@@ -1,0 +1,228 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs
+Commit: c685e8bb1d4a6561222c2760cabffde8882a1e21
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Interface;
+L000001 | using Drilling.Common.Interface; ⟦EOL⟧
+L000002 |  ⟦EOL⟧
+// 해설 L3: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.UI.Menu.Menus;
+L000003 | namespace Drilling.UI.Menu.Menus; ⟦EOL⟧
+L000004 |  ⟦EOL⟧
+// 해설 L5: 타입의 구조/상속 선언입니다: public sealed partial class CMenuMonitor
+L000005 | public sealed partial class CMenuMonitor ⟦EOL⟧
+// 해설 L6: 구문 블록 경계입니다.
+L000006 | { ⟦EOL⟧
+// 해설 L7: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000007 |     /// <summary>Observes the existing Monitor tuner. No device commands, waiting, or changes to its candidates.</summary> ⟦EOL⟧
+// 해설 L8: 타입의 구조/상속 선언입니다: private sealed class PowerTuneLog(string recipe, int head, int sensor, bool simulation, ST_POWER_METER_TUNE_SETTINGS settings)
+L000008 |     private sealed class PowerTuneLog(string recipe, int head, int sensor, bool simulation, ST_POWER_METER_TUNE_SETTINGS settings) ⟦EOL⟧
+// 해설 L9: 구문 블록 경계입니다.
+L000009 |     { ⟦EOL⟧
+// 해설 L10: 함수·델리게이트 또는 객체 생성자를 호출합니다: Guid.NewGuid().ToString("N") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Guid.NewGuid() / 변수의 초기값을 지정합니다: _runId = Guid.NewGuid().ToString("N")
+L000010 |         private readonly string _runId = Guid.NewGuid().ToString("N"); ⟦EOL⟧
+// 해설 L11: 변수의 초기값을 지정합니다: _started = DateTimeOffset.UtcNow
+L000011 |         private readonly DateTimeOffset _started = DateTimeOffset.UtcNow; ⟦EOL⟧
+// 해설 L12: 함수·델리게이트 또는 객체 생성자를 호출합니다: System.Diagnostics.Stopwatch.GetTimestamp() / 변수의 초기값을 지정합니다: _clock = System.Diagnostics.Stopwatch.GetTimestamp()
+L000012 |         private readonly long _clock = System.Diagnostics.Stopwatch.GetTimestamp(); ⟦EOL⟧
+// 해설 L13: 변수의 초기값을 지정합니다: _trace = []
+L000013 |         private readonly List<ST_POWER_MEASURE_TRACE> _trace = []; ⟦EOL⟧
+// 해설 L14: 변수의 초기값을 지정합니다: _samples = []
+L000014 |         private readonly List<ST_POWER_MEASURE_SAMPLE> _samples = []; ⟦EOL⟧
+// 해설 L15: 선언·서명/매개변수·접근 조건입니다 · double? Drilling.UI.Menu.Menus.CMenuMonitor.PowerTuneLog._lastActual
+L000015 |         private double? _lastActual; ⟦EOL⟧
+// 해설 L16: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(head, sensor, settings.TargetPower, new(settings.Mode, settings.SettleTimeMs, settings.MeasureCount, settings.MeasureIntervalMs) { ToleranceW = settings.ToleranceW, MaximumAttempts = settings.MaxIterations, CoolingTi… / 변수의 초기값을 지정합니다: _target = new(head, sensor, settings.TargetPower, new(settings.Mode, settings.SettleTimeMs, settings.MeasureCount, settings.MeasureIntervalMs) { ToleranceW = settings.ToleranceW, MaximumAttempts = settings.MaxIterations, CoolingTi
+L000016 |         private readonly ST_POWER_MEASURE_TARGET _target = new(head, sensor, settings.TargetPower, ⟦EOL⟧
+// 해설 L17: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(settings.Mode, settings.SettleTimeMs, settings.MeasureCount, settings.MeasureIntervalMs) { ToleranceW = settings.ToleranceW, MaximumAttempts = settings.MaxIterations, CoolingTimeMs = 0 }
+L000017 |             new(settings.Mode, settings.SettleTimeMs, settings.MeasureCount, settings.MeasureIntervalMs) ⟦EOL⟧
+// 해설 L18: 값을 대상에 대입합니다: ToleranceW = settings.ToleranceW / 값을 대상에 대입합니다: MaximumAttempts = settings.MaxIterations / 값을 대상에 대입합니다: CoolingTimeMs = 0
+L000018 |             { ToleranceW = settings.ToleranceW, MaximumAttempts = settings.MaxIterations, CoolingTimeMs = 0 }); ⟦EOL⟧
+L000019 |  ⟦EOL⟧
+// 해설 L20: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CMenuMonitor.PowerTuneLog.Add(string, int, string, double?, double?, Drilling.Common.Interface.ST_POWER_MEASURE_SAMPLE?, Drilling.Common.Interface.ST_POWER_CORRECTION_DECISION?)
+L000020 |         public void Add(string state, int attempt, string detail, double? requested = null, ⟦EOL⟧
+// 해설 L21: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CMenuMonitor.PowerTuneLog.Add(string, int, string, double?, double?, Drilling.Common.Interface.ST_POWER_MEASURE_SAMPLE?, Drilling.Common.Interface.ST_POWER_CORRECTION_DECISION?)
+L000021 |             double? actual = null, ST_POWER_MEASURE_SAMPLE? measured = null, ST_POWER_CORRECTION_DECISION? decision = null) ⟦EOL⟧
+// 해설 L22: 구문 블록 경계입니다 · 소속 Add.
+L000022 |         { ⟦EOL⟧
+// 해설 L23: 함수·델리게이트 또는 객체 생성자를 호출합니다: _trace.Add(new(_runId, _trace.Count + 1L, DateTimeOffset.UtcNow, System.Diagnostics.Stopwatch.GetElapsedTime(_clock).TotalMilliseconds, "MANUAL", head, sensor, attempt, state, settings.TargetPower, settings.ToleranceW, d… / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(_runId, _trace.Count + 1L, DateTimeOffset.UtcNow, System.Diagnostics.Stopwatch.GetElapsedTime(_clock).TotalMilliseconds, "MANUAL", head, sensor, attempt, state, settings.TargetPower, settings.ToleranceW, detail) { Re…
+L000023 |             _trace.Add(new(_runId, _trace.Count + 1L, DateTimeOffset.UtcNow, ⟦EOL⟧
+// 해설 L24: 함수·델리게이트 또는 객체 생성자를 호출합니다: System.Diagnostics.Stopwatch.GetElapsedTime(_clock)
+L000024 |                 System.Diagnostics.Stopwatch.GetElapsedTime(_clock).TotalMilliseconds, "MANUAL", head, sensor, ⟦EOL⟧
+// 해설 L25: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CMenuMonitor.PowerTuneLog.Add(string, int, string, double?, double?, Drilling.Common.Interface.ST_POWER_MEASURE_SAMPLE?, Drilling.Common.Interface.ST_POWER_CORRECTION_DECISION?)
+L000025 |                 attempt, state, settings.TargetPower, settings.ToleranceW, detail) ⟦EOL⟧
+// 해설 L26: 구문 블록 경계입니다 · 소속 Add.
+L000026 |             { ⟦EOL⟧
+// 해설 L27: 값을 대상에 대입합니다: RequestedAngle = requested / 값을 대상에 대입합니다: ActualAngle = actual / 값을 대상에 대입합니다: Measurement = measured / 값을 대상에 대입합니다: Decision = decision
+L000027 |                 RequestedAngle = requested, ActualAngle = actual, Measurement = measured, Decision = decision, ⟦EOL⟧
+// 해설 L28: 값을 대상에 대입합니다: ReferenceAngleBasis = "REQUESTED_SETPOINT"
+L000028 |                 ReferenceAngleBasis = "REQUESTED_SETPOINT" ⟦EOL⟧
+// 해설 L29: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CMenuMonitor.PowerTuneLog.Add(string, int, string, double?, double?, Drilling.Common.Interface.ST_POWER_MEASURE_SAMPLE?, Drilling.Common.Interface.ST_POWER_CORRECTION_DECISION?)
+L000029 |             }); ⟦EOL⟧
+// 해설 L30: 구문 블록 경계입니다 · 소속 Add.
+L000030 |         } ⟦EOL⟧
+L000031 |  ⟦EOL⟧
+// 해설 L32: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CMenuMonitor.PowerTuneLog.Decision(int, Drilling.UI.Menu.Menus.CMenuMonitor.ST_POWER_METER_TUNE_SETTINGS, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_POWER_MET
+L000032 |         public void Decision(int attempt, ST_POWER_METER_TUNE_SETTINGS currentSettings, ⟦EOL⟧
+// 해설 L33: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CMenuMonitor.PowerTuneLog.Decision(int, Drilling.UI.Menu.Menus.CMenuMonitor.ST_POWER_METER_TUNE_SETTINGS, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_POWER_MET
+L000033 |             IReadOnlyList<ST_POWER_METER_TUNE_SAMPLE> samples, double chosen) ⟦EOL⟧
+// 해설 L34: 구문 블록 경계입니다 · 소속 Decision.
+L000034 |         { ⟦EOL⟧
+// 해설 L35: 조건에 따라 분기합니다: if (samples.Count == 0)
+L000035 |             if (samples.Count == 0) ⟦EOL⟧
+// 해설 L36: 구문 블록 경계입니다 · 소속 Decision.
+L000036 |             { ⟦EOL⟧
+// 해설 L37: 함수·델리게이트 또는 객체 생성자를 호출합니다: Add("INITIAL_POSITION", attempt, "Existing Monitor initial requested position; no slope yet.", chosen)
+L000037 |                 Add("INITIAL_POSITION", attempt, "Existing Monitor initial requested position; no slope yet.", chosen); ⟦EOL⟧
+// 해설 L38: 호출자에게 값 또는 제어를 반환합니다: return;
+L000038 |                 return; ⟦EOL⟧
+// 해설 L39: 구문 블록 경계입니다 · 소속 Decision.
+L000039 |             } ⟦EOL⟧
+// 해설 L40: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(sample.Attempt, sample.AttPosition, sample.Power)
+L000040 |             ST_POWER_MEASURE_REFERENCE Reference(ST_POWER_METER_TUNE_SAMPLE sample) => new(sample.Attempt, sample.AttPosition, sample.Power); ⟦EOL⟧
+// 해설 L41: 지역 변수를 선언합니다: var current = samples[^1].AttPosition; / 변수의 초기값을 지정합니다: current = samples[^1].AttPosition
+L000041 |             var current = samples[^1].AttPosition; ⟦EOL⟧
+// 해설 L42: 지역 변수를 선언합니다: ST_POWER_CORRECTION_DECISION decision;
+L000042 |             ST_POWER_CORRECTION_DECISION decision; ⟦EOL⟧
+// 해설 L43: 함수·델리게이트 또는 객체 생성자를 호출합니다: TryFindPowerMeterTuneBracket(samples, out var a, out var b) / 조건에 따라 분기합니다: if (TryFindPowerMeterTuneBracket(samples, out var a, out var b) && a is not null && b is not null)
+L000043 |             if (TryFindPowerMeterTuneBracket(samples, out var a, out var b) && a is not null && b is not null) ⟦EOL⟧
+// 해설 L44: 구문 블록 경계입니다 · 소속 Decision.
+L000044 |             { ⟦EOL⟧
+// 해설 L45: 함수·델리게이트 또는 객체 생성자를 호출합니다: Reference(a) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Reference(b) / 지역 변수를 선언합니다: var first = Reference(a); / 지역 변수를 선언합니다: var second = Reference(b); / 변수의 초기값을 지정합니다: first = Reference(a) / 변수의 초기값을 지정합니다: second = Reference(b)
+L000045 |                 var first = Reference(a); var second = Reference(b); ⟦EOL⟧
+// 해설 L46: 함수·델리게이트 또는 객체 생성자를 호출합니다: CalculatePowerMeterBracketCandidate(a, b) / 지역 변수를 선언합니다: var raw = CalculatePowerMeterBracketCandidate(a, b); / 변수의 초기값을 지정합니다: raw = CalculatePowerMeterBracketCandidate(a, b)
+L000046 |                 var raw = CalculatePowerMeterBracketCandidate(a, b); ⟦EOL⟧
+// 해설 L47: 값을 대상에 대입합니다: decision = new("MONITOR_GUARDED_BRACKET", first, second, CPowerMeasureEvidence.Slope(first, second), raw, chosen, current, null, "Reference angles are commanded setpoints. RawNext is after the existing bracket guard; Next includes / 함수·델리게이트 또는 객체 생성자를 호출합니다: new("MONITOR_GUARDED_BRACKET", first, second, CPowerMeasureEvidence.Slope(first, second), raw, chosen, current, null, "Reference angles are commanded setpoints. RawNext is after the existing bracket guard; Next includes … / 함수·델리게이트 또는 객체 생성자를 호출합니다: CPowerMeasureEv
+L000047 |                 decision = new("MONITOR_GUARDED_BRACKET", first, second, CPowerMeasureEvidence.Slope(first, second), ⟦EOL⟧
+// 해설 L48: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CMenuMonitor.PowerTuneLog.Decision(int, Drilling.UI.Menu.Menus.CMenuMonitor.ST_POWER_METER_TUNE_SETTINGS, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_POWER_MET
+L000048 |                     raw, chosen, current, null, ⟦EOL⟧
+// 해설 L49: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CMenuMonitor.PowerTuneLog.Decision(int, Drilling.UI.Menu.Menus.CMenuMonitor.ST_POWER_METER_TUNE_SETTINGS, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_POWER_MET
+L000049 |                     "Reference angles are commanded setpoints. RawNext is after the existing bracket guard; Next includes rounding/visited-position fallback.") ⟦EOL⟧
+// 해설 L50: 값을 대상에 대입합니다: SlopeRoleOverride = "REQUESTED_ANGLE_ESTIMATE"
+L000050 |                 { SlopeRoleOverride = "REQUESTED_ANGLE_ESTIMATE" }; ⟦EOL⟧
+// 해설 L51: 구문 블록 경계입니다 · 소속 Decision.
+L000051 |             } ⟦EOL⟧
+// 해설 L52: 앞 조건이 거짓인 경로입니다: else
+L000052 |             else ⟦EOL⟧
+// 해설 L53: 구문 블록 경계입니다 · 소속 Decision.
+L000053 |             { ⟦EOL⟧
+// 해설 L54: 함수·델리게이트 또는 객체 생성자를 호출합니다: FindBestPowerMeterTuneSample(samples) / 지역 변수를 선언합니다: var best = FindBestPowerMeterTuneSample(samples); / 변수의 초기값을 지정합니다: best = FindBestPowerMeterTuneSample(samples)
+L000054 |                 var best = FindBestPowerMeterTuneSample(samples); ⟦EOL⟧
+// 해설 L55: 함수·델리게이트 또는 객체 생성자를 호출합니다: samples.Where(sample => sample.Attempt != best.Attempt && Math.Abs(sample.AttPosition - best.AttPosition) >= .0001) .OrderBy(sample => Math.Abs(sample.AttPosition - best.AttPosition)).FirstOrDefault() / 함수·델리게이트 또는 객체 생성자를 호출합니다: samples.Where(sample => sample.Attempt != best.Attempt && Math.Abs(sample.AttPosition - best.AttPosition) >= .0001) .OrderBy(sample => Math.Abs(sample.AttPosition - best.AttPosition)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: samples.Where(sample => sample.Attempt != best.Attempt && Math.Abs(sam
+L000055 |                 var nearest = samples.Where(sample => sample.Attempt != best.Attempt && Math.Abs(sample.AttPosition - best.AttPosition) >= .0001) ⟦EOL⟧
+// 해설 L56: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(sample.AttPosition - best.AttPosition)
+L000056 |                     .OrderBy(sample => Math.Abs(sample.AttPosition - best.AttPosition)).FirstOrDefault(); ⟦EOL⟧
+// 해설 L57: 함수·델리게이트 또는 객체 생성자를 호출합니다: Reference(best) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Reference(nearest) / 조건에 따라 결과식을 선택합니다: nearest is null ? null : Reference(nearest) / 지역 변수를 선언합니다: var first = Reference(best); / 지역 변수를 선언합니다: var second = nearest is null ? null : Reference(nearest); / 변수의 초기값을 지정합니다: first = Reference(best) / 변수의 초기값을 지정합니다: second = nearest is null ? null : Reference(nearest)
+L000057 |                 var first = Reference(best); var second = nearest is null ? null : Reference(nearest); ⟦EOL⟧
+// 해설 L58: 함수·델리게이트 또는 객체 생성자를 호출합니다: SelectPowerMeterTuneDirection(currentSettings, samples, best) / 지역 변수를 선언합니다: var direction = SelectPowerMeterTuneDirection(currentSettings, samples, best); / 변수의 초기값을 지정합니다: direction = SelectPowerMeterTuneDirection(currentSettings, samples, best)
+L000058 |                 var direction = SelectPowerMeterTuneDirection(currentSettings, samples, best); ⟦EOL⟧
+// 해설 L59: 조건에 따라 결과식을 선택합니다: direction > 0 ? currentSettings.AttMaximum : currentSettings.AttMinimum / 지역 변수를 선언합니다: var boundary = direction > 0 ? currentSettings.AttMaximum : currentSettings.AttMinimum; / 변수의 초기값을 지정합니다: boundary = direction > 0 ? currentSettings.AttMaximum : currentSettings.AttMinimum
+L000059 |                 var boundary = direction > 0 ? currentSettings.AttMaximum : currentSettings.AttMinimum; ⟦EOL⟧
+// 해설 L60: 함수·델리게이트 또는 객체 생성자를 호출합니다: CPowerMeasureEvidence.Slope(first, second) / 지역 변수를 선언합니다: var slope = CPowerMeasureEvidence.Slope(first, second); / 변수의 초기값을 지정합니다: slope = CPowerMeasureEvidence.Slope(first, second)
+L000060 |                 var slope = CPowerMeasureEvidence.Slope(first, second); ⟦EOL⟧
+// 해설 L61: 조건에 따라 결과식을 선택합니다: slope.HasValue ? -best.Error / slope.Value : double.NaN / 지역 변수를 선언합니다: var predicted = slope.HasValue ? -best.Error / slope.Value : double.NaN; / 변수의 초기값을 지정합니다: predicted = slope.HasValue ? -best.Error / slope.Value : double.NaN
+L000061 |                 var predicted = slope.HasValue ? -best.Error / slope.Value : double.NaN; ⟦EOL⟧
+// 해설 L62: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(slope.Value) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(predicted) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(predicted) / 지역 변수를 선언합니다: var usesSlope = slope.HasValue && Math.Abs(slope.Value) >= .000000001 && double.IsFinite(predicted) && Math.Abs(predicted) >= .0001; / 변수의 초기값을 지정합니다: usesSlope = slope.HasValue && Math.Abs(slope.Value) >= .000000001 && double.IsFinite(predicted) && Math.Abs(predicted) >= .0001
+L000062 |                 var usesSlope = slope.HasValue && Math.Abs(slope.Value) >= .000000001 && double.IsFinite(predicted) && Math.Abs(predicted) >= .0001; ⟦EOL⟧
+// 해설 L63: 값을 대상에 대입합니다: decision = new("MONITOR_BOUNDARY_BISECTION", first, second, slope, (best.AttPosition + boundary) / 2, chosen, current, null, FormattableString.Invariant($"Requested-angle references; Direction={direction}; Boundary_deg={boundary:R / 함수·델리게이트 또는 객체 생성자를 호출합니다: new("MONITOR_BOUNDARY_BISECTION", first, second, slope, (best.AttPosition + boundary) / 2, chosen, current, null, FormattableString.Invariant($"Requested-angle references; Direction={direction}; Boundary_deg={boundary:R}…
+L000063 |                 decision = new("MONITOR_BOUNDARY_BISECTION", first, second, slope, ⟦EOL⟧
+// 해설 L64: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CMenuMonitor.PowerTuneLog.Decision(int, Drilling.UI.Menu.Menus.CMenuMonitor.ST_POWER_METER_TUNE_SETTINGS, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_POWER_MET
+L000064 |                     (best.AttPosition + boundary) / 2, chosen, current, null, ⟦EOL⟧
+// 해설 L65: 함수·델리게이트 또는 객체 생성자를 호출합니다: FormattableString.Invariant($"Requested-angle references; Direction={direction}; Boundary_deg={boundary:R}; midpoint then rounding/visited-position fallback.")
+L000065 |                     FormattableString.Invariant($"Requested-angle references; Direction={direction}; Boundary_deg={boundary:R}; midpoint then rounding/visited-position fallback.")) ⟦EOL⟧
+// 해설 L66: 값을 대상에 대입합니다: SlopeRoleOverride = usesSlope ? "REQUESTED_ANGLE_DIRECTION" : "OBSERVATION_ONLY" / 조건에 따라 결과식을 선택합니다: usesSlope ? "REQUESTED_ANGLE_DIRECTION" : "OBSERVATION_ONLY"
+L000066 |                 { SlopeRoleOverride = usesSlope ? "REQUESTED_ANGLE_DIRECTION" : "OBSERVATION_ONLY" }; ⟦EOL⟧
+// 해설 L67: 구문 블록 경계입니다 · 소속 Decision.
+L000067 |             } ⟦EOL⟧
+// 해설 L68: 함수·델리게이트 또는 객체 생성자를 호출합니다: Add("CORRECTION_DECISION", attempt, decision.Detail, chosen, decision: decision)
+L000068 |             Add("CORRECTION_DECISION", attempt, decision.Detail, chosen, decision: decision); ⟦EOL⟧
+// 해설 L69: 구문 블록 경계입니다 · 소속 Decision.
+L000069 |         } ⟦EOL⟧
+L000070 |  ⟦EOL⟧
+// 해설 L71: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CMenuMonitor.PowerTuneLog.Measured(int, double, Drilling.UI.Menu.Menus.CMenuMonitor.ST_POWER_METER_READ_RESULT, string, Drilling.Common.Interface.ST_ATTENUATOR_STATUS_SNAPSHOT)
+L000071 |         public void Measured(int attempt, double requested, ST_POWER_METER_READ_RESULT result, ⟦EOL⟧
+// 해설 L72: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CMenuMonitor.PowerTuneLog.Measured(int, double, Drilling.UI.Menu.Menus.CMenuMonitor.ST_POWER_METER_READ_RESULT, string, Drilling.Common.Interface.ST_ATTENUATOR_STATUS_SNAPSHOT)
+L000072 |             string state, ST_ATTENUATOR_STATUS_SNAPSHOT position) ⟦EOL⟧
+// 해설 L73: 구문 블록 경계입니다 · 소속 Measured.
+L000073 |         { ⟦EOL⟧
+// 해설 L74: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000074 |             // A cached observation is not an arrival fence. Never fill a missing actual with the request. ⟦EOL⟧
+// 해설 L75: 함수·델리게이트 또는 객체 생성자를 호출합니다: position.IsFresh(TimeSpan.FromSeconds(2)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(2) / 지역 변수를 선언합니다: var fresh = position.IsFresh(TimeSpan.FromSeconds(2)); / 변수의 초기값을 지정합니다: fresh = position.IsFresh(TimeSpan.FromSeconds(2))
+L000075 |             var fresh = position.IsFresh(TimeSpan.FromSeconds(2)); ⟦EOL⟧
+// 해설 L76: 값을 대상에 대입합니다: _lastActual = position.IsValid && fresh && position.IsInPosition ? position.Value!.CurrentPosition : null / 조건에 따라 결과식을 선택합니다: position.IsValid && fresh && position.IsInPosition ? position.Value!.CurrentPosition : null
+L000076 |             _lastActual = position.IsValid && fresh && position.IsInPosition ? position.Value!.CurrentPosition : null; ⟦EOL⟧
+// 해설 L77: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_POWER_MEASURE_SAMPLE(attempt, requested, result.Power, result.Power - settings.TargetPower, state) { RequestedAngle = requested, MoveRequested = true, Readings = result.Readings, MeasuredAtUtc = result.LastReadCom… / 지역 변수를 선언합니다: var sample = new ST_POWER_MEASURE_SAMPLE(attempt, requested, result.Power, result.Power - settings.TargetPower, state) { RequestedAngle = requested, MoveRequested = true, Readings = result.Readings, MeasuredAtUtc = result.LastRead / 변수의 초기값을 지정합니다: sample = new ST_POWER_MEAS
+L000077 |             var sample = new ST_POWER_MEASURE_SAMPLE(attempt, requested, result.Power, result.Power - settings.TargetPower, state) ⟦EOL⟧
+// 해설 L78: 구문 블록 경계입니다 · 소속 Measured.
+L000078 |             { ⟦EOL⟧
+// 해설 L79: 값을 대상에 대입합니다: RequestedAngle = requested / 값을 대상에 대입합니다: MoveRequested = true / 값을 대상에 대입합니다: Readings = result.Readings
+L000079 |                 RequestedAngle = requested, MoveRequested = true, Readings = result.Readings, ⟦EOL⟧
+// 해설 L80: 값을 대상에 대입합니다: MeasuredAtUtc = result.LastReadCompletedUtc
+L000080 |                 MeasuredAtUtc = result.LastReadCompletedUtc ⟦EOL⟧
+// 해설 L81: 구문 블록 경계입니다 · 소속 Measured.
+L000081 |             }; ⟦EOL⟧
+// 해설 L82: 함수·델리게이트 또는 객체 생성자를 호출합니다: _samples.Add(sample)
+L000082 |             _samples.Add(sample); ⟦EOL⟧
+// 해설 L83: 함수·델리게이트 또는 객체 생성자를 호출합니다: Add("MEASURED", attempt, $"ReferenceAngle=REQUESTED_SETPOINT; Actual is cached pre-read observation only; ATTState={position.State}; Valid={position.IsValid}; Fresh={fresh}; InPosition={position.IsInPosition}; Version={p…
+L000083 |             Add("MEASURED", attempt, ⟦EOL⟧
+// 해설 L84: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CMenuMonitor.PowerTuneLog.Measured(int, double, Drilling.UI.Menu.Menus.CMenuMonitor.ST_POWER_METER_READ_RESULT, string, Drilling.Common.Interface.ST_ATTENUATOR_STATUS_SNAPSHOT)
+L000084 |                 $"ReferenceAngle=REQUESTED_SETPOINT; Actual is cached pre-read observation only; ATTState={position.State}; Valid={position.IsValid}; Fresh={fresh}; InPosition={position.IsInPosition}; Version={position.Version}; UpdatedAt={position.UpdatedAt:O}", ⟦EOL⟧
+// 해설 L85: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CMenuMonitor.PowerTuneLog.Measured(int, double, Drilling.UI.Menu.Menus.CMenuMonitor.ST_POWER_METER_READ_RESULT, string, Drilling.Common.Interface.ST_ATTENUATOR_STATUS_SNAPSHOT)
+L000085 |                 requested, _lastActual, sample); ⟦EOL⟧
+// 해설 L86: 구문 블록 경계입니다 · 소속 Measured.
+L000086 |         } ⟦EOL⟧
+L000087 |  ⟦EOL⟧
+// 해설 L88: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<string?> Drilling.UI.Menu.Menus.CMenuMonitor.PowerTuneLog.TrySaveAsync(string, string, string)
+L000088 |         public async Task<string?> TrySaveAsync(string configRoot, string state, string message) ⟦EOL⟧
+// 해설 L89: 구문 블록 경계입니다 · 소속 TrySaveAsync.
+L000089 |         { ⟦EOL⟧
+// 해설 L90: 예외 처리 범위입니다: try
+L000090 |             try ⟦EOL⟧
+// 해설 L91: 구문 블록 경계입니다 · 소속 TrySaveAsync.
+L000091 |             { ⟦EOL⟧
+// 해설 L92: 비동기 완료를 기다립니다: await Task.Run(() => Drilling.File.PowerTable.CPowerUnifiedLogFile.Append(configRoot, Report(state, message))).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(() => Drilling.File.PowerTable.CPowerUnifiedLogFile.Append(configRoot, Report(state, message))).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(() => Drilling.File.PowerTable.CPowerUnifiedLogFile.Append(configRoot, Report(state, message))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Drilling.File.PowerTable.CPowerUnifiedLogFile.Append(configRoot, Report(s
+L000092 |                 await Task.Run(() => Drilling.File.PowerTable.CPowerUnifiedLogFile.Append(configRoot, Report(state, message))).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L93: 호출자에게 값 또는 제어를 반환합니다: return null;
+L000093 |                 return null; ⟦EOL⟧
+// 해설 L94: 구문 블록 경계입니다 · 소속 TrySaveAsync.
+L000094 |             } ⟦EOL⟧
+// 해설 L95: 지정 예외를 처리합니다: catch (Exception error)
+L000095 |             catch (Exception error) ⟦EOL⟧
+// 해설 L96: 구문 블록 경계입니다 · 소속 TrySaveAsync.
+L000096 |             { ⟦EOL⟧
+// 해설 L97: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000097 |                 // A failed write must not replace the original measurement result or exception. ⟦EOL⟧
+// 해설 L98: 호출자에게 값 또는 제어를 반환합니다: return "MONITOR 통합 로그 · " + error.Message;
+L000098 |                 return "MONITOR 통합 로그 · " + error.Message; ⟦EOL⟧
+// 해설 L99: 구문 블록 경계입니다 · 소속 TrySaveAsync.
+L000099 |             } ⟦EOL⟧
+// 해설 L100: 구문 블록 경계입니다 · 소속 TrySaveAsync.
+L000100 |         } ⟦EOL⟧
+L000101 |  ⟦EOL⟧
+// 해설 L102: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.ST_POWER_MEASURE_REPORT Drilling.UI.Menu.Menus.CMenuMonitor.PowerTuneLog.Report(string, string)
+L000102 |         public ST_POWER_MEASURE_REPORT Report(string state, string message) ⟦EOL⟧
+// 해설 L103: 구문 블록 경계입니다 · 소속 Report.
+L000103 |         { ⟦EOL⟧
+// 해설 L104: 조건에 따라 결과식을 선택합니다: state == "WARN" ? "NG" : state / 지역 변수를 선언합니다: var headState = state == "WARN" ? "NG" : state; / 변수의 초기값을 지정합니다: headState = state == "WARN" ? "NG" : state
+L000104 |             var headState = state == "WARN" ? "NG" : state; ⟦EOL⟧
+// 해설 L105: 함수·델리게이트 또는 객체 생성자를 호출합니다: Add("HEAD_" + headState, _samples.LastOrDefault()?.Attempt ?? 0, message + "; Table/Recipe save NOT_APPLICABLE.") / 함수·델리게이트 또는 객체 생성자를 호출합니다: _samples.LastOrDefault()
+L000105 |             Add("HEAD_" + headState, _samples.LastOrDefault()?.Attempt ?? 0, ⟦EOL⟧
+// 해설 L106: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.ST_POWER_MEASURE_REPORT Drilling.UI.Menu.Menus.CMenuMonitor.PowerTuneLog.Report(string, string)
+L000106 |                 message + "; Table/Recipe save NOT_APPLICABLE."); ⟦EOL⟧
+// 해설 L107: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_POWER_MEASURE_HEAD(_target, headState, _lastActual, _samples.LastOrDefault()?.Power, message, _samples.AsReadOnly()) { Trace = _trace.AsReadOnly(), TableState = "NOT_APPLICABLE" } / 함수·델리게이트 또는 객체 생성자를 호출합니다: _samples.LastOrDefault() / 지역 변수를 선언합니다: var result = new ST_POWER_MEASURE_HEAD(_target, headState, _lastActual, _samples.LastOrDefault()?.Power, message, _samples.AsReadOnly()) { Trace = _trace.AsReadOnly(), TableState = "NOT_APPLICABLE" }; / 변수의 초기값을 지정합니다: result = new ST_POWER_MEASURE_HEAD(_t
+L000107 |             var result = new ST_POWER_MEASURE_HEAD(_target, headState, _lastActual, _samples.LastOrDefault()?.Power, ⟦EOL⟧
+// 해설 L108: 값을 대상에 대입합니다: Trace = _trace.AsReadOnly() / 값을 대상에 대입합니다: TableState = "NOT_APPLICABLE" / 함수·델리게이트 또는 객체 생성자를 호출합니다: _samples.AsReadOnly() / 함수·델리게이트 또는 객체 생성자를 호출합니다: _trace.AsReadOnly()
+L000108 |                 message, _samples.AsReadOnly()) { Trace = _trace.AsReadOnly(), TableState = "NOT_APPLICABLE" }; ⟦EOL⟧
+// 해설 L109: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(recipe, "MANUAL", _started, DateTimeOffset.UtcNow, new(false, new[] { result }, "MONITOR_TUNE") { RunId = _runId, Origin = "MANUAL" }, new Dictionary<int, bool> { [head] = simulation }) { Source = "MONITOR_POWER_TUNE… / 호출자에게 값 또는 제어를 반환합니다: return new(recipe, "MANUAL", _started, DateTimeOffset.UtcNow, new(false, new[] { result }, "MONITOR_TUNE") { RunId = _runId, Origin = "MANUAL" }, new Dictionary<int, bool> { [head] = simulation }) { Source = "MONITOR_POWER_TUNE",
+L000109 |             return new(recipe, "MANUAL", _started, DateTimeOffset.UtcNow, ⟦EOL⟧
+// 해설 L110: 값을 대상에 대입합니다: RunId = _runId / 값을 대상에 대입합니다: Origin = "MANUAL" / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(false, new[] { result }, "MONITOR_TUNE") { RunId = _runId, Origin = "MANUAL" }
+L000110 |                 new(false, new[] { result }, "MONITOR_TUNE") { RunId = _runId, Origin = "MANUAL" }, ⟦EOL⟧
+// 해설 L111: 값을 대상에 대입합니다: [head] = simulation / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<int, bool> { [head] = simulation }
+L000111 |                 new Dictionary<int, bool> { [head] = simulation }) ⟦EOL⟧
+// 해설 L112: 값을 대상에 대입합니다: Source = "MONITOR_POWER_TUNE" / 값을 대상에 대입합니다: ExecutionMode = "MANUAL" / 값을 대상에 대입합니다: Trigger = "MONITOR_START"
+L000112 |             { Source = "MONITOR_POWER_TUNE", ExecutionMode = "MANUAL", Trigger = "MONITOR_START" }; ⟦EOL⟧
+// 해설 L113: 구문 블록 경계입니다 · 소속 Report.
+L000113 |         } ⟦EOL⟧
+// 해설 L114: 구문 블록 경계입니다.
+L000114 |     } ⟦EOL⟧
+// 해설 L115: 구문 블록 경계입니다.
+L000115 | } ⟦EOL⟧

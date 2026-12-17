@@ -1,0 +1,176 @@
+{
+  "schemaVersion": "a3-model-extraction-run/1",
+  "generatorVersion": "12.02.0",
+  "sourceCommit": "9864b096b93ac57652014d5b64393d6f3bd50097",
+  "passed": true,
+  "elapsedSeconds": 107.64,
+  "summary": {
+    "trackedFiles": 862,
+    "csharpFiles": 275,
+    "sourceLines": 154200,
+    "types": 1220,
+    "members": 20365,
+    "calls": 73146,
+    "operations": 156602,
+    "callResolution": {
+      "resolved": 52183,
+      "unresolved": 6423,
+      "candidate": 14540
+    },
+    "compilationDiagnostics": {
+      "Error": 11940,
+      "Hidden": 705,
+      "Warning": 30,
+      "Info": 5
+    },
+    "diagnosticCodes": [
+      {
+        "code": "CS0246",
+        "count": 3726
+      },
+      {
+        "code": "CS0103",
+        "count": 2835
+      },
+      {
+        "code": "CS0121",
+        "count": 2040
+      },
+      {
+        "code": "CS1061",
+        "count": 1417
+      },
+      {
+        "code": "CS8019",
+        "count": 624
+      },
+      {
+        "code": "CS0229",
+        "count": 537
+      },
+      {
+        "code": "CS1503",
+        "count": 353
+      },
+      {
+        "code": "CS0234",
+        "count": 235
+      },
+      {
+        "code": "CS0119",
+        "count": 205
+      },
+      {
+        "code": "CS0708",
+        "count": 153
+      },
+      {
+        "code": "CS0117",
+        "count": 129
+      },
+      {
+        "code": "CS8933",
+        "count": 77
+      },
+      {
+        "code": "CS0111",
+        "count": 68
+      },
+      {
+        "code": "CS0723",
+        "count": 35
+      },
+      {
+        "code": "CS0101",
+        "count": 27
+      },
+      {
+        "code": "CS0534",
+        "count": 24
+      },
+      {
+        "code": "CS0712",
+        "count": 22
+      },
+      {
+        "code": "CS8863",
+        "count": 19
+      },
+      {
+        "code": "CS8422",
+        "count": 18
+      },
+      {
+        "code": "CS0165",
+        "count": 15
+      },
+      {
+        "code": "CS0721",
+        "count": 14
+      },
+      {
+        "code": "CS8618",
+        "count": 12
+      },
+      {
+        "code": "CS0029",
+        "count": 11
+      },
+      {
+        "code": "CS0102",
+        "count": 10
+      },
+      {
+        "code": "CS1069",
+        "count": 9
+      },
+      {
+        "code": "CS0169",
+        "count": 8
+      },
+      {
+        "code": "CS0722",
+        "count": 7
+      },
+      {
+        "code": "CS8602",
+        "count": 6
+      },
+      {
+        "code": "CS9236",
+        "count": 5
+      },
+      {
+        "code": "CS8130",
+        "count": 5
+      }
+    ]
+  },
+  "verification": {
+    "sourceCommit": "9864b096b93ac57652014d5b64393d6f3bd50097",
+    "originalTrackedStatusPreserved": true,
+    "originalHeadPreserved": true,
+    "allCSharpByteHashesPreserved": true,
+    "sourcePushUrl": "DISABLED",
+    "validation": {
+      "allFileHashesRecorded": true,
+      "sourceRangesChecked": 251333,
+      "everyRangeWithinPhysicalFile": true,
+      "allTypeAndCallNodesCovered": true,
+      "allExplicitMemberNodesCovered": true,
+      "allMemberSourceIdsUnique": true,
+      "allTypeDeclarationIdsUnique": true,
+      "callerTargetCandidateAndContainerIdsConsistent": true,
+      "memberScope": "Explicit source declarations, including accessors, enum values and local functions. Compiler-synthesized primary-constructor/record members and WPF-generated XAML fields are not counted as source declarations.",
+      "localFunctionCount": 1264,
+      "localFunctionSourceIdsUnique": true,
+      "parsedCSharpFiles": 275
+    },
+    "outputBytes": 140606710,
+    "outputSha256": "2b81d5aca00236269f4c654dbfcc194fff162492c85d5760d0a7266bb90cdd46"
+  },
+  "modelBytes": 140606710,
+  "equipmentBuild": "not run",
+  "equipmentExecution": "not run",
+  "vendorAssembliesLoaded": false
+}

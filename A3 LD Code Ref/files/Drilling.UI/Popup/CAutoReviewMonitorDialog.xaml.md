@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
-| 원본 SHA256 | ef6044d463c19a14d800f6e3690bc0851bb8a4e9eb761c6d3100543d4d0a98ce |
+| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
+| 원본 SHA256 | d8a511becd4ede689b60dbd99f12e9a6861ceba9a7d6eed41c60b88135bbd187 |
 | 파일 분류 | code |
-| 원본 크기/행 | 10,744 bytes / 126 physical lines |
+| 원본 크기/행 | 10,987 bytes / 128 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CAutoReviewMonitorDialog.xaml) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CAutoReviewMonitorDialog.xaml) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -24,22 +24,22 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | 코드 비하인드 후보 | Drilling.UI/Popup/CAutoReviewMonitorDialog.xaml.cs |
 | 이름 있는 요소 | MonitorPreview, MonitorTabs, NgGrid, LineGrid, FinalGrid |
 | 이벤트 개수 | 2 |
-| Binding 표현 개수 | 49 |
+| Binding 표현 개수 | 51 |
 
 이름 있는 요소는 WPF가 필드를 생성할 수 있는 XAML 선언입니다. 문서 추출기는 WPF 생성 코드를 만들거나 로드하지 않으므로 C# 원문 멤버 수에 합산하지 않습니다.
 
 | 요소 이름 | 원본 범위 |
 | --- | --- |
-| MonitorPreview | L71–71 |
-| MonitorTabs | L75–75 |
-| NgGrid | L76–76 |
-| LineGrid | L89–89 |
-| FinalGrid | L102–102 |
+| MonitorPreview | L73–73 |
+| MonitorTabs | L77–77 |
+| NgGrid | L78–78 |
+| LineGrid | L91–91 |
+| FinalGrid | L104–104 |
 
 | 이벤트 | 핸들러 이름 | 원본 범위 | 해석 |
 | --- | --- | --- | --- |
 | Click | CloseClicked | L35–35 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| MouseDoubleClick | LineDoubleClicked | L89–89 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| MouseDoubleClick | LineDoubleClicked | L91–91 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
 
 | Binding 표현 | 원본 범위 |
 | --- | --- |
@@ -52,46 +52,48 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | {Binding Tolerance} | L40–40 |
 | {Binding Preview} | L41–41 |
 | {Binding StageY} | L42–42 |
-| {Binding ReviewX} | L43–43 |
-| {Binding Mode} | L43–43 |
-| {Binding ReviewLevelLegendItems} | L52–52 |
-| {Binding ColorBrush} | L59–59 |
-| {Binding Name} | L61–61 |
-| {Binding RangeText} | L61–61 |
-| {Binding Preview} | L71–71 |
-| {Binding FocusText} | L74–74 |
-| {Binding NgResults} | L76–76 |
-| {Binding SelectedNg} | L76–76 |
-| {Binding LineNo} | L78–78 |
-| {Binding Head} | L79–79 |
-| {Binding Cell} | L80–80 |
-| {Binding Shot} | L81–81 |
-| {Binding Beam} | L82–82 |
-| {Binding Received} | L83–83 |
-| {Binding Converted} | L84–84 |
-| {Binding Excess} | L86–86 |
-| {Binding Preview.Lines} | L89–89 |
-| {Binding OrderNo} | L91–91 |
-| {Binding StateText} | L92–92 |
-| {Binding ResultSummary} | L93–93 |
-| {Binding Statistics[0].Minimum} | L94–94 |
-| {Binding Statistics[0].Maximum} | L95–95 |
-| {Binding Statistics[0].Average} | L96–96 |
-| {Binding Statistics[1].Minimum} | L97–97 |
-| {Binding Statistics[1].Maximum} | L98–98 |
-| {Binding Statistics[1].Average} | L99–99 |
-| {Binding FinalVisibility} | L102–102 |
-| {Binding FinalResults} | L102–102 |
-| {Binding LineNo} | L104–104 |
-| {Binding Head} | L105–105 |
-| {Binding Cell} | L106–106 |
-| {Binding Shot} | L107–107 |
-| {Binding Beam} | L108–108 |
-| {Binding Received} | L109–109 |
-| {Binding Converted} | L110–110 |
-| {Binding Judge} | L112–112 |
-| {Binding OffsetStatus} | L120–120 |
-| {Binding ResultFile} | L121–121 |
+| {Binding StageYF} | L43–43 |
+| {Binding ReviewX} | L44–44 |
+| {Binding ReviewXF} | L45–45 |
+| {Binding Mode} | L45–45 |
+| {Binding ReviewLevelLegendItems} | L54–54 |
+| {Binding ColorBrush} | L61–61 |
+| {Binding Name} | L63–63 |
+| {Binding RangeText} | L63–63 |
+| {Binding Preview} | L73–73 |
+| {Binding FocusText} | L76–76 |
+| {Binding NgResults} | L78–78 |
+| {Binding SelectedNg} | L78–78 |
+| {Binding LineNo} | L80–80 |
+| {Binding Head} | L81–81 |
+| {Binding Cell} | L82–82 |
+| {Binding Shot} | L83–83 |
+| {Binding Beam} | L84–84 |
+| {Binding Received} | L85–85 |
+| {Binding Converted} | L86–86 |
+| {Binding Excess} | L88–88 |
+| {Binding Preview.Lines} | L91–91 |
+| {Binding OrderNo} | L93–93 |
+| {Binding StateText} | L94–94 |
+| {Binding ResultSummary} | L95–95 |
+| {Binding Statistics[0].Minimum} | L96–96 |
+| {Binding Statistics[0].Maximum} | L97–97 |
+| {Binding Statistics[0].Average} | L98–98 |
+| {Binding Statistics[1].Minimum} | L99–99 |
+| {Binding Statistics[1].Maximum} | L100–100 |
+| {Binding Statistics[1].Average} | L101–101 |
+| {Binding FinalVisibility} | L104–104 |
+| {Binding FinalResults} | L104–104 |
+| {Binding LineNo} | L106–106 |
+| {Binding Head} | L107–107 |
+| {Binding Cell} | L108–108 |
+| {Binding Shot} | L109–109 |
+| {Binding Beam} | L110–110 |
+| {Binding Received} | L111–111 |
+| {Binding Converted} | L112–112 |
+| {Binding Judge} | L114–114 |
+| {Binding OffsetStatus} | L122–122 |
+| {Binding ResultFile} | L123–123 |
 
 ## 원문 전체 주석 해설본
 

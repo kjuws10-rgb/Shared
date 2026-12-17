@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
-| 원본 SHA256 | 3aff95b275242a3eb9d9ad6ddc13ae722dece972ec5c14a094f2bfcca80fb2a1 |
+| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
+| 원본 SHA256 | 7a746cef7d7f5c3647291d93308fb9598827661b1c92cf6c41fb872fa46d4118 |
 | 파일 분류 | code |
-| 원본 크기/행 | 67,613 bytes / 830 physical lines |
+| 원본 크기/행 | 68,760 bytes / 844 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CSettingView.xaml) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CSettingView.xaml) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -38,10 +38,10 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | PART_Popup | L254–254 |
 | SettingEditorPanel | L303–303 |
 | ParameterGrid | L532–532 |
-| InterfaceGrid | L703–703 |
-| HistoryPanel | L781–781 |
-| HistoryExpandButton | L798–798 |
-| ChangeHistoryGrid | L803–803 |
+| InterfaceGrid | L709–709 |
+| HistoryPanel | L791–791 |
+| HistoryExpandButton | L808–808 |
+| ChangeHistoryGrid | L813–813 |
 
 | 이벤트 | 핸들러 이름 | 원본 범위 | 해석 |
 | --- | --- | --- | --- |
@@ -49,19 +49,19 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | Click | CommitSettingGridEdits | L461–461 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
 | PreviewMouseDown | CommitSettingGridEdits | L485–485 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
 | Click | CommitSettingGridEdits | L485–485 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| PreviewMouseLeftButtonDown | OpenParameterValueInput | L549–549 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| PreviewMouseLeftButtonDown | OpenParameterValueInput | L579–579 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| PreviewMouseLeftButtonDown | OpenParameterValueInput | L620–620 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| PreviewMouseLeftButtonDown | OpenParameterValueInput | L650–650 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| PreviewMouseLeftButtonDown | OpenInterfaceValueInput | L761–761 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| PreviewMouseLeftButtonDown | OpenInterfaceValueInput | L762–762 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| PreviewMouseLeftButtonDown | OpenInterfaceValueInput | L763–763 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| PreviewMouseLeftButtonDown | OpenInterfaceValueInput | L766–766 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| PreviewMouseLeftButtonDown | OpenInterfaceValueInput | L767–767 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| PreviewMouseLeftButtonDown | OpenInterfaceValueInput | L768–768 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| PreviewMouseLeftButtonDown | OpenInterfaceValueInput | L769–769 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| PreviewMouseLeftButtonDown | OpenInterfaceValueInput | L770–770 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | ToggleHistory_Click | L799–799 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| PreviewMouseLeftButtonDown | OpenParameterValueInput | L553–553 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| PreviewMouseLeftButtonDown | OpenParameterValueInput | L583–583 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| PreviewMouseLeftButtonDown | OpenParameterValueInput | L625–625 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| PreviewMouseLeftButtonDown | OpenParameterValueInput | L655–655 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| PreviewMouseLeftButtonDown | OpenInterfaceValueInput | L771–771 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| PreviewMouseLeftButtonDown | OpenInterfaceValueInput | L772–772 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| PreviewMouseLeftButtonDown | OpenInterfaceValueInput | L773–773 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| PreviewMouseLeftButtonDown | OpenInterfaceValueInput | L776–776 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| PreviewMouseLeftButtonDown | OpenInterfaceValueInput | L777–777 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| PreviewMouseLeftButtonDown | OpenInterfaceValueInput | L778–778 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| PreviewMouseLeftButtonDown | OpenInterfaceValueInput | L779–779 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| PreviewMouseLeftButtonDown | OpenInterfaceValueInput | L780–780 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | ToggleHistory_Click | L809–809 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
 
 | Binding 표현 | 원본 범위 |
 | --- | --- |
@@ -103,59 +103,59 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | {Binding DataContext.CurrentScreen.Setting.SelectHeadCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L514–514 |
 | {Binding Name} | L515–515 |
 | {Binding IsSelected} | L519–519 |
-| {Binding CurrentScreen.Setting.ParameterRows} | L534–534 |
-| {Binding CurrentScreen.Setting.IsParameterTab, Converter={StaticResource BooleanToVisibilityConverter}} | L540–540 |
-| {Binding Group} | L542–542 |
-| {Binding HeadFilter} | L543–543 |
-| {Binding Parameter} | L544–544 |
-| {Binding IsColorSetting} | L556–556 |
-| {Binding ColorBrush} | L568–568 |
-| {Binding Value} | L571–571 |
+| {Binding CurrentScreen.Setting.ParameterRows} | L538–538 |
+| {Binding CurrentScreen.Setting.IsParameterTab, Converter={StaticResource BooleanToVisibilityConverter}} | L544–544 |
+| {Binding Group} | L546–546 |
+| {Binding HeadFilter} | L547–547 |
+| {Binding Parameter} | L548–548 |
+| {Binding IsColorSetting} | L560–560 |
+| {Binding ColorBrush} | L572–572 |
 | {Binding Value} | L575–575 |
-| {Binding UsesSelectionEditor} | L584–584 |
-| {Binding IsColorSetting} | L587–587 |
-| {Binding ValueOptions} | L594–594 |
-| {Binding Value, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L595–595 |
-| {Binding UsesSelectionEditor} | L607–607 |
-| {Binding IsColorSetting} | L627–627 |
-| {Binding ColorBrush} | L639–639 |
-| {Binding Value} | L642–642 |
-| {Binding Value} | L646–646 |
-| {Binding UsesSelectionEditor} | L655–655 |
-| {Binding IsColorSetting} | L658–658 |
-| {Binding ValueOptions} | L665–665 |
-| {Binding Value, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L666–666 |
-| {Binding UsesSelectionEditor} | L678–678 |
-| {Binding Unit} | L689–689 |
-| {Binding Description} | L690–690 |
-| {Binding CurrentScreen.Setting.IsInterfaceTab, Converter={StaticResource BooleanToVisibilityConverter}} | L697–697 |
-| {Binding CurrentScreen.Setting.InterfaceRows} | L704–704 |
-| {Binding CurrentScreen.Setting.SelectedInterfaceRow, Mode=TwoWay} | L705–705 |
-| {Binding No, Mode=OneWay} | L754–754 |
-| {Binding TypeOptions} | L758–758 |
-| {Binding Type, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L758–758 |
-| {Binding DeviceOptions} | L760–760 |
-| {Binding Device, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L760–760 |
-| {Binding Number} | L761–761 |
-| {Binding NickName} | L762–762 |
-| {Binding SystemSection} | L763–763 |
-| {Binding AutoConnectionOptions} | L764–764 |
-| {Binding AutoConnection, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L764–764 |
-| {Binding AutoConnectionOptions} | L765–765 |
-| {Binding Simul, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L765–765 |
-| {Binding Arg1} | L766–766 |
-| {Binding Arg2} | L767–767 |
-| {Binding Arg3} | L768–768 |
-| {Binding Arg4} | L769–769 |
-| {Binding Arg5} | L770–770 |
-| {Binding CurrentScreen.Setting.ChangeHistory} | L804–804 |
-| {Binding Time} | L811–811 |
-| {Binding User} | L812–812 |
-| {Binding Tab} | L813–813 |
-| {Binding Parameter} | L814–814 |
-| {Binding Before} | L815–815 |
-| {Binding After} | L816–816 |
-| {Binding AfterBrush} | L819–819 |
+| {Binding Value} | L587–587 |
+| {Binding UsesSelectionEditor} | L589–589 |
+| {Binding IsColorSetting} | L592–592 |
+| {Binding ValueOptions} | L599–599 |
+| {Binding Value, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L600–600 |
+| {Binding UsesSelectionEditor} | L612–612 |
+| {Binding IsColorSetting} | L632–632 |
+| {Binding ColorBrush} | L644–644 |
+| {Binding Value} | L647–647 |
+| {Binding Value} | L659–659 |
+| {Binding UsesSelectionEditor} | L661–661 |
+| {Binding IsColorSetting} | L664–664 |
+| {Binding ValueOptions} | L671–671 |
+| {Binding Value, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L672–672 |
+| {Binding UsesSelectionEditor} | L684–684 |
+| {Binding Unit} | L695–695 |
+| {Binding Description} | L696–696 |
+| {Binding CurrentScreen.Setting.IsInterfaceTab, Converter={StaticResource BooleanToVisibilityConverter}} | L703–703 |
+| {Binding CurrentScreen.Setting.InterfaceRows} | L714–714 |
+| {Binding CurrentScreen.Setting.SelectedInterfaceRow, Mode=TwoWay} | L715–715 |
+| {Binding No, Mode=OneWay} | L764–764 |
+| {Binding TypeOptions} | L768–768 |
+| {Binding Type, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L768–768 |
+| {Binding DeviceOptions} | L770–770 |
+| {Binding Device, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L770–770 |
+| {Binding Number} | L771–771 |
+| {Binding NickName} | L772–772 |
+| {Binding SystemSection} | L773–773 |
+| {Binding AutoConnectionOptions} | L774–774 |
+| {Binding AutoConnection, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L774–774 |
+| {Binding AutoConnectionOptions} | L775–775 |
+| {Binding Simul, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L775–775 |
+| {Binding Arg1} | L776–776 |
+| {Binding Arg2} | L777–777 |
+| {Binding Arg3} | L778–778 |
+| {Binding Arg4} | L779–779 |
+| {Binding Arg5} | L780–780 |
+| {Binding CurrentScreen.Setting.ChangeHistory} | L818–818 |
+| {Binding Time} | L825–825 |
+| {Binding User} | L826–826 |
+| {Binding Tab} | L827–827 |
+| {Binding Parameter} | L828–828 |
+| {Binding Before} | L829–829 |
+| {Binding After} | L830–830 |
+| {Binding AfterBrush} | L833–833 |
 
 ## 원문 전체 주석 해설본
 

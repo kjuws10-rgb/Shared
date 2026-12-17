@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
+| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
 | 원본 SHA256 | a0c9c09338abe75404ff3b53f224721aa89e3f67c74fd18837f61c4eaaa5df99 |
 | 파일 분류 | code |
 | 원본 크기/행 | 6,101 bytes / 59 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/OffsetInitCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/UiHarness/OffsetInitCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -34,7 +34,7 @@
 
 ### MethodDeclaration `OffsetInit` · L10–37
 
-[tests/ManualInspection/UiHarness/OffsetInitCases.cs:10–37](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/OffsetInitCases.cs#L10-L37)
+[tests/ManualInspection/UiHarness/OffsetInitCases.cs:10–37](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/UiHarness/OffsetInitCases.cs#L10-L37)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -75,7 +75,7 @@
 | 24 | Test | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 24 | pending.Points.Where(point=>point.CellNo==1).All | resolved | bool System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.All<Drilling.UI.Views.CManualInspectionUiPoint>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, bool>) |
 | 24 | pending.Points.Where | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint> System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Where<Drilling.UI.Views.CManualInspectionUiPoint>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, bool>) |
-| 24 | CManualInspectionDrawing.Level | resolved | int Drilling.UI.Views.CManualInspectionDrawing.Level(Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiSnapshot) · Drilling.UI/Views/CManualInspectionMapControl.cs:1889 |
+| 24 | CManualInspectionDrawing.Level | resolved | int Drilling.UI.Views.CManualInspectionDrawing.Level(Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiSnapshot) · Drilling.UI/Views/CManualInspectionMapControl.cs:1940 |
 | 25 | Test | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 25 | pending.Points.Where(point=>point.CellNo!=1).SequenceEqual | resolved | bool System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.SequenceEqual<Drilling.UI.Views.CManualInspectionUiPoint>(System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>) |
 | 25 | pending.Points.Where | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint> System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Where<Drilling.UI.Views.CManualInspectionUiPoint>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, bool>) |
@@ -88,7 +88,7 @@
 | 27 | ((Task)Invoke(view,"Execute",EN_MANUAL_INSPECTION_UI_ACTION.Move,new CManualInspectionUiRequest{ExpectedVersion=801,Keys=[state.Points[0].Key]})!).GetAwaiter().GetResult | resolved | void System.Runtime.CompilerServices.TaskAwaiter.GetResult() |
 | 27 | ((Task)Invoke(view,"Execute",EN_MANUAL_INSPECTION_UI_ACTION.Move,new CManualInspectionUiRequest{ExpectedVersion=801,Keys=[state.Points[0].Key]})!).GetAwaiter | resolved | System.Runtime.CompilerServices.TaskAwaiter System.Threading.Tasks.Task.GetAwaiter() |
 | 27 | Invoke | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 27 | new CManualInspectionUiRequest | resolved | Drilling.UI.Views.CManualInspectionUiRequest.CManualInspectionUiRequest() · Drilling.UI/Views/CManualInspectionUiContract.cs:290 |
+| 27 | new CManualInspectionUiRequest | resolved | Drilling.UI.Views.CManualInspectionUiRequest.CManualInspectionUiRequest() · Drilling.UI/Views/CManualInspectionUiContract.cs:292 |
 | 28 | Test | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 29 | init.RaiseEvent | unresolved | None |
 | 29 | new RoutedEventArgs | unresolved | None |
@@ -242,7 +242,7 @@ flowchart TD
 
 ### MethodDeclaration `RunCumulativeScatterChecks` · L39–56
 
-[tests/ManualInspection/UiHarness/OffsetInitCases.cs:39–56](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/OffsetInitCases.cs#L39-L56)
+[tests/ManualInspection/UiHarness/OffsetInitCases.cs:39–56](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/UiHarness/OffsetInitCases.cs#L39-L56)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

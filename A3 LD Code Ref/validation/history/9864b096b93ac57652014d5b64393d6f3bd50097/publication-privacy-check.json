@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "sourceCommit": "9864b096b93ac57652014d5b64393d6f3bd50097",
+  "scannedSourceFiles": 721,
+  "highConfidenceFindings": [],
+  "privateWorkspacePathOccurrencesInDocsJson": [],
+  "patternScope": [
+    "github_token",
+    "private_key",
+    "aws_access_key",
+    "secret_config_value"
+  ],
+  "valuesPrinted": false,
+  "operationalData": "Current source Config/Data/CSV/bak tracked counts are zero; external records not imported",
+  "scope": "Bounded credential-pattern/source-metadata check; not exhaustive secret certification"
+}

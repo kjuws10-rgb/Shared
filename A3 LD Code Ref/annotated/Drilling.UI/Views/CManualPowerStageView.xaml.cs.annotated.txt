@@ -1,6 +1,6 @@
 A3 LD Code Ref · 문서용 전체 주석 해설본
 원본: Drilling.UI/Views/CManualPowerStageView.xaml.cs
-Commit: 9864b096b93ac57652014d5b64393d6f3bd50097
+Commit: c685e8bb1d4a6561222c2760cabffde8882a1e21
 각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
 
 // 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows;
@@ -27,164 +27,352 @@ L000011 | { ⟦EOL⟧
 L000012 |     private Window? _window; ⟦EOL⟧
 // 해설 L13: 선언·서명/매개변수·접근 조건입니다 · Button? Drilling.UI.Views.CManualPowerStageView._heldJog
 L000013 |     private Button? _heldJog; ⟦EOL⟧
-// 해설 L14: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.CManualPowerStagePanel? Drilling.UI.Views.CManualPowerStageView.Panel
-L000014 |     private CManualPowerStagePanel? Panel => DataContext as CManualPowerStagePanel; ⟦EOL⟧
-// 해설 L15: 함수·델리게이트 또는 객체 생성자를 호출합니다: InitializeComponent()
-L000015 |     public CManualPowerStageView() => InitializeComponent(); ⟦EOL⟧
-L000016 |  ⟦EOL⟧
-// 해설 L17: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualPowerStageView.ViewLoaded(object, RoutedEventArgs)
-L000017 |     private void ViewLoaded(object sender, RoutedEventArgs e) ⟦EOL⟧
-// 해설 L18: 구문 블록 경계입니다 · 소속 ViewLoaded.
-L000018 |     { ⟦EOL⟧
-// 해설 L19: 값을 대상에 대입합니다: _window = Window.GetWindow(this) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)
-L000019 |         _window = Window.GetWindow(this); ⟦EOL⟧
-// 해설 L20: 복합 대입 또는 이벤트 구독/해지 표현입니다: _window.Deactivated += WindowDeactivated / 조건에 따라 분기합니다: if (_window is not null)
-L000020 |         if (_window is not null) _window.Deactivated += WindowDeactivated; ⟦EOL⟧
-// 해설 L21: 함수·델리게이트 또는 객체 생성자를 호출합니다: .SetViewActive(this, IsVisible)
-L000021 |         Panel?.SetViewActive(this, IsVisible); ⟦EOL⟧
-// 해설 L22: 구문 블록 경계입니다 · 소속 ViewLoaded.
-L000022 |     } ⟦EOL⟧
-// 해설 L23: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualPowerStageView.ViewUnloaded(object, RoutedEventArgs)
-L000023 |     private void ViewUnloaded(object sender, RoutedEventArgs e) ⟦EOL⟧
-// 해설 L24: 구문 블록 경계입니다 · 소속 ViewUnloaded.
-L000024 |     { ⟦EOL⟧
-// 해설 L25: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000025 |         // Releasing a held JOG stops it. Tab/view lifetime alone must not cancel ⟦EOL⟧
-// 해설 L26: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000026 |         // an accepted ABS/REL move or deactivate a visible sibling's shared panel. ⟦EOL⟧
-// 해설 L27: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReleaseJog() / 함수·델리게이트 또는 객체 생성자를 호출합니다: .SetViewActive(this, false)
-L000027 |         ReleaseJog(); Panel?.SetViewActive(this, false); ⟦EOL⟧
-// 해설 L28: 복합 대입 또는 이벤트 구독/해지 표현입니다: _window.Deactivated -= WindowDeactivated / 조건에 따라 분기합니다: if (_window is not null)
-L000028 |         if (_window is not null) _window.Deactivated -= WindowDeactivated; ⟦EOL⟧
-// 해설 L29: 값을 대상에 대입합니다: _window = null
-L000029 |         _window = null; ⟦EOL⟧
-// 해설 L30: 구문 블록 경계입니다 · 소속 ViewUnloaded.
-L000030 |     } ⟦EOL⟧
-// 해설 L31: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualPowerStageView.ViewVisibilityChanged(object, DependencyPropertyChangedEventArgs)
-L000031 |     private void ViewVisibilityChanged(object sender, DependencyPropertyChangedEventArgs e) ⟦EOL⟧
-// 해설 L32: 구문 블록 경계입니다 · 소속 ViewVisibilityChanged.
-L000032 |     { ⟦EOL⟧
-// 해설 L33: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReleaseJog() / 조건에 따라 분기합니다: if (!IsVisible)
-L000033 |         if (!IsVisible) ReleaseJog(); ⟦EOL⟧
-// 해설 L34: 함수·델리게이트 또는 객체 생성자를 호출합니다: .SetViewActive(this, IsLoaded && IsVisible)
-L000034 |         Panel?.SetViewActive(this, IsLoaded && IsVisible); ⟦EOL⟧
-// 해설 L35: 구문 블록 경계입니다 · 소속 ViewVisibilityChanged.
-L000035 |     } ⟦EOL⟧
-// 해설 L36: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualPowerStageView.ViewDataContextChanged(object, DependencyPropertyChangedEventArgs)
-L000036 |     private void ViewDataContextChanged(object sender, DependencyPropertyChangedEventArgs e) ⟦EOL⟧
-// 해설 L37: 구문 블록 경계입니다 · 소속 ViewDataContextChanged.
-L000037 |     { ⟦EOL⟧
-// 해설 L38: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReleaseJog()
-L000038 |         ReleaseJog(); ⟦EOL⟧
-// 해설 L39: 함수·델리게이트 또는 객체 생성자를 호출합니다: .SetViewActive(this, false)
-L000039 |         (e.OldValue as CManualPowerStagePanel)?.SetViewActive(this, false); ⟦EOL⟧
-// 해설 L40: 함수·델리게이트 또는 객체 생성자를 호출합니다: .SetViewActive(this, IsLoaded && IsVisible)
-L000040 |         Panel?.SetViewActive(this, IsLoaded && IsVisible); ⟦EOL⟧
-// 해설 L41: 구문 블록 경계입니다 · 소속 ViewDataContextChanged.
-L000041 |     } ⟦EOL⟧
-// 해설 L42: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReleaseJog()
-L000042 |     private void WindowDeactivated(object? sender, EventArgs e) => ReleaseJog(); ⟦EOL⟧
-L000043 |  ⟦EOL⟧
-// 해설 L44: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualPowerStageView.OpenPositionInput(object, RoutedEventArgs)
-L000044 |     private void OpenPositionInput(object sender, RoutedEventArgs e) ⟦EOL⟧
-// 해설 L45: 구문 블록 경계입니다 · 소속 OpenPositionInput.
+// 해설 L14: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.CManualPowerStagePanel? Drilling.UI.Views.CManualPowerStageView._heldJogPanel
+L000014 |     private CManualPowerStagePanel? _heldJogPanel; ⟦EOL⟧
+// 해설 L15: 선언·서명/매개변수·접근 조건입니다 · Button? Drilling.UI.Views.CManualPowerStageView._stepMouseButton
+L000015 |     private Button? _stepMouseButton; ⟦EOL⟧
+// 해설 L16: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.CManualPowerStagePanel? Drilling.UI.Views.CManualPowerStageView._stepMousePanel
+L000016 |     private CManualPowerStagePanel? _stepMousePanel; ⟦EOL⟧
+// 해설 L17: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualPowerStageView._stepMouseReleased
+L000017 |     private bool _stepMouseReleased; ⟦EOL⟧
+// 해설 L18: 선언·서명/매개변수·접근 조건입니다 · Button? Drilling.UI.Views.CManualPowerStageView._stepKeyButton
+L000018 |     private Button? _stepKeyButton; ⟦EOL⟧
+// 해설 L19: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.CManualPowerStagePanel? Drilling.UI.Views.CManualPowerStageView._stepKeyPanel
+L000019 |     private CManualPowerStagePanel? _stepKeyPanel; ⟦EOL⟧
+// 해설 L20: 선언·서명/매개변수·접근 조건입니다 · Key? Drilling.UI.Views.CManualPowerStageView._stepKey
+L000020 |     private Key? _stepKey; ⟦EOL⟧
+// 해설 L21: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.Views.CManualPowerStageView._stepInputGeneration
+L000021 |     private int _stepInputGeneration; ⟦EOL⟧
+// 해설 L22: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualPowerStageView._stepMoveInFlight
+L000022 |     private bool _stepMoveInFlight; ⟦EOL⟧
+// 해설 L23: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.CManualPowerStagePanel? Drilling.UI.Views.CManualPowerStageView.Panel
+L000023 |     private CManualPowerStagePanel? Panel => DataContext as CManualPowerStagePanel; ⟦EOL⟧
+// 해설 L24: 함수·델리게이트 또는 객체 생성자를 호출합니다: InitializeComponent()
+L000024 |     public CManualPowerStageView() => InitializeComponent(); ⟦EOL⟧
+L000025 |  ⟦EOL⟧
+// 해설 L26: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualPowerStageView.ViewLoaded(object, RoutedEventArgs)
+L000026 |     private void ViewLoaded(object sender, RoutedEventArgs e) ⟦EOL⟧
+// 해설 L27: 구문 블록 경계입니다 · 소속 ViewLoaded.
+L000027 |     { ⟦EOL⟧
+// 해설 L28: 값을 대상에 대입합니다: _window = Window.GetWindow(this) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)
+L000028 |         _window = Window.GetWindow(this); ⟦EOL⟧
+// 해설 L29: 복합 대입 또는 이벤트 구독/해지 표현입니다: _window.Deactivated += WindowDeactivated / 조건에 따라 분기합니다: if (_window is not null)
+L000029 |         if (_window is not null) _window.Deactivated += WindowDeactivated; ⟦EOL⟧
+// 해설 L30: 함수·델리게이트 또는 객체 생성자를 호출합니다: .SetViewActive(this, IsVisible)
+L000030 |         Panel?.SetViewActive(this, IsVisible); ⟦EOL⟧
+// 해설 L31: 구문 블록 경계입니다 · 소속 ViewLoaded.
+L000031 |     } ⟦EOL⟧
+// 해설 L32: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualPowerStageView.ViewUnloaded(object, RoutedEventArgs)
+L000032 |     private void ViewUnloaded(object sender, RoutedEventArgs e) ⟦EOL⟧
+// 해설 L33: 구문 블록 경계입니다 · 소속 ViewUnloaded.
+L000033 |     { ⟦EOL⟧
+// 해설 L34: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000034 |         // @보호 [스테이지이동] 정리 - 입력 해제는 누름 JOG만 멈추고 이미 수락한 위치 이동은 유지한다. ⟦EOL⟧
+// 해설 L35: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReleaseJog() / 함수·델리게이트 또는 객체 생성자를 호출합니다: CancelPendingStepInput() / 함수·델리게이트 또는 객체 생성자를 호출합니다: .SetViewActive(this, false)
+L000035 |         ReleaseJog(); CancelPendingStepInput(); Panel?.SetViewActive(this, false); ⟦EOL⟧
+// 해설 L36: 복합 대입 또는 이벤트 구독/해지 표현입니다: _window.Deactivated -= WindowDeactivated / 조건에 따라 분기합니다: if (_window is not null)
+L000036 |         if (_window is not null) _window.Deactivated -= WindowDeactivated; ⟦EOL⟧
+// 해설 L37: 값을 대상에 대입합니다: _window = null
+L000037 |         _window = null; ⟦EOL⟧
+// 해설 L38: 구문 블록 경계입니다 · 소속 ViewUnloaded.
+L000038 |     } ⟦EOL⟧
+// 해설 L39: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualPowerStageView.ViewVisibilityChanged(object, DependencyPropertyChangedEventArgs)
+L000039 |     private void ViewVisibilityChanged(object sender, DependencyPropertyChangedEventArgs e) ⟦EOL⟧
+// 해설 L40: 구문 블록 경계입니다 · 소속 ViewVisibilityChanged.
+L000040 |     { ⟦EOL⟧
+// 해설 L41: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReleaseJog() / 함수·델리게이트 또는 객체 생성자를 호출합니다: CancelPendingStepInput() / 조건에 따라 분기합니다: if (!IsVisible)
+L000041 |         if (!IsVisible) { ReleaseJog(); CancelPendingStepInput(); } ⟦EOL⟧
+// 해설 L42: 함수·델리게이트 또는 객체 생성자를 호출합니다: .SetViewActive(this, IsLoaded && IsVisible)
+L000042 |         Panel?.SetViewActive(this, IsLoaded && IsVisible); ⟦EOL⟧
+// 해설 L43: 구문 블록 경계입니다 · 소속 ViewVisibilityChanged.
+L000043 |     } ⟦EOL⟧
+// 해설 L44: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualPowerStageView.ViewDataContextChanged(object, DependencyPropertyChangedEventArgs)
+L000044 |     private void ViewDataContextChanged(object sender, DependencyPropertyChangedEventArgs e) ⟦EOL⟧
+// 해설 L45: 구문 블록 경계입니다 · 소속 ViewDataContextChanged.
 L000045 |     { ⟦EOL⟧
-// 해설 L46: 조건에 따라 분기합니다: if (sender is not Button { DataContext: CManualPowerStageAxis axis } button || Panel is not { CanEdit: true }) / 호출자에게 값 또는 제어를 반환합니다: return;
-L000046 |         if (sender is not Button { DataContext: CManualPowerStageAxis axis } button || Panel is not { CanEdit: true }) return; ⟦EOL⟧
-// 해설 L47: 함수·델리게이트 또는 객체 생성자를 호출합니다: .ToString() / 지역 변수를 선언합니다: var tag = button.Tag?.ToString(); / 변수의 초기값을 지정합니다: tag = button.Tag?.ToString()
-L000047 |         var tag = button.Tag?.ToString(); ⟦EOL⟧
-// 해설 L48: 지역 변수를 선언합니다: var relative = tag is "REL" or "REL_SPEED"; / 변수의 초기값을 지정합니다: relative = tag is "REL" or "REL_SPEED"
-L000048 |         var relative = tag is "REL" or "REL_SPEED"; ⟦EOL⟧
-// 해설 L49: 지역 변수를 선언합니다: var speed = tag is "ABS_SPEED" or "REL_SPEED"; / 변수의 초기값을 지정합니다: speed = tag is "ABS_SPEED" or "REL_SPEED"
-L000049 |         var speed = tag is "ABS_SPEED" or "REL_SPEED"; ⟦EOL⟧
-// 해설 L50: 조건에 따라 결과식을 선택합니다: speed ? (relative ? axis.RelativeSpeed : axis.AbsoluteSpeed) : (relative ? axis.Relative : axis.Absolute) / 조건에 따라 결과식을 선택합니다: relative ? axis.RelativeSpeed : axis.AbsoluteSpeed / 조건에 따라 결과식을 선택합니다: relative ? axis.Relative : axis.Absolute / 지역 변수를 선언합니다: var current = speed ? (relative ? axis.RelativeSpeed : axis.AbsoluteSpeed) : (relative ? axis.Relative : axis.Absolute); / 변수의 초기값을 지정합니다: current = speed ? (relative ? axis.RelativeSpeed : axis.AbsoluteSpeed) : (relative ? axis.Relative : axis.Absolute)
-L000050 |         var current = speed ? (relative ? axis.RelativeSpeed : axis.AbsoluteSpeed) : (relative ? axis.Relative : axis.Absolute); ⟦EOL⟧
-// 해설 L51: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CValueInputDialog($"{axis.Name} {(relative ? "REL" : "ABS")} {(speed ? "Speed (mm/sec)" : "(mm)")}", current, EN_RECIPE_DATA_TYPE.Double, speed ? double.Epsilon : -double.MaxValue, double.MaxValue) { Owner = Window.G… / 조건에 따라 결과식을 선택합니다: relative ? "REL" : "ABS" / 조건에 따라 결과식을 선택합니다: speed ? "Speed (mm/sec)" : "(mm)" / 지역 변수를 선언합니다: var dialog = new CValueInputDialog($"{axis.Name} {(relative ? "REL" : "ABS")} {(speed ? "Speed (mm/sec)" : "(mm)")}", current, EN_RECIPE_DATA_TYPE.Double, speed ? double.Epsi
-L000051 |         var dialog = new CValueInputDialog($"{axis.Name} {(relative ? "REL" : "ABS")} {(speed ? "Speed (mm/sec)" : "(mm)")}", ⟦EOL⟧
-// 해설 L52: 조건에 따라 결과식을 선택합니다: speed ? double.Epsilon : -double.MaxValue
-L000052 |             current, EN_RECIPE_DATA_TYPE.Double, speed ? double.Epsilon : -double.MaxValue, double.MaxValue) ⟦EOL⟧
-// 해설 L53: 값을 대상에 대입합니다: Owner = Window.GetWindow(this) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)
-L000053 |         { Owner = Window.GetWindow(this) }; ⟦EOL⟧
-// 해설 L54: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 조건에 따라 분기합니다: if (dialog.ShowDialog() != true || Panel?.CanEdit != true) / 호출자에게 값 또는 제어를 반환합니다: return;
-L000054 |         if (dialog.ShowDialog() != true || Panel?.CanEdit != true) return; ⟦EOL⟧
-// 해설 L55: 조건에 따라 분기합니다: if (speed)
-L000055 |         if (speed) ⟦EOL⟧
-// 해설 L56: 구문 블록 경계입니다 · 소속 OpenPositionInput.
-L000056 |         { ⟦EOL⟧
-// 해설 L57: 값을 대상에 대입합니다: axis.RelativeSpeed = dialog.ResultValue / 값을 대상에 대입합니다: axis.AbsoluteSpeed = dialog.ResultValue / 앞 조건이 거짓인 경로입니다: else / 조건에 따라 분기합니다: if (relative)
-L000057 |             if (relative) axis.RelativeSpeed = dialog.ResultValue; else axis.AbsoluteSpeed = dialog.ResultValue; ⟦EOL⟧
-// 해설 L58: 구문 블록 경계입니다 · 소속 OpenPositionInput.
-L000058 |         } ⟦EOL⟧
-// 해설 L59: 값을 대상에 대입합니다: axis.Relative = dialog.ResultValue / 값을 대상에 대입합니다: axis.Absolute = dialog.ResultValue / 앞 조건이 거짓인 경로입니다: else / 조건에 따라 분기합니다: if (relative)
-L000059 |         else if (relative) axis.Relative = dialog.ResultValue; else axis.Absolute = dialog.ResultValue; ⟦EOL⟧
-// 해설 L60: 구문 블록 경계입니다 · 소속 OpenPositionInput.
-L000060 |     } ⟦EOL⟧
-L000061 |  ⟦EOL⟧
-// 해설 L62: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualPowerStageView.JogMouseDown(object, MouseButtonEventArgs)
-L000062 |     private void JogMouseDown(object sender, MouseButtonEventArgs e) ⟦EOL⟧
-// 해설 L63: 구문 블록 경계입니다 · 소속 JogMouseDown.
-L000063 |     { ⟦EOL⟧
-// 해설 L64: 값을 대상에 대입합니다: e.Handled = true
-L000064 |         e.Handled = true; ⟦EOL⟧
-// 해설 L65: 조건에 따라 분기합니다: if (sender is not Button button || _heldJog is not null || Panel?.CanJog != true) / 호출자에게 값 또는 제어를 반환합니다: return;
-L000065 |         if (sender is not Button button || _heldJog is not null || Panel?.CanJog != true) return; ⟦EOL⟧
-// 해설 L66: 함수·델리게이트 또는 객체 생성자를 호출합니다: button.Focus()
-L000066 |         button.Focus(); ⟦EOL⟧
-// 해설 L67: 함수·델리게이트 또는 객체 생성자를 호출합니다: button.CaptureMouse() / 조건에 따라 분기합니다: if (!button.CaptureMouse()) / 호출자에게 값 또는 제어를 반환합니다: return;
-L000067 |         if (!button.CaptureMouse()) return; ⟦EOL⟧
-// 해설 L68: 값을 대상에 대입합니다: _heldJog = button
-L000068 |         _heldJog = button; ⟦EOL⟧
-// 해설 L69: 함수·델리게이트 또는 객체 생성자를 호출합니다: Panel.StartJog(button.Tag?.ToString() ?? "") / 함수·델리게이트 또는 객체 생성자를 호출합니다: .ToString() / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReleaseJog() / 조건에 따라 분기합니다: if (Panel.StartJog(button.Tag?.ToString() ?? "") != true)
-L000069 |         if (Panel.StartJog(button.Tag?.ToString() ?? "") != true) ReleaseJog(); ⟦EOL⟧
-// 해설 L70: 구문 블록 경계입니다 · 소속 JogMouseDown.
-L000070 |     } ⟦EOL⟧
-// 해설 L71: 값을 대상에 대입합니다: e.Handled = true / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReleaseJog()
-L000071 |     private void JogMouseUp(object sender, MouseButtonEventArgs e) { e.Handled = true; ReleaseJog(); } ⟦EOL⟧
-// 해설 L72: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReleaseJog()
-L000072 |     private void JogLostCapture(object sender, MouseEventArgs e) => ReleaseJog(); ⟦EOL⟧
-// 해설 L73: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualPowerStageView.JogKeyDown(object, KeyEventArgs)
-L000073 |     private void JogKeyDown(object sender, KeyEventArgs e) ⟦EOL⟧
-// 해설 L74: 구문 블록 경계입니다 · 소속 JogKeyDown.
-L000074 |     { ⟦EOL⟧
-// 해설 L75: 조건에 따라 분기합니다: if (e.Key is not (Key.Space or Key.Enter)) / 호출자에게 값 또는 제어를 반환합니다: return;
-L000075 |         if (e.Key is not (Key.Space or Key.Enter)) return; ⟦EOL⟧
-// 해설 L76: 값을 대상에 대입합니다: e.Handled = true
-L000076 |         e.Handled = true; ⟦EOL⟧
-// 해설 L77: 조건에 따라 분기합니다: if (e.IsRepeat || _heldJog is not null || sender is not Button button || Panel?.CanJog != true) / 호출자에게 값 또는 제어를 반환합니다: return;
-L000077 |         if (e.IsRepeat || _heldJog is not null || sender is not Button button || Panel?.CanJog != true) return; ⟦EOL⟧
-// 해설 L78: 값을 대상에 대입합니다: _heldJog = button
-L000078 |         _heldJog = button; ⟦EOL⟧
-// 해설 L79: 함수·델리게이트 또는 객체 생성자를 호출합니다: Panel.StartJog(button.Tag?.ToString() ?? "") / 함수·델리게이트 또는 객체 생성자를 호출합니다: .ToString() / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReleaseJog() / 조건에 따라 분기합니다: if (Panel.StartJog(button.Tag?.ToString() ?? "") != true)
-L000079 |         if (Panel.StartJog(button.Tag?.ToString() ?? "") != true) ReleaseJog(); ⟦EOL⟧
-// 해설 L80: 구문 블록 경계입니다 · 소속 JogKeyDown.
-L000080 |     } ⟦EOL⟧
-// 해설 L81: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualPowerStageView.JogKeyUp(object, KeyEventArgs)
-L000081 |     private void JogKeyUp(object sender, KeyEventArgs e) ⟦EOL⟧
-// 해설 L82: 구문 블록 경계입니다 · 소속 JogKeyUp.
-L000082 |     { ⟦EOL⟧
-// 해설 L83: 조건에 따라 분기합니다: if (e.Key is not (Key.Space or Key.Enter)) / 호출자에게 값 또는 제어를 반환합니다: return;
-L000083 |         if (e.Key is not (Key.Space or Key.Enter)) return; ⟦EOL⟧
-// 해설 L84: 값을 대상에 대입합니다: e.Handled = true / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReleaseJog()
-L000084 |         e.Handled = true; ReleaseJog(); ⟦EOL⟧
-// 해설 L85: 구문 블록 경계입니다 · 소속 JogKeyUp.
-L000085 |     } ⟦EOL⟧
-// 해설 L86: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReleaseJog()
-L000086 |     private void JogLostKeyboardFocus(object sender, KeyboardFocusChangedEventArgs e) => ReleaseJog(); ⟦EOL⟧
-// 해설 L87: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualPowerStageView.ReleaseJog()
-L000087 |     private void ReleaseJog() ⟦EOL⟧
-// 해설 L88: 구문 블록 경계입니다 · 소속 ReleaseJog.
-L000088 |     { ⟦EOL⟧
-// 해설 L89: 지역 변수를 선언합니다: var button = _heldJog; / 변수의 초기값을 지정합니다: button = _heldJog
-L000089 |         var button = _heldJog; ⟦EOL⟧
-// 해설 L90: 조건에 따라 분기합니다: if (button is null) / 호출자에게 값 또는 제어를 반환합니다: return;
-L000090 |         if (button is null) return; ⟦EOL⟧
-// 해설 L91: 값을 대상에 대입합니다: _heldJog = null
-L000091 |         _heldJog = null; ⟦EOL⟧
-// 해설 L92: 함수·델리게이트 또는 객체 생성자를 호출합니다: .Stop()
-L000092 |         Panel?.Stop(); ⟦EOL⟧
-// 해설 L93: 함수·델리게이트 또는 객체 생성자를 호출합니다: button.ReleaseMouseCapture() / 조건에 따라 분기합니다: if (button.IsMouseCaptured)
-L000093 |         if (button.IsMouseCaptured) button.ReleaseMouseCapture(); ⟦EOL⟧
-// 해설 L94: 구문 블록 경계입니다 · 소속 ReleaseJog.
-L000094 |     } ⟦EOL⟧
-// 해설 L95: 구문 블록 경계입니다.
-L000095 | } ⟦EOL⟧
+// 해설 L46: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReleaseJog() / 함수·델리게이트 또는 객체 생성자를 호출합니다: CancelPendingStepInput()
+L000046 |         ReleaseJog(); CancelPendingStepInput(); ⟦EOL⟧
+// 해설 L47: 함수·델리게이트 또는 객체 생성자를 호출합니다: .SetViewActive(this, false)
+L000047 |         (e.OldValue as CManualPowerStagePanel)?.SetViewActive(this, false); ⟦EOL⟧
+// 해설 L48: 함수·델리게이트 또는 객체 생성자를 호출합니다: .SetViewActive(this, IsLoaded && IsVisible)
+L000048 |         Panel?.SetViewActive(this, IsLoaded && IsVisible); ⟦EOL⟧
+// 해설 L49: 구문 블록 경계입니다 · 소속 ViewDataContextChanged.
+L000049 |     } ⟦EOL⟧
+// 해설 L50: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReleaseJog() / 함수·델리게이트 또는 객체 생성자를 호출합니다: CancelPendingStepInput()
+L000050 |     private void WindowDeactivated(object? sender, EventArgs e) { ReleaseJog(); CancelPendingStepInput(); } ⟦EOL⟧
+L000051 |  ⟦EOL⟧
+// 해설 L52: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualPowerStageView.OpenPositionInput(object, RoutedEventArgs)
+L000052 |     private void OpenPositionInput(object sender, RoutedEventArgs e) ⟦EOL⟧
+// 해설 L53: 구문 블록 경계입니다 · 소속 OpenPositionInput.
+L000053 |     { ⟦EOL⟧
+// 해설 L54: 조건에 따라 분기합니다: if (sender is not Button { DataContext: CManualPowerStageAxis axis } button || Panel is not { CanEdit: true }) / 호출자에게 값 또는 제어를 반환합니다: return;
+L000054 |         if (sender is not Button { DataContext: CManualPowerStageAxis axis } button || Panel is not { CanEdit: true }) return; ⟦EOL⟧
+// 해설 L55: 함수·델리게이트 또는 객체 생성자를 호출합니다: .ToString() / 지역 변수를 선언합니다: var tag = button.Tag?.ToString(); / 변수의 초기값을 지정합니다: tag = button.Tag?.ToString()
+L000055 |         var tag = button.Tag?.ToString(); ⟦EOL⟧
+// 해설 L56: 지역 변수를 선언합니다: var relative = tag is "REL" or "REL_SPEED"; / 변수의 초기값을 지정합니다: relative = tag is "REL" or "REL_SPEED"
+L000056 |         var relative = tag is "REL" or "REL_SPEED"; ⟦EOL⟧
+// 해설 L57: 지역 변수를 선언합니다: var speed = tag is "ABS_SPEED" or "REL_SPEED"; / 변수의 초기값을 지정합니다: speed = tag is "ABS_SPEED" or "REL_SPEED"
+L000057 |         var speed = tag is "ABS_SPEED" or "REL_SPEED"; ⟦EOL⟧
+// 해설 L58: 조건에 따라 결과식을 선택합니다: speed ? (relative ? axis.RelativeSpeed : axis.AbsoluteSpeed) : (relative ? axis.Relative : axis.Absolute) / 조건에 따라 결과식을 선택합니다: relative ? axis.RelativeSpeed : axis.AbsoluteSpeed / 조건에 따라 결과식을 선택합니다: relative ? axis.Relative : axis.Absolute / 지역 변수를 선언합니다: var current = speed ? (relative ? axis.RelativeSpeed : axis.AbsoluteSpeed) : (relative ? axis.Relative : axis.Absolute); / 변수의 초기값을 지정합니다: current = speed ? (relative ? axis.RelativeSpeed : axis.AbsoluteSpeed) : (relative ? axis.Relative : axis.Absolute)
+L000058 |         var current = speed ? (relative ? axis.RelativeSpeed : axis.AbsoluteSpeed) : (relative ? axis.Relative : axis.Absolute); ⟦EOL⟧
+// 해설 L59: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CValueInputDialog($"{axis.Name} {(relative ? "REL" : "ABS")} {(speed ? "Speed (mm/sec)" : "(mm)")}", current, EN_RECIPE_DATA_TYPE.Double, speed ? double.Epsilon : -double.MaxValue, double.MaxValue) { Owner = Window.G… / 조건에 따라 결과식을 선택합니다: relative ? "REL" : "ABS" / 조건에 따라 결과식을 선택합니다: speed ? "Speed (mm/sec)" : "(mm)" / 지역 변수를 선언합니다: var dialog = new CValueInputDialog($"{axis.Name} {(relative ? "REL" : "ABS")} {(speed ? "Speed (mm/sec)" : "(mm)")}", current, EN_RECIPE_DATA_TYPE.Double, speed ? double.Epsi
+L000059 |         var dialog = new CValueInputDialog($"{axis.Name} {(relative ? "REL" : "ABS")} {(speed ? "Speed (mm/sec)" : "(mm)")}", ⟦EOL⟧
+// 해설 L60: 조건에 따라 결과식을 선택합니다: speed ? double.Epsilon : -double.MaxValue
+L000060 |             current, EN_RECIPE_DATA_TYPE.Double, speed ? double.Epsilon : -double.MaxValue, double.MaxValue) ⟦EOL⟧
+// 해설 L61: 값을 대상에 대입합니다: Owner = Window.GetWindow(this) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)
+L000061 |         { Owner = Window.GetWindow(this) }; ⟦EOL⟧
+// 해설 L62: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 조건에 따라 분기합니다: if (dialog.ShowDialog() != true || Panel?.CanEdit != true) / 호출자에게 값 또는 제어를 반환합니다: return;
+L000062 |         if (dialog.ShowDialog() != true || Panel?.CanEdit != true) return; ⟦EOL⟧
+// 해설 L63: 조건에 따라 분기합니다: if (speed)
+L000063 |         if (speed) ⟦EOL⟧
+// 해설 L64: 구문 블록 경계입니다 · 소속 OpenPositionInput.
+L000064 |         { ⟦EOL⟧
+// 해설 L65: 값을 대상에 대입합니다: axis.RelativeSpeed = dialog.ResultValue / 값을 대상에 대입합니다: axis.AbsoluteSpeed = dialog.ResultValue / 앞 조건이 거짓인 경로입니다: else / 조건에 따라 분기합니다: if (relative)
+L000065 |             if (relative) axis.RelativeSpeed = dialog.ResultValue; else axis.AbsoluteSpeed = dialog.ResultValue; ⟦EOL⟧
+// 해설 L66: 구문 블록 경계입니다 · 소속 OpenPositionInput.
+L000066 |         } ⟦EOL⟧
+// 해설 L67: 값을 대상에 대입합니다: axis.Relative = dialog.ResultValue / 값을 대상에 대입합니다: axis.Absolute = dialog.ResultValue / 앞 조건이 거짓인 경로입니다: else / 조건에 따라 분기합니다: if (relative)
+L000067 |         else if (relative) axis.Relative = dialog.ResultValue; else axis.Absolute = dialog.ResultValue; ⟦EOL⟧
+// 해설 L68: 구문 블록 경계입니다 · 소속 OpenPositionInput.
+L000068 |     } ⟦EOL⟧
+L000069 |  ⟦EOL⟧
+// 해설 L70: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualPowerStageView.JogMouseDown(object, MouseButtonEventArgs)
+L000070 |     private void JogMouseDown(object sender, MouseButtonEventArgs e) ⟦EOL⟧
+// 해설 L71: 구문 블록 경계입니다 · 소속 JogMouseDown.
+L000071 |     { ⟦EOL⟧
+// 해설 L72: 조건에 따라 분기합니다: if (sender is not Button button || Panel is not { CanJog: true } panel || _heldJog is not null || _stepMoveInFlight)
+L000072 |         if (sender is not Button button || Panel is not { CanJog: true } panel || _heldJog is not null || _stepMoveInFlight) ⟦EOL⟧
+// 해설 L73: 값을 대상에 대입합니다: e.Handled = true / 호출자에게 값 또는 제어를 반환합니다: return;
+L000073 |         { e.Handled = true; return; } ⟦EOL⟧
+// 해설 L74: 조건에 따라 분기합니다: if (panel.IsStepJogEnabled)
+L000074 |         if (panel.IsStepJogEnabled) ⟦EOL⟧
+// 해설 L75: 구문 블록 경계입니다 · 소속 JogMouseDown.
+L000075 |         { ⟦EOL⟧
+// 해설 L76: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000076 |             // Button owns release-inside/capture semantics; no move is accepted on mouse-down. ⟦EOL⟧
+// 해설 L77: 함수·델리게이트 또는 객체 생성자를 호출합니다: button.Focus()
+L000077 |             button.Focus(); ⟦EOL⟧
+// 해설 L78: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(Panel, panel) / 조건에 따라 분기합니다: if (!ReferenceEquals(Panel, panel) || !panel.IsStepJogEnabled || !panel.CanJog)
+L000078 |             if (!ReferenceEquals(Panel, panel) || !panel.IsStepJogEnabled || !panel.CanJog) ⟦EOL⟧
+// 해설 L79: 값을 대상에 대입합니다: e.Handled = true / 호출자에게 값 또는 제어를 반환합니다: return;
+L000079 |             { e.Handled = true; return; } ⟦EOL⟧
+// 해설 L80: 함수·델리게이트 또는 객체 생성자를 호출합니다: CancelPendingStepInput()
+L000080 |             CancelPendingStepInput(); ⟦EOL⟧
+// 해설 L81: 값을 대상에 대입합니다: _stepInputGeneration = panel.JogInputGeneration
+L000081 |             _stepInputGeneration = panel.JogInputGeneration; ⟦EOL⟧
+// 해설 L82: 값을 대상에 대입합니다: _stepMouseButton = button / 값을 대상에 대입합니다: _stepMousePanel = panel / 값을 대상에 대입합니다: _stepMouseReleased = false
+L000082 |             _stepMouseButton = button; _stepMousePanel = panel; _stepMouseReleased = false; ⟦EOL⟧
+// 해설 L83: 호출자에게 값 또는 제어를 반환합니다: return;
+L000083 |             return; ⟦EOL⟧
+// 해설 L84: 구문 블록 경계입니다 · 소속 JogMouseDown.
+L000084 |         } ⟦EOL⟧
+// 해설 L85: 값을 대상에 대입합니다: e.Handled = true
+L000085 |         e.Handled = true; ⟦EOL⟧
+// 해설 L86: 함수·델리게이트 또는 객체 생성자를 호출합니다: button.Focus()
+L000086 |         button.Focus(); ⟦EOL⟧
+// 해설 L87: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(Panel, panel) / 조건에 따라 분기합니다: if (!ReferenceEquals(Panel, panel) || panel.IsStepJogEnabled || !panel.CanJog) / 호출자에게 값 또는 제어를 반환합니다: return;
+L000087 |         if (!ReferenceEquals(Panel, panel) || panel.IsStepJogEnabled || !panel.CanJog) return; ⟦EOL⟧
+// 해설 L88: 함수·델리게이트 또는 객체 생성자를 호출합니다: button.CaptureMouse() / 조건에 따라 분기합니다: if (!button.CaptureMouse()) / 호출자에게 값 또는 제어를 반환합니다: return;
+L000088 |         if (!button.CaptureMouse()) return; ⟦EOL⟧
+// 해설 L89: 값을 대상에 대입합니다: _heldJog = button / 값을 대상에 대입합니다: _heldJogPanel = panel
+L000089 |         _heldJog = button; _heldJogPanel = panel; ⟦EOL⟧
+// 해설 L90: 함수·델리게이트 또는 객체 생성자를 호출합니다: panel.StartJog(button.Tag?.ToString() ?? "") / 함수·델리게이트 또는 객체 생성자를 호출합니다: .ToString() / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReleaseJog() / 조건에 따라 분기합니다: if (!panel.StartJog(button.Tag?.ToString() ?? ""))
+L000090 |         if (!panel.StartJog(button.Tag?.ToString() ?? "")) ReleaseJog(); ⟦EOL⟧
+// 해설 L91: 구문 블록 경계입니다 · 소속 JogMouseDown.
+L000091 |     } ⟦EOL⟧
+// 해설 L92: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualPowerStageView.JogMouseUp(object, MouseButtonEventArgs)
+L000092 |     private void JogMouseUp(object sender, MouseButtonEventArgs e) ⟦EOL⟧
+// 해설 L93: 구문 블록 경계입니다 · 소속 JogMouseUp.
+L000093 |     { ⟦EOL⟧
+// 해설 L94: 값을 대상에 대입합니다: e.Handled = true / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReleaseJog() / 조건에 따라 분기합니다: if (_heldJog is not null) / 호출자에게 값 또는 제어를 반환합니다: return;
+L000094 |         if (_heldJog is not null) { e.Handled = true; ReleaseJog(); return; } ⟦EOL⟧
+// 해설 L95: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(sender, _stepMouseButton) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(Panel, _stepMousePanel) / 조건에 따라 분기합니다: if (ReferenceEquals(sender, _stepMouseButton) && ReferenceEquals(Panel, _stepMousePanel) && Panel?.IsStepJogEnabled == true)
+L000095 |         if (ReferenceEquals(sender, _stepMouseButton) && ReferenceEquals(Panel, _stepMousePanel) && Panel?.IsStepJogEnabled == true) ⟦EOL⟧
+// 해설 L96: 값을 대상에 대입합니다: _stepMouseReleased = true / 호출자에게 값 또는 제어를 반환합니다: return;
+L000096 |         { _stepMouseReleased = true; return; } ⟦EOL⟧
+// 해설 L97: 값을 대상에 대입합니다: e.Handled = true / 조건에 따라 분기합니다: if (Panel?.IsStepJogEnabled != true)
+L000097 |         if (Panel?.IsStepJogEnabled != true) e.Handled = true; ⟦EOL⟧
+// 해설 L98: 구문 블록 경계입니다 · 소속 JogMouseUp.
+L000098 |     } ⟦EOL⟧
+// 해설 L99: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualPowerStageView.JogLostCapture(object, MouseEventArgs)
+L000099 |     private void JogLostCapture(object sender, MouseEventArgs e) ⟦EOL⟧
+// 해설 L100: 구문 블록 경계입니다 · 소속 JogLostCapture.
+L000100 |     { ⟦EOL⟧
+// 해설 L101: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReleaseJog()
+L000101 |         ReleaseJog(); ⟦EOL⟧
+// 해설 L102: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000102 |         // WPF releases capture immediately before its normal Click. Keep only that completed press. ⟦EOL⟧
+// 해설 L103: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(sender, _stepMouseButton) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ClearStepMouseInput(false) / 조건에 따라 분기합니다: if (ReferenceEquals(sender, _stepMouseButton) && !_stepMouseReleased)
+L000103 |         if (ReferenceEquals(sender, _stepMouseButton) && !_stepMouseReleased) ClearStepMouseInput(false); ⟦EOL⟧
+// 해설 L104: 구문 블록 경계입니다 · 소속 JogLostCapture.
+L000104 |     } ⟦EOL⟧
+// 해설 L105: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualPowerStageView.JogKeyDown(object, KeyEventArgs)
+L000105 |     private void JogKeyDown(object sender, KeyEventArgs e) ⟦EOL⟧
+// 해설 L106: 구문 블록 경계입니다 · 소속 JogKeyDown.
+L000106 |     { ⟦EOL⟧
+// 해설 L107: 조건에 따라 분기합니다: if (e.Key is not (Key.Space or Key.Enter)) / 호출자에게 값 또는 제어를 반환합니다: return;
+L000107 |         if (e.Key is not (Key.Space or Key.Enter)) return; ⟦EOL⟧
+// 해설 L108: 값을 대상에 대입합니다: e.Handled = true
+L000108 |         e.Handled = true; ⟦EOL⟧
+// 해설 L109: 조건에 따라 분기합니다: if (e.IsRepeat || _heldJog is not null || _stepMoveInFlight || _stepKey is not null || sender is not Button button || Panel is not { CanJog: true } panel)
+L000109 |         if (e.IsRepeat || _heldJog is not null || _stepMoveInFlight || _stepKey is not null || ⟦EOL⟧
+// 해설 L110: 호출자에게 값 또는 제어를 반환합니다: return;
+L000110 |             sender is not Button button || Panel is not { CanJog: true } panel) return; ⟦EOL⟧
+// 해설 L111: 조건에 따라 분기합니다: if (panel.IsStepJogEnabled)
+L000111 |         if (panel.IsStepJogEnabled) ⟦EOL⟧
+// 해설 L112: 구문 블록 경계입니다 · 소속 JogKeyDown.
+L000112 |         { ⟦EOL⟧
+// 해설 L113: 함수·델리게이트 또는 객체 생성자를 호출합니다: ClearStepMouseInput(true)
+L000113 |             ClearStepMouseInput(true); ⟦EOL⟧
+// 해설 L114: 값을 대상에 대입합니다: _stepInputGeneration = panel.JogInputGeneration
+L000114 |             _stepInputGeneration = panel.JogInputGeneration; ⟦EOL⟧
+// 해설 L115: 값을 대상에 대입합니다: _stepKeyButton = button / 값을 대상에 대입합니다: _stepKeyPanel = panel / 값을 대상에 대입합니다: _stepKey = e.Key
+L000115 |             _stepKeyButton = button; _stepKeyPanel = panel; _stepKey = e.Key; ⟦EOL⟧
+// 해설 L116: 호출자에게 값 또는 제어를 반환합니다: return;
+L000116 |             return; ⟦EOL⟧
+// 해설 L117: 구문 블록 경계입니다 · 소속 JogKeyDown.
+L000117 |         } ⟦EOL⟧
+// 해설 L118: 값을 대상에 대입합니다: _heldJog = button / 값을 대상에 대입합니다: _heldJogPanel = panel
+L000118 |         _heldJog = button; _heldJogPanel = panel; ⟦EOL⟧
+// 해설 L119: 함수·델리게이트 또는 객체 생성자를 호출합니다: panel.StartJog(button.Tag?.ToString() ?? "") / 함수·델리게이트 또는 객체 생성자를 호출합니다: .ToString() / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReleaseJog() / 조건에 따라 분기합니다: if (!panel.StartJog(button.Tag?.ToString() ?? ""))
+L000119 |         if (!panel.StartJog(button.Tag?.ToString() ?? "")) ReleaseJog(); ⟦EOL⟧
+// 해설 L120: 구문 블록 경계입니다 · 소속 JogKeyDown.
+L000120 |     } ⟦EOL⟧
+// 해설 L121: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualPowerStageView.JogKeyUp(object, KeyEventArgs)
+L000121 |     private void JogKeyUp(object sender, KeyEventArgs e) ⟦EOL⟧
+// 해설 L122: 구문 블록 경계입니다 · 소속 JogKeyUp.
+L000122 |     { ⟦EOL⟧
+// 해설 L123: 조건에 따라 분기합니다: if (e.Key is not (Key.Space or Key.Enter)) / 호출자에게 값 또는 제어를 반환합니다: return;
+L000123 |         if (e.Key is not (Key.Space or Key.Enter)) return; ⟦EOL⟧
+// 해설 L124: 값을 대상에 대입합니다: e.Handled = true
+L000124 |         e.Handled = true; ⟦EOL⟧
+// 해설 L125: 조건에 따라 분기합니다: if (_stepKey is not null)
+L000125 |         if (_stepKey is not null) ⟦EOL⟧
+// 해설 L126: 구문 블록 경계입니다 · 소속 JogKeyUp.
+L000126 |         { ⟦EOL⟧
+// 해설 L127: 지역 변수를 선언합니다: var button = _stepKeyButton; / 변수의 초기값을 지정합니다: button = _stepKeyButton
+L000127 |             var button = _stepKeyButton; ⟦EOL⟧
+// 해설 L128: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(sender, button) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(Panel, _stepKeyPanel) / 지역 변수를 선언합니다: var activate = e.Key == _stepKey && ReferenceEquals(sender, button) && ReferenceEquals(Panel, _stepKeyPanel) && Panel is { IsStepJogEnabled: true } panel && panel.JogInputGeneration == _stepInputGeneration; / 변수의 초기값을 지정합니다: activate = e.Key == _stepKey && ReferenceEquals(sender, button) && ReferenceEquals(Panel, _stepKeyPanel) && Panel is { IsStepJogEnabled: true } panel && panel.JogInputGenera
+L000128 |             var activate = e.Key == _stepKey && ReferenceEquals(sender, button) && ReferenceEquals(Panel, _stepKeyPanel) ⟦EOL⟧
+// 해설 L129: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualPowerStageView.JogKeyUp(object, KeyEventArgs)
+L000129 |                 && Panel is { IsStepJogEnabled: true } panel && panel.JogInputGeneration == _stepInputGeneration; ⟦EOL⟧
+// 해설 L130: 조건에 따라 분기합니다: if (e.Key != _stepKey) / 호출자에게 값 또는 제어를 반환합니다: return;
+L000130 |             if (e.Key != _stepKey) return; ⟦EOL⟧
+// 해설 L131: 함수·델리게이트 또는 객체 생성자를 호출합니다: ClearStepKeyInput()
+L000131 |             ClearStepKeyInput(); ⟦EOL⟧
+// 해설 L132: 함수·델리게이트 또는 객체 생성자를 호출합니다: button.RaiseEvent(new RoutedEventArgs(Button.ClickEvent, button)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new RoutedEventArgs(Button.ClickEvent, button) / 조건에 따라 분기합니다: if (activate && button is not null)
+L000132 |             if (activate && button is not null) button.RaiseEvent(new RoutedEventArgs(Button.ClickEvent, button)); ⟦EOL⟧
+// 해설 L133: 호출자에게 값 또는 제어를 반환합니다: return;
+L000133 |             return; ⟦EOL⟧
+// 해설 L134: 구문 블록 경계입니다 · 소속 JogKeyUp.
+L000134 |         } ⟦EOL⟧
+// 해설 L135: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReleaseJog()
+L000135 |         ReleaseJog(); ⟦EOL⟧
+// 해설 L136: 구문 블록 경계입니다 · 소속 JogKeyUp.
+L000136 |     } ⟦EOL⟧
+// 해설 L137: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualPowerStageView.JogClick(object, RoutedEventArgs)
+L000137 |     private async void JogClick(object sender, RoutedEventArgs e) ⟦EOL⟧
+// 해설 L138: 구문 블록 경계입니다 · 소속 JogClick.
+L000138 |     { ⟦EOL⟧
+// 해설 L139: 값을 대상에 대입합니다: e.Handled = true
+L000139 |         e.Handled = true; ⟦EOL⟧
+// 해설 L140: 조건에 따라 분기합니다: if (sender is not Button button || _heldJog is not null || _stepKey is not null || _stepMoveInFlight || Panel is not { IsStepJogEnabled: true, CanJog: true } panel)
+L000140 |         if (sender is not Button button || _heldJog is not null || _stepKey is not null || _stepMoveInFlight || ⟦EOL⟧
+// 해설 L141: 호출자에게 값 또는 제어를 반환합니다: return;
+L000141 |             Panel is not { IsStepJogEnabled: true, CanJog: true } panel) return; ⟦EOL⟧
+// 해설 L142: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(button, _stepMouseButton) / 조건에 따라 분기합니다: if (_stepMouseButton is not null && (!ReferenceEquals(button, _stepMouseButton) || !ReferenceEquals(panel, _stepMousePanel) || !_stepMouseReleased))
+L000142 |         if (_stepMouseButton is not null && (!ReferenceEquals(button, _stepMouseButton) || ⟦EOL⟧
+// 해설 L143: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(panel, _stepMousePanel) / 호출자에게 값 또는 제어를 반환합니다: return;
+L000143 |             !ReferenceEquals(panel, _stepMousePanel) || !_stepMouseReleased)) return; ⟦EOL⟧
+// 해설 L144: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000144 |         // @보호 [스테이지이동] 입력 - 누른 뒤 STOP이 들어온 클릭은 손을 떼도 실행하지 않는다. ⟦EOL⟧
+// 해설 L145: 조건에 따라 분기합니다: if (_stepMouseButton is not null && panel.JogInputGeneration != _stepInputGeneration)
+L000145 |         if (_stepMouseButton is not null && panel.JogInputGeneration != _stepInputGeneration) ⟦EOL⟧
+// 해설 L146: 구문 블록 경계입니다 · 소속 JogClick.
+L000146 |         { ⟦EOL⟧
+// 해설 L147: 함수·델리게이트 또는 객체 생성자를 호출합니다: ClearStepMouseInput(false)
+L000147 |             ClearStepMouseInput(false); ⟦EOL⟧
+// 해설 L148: 호출자에게 값 또는 제어를 반환합니다: return;
+L000148 |             return; ⟦EOL⟧
+// 해설 L149: 구문 블록 경계입니다 · 소속 JogClick.
+L000149 |         } ⟦EOL⟧
+// 해설 L150: 함수·델리게이트 또는 객체 생성자를 호출합니다: ClearStepMouseInput(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ClearStepKeyInput()
+L000150 |         ClearStepMouseInput(false); ClearStepKeyInput(); ⟦EOL⟧
+// 해설 L151: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000151 |         // @보호 [스테이지이동] 요청 - 클릭 이동은 held 상태를 만들지 않아 release/focus가 수락한 이동을 취소하지 않는다. ⟦EOL⟧
+// 해설 L152: 값을 대상에 대입합니다: _stepMoveInFlight = true
+L000152 |         _stepMoveInFlight = true; ⟦EOL⟧
+// 해설 L153: 비동기 완료를 기다립니다: await panel.StepJogAsync(button.Tag?.ToString() ?? "") / 함수·델리게이트 또는 객체 생성자를 호출합니다: panel.StepJogAsync(button.Tag?.ToString() ?? "") / 함수·델리게이트 또는 객체 생성자를 호출합니다: .ToString() / 예외 처리 범위입니다: try
+L000153 |         try { await panel.StepJogAsync(button.Tag?.ToString() ?? ""); } ⟦EOL⟧
+// 해설 L154: 값을 대상에 대입합니다: _stepMoveInFlight = false / 종료 정리 구간입니다: finally
+L000154 |         finally { _stepMoveInFlight = false; } ⟦EOL⟧
+// 해설 L155: 구문 블록 경계입니다 · 소속 JogClick.
+L000155 |     } ⟦EOL⟧
+// 해설 L156: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualPowerStageView.JogLostKeyboardFocus(object, KeyboardFocusChangedEventArgs)
+L000156 |     private void JogLostKeyboardFocus(object sender, KeyboardFocusChangedEventArgs e) ⟦EOL⟧
+// 해설 L157: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReleaseJog() / 함수·델리게이트 또는 객체 생성자를 호출합니다: CancelPendingStepInput()
+L000157 |     { ReleaseJog(); CancelPendingStepInput(); } ⟦EOL⟧
+// 해설 L158: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualPowerStageView.JogModeChanged(object, RoutedEventArgs)
+L000158 |     private void JogModeChanged(object sender, RoutedEventArgs e) ⟦EOL⟧
+// 해설 L159: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReleaseJog() / 함수·델리게이트 또는 객체 생성자를 호출합니다: CancelPendingStepInput()
+L000159 |     { ReleaseJog(); CancelPendingStepInput(); } ⟦EOL⟧
+// 해설 L160: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualPowerStageView.OpenJogStepInput(object, RoutedEventArgs)
+L000160 |     private void OpenJogStepInput(object sender, RoutedEventArgs e) ⟦EOL⟧
+// 해설 L161: 구문 블록 경계입니다 · 소속 OpenJogStepInput.
+L000161 |     { ⟦EOL⟧
+// 해설 L162: 조건에 따라 분기합니다: if (sender is not Button button || Panel is not { IsStepJogEnabled: true, CanEdit: true } panel) / 호출자에게 값 또는 제어를 반환합니다: return;
+L000162 |         if (sender is not Button button || Panel is not { IsStepJogEnabled: true, CanEdit: true } panel) return; ⟦EOL⟧
+// 해설 L163: 함수·델리게이트 또는 객체 생성자를 호출합니다: .ToString() / 지역 변수를 선언합니다: var speed = button.Tag?.ToString() == "JOG_STEP_SPEED"; / 변수의 초기값을 지정합니다: speed = button.Tag?.ToString() == "JOG_STEP_SPEED"
+L000163 |         var speed = button.Tag?.ToString() == "JOG_STEP_SPEED"; ⟦EOL⟧
+// 해설 L164: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CValueInputDialog(speed ? "Click Move - Speed (mm/s)" : "Click Move - Distance (mm)", speed ? panel.JogStepSpeed : panel.JogStepDistance, EN_RECIPE_DATA_TYPE.Double, double.Epsilon, double.MaxValue) { Owner = Window.… / 조건에 따라 결과식을 선택합니다: speed ? "Click Move - Speed (mm/s)" : "Click Move - Distance (mm)" / 지역 변수를 선언합니다: var dialog = new CValueInputDialog(speed ? "Click Move - Speed (mm/s)" : "Click Move - Distance (mm)", speed ? panel.JogStepSpeed : panel.JogStepDistance, EN_RECIPE_DATA_TYPE.Double, doub
+L000164 |         var dialog = new CValueInputDialog(speed ? "Click Move - Speed (mm/s)" : "Click Move - Distance (mm)", ⟦EOL⟧
+// 해설 L165: 조건에 따라 결과식을 선택합니다: speed ? panel.JogStepSpeed : panel.JogStepDistance
+L000165 |             speed ? panel.JogStepSpeed : panel.JogStepDistance, EN_RECIPE_DATA_TYPE.Double, double.Epsilon, double.MaxValue) ⟦EOL⟧
+// 해설 L166: 값을 대상에 대입합니다: Owner = Window.GetWindow(this) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)
+L000166 |         { Owner = Window.GetWindow(this) }; ⟦EOL⟧
+// 해설 L167: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReleaseJog() / 함수·델리게이트 또는 객체 생성자를 호출합니다: CancelPendingStepInput()
+L000167 |         ReleaseJog(); CancelPendingStepInput(); ⟦EOL⟧
+// 해설 L168: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(Panel, panel) / 조건에 따라 분기합니다: if (dialog.ShowDialog() != true || !ReferenceEquals(Panel, panel) || !panel.CanEdit || !panel.IsStepJogEnabled) / 호출자에게 값 또는 제어를 반환합니다: return;
+L000168 |         if (dialog.ShowDialog() != true || !ReferenceEquals(Panel, panel) || !panel.CanEdit || !panel.IsStepJogEnabled) return; ⟦EOL⟧
+// 해설 L169: 값을 대상에 대입합니다: panel.JogStepSpeed = dialog.ResultValue / 값을 대상에 대입합니다: panel.JogStepDistance = dialog.ResultValue / 앞 조건이 거짓인 경로입니다: else / 조건에 따라 분기합니다: if (speed)
+L000169 |         if (speed) panel.JogStepSpeed = dialog.ResultValue; else panel.JogStepDistance = dialog.ResultValue; ⟦EOL⟧
+// 해설 L170: 구문 블록 경계입니다 · 소속 OpenJogStepInput.
+L000170 |     } ⟦EOL⟧
+// 해설 L171: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualPowerStageView.ClearStepKeyInput()
+L000171 |     private void ClearStepKeyInput() ⟦EOL⟧
+// 해설 L172: 값을 대상에 대입합니다: _stepKeyButton = null / 값을 대상에 대입합니다: _stepKeyPanel = null / 값을 대상에 대입합니다: _stepKey = null
+L000172 |     { _stepKeyButton = null; _stepKeyPanel = null; _stepKey = null; } ⟦EOL⟧
+// 해설 L173: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualPowerStageView.ClearStepMouseInput(bool)
+L000173 |     private void ClearStepMouseInput(bool releaseCapture) ⟦EOL⟧
+// 해설 L174: 구문 블록 경계입니다 · 소속 ClearStepMouseInput.
+L000174 |     { ⟦EOL⟧
+// 해설 L175: 지역 변수를 선언합니다: var button = _stepMouseButton; / 변수의 초기값을 지정합니다: button = _stepMouseButton
+L000175 |         var button = _stepMouseButton; ⟦EOL⟧
+// 해설 L176: 값을 대상에 대입합니다: _stepMouseButton = null / 값을 대상에 대입합니다: _stepMousePanel = null / 값을 대상에 대입합니다: _stepMouseReleased = false
+L000176 |         _stepMouseButton = null; _stepMousePanel = null; _stepMouseReleased = false; ⟦EOL⟧
+// 해설 L177: 함수·델리게이트 또는 객체 생성자를 호출합니다: button.ReleaseMouseCapture() / 조건에 따라 분기합니다: if (releaseCapture && button?.IsMouseCaptured == true)
+L000177 |         if (releaseCapture && button?.IsMouseCaptured == true) button.ReleaseMouseCapture(); ⟦EOL⟧
+// 해설 L178: 구문 블록 경계입니다 · 소속 ClearStepMouseInput.
+L000178 |     } ⟦EOL⟧
+// 해설 L179: 함수·델리게이트 또는 객체 생성자를 호출합니다: ClearStepKeyInput() / 함수·델리게이트 또는 객체 생성자를 호출합니다: ClearStepMouseInput(true)
+L000179 |     private void CancelPendingStepInput() { ClearStepKeyInput(); ClearStepMouseInput(true); } ⟦EOL⟧
+// 해설 L180: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualPowerStageView.ReleaseJog()
+L000180 |     private void ReleaseJog() ⟦EOL⟧
+// 해설 L181: 구문 블록 경계입니다 · 소속 ReleaseJog.
+L000181 |     { ⟦EOL⟧
+// 해설 L182: 지역 변수를 선언합니다: var button = _heldJog; / 변수의 초기값을 지정합니다: button = _heldJog
+L000182 |         var button = _heldJog; ⟦EOL⟧
+// 해설 L183: 조건에 따라 분기합니다: if (button is null) / 호출자에게 값 또는 제어를 반환합니다: return;
+L000183 |         if (button is null) return; ⟦EOL⟧
+// 해설 L184: 지역 변수를 선언합니다: var panel = _heldJogPanel; / 변수의 초기값을 지정합니다: panel = _heldJogPanel
+L000184 |         var panel = _heldJogPanel; ⟦EOL⟧
+// 해설 L185: 값을 대상에 대입합니다: _heldJog = null / 값을 대상에 대입합니다: _heldJogPanel = null
+L000185 |         _heldJog = null; _heldJogPanel = null; ⟦EOL⟧
+// 해설 L186: 함수·델리게이트 또는 객체 생성자를 호출합니다: .StopHoldJog()
+L000186 |         panel?.StopHoldJog(); ⟦EOL⟧
+// 해설 L187: 함수·델리게이트 또는 객체 생성자를 호출합니다: button.ReleaseMouseCapture() / 조건에 따라 분기합니다: if (button.IsMouseCaptured)
+L000187 |         if (button.IsMouseCaptured) button.ReleaseMouseCapture(); ⟦EOL⟧
+// 해설 L188: 구문 블록 경계입니다 · 소속 ReleaseJog.
+L000188 |     } ⟦EOL⟧
+// 해설 L189: 구문 블록 경계입니다.
+L000189 | } ⟦EOL⟧

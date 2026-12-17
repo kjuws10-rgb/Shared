@@ -1,6 +1,6 @@
 A3 LD Code Ref · 문서용 전체 주석 해설본
 원본: Drilling.UI/Views/CSettingView.xaml
-Commit: 9864b096b93ac57652014d5b64393d6f3bd50097
+Commit: c685e8bb1d4a6561222c2760cabffde8882a1e21
 각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
 
 // 해설 L1: XAML UI 구조·속성·리소스 선언입니다: <UserControl x:Class="Drilling.UI.Views.CSettingView"
@@ -238,10 +238,10 @@ L000118 |             </Setter> ⟦EOL⟧
 L000119 |             <Style.Triggers> ⟦EOL⟧
 // 해설 L120: XAML UI 구조·속성·리소스 선언입니다: <Trigger Property="IsEnabled" Value="False">
 L000120 |                 <Trigger Property="IsEnabled" Value="False"> ⟦EOL⟧
-// 해설 L121: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Foreground" Value="{DynamicResource TextMutedBrush}" />
-L000121 |                     <Setter Property="Foreground" Value="{DynamicResource TextMutedBrush}" /> ⟦EOL⟧
-// 해설 L122: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Cursor" Value="Arrow" />
-L000122 |                     <Setter Property="Cursor" Value="Arrow" /> ⟦EOL⟧
+// 해설 L121: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Cursor" Value="Arrow" />
+L000121 |                     <Setter Property="Cursor" Value="Arrow" /> ⟦EOL⟧
+// 해설 L122: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Foreground" Value="{DynamicResource TextMutedBrush}" />
+L000122 |                     <Setter Property="Foreground" Value="{DynamicResource TextMutedBrush}" /> ⟦EOL⟧
 // 해설 L123: XAML 요소 범위를 닫습니다.
 L000123 |                 </Trigger> ⟦EOL⟧
 // 해설 L124: XAML 요소 범위를 닫습니다.
@@ -1046,593 +1046,621 @@ L000530 |                                 </ItemsControl> ⟦EOL⟧
 L000531 |  ⟦EOL⟧
 // 해설 L532: XAML UI 구조·속성·리소스 선언입니다: <DataGrid x:Name="ParameterGrid"
 L000532 |                                 <DataGrid x:Name="ParameterGrid" ⟦EOL⟧
-// 해설 L533: XAML UI 구조·속성·리소스 선언입니다: Grid.Row="1"
-L000533 |                                           Grid.Row="1" ⟦EOL⟧
-// 해설 L534: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: ItemsSource="{Binding CurrentScreen.Setting.ParameterRows}"
-L000534 |                                           ItemsSource="{Binding CurrentScreen.Setting.ParameterRows}" ⟦EOL⟧
-// 해설 L535: XAML UI 구조·속성·리소스 선언입니다: IsReadOnly="False"
-L000535 |                                           IsReadOnly="False" ⟦EOL⟧
-// 해설 L536: XAML UI 구조·속성·리소스 선언입니다: Style="{StaticResource PlainDataGrid}"
-L000536 |                                           Style="{StaticResource PlainDataGrid}" ⟦EOL⟧
-// 해설 L537: XAML UI 구조·속성·리소스 선언입니다: FontSize="13"
-L000537 |                                           FontSize="13" ⟦EOL⟧
-// 해설 L538: XAML UI 구조·속성·리소스 선언입니다: ColumnHeaderHeight="42"
-L000538 |                                           ColumnHeaderHeight="42" ⟦EOL⟧
-// 해설 L539: XAML UI 구조·속성·리소스 선언입니다: RowHeight="40"
-L000539 |                                           RowHeight="40" ⟦EOL⟧
-// 해설 L540: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: Visibility="{Binding CurrentScreen.Setting.IsParameterTab, Converter={StaticResource BooleanToVisibilityConverter}}">
-L000540 |                                           Visibility="{Binding CurrentScreen.Setting.IsParameterTab, Converter={StaticResource BooleanToVisibilityConverter}}"> ⟦EOL⟧
-// 해설 L541: XAML UI 구조·속성·리소스 선언입니다: <DataGrid.Columns>
-L000541 |                                     <DataGrid.Columns> ⟦EOL⟧
-// 해설 L542: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="Group" Binding="{Binding Group}" Width="120" IsReadOnly="True" />
-L000542 |                                         <DataGridTextColumn Header="Group" Binding="{Binding Group}" Width="120" IsReadOnly="True" /> ⟦EOL⟧
-// 해설 L543: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="Head" Binding="{Binding HeadFilter}" Width="70" IsReadOnly="True" />
-L000543 |                                         <DataGridTextColumn Header="Head" Binding="{Binding HeadFilter}" Width="70" IsReadOnly="True" /> ⟦EOL⟧
-// 해설 L544: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="Parameter" Binding="{Binding Parameter}" Width="320" IsReadOnly="True" />
-L000544 |                                         <DataGridTextColumn Header="Parameter" Binding="{Binding Parameter}" Width="320" IsReadOnly="True" /> ⟦EOL⟧
-// 해설 L545: XAML UI 구조·속성·리소스 선언입니다: <DataGridTemplateColumn Header="Value" Width="240" CellStyle="{StaticResource SettingFillDataGridCell}">
-L000545 |                                         <DataGridTemplateColumn Header="Value" Width="240" CellStyle="{StaticResource SettingFillDataGridCell}"> ⟦EOL⟧
-// 해설 L546: XAML UI 구조·속성·리소스 선언입니다: <DataGridTemplateColumn.CellTemplate>
-L000546 |                                             <DataGridTemplateColumn.CellTemplate> ⟦EOL⟧
-// 해설 L547: XAML UI 구조·속성·리소스 선언입니다: <DataTemplate>
-L000547 |                                                 <DataTemplate> ⟦EOL⟧
-// 해설 L548: XAML UI 구조·속성·리소스 선언입니다: <Grid>
-L000548 |                                                     <Grid> ⟦EOL⟧
-// 해설 L549: XAML UI 구조·속성·리소스 선언입니다: <Button PreviewMouseLeftButtonDown="OpenParameterValueInput"
-L000549 |                                                          <Button PreviewMouseLeftButtonDown="OpenParameterValueInput" ⟦EOL⟧
-// 해설 L550: XAML UI 구조·속성·리소스 선언입니다: HorizontalContentAlignment="Stretch"
-L000550 |                                                                  HorizontalContentAlignment="Stretch" ⟦EOL⟧
-// 해설 L551: XAML UI 구조·속성·리소스 선언입니다: Padding="8,0">
-L000551 |                                                                  Padding="8,0"> ⟦EOL⟧
-// 해설 L552: XAML UI 구조·속성·리소스 선언입니다: <Button.Style>
-L000552 |                                                              <Button.Style> ⟦EOL⟧
-// 해설 L553: XAML UI 구조·속성·리소스 선언입니다: <Style TargetType="Button" BasedOn="{StaticResource SettingParameterValueButton}">
-L000553 |                                                                  <Style TargetType="Button" BasedOn="{StaticResource SettingParameterValueButton}"> ⟦EOL⟧
-// 해설 L554: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Visibility" Value="Collapsed" />
-L000554 |                                                                      <Setter Property="Visibility" Value="Collapsed" /> ⟦EOL⟧
-// 해설 L555: XAML UI 구조·속성·리소스 선언입니다: <Style.Triggers>
-L000555 |                                                                      <Style.Triggers> ⟦EOL⟧
-// 해설 L556: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataTrigger Binding="{Binding IsColorSetting}" Value="True">
-L000556 |                                                                          <DataTrigger Binding="{Binding IsColorSetting}" Value="True"> ⟦EOL⟧
-// 해설 L557: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Visibility" Value="Visible" />
-L000557 |                                                                              <Setter Property="Visibility" Value="Visible" /> ⟦EOL⟧
-// 해설 L558: XAML 요소 범위를 닫습니다.
-L000558 |                                                                          </DataTrigger> ⟦EOL⟧
-// 해설 L559: XAML 요소 범위를 닫습니다.
-L000559 |                                                                      </Style.Triggers> ⟦EOL⟧
-// 해설 L560: XAML 요소 범위를 닫습니다.
-L000560 |                                                                  </Style> ⟦EOL⟧
-// 해설 L561: XAML 요소 범위를 닫습니다.
-L000561 |                                                              </Button.Style> ⟦EOL⟧
-// 해설 L562: XAML UI 구조·속성·리소스 선언입니다: <Grid>
-L000562 |                                                              <Grid> ⟦EOL⟧
-// 해설 L563: XAML UI 구조·속성·리소스 선언입니다: <Grid.ColumnDefinitions>
-L000563 |                                                                  <Grid.ColumnDefinitions> ⟦EOL⟧
-// 해설 L564: XAML UI 구조·속성·리소스 선언입니다: <ColumnDefinition Width="32" />
-L000564 |                                                                      <ColumnDefinition Width="32" /> ⟦EOL⟧
-// 해설 L565: XAML UI 구조·속성·리소스 선언입니다: <ColumnDefinition Width="*" />
-L000565 |                                                                      <ColumnDefinition Width="*" /> ⟦EOL⟧
-// 해설 L566: XAML 요소 범위를 닫습니다.
-L000566 |                                                                  </Grid.ColumnDefinitions> ⟦EOL⟧
-// 해설 L567: XAML UI 구조·속성·리소스 선언입니다: <Border Width="22" Height="22" HorizontalAlignment="Left"
-L000567 |                                                                  <Border Width="22" Height="22" HorizontalAlignment="Left" ⟦EOL⟧
-// 해설 L568: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: Background="{Binding ColorBrush}"
-L000568 |                                                                          Background="{Binding ColorBrush}" ⟦EOL⟧
-// 해설 L569: XAML UI 구조·속성·리소스 선언입니다: BorderBrush="{DynamicResource PanelBorderBrush}"
-L000569 |                                                                          BorderBrush="{DynamicResource PanelBorderBrush}" ⟦EOL⟧
-// 해설 L570: XAML UI 구조·속성·리소스 선언입니다: BorderThickness="1" />
-L000570 |                                                                          BorderThickness="1" /> ⟦EOL⟧
-// 해설 L571: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Grid.Column="1" Text="{Binding Value}" Margin="8,0,0,0"
-L000571 |                                                                  <TextBlock Grid.Column="1" Text="{Binding Value}" Margin="8,0,0,0" ⟦EOL⟧
-// 해설 L572: XAML UI 구조·속성·리소스 선언입니다: FontWeight="SemiBold" VerticalAlignment="Center" />
-L000572 |                                                                             FontWeight="SemiBold" VerticalAlignment="Center" /> ⟦EOL⟧
-// 해설 L573: XAML 요소 범위를 닫습니다.
-L000573 |                                                              </Grid> ⟦EOL⟧
-// 해설 L574: XAML 요소 범위를 닫습니다.
-L000574 |                                                          </Button> ⟦EOL⟧
-// 해설 L575: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Button Content="{Binding Value}"
-L000575 |                                                         <Button Content="{Binding Value}" ⟦EOL⟧
-// 해설 L576: XAML UI 구조·속성·리소스 선언입니다: FontWeight="SemiBold"
-L000576 |                                                                 FontWeight="SemiBold" ⟦EOL⟧
-// 해설 L577: XAML UI 구조·속성·리소스 선언입니다: HorizontalContentAlignment="Left"
-L000577 |                                                                 HorizontalContentAlignment="Left" ⟦EOL⟧
-// 해설 L578: XAML UI 구조·속성·리소스 선언입니다: Padding="6,0"
-L000578 |                                                                 Padding="6,0" ⟦EOL⟧
-// 해설 L579: XAML UI 구조·속성·리소스 선언입니다: PreviewMouseLeftButtonDown="OpenParameterValueInput">
-L000579 |                                                                 PreviewMouseLeftButtonDown="OpenParameterValueInput"> ⟦EOL⟧
-// 해설 L580: XAML UI 구조·속성·리소스 선언입니다: <Button.Style>
-L000580 |                                                             <Button.Style> ⟦EOL⟧
-// 해설 L581: XAML UI 구조·속성·리소스 선언입니다: <Style TargetType="Button" BasedOn="{StaticResource SettingParameterValueButton}">
-L000581 |                                                                 <Style TargetType="Button" BasedOn="{StaticResource SettingParameterValueButton}"> ⟦EOL⟧
-// 해설 L582: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Visibility" Value="Visible" />
-L000582 |                                                                     <Setter Property="Visibility" Value="Visible" /> ⟦EOL⟧
-// 해설 L583: XAML UI 구조·속성·리소스 선언입니다: <Style.Triggers>
-L000583 |                                                                     <Style.Triggers> ⟦EOL⟧
-// 해설 L584: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataTrigger Binding="{Binding UsesSelectionEditor}" Value="True">
-L000584 |                                                                         <DataTrigger Binding="{Binding UsesSelectionEditor}" Value="True"> ⟦EOL⟧
-// 해설 L585: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Visibility" Value="Collapsed" />
-L000585 |                                                                             <Setter Property="Visibility" Value="Collapsed" /> ⟦EOL⟧
-// 해설 L586: XAML 요소 범위를 닫습니다.
-L000586 |                                                                         </DataTrigger> ⟦EOL⟧
-// 해설 L587: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataTrigger Binding="{Binding IsColorSetting}" Value="True">
-L000587 |                                                                          <DataTrigger Binding="{Binding IsColorSetting}" Value="True"> ⟦EOL⟧
-// 해설 L588: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Visibility" Value="Collapsed" />
-L000588 |                                                                              <Setter Property="Visibility" Value="Collapsed" /> ⟦EOL⟧
-// 해설 L589: XAML 요소 범위를 닫습니다.
-L000589 |                                                                          </DataTrigger> ⟦EOL⟧
-// 해설 L590: XAML 요소 범위를 닫습니다.
-L000590 |                                                                     </Style.Triggers> ⟦EOL⟧
+// 해설 L533: XAML UI 구조·속성·리소스 선언입니다: EnableRowVirtualization="True"
+L000533 |                                           EnableRowVirtualization="True" ⟦EOL⟧
+// 해설 L534: XAML UI 구조·속성·리소스 선언입니다: EnableColumnVirtualization="True"
+L000534 |                                           EnableColumnVirtualization="True" ⟦EOL⟧
+// 해설 L535: XAML UI 구조·속성·리소스 선언입니다: VirtualizingPanel.VirtualizationMode="Recycling"
+L000535 |                                           VirtualizingPanel.VirtualizationMode="Recycling" ⟦EOL⟧
+// 해설 L536: XAML UI 구조·속성·리소스 선언입니다: ScrollViewer.CanContentScroll="True"
+L000536 |                                           ScrollViewer.CanContentScroll="True" ⟦EOL⟧
+// 해설 L537: XAML UI 구조·속성·리소스 선언입니다: Grid.Row="1"
+L000537 |                                           Grid.Row="1" ⟦EOL⟧
+// 해설 L538: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: ItemsSource="{Binding CurrentScreen.Setting.ParameterRows}"
+L000538 |                                           ItemsSource="{Binding CurrentScreen.Setting.ParameterRows}" ⟦EOL⟧
+// 해설 L539: XAML UI 구조·속성·리소스 선언입니다: IsReadOnly="False"
+L000539 |                                           IsReadOnly="False" ⟦EOL⟧
+// 해설 L540: XAML UI 구조·속성·리소스 선언입니다: Style="{StaticResource PlainDataGrid}"
+L000540 |                                           Style="{StaticResource PlainDataGrid}" ⟦EOL⟧
+// 해설 L541: XAML UI 구조·속성·리소스 선언입니다: FontSize="13"
+L000541 |                                           FontSize="13" ⟦EOL⟧
+// 해설 L542: XAML UI 구조·속성·리소스 선언입니다: ColumnHeaderHeight="42"
+L000542 |                                           ColumnHeaderHeight="42" ⟦EOL⟧
+// 해설 L543: XAML UI 구조·속성·리소스 선언입니다: RowHeight="40"
+L000543 |                                           RowHeight="40" ⟦EOL⟧
+// 해설 L544: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: Visibility="{Binding CurrentScreen.Setting.IsParameterTab, Converter={StaticResource BooleanToVisibilityConverter}}">
+L000544 |                                           Visibility="{Binding CurrentScreen.Setting.IsParameterTab, Converter={StaticResource BooleanToVisibilityConverter}}"> ⟦EOL⟧
+// 해설 L545: XAML UI 구조·속성·리소스 선언입니다: <DataGrid.Columns>
+L000545 |                                     <DataGrid.Columns> ⟦EOL⟧
+// 해설 L546: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="Group" Binding="{Binding Group}" Width="120" IsReadOnly="True" />
+L000546 |                                         <DataGridTextColumn Header="Group" Binding="{Binding Group}" Width="120" IsReadOnly="True" /> ⟦EOL⟧
+// 해설 L547: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="Head" Binding="{Binding HeadFilter}" Width="70" IsReadOnly="True" />
+L000547 |                                         <DataGridTextColumn Header="Head" Binding="{Binding HeadFilter}" Width="70" IsReadOnly="True" /> ⟦EOL⟧
+// 해설 L548: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="Parameter" Binding="{Binding Parameter}" Width="320" IsReadOnly="True" />
+L000548 |                                         <DataGridTextColumn Header="Parameter" Binding="{Binding Parameter}" Width="320" IsReadOnly="True" /> ⟦EOL⟧
+// 해설 L549: XAML UI 구조·속성·리소스 선언입니다: <DataGridTemplateColumn Header="Value" Width="240" CellStyle="{StaticResource SettingFillDataGridCell}">
+L000549 |                                         <DataGridTemplateColumn Header="Value" Width="240" CellStyle="{StaticResource SettingFillDataGridCell}"> ⟦EOL⟧
+// 해설 L550: XAML UI 구조·속성·리소스 선언입니다: <DataGridTemplateColumn.CellTemplate>
+L000550 |                                             <DataGridTemplateColumn.CellTemplate> ⟦EOL⟧
+// 해설 L551: XAML UI 구조·속성·리소스 선언입니다: <DataTemplate>
+L000551 |                                                 <DataTemplate> ⟦EOL⟧
+// 해설 L552: XAML UI 구조·속성·리소스 선언입니다: <Grid>
+L000552 |                                                     <Grid> ⟦EOL⟧
+// 해설 L553: XAML UI 구조·속성·리소스 선언입니다: <Button PreviewMouseLeftButtonDown="OpenParameterValueInput"
+L000553 |                                                          <Button PreviewMouseLeftButtonDown="OpenParameterValueInput" ⟦EOL⟧
+// 해설 L554: XAML UI 구조·속성·리소스 선언입니다: HorizontalContentAlignment="Stretch"
+L000554 |                                                                  HorizontalContentAlignment="Stretch" ⟦EOL⟧
+// 해설 L555: XAML UI 구조·속성·리소스 선언입니다: Padding="8,0">
+L000555 |                                                                  Padding="8,0"> ⟦EOL⟧
+// 해설 L556: XAML UI 구조·속성·리소스 선언입니다: <Button.Style>
+L000556 |                                                              <Button.Style> ⟦EOL⟧
+// 해설 L557: XAML UI 구조·속성·리소스 선언입니다: <Style TargetType="Button" BasedOn="{StaticResource SettingParameterValueButton}">
+L000557 |                                                                  <Style TargetType="Button" BasedOn="{StaticResource SettingParameterValueButton}"> ⟦EOL⟧
+// 해설 L558: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Visibility" Value="Collapsed" />
+L000558 |                                                                      <Setter Property="Visibility" Value="Collapsed" /> ⟦EOL⟧
+// 해설 L559: XAML UI 구조·속성·리소스 선언입니다: <Style.Triggers>
+L000559 |                                                                      <Style.Triggers> ⟦EOL⟧
+// 해설 L560: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataTrigger Binding="{Binding IsColorSetting}" Value="True">
+L000560 |                                                                          <DataTrigger Binding="{Binding IsColorSetting}" Value="True"> ⟦EOL⟧
+// 해설 L561: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Visibility" Value="Visible" />
+L000561 |                                                                              <Setter Property="Visibility" Value="Visible" /> ⟦EOL⟧
+// 해설 L562: XAML 요소 범위를 닫습니다.
+L000562 |                                                                          </DataTrigger> ⟦EOL⟧
+// 해설 L563: XAML 요소 범위를 닫습니다.
+L000563 |                                                                      </Style.Triggers> ⟦EOL⟧
+// 해설 L564: XAML 요소 범위를 닫습니다.
+L000564 |                                                                  </Style> ⟦EOL⟧
+// 해설 L565: XAML 요소 범위를 닫습니다.
+L000565 |                                                              </Button.Style> ⟦EOL⟧
+// 해설 L566: XAML UI 구조·속성·리소스 선언입니다: <Grid>
+L000566 |                                                              <Grid> ⟦EOL⟧
+// 해설 L567: XAML UI 구조·속성·리소스 선언입니다: <Grid.ColumnDefinitions>
+L000567 |                                                                  <Grid.ColumnDefinitions> ⟦EOL⟧
+// 해설 L568: XAML UI 구조·속성·리소스 선언입니다: <ColumnDefinition Width="32" />
+L000568 |                                                                      <ColumnDefinition Width="32" /> ⟦EOL⟧
+// 해설 L569: XAML UI 구조·속성·리소스 선언입니다: <ColumnDefinition Width="*" />
+L000569 |                                                                      <ColumnDefinition Width="*" /> ⟦EOL⟧
+// 해설 L570: XAML 요소 범위를 닫습니다.
+L000570 |                                                                  </Grid.ColumnDefinitions> ⟦EOL⟧
+// 해설 L571: XAML UI 구조·속성·리소스 선언입니다: <Border Width="22" Height="22" HorizontalAlignment="Left"
+L000571 |                                                                  <Border Width="22" Height="22" HorizontalAlignment="Left" ⟦EOL⟧
+// 해설 L572: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: Background="{Binding ColorBrush}"
+L000572 |                                                                          Background="{Binding ColorBrush}" ⟦EOL⟧
+// 해설 L573: XAML UI 구조·속성·리소스 선언입니다: BorderBrush="{DynamicResource PanelBorderBrush}"
+L000573 |                                                                          BorderBrush="{DynamicResource PanelBorderBrush}" ⟦EOL⟧
+// 해설 L574: XAML UI 구조·속성·리소스 선언입니다: BorderThickness="1" />
+L000574 |                                                                          BorderThickness="1" /> ⟦EOL⟧
+// 해설 L575: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Grid.Column="1" Text="{Binding Value}" Margin="8,0,0,0"
+L000575 |                                                                  <TextBlock Grid.Column="1" Text="{Binding Value}" Margin="8,0,0,0" ⟦EOL⟧
+// 해설 L576: XAML UI 구조·속성·리소스 선언입니다: FontWeight="SemiBold" VerticalAlignment="Center" />
+L000576 |                                                                             FontWeight="SemiBold" VerticalAlignment="Center" /> ⟦EOL⟧
+// 해설 L577: XAML 요소 범위를 닫습니다.
+L000577 |                                                              </Grid> ⟦EOL⟧
+// 해설 L578: XAML 요소 범위를 닫습니다.
+L000578 |                                                          </Button> ⟦EOL⟧
+// 해설 L579: XAML UI 구조·속성·리소스 선언입니다: <Button
+L000579 |                                                         <Button ⟦EOL⟧
+// 해설 L580: XAML UI 구조·속성·리소스 선언입니다: FontWeight="SemiBold"
+L000580 |                                                                 FontWeight="SemiBold" ⟦EOL⟧
+// 해설 L581: XAML UI 구조·속성·리소스 선언입니다: HorizontalContentAlignment="Left"
+L000581 |                                                                 HorizontalContentAlignment="Left" ⟦EOL⟧
+// 해설 L582: XAML UI 구조·속성·리소스 선언입니다: Padding="6,0"
+L000582 |                                                                 Padding="6,0" ⟦EOL⟧
+// 해설 L583: XAML UI 구조·속성·리소스 선언입니다: PreviewMouseLeftButtonDown="OpenParameterValueInput">
+L000583 |                                                                 PreviewMouseLeftButtonDown="OpenParameterValueInput"> ⟦EOL⟧
+// 해설 L584: XAML UI 구조·속성·리소스 선언입니다: <Button.Style>
+L000584 |                                                             <Button.Style> ⟦EOL⟧
+// 해설 L585: XAML UI 구조·속성·리소스 선언입니다: <Style TargetType="Button" BasedOn="{StaticResource SettingParameterValueButton}">
+L000585 |                                                                 <Style TargetType="Button" BasedOn="{StaticResource SettingParameterValueButton}"> ⟦EOL⟧
+// 해설 L586: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Visibility" Value="Visible" />
+L000586 |                                                                     <Setter Property="Visibility" Value="Visible" /> ⟦EOL⟧
+// 해설 L587: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Setter Property="Content" Value="{Binding Value}" />
+L000587 |                                                                     <Setter Property="Content" Value="{Binding Value}" /> ⟦EOL⟧
+// 해설 L588: XAML UI 구조·속성·리소스 선언입니다: <Style.Triggers>
+L000588 |                                                                     <Style.Triggers> ⟦EOL⟧
+// 해설 L589: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataTrigger Binding="{Binding UsesSelectionEditor}" Value="True">
+L000589 |                                                                         <DataTrigger Binding="{Binding UsesSelectionEditor}" Value="True"> ⟦EOL⟧
+// 해설 L590: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Visibility" Value="Collapsed" />
+L000590 |                                                                             <Setter Property="Visibility" Value="Collapsed" /> ⟦EOL⟧
 // 해설 L591: XAML 요소 범위를 닫습니다.
-L000591 |                                                                 </Style> ⟦EOL⟧
-// 해설 L592: XAML 요소 범위를 닫습니다.
-L000592 |                                                             </Button.Style> ⟦EOL⟧
-// 해설 L593: XAML 요소 범위를 닫습니다.
-L000593 |                                                         </Button> ⟦EOL⟧
-// 해설 L594: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <ComboBox ItemsSource="{Binding ValueOptions}"
-L000594 |                                                         <ComboBox ItemsSource="{Binding ValueOptions}" ⟦EOL⟧
-// 해설 L595: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: SelectedItem="{Binding Value, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
-L000595 |                                                                   SelectedItem="{Binding Value, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" ⟦EOL⟧
-// 해설 L596: XAML UI 구조·속성·리소스 선언입니다: VerticalContentAlignment="Center">
-L000596 |                                                                   VerticalContentAlignment="Center"> ⟦EOL⟧
-// 해설 L597: XAML UI 구조·속성·리소스 선언입니다: <ComboBox.Style>
-L000597 |                                                             <ComboBox.Style> ⟦EOL⟧
-// 해설 L598: XAML UI 구조·속성·리소스 선언입니다: <Style TargetType="ComboBox"
-L000598 |                                                                 <Style TargetType="ComboBox" ⟦EOL⟧
-// 해설 L599: XAML UI 구조·속성·리소스 선언입니다: BasedOn="{StaticResource SettingComboBox}">
-L000599 |                                                                        BasedOn="{StaticResource SettingComboBox}"> ⟦EOL⟧
-// 해설 L600: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Height" Value="Auto" />
-L000600 |                                                                     <Setter Property="Height" Value="Auto" /> ⟦EOL⟧
-// 해설 L601: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Margin" Value="0" />
-L000601 |                                                                     <Setter Property="Margin" Value="0" /> ⟦EOL⟧
-// 해설 L602: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="FocusVisualStyle" Value="{x:Null}" />
-L000602 |                                                                     <Setter Property="FocusVisualStyle" Value="{x:Null}" /> ⟦EOL⟧
-// 해설 L603: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="HorizontalAlignment" Value="Stretch" />
-L000603 |                                                                     <Setter Property="HorizontalAlignment" Value="Stretch" /> ⟦EOL⟧
-// 해설 L604: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="VerticalAlignment" Value="Stretch" />
-L000604 |                                                                     <Setter Property="VerticalAlignment" Value="Stretch" /> ⟦EOL⟧
-// 해설 L605: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Visibility" Value="Collapsed" />
-L000605 |                                                                     <Setter Property="Visibility" Value="Collapsed" /> ⟦EOL⟧
-// 해설 L606: XAML UI 구조·속성·리소스 선언입니다: <Style.Triggers>
-L000606 |                                                                     <Style.Triggers> ⟦EOL⟧
-// 해설 L607: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataTrigger Binding="{Binding UsesSelectionEditor}" Value="True">
-L000607 |                                                                         <DataTrigger Binding="{Binding UsesSelectionEditor}" Value="True"> ⟦EOL⟧
-// 해설 L608: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Visibility" Value="Visible" />
-L000608 |                                                                             <Setter Property="Visibility" Value="Visible" /> ⟦EOL⟧
-// 해설 L609: XAML 요소 범위를 닫습니다.
-L000609 |                                                                         </DataTrigger> ⟦EOL⟧
-// 해설 L610: XAML 요소 범위를 닫습니다.
-L000610 |                                                                     </Style.Triggers> ⟦EOL⟧
-// 해설 L611: XAML 요소 범위를 닫습니다.
-L000611 |                                                                 </Style> ⟦EOL⟧
-// 해설 L612: XAML 요소 범위를 닫습니다.
-L000612 |                                                             </ComboBox.Style> ⟦EOL⟧
-// 해설 L613: XAML 요소 범위를 닫습니다.
-L000613 |                                                         </ComboBox> ⟦EOL⟧
+L000591 |                                                                         </DataTrigger> ⟦EOL⟧
+// 해설 L592: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataTrigger Binding="{Binding IsColorSetting}" Value="True">
+L000592 |                                                                          <DataTrigger Binding="{Binding IsColorSetting}" Value="True"> ⟦EOL⟧
+// 해설 L593: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Visibility" Value="Collapsed" />
+L000593 |                                                                              <Setter Property="Visibility" Value="Collapsed" /> ⟦EOL⟧
+// 해설 L594: XAML 요소 범위를 닫습니다.
+L000594 |                                                                          </DataTrigger> ⟦EOL⟧
+// 해설 L595: XAML 요소 범위를 닫습니다.
+L000595 |                                                                     </Style.Triggers> ⟦EOL⟧
+// 해설 L596: XAML 요소 범위를 닫습니다.
+L000596 |                                                                 </Style> ⟦EOL⟧
+// 해설 L597: XAML 요소 범위를 닫습니다.
+L000597 |                                                             </Button.Style> ⟦EOL⟧
+// 해설 L598: XAML 요소 범위를 닫습니다.
+L000598 |                                                         </Button> ⟦EOL⟧
+// 해설 L599: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <ComboBox ItemsSource="{Binding ValueOptions}"
+L000599 |                                                         <ComboBox ItemsSource="{Binding ValueOptions}" ⟦EOL⟧
+// 해설 L600: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: SelectedItem="{Binding Value, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+L000600 |                                                                   SelectedItem="{Binding Value, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" ⟦EOL⟧
+// 해설 L601: XAML UI 구조·속성·리소스 선언입니다: VerticalContentAlignment="Center">
+L000601 |                                                                   VerticalContentAlignment="Center"> ⟦EOL⟧
+// 해설 L602: XAML UI 구조·속성·리소스 선언입니다: <ComboBox.Style>
+L000602 |                                                             <ComboBox.Style> ⟦EOL⟧
+// 해설 L603: XAML UI 구조·속성·리소스 선언입니다: <Style TargetType="ComboBox"
+L000603 |                                                                 <Style TargetType="ComboBox" ⟦EOL⟧
+// 해설 L604: XAML UI 구조·속성·리소스 선언입니다: BasedOn="{StaticResource SettingComboBox}">
+L000604 |                                                                        BasedOn="{StaticResource SettingComboBox}"> ⟦EOL⟧
+// 해설 L605: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Height" Value="Auto" />
+L000605 |                                                                     <Setter Property="Height" Value="Auto" /> ⟦EOL⟧
+// 해설 L606: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Margin" Value="0" />
+L000606 |                                                                     <Setter Property="Margin" Value="0" /> ⟦EOL⟧
+// 해설 L607: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="FocusVisualStyle" Value="{x:Null}" />
+L000607 |                                                                     <Setter Property="FocusVisualStyle" Value="{x:Null}" /> ⟦EOL⟧
+// 해설 L608: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="HorizontalAlignment" Value="Stretch" />
+L000608 |                                                                     <Setter Property="HorizontalAlignment" Value="Stretch" /> ⟦EOL⟧
+// 해설 L609: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="VerticalAlignment" Value="Stretch" />
+L000609 |                                                                     <Setter Property="VerticalAlignment" Value="Stretch" /> ⟦EOL⟧
+// 해설 L610: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Visibility" Value="Collapsed" />
+L000610 |                                                                     <Setter Property="Visibility" Value="Collapsed" /> ⟦EOL⟧
+// 해설 L611: XAML UI 구조·속성·리소스 선언입니다: <Style.Triggers>
+L000611 |                                                                     <Style.Triggers> ⟦EOL⟧
+// 해설 L612: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataTrigger Binding="{Binding UsesSelectionEditor}" Value="True">
+L000612 |                                                                         <DataTrigger Binding="{Binding UsesSelectionEditor}" Value="True"> ⟦EOL⟧
+// 해설 L613: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Visibility" Value="Visible" />
+L000613 |                                                                             <Setter Property="Visibility" Value="Visible" /> ⟦EOL⟧
 // 해설 L614: XAML 요소 범위를 닫습니다.
-L000614 |                                                     </Grid> ⟦EOL⟧
+L000614 |                                                                         </DataTrigger> ⟦EOL⟧
 // 해설 L615: XAML 요소 범위를 닫습니다.
-L000615 |                                                 </DataTemplate> ⟦EOL⟧
+L000615 |                                                                     </Style.Triggers> ⟦EOL⟧
 // 해설 L616: XAML 요소 범위를 닫습니다.
-L000616 |                                             </DataGridTemplateColumn.CellTemplate> ⟦EOL⟧
-// 해설 L617: XAML UI 구조·속성·리소스 선언입니다: <DataGridTemplateColumn.CellEditingTemplate>
-L000617 |                                             <DataGridTemplateColumn.CellEditingTemplate> ⟦EOL⟧
-// 해설 L618: XAML UI 구조·속성·리소스 선언입니다: <DataTemplate>
-L000618 |                                                 <DataTemplate> ⟦EOL⟧
-// 해설 L619: XAML UI 구조·속성·리소스 선언입니다: <Grid>
-L000619 |                                                     <Grid> ⟦EOL⟧
-// 해설 L620: XAML UI 구조·속성·리소스 선언입니다: <Button PreviewMouseLeftButtonDown="OpenParameterValueInput"
-L000620 |                                                          <Button PreviewMouseLeftButtonDown="OpenParameterValueInput" ⟦EOL⟧
-// 해설 L621: XAML UI 구조·속성·리소스 선언입니다: HorizontalContentAlignment="Stretch"
-L000621 |                                                                  HorizontalContentAlignment="Stretch" ⟦EOL⟧
-// 해설 L622: XAML UI 구조·속성·리소스 선언입니다: Padding="8,0">
-L000622 |                                                                  Padding="8,0"> ⟦EOL⟧
-// 해설 L623: XAML UI 구조·속성·리소스 선언입니다: <Button.Style>
-L000623 |                                                              <Button.Style> ⟦EOL⟧
-// 해설 L624: XAML UI 구조·속성·리소스 선언입니다: <Style TargetType="Button" BasedOn="{StaticResource SettingParameterValueButton}">
-L000624 |                                                                  <Style TargetType="Button" BasedOn="{StaticResource SettingParameterValueButton}"> ⟦EOL⟧
-// 해설 L625: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Visibility" Value="Collapsed" />
-L000625 |                                                                      <Setter Property="Visibility" Value="Collapsed" /> ⟦EOL⟧
-// 해설 L626: XAML UI 구조·속성·리소스 선언입니다: <Style.Triggers>
-L000626 |                                                                      <Style.Triggers> ⟦EOL⟧
-// 해설 L627: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataTrigger Binding="{Binding IsColorSetting}" Value="True">
-L000627 |                                                                          <DataTrigger Binding="{Binding IsColorSetting}" Value="True"> ⟦EOL⟧
-// 해설 L628: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Visibility" Value="Visible" />
-L000628 |                                                                              <Setter Property="Visibility" Value="Visible" /> ⟦EOL⟧
-// 해설 L629: XAML 요소 범위를 닫습니다.
-L000629 |                                                                          </DataTrigger> ⟦EOL⟧
-// 해설 L630: XAML 요소 범위를 닫습니다.
-L000630 |                                                                      </Style.Triggers> ⟦EOL⟧
-// 해설 L631: XAML 요소 범위를 닫습니다.
-L000631 |                                                                  </Style> ⟦EOL⟧
-// 해설 L632: XAML 요소 범위를 닫습니다.
-L000632 |                                                              </Button.Style> ⟦EOL⟧
-// 해설 L633: XAML UI 구조·속성·리소스 선언입니다: <Grid>
-L000633 |                                                              <Grid> ⟦EOL⟧
-// 해설 L634: XAML UI 구조·속성·리소스 선언입니다: <Grid.ColumnDefinitions>
-L000634 |                                                                  <Grid.ColumnDefinitions> ⟦EOL⟧
-// 해설 L635: XAML UI 구조·속성·리소스 선언입니다: <ColumnDefinition Width="32" />
-L000635 |                                                                      <ColumnDefinition Width="32" /> ⟦EOL⟧
-// 해설 L636: XAML UI 구조·속성·리소스 선언입니다: <ColumnDefinition Width="*" />
-L000636 |                                                                      <ColumnDefinition Width="*" /> ⟦EOL⟧
+L000616 |                                                                 </Style> ⟦EOL⟧
+// 해설 L617: XAML 요소 범위를 닫습니다.
+L000617 |                                                             </ComboBox.Style> ⟦EOL⟧
+// 해설 L618: XAML 요소 범위를 닫습니다.
+L000618 |                                                         </ComboBox> ⟦EOL⟧
+// 해설 L619: XAML 요소 범위를 닫습니다.
+L000619 |                                                     </Grid> ⟦EOL⟧
+// 해설 L620: XAML 요소 범위를 닫습니다.
+L000620 |                                                 </DataTemplate> ⟦EOL⟧
+// 해설 L621: XAML 요소 범위를 닫습니다.
+L000621 |                                             </DataGridTemplateColumn.CellTemplate> ⟦EOL⟧
+// 해설 L622: XAML UI 구조·속성·리소스 선언입니다: <DataGridTemplateColumn.CellEditingTemplate>
+L000622 |                                             <DataGridTemplateColumn.CellEditingTemplate> ⟦EOL⟧
+// 해설 L623: XAML UI 구조·속성·리소스 선언입니다: <DataTemplate>
+L000623 |                                                 <DataTemplate> ⟦EOL⟧
+// 해설 L624: XAML UI 구조·속성·리소스 선언입니다: <Grid>
+L000624 |                                                     <Grid> ⟦EOL⟧
+// 해설 L625: XAML UI 구조·속성·리소스 선언입니다: <Button PreviewMouseLeftButtonDown="OpenParameterValueInput"
+L000625 |                                                          <Button PreviewMouseLeftButtonDown="OpenParameterValueInput" ⟦EOL⟧
+// 해설 L626: XAML UI 구조·속성·리소스 선언입니다: HorizontalContentAlignment="Stretch"
+L000626 |                                                                  HorizontalContentAlignment="Stretch" ⟦EOL⟧
+// 해설 L627: XAML UI 구조·속성·리소스 선언입니다: Padding="8,0">
+L000627 |                                                                  Padding="8,0"> ⟦EOL⟧
+// 해설 L628: XAML UI 구조·속성·리소스 선언입니다: <Button.Style>
+L000628 |                                                              <Button.Style> ⟦EOL⟧
+// 해설 L629: XAML UI 구조·속성·리소스 선언입니다: <Style TargetType="Button" BasedOn="{StaticResource SettingParameterValueButton}">
+L000629 |                                                                  <Style TargetType="Button" BasedOn="{StaticResource SettingParameterValueButton}"> ⟦EOL⟧
+// 해설 L630: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Visibility" Value="Collapsed" />
+L000630 |                                                                      <Setter Property="Visibility" Value="Collapsed" /> ⟦EOL⟧
+// 해설 L631: XAML UI 구조·속성·리소스 선언입니다: <Style.Triggers>
+L000631 |                                                                      <Style.Triggers> ⟦EOL⟧
+// 해설 L632: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataTrigger Binding="{Binding IsColorSetting}" Value="True">
+L000632 |                                                                          <DataTrigger Binding="{Binding IsColorSetting}" Value="True"> ⟦EOL⟧
+// 해설 L633: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Visibility" Value="Visible" />
+L000633 |                                                                              <Setter Property="Visibility" Value="Visible" /> ⟦EOL⟧
+// 해설 L634: XAML 요소 범위를 닫습니다.
+L000634 |                                                                          </DataTrigger> ⟦EOL⟧
+// 해설 L635: XAML 요소 범위를 닫습니다.
+L000635 |                                                                      </Style.Triggers> ⟦EOL⟧
+// 해설 L636: XAML 요소 범위를 닫습니다.
+L000636 |                                                                  </Style> ⟦EOL⟧
 // 해설 L637: XAML 요소 범위를 닫습니다.
-L000637 |                                                                  </Grid.ColumnDefinitions> ⟦EOL⟧
-// 해설 L638: XAML UI 구조·속성·리소스 선언입니다: <Border Width="22" Height="22" HorizontalAlignment="Left"
-L000638 |                                                                  <Border Width="22" Height="22" HorizontalAlignment="Left" ⟦EOL⟧
-// 해설 L639: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: Background="{Binding ColorBrush}"
-L000639 |                                                                          Background="{Binding ColorBrush}" ⟦EOL⟧
-// 해설 L640: XAML UI 구조·속성·리소스 선언입니다: BorderBrush="{DynamicResource PanelBorderBrush}"
-L000640 |                                                                          BorderBrush="{DynamicResource PanelBorderBrush}" ⟦EOL⟧
-// 해설 L641: XAML UI 구조·속성·리소스 선언입니다: BorderThickness="1" />
-L000641 |                                                                          BorderThickness="1" /> ⟦EOL⟧
-// 해설 L642: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Grid.Column="1" Text="{Binding Value}" Margin="8,0,0,0"
-L000642 |                                                                  <TextBlock Grid.Column="1" Text="{Binding Value}" Margin="8,0,0,0" ⟦EOL⟧
-// 해설 L643: XAML UI 구조·속성·리소스 선언입니다: FontWeight="SemiBold" VerticalAlignment="Center" />
-L000643 |                                                                             FontWeight="SemiBold" VerticalAlignment="Center" /> ⟦EOL⟧
-// 해설 L644: XAML 요소 범위를 닫습니다.
-L000644 |                                                              </Grid> ⟦EOL⟧
-// 해설 L645: XAML 요소 범위를 닫습니다.
-L000645 |                                                          </Button> ⟦EOL⟧
-// 해설 L646: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Button Content="{Binding Value}"
-L000646 |                                                         <Button Content="{Binding Value}" ⟦EOL⟧
-// 해설 L647: XAML UI 구조·속성·리소스 선언입니다: FontWeight="SemiBold"
-L000647 |                                                                 FontWeight="SemiBold" ⟦EOL⟧
-// 해설 L648: XAML UI 구조·속성·리소스 선언입니다: HorizontalContentAlignment="Left"
-L000648 |                                                                 HorizontalContentAlignment="Left" ⟦EOL⟧
-// 해설 L649: XAML UI 구조·속성·리소스 선언입니다: Padding="6,0"
-L000649 |                                                                 Padding="6,0" ⟦EOL⟧
-// 해설 L650: XAML UI 구조·속성·리소스 선언입니다: PreviewMouseLeftButtonDown="OpenParameterValueInput">
-L000650 |                                                                 PreviewMouseLeftButtonDown="OpenParameterValueInput"> ⟦EOL⟧
-// 해설 L651: XAML UI 구조·속성·리소스 선언입니다: <Button.Style>
-L000651 |                                                             <Button.Style> ⟦EOL⟧
-// 해설 L652: XAML UI 구조·속성·리소스 선언입니다: <Style TargetType="Button" BasedOn="{StaticResource SettingParameterValueButton}">
-L000652 |                                                                 <Style TargetType="Button" BasedOn="{StaticResource SettingParameterValueButton}"> ⟦EOL⟧
-// 해설 L653: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Visibility" Value="Visible" />
-L000653 |                                                                     <Setter Property="Visibility" Value="Visible" /> ⟦EOL⟧
-// 해설 L654: XAML UI 구조·속성·리소스 선언입니다: <Style.Triggers>
-L000654 |                                                                     <Style.Triggers> ⟦EOL⟧
-// 해설 L655: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataTrigger Binding="{Binding UsesSelectionEditor}" Value="True">
-L000655 |                                                                         <DataTrigger Binding="{Binding UsesSelectionEditor}" Value="True"> ⟦EOL⟧
-// 해설 L656: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Visibility" Value="Collapsed" />
-L000656 |                                                                             <Setter Property="Visibility" Value="Collapsed" /> ⟦EOL⟧
-// 해설 L657: XAML 요소 범위를 닫습니다.
-L000657 |                                                                         </DataTrigger> ⟦EOL⟧
-// 해설 L658: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataTrigger Binding="{Binding IsColorSetting}" Value="True">
-L000658 |                                                                          <DataTrigger Binding="{Binding IsColorSetting}" Value="True"> ⟦EOL⟧
-// 해설 L659: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Visibility" Value="Collapsed" />
-L000659 |                                                                              <Setter Property="Visibility" Value="Collapsed" /> ⟦EOL⟧
-// 해설 L660: XAML 요소 범위를 닫습니다.
-L000660 |                                                                          </DataTrigger> ⟦EOL⟧
-// 해설 L661: XAML 요소 범위를 닫습니다.
-L000661 |                                                                     </Style.Triggers> ⟦EOL⟧
-// 해설 L662: XAML 요소 범위를 닫습니다.
-L000662 |                                                                 </Style> ⟦EOL⟧
+L000637 |                                                              </Button.Style> ⟦EOL⟧
+// 해설 L638: XAML UI 구조·속성·리소스 선언입니다: <Grid>
+L000638 |                                                              <Grid> ⟦EOL⟧
+// 해설 L639: XAML UI 구조·속성·리소스 선언입니다: <Grid.ColumnDefinitions>
+L000639 |                                                                  <Grid.ColumnDefinitions> ⟦EOL⟧
+// 해설 L640: XAML UI 구조·속성·리소스 선언입니다: <ColumnDefinition Width="32" />
+L000640 |                                                                      <ColumnDefinition Width="32" /> ⟦EOL⟧
+// 해설 L641: XAML UI 구조·속성·리소스 선언입니다: <ColumnDefinition Width="*" />
+L000641 |                                                                      <ColumnDefinition Width="*" /> ⟦EOL⟧
+// 해설 L642: XAML 요소 범위를 닫습니다.
+L000642 |                                                                  </Grid.ColumnDefinitions> ⟦EOL⟧
+// 해설 L643: XAML UI 구조·속성·리소스 선언입니다: <Border Width="22" Height="22" HorizontalAlignment="Left"
+L000643 |                                                                  <Border Width="22" Height="22" HorizontalAlignment="Left" ⟦EOL⟧
+// 해설 L644: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: Background="{Binding ColorBrush}"
+L000644 |                                                                          Background="{Binding ColorBrush}" ⟦EOL⟧
+// 해설 L645: XAML UI 구조·속성·리소스 선언입니다: BorderBrush="{DynamicResource PanelBorderBrush}"
+L000645 |                                                                          BorderBrush="{DynamicResource PanelBorderBrush}" ⟦EOL⟧
+// 해설 L646: XAML UI 구조·속성·리소스 선언입니다: BorderThickness="1" />
+L000646 |                                                                          BorderThickness="1" /> ⟦EOL⟧
+// 해설 L647: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Grid.Column="1" Text="{Binding Value}" Margin="8,0,0,0"
+L000647 |                                                                  <TextBlock Grid.Column="1" Text="{Binding Value}" Margin="8,0,0,0" ⟦EOL⟧
+// 해설 L648: XAML UI 구조·속성·리소스 선언입니다: FontWeight="SemiBold" VerticalAlignment="Center" />
+L000648 |                                                                             FontWeight="SemiBold" VerticalAlignment="Center" /> ⟦EOL⟧
+// 해설 L649: XAML 요소 범위를 닫습니다.
+L000649 |                                                              </Grid> ⟦EOL⟧
+// 해설 L650: XAML 요소 범위를 닫습니다.
+L000650 |                                                          </Button> ⟦EOL⟧
+// 해설 L651: XAML UI 구조·속성·리소스 선언입니다: <Button
+L000651 |                                                         <Button ⟦EOL⟧
+// 해설 L652: XAML UI 구조·속성·리소스 선언입니다: FontWeight="SemiBold"
+L000652 |                                                                 FontWeight="SemiBold" ⟦EOL⟧
+// 해설 L653: XAML UI 구조·속성·리소스 선언입니다: HorizontalContentAlignment="Left"
+L000653 |                                                                 HorizontalContentAlignment="Left" ⟦EOL⟧
+// 해설 L654: XAML UI 구조·속성·리소스 선언입니다: Padding="6,0"
+L000654 |                                                                 Padding="6,0" ⟦EOL⟧
+// 해설 L655: XAML UI 구조·속성·리소스 선언입니다: PreviewMouseLeftButtonDown="OpenParameterValueInput">
+L000655 |                                                                 PreviewMouseLeftButtonDown="OpenParameterValueInput"> ⟦EOL⟧
+// 해설 L656: XAML UI 구조·속성·리소스 선언입니다: <Button.Style>
+L000656 |                                                             <Button.Style> ⟦EOL⟧
+// 해설 L657: XAML UI 구조·속성·리소스 선언입니다: <Style TargetType="Button" BasedOn="{StaticResource SettingParameterValueButton}">
+L000657 |                                                                 <Style TargetType="Button" BasedOn="{StaticResource SettingParameterValueButton}"> ⟦EOL⟧
+// 해설 L658: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Visibility" Value="Visible" />
+L000658 |                                                                     <Setter Property="Visibility" Value="Visible" /> ⟦EOL⟧
+// 해설 L659: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Setter Property="Content" Value="{Binding Value}" />
+L000659 |                                                                     <Setter Property="Content" Value="{Binding Value}" /> ⟦EOL⟧
+// 해설 L660: XAML UI 구조·속성·리소스 선언입니다: <Style.Triggers>
+L000660 |                                                                     <Style.Triggers> ⟦EOL⟧
+// 해설 L661: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataTrigger Binding="{Binding UsesSelectionEditor}" Value="True">
+L000661 |                                                                         <DataTrigger Binding="{Binding UsesSelectionEditor}" Value="True"> ⟦EOL⟧
+// 해설 L662: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Visibility" Value="Collapsed" />
+L000662 |                                                                             <Setter Property="Visibility" Value="Collapsed" /> ⟦EOL⟧
 // 해설 L663: XAML 요소 범위를 닫습니다.
-L000663 |                                                             </Button.Style> ⟦EOL⟧
-// 해설 L664: XAML 요소 범위를 닫습니다.
-L000664 |                                                         </Button> ⟦EOL⟧
-// 해설 L665: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <ComboBox ItemsSource="{Binding ValueOptions}"
-L000665 |                                                         <ComboBox ItemsSource="{Binding ValueOptions}" ⟦EOL⟧
-// 해설 L666: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: SelectedItem="{Binding Value, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
-L000666 |                                                                   SelectedItem="{Binding Value, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" ⟦EOL⟧
-// 해설 L667: XAML UI 구조·속성·리소스 선언입니다: VerticalContentAlignment="Center">
-L000667 |                                                                   VerticalContentAlignment="Center"> ⟦EOL⟧
-// 해설 L668: XAML UI 구조·속성·리소스 선언입니다: <ComboBox.Style>
-L000668 |                                                             <ComboBox.Style> ⟦EOL⟧
-// 해설 L669: XAML UI 구조·속성·리소스 선언입니다: <Style TargetType="ComboBox"
-L000669 |                                                                 <Style TargetType="ComboBox" ⟦EOL⟧
-// 해설 L670: XAML UI 구조·속성·리소스 선언입니다: BasedOn="{StaticResource SettingComboBox}">
-L000670 |                                                                        BasedOn="{StaticResource SettingComboBox}"> ⟦EOL⟧
-// 해설 L671: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Height" Value="Auto" />
-L000671 |                                                                     <Setter Property="Height" Value="Auto" /> ⟦EOL⟧
-// 해설 L672: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Margin" Value="0" />
-L000672 |                                                                     <Setter Property="Margin" Value="0" /> ⟦EOL⟧
-// 해설 L673: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="FocusVisualStyle" Value="{x:Null}" />
-L000673 |                                                                     <Setter Property="FocusVisualStyle" Value="{x:Null}" /> ⟦EOL⟧
-// 해설 L674: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="HorizontalAlignment" Value="Stretch" />
-L000674 |                                                                     <Setter Property="HorizontalAlignment" Value="Stretch" /> ⟦EOL⟧
-// 해설 L675: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="VerticalAlignment" Value="Stretch" />
-L000675 |                                                                     <Setter Property="VerticalAlignment" Value="Stretch" /> ⟦EOL⟧
-// 해설 L676: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Visibility" Value="Collapsed" />
-L000676 |                                                                     <Setter Property="Visibility" Value="Collapsed" /> ⟦EOL⟧
-// 해설 L677: XAML UI 구조·속성·리소스 선언입니다: <Style.Triggers>
-L000677 |                                                                     <Style.Triggers> ⟦EOL⟧
-// 해설 L678: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataTrigger Binding="{Binding UsesSelectionEditor}" Value="True">
-L000678 |                                                                         <DataTrigger Binding="{Binding UsesSelectionEditor}" Value="True"> ⟦EOL⟧
-// 해설 L679: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Visibility" Value="Visible" />
-L000679 |                                                                             <Setter Property="Visibility" Value="Visible" /> ⟦EOL⟧
-// 해설 L680: XAML 요소 범위를 닫습니다.
-L000680 |                                                                         </DataTrigger> ⟦EOL⟧
-// 해설 L681: XAML 요소 범위를 닫습니다.
-L000681 |                                                                     </Style.Triggers> ⟦EOL⟧
-// 해설 L682: XAML 요소 범위를 닫습니다.
-L000682 |                                                                 </Style> ⟦EOL⟧
-// 해설 L683: XAML 요소 범위를 닫습니다.
-L000683 |                                                             </ComboBox.Style> ⟦EOL⟧
-// 해설 L684: XAML 요소 범위를 닫습니다.
-L000684 |                                                         </ComboBox> ⟦EOL⟧
-// 해설 L685: XAML 요소 범위를 닫습니다.
-L000685 |                                                     </Grid> ⟦EOL⟧
+L000663 |                                                                         </DataTrigger> ⟦EOL⟧
+// 해설 L664: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataTrigger Binding="{Binding IsColorSetting}" Value="True">
+L000664 |                                                                          <DataTrigger Binding="{Binding IsColorSetting}" Value="True"> ⟦EOL⟧
+// 해설 L665: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Visibility" Value="Collapsed" />
+L000665 |                                                                              <Setter Property="Visibility" Value="Collapsed" /> ⟦EOL⟧
+// 해설 L666: XAML 요소 범위를 닫습니다.
+L000666 |                                                                          </DataTrigger> ⟦EOL⟧
+// 해설 L667: XAML 요소 범위를 닫습니다.
+L000667 |                                                                     </Style.Triggers> ⟦EOL⟧
+// 해설 L668: XAML 요소 범위를 닫습니다.
+L000668 |                                                                 </Style> ⟦EOL⟧
+// 해설 L669: XAML 요소 범위를 닫습니다.
+L000669 |                                                             </Button.Style> ⟦EOL⟧
+// 해설 L670: XAML 요소 범위를 닫습니다.
+L000670 |                                                         </Button> ⟦EOL⟧
+// 해설 L671: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <ComboBox ItemsSource="{Binding ValueOptions}"
+L000671 |                                                         <ComboBox ItemsSource="{Binding ValueOptions}" ⟦EOL⟧
+// 해설 L672: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: SelectedItem="{Binding Value, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+L000672 |                                                                   SelectedItem="{Binding Value, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" ⟦EOL⟧
+// 해설 L673: XAML UI 구조·속성·리소스 선언입니다: VerticalContentAlignment="Center">
+L000673 |                                                                   VerticalContentAlignment="Center"> ⟦EOL⟧
+// 해설 L674: XAML UI 구조·속성·리소스 선언입니다: <ComboBox.Style>
+L000674 |                                                             <ComboBox.Style> ⟦EOL⟧
+// 해설 L675: XAML UI 구조·속성·리소스 선언입니다: <Style TargetType="ComboBox"
+L000675 |                                                                 <Style TargetType="ComboBox" ⟦EOL⟧
+// 해설 L676: XAML UI 구조·속성·리소스 선언입니다: BasedOn="{StaticResource SettingComboBox}">
+L000676 |                                                                        BasedOn="{StaticResource SettingComboBox}"> ⟦EOL⟧
+// 해설 L677: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Height" Value="Auto" />
+L000677 |                                                                     <Setter Property="Height" Value="Auto" /> ⟦EOL⟧
+// 해설 L678: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Margin" Value="0" />
+L000678 |                                                                     <Setter Property="Margin" Value="0" /> ⟦EOL⟧
+// 해설 L679: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="FocusVisualStyle" Value="{x:Null}" />
+L000679 |                                                                     <Setter Property="FocusVisualStyle" Value="{x:Null}" /> ⟦EOL⟧
+// 해설 L680: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="HorizontalAlignment" Value="Stretch" />
+L000680 |                                                                     <Setter Property="HorizontalAlignment" Value="Stretch" /> ⟦EOL⟧
+// 해설 L681: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="VerticalAlignment" Value="Stretch" />
+L000681 |                                                                     <Setter Property="VerticalAlignment" Value="Stretch" /> ⟦EOL⟧
+// 해설 L682: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Visibility" Value="Collapsed" />
+L000682 |                                                                     <Setter Property="Visibility" Value="Collapsed" /> ⟦EOL⟧
+// 해설 L683: XAML UI 구조·속성·리소스 선언입니다: <Style.Triggers>
+L000683 |                                                                     <Style.Triggers> ⟦EOL⟧
+// 해설 L684: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataTrigger Binding="{Binding UsesSelectionEditor}" Value="True">
+L000684 |                                                                         <DataTrigger Binding="{Binding UsesSelectionEditor}" Value="True"> ⟦EOL⟧
+// 해설 L685: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Visibility" Value="Visible" />
+L000685 |                                                                             <Setter Property="Visibility" Value="Visible" /> ⟦EOL⟧
 // 해설 L686: XAML 요소 범위를 닫습니다.
-L000686 |                                                 </DataTemplate> ⟦EOL⟧
+L000686 |                                                                         </DataTrigger> ⟦EOL⟧
 // 해설 L687: XAML 요소 범위를 닫습니다.
-L000687 |                                             </DataGridTemplateColumn.CellEditingTemplate> ⟦EOL⟧
+L000687 |                                                                     </Style.Triggers> ⟦EOL⟧
 // 해설 L688: XAML 요소 범위를 닫습니다.
-L000688 |                                         </DataGridTemplateColumn> ⟦EOL⟧
-// 해설 L689: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="Unit" Binding="{Binding Unit}" Width="90" IsReadOnly="True" />
-L000689 |                                         <DataGridTextColumn Header="Unit" Binding="{Binding Unit}" Width="90" IsReadOnly="True" /> ⟦EOL⟧
-// 해설 L690: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="설명" Binding="{Binding Description}" Width="*" IsReadOnly="True" />
-L000690 |                                         <DataGridTextColumn Header="설명" Binding="{Binding Description}" Width="*" IsReadOnly="True" /> ⟦EOL⟧
+L000688 |                                                                 </Style> ⟦EOL⟧
+// 해설 L689: XAML 요소 범위를 닫습니다.
+L000689 |                                                             </ComboBox.Style> ⟦EOL⟧
+// 해설 L690: XAML 요소 범위를 닫습니다.
+L000690 |                                                         </ComboBox> ⟦EOL⟧
 // 해설 L691: XAML 요소 범위를 닫습니다.
-L000691 |                                     </DataGrid.Columns> ⟦EOL⟧
+L000691 |                                                     </Grid> ⟦EOL⟧
 // 해설 L692: XAML 요소 범위를 닫습니다.
-L000692 |                                 </DataGrid> ⟦EOL⟧
-L000693 |  ⟦EOL⟧
-// 해설 L694: XAML UI 구조·속성·리소스 선언입니다: <Border Grid.Row="0"
-L000694 |                                 <Border Grid.Row="0" ⟦EOL⟧
-// 해설 L695: XAML UI 구조·속성·리소스 선언입니다: Grid.RowSpan="2"
-L000695 |                                         Grid.RowSpan="2" ⟦EOL⟧
-// 해설 L696: XAML UI 구조·속성·리소스 선언입니다: Style="{StaticResource PanelBorder}"
-L000696 |                                         Style="{StaticResource PanelBorder}" ⟦EOL⟧
-// 해설 L697: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: Visibility="{Binding CurrentScreen.Setting.IsInterfaceTab, Converter={StaticResource BooleanToVisibilityConverter}}">
-L000697 |                                         Visibility="{Binding CurrentScreen.Setting.IsInterfaceTab, Converter={StaticResource BooleanToVisibilityConverter}}"> ⟦EOL⟧
-// 해설 L698: XAML UI 구조·속성·리소스 선언입니다: <DockPanel>
-L000698 |                                     <DockPanel> ⟦EOL⟧
-// 해설 L699: XAML UI 구조·속성·리소스 선언입니다: <TextBlock DockPanel.Dock="Top"
-L000699 |                                         <TextBlock DockPanel.Dock="Top" ⟦EOL⟧
-// 해설 L700: XAML UI 구조·속성·리소스 선언입니다: Text="JHMI_INTERFACE.csv"
-L000700 |                                                    Text="JHMI_INTERFACE.csv" ⟦EOL⟧
-// 해설 L701: XAML UI 구조·속성·리소스 선언입니다: Style="{StaticResource PanelTitle}"
-L000701 |                                                    Style="{StaticResource PanelTitle}" ⟦EOL⟧
-// 해설 L702: XAML UI 구조·속성·리소스 선언입니다: FontSize="18" />
-L000702 |                                                    FontSize="18" /> ⟦EOL⟧
-// 해설 L703: XAML UI 구조·속성·리소스 선언입니다: <DataGrid x:Name="InterfaceGrid"
-L000703 |                                         <DataGrid x:Name="InterfaceGrid" ⟦EOL⟧
-// 해설 L704: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: ItemsSource="{Binding CurrentScreen.Setting.InterfaceRows}"
-L000704 |                                                   ItemsSource="{Binding CurrentScreen.Setting.InterfaceRows}" ⟦EOL⟧
-// 해설 L705: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: SelectedItem="{Binding CurrentScreen.Setting.SelectedInterfaceRow, Mode=TwoWay}"
-L000705 |                                                   SelectedItem="{Binding CurrentScreen.Setting.SelectedInterfaceRow, Mode=TwoWay}" ⟦EOL⟧
-// 해설 L706: XAML UI 구조·속성·리소스 선언입니다: IsReadOnly="False"
-L000706 |                                                   IsReadOnly="False" ⟦EOL⟧
-// 해설 L707: XAML UI 구조·속성·리소스 선언입니다: Style="{StaticResource PlainDataGrid}"
-L000707 |                                                   Style="{StaticResource PlainDataGrid}" ⟦EOL⟧
-// 해설 L708: XAML UI 구조·속성·리소스 선언입니다: FontSize="12"
-L000708 |                                                   FontSize="12" ⟦EOL⟧
-// 해설 L709: XAML UI 구조·속성·리소스 선언입니다: ColumnHeaderHeight="40"
-L000709 |                                                   ColumnHeaderHeight="40" ⟦EOL⟧
-// 해설 L710: XAML UI 구조·속성·리소스 선언입니다: RowHeight="38"
-L000710 |                                                   RowHeight="38" ⟦EOL⟧
-// 해설 L711: XAML UI 구조·속성·리소스 선언입니다: SelectionMode="Single"
-L000711 |                                                   SelectionMode="Single" ⟦EOL⟧
-// 해설 L712: XAML UI 구조·속성·리소스 선언입니다: SelectionUnit="FullRow"
-L000712 |                                                   SelectionUnit="FullRow" ⟦EOL⟧
-// 해설 L713: XAML UI 구조·속성·리소스 선언입니다: ScrollViewer.HorizontalScrollBarVisibility="Auto"
-L000713 |                                                   ScrollViewer.HorizontalScrollBarVisibility="Auto" ⟦EOL⟧
-// 해설 L714: XAML UI 구조·속성·리소스 선언입니다: ScrollViewer.VerticalScrollBarVisibility="Auto">
-L000714 |                                                   ScrollViewer.VerticalScrollBarVisibility="Auto"> ⟦EOL⟧
-// 해설 L715: XAML UI 구조·속성·리소스 선언입니다: <DataGrid.RowStyle>
-L000715 |                                             <DataGrid.RowStyle> ⟦EOL⟧
-// 해설 L716: XAML UI 구조·속성·리소스 선언입니다: <Style TargetType="DataGridRow">
-L000716 |                                                 <Style TargetType="DataGridRow"> ⟦EOL⟧
-// 해설 L717: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Background" Value="Transparent" />
-L000717 |                                                     <Setter Property="Background" Value="Transparent" /> ⟦EOL⟧
-// 해설 L718: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="BorderBrush" Value="Transparent" />
-L000718 |                                                     <Setter Property="BorderBrush" Value="Transparent" /> ⟦EOL⟧
-// 해설 L719: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="BorderThickness" Value="0" />
-L000719 |                                                     <Setter Property="BorderThickness" Value="0" /> ⟦EOL⟧
-// 해설 L720: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Foreground" Value="{DynamicResource TextPrimaryBrush}" />
-L000720 |                                                     <Setter Property="Foreground" Value="{DynamicResource TextPrimaryBrush}" /> ⟦EOL⟧
-// 해설 L721: XAML UI 구조·속성·리소스 선언입니다: <Style.Triggers>
-L000721 |                                                     <Style.Triggers> ⟦EOL⟧
-// 해설 L722: XAML UI 구조·속성·리소스 선언입니다: <Trigger Property="IsMouseOver" Value="True">
-L000722 |                                                         <Trigger Property="IsMouseOver" Value="True"> ⟦EOL⟧
-// 해설 L723: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Background" Value="{DynamicResource PanelAltBackgroundBrush}" />
-L000723 |                                                             <Setter Property="Background" Value="{DynamicResource PanelAltBackgroundBrush}" /> ⟦EOL⟧
-// 해설 L724: XAML 요소 범위를 닫습니다.
-L000724 |                                                         </Trigger> ⟦EOL⟧
-// 해설 L725: XAML UI 구조·속성·리소스 선언입니다: <Trigger Property="IsSelected" Value="True">
-L000725 |                                                         <Trigger Property="IsSelected" Value="True"> ⟦EOL⟧
-// 해설 L726: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Background" Value="{DynamicResource MenuItemSelectedBackgroundBrush}" />
-L000726 |                                                             <Setter Property="Background" Value="{DynamicResource MenuItemSelectedBackgroundBrush}" /> ⟦EOL⟧
-// 해설 L727: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="BorderBrush" Value="{DynamicResource MenuItemSelectedBorderBrush}" />
-L000727 |                                                             <Setter Property="BorderBrush" Value="{DynamicResource MenuItemSelectedBorderBrush}" /> ⟦EOL⟧
-// 해설 L728: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="BorderThickness" Value="4,0,0,0" />
-L000728 |                                                             <Setter Property="BorderThickness" Value="4,0,0,0" /> ⟦EOL⟧
-// 해설 L729: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Foreground" Value="{DynamicResource MenuItemSelectedTextBrush}" />
-L000729 |                                                             <Setter Property="Foreground" Value="{DynamicResource MenuItemSelectedTextBrush}" /> ⟦EOL⟧
-// 해설 L730: XAML 요소 범위를 닫습니다.
-L000730 |                                                         </Trigger> ⟦EOL⟧
-// 해설 L731: XAML 요소 범위를 닫습니다.
-L000731 |                                                     </Style.Triggers> ⟦EOL⟧
-// 해설 L732: XAML 요소 범위를 닫습니다.
-L000732 |                                                 </Style> ⟦EOL⟧
-// 해설 L733: XAML 요소 범위를 닫습니다.
-L000733 |                                             </DataGrid.RowStyle> ⟦EOL⟧
-// 해설 L734: XAML UI 구조·속성·리소스 선언입니다: <DataGrid.CellStyle>
-L000734 |                                             <DataGrid.CellStyle> ⟦EOL⟧
-// 해설 L735: XAML UI 구조·속성·리소스 선언입니다: <Style TargetType="DataGridCell" BasedOn="{StaticResource PlainDataGridCell}">
-L000735 |                                                 <Style TargetType="DataGridCell" BasedOn="{StaticResource PlainDataGridCell}"> ⟦EOL⟧
-// 해설 L736: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Background" Value="Transparent" />
-L000736 |                                                     <Setter Property="Background" Value="Transparent" /> ⟦EOL⟧
-// 해설 L737: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Foreground" Value="{DynamicResource TextPrimaryBrush}" />
-L000737 |                                                     <Setter Property="Foreground" Value="{DynamicResource TextPrimaryBrush}" /> ⟦EOL⟧
-// 해설 L738: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="BorderBrush" Value="{DynamicResource PanelBorderBrush}" />
-L000738 |                                                     <Setter Property="BorderBrush" Value="{DynamicResource PanelBorderBrush}" /> ⟦EOL⟧
-// 해설 L739: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="BorderThickness" Value="0,0,1,0" />
-L000739 |                                                     <Setter Property="BorderThickness" Value="0,0,1,0" /> ⟦EOL⟧
-// 해설 L740: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Padding" Value="0" />
-L000740 |                                                     <Setter Property="Padding" Value="0" /> ⟦EOL⟧
-// 해설 L741: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="FocusVisualStyle" Value="{x:Null}" />
-L000741 |                                                     <Setter Property="FocusVisualStyle" Value="{x:Null}" /> ⟦EOL⟧
-// 해설 L742: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="HorizontalContentAlignment" Value="Stretch" />
-L000742 |                                                     <Setter Property="HorizontalContentAlignment" Value="Stretch" /> ⟦EOL⟧
-// 해설 L743: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="VerticalContentAlignment" Value="Stretch" />
-L000743 |                                                     <Setter Property="VerticalContentAlignment" Value="Stretch" /> ⟦EOL⟧
-// 해설 L744: XAML UI 구조·속성·리소스 선언입니다: <Style.Triggers>
-L000744 |                                                     <Style.Triggers> ⟦EOL⟧
-// 해설 L745: XAML UI 구조·속성·리소스 선언입니다: <Trigger Property="IsSelected" Value="True">
-L000745 |                                                         <Trigger Property="IsSelected" Value="True"> ⟦EOL⟧
-// 해설 L746: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Background" Value="{DynamicResource MenuItemSelectedBackgroundBrush}" />
-L000746 |                                                             <Setter Property="Background" Value="{DynamicResource MenuItemSelectedBackgroundBrush}" /> ⟦EOL⟧
-// 해설 L747: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Foreground" Value="{DynamicResource MenuItemSelectedTextBrush}" />
-L000747 |                                                             <Setter Property="Foreground" Value="{DynamicResource MenuItemSelectedTextBrush}" /> ⟦EOL⟧
-// 해설 L748: XAML 요소 범위를 닫습니다.
-L000748 |                                                         </Trigger> ⟦EOL⟧
-// 해설 L749: XAML 요소 범위를 닫습니다.
-L000749 |                                                     </Style.Triggers> ⟦EOL⟧
-// 해설 L750: XAML 요소 범위를 닫습니다.
-L000750 |                                                 </Style> ⟦EOL⟧
-// 해설 L751: XAML 요소 범위를 닫습니다.
-L000751 |                                             </DataGrid.CellStyle> ⟦EOL⟧
-// 해설 L752: XAML UI 구조·속성·리소스 선언입니다: <DataGrid.Columns>
-L000752 |                                             <DataGrid.Columns> ⟦EOL⟧
-// 해설 L753: XAML UI 구조·속성·리소스 선언입니다: <DataGridTextColumn Header="No."
-L000753 |                                                 <DataGridTextColumn Header="No." ⟦EOL⟧
-// 해설 L754: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: Binding="{Binding No, Mode=OneWay}"
-L000754 |                                                                     Binding="{Binding No, Mode=OneWay}" ⟦EOL⟧
-// 해설 L755: XAML UI 구조·속성·리소스 선언입니다: Width="48"
-L000755 |                                                                     Width="48" ⟦EOL⟧
-// 해설 L756: XAML UI 구조·속성·리소스 선언입니다: IsReadOnly="True" />
-L000756 |                                                                     IsReadOnly="True" /> ⟦EOL⟧
-// 해설 L757: XAML UI 구조·속성·리소스 선언입니다: <DataGridTemplateColumn Header="TYPE" Width="126">
-L000757 |                                                 <DataGridTemplateColumn Header="TYPE" Width="126"> ⟦EOL⟧
-// 해설 L758: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTemplateColumn.CellTemplate><DataTemplate><ComboBox ItemsSource="{Binding TypeOptions}" SelectedItem="{Binding Type, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" Sty
-L000758 |                                                     <DataGridTemplateColumn.CellTemplate><DataTemplate><ComboBox ItemsSource="{Binding TypeOptions}" SelectedItem="{Binding Type, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" Style="{StaticResource SettingGridComboBox}" /></DataTemplate></DataGridTemplateColumn.CellTemplate> ⟦EOL⟧
+L000692 |                                                 </DataTemplate> ⟦EOL⟧
+// 해설 L693: XAML 요소 범위를 닫습니다.
+L000693 |                                             </DataGridTemplateColumn.CellEditingTemplate> ⟦EOL⟧
+// 해설 L694: XAML 요소 범위를 닫습니다.
+L000694 |                                         </DataGridTemplateColumn> ⟦EOL⟧
+// 해설 L695: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="Unit" Binding="{Binding Unit}" Width="90" IsReadOnly="True" />
+L000695 |                                         <DataGridTextColumn Header="Unit" Binding="{Binding Unit}" Width="90" IsReadOnly="True" /> ⟦EOL⟧
+// 해설 L696: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="설명" Binding="{Binding Description}" Width="*" IsReadOnly="True" />
+L000696 |                                         <DataGridTextColumn Header="설명" Binding="{Binding Description}" Width="*" IsReadOnly="True" /> ⟦EOL⟧
+// 해설 L697: XAML 요소 범위를 닫습니다.
+L000697 |                                     </DataGrid.Columns> ⟦EOL⟧
+// 해설 L698: XAML 요소 범위를 닫습니다.
+L000698 |                                 </DataGrid> ⟦EOL⟧
+L000699 |  ⟦EOL⟧
+// 해설 L700: XAML UI 구조·속성·리소스 선언입니다: <Border Grid.Row="0"
+L000700 |                                 <Border Grid.Row="0" ⟦EOL⟧
+// 해설 L701: XAML UI 구조·속성·리소스 선언입니다: Grid.RowSpan="2"
+L000701 |                                         Grid.RowSpan="2" ⟦EOL⟧
+// 해설 L702: XAML UI 구조·속성·리소스 선언입니다: Style="{StaticResource PanelBorder}"
+L000702 |                                         Style="{StaticResource PanelBorder}" ⟦EOL⟧
+// 해설 L703: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: Visibility="{Binding CurrentScreen.Setting.IsInterfaceTab, Converter={StaticResource BooleanToVisibilityConverter}}">
+L000703 |                                         Visibility="{Binding CurrentScreen.Setting.IsInterfaceTab, Converter={StaticResource BooleanToVisibilityConverter}}"> ⟦EOL⟧
+// 해설 L704: XAML UI 구조·속성·리소스 선언입니다: <DockPanel>
+L000704 |                                     <DockPanel> ⟦EOL⟧
+// 해설 L705: XAML UI 구조·속성·리소스 선언입니다: <TextBlock DockPanel.Dock="Top"
+L000705 |                                         <TextBlock DockPanel.Dock="Top" ⟦EOL⟧
+// 해설 L706: XAML UI 구조·속성·리소스 선언입니다: Text="JHMI_INTERFACE.csv"
+L000706 |                                                    Text="JHMI_INTERFACE.csv" ⟦EOL⟧
+// 해설 L707: XAML UI 구조·속성·리소스 선언입니다: Style="{StaticResource PanelTitle}"
+L000707 |                                                    Style="{StaticResource PanelTitle}" ⟦EOL⟧
+// 해설 L708: XAML UI 구조·속성·리소스 선언입니다: FontSize="18" />
+L000708 |                                                    FontSize="18" /> ⟦EOL⟧
+// 해설 L709: XAML UI 구조·속성·리소스 선언입니다: <DataGrid x:Name="InterfaceGrid"
+L000709 |                                         <DataGrid x:Name="InterfaceGrid" ⟦EOL⟧
+// 해설 L710: XAML UI 구조·속성·리소스 선언입니다: EnableRowVirtualization="True"
+L000710 |                                                   EnableRowVirtualization="True" ⟦EOL⟧
+// 해설 L711: XAML UI 구조·속성·리소스 선언입니다: EnableColumnVirtualization="True"
+L000711 |                                                   EnableColumnVirtualization="True" ⟦EOL⟧
+// 해설 L712: XAML UI 구조·속성·리소스 선언입니다: VirtualizingPanel.VirtualizationMode="Recycling"
+L000712 |                                                   VirtualizingPanel.VirtualizationMode="Recycling" ⟦EOL⟧
+// 해설 L713: XAML UI 구조·속성·리소스 선언입니다: ScrollViewer.CanContentScroll="True"
+L000713 |                                                   ScrollViewer.CanContentScroll="True" ⟦EOL⟧
+// 해설 L714: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: ItemsSource="{Binding CurrentScreen.Setting.InterfaceRows}"
+L000714 |                                                   ItemsSource="{Binding CurrentScreen.Setting.InterfaceRows}" ⟦EOL⟧
+// 해설 L715: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: SelectedItem="{Binding CurrentScreen.Setting.SelectedInterfaceRow, Mode=TwoWay}"
+L000715 |                                                   SelectedItem="{Binding CurrentScreen.Setting.SelectedInterfaceRow, Mode=TwoWay}" ⟦EOL⟧
+// 해설 L716: XAML UI 구조·속성·리소스 선언입니다: IsReadOnly="False"
+L000716 |                                                   IsReadOnly="False" ⟦EOL⟧
+// 해설 L717: XAML UI 구조·속성·리소스 선언입니다: Style="{StaticResource PlainDataGrid}"
+L000717 |                                                   Style="{StaticResource PlainDataGrid}" ⟦EOL⟧
+// 해설 L718: XAML UI 구조·속성·리소스 선언입니다: FontSize="12"
+L000718 |                                                   FontSize="12" ⟦EOL⟧
+// 해설 L719: XAML UI 구조·속성·리소스 선언입니다: ColumnHeaderHeight="40"
+L000719 |                                                   ColumnHeaderHeight="40" ⟦EOL⟧
+// 해설 L720: XAML UI 구조·속성·리소스 선언입니다: RowHeight="38"
+L000720 |                                                   RowHeight="38" ⟦EOL⟧
+// 해설 L721: XAML UI 구조·속성·리소스 선언입니다: SelectionMode="Single"
+L000721 |                                                   SelectionMode="Single" ⟦EOL⟧
+// 해설 L722: XAML UI 구조·속성·리소스 선언입니다: SelectionUnit="FullRow"
+L000722 |                                                   SelectionUnit="FullRow" ⟦EOL⟧
+// 해설 L723: XAML UI 구조·속성·리소스 선언입니다: ScrollViewer.HorizontalScrollBarVisibility="Auto"
+L000723 |                                                   ScrollViewer.HorizontalScrollBarVisibility="Auto" ⟦EOL⟧
+// 해설 L724: XAML UI 구조·속성·리소스 선언입니다: ScrollViewer.VerticalScrollBarVisibility="Auto">
+L000724 |                                                   ScrollViewer.VerticalScrollBarVisibility="Auto"> ⟦EOL⟧
+// 해설 L725: XAML UI 구조·속성·리소스 선언입니다: <DataGrid.RowStyle>
+L000725 |                                             <DataGrid.RowStyle> ⟦EOL⟧
+// 해설 L726: XAML UI 구조·속성·리소스 선언입니다: <Style TargetType="DataGridRow">
+L000726 |                                                 <Style TargetType="DataGridRow"> ⟦EOL⟧
+// 해설 L727: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Background" Value="Transparent" />
+L000727 |                                                     <Setter Property="Background" Value="Transparent" /> ⟦EOL⟧
+// 해설 L728: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="BorderBrush" Value="Transparent" />
+L000728 |                                                     <Setter Property="BorderBrush" Value="Transparent" /> ⟦EOL⟧
+// 해설 L729: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="BorderThickness" Value="0" />
+L000729 |                                                     <Setter Property="BorderThickness" Value="0" /> ⟦EOL⟧
+// 해설 L730: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Foreground" Value="{DynamicResource TextPrimaryBrush}" />
+L000730 |                                                     <Setter Property="Foreground" Value="{DynamicResource TextPrimaryBrush}" /> ⟦EOL⟧
+// 해설 L731: XAML UI 구조·속성·리소스 선언입니다: <Style.Triggers>
+L000731 |                                                     <Style.Triggers> ⟦EOL⟧
+// 해설 L732: XAML UI 구조·속성·리소스 선언입니다: <Trigger Property="IsMouseOver" Value="True">
+L000732 |                                                         <Trigger Property="IsMouseOver" Value="True"> ⟦EOL⟧
+// 해설 L733: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Background" Value="{DynamicResource PanelAltBackgroundBrush}" />
+L000733 |                                                             <Setter Property="Background" Value="{DynamicResource PanelAltBackgroundBrush}" /> ⟦EOL⟧
+// 해설 L734: XAML 요소 범위를 닫습니다.
+L000734 |                                                         </Trigger> ⟦EOL⟧
+// 해설 L735: XAML UI 구조·속성·리소스 선언입니다: <Trigger Property="IsSelected" Value="True">
+L000735 |                                                         <Trigger Property="IsSelected" Value="True"> ⟦EOL⟧
+// 해설 L736: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Background" Value="{DynamicResource MenuItemSelectedBackgroundBrush}" />
+L000736 |                                                             <Setter Property="Background" Value="{DynamicResource MenuItemSelectedBackgroundBrush}" /> ⟦EOL⟧
+// 해설 L737: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="BorderBrush" Value="{DynamicResource MenuItemSelectedBorderBrush}" />
+L000737 |                                                             <Setter Property="BorderBrush" Value="{DynamicResource MenuItemSelectedBorderBrush}" /> ⟦EOL⟧
+// 해설 L738: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="BorderThickness" Value="4,0,0,0" />
+L000738 |                                                             <Setter Property="BorderThickness" Value="4,0,0,0" /> ⟦EOL⟧
+// 해설 L739: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Foreground" Value="{DynamicResource MenuItemSelectedTextBrush}" />
+L000739 |                                                             <Setter Property="Foreground" Value="{DynamicResource MenuItemSelectedTextBrush}" /> ⟦EOL⟧
+// 해설 L740: XAML 요소 범위를 닫습니다.
+L000740 |                                                         </Trigger> ⟦EOL⟧
+// 해설 L741: XAML 요소 범위를 닫습니다.
+L000741 |                                                     </Style.Triggers> ⟦EOL⟧
+// 해설 L742: XAML 요소 범위를 닫습니다.
+L000742 |                                                 </Style> ⟦EOL⟧
+// 해설 L743: XAML 요소 범위를 닫습니다.
+L000743 |                                             </DataGrid.RowStyle> ⟦EOL⟧
+// 해설 L744: XAML UI 구조·속성·리소스 선언입니다: <DataGrid.CellStyle>
+L000744 |                                             <DataGrid.CellStyle> ⟦EOL⟧
+// 해설 L745: XAML UI 구조·속성·리소스 선언입니다: <Style TargetType="DataGridCell" BasedOn="{StaticResource PlainDataGridCell}">
+L000745 |                                                 <Style TargetType="DataGridCell" BasedOn="{StaticResource PlainDataGridCell}"> ⟦EOL⟧
+// 해설 L746: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Background" Value="Transparent" />
+L000746 |                                                     <Setter Property="Background" Value="Transparent" /> ⟦EOL⟧
+// 해설 L747: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Foreground" Value="{DynamicResource TextPrimaryBrush}" />
+L000747 |                                                     <Setter Property="Foreground" Value="{DynamicResource TextPrimaryBrush}" /> ⟦EOL⟧
+// 해설 L748: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="BorderBrush" Value="{DynamicResource PanelBorderBrush}" />
+L000748 |                                                     <Setter Property="BorderBrush" Value="{DynamicResource PanelBorderBrush}" /> ⟦EOL⟧
+// 해설 L749: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="BorderThickness" Value="0,0,1,0" />
+L000749 |                                                     <Setter Property="BorderThickness" Value="0,0,1,0" /> ⟦EOL⟧
+// 해설 L750: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Padding" Value="0" />
+L000750 |                                                     <Setter Property="Padding" Value="0" /> ⟦EOL⟧
+// 해설 L751: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="FocusVisualStyle" Value="{x:Null}" />
+L000751 |                                                     <Setter Property="FocusVisualStyle" Value="{x:Null}" /> ⟦EOL⟧
+// 해설 L752: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+L000752 |                                                     <Setter Property="HorizontalContentAlignment" Value="Stretch" /> ⟦EOL⟧
+// 해설 L753: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="VerticalContentAlignment" Value="Stretch" />
+L000753 |                                                     <Setter Property="VerticalContentAlignment" Value="Stretch" /> ⟦EOL⟧
+// 해설 L754: XAML UI 구조·속성·리소스 선언입니다: <Style.Triggers>
+L000754 |                                                     <Style.Triggers> ⟦EOL⟧
+// 해설 L755: XAML UI 구조·속성·리소스 선언입니다: <Trigger Property="IsSelected" Value="True">
+L000755 |                                                         <Trigger Property="IsSelected" Value="True"> ⟦EOL⟧
+// 해설 L756: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Background" Value="{DynamicResource MenuItemSelectedBackgroundBrush}" />
+L000756 |                                                             <Setter Property="Background" Value="{DynamicResource MenuItemSelectedBackgroundBrush}" /> ⟦EOL⟧
+// 해설 L757: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Foreground" Value="{DynamicResource MenuItemSelectedTextBrush}" />
+L000757 |                                                             <Setter Property="Foreground" Value="{DynamicResource MenuItemSelectedTextBrush}" /> ⟦EOL⟧
+// 해설 L758: XAML 요소 범위를 닫습니다.
+L000758 |                                                         </Trigger> ⟦EOL⟧
 // 해설 L759: XAML 요소 범위를 닫습니다.
-L000759 |                                                 </DataGridTemplateColumn> ⟦EOL⟧
-// 해설 L760: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTemplateColumn Header="DEVICE" Width="142"><DataGridTemplateColumn.CellTemplate><DataTemplate><ComboBox ItemsSource="{Binding DeviceOptions}" SelectedItem="{Binding Device
-L000760 |                                                 <DataGridTemplateColumn Header="DEVICE" Width="142"><DataGridTemplateColumn.CellTemplate><DataTemplate><ComboBox ItemsSource="{Binding DeviceOptions}" SelectedItem="{Binding Device, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" Style="{StaticResource SettingGridComboBox}" /></DataTemplate></DataGridTemplateColumn.CellTemplate></DataGridTemplateColumn> ⟦EOL⟧
-// 해설 L761: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTemplateColumn Header="NUMBER" Width="78"><DataGridTemplateColumn.CellTemplate><DataTemplate><Button Content="{Binding Number}" Tag="NUMBER" Style="{StaticResource Setting
-L000761 |                                                 <DataGridTemplateColumn Header="NUMBER" Width="78"><DataGridTemplateColumn.CellTemplate><DataTemplate><Button Content="{Binding Number}" Tag="NUMBER" Style="{StaticResource SettingParameterValueButton}" PreviewMouseLeftButtonDown="OpenInterfaceValueInput" HorizontalContentAlignment="Left" Padding="6,0" /></DataTemplate></DataGridTemplateColumn.CellTemplate></DataGridTemplateColumn> ⟦EOL⟧
-// 해설 L762: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTemplateColumn Header="NICKNAME" Width="142"><DataGridTemplateColumn.CellTemplate><DataTemplate><Button Content="{Binding NickName}" Tag="NICKNAME" Style="{StaticResource
-L000762 |                                                 <DataGridTemplateColumn Header="NICKNAME" Width="142"><DataGridTemplateColumn.CellTemplate><DataTemplate><Button Content="{Binding NickName}" Tag="NICKNAME" Style="{StaticResource SettingParameterValueButton}" PreviewMouseLeftButtonDown="OpenInterfaceValueInput" HorizontalContentAlignment="Left" Padding="6,0" /></DataTemplate></DataGridTemplateColumn.CellTemplate></DataGridTemplateColumn> ⟦EOL⟧
-// 해설 L763: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTemplateColumn Header="SYSTEM_SECTION" Width="140"><DataGridTemplateColumn.CellTemplate><DataTemplate><Button Content="{Binding SystemSection}" Tag="SYSTEM_SECTION" Style=
-L000763 |                                                 <DataGridTemplateColumn Header="SYSTEM_SECTION" Width="140"><DataGridTemplateColumn.CellTemplate><DataTemplate><Button Content="{Binding SystemSection}" Tag="SYSTEM_SECTION" Style="{StaticResource SettingParameterValueButton}" PreviewMouseLeftButtonDown="OpenInterfaceValueInput" HorizontalContentAlignment="Left" Padding="6,0" /></DataTemplate></DataGridTemplateColumn.CellTemplate></DataGridTemplateColumn> ⟦EOL⟧
-// 해설 L764: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTemplateColumn Header="AUTOCONNECTION" Width="132"><DataGridTemplateColumn.CellTemplate><DataTemplate><ComboBox ItemsSource="{Binding AutoConnectionOptions}" SelectedItem=
-L000764 |                                                 <DataGridTemplateColumn Header="AUTOCONNECTION" Width="132"><DataGridTemplateColumn.CellTemplate><DataTemplate><ComboBox ItemsSource="{Binding AutoConnectionOptions}" SelectedItem="{Binding AutoConnection, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" Style="{StaticResource SettingGridComboBox}" /></DataTemplate></DataGridTemplateColumn.CellTemplate></DataGridTemplateColumn> ⟦EOL⟧
-// 해설 L765: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTemplateColumn Header="SIMUL" Width="82"><DataGridTemplateColumn.CellTemplate><DataTemplate><ComboBox ItemsSource="{Binding AutoConnectionOptions}" SelectedItem="{Binding
-L000765 |                                                 <DataGridTemplateColumn Header="SIMUL" Width="82"><DataGridTemplateColumn.CellTemplate><DataTemplate><ComboBox ItemsSource="{Binding AutoConnectionOptions}" SelectedItem="{Binding Simul, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" Style="{StaticResource SettingGridComboBox}" /></DataTemplate></DataGridTemplateColumn.CellTemplate></DataGridTemplateColumn> ⟦EOL⟧
-// 해설 L766: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTemplateColumn Header="ARG1" Width="105"><DataGridTemplateColumn.CellTemplate><DataTemplate><Button Content="{Binding Arg1}" Tag="ARG1" Style="{StaticResource SettingParam
-L000766 |                                                 <DataGridTemplateColumn Header="ARG1" Width="105"><DataGridTemplateColumn.CellTemplate><DataTemplate><Button Content="{Binding Arg1}" Tag="ARG1" Style="{StaticResource SettingParameterValueButton}" PreviewMouseLeftButtonDown="OpenInterfaceValueInput" HorizontalContentAlignment="Left" Padding="6,0" /></DataTemplate></DataGridTemplateColumn.CellTemplate></DataGridTemplateColumn> ⟦EOL⟧
-// 해설 L767: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTemplateColumn Header="ARG2" Width="105"><DataGridTemplateColumn.CellTemplate><DataTemplate><Button Content="{Binding Arg2}" Tag="ARG2" Style="{StaticResource SettingParam
-L000767 |                                                 <DataGridTemplateColumn Header="ARG2" Width="105"><DataGridTemplateColumn.CellTemplate><DataTemplate><Button Content="{Binding Arg2}" Tag="ARG2" Style="{StaticResource SettingParameterValueButton}" PreviewMouseLeftButtonDown="OpenInterfaceValueInput" HorizontalContentAlignment="Left" Padding="6,0" /></DataTemplate></DataGridTemplateColumn.CellTemplate></DataGridTemplateColumn> ⟦EOL⟧
-// 해설 L768: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTemplateColumn Header="ARG3" Width="92"><DataGridTemplateColumn.CellTemplate><DataTemplate><Button Content="{Binding Arg3}" Tag="ARG3" Style="{StaticResource SettingParame
-L000768 |                                                 <DataGridTemplateColumn Header="ARG3" Width="92"><DataGridTemplateColumn.CellTemplate><DataTemplate><Button Content="{Binding Arg3}" Tag="ARG3" Style="{StaticResource SettingParameterValueButton}" PreviewMouseLeftButtonDown="OpenInterfaceValueInput" HorizontalContentAlignment="Left" Padding="6,0" /></DataTemplate></DataGridTemplateColumn.CellTemplate></DataGridTemplateColumn> ⟦EOL⟧
-// 해설 L769: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTemplateColumn Header="ARG4" Width="92"><DataGridTemplateColumn.CellTemplate><DataTemplate><Button Content="{Binding Arg4}" Tag="ARG4" Style="{StaticResource SettingParame
-L000769 |                                                 <DataGridTemplateColumn Header="ARG4" Width="92"><DataGridTemplateColumn.CellTemplate><DataTemplate><Button Content="{Binding Arg4}" Tag="ARG4" Style="{StaticResource SettingParameterValueButton}" PreviewMouseLeftButtonDown="OpenInterfaceValueInput" HorizontalContentAlignment="Left" Padding="6,0" /></DataTemplate></DataGridTemplateColumn.CellTemplate></DataGridTemplateColumn> ⟦EOL⟧
-// 해설 L770: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTemplateColumn Header="ARG5" Width="82"><DataGridTemplateColumn.CellTemplate><DataTemplate><Button Content="{Binding Arg5}" Tag="ARG5" Style="{StaticResource SettingParame
-L000770 |                                                 <DataGridTemplateColumn Header="ARG5" Width="82"><DataGridTemplateColumn.CellTemplate><DataTemplate><Button Content="{Binding Arg5}" Tag="ARG5" Style="{StaticResource SettingParameterValueButton}" PreviewMouseLeftButtonDown="OpenInterfaceValueInput" HorizontalContentAlignment="Left" Padding="6,0" /></DataTemplate></DataGridTemplateColumn.CellTemplate></DataGridTemplateColumn> ⟦EOL⟧
-// 해설 L771: XAML 요소 범위를 닫습니다.
-L000771 |                                             </DataGrid.Columns> ⟦EOL⟧
-// 해설 L772: XAML 요소 범위를 닫습니다.
-L000772 |                                         </DataGrid> ⟦EOL⟧
-// 해설 L773: XAML 요소 범위를 닫습니다.
-L000773 |                                     </DockPanel> ⟦EOL⟧
-// 해설 L774: XAML 요소 범위를 닫습니다.
-L000774 |                                 </Border> ⟦EOL⟧
-// 해설 L775: XAML 요소 범위를 닫습니다.
-L000775 |                             </Grid> ⟦EOL⟧
-// 해설 L776: XAML 요소 범위를 닫습니다.
-L000776 |                         </Grid> ⟦EOL⟧
-// 해설 L777: XAML 요소 범위를 닫습니다.
-L000777 |                     </Border> ⟦EOL⟧
-// 해설 L778: XAML 요소 범위를 닫습니다.
-L000778 |                 </Grid> ⟦EOL⟧
-// 해설 L779: XAML 요소 범위를 닫습니다.
-L000779 |             </Grid> ⟦EOL⟧
-L000780 |  ⟦EOL⟧
-// 해설 L781: XAML UI 구조·속성·리소스 선언입니다: <Border x:Name="HistoryPanel" Panel.ZIndex="1" Grid.Row="1" Margin="0,12,0,0" Style="{StaticResource PanelBorder}">
-L000781 |             <Border x:Name="HistoryPanel" Panel.ZIndex="1" Grid.Row="1" Margin="0,12,0,0" Style="{StaticResource PanelBorder}"> ⟦EOL⟧
-// 해설 L782: XAML UI 구조·속성·리소스 선언입니다: <Grid>
-L000782 |                 <Grid> ⟦EOL⟧
-// 해설 L783: XAML UI 구조·속성·리소스 선언입니다: <Grid.RowDefinitions>
-L000783 |                     <Grid.RowDefinitions> ⟦EOL⟧
-// 해설 L784: XAML UI 구조·속성·리소스 선언입니다: <RowDefinition Height="Auto" />
-L000784 |                         <RowDefinition Height="Auto" /> ⟦EOL⟧
-// 해설 L785: XAML UI 구조·속성·리소스 선언입니다: <RowDefinition Height="*" />
-L000785 |                         <RowDefinition Height="*" /> ⟦EOL⟧
+L000759 |                                                     </Style.Triggers> ⟦EOL⟧
+// 해설 L760: XAML 요소 범위를 닫습니다.
+L000760 |                                                 </Style> ⟦EOL⟧
+// 해설 L761: XAML 요소 범위를 닫습니다.
+L000761 |                                             </DataGrid.CellStyle> ⟦EOL⟧
+// 해설 L762: XAML UI 구조·속성·리소스 선언입니다: <DataGrid.Columns>
+L000762 |                                             <DataGrid.Columns> ⟦EOL⟧
+// 해설 L763: XAML UI 구조·속성·리소스 선언입니다: <DataGridTextColumn Header="No."
+L000763 |                                                 <DataGridTextColumn Header="No." ⟦EOL⟧
+// 해설 L764: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: Binding="{Binding No, Mode=OneWay}"
+L000764 |                                                                     Binding="{Binding No, Mode=OneWay}" ⟦EOL⟧
+// 해설 L765: XAML UI 구조·속성·리소스 선언입니다: Width="48"
+L000765 |                                                                     Width="48" ⟦EOL⟧
+// 해설 L766: XAML UI 구조·속성·리소스 선언입니다: IsReadOnly="True" />
+L000766 |                                                                     IsReadOnly="True" /> ⟦EOL⟧
+// 해설 L767: XAML UI 구조·속성·리소스 선언입니다: <DataGridTemplateColumn Header="TYPE" Width="126">
+L000767 |                                                 <DataGridTemplateColumn Header="TYPE" Width="126"> ⟦EOL⟧
+// 해설 L768: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTemplateColumn.CellTemplate><DataTemplate><ComboBox ItemsSource="{Binding TypeOptions}" SelectedItem="{Binding Type, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" Sty
+L000768 |                                                     <DataGridTemplateColumn.CellTemplate><DataTemplate><ComboBox ItemsSource="{Binding TypeOptions}" SelectedItem="{Binding Type, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" Style="{StaticResource SettingGridComboBox}" /></DataTemplate></DataGridTemplateColumn.CellTemplate> ⟦EOL⟧
+// 해설 L769: XAML 요소 범위를 닫습니다.
+L000769 |                                                 </DataGridTemplateColumn> ⟦EOL⟧
+// 해설 L770: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTemplateColumn Header="DEVICE" Width="142"><DataGridTemplateColumn.CellTemplate><DataTemplate><ComboBox ItemsSource="{Binding DeviceOptions}" SelectedItem="{Binding Device
+L000770 |                                                 <DataGridTemplateColumn Header="DEVICE" Width="142"><DataGridTemplateColumn.CellTemplate><DataTemplate><ComboBox ItemsSource="{Binding DeviceOptions}" SelectedItem="{Binding Device, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" Style="{StaticResource SettingGridComboBox}" /></DataTemplate></DataGridTemplateColumn.CellTemplate></DataGridTemplateColumn> ⟦EOL⟧
+// 해설 L771: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTemplateColumn Header="NUMBER" Width="78"><DataGridTemplateColumn.CellTemplate><DataTemplate><Button Content="{Binding Number}" Tag="NUMBER" Style="{StaticResource Setting
+L000771 |                                                 <DataGridTemplateColumn Header="NUMBER" Width="78"><DataGridTemplateColumn.CellTemplate><DataTemplate><Button Content="{Binding Number}" Tag="NUMBER" Style="{StaticResource SettingParameterValueButton}" PreviewMouseLeftButtonDown="OpenInterfaceValueInput" HorizontalContentAlignment="Left" Padding="6,0" /></DataTemplate></DataGridTemplateColumn.CellTemplate></DataGridTemplateColumn> ⟦EOL⟧
+// 해설 L772: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTemplateColumn Header="NICKNAME" Width="142"><DataGridTemplateColumn.CellTemplate><DataTemplate><Button Content="{Binding NickName}" Tag="NICKNAME" Style="{StaticResource
+L000772 |                                                 <DataGridTemplateColumn Header="NICKNAME" Width="142"><DataGridTemplateColumn.CellTemplate><DataTemplate><Button Content="{Binding NickName}" Tag="NICKNAME" Style="{StaticResource SettingParameterValueButton}" PreviewMouseLeftButtonDown="OpenInterfaceValueInput" HorizontalContentAlignment="Left" Padding="6,0" /></DataTemplate></DataGridTemplateColumn.CellTemplate></DataGridTemplateColumn> ⟦EOL⟧
+// 해설 L773: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTemplateColumn Header="SYSTEM_SECTION" Width="140"><DataGridTemplateColumn.CellTemplate><DataTemplate><Button Content="{Binding SystemSection}" Tag="SYSTEM_SECTION" Style=
+L000773 |                                                 <DataGridTemplateColumn Header="SYSTEM_SECTION" Width="140"><DataGridTemplateColumn.CellTemplate><DataTemplate><Button Content="{Binding SystemSection}" Tag="SYSTEM_SECTION" Style="{StaticResource SettingParameterValueButton}" PreviewMouseLeftButtonDown="OpenInterfaceValueInput" HorizontalContentAlignment="Left" Padding="6,0" /></DataTemplate></DataGridTemplateColumn.CellTemplate></DataGridTemplateColumn> ⟦EOL⟧
+// 해설 L774: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTemplateColumn Header="AUTOCONNECTION" Width="132"><DataGridTemplateColumn.CellTemplate><DataTemplate><ComboBox ItemsSource="{Binding AutoConnectionOptions}" SelectedItem=
+L000774 |                                                 <DataGridTemplateColumn Header="AUTOCONNECTION" Width="132"><DataGridTemplateColumn.CellTemplate><DataTemplate><ComboBox ItemsSource="{Binding AutoConnectionOptions}" SelectedItem="{Binding AutoConnection, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" Style="{StaticResource SettingGridComboBox}" /></DataTemplate></DataGridTemplateColumn.CellTemplate></DataGridTemplateColumn> ⟦EOL⟧
+// 해설 L775: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTemplateColumn Header="SIMUL" Width="82"><DataGridTemplateColumn.CellTemplate><DataTemplate><ComboBox ItemsSource="{Binding AutoConnectionOptions}" SelectedItem="{Binding
+L000775 |                                                 <DataGridTemplateColumn Header="SIMUL" Width="82"><DataGridTemplateColumn.CellTemplate><DataTemplate><ComboBox ItemsSource="{Binding AutoConnectionOptions}" SelectedItem="{Binding Simul, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" Style="{StaticResource SettingGridComboBox}" /></DataTemplate></DataGridTemplateColumn.CellTemplate></DataGridTemplateColumn> ⟦EOL⟧
+// 해설 L776: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTemplateColumn Header="ARG1" Width="105"><DataGridTemplateColumn.CellTemplate><DataTemplate><Button Content="{Binding Arg1}" Tag="ARG1" Style="{StaticResource SettingParam
+L000776 |                                                 <DataGridTemplateColumn Header="ARG1" Width="105"><DataGridTemplateColumn.CellTemplate><DataTemplate><Button Content="{Binding Arg1}" Tag="ARG1" Style="{StaticResource SettingParameterValueButton}" PreviewMouseLeftButtonDown="OpenInterfaceValueInput" HorizontalContentAlignment="Left" Padding="6,0" /></DataTemplate></DataGridTemplateColumn.CellTemplate></DataGridTemplateColumn> ⟦EOL⟧
+// 해설 L777: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTemplateColumn Header="ARG2" Width="105"><DataGridTemplateColumn.CellTemplate><DataTemplate><Button Content="{Binding Arg2}" Tag="ARG2" Style="{StaticResource SettingParam
+L000777 |                                                 <DataGridTemplateColumn Header="ARG2" Width="105"><DataGridTemplateColumn.CellTemplate><DataTemplate><Button Content="{Binding Arg2}" Tag="ARG2" Style="{StaticResource SettingParameterValueButton}" PreviewMouseLeftButtonDown="OpenInterfaceValueInput" HorizontalContentAlignment="Left" Padding="6,0" /></DataTemplate></DataGridTemplateColumn.CellTemplate></DataGridTemplateColumn> ⟦EOL⟧
+// 해설 L778: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTemplateColumn Header="ARG3" Width="92"><DataGridTemplateColumn.CellTemplate><DataTemplate><Button Content="{Binding Arg3}" Tag="ARG3" Style="{StaticResource SettingParame
+L000778 |                                                 <DataGridTemplateColumn Header="ARG3" Width="92"><DataGridTemplateColumn.CellTemplate><DataTemplate><Button Content="{Binding Arg3}" Tag="ARG3" Style="{StaticResource SettingParameterValueButton}" PreviewMouseLeftButtonDown="OpenInterfaceValueInput" HorizontalContentAlignment="Left" Padding="6,0" /></DataTemplate></DataGridTemplateColumn.CellTemplate></DataGridTemplateColumn> ⟦EOL⟧
+// 해설 L779: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTemplateColumn Header="ARG4" Width="92"><DataGridTemplateColumn.CellTemplate><DataTemplate><Button Content="{Binding Arg4}" Tag="ARG4" Style="{StaticResource SettingParame
+L000779 |                                                 <DataGridTemplateColumn Header="ARG4" Width="92"><DataGridTemplateColumn.CellTemplate><DataTemplate><Button Content="{Binding Arg4}" Tag="ARG4" Style="{StaticResource SettingParameterValueButton}" PreviewMouseLeftButtonDown="OpenInterfaceValueInput" HorizontalContentAlignment="Left" Padding="6,0" /></DataTemplate></DataGridTemplateColumn.CellTemplate></DataGridTemplateColumn> ⟦EOL⟧
+// 해설 L780: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTemplateColumn Header="ARG5" Width="82"><DataGridTemplateColumn.CellTemplate><DataTemplate><Button Content="{Binding Arg5}" Tag="ARG5" Style="{StaticResource SettingParame
+L000780 |                                                 <DataGridTemplateColumn Header="ARG5" Width="82"><DataGridTemplateColumn.CellTemplate><DataTemplate><Button Content="{Binding Arg5}" Tag="ARG5" Style="{StaticResource SettingParameterValueButton}" PreviewMouseLeftButtonDown="OpenInterfaceValueInput" HorizontalContentAlignment="Left" Padding="6,0" /></DataTemplate></DataGridTemplateColumn.CellTemplate></DataGridTemplateColumn> ⟦EOL⟧
+// 해설 L781: XAML 요소 범위를 닫습니다.
+L000781 |                                             </DataGrid.Columns> ⟦EOL⟧
+// 해설 L782: XAML 요소 범위를 닫습니다.
+L000782 |                                         </DataGrid> ⟦EOL⟧
+// 해설 L783: XAML 요소 범위를 닫습니다.
+L000783 |                                     </DockPanel> ⟦EOL⟧
+// 해설 L784: XAML 요소 범위를 닫습니다.
+L000784 |                                 </Border> ⟦EOL⟧
+// 해설 L785: XAML 요소 범위를 닫습니다.
+L000785 |                             </Grid> ⟦EOL⟧
 // 해설 L786: XAML 요소 범위를 닫습니다.
-L000786 |                     </Grid.RowDefinitions> ⟦EOL⟧
-L000787 |  ⟦EOL⟧
-// 해설 L788: XAML UI 구조·속성·리소스 선언입니다: <Grid Grid.Row="0" Margin="0,0,0,8">
-L000788 |                     <Grid Grid.Row="0" Margin="0,0,0,8"> ⟦EOL⟧
-// 해설 L789: XAML UI 구조·속성·리소스 선언입니다: <Grid.ColumnDefinitions>
-L000789 |                         <Grid.ColumnDefinitions> ⟦EOL⟧
-// 해설 L790: XAML UI 구조·속성·리소스 선언입니다: <ColumnDefinition Width="*" />
-L000790 |                             <ColumnDefinition Width="*" /> ⟦EOL⟧
-// 해설 L791: XAML UI 구조·속성·리소스 선언입니다: <ColumnDefinition Width="Auto" />
-L000791 |                             <ColumnDefinition Width="Auto" /> ⟦EOL⟧
-// 해설 L792: XAML 요소 범위를 닫습니다.
-L000792 |                         </Grid.ColumnDefinitions> ⟦EOL⟧
-L000793 |  ⟦EOL⟧
-// 해설 L794: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="Change History"
-L000794 |                         <TextBlock Text="Change History" ⟦EOL⟧
-// 해설 L795: XAML UI 구조·속성·리소스 선언입니다: Style="{StaticResource PanelTitle}"
-L000795 |                                    Style="{StaticResource PanelTitle}" ⟦EOL⟧
-// 해설 L796: XAML UI 구조·속성·리소스 선언입니다: FontSize="18" />
-L000796 |                                    FontSize="18" /> ⟦EOL⟧
+L000786 |                         </Grid> ⟦EOL⟧
+// 해설 L787: XAML 요소 범위를 닫습니다.
+L000787 |                     </Border> ⟦EOL⟧
+// 해설 L788: XAML 요소 범위를 닫습니다.
+L000788 |                 </Grid> ⟦EOL⟧
+// 해설 L789: XAML 요소 범위를 닫습니다.
+L000789 |             </Grid> ⟦EOL⟧
+L000790 |  ⟦EOL⟧
+// 해설 L791: XAML UI 구조·속성·리소스 선언입니다: <Border x:Name="HistoryPanel" Panel.ZIndex="1" Grid.Row="1" Margin="0,12,0,0" Style="{StaticResource PanelBorder}">
+L000791 |             <Border x:Name="HistoryPanel" Panel.ZIndex="1" Grid.Row="1" Margin="0,12,0,0" Style="{StaticResource PanelBorder}"> ⟦EOL⟧
+// 해설 L792: XAML UI 구조·속성·리소스 선언입니다: <Grid>
+L000792 |                 <Grid> ⟦EOL⟧
+// 해설 L793: XAML UI 구조·속성·리소스 선언입니다: <Grid.RowDefinitions>
+L000793 |                     <Grid.RowDefinitions> ⟦EOL⟧
+// 해설 L794: XAML UI 구조·속성·리소스 선언입니다: <RowDefinition Height="Auto" />
+L000794 |                         <RowDefinition Height="Auto" /> ⟦EOL⟧
+// 해설 L795: XAML UI 구조·속성·리소스 선언입니다: <RowDefinition Height="*" />
+L000795 |                         <RowDefinition Height="*" /> ⟦EOL⟧
+// 해설 L796: XAML 요소 범위를 닫습니다.
+L000796 |                     </Grid.RowDefinitions> ⟦EOL⟧
 L000797 |  ⟦EOL⟧
-// 해설 L798: XAML UI 구조·속성·리소스 선언입니다: <Button x:Name="HistoryExpandButton" Grid.Column="1" Content="EXPAND"
-L000798 |                         <Button x:Name="HistoryExpandButton" Grid.Column="1" Content="EXPAND" ⟦EOL⟧
-// 해설 L799: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: Click="ToggleHistory_Click" Style="{StaticResource SettingTabButton}"
-L000799 |                                 Click="ToggleHistory_Click" Style="{StaticResource SettingTabButton}" ⟦EOL⟧
-// 해설 L800: XAML UI 구조·속성·리소스 선언입니다: Width="100" Height="30" FontSize="12" Padding="0" />
-L000800 |                                 Width="100" Height="30" FontSize="12" Padding="0" /> ⟦EOL⟧
-// 해설 L801: XAML 요소 범위를 닫습니다.
-L000801 |                     </Grid> ⟦EOL⟧
-L000802 |  ⟦EOL⟧
-// 해설 L803: XAML UI 구조·속성·리소스 선언입니다: <DataGrid x:Name="ChangeHistoryGrid" Grid.Row="1"
-L000803 |                     <DataGrid x:Name="ChangeHistoryGrid" Grid.Row="1" ⟦EOL⟧
-// 해설 L804: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: ItemsSource="{Binding CurrentScreen.Setting.ChangeHistory}"
-L000804 |                               ItemsSource="{Binding CurrentScreen.Setting.ChangeHistory}" ⟦EOL⟧
-// 해설 L805: XAML UI 구조·속성·리소스 선언입니다: IsReadOnly="True"
-L000805 |                               IsReadOnly="True" ⟦EOL⟧
-// 해설 L806: XAML UI 구조·속성·리소스 선언입니다: Style="{StaticResource PlainDataGrid}"
-L000806 |                               Style="{StaticResource PlainDataGrid}" ⟦EOL⟧
-// 해설 L807: XAML UI 구조·속성·리소스 선언입니다: FontSize="12"
-L000807 |                               FontSize="12" ⟦EOL⟧
-// 해설 L808: XAML UI 구조·속성·리소스 선언입니다: ColumnHeaderHeight="42"
-L000808 |                               ColumnHeaderHeight="42" ⟦EOL⟧
-// 해설 L809: XAML UI 구조·속성·리소스 선언입니다: RowHeight="42">
-L000809 |                               RowHeight="42"> ⟦EOL⟧
-// 해설 L810: XAML UI 구조·속성·리소스 선언입니다: <DataGrid.Columns>
-L000810 |                         <DataGrid.Columns> ⟦EOL⟧
-// 해설 L811: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="Time" Binding="{Binding Time}" Width="110" />
-L000811 |                             <DataGridTextColumn Header="Time" Binding="{Binding Time}" Width="110" /> ⟦EOL⟧
-// 해설 L812: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="User" Binding="{Binding User}" Width="100" />
-L000812 |                             <DataGridTextColumn Header="User" Binding="{Binding User}" Width="100" /> ⟦EOL⟧
-// 해설 L813: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="Tab" Binding="{Binding Tab}" Width="110" />
-L000813 |                             <DataGridTextColumn Header="Tab" Binding="{Binding Tab}" Width="110" /> ⟦EOL⟧
-// 해설 L814: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="Parameter" Binding="{Binding Parameter}" Width="260" />
-L000814 |                             <DataGridTextColumn Header="Parameter" Binding="{Binding Parameter}" Width="260" /> ⟦EOL⟧
-// 해설 L815: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="Before" Binding="{Binding Before}" Width="*" />
-L000815 |                             <DataGridTextColumn Header="Before" Binding="{Binding Before}" Width="*" /> ⟦EOL⟧
-// 해설 L816: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="After" Binding="{Binding After}" Width="*">
-L000816 |                             <DataGridTextColumn Header="After" Binding="{Binding After}" Width="*"> ⟦EOL⟧
-// 해설 L817: XAML UI 구조·속성·리소스 선언입니다: <DataGridTextColumn.ElementStyle>
-L000817 |                                 <DataGridTextColumn.ElementStyle> ⟦EOL⟧
-// 해설 L818: XAML UI 구조·속성·리소스 선언입니다: <Style TargetType="TextBlock">
-L000818 |                                     <Style TargetType="TextBlock"> ⟦EOL⟧
-// 해설 L819: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Setter Property="Foreground" Value="{Binding AfterBrush}" />
-L000819 |                                         <Setter Property="Foreground" Value="{Binding AfterBrush}" /> ⟦EOL⟧
-// 해설 L820: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="FontWeight" Value="SemiBold" />
-L000820 |                                         <Setter Property="FontWeight" Value="SemiBold" /> ⟦EOL⟧
-// 해설 L821: XAML 요소 범위를 닫습니다.
-L000821 |                                     </Style> ⟦EOL⟧
-// 해설 L822: XAML 요소 범위를 닫습니다.
-L000822 |                                 </DataGridTextColumn.ElementStyle> ⟦EOL⟧
-// 해설 L823: XAML 요소 범위를 닫습니다.
-L000823 |                             </DataGridTextColumn> ⟦EOL⟧
-// 해설 L824: XAML 요소 범위를 닫습니다.
-L000824 |                         </DataGrid.Columns> ⟦EOL⟧
-// 해설 L825: XAML 요소 범위를 닫습니다.
-L000825 |                     </DataGrid> ⟦EOL⟧
-// 해설 L826: XAML 요소 범위를 닫습니다.
-L000826 |                 </Grid> ⟦EOL⟧
-// 해설 L827: XAML 요소 범위를 닫습니다.
-L000827 |             </Border> ⟦EOL⟧
-// 해설 L828: XAML 요소 범위를 닫습니다.
-L000828 |         </Grid> ⟦EOL⟧
-// 해설 L829: XAML 요소 범위를 닫습니다.
-L000829 |     </Grid> ⟦EOL⟧
-// 해설 L830: XAML 요소 범위를 닫습니다.
-L000830 | </UserControl> ⟦EOL⟧
+// 해설 L798: XAML UI 구조·속성·리소스 선언입니다: <Grid Grid.Row="0" Margin="0,0,0,8">
+L000798 |                     <Grid Grid.Row="0" Margin="0,0,0,8"> ⟦EOL⟧
+// 해설 L799: XAML UI 구조·속성·리소스 선언입니다: <Grid.ColumnDefinitions>
+L000799 |                         <Grid.ColumnDefinitions> ⟦EOL⟧
+// 해설 L800: XAML UI 구조·속성·리소스 선언입니다: <ColumnDefinition Width="*" />
+L000800 |                             <ColumnDefinition Width="*" /> ⟦EOL⟧
+// 해설 L801: XAML UI 구조·속성·리소스 선언입니다: <ColumnDefinition Width="Auto" />
+L000801 |                             <ColumnDefinition Width="Auto" /> ⟦EOL⟧
+// 해설 L802: XAML 요소 범위를 닫습니다.
+L000802 |                         </Grid.ColumnDefinitions> ⟦EOL⟧
+L000803 |  ⟦EOL⟧
+// 해설 L804: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="Change History"
+L000804 |                         <TextBlock Text="Change History" ⟦EOL⟧
+// 해설 L805: XAML UI 구조·속성·리소스 선언입니다: Style="{StaticResource PanelTitle}"
+L000805 |                                    Style="{StaticResource PanelTitle}" ⟦EOL⟧
+// 해설 L806: XAML UI 구조·속성·리소스 선언입니다: FontSize="18" />
+L000806 |                                    FontSize="18" /> ⟦EOL⟧
+L000807 |  ⟦EOL⟧
+// 해설 L808: XAML UI 구조·속성·리소스 선언입니다: <Button x:Name="HistoryExpandButton" Grid.Column="1" Content="EXPAND"
+L000808 |                         <Button x:Name="HistoryExpandButton" Grid.Column="1" Content="EXPAND" ⟦EOL⟧
+// 해설 L809: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: Click="ToggleHistory_Click" Style="{StaticResource SettingTabButton}"
+L000809 |                                 Click="ToggleHistory_Click" Style="{StaticResource SettingTabButton}" ⟦EOL⟧
+// 해설 L810: XAML UI 구조·속성·리소스 선언입니다: Width="100" Height="30" FontSize="12" Padding="0" />
+L000810 |                                 Width="100" Height="30" FontSize="12" Padding="0" /> ⟦EOL⟧
+// 해설 L811: XAML 요소 범위를 닫습니다.
+L000811 |                     </Grid> ⟦EOL⟧
+L000812 |  ⟦EOL⟧
+// 해설 L813: XAML UI 구조·속성·리소스 선언입니다: <DataGrid x:Name="ChangeHistoryGrid"
+L000813 |                     <DataGrid x:Name="ChangeHistoryGrid" ⟦EOL⟧
+// 해설 L814: XAML UI 구조·속성·리소스 선언입니다: EnableRowVirtualization="True"
+L000814 |                               EnableRowVirtualization="True" ⟦EOL⟧
+// 해설 L815: XAML UI 구조·속성·리소스 선언입니다: EnableColumnVirtualization="True"
+L000815 |                               EnableColumnVirtualization="True" ⟦EOL⟧
+// 해설 L816: XAML UI 구조·속성·리소스 선언입니다: VirtualizingPanel.VirtualizationMode="Recycling"
+L000816 |                               VirtualizingPanel.VirtualizationMode="Recycling" ⟦EOL⟧
+// 해설 L817: XAML UI 구조·속성·리소스 선언입니다: ScrollViewer.CanContentScroll="True" Grid.Row="1"
+L000817 |                               ScrollViewer.CanContentScroll="True" Grid.Row="1" ⟦EOL⟧
+// 해설 L818: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: ItemsSource="{Binding CurrentScreen.Setting.ChangeHistory}"
+L000818 |                               ItemsSource="{Binding CurrentScreen.Setting.ChangeHistory}" ⟦EOL⟧
+// 해설 L819: XAML UI 구조·속성·리소스 선언입니다: IsReadOnly="True"
+L000819 |                               IsReadOnly="True" ⟦EOL⟧
+// 해설 L820: XAML UI 구조·속성·리소스 선언입니다: Style="{StaticResource PlainDataGrid}"
+L000820 |                               Style="{StaticResource PlainDataGrid}" ⟦EOL⟧
+// 해설 L821: XAML UI 구조·속성·리소스 선언입니다: FontSize="12"
+L000821 |                               FontSize="12" ⟦EOL⟧
+// 해설 L822: XAML UI 구조·속성·리소스 선언입니다: ColumnHeaderHeight="42"
+L000822 |                               ColumnHeaderHeight="42" ⟦EOL⟧
+// 해설 L823: XAML UI 구조·속성·리소스 선언입니다: RowHeight="42">
+L000823 |                               RowHeight="42"> ⟦EOL⟧
+// 해설 L824: XAML UI 구조·속성·리소스 선언입니다: <DataGrid.Columns>
+L000824 |                         <DataGrid.Columns> ⟦EOL⟧
+// 해설 L825: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="Time" Binding="{Binding Time}" Width="110" />
+L000825 |                             <DataGridTextColumn Header="Time" Binding="{Binding Time}" Width="110" /> ⟦EOL⟧
+// 해설 L826: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="User" Binding="{Binding User}" Width="100" />
+L000826 |                             <DataGridTextColumn Header="User" Binding="{Binding User}" Width="100" /> ⟦EOL⟧
+// 해설 L827: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="Tab" Binding="{Binding Tab}" Width="110" />
+L000827 |                             <DataGridTextColumn Header="Tab" Binding="{Binding Tab}" Width="110" /> ⟦EOL⟧
+// 해설 L828: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="Parameter" Binding="{Binding Parameter}" Width="260" />
+L000828 |                             <DataGridTextColumn Header="Parameter" Binding="{Binding Parameter}" Width="260" /> ⟦EOL⟧
+// 해설 L829: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="Before" Binding="{Binding Before}" Width="*" />
+L000829 |                             <DataGridTextColumn Header="Before" Binding="{Binding Before}" Width="*" /> ⟦EOL⟧
+// 해설 L830: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="After" Binding="{Binding After}" Width="*">
+L000830 |                             <DataGridTextColumn Header="After" Binding="{Binding After}" Width="*"> ⟦EOL⟧
+// 해설 L831: XAML UI 구조·속성·리소스 선언입니다: <DataGridTextColumn.ElementStyle>
+L000831 |                                 <DataGridTextColumn.ElementStyle> ⟦EOL⟧
+// 해설 L832: XAML UI 구조·속성·리소스 선언입니다: <Style TargetType="TextBlock">
+L000832 |                                     <Style TargetType="TextBlock"> ⟦EOL⟧
+// 해설 L833: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Setter Property="Foreground" Value="{Binding AfterBrush}" />
+L000833 |                                         <Setter Property="Foreground" Value="{Binding AfterBrush}" /> ⟦EOL⟧
+// 해설 L834: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="FontWeight" Value="SemiBold" />
+L000834 |                                         <Setter Property="FontWeight" Value="SemiBold" /> ⟦EOL⟧
+// 해설 L835: XAML 요소 범위를 닫습니다.
+L000835 |                                     </Style> ⟦EOL⟧
+// 해설 L836: XAML 요소 범위를 닫습니다.
+L000836 |                                 </DataGridTextColumn.ElementStyle> ⟦EOL⟧
+// 해설 L837: XAML 요소 범위를 닫습니다.
+L000837 |                             </DataGridTextColumn> ⟦EOL⟧
+// 해설 L838: XAML 요소 범위를 닫습니다.
+L000838 |                         </DataGrid.Columns> ⟦EOL⟧
+// 해설 L839: XAML 요소 범위를 닫습니다.
+L000839 |                     </DataGrid> ⟦EOL⟧
+// 해설 L840: XAML 요소 범위를 닫습니다.
+L000840 |                 </Grid> ⟦EOL⟧
+// 해설 L841: XAML 요소 범위를 닫습니다.
+L000841 |             </Border> ⟦EOL⟧
+// 해설 L842: XAML 요소 범위를 닫습니다.
+L000842 |         </Grid> ⟦EOL⟧
+// 해설 L843: XAML 요소 범위를 닫습니다.
+L000843 |     </Grid> ⟦EOL⟧
+// 해설 L844: XAML 요소 범위를 닫습니다.
+L000844 | </UserControl> ⟦EOL⟧
