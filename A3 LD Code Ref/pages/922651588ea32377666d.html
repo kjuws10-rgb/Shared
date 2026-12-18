@@ -1,13 +1,13 @@
-<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Drilling.File/Parser/CCsvParser.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/Drilling.File/Parser/CCsvParser.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs">Git 원본</a></p><h1>Drilling.File/Parser/CCsvParser.cs</h1>
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Drilling.File/Parser/CCsvParser.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/Drilling.File/Parser/CCsvParser.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs">Git 원본</a></p><h1>Drilling.File/Parser/CCsvParser.cs</h1>
 <table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
 <tr><td>원본 저장소</td><td>https://github.com/kjuws10-rgb/A3Drilling.git</td></tr>
-<tr><td>원본 Commit</td><td>c685e8bb1d4a6561222c2760cabffde8882a1e21</td></tr>
+<tr><td>원본 Commit</td><td>543678f2c0c5632cfffefca3a42214eb50f93a8c</td></tr>
 <tr><td>원본 SHA256</td><td>9c654dac09f9ff8afe9bfe48d2976730647dbe406d2d0c56bb70c47e441cb50e</td></tr>
 <tr><td>파일 분류</td><td>code</td></tr>
 <tr><td>원본 크기/행</td><td>19,470 bytes / 553 physical lines</td></tr>
 <tr><td>인코딩</td><td>utf-8-sig</td></tr>
 <tr><td>검토 범위</td><td>구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다.</td></tr>
-<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs">고정 Commit 원본</a></td></tr>
+<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs">고정 Commit 원본</a></td></tr>
 </tbody></table>
 <h2>파일의 역할과 읽는 순서</h2>
 <p>정의·설정·레시피·결과·스크립트의 파일 입출력과 데이터 형식을 담당합니다. 저장 필드를 통신 송신 필드로 단정하지 않습니다.</p>
@@ -88,7 +88,7 @@
 </tbody></table>
 <h2>멤버별 상세 계약·호출·처리 해설</h2>
 <h3 id="L7">FieldDeclaration <code>Utf8BomLength</code> · L7–7</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L7-L7">Drilling.File/Parser/CCsvParser.cs:7–7</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L7-L7">Drilling.File/Parser/CCsvParser.cs:7–7</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int Drilling.File.Parser.CCsvParser.Utf8BomLength</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, const</td></tr>
@@ -102,7 +102,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L8">FieldDeclaration <code>CsvWriteEncoding</code> · L8–8</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L8-L8">Drilling.File/Parser/CCsvParser.cs:8–8</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L8-L8">Drilling.File/Parser/CCsvParser.cs:8–8</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Text.Encoding Drilling.File.Parser.CCsvParser.CsvWriteEncoding</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static, readonly</td></tr>
@@ -121,7 +121,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L9">FieldDeclaration <code>StrictUtf8Encoding</code> · L9–9</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L9-L9">Drilling.File/Parser/CCsvParser.cs:9–9</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L9-L9">Drilling.File/Parser/CCsvParser.cs:9–9</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Text.Encoding Drilling.File.Parser.CCsvParser.StrictUtf8Encoding</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static, readonly</td></tr>
@@ -140,7 +140,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L10">FieldDeclaration <code>KoreanCsvEncoding</code> · L10–10</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L10-L10">Drilling.File/Parser/CCsvParser.cs:10–10</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L10-L10">Drilling.File/Parser/CCsvParser.cs:10–10</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Lazy&lt;System.Text.Encoding&gt; Drilling.File.Parser.CCsvParser.KoreanCsvEncoding</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static, readonly</td></tr>
@@ -159,7 +159,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L12">MethodDeclaration <code>Read</code> · L12–13</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L12-L13">Drilling.File/Parser/CCsvParser.cs:12–13</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L12-L13">Drilling.File/Parser/CCsvParser.cs:12–13</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Collections.Generic.IReadOnlyList&lt;System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt;&gt; Drilling.File.Parser.CCsvParser.Read(string)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, static</td></tr>
@@ -172,26 +172,26 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CAlarmListFile.cs#L18-L18">Drilling.File/JHMI/CAlarmListFile.cs:18–18</a></td><td>CCsvParser.Read</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CBETFile.cs#L53-L53">Drilling.File/JHMI/CBETFile.cs:53–53</a></td><td>CCsvParser.Read</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CConfigStructureFile.cs#L134-L134">Drilling.File/JHMI/CConfigStructureFile.cs:134–134</a></td><td>CCsvParser.Read</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CConfigStructureFile.cs#L155-L155">Drilling.File/JHMI/CConfigStructureFile.cs:155–155</a></td><td>CCsvParser.Read</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CConfigStructureFile.cs#L213-L213">Drilling.File/JHMI/CConfigStructureFile.cs:213–213</a></td><td>CCsvParser.Read</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CInterfaceFile.cs#L89-L89">Drilling.File/JHMI/CInterfaceFile.cs:89–89</a></td><td>CCsvParser.Read</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CJhmiRecipeFile.cs#L887-L887">Drilling.File/JHMI/CJhmiRecipeFile.cs:887–887</a></td><td>CCsvParser.Read</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CManualScanFile.cs#L69-L69">Drilling.File/JHMI/CManualScanFile.cs:69–69</a></td><td>CCsvParser.Read</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CManualScanFile.cs#L225-L225">Drilling.File/JHMI/CManualScanFile.cs:225–225</a></td><td>CCsvParser.Read</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CManualScanFile.cs#L272-L272">Drilling.File/JHMI/CManualScanFile.cs:272–272</a></td><td>CCsvParser.Read</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CMelsecMapFile.cs#L60-L60">Drilling.File/JHMI/CMelsecMapFile.cs:60–60</a></td><td>CCsvParser.Read</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CMotorFile.cs#L80-L80">Drilling.File/JHMI/CMotorFile.cs:80–80</a></td><td>CCsvParser.Read</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L208-L208">Drilling.File/JHMI/CSettingFile.cs:208–208</a></td><td>CCsvParser.Read</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L420-L420">Drilling.File/JHMI/CSettingFile.cs:420–420</a></td><td>CCsvParser.Read</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerTableFile.cs#L90-L90">Drilling.File/PowerTable/CPowerTableFile.cs:90–90</a></td><td>CCsvParser.Read</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerTableFile.cs#L237-L237">Drilling.File/PowerTable/CPowerTableFile.cs:237–237</a></td><td>CCsvParser.Read</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Product/CProductFile.cs#L21-L21">Drilling.File/Product/CProductFile.cs:21–21</a></td><td>CCsvParser.Read</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Product/CProductFile.cs#L204-L204">Drilling.File/Product/CProductFile.cs:204–204</a></td><td>CCsvParser.Read</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewResult/CReviewResultFile.cs#L64-L64">Drilling.File/ReviewResult/CReviewResultFile.cs:64–64</a></td><td>CCsvParser.Read</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewResult/CReviewResultFile.cs#L266-L266">Drilling.File/ReviewResult/CReviewResultFile.cs:266–266</a></td><td>CCsvParser.Read</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CAlarmListFile.cs#L18-L18">Drilling.File/JHMI/CAlarmListFile.cs:18–18</a></td><td>CCsvParser.Read</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CBETFile.cs#L53-L53">Drilling.File/JHMI/CBETFile.cs:53–53</a></td><td>CCsvParser.Read</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CConfigStructureFile.cs#L134-L134">Drilling.File/JHMI/CConfigStructureFile.cs:134–134</a></td><td>CCsvParser.Read</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CConfigStructureFile.cs#L155-L155">Drilling.File/JHMI/CConfigStructureFile.cs:155–155</a></td><td>CCsvParser.Read</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CConfigStructureFile.cs#L213-L213">Drilling.File/JHMI/CConfigStructureFile.cs:213–213</a></td><td>CCsvParser.Read</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CInterfaceFile.cs#L89-L89">Drilling.File/JHMI/CInterfaceFile.cs:89–89</a></td><td>CCsvParser.Read</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CJhmiRecipeFile.cs#L887-L887">Drilling.File/JHMI/CJhmiRecipeFile.cs:887–887</a></td><td>CCsvParser.Read</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CManualScanFile.cs#L69-L69">Drilling.File/JHMI/CManualScanFile.cs:69–69</a></td><td>CCsvParser.Read</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CManualScanFile.cs#L225-L225">Drilling.File/JHMI/CManualScanFile.cs:225–225</a></td><td>CCsvParser.Read</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CManualScanFile.cs#L272-L272">Drilling.File/JHMI/CManualScanFile.cs:272–272</a></td><td>CCsvParser.Read</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CMelsecMapFile.cs#L60-L60">Drilling.File/JHMI/CMelsecMapFile.cs:60–60</a></td><td>CCsvParser.Read</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CMotorFile.cs#L80-L80">Drilling.File/JHMI/CMotorFile.cs:80–80</a></td><td>CCsvParser.Read</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L208-L208">Drilling.File/JHMI/CSettingFile.cs:208–208</a></td><td>CCsvParser.Read</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L420-L420">Drilling.File/JHMI/CSettingFile.cs:420–420</a></td><td>CCsvParser.Read</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerTableFile.cs#L90-L90">Drilling.File/PowerTable/CPowerTableFile.cs:90–90</a></td><td>CCsvParser.Read</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerTableFile.cs#L237-L237">Drilling.File/PowerTable/CPowerTableFile.cs:237–237</a></td><td>CCsvParser.Read</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Product/CProductFile.cs#L21-L21">Drilling.File/Product/CProductFile.cs:21–21</a></td><td>CCsvParser.Read</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Product/CProductFile.cs#L204-L204">Drilling.File/Product/CProductFile.cs:204–204</a></td><td>CCsvParser.Read</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewResult/CReviewResultFile.cs#L64-L64">Drilling.File/ReviewResult/CReviewResultFile.cs:64–64</a></td><td>CCsvParser.Read</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewResult/CReviewResultFile.cs#L266-L266">Drilling.File/ReviewResult/CReviewResultFile.cs:266–266</a></td><td>CCsvParser.Read</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -203,7 +203,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L15">MethodDeclaration <code>Read</code> · L15–56</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L15-L56">Drilling.File/Parser/CCsvParser.cs:15–56</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L15-L56">Drilling.File/Parser/CCsvParser.cs:15–56</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Collections.Generic.IReadOnlyList&lt;System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt;&gt; Drilling.File.Parser.CCsvParser.Read(string, System.Collections.Generic.IList&lt;int&gt;?)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, static</td></tr>
@@ -217,8 +217,8 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L13-L13">Drilling.File/Parser/CCsvParser.cs:13–13</a></td><td>Read</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L733-L733">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:733–733</a></td><td>CCsvParser.Read</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L13-L13">Drilling.File/Parser/CCsvParser.cs:13–13</a></td><td>Read</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L733-L733">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:733–733</a></td><td>CCsvParser.Read</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -290,7 +290,7 @@
  N2 --&gt;|포함| N4</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L28">LocalFunctionStatement <code>SelectItem</code> · L28–31</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L28-L31">Drilling.File/Parser/CCsvParser.cs:28–31</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L28-L31">Drilling.File/Parser/CCsvParser.cs:28–31</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string SelectItem(string)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -313,7 +313,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L58">MethodDeclaration <code>Write</code> · L58–94</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L58-L94">Drilling.File/Parser/CCsvParser.cs:58–94</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L58-L94">Drilling.File/Parser/CCsvParser.cs:58–94</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.File.Parser.CCsvParser.Write(string, System.Collections.Generic.IReadOnlyList&lt;string&gt;, System.Collections.Generic.IEnumerable&lt;System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt;&gt;)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, static</td></tr>
@@ -328,21 +328,21 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Correction/CAlignOffsetLogFile.cs#L37-L37">Drilling.File/Correction/CAlignOffsetLogFile.cs:37–37</a></td><td>CCsvParser.Write</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Correction/CAlignOffsetLogFile.cs#L126-L126">Drilling.File/Correction/CAlignOffsetLogFile.cs:126–126</a></td><td>CCsvParser.Write</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CBETFile.cs#L76-L76">Drilling.File/JHMI/CBETFile.cs:76–76</a></td><td>CCsvParser.Write</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CInterfaceFile.cs#L75-L75">Drilling.File/JHMI/CInterfaceFile.cs:75–75</a></td><td>CCsvParser.Write</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CManualScanFile.cs#L146-L146">Drilling.File/JHMI/CManualScanFile.cs:146–146</a></td><td>CCsvParser.Write</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CMelsecMapFile.cs#L110-L110">Drilling.File/JHMI/CMelsecMapFile.cs:110–110</a></td><td>CCsvParser.Write</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CMotorFile.cs#L145-L145">Drilling.File/JHMI/CMotorFile.cs:145–145</a></td><td>CCsvParser.Write</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L442-L442">Drilling.File/JHMI/CSettingFile.cs:442–442</a></td><td>CCsvParser.Write</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L103-L103">Drilling.File/Parser/CCsvParser.cs:103–103</a></td><td>Write</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Product/CProductFile.cs#L177-L177">Drilling.File/Product/CProductFile.cs:177–177</a></td><td>CCsvParser.Write</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Product/CProductFile.cs#L458-L458">Drilling.File/Product/CProductFile.cs:458–458</a></td><td>CCsvParser.Write</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L429-L430">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:429–430</a></td><td>CCsvParser.Write</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L809-L812">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:809–812</a></td><td>CCsvParser.Write</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewResult/CReviewResultFile.cs#L150-L150">Drilling.File/ReviewResult/CReviewResultFile.cs:150–150</a></td><td>CCsvParser.Write</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewResult/CReviewResultFile.cs#L828-L828">Drilling.File/ReviewResult/CReviewResultFile.cs:828–828</a></td><td>CCsvParser.Write</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Correction/CAlignOffsetLogFile.cs#L37-L37">Drilling.File/Correction/CAlignOffsetLogFile.cs:37–37</a></td><td>CCsvParser.Write</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Correction/CAlignOffsetLogFile.cs#L126-L126">Drilling.File/Correction/CAlignOffsetLogFile.cs:126–126</a></td><td>CCsvParser.Write</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CBETFile.cs#L76-L76">Drilling.File/JHMI/CBETFile.cs:76–76</a></td><td>CCsvParser.Write</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CInterfaceFile.cs#L75-L75">Drilling.File/JHMI/CInterfaceFile.cs:75–75</a></td><td>CCsvParser.Write</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CManualScanFile.cs#L146-L146">Drilling.File/JHMI/CManualScanFile.cs:146–146</a></td><td>CCsvParser.Write</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CMelsecMapFile.cs#L110-L110">Drilling.File/JHMI/CMelsecMapFile.cs:110–110</a></td><td>CCsvParser.Write</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CMotorFile.cs#L145-L145">Drilling.File/JHMI/CMotorFile.cs:145–145</a></td><td>CCsvParser.Write</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L442-L442">Drilling.File/JHMI/CSettingFile.cs:442–442</a></td><td>CCsvParser.Write</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L103-L103">Drilling.File/Parser/CCsvParser.cs:103–103</a></td><td>Write</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Product/CProductFile.cs#L177-L177">Drilling.File/Product/CProductFile.cs:177–177</a></td><td>CCsvParser.Write</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Product/CProductFile.cs#L458-L458">Drilling.File/Product/CProductFile.cs:458–458</a></td><td>CCsvParser.Write</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L429-L430">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:429–430</a></td><td>CCsvParser.Write</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L809-L812">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:809–812</a></td><td>CCsvParser.Write</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewResult/CReviewResultFile.cs#L150-L150">Drilling.File/ReviewResult/CReviewResultFile.cs:150–150</a></td><td>CCsvParser.Write</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewResult/CReviewResultFile.cs#L828-L828">Drilling.File/ReviewResult/CReviewResultFile.cs:828–828</a></td><td>CCsvParser.Write</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -396,7 +396,7 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L61">LocalFunctionStatement <code>SelectKeys</code> · L61–64</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L61-L64">Drilling.File/Parser/CCsvParser.cs:61–64</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L61-L64">Drilling.File/Parser/CCsvParser.cs:61–64</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Collections.Generic.IEnumerable&lt;string&gt; SelectKeys(System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt;)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -414,7 +414,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L66">LocalFunctionStatement <code>ShouldIncludeItem</code> · L66–69</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L66-L69">Drilling.File/Parser/CCsvParser.cs:66–69</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L66-L69">Drilling.File/Parser/CCsvParser.cs:66–69</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool ShouldIncludeItem(string)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -437,7 +437,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L82">LocalFunctionStatement <code>SelectItem</code> · L82–90</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L82-L90">Drilling.File/Parser/CCsvParser.cs:82–90</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L82-L90">Drilling.File/Parser/CCsvParser.cs:82–90</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string SelectItem(System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt;)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -462,7 +462,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L84">LocalFunctionStatement <code>SelectItem</code> · L84–87</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L84-L87">Drilling.File/Parser/CCsvParser.cs:84–87</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L84-L87">Drilling.File/Parser/CCsvParser.cs:84–87</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string SelectItem(string)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -487,7 +487,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L96">MethodDeclaration <code>Append</code> · L96–138</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L96-L138">Drilling.File/Parser/CCsvParser.cs:96–138</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L96-L138">Drilling.File/Parser/CCsvParser.cs:96–138</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.File.Parser.CCsvParser.Append(string, System.Collections.Generic.IReadOnlyList&lt;string&gt;, System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt;)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, static</td></tr>
@@ -576,7 +576,7 @@
  N2 --&gt;|포함| N3</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L140">MethodDeclaration <code>ReadLastByte</code> · L140–145</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L140-L145">Drilling.File/Parser/CCsvParser.cs:140–145</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L140-L145">Drilling.File/Parser/CCsvParser.cs:140–145</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>byte Drilling.File.Parser.CCsvParser.ReadLastByte(System.IO.FileStream)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -589,7 +589,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L124-L124">Drilling.File/Parser/CCsvParser.cs:124–124</a></td><td>ReadLastByte</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L124-L124">Drilling.File/Parser/CCsvParser.cs:124–124</a></td><td>ReadLastByte</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -606,7 +606,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L147">MethodDeclaration <code>ReadLines</code> · L147–155</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L147-L155">Drilling.File/Parser/CCsvParser.cs:147–155</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L147-L155">Drilling.File/Parser/CCsvParser.cs:147–155</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Collections.Generic.IReadOnlyList&lt;string&gt; Drilling.File.Parser.CCsvParser.ReadLines(string)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, static</td></tr>
@@ -619,11 +619,11 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CConfigStructureFile.cs#L259-L259">Drilling.File/JHMI/CConfigStructureFile.cs:259–259</a></td><td>CCsvParser.ReadLines</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CJhmiRecipeFile.cs#L898-L898">Drilling.File/JHMI/CJhmiRecipeFile.cs:898–898</a></td><td>CCsvParser.ReadLines</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CJhmiRecipeFile.cs#L1431-L1431">Drilling.File/JHMI/CJhmiRecipeFile.cs:1431–1431</a></td><td>CCsvParser.ReadLines</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L22-L22">Drilling.File/Parser/CCsvParser.cs:22–22</a></td><td>ReadLines</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L260-L260">Drilling.File/Parser/CCsvParser.cs:260–260</a></td><td>ReadLines</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CConfigStructureFile.cs#L259-L259">Drilling.File/JHMI/CConfigStructureFile.cs:259–259</a></td><td>CCsvParser.ReadLines</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CJhmiRecipeFile.cs#L898-L898">Drilling.File/JHMI/CJhmiRecipeFile.cs:898–898</a></td><td>CCsvParser.ReadLines</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CJhmiRecipeFile.cs#L1431-L1431">Drilling.File/JHMI/CJhmiRecipeFile.cs:1431–1431</a></td><td>CCsvParser.ReadLines</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L22-L22">Drilling.File/Parser/CCsvParser.cs:22–22</a></td><td>ReadLines</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L260-L260">Drilling.File/Parser/CCsvParser.cs:260–260</a></td><td>ReadLines</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -647,7 +647,7 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L157">MethodDeclaration <code>WriteLines</code> · L157–166</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L157-L166">Drilling.File/Parser/CCsvParser.cs:157–166</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L157-L166">Drilling.File/Parser/CCsvParser.cs:157–166</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.File.Parser.CCsvParser.WriteLines(string, System.Collections.Generic.IEnumerable&lt;string&gt;)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, static</td></tr>
@@ -661,9 +661,9 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CJhmiRecipeFile.cs#L228-L228">Drilling.File/JHMI/CJhmiRecipeFile.cs:228–228</a></td><td>CCsvParser.WriteLines</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CJhmiRecipeFile.cs#L347-L347">Drilling.File/JHMI/CJhmiRecipeFile.cs:347–347</a></td><td>CCsvParser.WriteLines</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L93-L93">Drilling.File/Parser/CCsvParser.cs:93–93</a></td><td>WriteLines</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CJhmiRecipeFile.cs#L228-L228">Drilling.File/JHMI/CJhmiRecipeFile.cs:228–228</a></td><td>CCsvParser.WriteLines</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CJhmiRecipeFile.cs#L347-L347">Drilling.File/JHMI/CJhmiRecipeFile.cs:347–347</a></td><td>CCsvParser.WriteLines</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L93-L93">Drilling.File/Parser/CCsvParser.cs:93–93</a></td><td>WriteLines</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -689,7 +689,7 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L168">MethodDeclaration <code>Get</code> · L168–171</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L168-L171">Drilling.File/Parser/CCsvParser.cs:168–171</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L168-L171">Drilling.File/Parser/CCsvParser.cs:168–171</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.File.Parser.CCsvParser.Get(System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt;, string)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, static</td></tr>
@@ -703,111 +703,111 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CAlarmListFile.cs#L21-L21">Drilling.File/JHMI/CAlarmListFile.cs:21–21</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CAlarmListFile.cs#L28-L28">Drilling.File/JHMI/CAlarmListFile.cs:28–28</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CAlarmListFile.cs#L29-L29">Drilling.File/JHMI/CAlarmListFile.cs:29–29</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CAlarmListFile.cs#L29-L29">Drilling.File/JHMI/CAlarmListFile.cs:29–29</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CAlarmListFile.cs#L29-L29">Drilling.File/JHMI/CAlarmListFile.cs:29–29</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CBETFile.cs#L40-L40">Drilling.File/JHMI/CBETFile.cs:40–40</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CBETFile.cs#L45-L45">Drilling.File/JHMI/CBETFile.cs:45–45</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CBETFile.cs#L45-L45">Drilling.File/JHMI/CBETFile.cs:45–45</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CBETFile.cs#L45-L45">Drilling.File/JHMI/CBETFile.cs:45–45</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CBETFile.cs#L45-L45">Drilling.File/JHMI/CBETFile.cs:45–45</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CConfigStructureFile.cs#L298-L298">Drilling.File/JHMI/CConfigStructureFile.cs:298–298</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CConfigStructureFile.cs#L298-L298">Drilling.File/JHMI/CConfigStructureFile.cs:298–298</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CConfigStructureFile.cs#L308-L308">Drilling.File/JHMI/CConfigStructureFile.cs:308–308</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CConfigStructureFile.cs#L318-L318">Drilling.File/JHMI/CConfigStructureFile.cs:318–318</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CConfigStructureFile.cs#L328-L328">Drilling.File/JHMI/CConfigStructureFile.cs:328–328</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CConfigStructureFile.cs#L328-L328">Drilling.File/JHMI/CConfigStructureFile.cs:328–328</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CConfigStructureFile.cs#L338-L338">Drilling.File/JHMI/CConfigStructureFile.cs:338–338</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CConfigStructureFile.cs#L348-L348">Drilling.File/JHMI/CConfigStructureFile.cs:348–348</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CConfigStructureFile.cs#L358-L358">Drilling.File/JHMI/CConfigStructureFile.cs:358–358</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CConfigStructureFile.cs#L391-L391">Drilling.File/JHMI/CConfigStructureFile.cs:391–391</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CInterfaceFile.cs#L116-L116">Drilling.File/JHMI/CInterfaceFile.cs:116–116</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CJhmiRecipeFile.cs#L862-L862">Drilling.File/JHMI/CJhmiRecipeFile.cs:862–862</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CJhmiRecipeFile.cs#L863-L863">Drilling.File/JHMI/CJhmiRecipeFile.cs:863–863</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CJhmiRecipeFile.cs#L864-L864">Drilling.File/JHMI/CJhmiRecipeFile.cs:864–864</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CJhmiRecipeFile.cs#L865-L865">Drilling.File/JHMI/CJhmiRecipeFile.cs:865–865</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CJhmiRecipeFile.cs#L865-L865">Drilling.File/JHMI/CJhmiRecipeFile.cs:865–865</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CJhmiRecipeFile.cs#L866-L866">Drilling.File/JHMI/CJhmiRecipeFile.cs:866–866</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CJhmiRecipeFile.cs#L866-L866">Drilling.File/JHMI/CJhmiRecipeFile.cs:866–866</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CJhmiRecipeFile.cs#L867-L867">Drilling.File/JHMI/CJhmiRecipeFile.cs:867–867</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CJhmiRecipeFile.cs#L868-L868">Drilling.File/JHMI/CJhmiRecipeFile.cs:868–868</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CJhmiRecipeFile.cs#L869-L869">Drilling.File/JHMI/CJhmiRecipeFile.cs:869–869</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CJhmiRecipeFile.cs#L870-L870">Drilling.File/JHMI/CJhmiRecipeFile.cs:870–870</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CJhmiRecipeFile.cs#L871-L871">Drilling.File/JHMI/CJhmiRecipeFile.cs:871–871</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CJhmiRecipeFile.cs#L872-L872">Drilling.File/JHMI/CJhmiRecipeFile.cs:872–872</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CJhmiRecipeFile.cs#L873-L873">Drilling.File/JHMI/CJhmiRecipeFile.cs:873–873</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CJhmiRecipeFile.cs#L874-L874">Drilling.File/JHMI/CJhmiRecipeFile.cs:874–874</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CJhmiRecipeFile.cs#L875-L875">Drilling.File/JHMI/CJhmiRecipeFile.cs:875–875</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CJhmiRecipeFile.cs#L876-L876">Drilling.File/JHMI/CJhmiRecipeFile.cs:876–876</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CJhmiRecipeFile.cs#L877-L877">Drilling.File/JHMI/CJhmiRecipeFile.cs:877–877</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CManualScanFile.cs#L56-L56">Drilling.File/JHMI/CManualScanFile.cs:56–56</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CManualScanFile.cs#L61-L61">Drilling.File/JHMI/CManualScanFile.cs:61–61</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CManualScanFile.cs#L66-L66">Drilling.File/JHMI/CManualScanFile.cs:66–66</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CManualScanFile.cs#L202-L202">Drilling.File/JHMI/CManualScanFile.cs:202–202</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CManualScanFile.cs#L204-L204">Drilling.File/JHMI/CManualScanFile.cs:204–204</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CManualScanFile.cs#L207-L207">Drilling.File/JHMI/CManualScanFile.cs:207–207</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CManualScanFile.cs#L208-L208">Drilling.File/JHMI/CManualScanFile.cs:208–208</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CManualScanFile.cs#L210-L210">Drilling.File/JHMI/CManualScanFile.cs:210–210</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CManualScanFile.cs#L211-L211">Drilling.File/JHMI/CManualScanFile.cs:211–211</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CManualScanFile.cs#L212-L212">Drilling.File/JHMI/CManualScanFile.cs:212–212</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CManualScanFile.cs#L213-L213">Drilling.File/JHMI/CManualScanFile.cs:213–213</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CManualScanFile.cs#L214-L214">Drilling.File/JHMI/CManualScanFile.cs:214–214</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CManualScanFile.cs#L215-L215">Drilling.File/JHMI/CManualScanFile.cs:215–215</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CManualScanFile.cs#L216-L216">Drilling.File/JHMI/CManualScanFile.cs:216–216</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CManualScanFile.cs#L259-L259">Drilling.File/JHMI/CManualScanFile.cs:259–259</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CManualScanFile.cs#L264-L264">Drilling.File/JHMI/CManualScanFile.cs:264–264</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CManualScanFile.cs#L269-L269">Drilling.File/JHMI/CManualScanFile.cs:269–269</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L158-L158">Drilling.File/JHMI/CSettingFile.cs:158–158</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L159-L159">Drilling.File/JHMI/CSettingFile.cs:159–159</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L160-L160">Drilling.File/JHMI/CSettingFile.cs:160–160</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L161-L161">Drilling.File/JHMI/CSettingFile.cs:161–161</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L173-L173">Drilling.File/JHMI/CSettingFile.cs:173–173</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L189-L189">Drilling.File/JHMI/CSettingFile.cs:189–189</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L190-L190">Drilling.File/JHMI/CSettingFile.cs:190–190</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L191-L191">Drilling.File/JHMI/CSettingFile.cs:191–191</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L193-L193">Drilling.File/JHMI/CSettingFile.cs:193–193</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L194-L194">Drilling.File/JHMI/CSettingFile.cs:194–194</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L195-L195">Drilling.File/JHMI/CSettingFile.cs:195–195</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L196-L196">Drilling.File/JHMI/CSettingFile.cs:196–196</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L402-L402">Drilling.File/JHMI/CSettingFile.cs:402–402</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L402-L402">Drilling.File/JHMI/CSettingFile.cs:402–402</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L407-L407">Drilling.File/JHMI/CSettingFile.cs:407–407</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L407-L407">Drilling.File/JHMI/CSettingFile.cs:407–407</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L417-L417">Drilling.File/JHMI/CSettingFile.cs:417–417</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L86-L86">Drilling.File/Parser/CCsvParser.cs:86–86</a></td><td>Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L114-L114">Drilling.File/Parser/CCsvParser.cs:114–114</a></td><td>Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L177-L177">Drilling.File/Parser/CCsvParser.cs:177–177</a></td><td>Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerTableFile.cs#L148-L148">Drilling.File/PowerTable/CPowerTableFile.cs:148–148</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Product/CProductFile.cs#L29-L29">Drilling.File/Product/CProductFile.cs:29–29</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Product/CProductFile.cs#L333-L333">Drilling.File/Product/CProductFile.cs:333–333</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Product/CProductFile.cs#L338-L338">Drilling.File/Product/CProductFile.cs:338–338</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Product/CProductFile.cs#L343-L343">Drilling.File/Product/CProductFile.cs:343–343</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Product/CProductFile.cs#L353-L353">Drilling.File/Product/CProductFile.cs:353–353</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Product/CProductFile.cs#L435-L435">Drilling.File/Product/CProductFile.cs:435–435</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Product/CProductFile.cs#L443-L443">Drilling.File/Product/CProductFile.cs:443–443</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Product/CProductFile.cs#L444-L444">Drilling.File/Product/CProductFile.cs:444–444</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Product/CProductFile.cs#L445-L445">Drilling.File/Product/CProductFile.cs:445–445</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Product/CProductFile.cs#L446-L446">Drilling.File/Product/CProductFile.cs:446–446</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Product/CProductFile.cs#L447-L447">Drilling.File/Product/CProductFile.cs:447–447</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Product/CProductFile.cs#L448-L448">Drilling.File/Product/CProductFile.cs:448–448</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Product/CProductFile.cs#L449-L449">Drilling.File/Product/CProductFile.cs:449–449</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewResult/CReviewResultFile.cs#L99-L99">Drilling.File/ReviewResult/CReviewResultFile.cs:99–99</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewResult/CReviewResultFile.cs#L100-L100">Drilling.File/ReviewResult/CReviewResultFile.cs:100–100</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewResult/CReviewResultFile.cs#L103-L103">Drilling.File/ReviewResult/CReviewResultFile.cs:103–103</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewResult/CReviewResultFile.cs#L104-L104">Drilling.File/ReviewResult/CReviewResultFile.cs:104–104</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewResult/CReviewResultFile.cs#L106-L106">Drilling.File/ReviewResult/CReviewResultFile.cs:106–106</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewResult/CReviewResultFile.cs#L527-L527">Drilling.File/ReviewResult/CReviewResultFile.cs:527–527</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewResult/CReviewResultFile.cs#L563-L563">Drilling.File/ReviewResult/CReviewResultFile.cs:563–563</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewResult/CReviewResultFile.cs#L588-L588">Drilling.File/ReviewResult/CReviewResultFile.cs:588–588</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewResult/CReviewResultFile.cs#L589-L589">Drilling.File/ReviewResult/CReviewResultFile.cs:589–589</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewResult/CReviewResultFile.cs#L590-L590">Drilling.File/ReviewResult/CReviewResultFile.cs:590–590</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewResult/CReviewResultFile.cs#L592-L592">Drilling.File/ReviewResult/CReviewResultFile.cs:592–592</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewResult/CReviewResultFile.cs#L703-L703">Drilling.File/ReviewResult/CReviewResultFile.cs:703–703</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewResult/CReviewResultFile.cs#L710-L710">Drilling.File/ReviewResult/CReviewResultFile.cs:710–710</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewResult/CReviewResultFile.cs#L752-L752">Drilling.File/ReviewResult/CReviewResultFile.cs:752–752</a></td><td>CCsvParser.Get</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewResult/CReviewResultFile.cs#L790-L790">Drilling.File/ReviewResult/CReviewResultFile.cs:790–790</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CAlarmListFile.cs#L21-L21">Drilling.File/JHMI/CAlarmListFile.cs:21–21</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CAlarmListFile.cs#L28-L28">Drilling.File/JHMI/CAlarmListFile.cs:28–28</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CAlarmListFile.cs#L29-L29">Drilling.File/JHMI/CAlarmListFile.cs:29–29</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CAlarmListFile.cs#L29-L29">Drilling.File/JHMI/CAlarmListFile.cs:29–29</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CAlarmListFile.cs#L29-L29">Drilling.File/JHMI/CAlarmListFile.cs:29–29</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CBETFile.cs#L40-L40">Drilling.File/JHMI/CBETFile.cs:40–40</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CBETFile.cs#L45-L45">Drilling.File/JHMI/CBETFile.cs:45–45</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CBETFile.cs#L45-L45">Drilling.File/JHMI/CBETFile.cs:45–45</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CBETFile.cs#L45-L45">Drilling.File/JHMI/CBETFile.cs:45–45</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CBETFile.cs#L45-L45">Drilling.File/JHMI/CBETFile.cs:45–45</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CConfigStructureFile.cs#L298-L298">Drilling.File/JHMI/CConfigStructureFile.cs:298–298</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CConfigStructureFile.cs#L298-L298">Drilling.File/JHMI/CConfigStructureFile.cs:298–298</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CConfigStructureFile.cs#L308-L308">Drilling.File/JHMI/CConfigStructureFile.cs:308–308</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CConfigStructureFile.cs#L318-L318">Drilling.File/JHMI/CConfigStructureFile.cs:318–318</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CConfigStructureFile.cs#L328-L328">Drilling.File/JHMI/CConfigStructureFile.cs:328–328</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CConfigStructureFile.cs#L328-L328">Drilling.File/JHMI/CConfigStructureFile.cs:328–328</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CConfigStructureFile.cs#L338-L338">Drilling.File/JHMI/CConfigStructureFile.cs:338–338</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CConfigStructureFile.cs#L348-L348">Drilling.File/JHMI/CConfigStructureFile.cs:348–348</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CConfigStructureFile.cs#L358-L358">Drilling.File/JHMI/CConfigStructureFile.cs:358–358</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CConfigStructureFile.cs#L391-L391">Drilling.File/JHMI/CConfigStructureFile.cs:391–391</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CInterfaceFile.cs#L116-L116">Drilling.File/JHMI/CInterfaceFile.cs:116–116</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CJhmiRecipeFile.cs#L862-L862">Drilling.File/JHMI/CJhmiRecipeFile.cs:862–862</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CJhmiRecipeFile.cs#L863-L863">Drilling.File/JHMI/CJhmiRecipeFile.cs:863–863</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CJhmiRecipeFile.cs#L864-L864">Drilling.File/JHMI/CJhmiRecipeFile.cs:864–864</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CJhmiRecipeFile.cs#L865-L865">Drilling.File/JHMI/CJhmiRecipeFile.cs:865–865</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CJhmiRecipeFile.cs#L865-L865">Drilling.File/JHMI/CJhmiRecipeFile.cs:865–865</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CJhmiRecipeFile.cs#L866-L866">Drilling.File/JHMI/CJhmiRecipeFile.cs:866–866</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CJhmiRecipeFile.cs#L866-L866">Drilling.File/JHMI/CJhmiRecipeFile.cs:866–866</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CJhmiRecipeFile.cs#L867-L867">Drilling.File/JHMI/CJhmiRecipeFile.cs:867–867</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CJhmiRecipeFile.cs#L868-L868">Drilling.File/JHMI/CJhmiRecipeFile.cs:868–868</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CJhmiRecipeFile.cs#L869-L869">Drilling.File/JHMI/CJhmiRecipeFile.cs:869–869</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CJhmiRecipeFile.cs#L870-L870">Drilling.File/JHMI/CJhmiRecipeFile.cs:870–870</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CJhmiRecipeFile.cs#L871-L871">Drilling.File/JHMI/CJhmiRecipeFile.cs:871–871</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CJhmiRecipeFile.cs#L872-L872">Drilling.File/JHMI/CJhmiRecipeFile.cs:872–872</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CJhmiRecipeFile.cs#L873-L873">Drilling.File/JHMI/CJhmiRecipeFile.cs:873–873</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CJhmiRecipeFile.cs#L874-L874">Drilling.File/JHMI/CJhmiRecipeFile.cs:874–874</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CJhmiRecipeFile.cs#L875-L875">Drilling.File/JHMI/CJhmiRecipeFile.cs:875–875</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CJhmiRecipeFile.cs#L876-L876">Drilling.File/JHMI/CJhmiRecipeFile.cs:876–876</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CJhmiRecipeFile.cs#L877-L877">Drilling.File/JHMI/CJhmiRecipeFile.cs:877–877</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CManualScanFile.cs#L56-L56">Drilling.File/JHMI/CManualScanFile.cs:56–56</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CManualScanFile.cs#L61-L61">Drilling.File/JHMI/CManualScanFile.cs:61–61</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CManualScanFile.cs#L66-L66">Drilling.File/JHMI/CManualScanFile.cs:66–66</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CManualScanFile.cs#L202-L202">Drilling.File/JHMI/CManualScanFile.cs:202–202</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CManualScanFile.cs#L204-L204">Drilling.File/JHMI/CManualScanFile.cs:204–204</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CManualScanFile.cs#L207-L207">Drilling.File/JHMI/CManualScanFile.cs:207–207</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CManualScanFile.cs#L208-L208">Drilling.File/JHMI/CManualScanFile.cs:208–208</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CManualScanFile.cs#L210-L210">Drilling.File/JHMI/CManualScanFile.cs:210–210</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CManualScanFile.cs#L211-L211">Drilling.File/JHMI/CManualScanFile.cs:211–211</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CManualScanFile.cs#L212-L212">Drilling.File/JHMI/CManualScanFile.cs:212–212</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CManualScanFile.cs#L213-L213">Drilling.File/JHMI/CManualScanFile.cs:213–213</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CManualScanFile.cs#L214-L214">Drilling.File/JHMI/CManualScanFile.cs:214–214</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CManualScanFile.cs#L215-L215">Drilling.File/JHMI/CManualScanFile.cs:215–215</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CManualScanFile.cs#L216-L216">Drilling.File/JHMI/CManualScanFile.cs:216–216</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CManualScanFile.cs#L259-L259">Drilling.File/JHMI/CManualScanFile.cs:259–259</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CManualScanFile.cs#L264-L264">Drilling.File/JHMI/CManualScanFile.cs:264–264</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CManualScanFile.cs#L269-L269">Drilling.File/JHMI/CManualScanFile.cs:269–269</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L158-L158">Drilling.File/JHMI/CSettingFile.cs:158–158</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L159-L159">Drilling.File/JHMI/CSettingFile.cs:159–159</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L160-L160">Drilling.File/JHMI/CSettingFile.cs:160–160</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L161-L161">Drilling.File/JHMI/CSettingFile.cs:161–161</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L173-L173">Drilling.File/JHMI/CSettingFile.cs:173–173</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L189-L189">Drilling.File/JHMI/CSettingFile.cs:189–189</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L190-L190">Drilling.File/JHMI/CSettingFile.cs:190–190</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L191-L191">Drilling.File/JHMI/CSettingFile.cs:191–191</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L193-L193">Drilling.File/JHMI/CSettingFile.cs:193–193</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L194-L194">Drilling.File/JHMI/CSettingFile.cs:194–194</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L195-L195">Drilling.File/JHMI/CSettingFile.cs:195–195</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L196-L196">Drilling.File/JHMI/CSettingFile.cs:196–196</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L402-L402">Drilling.File/JHMI/CSettingFile.cs:402–402</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L402-L402">Drilling.File/JHMI/CSettingFile.cs:402–402</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L407-L407">Drilling.File/JHMI/CSettingFile.cs:407–407</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L407-L407">Drilling.File/JHMI/CSettingFile.cs:407–407</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L417-L417">Drilling.File/JHMI/CSettingFile.cs:417–417</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L86-L86">Drilling.File/Parser/CCsvParser.cs:86–86</a></td><td>Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L114-L114">Drilling.File/Parser/CCsvParser.cs:114–114</a></td><td>Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L177-L177">Drilling.File/Parser/CCsvParser.cs:177–177</a></td><td>Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerTableFile.cs#L148-L148">Drilling.File/PowerTable/CPowerTableFile.cs:148–148</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Product/CProductFile.cs#L29-L29">Drilling.File/Product/CProductFile.cs:29–29</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Product/CProductFile.cs#L333-L333">Drilling.File/Product/CProductFile.cs:333–333</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Product/CProductFile.cs#L338-L338">Drilling.File/Product/CProductFile.cs:338–338</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Product/CProductFile.cs#L343-L343">Drilling.File/Product/CProductFile.cs:343–343</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Product/CProductFile.cs#L353-L353">Drilling.File/Product/CProductFile.cs:353–353</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Product/CProductFile.cs#L435-L435">Drilling.File/Product/CProductFile.cs:435–435</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Product/CProductFile.cs#L443-L443">Drilling.File/Product/CProductFile.cs:443–443</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Product/CProductFile.cs#L444-L444">Drilling.File/Product/CProductFile.cs:444–444</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Product/CProductFile.cs#L445-L445">Drilling.File/Product/CProductFile.cs:445–445</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Product/CProductFile.cs#L446-L446">Drilling.File/Product/CProductFile.cs:446–446</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Product/CProductFile.cs#L447-L447">Drilling.File/Product/CProductFile.cs:447–447</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Product/CProductFile.cs#L448-L448">Drilling.File/Product/CProductFile.cs:448–448</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Product/CProductFile.cs#L449-L449">Drilling.File/Product/CProductFile.cs:449–449</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewResult/CReviewResultFile.cs#L99-L99">Drilling.File/ReviewResult/CReviewResultFile.cs:99–99</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewResult/CReviewResultFile.cs#L100-L100">Drilling.File/ReviewResult/CReviewResultFile.cs:100–100</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewResult/CReviewResultFile.cs#L103-L103">Drilling.File/ReviewResult/CReviewResultFile.cs:103–103</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewResult/CReviewResultFile.cs#L104-L104">Drilling.File/ReviewResult/CReviewResultFile.cs:104–104</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewResult/CReviewResultFile.cs#L106-L106">Drilling.File/ReviewResult/CReviewResultFile.cs:106–106</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewResult/CReviewResultFile.cs#L527-L527">Drilling.File/ReviewResult/CReviewResultFile.cs:527–527</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewResult/CReviewResultFile.cs#L563-L563">Drilling.File/ReviewResult/CReviewResultFile.cs:563–563</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewResult/CReviewResultFile.cs#L588-L588">Drilling.File/ReviewResult/CReviewResultFile.cs:588–588</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewResult/CReviewResultFile.cs#L589-L589">Drilling.File/ReviewResult/CReviewResultFile.cs:589–589</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewResult/CReviewResultFile.cs#L590-L590">Drilling.File/ReviewResult/CReviewResultFile.cs:590–590</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewResult/CReviewResultFile.cs#L592-L592">Drilling.File/ReviewResult/CReviewResultFile.cs:592–592</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewResult/CReviewResultFile.cs#L703-L703">Drilling.File/ReviewResult/CReviewResultFile.cs:703–703</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewResult/CReviewResultFile.cs#L710-L710">Drilling.File/ReviewResult/CReviewResultFile.cs:710–710</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewResult/CReviewResultFile.cs#L752-L752">Drilling.File/ReviewResult/CReviewResultFile.cs:752–752</a></td><td>CCsvParser.Get</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewResult/CReviewResultFile.cs#L790-L790">Drilling.File/ReviewResult/CReviewResultFile.cs:790–790</a></td><td>CCsvParser.Get</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -821,7 +821,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L173">MethodDeclaration <code>GetFirst</code> · L173–185</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L173-L185">Drilling.File/Parser/CCsvParser.cs:173–185</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L173-L185">Drilling.File/Parser/CCsvParser.cs:173–185</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.File.Parser.CCsvParser.GetFirst(System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt;, params string[])</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, static</td></tr>
@@ -835,9 +835,9 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CMelsecMapFile.cs#L241-L241">Drilling.File/JHMI/CMelsecMapFile.cs:241–241</a></td><td>CCsvParser.GetFirst</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CMotorFile.cs#L255-L255">Drilling.File/JHMI/CMotorFile.cs:255–255</a></td><td>CCsvParser.GetFirst</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L189-L189">Drilling.File/Parser/CCsvParser.cs:189–189</a></td><td>GetFirst</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CMelsecMapFile.cs#L241-L241">Drilling.File/JHMI/CMelsecMapFile.cs:241–241</a></td><td>CCsvParser.GetFirst</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CMotorFile.cs#L255-L255">Drilling.File/JHMI/CMotorFile.cs:255–255</a></td><td>CCsvParser.GetFirst</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L189-L189">Drilling.File/Parser/CCsvParser.cs:189–189</a></td><td>GetFirst</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -866,7 +866,7 @@
  N0 --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L187">MethodDeclaration <code>RequireText</code> · L187–196</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L187-L196">Drilling.File/Parser/CCsvParser.cs:187–196</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L187-L196">Drilling.File/Parser/CCsvParser.cs:187–196</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.File.Parser.CCsvParser.RequireText(System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt;, string, int, params string[])</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, static</td></tr>
@@ -882,15 +882,15 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CAlarmListFile.cs#L22-L22">Drilling.File/JHMI/CAlarmListFile.cs:22–22</a></td><td>CCsvParser.RequireText</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CAlarmListFile.cs#L23-L23">Drilling.File/JHMI/CAlarmListFile.cs:23–23</a></td><td>CCsvParser.RequireText</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CInterfaceFile.cs#L421-L421">Drilling.File/JHMI/CInterfaceFile.cs:421–421</a></td><td>CCsvParser.RequireText</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CMelsecMapFile.cs#L236-L236">Drilling.File/JHMI/CMelsecMapFile.cs:236–236</a></td><td>CCsvParser.RequireText</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L740-L744">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:740–744</a></td><td>CCsvParser.RequireText</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L745-L749">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:745–749</a></td><td>CCsvParser.RequireText</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L757-L761">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:757–761</a></td><td>CCsvParser.RequireText</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewResult/CReviewResultFile.cs#L555-L555">Drilling.File/ReviewResult/CReviewResultFile.cs:555–555</a></td><td>CCsvParser.RequireText</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewResult/CReviewResultFile.cs#L561-L561">Drilling.File/ReviewResult/CReviewResultFile.cs:561–561</a></td><td>CCsvParser.RequireText</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CAlarmListFile.cs#L22-L22">Drilling.File/JHMI/CAlarmListFile.cs:22–22</a></td><td>CCsvParser.RequireText</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CAlarmListFile.cs#L23-L23">Drilling.File/JHMI/CAlarmListFile.cs:23–23</a></td><td>CCsvParser.RequireText</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CInterfaceFile.cs#L421-L421">Drilling.File/JHMI/CInterfaceFile.cs:421–421</a></td><td>CCsvParser.RequireText</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CMelsecMapFile.cs#L236-L236">Drilling.File/JHMI/CMelsecMapFile.cs:236–236</a></td><td>CCsvParser.RequireText</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L740-L744">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:740–744</a></td><td>CCsvParser.RequireText</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L745-L749">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:745–749</a></td><td>CCsvParser.RequireText</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L757-L761">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:757–761</a></td><td>CCsvParser.RequireText</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewResult/CReviewResultFile.cs#L555-L555">Drilling.File/ReviewResult/CReviewResultFile.cs:555–555</a></td><td>CCsvParser.RequireText</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewResult/CReviewResultFile.cs#L561-L561">Drilling.File/ReviewResult/CReviewResultFile.cs:561–561</a></td><td>CCsvParser.RequireText</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -916,7 +916,7 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L198">MethodDeclaration <code>ReadInt</code> · L198–206</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L198-L206">Drilling.File/Parser/CCsvParser.cs:198–206</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L198-L206">Drilling.File/Parser/CCsvParser.cs:198–206</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int Drilling.File.Parser.CCsvParser.ReadInt(string, string, int, string, int)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, static</td></tr>
@@ -933,8 +933,8 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CMelsecMapFile.cs#L251-L251">Drilling.File/JHMI/CMelsecMapFile.cs:251–251</a></td><td>CCsvParser.ReadInt</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CMotorFile.cs#L271-L271">Drilling.File/JHMI/CMotorFile.cs:271–271</a></td><td>CCsvParser.ReadInt</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CMelsecMapFile.cs#L251-L251">Drilling.File/JHMI/CMelsecMapFile.cs:251–251</a></td><td>CCsvParser.ReadInt</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CMotorFile.cs#L271-L271">Drilling.File/JHMI/CMotorFile.cs:271–271</a></td><td>CCsvParser.ReadInt</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -960,7 +960,7 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L208">MethodDeclaration <code>ReadRequiredInt</code> · L208–217</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L208-L217">Drilling.File/Parser/CCsvParser.cs:208–217</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L208-L217">Drilling.File/Parser/CCsvParser.cs:208–217</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int Drilling.File.Parser.CCsvParser.ReadRequiredInt(string, string, int, string, bool)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, static</td></tr>
@@ -977,9 +977,9 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CAlarmListFile.cs#L21-L21">Drilling.File/JHMI/CAlarmListFile.cs:21–21</a></td><td>CCsvParser.ReadRequiredInt</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CInterfaceFile.cs#L431-L431">Drilling.File/JHMI/CInterfaceFile.cs:431–431</a></td><td>CCsvParser.ReadRequiredInt</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1016-L1016">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1016–1016</a></td><td>CCsvParser.ReadRequiredInt</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CAlarmListFile.cs#L21-L21">Drilling.File/JHMI/CAlarmListFile.cs:21–21</a></td><td>CCsvParser.ReadRequiredInt</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CInterfaceFile.cs#L431-L431">Drilling.File/JHMI/CInterfaceFile.cs:431–431</a></td><td>CCsvParser.ReadRequiredInt</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1016-L1016">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1016–1016</a></td><td>CCsvParser.ReadRequiredInt</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1004,7 +1004,7 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L219">MethodDeclaration <code>ReadDouble</code> · L219–227</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L219-L227">Drilling.File/Parser/CCsvParser.cs:219–227</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L219-L227">Drilling.File/Parser/CCsvParser.cs:219–227</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>double Drilling.File.Parser.CCsvParser.ReadDouble(string, string, int, string, double)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, static</td></tr>
@@ -1021,8 +1021,8 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CMelsecMapFile.cs#L256-L256">Drilling.File/JHMI/CMelsecMapFile.cs:256–256</a></td><td>CCsvParser.ReadDouble</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CMotorFile.cs#L276-L276">Drilling.File/JHMI/CMotorFile.cs:276–276</a></td><td>CCsvParser.ReadDouble</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CMelsecMapFile.cs#L256-L256">Drilling.File/JHMI/CMelsecMapFile.cs:256–256</a></td><td>CCsvParser.ReadDouble</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CMotorFile.cs#L276-L276">Drilling.File/JHMI/CMotorFile.cs:276–276</a></td><td>CCsvParser.ReadDouble</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1048,7 +1048,7 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L229">MethodDeclaration <code>ReadBool</code> · L229–242</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L229-L242">Drilling.File/Parser/CCsvParser.cs:229–242</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L229-L242">Drilling.File/Parser/CCsvParser.cs:229–242</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.File.Parser.CCsvParser.ReadBool(string, bool)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, static</td></tr>
@@ -1062,8 +1062,8 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CMelsecMapFile.cs#L246-L246">Drilling.File/JHMI/CMelsecMapFile.cs:246–246</a></td><td>CCsvParser.ReadBool</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CMotorFile.cs#L266-L266">Drilling.File/JHMI/CMotorFile.cs:266–266</a></td><td>CCsvParser.ReadBool</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CMelsecMapFile.cs#L246-L246">Drilling.File/JHMI/CMelsecMapFile.cs:246–246</a></td><td>CCsvParser.ReadBool</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CMotorFile.cs#L266-L266">Drilling.File/JHMI/CMotorFile.cs:266–266</a></td><td>CCsvParser.ReadBool</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1088,7 +1088,7 @@
  M --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L244">MethodDeclaration <code>ReadRequiredBool</code> · L244–251</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L244-L251">Drilling.File/Parser/CCsvParser.cs:244–251</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L244-L251">Drilling.File/Parser/CCsvParser.cs:244–251</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.File.Parser.CCsvParser.ReadRequiredBool(string, string, int, string)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, static</td></tr>
@@ -1104,7 +1104,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CInterfaceFile.cs#L426-L426">Drilling.File/JHMI/CInterfaceFile.cs:426–426</a></td><td>CCsvParser.ReadRequiredBool</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CInterfaceFile.cs#L426-L426">Drilling.File/JHMI/CInterfaceFile.cs:426–426</a></td><td>CCsvParser.ReadRequiredBool</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1126,7 +1126,7 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L253">MethodDeclaration <code>ReadHeaders</code> · L253–278</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L253-L278">Drilling.File/Parser/CCsvParser.cs:253–278</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L253-L278">Drilling.File/Parser/CCsvParser.cs:253–278</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Collections.Generic.IReadOnlyList&lt;string&gt; Drilling.File.Parser.CCsvParser.ReadHeaders(string)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, static</td></tr>
@@ -1139,8 +1139,8 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L287-L287">Drilling.File/Parser/CCsvParser.cs:287–287</a></td><td>ReadHeaders</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewResult/CReviewResultFile.cs#L234-L234">Drilling.File/ReviewResult/CReviewResultFile.cs:234–234</a></td><td>CCsvParser.ReadHeaders</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L287-L287">Drilling.File/Parser/CCsvParser.cs:287–287</a></td><td>ReadHeaders</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewResult/CReviewResultFile.cs#L234-L234">Drilling.File/ReviewResult/CReviewResultFile.cs:234–234</a></td><td>CCsvParser.ReadHeaders</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1184,7 +1184,7 @@
  M --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L261">LocalFunctionStatement <code>SelectItem</code> · L261–264</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L261-L264">Drilling.File/Parser/CCsvParser.cs:261–264</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L261-L264">Drilling.File/Parser/CCsvParser.cs:261–264</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string SelectItem(string)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -1207,7 +1207,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L266">LocalFunctionStatement <code>ShouldIncludeItem</code> · L266–269</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L266-L269">Drilling.File/Parser/CCsvParser.cs:266–269</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L266-L269">Drilling.File/Parser/CCsvParser.cs:266–269</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool ShouldIncludeItem(string)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -1230,7 +1230,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L280">MethodDeclaration <code>ValidateRequiredHeaders</code> · L280–288</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L280-L288">Drilling.File/Parser/CCsvParser.cs:280–288</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L280-L288">Drilling.File/Parser/CCsvParser.cs:280–288</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.File.Parser.CCsvParser.ValidateRequiredHeaders(string, string, System.Collections.Generic.IEnumerable&lt;System.Collections.Generic.IEnumerable&lt;string&gt;&gt;)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, static</td></tr>
@@ -1245,19 +1245,19 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CAlarmListFile.cs#L14-L14">Drilling.File/JHMI/CAlarmListFile.cs:14–14</a></td><td>CCsvParser.ValidateRequiredHeaders</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CConfigStructureFile.cs#L133-L133">Drilling.File/JHMI/CConfigStructureFile.cs:133–133</a></td><td>CCsvParser.ValidateRequiredHeaders</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CConfigStructureFile.cs#L154-L154">Drilling.File/JHMI/CConfigStructureFile.cs:154–154</a></td><td>CCsvParser.ValidateRequiredHeaders</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CConfigStructureFile.cs#L212-L212">Drilling.File/JHMI/CConfigStructureFile.cs:212–212</a></td><td>CCsvParser.ValidateRequiredHeaders</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CInterfaceFile.cs#L83-L83">Drilling.File/JHMI/CInterfaceFile.cs:83–83</a></td><td>CCsvParser.ValidateRequiredHeaders</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CJhmiRecipeFile.cs#L858-L858">Drilling.File/JHMI/CJhmiRecipeFile.cs:858–858</a></td><td>CCsvParser.ValidateRequiredHeaders</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CMelsecMapFile.cs#L34-L34">Drilling.File/JHMI/CMelsecMapFile.cs:34–34</a></td><td>CCsvParser.ValidateRequiredHeaders</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CMotorFile.cs#L59-L59">Drilling.File/JHMI/CMotorFile.cs:59–59</a></td><td>CCsvParser.ValidateRequiredHeaders</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L155-L155">Drilling.File/JHMI/CSettingFile.cs:155–155</a></td><td>CCsvParser.ValidateRequiredHeaders</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L397-L397">Drilling.File/JHMI/CSettingFile.cs:397–397</a></td><td>CCsvParser.ValidateRequiredHeaders</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerTableFile.cs#L89-L89">Drilling.File/PowerTable/CPowerTableFile.cs:89–89</a></td><td>CCsvParser.ValidateRequiredHeaders</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerTableFile.cs#L236-L236">Drilling.File/PowerTable/CPowerTableFile.cs:236–236</a></td><td>CCsvParser.ValidateRequiredHeaders</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L728-L731">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:728–731</a></td><td>CCsvParser.ValidateRequiredHeaders</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CAlarmListFile.cs#L14-L14">Drilling.File/JHMI/CAlarmListFile.cs:14–14</a></td><td>CCsvParser.ValidateRequiredHeaders</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CConfigStructureFile.cs#L133-L133">Drilling.File/JHMI/CConfigStructureFile.cs:133–133</a></td><td>CCsvParser.ValidateRequiredHeaders</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CConfigStructureFile.cs#L154-L154">Drilling.File/JHMI/CConfigStructureFile.cs:154–154</a></td><td>CCsvParser.ValidateRequiredHeaders</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CConfigStructureFile.cs#L212-L212">Drilling.File/JHMI/CConfigStructureFile.cs:212–212</a></td><td>CCsvParser.ValidateRequiredHeaders</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CInterfaceFile.cs#L83-L83">Drilling.File/JHMI/CInterfaceFile.cs:83–83</a></td><td>CCsvParser.ValidateRequiredHeaders</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CJhmiRecipeFile.cs#L858-L858">Drilling.File/JHMI/CJhmiRecipeFile.cs:858–858</a></td><td>CCsvParser.ValidateRequiredHeaders</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CMelsecMapFile.cs#L34-L34">Drilling.File/JHMI/CMelsecMapFile.cs:34–34</a></td><td>CCsvParser.ValidateRequiredHeaders</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CMotorFile.cs#L59-L59">Drilling.File/JHMI/CMotorFile.cs:59–59</a></td><td>CCsvParser.ValidateRequiredHeaders</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L155-L155">Drilling.File/JHMI/CSettingFile.cs:155–155</a></td><td>CCsvParser.ValidateRequiredHeaders</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L397-L397">Drilling.File/JHMI/CSettingFile.cs:397–397</a></td><td>CCsvParser.ValidateRequiredHeaders</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerTableFile.cs#L89-L89">Drilling.File/PowerTable/CPowerTableFile.cs:89–89</a></td><td>CCsvParser.ValidateRequiredHeaders</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerTableFile.cs#L236-L236">Drilling.File/PowerTable/CPowerTableFile.cs:236–236</a></td><td>CCsvParser.ValidateRequiredHeaders</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L728-L731">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:728–731</a></td><td>CCsvParser.ValidateRequiredHeaders</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1282,7 +1282,7 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L290">MethodDeclaration <code>CheckRequiredHeaders</code> · L290–334</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L290-L334">Drilling.File/Parser/CCsvParser.cs:290–334</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L290-L334">Drilling.File/Parser/CCsvParser.cs:290–334</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.File.Parser.CCsvParser.CheckRequiredHeaders(System.Collections.Generic.IReadOnlyList&lt;string&gt;, string, System.Collections.Generic.IEnumerable&lt;System.Collections.Generic.IEnumerable&lt;string&gt;&gt;)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -1297,8 +1297,8 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L287-L287">Drilling.File/Parser/CCsvParser.cs:287–287</a></td><td>CheckRequiredHeaders</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L361-L361">Drilling.File/Parser/CCsvParser.cs:361–361</a></td><td>CheckRequiredHeaders</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L287-L287">Drilling.File/Parser/CCsvParser.cs:287–287</a></td><td>CheckRequiredHeaders</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L361-L361">Drilling.File/Parser/CCsvParser.cs:361–361</a></td><td>CheckRequiredHeaders</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1343,7 +1343,7 @@
  M --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L299">LocalFunctionStatement <code>ShouldIncludeItem</code> · L299–302</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L299-L302">Drilling.File/Parser/CCsvParser.cs:299–302</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L299-L302">Drilling.File/Parser/CCsvParser.cs:299–302</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool ShouldIncludeItem(string)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -1366,7 +1366,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L304">LocalFunctionStatement <code>SelectItem</code> · L304–307</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L304-L307">Drilling.File/Parser/CCsvParser.cs:304–307</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L304-L307">Drilling.File/Parser/CCsvParser.cs:304–307</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string SelectItem(string)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -1389,7 +1389,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L309">LocalFunctionStatement <code>SelectValue</code> · L309–312</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L309-L312">Drilling.File/Parser/CCsvParser.cs:309–312</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L309-L312">Drilling.File/Parser/CCsvParser.cs:309–312</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string[] SelectValue(System.Collections.Generic.IEnumerable&lt;string&gt;)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -1416,7 +1416,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L314">LocalFunctionStatement <code>MatchesItem</code> · L314–317</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L314-L317">Drilling.File/Parser/CCsvParser.cs:314–317</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L314-L317">Drilling.File/Parser/CCsvParser.cs:314–317</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool MatchesItem(string)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -1441,7 +1441,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L319">LocalFunctionStatement <code>MatchesLength</code> · L319–322</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L319-L322">Drilling.File/Parser/CCsvParser.cs:319–322</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L319-L322">Drilling.File/Parser/CCsvParser.cs:319–322</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool MatchesLength(string[])</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -1464,7 +1464,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L324">LocalFunctionStatement <code>SelectString</code> · L324–327</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L324-L327">Drilling.File/Parser/CCsvParser.cs:324–327</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L324-L327">Drilling.File/Parser/CCsvParser.cs:324–327</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string SelectString(string[])</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -1487,7 +1487,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L340">FieldDeclaration <code>_path</code> · L340–340</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L340-L340">Drilling.File/Parser/CCsvParser.cs:340–340</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L340-L340">Drilling.File/Parser/CCsvParser.cs:340–340</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.File.Parser.CCsvParser.CsvCursor._path</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, readonly</td></tr>
@@ -1497,7 +1497,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L341">FieldDeclaration <code>_text</code> · L341–341</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L341-L341">Drilling.File/Parser/CCsvParser.cs:341–341</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L341-L341">Drilling.File/Parser/CCsvParser.cs:341–341</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.File.Parser.CCsvParser.CsvCursor._text</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, readonly</td></tr>
@@ -1507,7 +1507,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L342">FieldDeclaration <code>_headers</code> · L342–342</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L342-L342">Drilling.File/Parser/CCsvParser.cs:342–342</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L342-L342">Drilling.File/Parser/CCsvParser.cs:342–342</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string[] Drilling.File.Parser.CCsvParser.CsvCursor._headers</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, readonly</td></tr>
@@ -1517,7 +1517,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L343">FieldDeclaration <code>_fields</code> · L343–343</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L343-L343">Drilling.File/Parser/CCsvParser.cs:343–343</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L343-L343">Drilling.File/Parser/CCsvParser.cs:343–343</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Range[] Drilling.File.Parser.CCsvParser.CsvCursor._fields</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, readonly</td></tr>
@@ -1527,7 +1527,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L344">FieldDeclaration <code>_quoted</code> · L344–344</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L344-L344">Drilling.File/Parser/CCsvParser.cs:344–344</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L344-L344">Drilling.File/Parser/CCsvParser.cs:344–344</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Collections.Generic.List&lt;string&gt;? Drilling.File.Parser.CCsvParser.CsvCursor._quoted</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1537,7 +1537,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L345">FieldDeclaration <code>_next</code> · L345–345</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L345-L345">Drilling.File/Parser/CCsvParser.cs:345–345</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L345-L345">Drilling.File/Parser/CCsvParser.cs:345–345</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int Drilling.File.Parser.CCsvParser.CsvCursor._next</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1547,7 +1547,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L346">FieldDeclaration <code>_start</code> · L346–346</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L346-L346">Drilling.File/Parser/CCsvParser.cs:346–346</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L346-L346">Drilling.File/Parser/CCsvParser.cs:346–346</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int Drilling.File.Parser.CCsvParser.CsvCursor._start</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1557,7 +1557,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L347">FieldDeclaration <code>_length</code> · L347–347</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L347-L347">Drilling.File/Parser/CCsvParser.cs:347–347</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L347-L347">Drilling.File/Parser/CCsvParser.cs:347–347</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int Drilling.File.Parser.CCsvParser.CsvCursor._length</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1567,7 +1567,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L348">FieldDeclaration <code>_count</code> · L348–348</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L348-L348">Drilling.File/Parser/CCsvParser.cs:348–348</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L348-L348">Drilling.File/Parser/CCsvParser.cs:348–348</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int Drilling.File.Parser.CCsvParser.CsvCursor._count</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1577,7 +1577,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L349">PropertyDeclaration <code>LineNumber</code> · L349–349</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L349-L349">Drilling.File/Parser/CCsvParser.cs:349–349</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L349-L349">Drilling.File/Parser/CCsvParser.cs:349–349</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int Drilling.File.Parser.CCsvParser.CsvCursor.LineNumber</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -1587,7 +1587,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L349">GetAccessorDeclaration <code>get_LineNumber</code> · L349–349</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L349-L349">Drilling.File/Parser/CCsvParser.cs:349–349</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L349-L349">Drilling.File/Parser/CCsvParser.cs:349–349</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int Drilling.File.Parser.CCsvParser.CsvCursor.LineNumber.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -1597,7 +1597,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L349">SetAccessorDeclaration <code>set_LineNumber</code> · L349–349</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L349-L349">Drilling.File/Parser/CCsvParser.cs:349–349</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L349-L349">Drilling.File/Parser/CCsvParser.cs:349–349</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.File.Parser.CCsvParser.CsvCursor.LineNumber.set</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, set</td></tr>
@@ -1611,7 +1611,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L351">ConstructorDeclaration <code>.ctor</code> · L351–364</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L351-L364">Drilling.File/Parser/CCsvParser.cs:351–364</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L351-L364">Drilling.File/Parser/CCsvParser.cs:351–364</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.File.Parser.CCsvParser.CsvCursor.CsvCursor(string, string, System.Collections.Generic.IEnumerable&lt;System.Collections.Generic.IEnumerable&lt;string&gt;&gt;)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -1626,7 +1626,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L960-L960">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:960–960</a></td><td>new CCsvParser.CsvCursor</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L960-L960">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:960–960</a></td><td>new CCsvParser.CsvCursor</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1673,7 +1673,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L366">MethodDeclaration <code>Column</code> · L366–367</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L366-L367">Drilling.File/Parser/CCsvParser.cs:366–367</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L366-L367">Drilling.File/Parser/CCsvParser.cs:366–367</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int Drilling.File.Parser.CCsvParser.CsvCursor.Column(string)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -1686,13 +1686,13 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1003-L1003">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1003–1003</a></td><td>csv.Column</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1004-L1004">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1004–1004</a></td><td>csv.Column</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1005-L1005">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1005–1005</a></td><td>csv.Column</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1006-L1006">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1006–1006</a></td><td>csv.Column</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1007-L1007">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1007–1007</a></td><td>csv.Column</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1008-L1008">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1008–1008</a></td><td>csv.Column</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1009-L1009">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1009–1009</a></td><td>csv.Column</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1003-L1003">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1003–1003</a></td><td>csv.Column</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1004-L1004">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1004–1004</a></td><td>csv.Column</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1005-L1005">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1005–1005</a></td><td>csv.Column</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1006-L1006">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1006–1006</a></td><td>csv.Column</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1007-L1007">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1007–1007</a></td><td>csv.Column</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1008-L1008">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1008–1008</a></td><td>csv.Column</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1009-L1009">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1009–1009</a></td><td>csv.Column</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1706,7 +1706,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L369">MethodDeclaration <code>NextLine</code> · L369–383</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L369-L383">Drilling.File/Parser/CCsvParser.cs:369–383</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L369-L383">Drilling.File/Parser/CCsvParser.cs:369–383</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.ReadOnlySpan&lt;char&gt; Drilling.File.Parser.CCsvParser.CsvCursor.NextLine()</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1715,8 +1715,8 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L355-L355">Drilling.File/Parser/CCsvParser.cs:355–355</a></td><td>NextLine</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L389-L389">Drilling.File/Parser/CCsvParser.cs:389–389</a></td><td>NextLine</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L355-L355">Drilling.File/Parser/CCsvParser.cs:355–355</a></td><td>NextLine</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L389-L389">Drilling.File/Parser/CCsvParser.cs:389–389</a></td><td>NextLine</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1748,7 +1748,7 @@
  M --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L385">MethodDeclaration <code>Read</code> · L385–397</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L385-L397">Drilling.File/Parser/CCsvParser.cs:385–397</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L385-L397">Drilling.File/Parser/CCsvParser.cs:385–397</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.File.Parser.CCsvParser.CsvCursor.Read()</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -1757,7 +1757,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L966-L966">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:966–966</a></td><td>csv.Read</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L966-L966">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:966–966</a></td><td>csv.Read</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1797,7 +1797,7 @@
  N0 --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L399">MethodDeclaration <code>Field</code> · L399–404</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L399-L404">Drilling.File/Parser/CCsvParser.cs:399–404</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L399-L404">Drilling.File/Parser/CCsvParser.cs:399–404</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.ReadOnlySpan&lt;char&gt; Drilling.File.Parser.CCsvParser.CsvCursor.Field(int)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -1810,13 +1810,13 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1016-L1016">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1016–1016</a></td><td>row.Field</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1017-L1017">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1017–1017</a></td><td>row.Field</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1023-L1023">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1023–1023</a></td><td>row.Field</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1024-L1024">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1024–1024</a></td><td>row.Field</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1025-L1025">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1025–1025</a></td><td>row.Field</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1029-L1029">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1029–1029</a></td><td>row.Field</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1035-L1035">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1035–1035</a></td><td>row.Field</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1016-L1016">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1016–1016</a></td><td>row.Field</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1017-L1017">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1017–1017</a></td><td>row.Field</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1023-L1023">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1023–1023</a></td><td>row.Field</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1024-L1024">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1024–1024</a></td><td>row.Field</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1025-L1025">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1025–1025</a></td><td>row.Field</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1029-L1029">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1029–1029</a></td><td>row.Field</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1035-L1035">Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1035–1035</a></td><td>row.Field</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1840,7 +1840,7 @@
  M --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L407">MethodDeclaration <code>GetExtra</code> · L407–426</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L407-L426">Drilling.File/Parser/CCsvParser.cs:407–426</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L407-L426">Drilling.File/Parser/CCsvParser.cs:407–426</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt; Drilling.File.Parser.CCsvParser.GetExtra(System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt;, System.Collections.Generic.IEnumerable&lt;string&gt;)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, static</td></tr>
@@ -1854,9 +1854,9 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CInterfaceFile.cs#L103-L103">Drilling.File/JHMI/CInterfaceFile.cs:103–103</a></td><td>CCsvParser.GetExtra</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CJhmiRecipeFile.cs#L878-L878">Drilling.File/JHMI/CJhmiRecipeFile.cs:878–878</a></td><td>CCsvParser.GetExtra</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L198-L198">Drilling.File/JHMI/CSettingFile.cs:198–198</a></td><td>CCsvParser.GetExtra</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CInterfaceFile.cs#L103-L103">Drilling.File/JHMI/CInterfaceFile.cs:103–103</a></td><td>CCsvParser.GetExtra</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CJhmiRecipeFile.cs#L878-L878">Drilling.File/JHMI/CJhmiRecipeFile.cs:878–878</a></td><td>CCsvParser.GetExtra</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L198-L198">Drilling.File/JHMI/CSettingFile.cs:198–198</a></td><td>CCsvParser.GetExtra</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1875,7 +1875,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L410">LocalFunctionStatement <code>ShouldIncludeItem</code> · L410–413</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L410-L413">Drilling.File/Parser/CCsvParser.cs:410–413</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L410-L413">Drilling.File/Parser/CCsvParser.cs:410–413</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool ShouldIncludeItem(System.Collections.Generic.KeyValuePair&lt;string, string&gt;)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -1898,7 +1898,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L415">LocalFunctionStatement <code>SelectKey</code> · L415–418</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L415-L418">Drilling.File/Parser/CCsvParser.cs:415–418</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L415-L418">Drilling.File/Parser/CCsvParser.cs:415–418</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string SelectKey(System.Collections.Generic.KeyValuePair&lt;string, string&gt;)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -1916,7 +1916,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L420">LocalFunctionStatement <code>SelectValue</code> · L420–423</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L420-L423">Drilling.File/Parser/CCsvParser.cs:420–423</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L420-L423">Drilling.File/Parser/CCsvParser.cs:420–423</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string SelectValue(System.Collections.Generic.KeyValuePair&lt;string, string&gt;)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -1934,7 +1934,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L428">MethodDeclaration <code>ParseLine</code> · L428–466</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L428-L466">Drilling.File/Parser/CCsvParser.cs:428–466</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L428-L466">Drilling.File/Parser/CCsvParser.cs:428–466</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Collections.Generic.List&lt;string&gt; Drilling.File.Parser.CCsvParser.ParseLine(string, string, int)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -1949,11 +1949,11 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L33-L33">Drilling.File/Parser/CCsvParser.cs:33–33</a></td><td>ParseLine</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L44-L44">Drilling.File/Parser/CCsvParser.cs:44–44</a></td><td>ParseLine</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L271-L271">Drilling.File/Parser/CCsvParser.cs:271–271</a></td><td>ParseLine</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L356-L356">Drilling.File/Parser/CCsvParser.cs:356–356</a></td><td>ParseLine</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L392-L392">Drilling.File/Parser/CCsvParser.cs:392–392</a></td><td>ParseLine</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L33-L33">Drilling.File/Parser/CCsvParser.cs:33–33</a></td><td>ParseLine</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L44-L44">Drilling.File/Parser/CCsvParser.cs:44–44</a></td><td>ParseLine</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L271-L271">Drilling.File/Parser/CCsvParser.cs:271–271</a></td><td>ParseLine</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L356-L356">Drilling.File/Parser/CCsvParser.cs:356–356</a></td><td>ParseLine</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L392-L392">Drilling.File/Parser/CCsvParser.cs:392–392</a></td><td>ParseLine</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -2024,7 +2024,7 @@
  M --&gt;|포함| N7</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L468">MethodDeclaration <code>ValidateHeaders</code> · L468–491</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L468-L491">Drilling.File/Parser/CCsvParser.cs:468–491</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L468-L491">Drilling.File/Parser/CCsvParser.cs:468–491</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.File.Parser.CCsvParser.ValidateHeaders(string, System.Collections.Generic.IReadOnlyList&lt;string&gt;)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -2038,10 +2038,10 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L34-L34">Drilling.File/Parser/CCsvParser.cs:34–34</a></td><td>ValidateHeaders</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L274-L274">Drilling.File/Parser/CCsvParser.cs:274–274</a></td><td>ValidateHeaders</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L360-L360">Drilling.File/Parser/CCsvParser.cs:360–360</a></td><td>ValidateHeaders</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L362-L362">Drilling.File/Parser/CCsvParser.cs:362–362</a></td><td>ValidateHeaders</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L34-L34">Drilling.File/Parser/CCsvParser.cs:34–34</a></td><td>ValidateHeaders</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L274-L274">Drilling.File/Parser/CCsvParser.cs:274–274</a></td><td>ValidateHeaders</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L360-L360">Drilling.File/Parser/CCsvParser.cs:360–360</a></td><td>ValidateHeaders</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L362-L362">Drilling.File/Parser/CCsvParser.cs:362–362</a></td><td>ValidateHeaders</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -2096,7 +2096,7 @@
  M --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L476">LocalFunctionStatement <code>ShouldIncludeItem</code> · L476–479</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L476-L479">Drilling.File/Parser/CCsvParser.cs:476–479</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L476-L479">Drilling.File/Parser/CCsvParser.cs:476–479</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool ShouldIncludeItem(System.Linq.IGrouping&lt;string, string&gt;)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -2119,7 +2119,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L481">LocalFunctionStatement <code>SelectItem</code> · L481–484</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L481-L484">Drilling.File/Parser/CCsvParser.cs:481–484</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L481-L484">Drilling.File/Parser/CCsvParser.cs:481–484</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string SelectItem(System.Linq.IGrouping&lt;string, string&gt;)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -2142,7 +2142,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L493">MethodDeclaration <code>Escape</code> · L493–501</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L493-L501">Drilling.File/Parser/CCsvParser.cs:493–501</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L493-L501">Drilling.File/Parser/CCsvParser.cs:493–501</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.File.Parser.CCsvParser.Escape(string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -2155,8 +2155,8 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L86-L86">Drilling.File/Parser/CCsvParser.cs:86–86</a></td><td>Escape</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L114-L114">Drilling.File/Parser/CCsvParser.cs:114–114</a></td><td>Escape</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L86-L86">Drilling.File/Parser/CCsvParser.cs:86–86</a></td><td>Escape</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L114-L114">Drilling.File/Parser/CCsvParser.cs:114–114</a></td><td>Escape</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -2184,7 +2184,7 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L503">MethodDeclaration <code>NormalizeHeader</code> · L503–506</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L503-L506">Drilling.File/Parser/CCsvParser.cs:503–506</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L503-L506">Drilling.File/Parser/CCsvParser.cs:503–506</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.File.Parser.CCsvParser.NormalizeHeader(string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -2197,9 +2197,9 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L236-L236">Drilling.File/Parser/CCsvParser.cs:236–236</a></td><td>NormalizeHeader</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L246-L246">Drilling.File/Parser/CCsvParser.cs:246–246</a></td><td>NormalizeHeader</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L316-L316">Drilling.File/Parser/CCsvParser.cs:316–316</a></td><td>NormalizeHeader</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L236-L236">Drilling.File/Parser/CCsvParser.cs:236–236</a></td><td>NormalizeHeader</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L246-L246">Drilling.File/Parser/CCsvParser.cs:246–246</a></td><td>NormalizeHeader</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L316-L316">Drilling.File/Parser/CCsvParser.cs:316–316</a></td><td>NormalizeHeader</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -2214,7 +2214,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L508">MethodDeclaration <code>ReadCsvText</code> · L508–529</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L508-L529">Drilling.File/Parser/CCsvParser.cs:508–529</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L508-L529">Drilling.File/Parser/CCsvParser.cs:508–529</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.File.Parser.CCsvParser.ReadCsvText(string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -2227,8 +2227,8 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L154-L154">Drilling.File/Parser/CCsvParser.cs:154–154</a></td><td>ReadCsvText</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L354-L354">Drilling.File/Parser/CCsvParser.cs:354–354</a></td><td>ReadCsvText</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L154-L154">Drilling.File/Parser/CCsvParser.cs:154–154</a></td><td>ReadCsvText</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L354-L354">Drilling.File/Parser/CCsvParser.cs:354–354</a></td><td>ReadCsvText</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -2269,7 +2269,7 @@
  N2 --&gt;|포함| N3</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L531">MethodDeclaration <code>HasUtf8Bom</code> · L531–534</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L531-L534">Drilling.File/Parser/CCsvParser.cs:531–534</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L531-L534">Drilling.File/Parser/CCsvParser.cs:531–534</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.File.Parser.CCsvParser.HasUtf8Bom(System.Collections.Generic.IReadOnlyList&lt;byte&gt;)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -2282,7 +2282,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L516-L516">Drilling.File/Parser/CCsvParser.cs:516–516</a></td><td>HasUtf8Bom</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L516-L516">Drilling.File/Parser/CCsvParser.cs:516–516</a></td><td>HasUtf8Bom</td><td>False</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
@@ -2290,7 +2290,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L536">MethodDeclaration <code>SplitLines</code> · L536–546</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L536-L546">Drilling.File/Parser/CCsvParser.cs:536–546</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L536-L546">Drilling.File/Parser/CCsvParser.cs:536–546</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string[] Drilling.File.Parser.CCsvParser.SplitLines(string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -2303,7 +2303,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L154-L154">Drilling.File/Parser/CCsvParser.cs:154–154</a></td><td>SplitLines</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L154-L154">Drilling.File/Parser/CCsvParser.cs:154–154</a></td><td>SplitLines</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -2334,7 +2334,7 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L548">MethodDeclaration <code>GetKoreanCsvEncoding</code> · L548–552</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Parser/CCsvParser.cs#L548-L552">Drilling.File/Parser/CCsvParser.cs:548–552</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Parser/CCsvParser.cs#L548-L552">Drilling.File/Parser/CCsvParser.cs:548–552</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Text.Encoding Drilling.File.Parser.CCsvParser.GetKoreanCsvEncoding()</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>

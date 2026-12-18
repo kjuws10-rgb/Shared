@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
+| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
 | 원본 SHA256 | 78d8cfbdfa90c9f5c119c5766a4a4f671d67bb0b0513a112f431720ea822b867 |
 | 파일 분류 | code |
 | 원본 크기/행 | 391 bytes / 11 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CRecipeId.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CRecipeId.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -33,7 +33,7 @@
 
 ### MethodDeclaration `FromName` · L6–10
 
-[Drilling.Common/Recipe/CRecipeId.cs:6–10](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CRecipeId.cs#L6-L10)
+[Drilling.Common/Recipe/CRecipeId.cs:6–10](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CRecipeId.cs#L6-L10)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -52,10 +52,10 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1087–1087](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1087-L1087) | CRecipeId.FromName | False |
-| [Drilling.UI/CRootView.cs:2871–2871](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/CRootView.cs#L2871-L2871) | CRecipeId.FromName | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:2472–2472](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L2472-L2472) | CRecipeId.FromName | False |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:3192–3192](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L3192-L3192) | CRecipeId.FromName | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:1087–1087](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L1087-L1087) | CRecipeId.FromName | False |
+| [Drilling.UI/CRootView.cs:2881–2881](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2881-L2881) | CRecipeId.FromName | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:2472–2472](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L2472-L2472) | CRecipeId.FromName | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:3192–3192](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L3192-L3192) | CRecipeId.FromName | False |
 
 호출하는 대상과 해석 범위:
 

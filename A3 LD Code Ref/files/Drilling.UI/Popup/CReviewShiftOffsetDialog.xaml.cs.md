@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
+| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
 | 원본 SHA256 | ed1ba1e8812b06c276063acca63e682c3d640372767c03a8ba2474ebf7866164 |
 | 파일 분류 | code |
 | 원본 크기/행 | 3,412 bytes / 76 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -43,7 +43,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### EnumMemberDeclaration `Cancel` · L9–9
 
-[Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs#L9-L9)
+[Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs#L9-L9)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -58,7 +58,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### EnumMemberDeclaration `Apply` · L10–10
 
-[Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs#L10-L10)
+[Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs#L10-L10)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -73,7 +73,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### EnumMemberDeclaration `WithoutShift` · L11–11
 
-[Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs#L11-L11)
+[Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs#L11-L11)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -88,7 +88,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_choice` · L16–16
 
-[Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs#L16-L16)
+[Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -109,7 +109,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_canApplyHistory` · L17–17
 
-[Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs#L17-L17)
+[Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -124,7 +124,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### ConstructorDeclaration `.ctor` · L19–45
 
-[Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs:19–45](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs#L19-L45)
+[Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs:19–45](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs#L19-L45)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -145,7 +145,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs:49–52](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs#L49-L52) | new CReviewShiftOffsetDialog | False |
+| [Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs:49–52](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs#L49-L52) | new CReviewShiftOffsetDialog | False |
 
 호출하는 대상과 해석 범위:
 
@@ -200,7 +200,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `Show` · L47–55
 
-[Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs:47–55](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs#L47-L55)
+[Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs:47–55](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs#L47-L55)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -221,9 +221,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:228–228](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L228-L228) | CReviewShiftOffsetDialog.Show | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L39-L39) | CReviewShiftOffsetDialog.Show | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:2551–2551](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuReview.cs#L2551-L2551) | CReviewShiftOffsetDialog.Show | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:228–228](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L228-L228) | CReviewShiftOffsetDialog.Show | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L39-L39) | CReviewShiftOffsetDialog.Show | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:2551–2551](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L2551-L2551) | CReviewShiftOffsetDialog.Show | False |
 
 호출하는 대상과 해석 범위:
 
@@ -247,7 +247,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `OnApplyClicked` · L57–63
 
-[Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs:57–63](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs#L57-L63)
+[Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs:57–63](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs#L57-L63)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -287,7 +287,7 @@ flowchart TD
 
 ### MethodDeclaration `OnWithoutShiftClicked` · L65–69
 
-[Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs:65–69](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs#L65-L69)
+[Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs:65–69](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs#L65-L69)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -316,7 +316,7 @@ flowchart TD
 
 ### MethodDeclaration `OnCancelClicked` · L71–75
 
-[Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs:71–75](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs#L71-L75)
+[Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs:71–75](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs#L71-L75)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

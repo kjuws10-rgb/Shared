@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
+| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
 | 원본 SHA256 | 2bb7a8f10ce1473d8f2f2e475ac3cc6c91768504292d8b3751816864fc132fde |
 | 파일 분류 | code |
 | 원본 크기/행 | 33,499 bytes / 845 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -92,7 +92,7 @@
 
 ### FieldDeclaration `MoveReadTimeoutMs` · L15–15
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L15-L15)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L15-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -113,7 +113,7 @@
 
 ### FieldDeclaration `AutoReconnectIntervalMs` · L16–16
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L16-L16)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -134,7 +134,7 @@
 
 ### FieldDeclaration `_commLock` · L17–17
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L17-L17)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -162,7 +162,7 @@
 
 ### FieldDeclaration `_diagnosticLock` · L18–18
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L18-L18)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L18-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -190,7 +190,7 @@
 
 ### FieldDeclaration `_jogBacklashRestore` · L20–20
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L20-L20)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L20-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -218,7 +218,7 @@
 
 ### FieldDeclaration `_autoReconnectSuppressed` · L21–21
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L21-L21)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L21-L21)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -233,7 +233,7 @@
 
 ### FieldDeclaration `_nextConnectAt` · L22–22
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L22-L22)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L22-L22)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -248,7 +248,7 @@
 
 ### FieldDeclaration `_diagnosticSequence` · L23–23
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L23-L23)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L23-L23)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -263,7 +263,7 @@
 
 ### FieldDeclaration `_lastAppliedDiagnosticSequence` · L24–24
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L24-L24)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L24-L24)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -278,7 +278,7 @@
 
 ### FieldDeclaration `_priorityStopGeneration` · L25–25
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L25-L25)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L25-L25)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -293,7 +293,7 @@
 
 ### FieldDeclaration `_api` · L26–26
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L26-L26)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L26-L26)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -308,7 +308,7 @@
 
 ### MethodDeclaration `ResetAutoReconnectPolicy` · L28–32
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:28–32](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L28-L32)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:28–32](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L28-L32)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -336,7 +336,7 @@
 
 ### MethodDeclaration `SuppressAutoReconnect` · L34–34
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L34-L34)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L34-L34)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -349,7 +349,7 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L78-L78) | SuppressAutoReconnect | True |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L78-L78) | SuppressAutoReconnect | True |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -361,7 +361,7 @@
 
 ### PropertyDeclaration `IsOnline` · L36–36
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:36–36](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L36-L36)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:36–36](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L36-L36)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -376,7 +376,7 @@
 
 ### PropertyDeclaration `CanConnect` · L37–37
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L37-L37)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L37-L37)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -403,7 +403,7 @@
 
 ### MethodDeclaration `Connect` · L39–73
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:39–73](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L39-L73)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:39–73](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L39-L73)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -422,7 +422,7 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L101-L101) | Connect | True |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L101-L101) | Connect | True |
 
 호출하는 대상과 해석 범위:
 
@@ -493,7 +493,7 @@ flowchart TD
 
 ### MethodDeclaration `Disconnect` · L75–89
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:75–89](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L75-L89)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:75–89](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L75-L89)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -555,7 +555,7 @@ flowchart TD
 
 ### MethodDeclaration `Execute` · L91–117
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:91–117](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L91-L117)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:91–117](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L91-L117)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -646,7 +646,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteLocked` · L119–166
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:119–166](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L119-L166)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:119–166](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L119-L166)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -667,7 +667,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L110-L110) | ExecuteLocked | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L110-L110) | ExecuteLocked | False |
 
 호출하는 대상과 해석 범위:
 
@@ -756,7 +756,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ValidateCommand` · L128–134
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:128–134](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L128-L134)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:128–134](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L128-L134)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -769,7 +769,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:136–136](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L136-L136) | ValidateCommand | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:136–136](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L136-L136) | ValidateCommand | False |
 
 호출하는 대상과 해석 범위:
 
@@ -802,7 +802,7 @@ flowchart TD
 
 ### MethodDeclaration `ConnectLocked` · L168–180
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:168–180](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L168-L180)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:168–180](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L168-L180)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -815,7 +815,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L58-L58) | ConnectLocked | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L58-L58) | ConnectLocked | False |
 
 호출하는 대상과 해석 범위:
 
@@ -859,7 +859,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteXpsFunction` · L182–197
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:182–197](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L182-L197)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:182–197](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L182-L197)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -881,8 +881,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:147–147](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L147-L147) | ExecuteXpsFunction | False |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:644–644](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L644-L644) | ExecuteXpsFunction | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:147–147](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L147-L147) | ExecuteXpsFunction | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:644–644](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L644-L644) | ExecuteXpsFunction | False |
 
 호출하는 대상과 해석 범위:
 
@@ -933,7 +933,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteAxisFunction` · L199–318
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:199–318](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L199-L318)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:199–318](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L199-L318)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -955,7 +955,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:194–194](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L194-L194) | ExecuteAxisFunction | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:194–194](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L194-L194) | ExecuteAxisFunction | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1203,7 +1203,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadAxisFeedback` · L320–355
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:320–355](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L320-L355)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:320–355](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L320-L355)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1224,7 +1224,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:307–307](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L307-L307) | ReadAxisFeedback | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:307–307](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L307-L307) | ReadAxisFeedback | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1308,7 +1308,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteIoFunction` · L357–382
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:357–382](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L357-L382)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:357–382](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L357-L382)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1328,7 +1328,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:195–195](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L195-L195) | ExecuteIoFunction | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:195–195](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L195-L195) | ExecuteIoFunction | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1395,7 +1395,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteRawCommand` · L384–403
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:384–403](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L384-L403)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:384–403](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L384-L403)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1415,8 +1415,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:189–189](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L189-L189) | ExecuteRawCommand | False |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:196–196](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L196-L196) | ExecuteRawCommand | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:189–189](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L189-L189) | ExecuteRawCommand | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:196–196](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L196-L196) | ExecuteRawCommand | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1454,7 +1454,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ExecuteStatus` · L391–396
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:391–396](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L391-L396)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:391–396](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L391-L396)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1473,7 +1473,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:388–388](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L388-L388) | ExecuteStatus | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:388–388](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L388-L388) | ExecuteStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1498,7 +1498,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ExecuteSockets` · L398–402
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:398–402](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L398-L402)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:398–402](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L398-L402)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1517,7 +1517,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:389–389](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L389-L389) | ExecuteSockets | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:389–389](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L389-L389) | ExecuteSockets | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1538,7 +1538,7 @@ flowchart TD
 
 ### MethodDeclaration `CloseApi` · L405–424
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:405–424](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L405-L424)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:405–424](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L405-L424)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1551,8 +1551,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:63–63](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L63-L63) | CloseApi | False |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:170–170](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L170-L170) | CloseApi | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:63–63](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L63-L63) | CloseApi | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:170–170](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L170-L170) | CloseApi | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1591,7 +1591,7 @@ flowchart TD
 
 ### MethodDeclaration `CheckResult` · L426–446
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:426–446](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L426-L446)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:426–446](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L426-L446)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1662,7 +1662,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadDouble` · L448–456
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:448–456](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L448-L456)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:448–456](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L448-L456)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1683,10 +1683,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:241–241](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L241-L241) | ReadDouble | False |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:244–244](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L244-L244) | ReadDouble | False |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:250–250](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L250-L250) | ReadDouble | False |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:803–803](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L803-L803) | ReadDouble | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:241–241](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L241-L241) | ReadDouble | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:244–244](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L244-L244) | ReadDouble | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:250–250](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L250-L250) | ReadDouble | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:803–803](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L803-L803) | ReadDouble | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1720,7 +1720,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecutePriorityStop` · L458–487
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:458–487](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L458-L487)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:458–487](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L458-L487)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1740,7 +1740,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L97-L97) | ExecutePriorityStop | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L97-L97) | ExecutePriorityStop | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1800,7 +1800,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectValue` · L461–464
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:461–464](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L461-L464)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:461–464](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L461-L464)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1828,7 +1828,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectAggregateexception` · L466–469
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:466–469](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L466-L469)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:466–469](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L466-L469)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1856,7 +1856,7 @@ flowchart TD
 
 ### MethodDeclaration `BeginCommandDiagnostic` · L489–500
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:489–500](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L489-L500)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:489–500](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L489-L500)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1875,8 +1875,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:124–124](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L124-L124) | BeginCommandDiagnostic | False |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:460–460](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L460-L460) | BeginCommandDiagnostic | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:124–124](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L124-L124) | BeginCommandDiagnostic | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:460–460](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L460-L460) | BeginCommandDiagnostic | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -1904,7 +1904,7 @@ flowchart TD
 
 ### MethodDeclaration `CompletePrimaryCommand` · L502–515
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:502–515](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L502-L515)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:502–515](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L502-L515)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1924,7 +1924,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:155–155](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L155-L155) | CompletePrimaryCommand | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:155–155](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L155-L155) | CompletePrimaryCommand | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1958,7 +1958,7 @@ flowchart TD
 
 ### MethodDeclaration `FailPrimaryCommand` · L517–538
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:517–538](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L517-L538)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:517–538](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L517-L538)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1978,7 +1978,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:164–164](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L164-L164) | FailPrimaryCommand | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:164–164](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L164-L164) | FailPrimaryCommand | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2026,7 +2026,7 @@ flowchart TD
 
 ### MethodDeclaration `IsConnectionAlive` · L540–556
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:540–556](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L540-L556)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:540–556](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L540-L556)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2039,7 +2039,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:520–520](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L520-L520) | IsConnectionAlive | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:520–520](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L520-L520) | IsConnectionAlive | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2078,7 +2078,7 @@ flowchart TD
 
 ### MethodDeclaration `CompletePriorityStop` · L558–570
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:558–570](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L558-L570)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:558–570](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L558-L570)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2098,7 +2098,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:476–476](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L476-L476) | CompletePriorityStop | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:476–476](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L476-L476) | CompletePriorityStop | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -2125,7 +2125,7 @@ flowchart TD
 
 ### MethodDeclaration `FailPriorityStop` · L572–587
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:572–587](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L572-L587)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:572–587](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L572-L587)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2145,8 +2145,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:481–481](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L481-L481) | FailPriorityStop | False |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:485–485](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L485-L485) | FailPriorityStop | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:481–481](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L481-L481) | FailPriorityStop | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:485–485](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L485-L485) | FailPriorityStop | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2184,7 +2184,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateErrorResponse` · L589–592
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:589–592](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L589-L592)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:589–592](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L589-L592)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2203,8 +2203,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:519–519](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L519-L519) | CreateErrorResponse | False |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:574–574](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L574-L574) | CreateErrorResponse | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:519–519](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L519-L519) | CreateErrorResponse | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:574–574](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L574-L574) | CreateErrorResponse | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2223,7 +2223,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateErrorResponse` · L594–598
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:594–598](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L594-L598)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:594–598](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L594-L598)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2242,9 +2242,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:107–107](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L107-L107) | CreateErrorResponse | False |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:122–122](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L122-L122) | CreateErrorResponse | False |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:591–591](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L591-L591) | CreateErrorResponse | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:107–107](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L107-L107) | CreateErrorResponse | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:122–122](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L122-L122) | CreateErrorResponse | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:591–591](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L591-L591) | CreateErrorResponse | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2268,7 +2268,7 @@ flowchart TD
 
 ### MethodDeclaration `ThrowIfPriorityStopOccurred` · L600–606
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:600–606](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L600-L606)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:600–606](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L600-L606)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2287,7 +2287,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:131–131](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L131-L131) | ThrowIfPriorityStopOccurred | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:131–131](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L131-L131) | ThrowIfPriorityStopOccurred | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2318,7 +2318,7 @@ flowchart TD
 
 ### MethodDeclaration `SetPrimaryConnected` · L608–615
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:608–615](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L608-L615)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:608–615](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L608-L615)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2331,7 +2331,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:179–179](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L179-L179) | SetPrimaryConnected | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:179–179](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L179-L179) | SetPrimaryConnected | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2360,7 +2360,7 @@ flowchart TD
 
 ### MethodDeclaration `SetPrimaryState` · L617–623
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:617–623](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L617-L623)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:617–623](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L617-L623)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2379,7 +2379,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L83-L83) | SetPrimaryState | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L83-L83) | SetPrimaryState | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2407,7 +2407,7 @@ flowchart TD
 
 ### MethodDeclaration `SetPrimaryError` · L625–631
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:625–631](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L625-L631)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:625–631](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L625-L631)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2426,7 +2426,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L65-L65) | SetPrimaryError | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L65-L65) | SetPrimaryError | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2454,7 +2454,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecutePriorityStopCore` · L633–657
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:633–657](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L633-L657)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:633–657](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L633-L657)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2473,7 +2473,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:463–463](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L463-L463) | ExecutePriorityStopCore | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:463–463](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L463-L463) | ExecutePriorityStopCore | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2529,7 +2529,7 @@ flowchart TD
 
 ### MethodDeclaration `IsPriorityStopCommand` · L659–669
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:659–669](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L659-L669)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:659–669](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L659-L669)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2548,7 +2548,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L94-L94) | IsPriorityStopCommand | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L94-L94) | IsPriorityStopCommand | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2591,7 +2591,7 @@ flowchart TD
 
 ### MethodDeclaration `StopJogAndDisable` · L671–730
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:671–730](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L671-L730)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:671–730](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L671-L730)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2612,9 +2612,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:277–277](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L277-L277) | StopJogAndDisable | False |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:289–289](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L289-L289) | StopJogAndDisable | False |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:294–294](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L294-L294) | StopJogAndDisable | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:277–277](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L277-L277) | StopJogAndDisable | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:289–289](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L289-L289) | StopJogAndDisable | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:294–294](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L294-L294) | StopJogAndDisable | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2735,7 +2735,7 @@ flowchart TD
 
 ### MethodDeclaration `DisableJogBacklashIfNeeded` · L732–741
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:732–741](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L732-L741)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:732–741](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L732-L741)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2755,7 +2755,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:260–260](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L260-L260) | DisableJogBacklashIfNeeded | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:260–260](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L260-L260) | DisableJogBacklashIfNeeded | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2796,7 +2796,7 @@ flowchart TD
 
 ### MethodDeclaration `RestoreJogBacklash` · L743–767
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:743–767](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L743-L767)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:743–767](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L743-L767)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2816,7 +2816,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:729–729](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L729-L729) | RestoreJogBacklash | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:729–729](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L729-L729) | RestoreJogBacklash | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2880,7 +2880,7 @@ flowchart TD
 
 ### MethodDeclaration `IsGroupMotionIdle` · L769–775
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:769–775](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L769-L775)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:769–775](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L769-L775)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2900,8 +2900,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:698–698](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L698-L698) | IsGroupMotionIdle | False |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:701–701](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L701-L701) | IsGroupMotionIdle | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:698–698](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L698-L698) | IsGroupMotionIdle | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:701–701](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L701-L701) | IsGroupMotionIdle | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2934,7 +2934,7 @@ flowchart TD
 
 ### MethodDeclaration `IsGroupJogging` · L777–782
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:777–782](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L777-L782)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:777–782](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L777-L782)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2954,10 +2954,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:263–263](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L263-L263) | IsGroupJogging | False |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:673–673](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L673-L673) | IsGroupJogging | False |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:682–682](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L682-L682) | IsGroupJogging | False |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:716–716](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L716-L716) | IsGroupJogging | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:263–263](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L263-L263) | IsGroupJogging | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:673–673](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L673-L673) | IsGroupJogging | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:682–682](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L682-L682) | IsGroupJogging | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:716–716](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L716-L716) | IsGroupJogging | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2986,7 +2986,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadGroupStatusText` · L784–789
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:784–789](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L784-L789)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:784–789](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L784-L789)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3006,9 +3006,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:215–215](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L215-L215) | ReadGroupStatusText | False |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:224–224](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L224-L224) | ReadGroupStatusText | False |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:232–232](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L232-L232) | ReadGroupStatusText | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:215–215](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L215-L215) | ReadGroupStatusText | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:224–224](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L224-L224) | ReadGroupStatusText | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:232–232](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L232-L232) | ReadGroupStatusText | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3033,7 +3033,7 @@ flowchart TD
 
 ### MethodDeclaration `IsNotInitializedStatus` · L791–794
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:791–794](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L791-L794)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:791–794](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L791-L794)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3052,9 +3052,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:215–215](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L215-L215) | IsNotInitializedStatus | False |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:225–225](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L225-L225) | IsNotInitializedStatus | False |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:232–232](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L232-L232) | IsNotInitializedStatus | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:215–215](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L215-L215) | IsNotInitializedStatus | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:225–225](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L225-L225) | IsNotInitializedStatus | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:232–232](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L232-L232) | IsNotInitializedStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3075,7 +3075,7 @@ flowchart TD
 
 ### MethodDeclaration `IsDisabledStatus` · L796–799
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:796–799](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L796-L799)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:796–799](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L796-L799)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3094,7 +3094,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:225–225](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L225-L225) | IsDisabledStatus | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:225–225](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L225-L225) | IsDisabledStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3115,7 +3115,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadPositiveDouble` · L801–810
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:801–810](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L801-L810)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:801–810](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L801-L810)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3136,9 +3136,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:247–247](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L247-L247) | ReadPositiveDouble | False |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:247–247](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L247-L247) | ReadPositiveDouble | False |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:251–251](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L251-L251) | ReadPositiveDouble | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:247–247](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L247-L247) | ReadPositiveDouble | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:247–247](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L247-L247) | ReadPositiveDouble | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:251–251](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L251-L251) | ReadPositiveDouble | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3172,7 +3172,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadRequiredFirst` · L812–820
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:812–820](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L812-L820)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:812–820](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L812-L820)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3220,7 +3220,7 @@ flowchart TD
 
 ### MethodDeclaration `ParseDigitalIoAddress` · L822–839
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:822–839](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L822-L839)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:822–839](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L822-L839)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3239,7 +3239,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:365–365](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L365-L365) | ParseDigitalIoAddress | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:365–365](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L365-L365) | ParseDigitalIoAddress | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3297,7 +3297,7 @@ flowchart TD
 
 ### MethodDeclaration `SanitizeResponseText` · L841–844
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:841–844](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L841-L844)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:841–844](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L841-L844)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3316,7 +3316,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:596–596](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/XPS/CXpsComm.cs#L596-L596) | SanitizeResponseText | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:596–596](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/XPS/CXpsComm.cs#L596-L596) | SanitizeResponseText | False |
 
 호출하는 대상과 해석 범위:
 

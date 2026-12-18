@@ -1,12 +1,12 @@
 {
   "passed": true,
-  "sourceCommit": "c685e8bb1d4a6561222c2760cabffde8882a1e21",
-  "beforeHead": "c685e8bb1d4a6561222c2760cabffde8882a1e21",
-  "afterHead": "c685e8bb1d4a6561222c2760cabffde8882a1e21",
+  "sourceCommit": "543678f2c0c5632cfffefca3a42214eb50f93a8c",
+  "beforeHead": "543678f2c0c5632cfffefca3a42214eb50f93a8c",
+  "afterHead": "543678f2c0c5632cfffefca3a42214eb50f93a8c",
   "beforeStatus": "",
   "afterStatus": "",
   "sourcePushUrl": "DISABLED",
-  "trackedFiles": 876,
+  "trackedFiles": 879,
   "allTrackedByteHashesIdentical": true,
   "sourceWrites": false,
   "build": "separate_validation_clone_only",
@@ -36,8 +36,8 @@
     },
     {
       "path": "Drilling.Common/Automation/CAutomationManager.cs",
-      "size": 95298,
-      "sha256": "6af923c440c56a4aeeadb0047d9c0262fcc6fdf9947246074c06a0a91bcdb477"
+      "size": 96527,
+      "sha256": "74215a753894c753d838be7dc83a4e0d715b5c04d1a1ce8d2a5f9e4ce9c478d8"
     },
     {
       "path": "Drilling.Common/Automation/CAutomationStatusSnapshotService.cs",
@@ -136,8 +136,8 @@
     },
     {
       "path": "Drilling.Common/Interface/Melsec/CMelsec.cs",
-      "size": 157429,
-      "sha256": "0dec16f4c91c5b05373936e645c31e0dac9f74901fa4917d973658a550cf3f5f"
+      "size": 163539,
+      "sha256": "a71f41b8ff64a25961fdc07b71909ca418727549fc68e469daae62073b343974"
     },
     {
       "path": "Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs",
@@ -246,8 +246,8 @@
     },
     {
       "path": "Drilling.Common/Managers/CSettingManager.cs",
-      "size": 16979,
-      "sha256": "58d0c7f0c32550e9e7e1facecbedb29ffc946534ef7149c50b0be0b2abe4f12e"
+      "size": 17394,
+      "sha256": "ff8c2b06e293e1001ce281dcb0e6e21030937a879a412dd59bae5693ece32612"
     },
     {
       "path": "Drilling.Common/Managers/CTiltOperationPassword.cs",
@@ -546,8 +546,8 @@
     },
     {
       "path": "Drilling.UI/CRootView.cs",
-      "size": 156034,
-      "sha256": "84eaf74ae41faa4ee448d24541914065fb3a7ad8a58d073c3a813405dc935156"
+      "size": 156648,
+      "sha256": "7e50589e7c935837ef08080b4380a50057be082635d237fe92413105108f35fb"
     },
     {
       "path": "Drilling.UI/CRootView.xaml",
@@ -577,7 +577,7 @@
     {
       "path": "Drilling.UI/Drilling.UI.csproj",
       "size": 1390,
-      "sha256": "5db8880812b15bab0f3d2f4b8dfe96d8138c237ec5895e570a0a1dd6c8b0ce18"
+      "sha256": "c038ca75ff8b71731b8a523db529e52c651f84bf7c0e6ce2595c56a18e849e59"
     },
     {
       "path": "Drilling.UI/Menu/CBindingBase.cs",
@@ -705,9 +705,14 @@
       "sha256": "3019a8ee2995aee2ba5caf3cb83b97d7da60985e2e1edd25165472fa36ae8079"
     },
     {
+      "path": "Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs",
+      "size": 9808,
+      "sha256": "769968efc80fc2e2e449cdf6d2e1eac5f32fec01a46b31b79d573613a4022d56"
+    },
+    {
       "path": "Drilling.UI/Menu/Menus/CMenuManual.cs",
-      "size": 413270,
-      "sha256": "34a5d213d150df0998eb3765009fff03327ccebda3995ec29545755c88026db5"
+      "size": 414467,
+      "sha256": "548ec1b039c928248dd17283c78630f798c4eb80ca0b8f58235cf152cae60e27"
     },
     {
       "path": "Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs",
@@ -721,8 +726,8 @@
     },
     {
       "path": "Drilling.UI/Menu/Menus/CMenuMonitor.cs",
-      "size": 386849,
-      "sha256": "d234407b5367d3cb71be0db79cef064f324e7edc4da8434b9aa1351165e3bbae"
+      "size": 390232,
+      "sha256": "598c63f71cd0b56f617426823d31cbb37d74833a38cb6e311c01fd1a9c7b3f6c"
     },
     {
       "path": "Drilling.UI/Menu/Menus/CMenuPm.cs",
@@ -771,8 +776,8 @@
     },
     {
       "path": "Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs",
-      "size": 18824,
-      "sha256": "df2f56699fefbfcb893d0658024a8ba05def8db9c2051e06bc7b5b724e6bc8f0"
+      "size": 19046,
+      "sha256": "f1c32698e9199c6992523cdd823299ac82bac62dc025a8e2d5491f20e19140d1"
     },
     {
       "path": "Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs",
@@ -963,6 +968,16 @@
       "path": "Drilling.UI/Popup/CMofDisableDialog.xaml.cs",
       "size": 1733,
       "sha256": "5ca1c0079a53dde13cdc4bbc7d920d0d3d82d1f9d6842fadfa64c389ecd93db6"
+    },
+    {
+      "path": "Drilling.UI/Popup/CMotionAuxZeroProgressDialog.xaml",
+      "size": 1506,
+      "sha256": "fd17ac01cfa4759349e11ba70314fbecef71b34c95f107e1935c145ca2ff0c95"
+    },
+    {
+      "path": "Drilling.UI/Popup/CMotionAuxZeroProgressDialog.xaml.cs",
+      "size": 1484,
+      "sha256": "04ce4b97bdae71dd5bffa1781e7121522caef4b8986431b62851b05e640c38f1"
     },
     {
       "path": "Drilling.UI/Popup/COffsetApplyProgressDialog.xaml",
@@ -1326,8 +1341,8 @@
     },
     {
       "path": "Drilling.UI/Views/CManualView.xaml",
-      "size": 138571,
-      "sha256": "7266f07351ffd4b45d04cf47a7a7be3beef14674fdbbf15ebfa6c372b20b64ad"
+      "size": 140668,
+      "sha256": "fa5747a5043975b2547f4cb6b88415c048a764a542f0abc2cf40b1593eb1d9e0"
     },
     {
       "path": "Drilling.UI/Views/CManualView.xaml.cs",
@@ -1346,8 +1361,8 @@
     },
     {
       "path": "Drilling.UI/Views/CMonitorView.xaml",
-      "size": 288142,
-      "sha256": "c9562d7943d5006430021f8bb18f3926f9e86ee8ba9996addbc3e1635e0d8d9a"
+      "size": 288166,
+      "sha256": "a574a5e3b9da7fccc24719c939b787a49c27c2e82898a9206ffaeb8faae52823"
     },
     {
       "path": "Drilling.UI/Views/CMonitorView.xaml.cs",

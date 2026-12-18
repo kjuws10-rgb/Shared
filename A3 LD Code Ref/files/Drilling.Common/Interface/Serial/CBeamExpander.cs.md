@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
+| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
 | 원본 SHA256 | f8df6455c74ec633b7b1104e8a349d1dc6e3cd3f893804092a0da3d0f0da1943 |
 | 파일 분류 | code |
 | 원본 크기/행 | 19,554 bytes / 500 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -86,7 +86,7 @@
 
 ### FieldDeclaration `CommandAckTimeoutMs` · L16–16
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L16-L16)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -107,7 +107,7 @@
 
 ### FieldDeclaration `AxisSettleTimeoutMs` · L17–17
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L17-L17)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -128,7 +128,7 @@
 
 ### FieldDeclaration `AxisSettleTolerance` · L18–18
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L18-L18)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L18-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -149,7 +149,7 @@
 
 ### FieldDeclaration `MoveTimeoutPrefix` · L19–19
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L19-L19)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L19-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -170,7 +170,7 @@
 
 ### FieldDeclaration `ResponseQuietTimeoutMs` · L20–20
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L20-L20)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L20-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -191,7 +191,7 @@
 
 ### FieldDeclaration `ResponsePollIntervalMs` · L21–21
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L21-L21)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L21-L21)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -212,7 +212,7 @@
 
 ### FieldDeclaration `MaxResponseLength` · L22–22
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L22-L22)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L22-L22)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -233,7 +233,7 @@
 
 ### MethodDeclaration `Build` · L23–37
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:23–37](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L23-L37)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:23–37](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L23-L37)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -254,8 +254,8 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1378–1378](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1378-L1378) | CBeamExpander.Build | False |
-| [Drilling.Common/Interface/Serial/CBeamExpander.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L46-L46) | Build | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1378–1378](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1378-L1378) | CBeamExpander.Build | False |
+| [Drilling.Common/Interface/Serial/CBeamExpander.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L46-L46) | Build | False |
 
 호출하는 대상과 해석 범위:
 
@@ -296,7 +296,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildLogText` · L39–47
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:39–47](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L39-L47)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:39–47](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L39-L47)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -317,7 +317,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1379–1379](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1379-L1379) | CBeamExpander.BuildLogText | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1379–1379](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1379-L1379) | CBeamExpander.BuildLogText | False |
 
 호출하는 대상과 해석 범위:
 
@@ -364,7 +364,7 @@ flowchart TD
 
 ### MethodDeclaration `IsSuccessResponse` · L49–52
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:49–52](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L49-L52)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:49–52](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L49-L52)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -383,8 +383,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1423–1423](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1423-L1423) | CBeamExpander.IsSuccessResponse | False |
-| [Drilling.Common/Interface/Serial/CBeamExpander.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L57-L57) | IsSuccessResponse | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1423–1423](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1423-L1423) | CBeamExpander.IsSuccessResponse | False |
+| [Drilling.Common/Interface/Serial/CBeamExpander.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L57-L57) | IsSuccessResponse | False |
 
 호출하는 대상과 해석 범위:
 
@@ -405,7 +405,7 @@ flowchart TD
 
 ### MethodDeclaration `Apply` · L54–133
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:54–133](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L54-L133)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:54–133](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L54-L133)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -429,8 +429,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1393–1393](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1393-L1393) | CBeamExpander.Apply | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1420–1420](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1420-L1420) | CBeamExpander.Apply | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1393–1393](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1393-L1393) | CBeamExpander.Apply | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1420–1420](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1420-L1420) | CBeamExpander.Apply | False |
 
 호출하는 대상과 해석 범위:
 
@@ -528,7 +528,7 @@ flowchart TD
 
 ### MethodDeclaration `Execute` · L135–146
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:135–146](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L135-L146)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:135–146](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L135-L146)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -582,7 +582,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteBeamExpander` · L148–179
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:148–179](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L148-L179)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:148–179](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L148-L179)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -602,7 +602,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Serial/CBeamExpander.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L140-L140) | ExecuteBeamExpander | False |
+| [Drilling.Common/Interface/Serial/CBeamExpander.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L140-L140) | ExecuteBeamExpander | False |
 
 호출하는 대상과 해석 범위:
 
@@ -658,7 +658,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectValue` · L161–164
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:161–164](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L161-L164)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:161–164](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L161-L164)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -686,7 +686,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteCommand` · L181–210
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:181–210](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L181-L210)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:181–210](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L181-L210)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -706,7 +706,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Serial/CBeamExpander.cs:163–163](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L163-L163) | ExecuteCommand | False |
+| [Drilling.Common/Interface/Serial/CBeamExpander.cs:163–163](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L163-L163) | ExecuteCommand | False |
 
 호출하는 대상과 해석 범위:
 
@@ -786,7 +786,7 @@ flowchart TD
 
 ### MethodDeclaration `SendMove` · L212–219
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:212–219](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L212-L219)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:212–219](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L212-L219)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -807,7 +807,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Serial/CBeamExpander.cs:207–207](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L207-L207) | SendMove | False |
+| [Drilling.Common/Interface/Serial/CBeamExpander.cs:207–207](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L207-L207) | SendMove | False |
 
 호출하는 대상과 해석 범위:
 
@@ -842,7 +842,7 @@ flowchart TD
 
 ### MethodDeclaration `MoveAxis` · L221–249
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:221–249](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L221-L249)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:221–249](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L221-L249)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -863,9 +863,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Serial/CBeamExpander.cs:197–197](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L197-L197) | MoveAxis | False |
-| [Drilling.Common/Interface/Serial/CBeamExpander.cs:217–217](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L217-L217) | MoveAxis | False |
-| [Drilling.Common/Interface/Serial/CBeamExpander.cs:218–218](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L218-L218) | MoveAxis | False |
+| [Drilling.Common/Interface/Serial/CBeamExpander.cs:197–197](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L197-L197) | MoveAxis | False |
+| [Drilling.Common/Interface/Serial/CBeamExpander.cs:217–217](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L217-L217) | MoveAxis | False |
+| [Drilling.Common/Interface/Serial/CBeamExpander.cs:218–218](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L218-L218) | MoveAxis | False |
 
 호출하는 대상과 해석 범위:
 
@@ -937,7 +937,7 @@ flowchart TD
 
 ### MethodDeclaration `SendAndWaitAck` · L251–265
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:251–265](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L251-L265)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:251–265](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L251-L265)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -957,8 +957,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Serial/CBeamExpander.cs:187–187](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L187-L187) | SendAndWaitAck | False |
-| [Drilling.Common/Interface/Serial/CBeamExpander.cs:226–226](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L226-L226) | SendAndWaitAck | False |
+| [Drilling.Common/Interface/Serial/CBeamExpander.cs:187–187](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L187-L187) | SendAndWaitAck | False |
+| [Drilling.Common/Interface/Serial/CBeamExpander.cs:226–226](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L226-L226) | SendAndWaitAck | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1008,7 +1008,7 @@ flowchart TD
 
 ### MethodDeclaration `SendPolling` · L267–275
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:267–275](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L267-L275)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:267–275](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L267-L275)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1028,7 +1028,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Serial/CBeamExpander.cs:202–202](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L202-L202) | SendPolling | False |
+| [Drilling.Common/Interface/Serial/CBeamExpander.cs:202–202](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L202-L202) | SendPolling | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1074,7 +1074,7 @@ flowchart TD
 
 ### MethodDeclaration `PollPosition` · L277–291
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:277–291](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L277-L291)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:277–291](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L277-L291)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1095,8 +1095,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Serial/CBeamExpander.cs:233–233](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L233-L233) | PollPosition | False |
-| [Drilling.Common/Interface/Serial/CBeamExpander.cs:271–271](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L271-L271) | PollPosition | False |
+| [Drilling.Common/Interface/Serial/CBeamExpander.cs:233–233](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L233-L233) | PollPosition | False |
+| [Drilling.Common/Interface/Serial/CBeamExpander.cs:271–271](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L271-L271) | PollPosition | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1139,7 +1139,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeAckWriteCommand` · L293–297
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:293–297](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L293-L297)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:293–297](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L293-L297)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1158,8 +1158,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Serial/CBeamExpander.cs:193–193](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L193-L193) | NormalizeAckWriteCommand | False |
-| [Drilling.Common/Interface/Serial/CBeamExpander.cs:256–256](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L256-L256) | NormalizeAckWriteCommand | False |
+| [Drilling.Common/Interface/Serial/CBeamExpander.cs:193–193](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L193-L193) | NormalizeAckWriteCommand | False |
+| [Drilling.Common/Interface/Serial/CBeamExpander.cs:256–256](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L256-L256) | NormalizeAckWriteCommand | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1183,7 +1183,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizePollingWriteCommand` · L299–307
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:299–307](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L299-L307)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:299–307](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L299-L307)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1202,7 +1202,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Serial/CBeamExpander.cs:269–269](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L269-L269) | NormalizePollingWriteCommand | False |
+| [Drilling.Common/Interface/Serial/CBeamExpander.cs:269–269](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L269-L269) | NormalizePollingWriteCommand | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1231,7 +1231,7 @@ flowchart TD
 
 ### MethodDeclaration `IsPollingCommand` · L309–313
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:309–313](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L309-L313)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:309–313](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L309-L313)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1250,7 +1250,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Serial/CBeamExpander.cs:200–200](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L200-L200) | IsPollingCommand | False |
+| [Drilling.Common/Interface/Serial/CBeamExpander.cs:200–200](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L200-L200) | IsPollingCommand | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1271,7 +1271,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizePollingCommand` · L315–329
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:315–329](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L315-L329)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:315–329](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L315-L329)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1290,8 +1290,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Serial/CBeamExpander.cs:301–301](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L301-L301) | NormalizePollingCommand | False |
-| [Drilling.Common/Interface/Serial/CBeamExpander.cs:311–311](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L311-L311) | NormalizePollingCommand | False |
+| [Drilling.Common/Interface/Serial/CBeamExpander.cs:301–301](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L301-L301) | NormalizePollingCommand | False |
+| [Drilling.Common/Interface/Serial/CBeamExpander.cs:311–311](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L311-L311) | NormalizePollingCommand | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1333,7 +1333,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadDeviceResponse` · L331–360
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:331–360](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L331-L360)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:331–360](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L331-L360)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1353,7 +1353,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Serial/CBeamExpander.cs:285–285](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L285-L285) | ReadDeviceResponse | False |
+| [Drilling.Common/Interface/Serial/CBeamExpander.cs:285–285](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L285-L285) | ReadDeviceResponse | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1428,7 +1428,7 @@ flowchart TD
 
 ### MethodDeclaration `WaitUntilNextPoll` · L362–368
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:362–368](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L362-L368)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:362–368](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L362-L368)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1449,8 +1449,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Serial/CBeamExpander.cs:241–241](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L241-L241) | WaitUntilNextPoll | False |
-| [Drilling.Common/Interface/Serial/CBeamExpander.cs:263–263](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L263-L263) | WaitUntilNextPoll | False |
+| [Drilling.Common/Interface/Serial/CBeamExpander.cs:241–241](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L241-L241) | WaitUntilNextPoll | False |
+| [Drilling.Common/Interface/Serial/CBeamExpander.cs:263–263](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L263-L263) | WaitUntilNextPoll | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1484,7 +1484,7 @@ flowchart TD
 
 ### MethodDeclaration `ToMotorStep` · L370–373
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:370–373](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L370-L373)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:370–373](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L370-L373)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1503,14 +1503,14 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Serial/CBeamExpander.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L29-L29) | ToMotorStep | False |
-| [Drilling.Common/Interface/Serial/CBeamExpander.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L30-L30) | ToMotorStep | False |
-| [Drilling.Common/Interface/Serial/CBeamExpander.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L43-L43) | ToMotorStep | False |
-| [Drilling.Common/Interface/Serial/CBeamExpander.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L43-L43) | ToMotorStep | False |
-| [Drilling.Common/Interface/Serial/CBeamExpander.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L44-L44) | ToMotorStep | False |
-| [Drilling.Common/Interface/Serial/CBeamExpander.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L45-L45) | ToMotorStep | False |
-| [Drilling.Common/Interface/Serial/CBeamExpander.cs:214–214](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L214-L214) | ToMotorStep | False |
-| [Drilling.Common/Interface/Serial/CBeamExpander.cs:215–215](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L215-L215) | ToMotorStep | False |
+| [Drilling.Common/Interface/Serial/CBeamExpander.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L29-L29) | ToMotorStep | False |
+| [Drilling.Common/Interface/Serial/CBeamExpander.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L30-L30) | ToMotorStep | False |
+| [Drilling.Common/Interface/Serial/CBeamExpander.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L43-L43) | ToMotorStep | False |
+| [Drilling.Common/Interface/Serial/CBeamExpander.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L43-L43) | ToMotorStep | False |
+| [Drilling.Common/Interface/Serial/CBeamExpander.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L44-L44) | ToMotorStep | False |
+| [Drilling.Common/Interface/Serial/CBeamExpander.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L45-L45) | ToMotorStep | False |
+| [Drilling.Common/Interface/Serial/CBeamExpander.cs:214–214](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L214-L214) | ToMotorStep | False |
+| [Drilling.Common/Interface/Serial/CBeamExpander.cs:215–215](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L215-L215) | ToMotorStep | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1531,7 +1531,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateSimulationResponse` · L375–384
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:375–384](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L375-L384)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:375–384](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L375-L384)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1553,7 +1553,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Serial/CBeamExpander.cs:56–56](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L56-L56) | CreateSimulationResponse | False |
+| [Drilling.Common/Interface/Serial/CBeamExpander.cs:56–56](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L56-L56) | CreateSimulationResponse | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1588,7 +1588,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadError` · L386–403
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:386–403](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L386-L403)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:386–403](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L386-L403)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1607,7 +1607,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Serial/CBeamExpander.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L62-L62) | ReadError | False |
+| [Drilling.Common/Interface/Serial/CBeamExpander.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L62-L62) | ReadError | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1651,7 +1651,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadTaggedDouble` · L405–410
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:405–410](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L405-L410)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:405–410](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L405-L410)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1672,10 +1672,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Serial/CBeamExpander.cs:121–121](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L121-L121) | ReadTaggedDouble | False |
-| [Drilling.Common/Interface/Serial/CBeamExpander.cs:122–122](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L122-L122) | ReadTaggedDouble | False |
-| [Drilling.Common/Interface/Serial/CBeamExpander.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L127-L127) | ReadTaggedDouble | False |
-| [Drilling.Common/Interface/Serial/CBeamExpander.cs:128–128](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L128-L128) | ReadTaggedDouble | False |
+| [Drilling.Common/Interface/Serial/CBeamExpander.cs:121–121](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L121-L121) | ReadTaggedDouble | False |
+| [Drilling.Common/Interface/Serial/CBeamExpander.cs:122–122](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L122-L122) | ReadTaggedDouble | False |
+| [Drilling.Common/Interface/Serial/CBeamExpander.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L127-L127) | ReadTaggedDouble | False |
+| [Drilling.Common/Interface/Serial/CBeamExpander.cs:128–128](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L128-L128) | ReadTaggedDouble | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1702,7 +1702,7 @@ flowchart TD
 
 ### MethodDeclaration `TryReadBeamPosition` · L412–448
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:412–448](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L412-L448)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:412–448](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L412-L448)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1723,8 +1723,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Serial/CBeamExpander.cs:234–234](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L234-L234) | TryReadBeamPosition | False |
-| [Drilling.Common/Interface/Serial/CBeamExpander.cs:274–274](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L274-L274) | TryReadBeamPosition | False |
+| [Drilling.Common/Interface/Serial/CBeamExpander.cs:234–234](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L234-L234) | TryReadBeamPosition | False |
+| [Drilling.Common/Interface/Serial/CBeamExpander.cs:274–274](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L274-L274) | TryReadBeamPosition | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1802,7 +1802,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesChar` · L434–437
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:434–437](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L434-L437)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:434–437](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L434-L437)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1836,7 +1836,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `InitMotor` · L453–453
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:453–453](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L453-L453)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:453–453](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L453-L453)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1851,7 +1851,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `MoveManual` · L454–454
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:454–454](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L454-L454)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:454–454](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L454-L454)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1866,7 +1866,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `MoveMagnification` · L455–455
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:455–455](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L455-L455)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:455–455](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L455-L455)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1881,7 +1881,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `MoveDivergence` · L456–456
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:456–456](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L456-L456)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:456–456](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L456-L456)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1896,7 +1896,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `MoveTable` · L457–457
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:457–457](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L457-L457)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:457–457](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L457-L457)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1911,7 +1911,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Stop` · L458–458
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:458–458](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L458-L458)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:458–458](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L458-L458)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1926,7 +1926,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `ResetAlarm` · L459–459
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:459–459](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L459-L459)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:459–459](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L459-L459)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1941,7 +1941,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Refresh` · L460–460
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:460–460](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L460-L460)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:460–460](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L460-L460)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1956,7 +1956,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `PollMagnificationPosition` · L461–461
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:461–461](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L461-L461)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:461–461](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L461-L461)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1971,7 +1971,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `PollDivergencePosition` · L462–462
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:462–462](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L462-L462)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:462–462](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L462-L462)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1986,7 +1986,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Ok` · L467–467
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:467–467](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L467-L467)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:467–467](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L467-L467)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2001,7 +2001,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Error` · L468–468
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:468–468](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L468-L468)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:468–468](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L468-L468)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2016,7 +2016,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Timeout` · L469–469
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:469–469](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L469-L469)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:469–469](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L469-L469)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2031,7 +2031,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `InvalidResponse` · L470–470
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:470–470](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L470-L470)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:470–470](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L470-L470)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2046,7 +2046,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `NotSupported` · L471–471
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:471–471](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L471-L471)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:471–471](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L471-L471)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2061,7 +2061,7 @@ flowchart TD
 
 ### FieldDeclaration `DefaultRowBeamSize` · L492–492
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:492–492](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L492-L492)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:492–492](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L492-L492)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2082,7 +2082,7 @@ flowchart TD
 
 ### PropertyDeclaration `SpotSize` · L493–499
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:493–499](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L493-L499)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:493–499](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L493-L499)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2097,7 +2097,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_SpotSize` · L495–498
 
-[Drilling.Common/Interface/Serial/CBeamExpander.cs:495–498](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Serial/CBeamExpander.cs#L495-L498)
+[Drilling.Common/Interface/Serial/CBeamExpander.cs:495–498](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CBeamExpander.cs#L495-L498)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

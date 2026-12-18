@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
+| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
 | 원본 SHA256 | 2d98d497257156d7aef812cdc03a197a72c41f469fc9c2bd9562b5e9f8e2e5f3 |
 | 파일 분류 | code |
 | 원본 크기/행 | 21,914 bytes / 412 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -157,7 +157,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_sync` · L16–16
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L16-L16)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -185,7 +185,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_cancellation` · L17–17
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L17-L17)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -200,7 +200,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_completion` · L18–18
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L18-L18)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L18-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -215,7 +215,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### EventFieldDeclaration `Changed` · L19–19
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L19-L19)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L19-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -230,7 +230,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `IsRunning` · L20–20
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L20-L20)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L20-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -245,7 +245,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_IsRunning` · L20–20
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L20-L20)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L20-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -276,7 +276,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsStopping` · L21–21
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L21-L21)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L21-L21)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -291,7 +291,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsStopping` · L21–21
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L21-L21)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L21-L21)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -322,7 +322,7 @@ flowchart TD
 
 ### PropertyDeclaration `CanStop` · L22–22
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L22-L22)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L22-L22)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -349,7 +349,7 @@ flowchart TD
 
 ### MethodDeclaration `Move` · L24–49
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:24–49](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L24-L49)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:24–49](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L24-L49)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -371,10 +371,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:262–262](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L262-L262) | _stageMove.Move | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:325–325](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L325-L325) | _stageMove.Move | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:3959–3959](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuManual.cs#L3959-L3959) | ManualStageMoveOperation.Move | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:7515–7515](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuManual.cs#L7515-L7515) | _stageMove.Move | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:262–262](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L262-L262) | _stageMove.Move | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:325–325](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L325-L325) | _stageMove.Move | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:3966–3966](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L3966-L3966) | ManualStageMoveOperation.Move | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:7524–7524](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L7524-L7524) | _stageMove.Move | False |
 
 호출하는 대상과 해석 범위:
 
@@ -440,7 +440,7 @@ flowchart TD
 
 ### MethodDeclaration `StopAsync` · L51–51
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:51–51](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L51-L51)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:51–51](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L51-L51)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -453,7 +453,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:63–63](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L63-L63) | StopAsync | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:63–63](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L63-L63) | StopAsync | False |
 
 호출하는 대상과 해석 범위:
 
@@ -471,7 +471,7 @@ flowchart TD
 
 ### MethodDeclaration `StopAsync` · L52–62
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:52–62](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L52-L62)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:52–62](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L52-L62)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -490,8 +490,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:51–51](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L51-L51) | StopAsync | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L64-L64) | StopAsync | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:51–51](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L51-L51) | StopAsync | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L64-L64) | StopAsync | False |
 
 호출하는 대상과 해석 범위:
 
@@ -537,7 +537,7 @@ flowchart TD
 
 ### MethodDeclaration `Stop` · L63–63
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:63–63](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L63-L63)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:63–63](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L63-L63)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -550,7 +550,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:461–461](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuManual.cs#L461-L461) | .Stop | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:461–461](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L461-L461) | .Stop | False |
 
 호출하는 대상과 해석 범위:
 
@@ -569,7 +569,7 @@ flowchart TD
 
 ### MethodDeclaration `Stop` · L64–64
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L64-L64)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L64-L64)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -588,9 +588,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:363–363](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L363-L363) | .Stop | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:3982–3982](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuManual.cs#L3982-L3982) | ManualStageMoveOperation.Stop | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:7540–7540](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuManual.cs#L7540-L7540) | .Stop | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:363–363](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L363-L363) | .Stop | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:3989–3989](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L3989-L3989) | ManualStageMoveOperation.Stop | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:7549–7549](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L7549-L7549) | .Stop | False |
 
 호출하는 대상과 해석 범위:
 
@@ -609,7 +609,7 @@ flowchart TD
 
 ### FieldDeclaration `_readCachedStatus` · L69–69
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L69-L69)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L69-L69)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -624,7 +624,7 @@ flowchart TD
 
 ### FieldDeclaration `_readConnectionState` · L70–70
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L70-L70)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L70-L70)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -639,7 +639,7 @@ flowchart TD
 
 ### FieldDeclaration `_confirm` · L71–71
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L71-L71)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L71-L71)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -654,7 +654,7 @@ flowchart TD
 
 ### FieldDeclaration `_warn` · L72–72
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L72-L72)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L72-L72)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -669,7 +669,7 @@ flowchart TD
 
 ### FieldDeclaration `_simulation` · L73–73
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L73-L73)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L73-L73)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -684,7 +684,7 @@ flowchart TD
 
 ### FieldDeclaration `_stageMove` · L74–74
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L74-L74)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L74-L74)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -699,7 +699,7 @@ flowchart TD
 
 ### FieldDeclaration `_animation` · L75–75
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L75-L75)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L75-L75)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -714,7 +714,7 @@ flowchart TD
 
 ### FieldDeclaration `_connectionState` · L76–76
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L76-L76)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L76-L76)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -735,7 +735,7 @@ flowchart TD
 
 ### FieldDeclaration `_active` · L77–77
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L77-L77)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L77-L77)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -750,7 +750,7 @@ flowchart TD
 
 ### FieldDeclaration `_activeViews` · L78–78
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L78-L78)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L78-L78)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -778,7 +778,7 @@ flowchart TD
 
 ### FieldDeclaration `_measurementRunning` · L79–79
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L79-L79)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L79-L79)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -793,7 +793,7 @@ flowchart TD
 
 ### FieldDeclaration `_confirming` · L80–80
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L80-L80)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L80-L80)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -808,7 +808,7 @@ flowchart TD
 
 ### FieldDeclaration `_generation` · L81–81
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L81-L81)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L81-L81)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -823,7 +823,7 @@ flowchart TD
 
 ### FieldDeclaration `_reserved` · L82–82
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L82-L82)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L82-L82)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -838,7 +838,7 @@ flowchart TD
 
 ### FieldDeclaration `_sharedMoveRunning` · L83–83
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L83-L83)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L83-L83)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -853,7 +853,7 @@ flowchart TD
 
 ### FieldDeclaration `_isStepJogEnabled` · L84–84
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L84-L84)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L84-L84)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -868,7 +868,7 @@ flowchart TD
 
 ### FieldDeclaration `_jogStepDistance` · L85–85
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L85-L85)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L85-L85)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -889,7 +889,7 @@ flowchart TD
 
 ### FieldDeclaration `_jogStepSpeed` · L85–85
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L85-L85)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L85-L85)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -910,7 +910,7 @@ flowchart TD
 
 ### FieldDeclaration `_stepJogRunning` · L86–86
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L86-L86)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L86-L86)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -925,7 +925,7 @@ flowchart TD
 
 ### FieldDeclaration `_stepJogCancellation` · L87–87
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L87-L87)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L87-L87)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -940,7 +940,7 @@ flowchart TD
 
 ### FieldDeclaration `_motionMessage` · L88–88
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L88-L88)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L88-L88)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -961,7 +961,7 @@ flowchart TD
 
 ### EventFieldDeclaration `PropertyChanged` · L89–89
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L89-L89)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L89-L89)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -976,7 +976,7 @@ flowchart TD
 
 ### PropertyDeclaration `Axes` · L90–90
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L90-L90)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L90-L90)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -991,7 +991,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Axes` · L90–90
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L90-L90)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L90-L90)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1006,7 +1006,7 @@ flowchart TD
 
 ### PropertyDeclaration `StopCommand` · L91–91
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L91-L91)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L91-L91)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1021,7 +1021,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_StopCommand` · L91–91
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L91-L91)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L91-L91)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1036,7 +1036,7 @@ flowchart TD
 
 ### PropertyDeclaration `MoveAllowed` · L92–92
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L92-L92)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L92-L92)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1051,7 +1051,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_MoveAllowed` · L92–92
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L92-L92)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L92-L92)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1066,7 +1066,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_MoveAllowed` · L92–92
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L92-L92)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L92-L92)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1087,7 +1087,7 @@ flowchart TD
 
 ### PropertyDeclaration `Mode` · L93–93
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L93-L93)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L93-L93)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1117,7 +1117,7 @@ flowchart TD
 
 ### PropertyDeclaration `ModeBackground` · L94–99
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:94–99](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L94-L99)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:94–99](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L94-L99)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1147,7 +1147,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsSimulation` · L100–100
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L100-L100)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L100-L100)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1162,7 +1162,7 @@ flowchart TD
 
 ### PropertyDeclaration `CanMove` · L101–103
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:101–103](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L101-L103)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:101–103](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L101-L103)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1177,7 +1177,7 @@ flowchart TD
 
 ### PropertyDeclaration `JogInputGeneration` · L104–104
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L104-L104)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L104-L104)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1192,7 +1192,7 @@ flowchart TD
 
 ### PropertyDeclaration `CanJog` · L105–105
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L105-L105)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L105-L105)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1207,7 +1207,7 @@ flowchart TD
 
 ### PropertyDeclaration `CanStop` · L106–106
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:106–106](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L106-L106)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:106–106](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L106-L106)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1222,7 +1222,7 @@ flowchart TD
 
 ### PropertyDeclaration `CanEdit` · L107–108
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:107–108](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L107-L108)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:107–108](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L107-L108)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1237,7 +1237,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsStepJogEnabled` · L109–121
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:109–121](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L109-L121)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:109–121](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L109-L121)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1252,7 +1252,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsStepJogEnabled` · L111–111
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L111-L111)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L111-L111)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1267,7 +1267,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_IsStepJogEnabled` · L112–120
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:112–120](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L112-L120)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:112–120](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L112-L120)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1321,7 +1321,7 @@ flowchart TD
 
 ### PropertyDeclaration `JogStepDistance` · L122–126
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:122–126](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L122-L126)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:122–126](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L122-L126)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1336,7 +1336,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_JogStepDistance` · L124–124
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:124–124](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L124-L124)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:124–124](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L124-L124)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1351,7 +1351,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_JogStepDistance` · L125–125
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L125-L125)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L125-L125)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1396,7 +1396,7 @@ flowchart TD
 
 ### PropertyDeclaration `JogStepSpeed` · L127–131
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:127–131](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L127-L131)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:127–131](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L127-L131)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1411,7 +1411,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_JogStepSpeed` · L129–129
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L129-L129)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L129-L129)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1426,7 +1426,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_JogStepSpeed` · L130–130
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:130–130](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L130-L130)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:130–130](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L130-L130)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1471,7 +1471,7 @@ flowchart TD
 
 ### PropertyDeclaration `JogHint` · L132–132
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:132–132](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L132-L132)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:132–132](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L132-L132)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1492,7 +1492,7 @@ flowchart TD
 
 ### PropertyDeclaration `StatusText` · L133–142
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:133–142](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L133-L142)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:133–142](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L133-L142)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1523,7 +1523,7 @@ flowchart TD
 
 ### ConstructorDeclaration `.ctor` · L144–166
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:144–166](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L144-L166)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:144–166](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L144-L166)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1547,7 +1547,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualPowerMeasurePanel.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerMeasurePanel.cs#L89-L89) | new | False |
+| [Drilling.UI/Menu/Menus/CManualPowerMeasurePanel.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerMeasurePanel.cs#L89-L89) | new | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1603,7 +1603,7 @@ flowchart TD
 
 ### MethodDeclaration `SetViewActive` · L170–175
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:170–175](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L170-L175)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:170–175](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L170-L175)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1623,8 +1623,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L35-L35) | .SetViewActive | False |
-| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L47-L47) | .SetViewActive | False |
+| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L35-L35) | .SetViewActive | False |
+| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L47-L47) | .SetViewActive | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1659,7 +1659,7 @@ flowchart TD
 
 ### MethodDeclaration `SetActive` · L177–189
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:177–189](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L177-L189)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:177–189](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L177-L189)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1678,10 +1678,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:174–174](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L174-L174) | SetActive | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:464–464](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuManual.cs#L464-L464) | .StageMotion.SetActive | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:6256–6256](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuManual.cs#L6256-L6256) | .StageMotion.SetActive | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:6447–6447](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuManual.cs#L6447-L6447) | .StageMotion.SetActive | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:174–174](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L174-L174) | SetActive | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:464–464](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L464-L464) | .StageMotion.SetActive | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:6264–6264](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L6264-L6264) | .StageMotion.SetActive | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:6456–6456](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L6456-L6456) | .StageMotion.SetActive | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1718,7 +1718,7 @@ flowchart TD
 
 ### MethodDeclaration `SetMeasurementRunning` · L191–197
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:191–197](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L191-L197)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:191–197](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L191-L197)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1737,7 +1737,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualPowerMeasurePanel.cs:211–211](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerMeasurePanel.cs#L211-L211) | StageMotion.SetMeasurementRunning | False |
+| [Drilling.UI/Menu/Menus/CManualPowerMeasurePanel.cs:211–211](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerMeasurePanel.cs#L211-L211) | StageMotion.SetMeasurementRunning | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1772,7 +1772,7 @@ flowchart TD
 
 ### MethodDeclaration `Refresh` · L199–223
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:199–223](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L199-L223)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:199–223](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L199-L223)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1785,17 +1785,17 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualPowerMeasurePanel.cs:135–135](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerMeasurePanel.cs#L135-L135) | StageMotion.Refresh | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:164–164](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L164-L164) | Refresh | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:165–165](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L165-L165) | Refresh | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:188–188](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L188-L188) | Refresh | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:243–243](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L243-L243) | Refresh | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:256–256](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L256-L256) | Refresh | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:268–268](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L268-L268) | Refresh | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:275–275](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L275-L275) | Refresh | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:294–294](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L294-L294) | Refresh | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:298–298](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L298-L298) | Refresh | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:346–346](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L346-L346) | Refresh | False |
+| [Drilling.UI/Menu/Menus/CManualPowerMeasurePanel.cs:135–135](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerMeasurePanel.cs#L135-L135) | StageMotion.Refresh | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:164–164](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L164-L164) | Refresh | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:165–165](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L165-L165) | Refresh | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:188–188](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L188-L188) | Refresh | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:243–243](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L243-L243) | Refresh | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:256–256](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L256-L256) | Refresh | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:268–268](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L268-L268) | Refresh | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:275–275](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L275-L275) | Refresh | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:294–294](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L294-L294) | Refresh | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:298–298](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L298-L298) | Refresh | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:346–346](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L346-L346) | Refresh | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1882,7 +1882,7 @@ flowchart TD
 
 ### MethodDeclaration `RefreshSimulation` · L225–238
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:225–238](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L225-L238)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:225–238](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L225-L238)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1895,10 +1895,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:210–210](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L210-L210) | RefreshSimulation | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:284–284](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L284-L284) | RefreshSimulation | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:355–355](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L355-L355) | RefreshSimulation | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:366–366](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L366-L366) | RefreshSimulation | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:210–210](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L210-L210) | RefreshSimulation | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:284–284](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L284-L284) | RefreshSimulation | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:355–355](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L355-L355) | RefreshSimulation | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:366–366](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L366-L366) | RefreshSimulation | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1953,7 +1953,7 @@ flowchart TD
 
 ### MethodDeclaration `Move` · L240–269
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:240–269](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L240-L269)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:240–269](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L240-L269)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1973,8 +1973,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:402–402](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L402-L402) | panel.Move | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:403–403](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L403-L403) | panel.Move | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:402–402](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L402-L402) | panel.Move | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:403–403](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L403-L403) | panel.Move | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2102,7 +2102,7 @@ flowchart TD
 
 ### MethodDeclaration `StartJog` · L271–286
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:271–286](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L271-L286)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:271–286](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L271-L286)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2181,7 +2181,7 @@ flowchart TD
 
 ### MethodDeclaration `StepJogAsync` · L288–349
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:288–349](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L288-L349)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:288–349](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L288-L349)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2339,7 +2339,7 @@ flowchart TD
 
 ### MethodDeclaration `StopHoldJog` · L351–356
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:351–356](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L351-L356)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:351–356](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L351-L356)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2352,8 +2352,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:116–116](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L116-L116) | StopHoldJog | False |
-| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:186–186](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L186-L186) | .StopHoldJog | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:116–116](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L116-L116) | StopHoldJog | False |
+| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:186–186](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L186-L186) | .StopHoldJog | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2383,7 +2383,7 @@ flowchart TD
 
 ### MethodDeclaration `Stop` · L358–368
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:358–368](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L358-L368)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:358–368](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L358-L368)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2402,11 +2402,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:161–161](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L161-L161) | Stop | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:195–195](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L195-L195) | Stop | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:207–207](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L207-L207) | Stop | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:463–463](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuManual.cs#L463-L463) | .StageMotion.Stop | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:6403–6403](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuManual.cs#L6403-L6403) | .StageMotion.Stop | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:161–161](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L161-L161) | Stop | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:195–195](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L195-L195) | Stop | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:207–207](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L207-L207) | Stop | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:463–463](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L463-L463) | .StageMotion.Stop | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:6412–6412](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L6412-L6412) | .StageMotion.Stop | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2453,7 +2453,7 @@ flowchart TD
 
 ### MethodDeclaration `UpdateCommands` · L370–375
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:370–375](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L370-L375)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:370–375](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L370-L375)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2466,18 +2466,18 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L119-L119) | UpdateCommands | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:188–188](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L188-L188) | UpdateCommands | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:196–196](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L196-L196) | UpdateCommands | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:202–202](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L202-L202) | UpdateCommands | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:203–203](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L203-L203) | UpdateCommands | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:208–208](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L208-L208) | UpdateCommands | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:252–252](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L252-L252) | UpdateCommands | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:255–255](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L255-L255) | UpdateCommands | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:268–268](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L268-L268) | UpdateCommands | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:318–318](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L318-L318) | UpdateCommands | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:346–346](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L346-L346) | UpdateCommands | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:367–367](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L367-L367) | UpdateCommands | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L119-L119) | UpdateCommands | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:188–188](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L188-L188) | UpdateCommands | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:196–196](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L196-L196) | UpdateCommands | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:202–202](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L202-L202) | UpdateCommands | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:203–203](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L203-L203) | UpdateCommands | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:208–208](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L208-L208) | UpdateCommands | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:252–252](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L252-L252) | UpdateCommands | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:255–255](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L255-L255) | UpdateCommands | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:268–268](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L268-L268) | UpdateCommands | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:318–318](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L318-L318) | UpdateCommands | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:346–346](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L346-L346) | UpdateCommands | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:367–367](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L367-L367) | UpdateCommands | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2529,7 +2529,7 @@ flowchart TD
 
 ### MethodDeclaration `Notify` · L376–376
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:376–376](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L376-L376)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:376–376](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L376-L376)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2548,18 +2548,18 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L119-L119) | Notify | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L119-L119) | Notify | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L125-L125) | Notify | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:130–130](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L130-L130) | Notify | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:208–208](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L208-L208) | Notify | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:208–208](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L208-L208) | Notify | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:208–208](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L208-L208) | Notify | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:372–372](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L372-L372) | Notify | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:372–372](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L372-L372) | Notify | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:372–372](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L372-L372) | Notify | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:372–372](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L372-L372) | Notify | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:372–372](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L372-L372) | Notify | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L119-L119) | Notify | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L119-L119) | Notify | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L125-L125) | Notify | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:130–130](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L130-L130) | Notify | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:208–208](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L208-L208) | Notify | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:208–208](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L208-L208) | Notify | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:208–208](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L208-L208) | Notify | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:372–372](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L372-L372) | Notify | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:372–372](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L372-L372) | Notify | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:372–372](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L372-L372) | Notify | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:372–372](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L372-L372) | Notify | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:372–372](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L372-L372) | Notify | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2579,7 +2579,7 @@ flowchart TD
 
 ### FieldDeclaration `_absolute` · L381–381
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:381–381](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L381-L381)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:381–381](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L381-L381)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2600,7 +2600,7 @@ flowchart TD
 
 ### FieldDeclaration `_relative` · L381–381
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:381–381](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L381-L381)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:381–381](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L381-L381)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2621,7 +2621,7 @@ flowchart TD
 
 ### FieldDeclaration `_absoluteSpeed` · L382–382
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:382–382](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L382-L382)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:382–382](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L382-L382)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2642,7 +2642,7 @@ flowchart TD
 
 ### FieldDeclaration `_relativeSpeed` · L382–382
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:382–382](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L382-L382)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:382–382](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L382-L382)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2663,7 +2663,7 @@ flowchart TD
 
 ### EventFieldDeclaration `PropertyChanged` · L383–383
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:383–383](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L383-L383)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:383–383](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L383-L383)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2678,7 +2678,7 @@ flowchart TD
 
 ### PropertyDeclaration `Axis` · L384–384
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:384–384](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L384-L384)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:384–384](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L384-L384)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2693,7 +2693,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Axis` · L384–384
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:384–384](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L384-L384)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:384–384](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L384-L384)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2708,7 +2708,7 @@ flowchart TD
 
 ### PropertyDeclaration `Name` · L385–385
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:385–385](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L385-L385)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:385–385](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L385-L385)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2723,7 +2723,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Name` · L385–385
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:385–385](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L385-L385)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:385–385](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L385-L385)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2738,7 +2738,7 @@ flowchart TD
 
 ### PropertyDeclaration `SnapshotName` · L386–386
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:386–386](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L386-L386)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:386–386](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L386-L386)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2753,7 +2753,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_SnapshotName` · L386–386
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:386–386](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L386-L386)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:386–386](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L386-L386)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2768,7 +2768,7 @@ flowchart TD
 
 ### PropertyDeclaration `Absolute` · L387–387
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:387–387](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L387-L387)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:387–387](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L387-L387)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2783,7 +2783,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Absolute` · L387–387
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:387–387](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L387-L387)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:387–387](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L387-L387)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2798,7 +2798,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_Absolute` · L387–387
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:387–387](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L387-L387)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:387–387](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L387-L387)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2832,7 +2832,7 @@ flowchart TD
 
 ### PropertyDeclaration `Relative` · L388–388
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:388–388](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L388-L388)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:388–388](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L388-L388)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2847,7 +2847,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Relative` · L388–388
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:388–388](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L388-L388)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:388–388](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L388-L388)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2862,7 +2862,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_Relative` · L388–388
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:388–388](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L388-L388)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:388–388](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L388-L388)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2896,7 +2896,7 @@ flowchart TD
 
 ### PropertyDeclaration `AbsoluteSpeed` · L389–389
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:389–389](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L389-L389)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:389–389](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L389-L389)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2911,7 +2911,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_AbsoluteSpeed` · L389–389
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:389–389](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L389-L389)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:389–389](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L389-L389)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2926,7 +2926,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_AbsoluteSpeed` · L389–389
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:389–389](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L389-L389)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:389–389](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L389-L389)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2960,7 +2960,7 @@ flowchart TD
 
 ### PropertyDeclaration `RelativeSpeed` · L390–390
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:390–390](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L390-L390)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:390–390](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L390-L390)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2975,7 +2975,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_RelativeSpeed` · L390–390
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:390–390](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L390-L390)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:390–390](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L390-L390)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2990,7 +2990,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_RelativeSpeed` · L390–390
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:390–390](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L390-L390)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:390–390](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L390-L390)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3024,7 +3024,7 @@ flowchart TD
 
 ### PropertyDeclaration `Position` · L391–391
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:391–391](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L391-L391)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:391–391](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L391-L391)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3039,7 +3039,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Position` · L391–391
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:391–391](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L391-L391)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:391–391](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L391-L391)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3054,7 +3054,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_Position` · L391–391
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:391–391](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L391-L391)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:391–391](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L391-L391)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3075,7 +3075,7 @@ flowchart TD
 
 ### PropertyDeclaration `FPosition` · L392–392
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:392–392](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L392-L392)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:392–392](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L392-L392)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3090,7 +3090,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_FPosition` · L392–392
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:392–392](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L392-L392)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:392–392](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L392-L392)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3105,7 +3105,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_FPosition` · L392–392
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:392–392](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L392-L392)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:392–392](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L392-L392)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3126,7 +3126,7 @@ flowchart TD
 
 ### PropertyDeclaration `Speed` · L393–393
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:393–393](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L393-L393)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:393–393](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L393-L393)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3141,7 +3141,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Speed` · L393–393
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:393–393](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L393-L393)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:393–393](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L393-L393)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3156,7 +3156,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_Speed` · L393–393
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:393–393](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L393-L393)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:393–393](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L393-L393)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3177,7 +3177,7 @@ flowchart TD
 
 ### PropertyDeclaration `PositionMessage` · L394–394
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:394–394](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L394-L394)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:394–394](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L394-L394)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3192,7 +3192,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_PositionMessage` · L394–394
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:394–394](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L394-L394)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:394–394](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L394-L394)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3207,7 +3207,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_PositionMessage` · L394–394
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:394–394](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L394-L394)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:394–394](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L394-L394)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3228,7 +3228,7 @@ flowchart TD
 
 ### PropertyDeclaration `FPositionMessage` · L395–395
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:395–395](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L395-L395)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:395–395](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L395-L395)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3243,7 +3243,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_FPositionMessage` · L395–395
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:395–395](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L395-L395)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:395–395](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L395-L395)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3258,7 +3258,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_FPositionMessage` · L395–395
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:395–395](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L395-L395)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:395–395](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L395-L395)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3279,7 +3279,7 @@ flowchart TD
 
 ### PropertyDeclaration `SpeedMessage` · L396–396
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:396–396](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L396-L396)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:396–396](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L396-L396)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3294,7 +3294,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_SpeedMessage` · L396–396
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:396–396](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L396-L396)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:396–396](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L396-L396)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3309,7 +3309,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_SpeedMessage` · L396–396
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:396–396](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L396-L396)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:396–396](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L396-L396)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3330,7 +3330,7 @@ flowchart TD
 
 ### PropertyDeclaration `AbsoluteCommand` · L397–397
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:397–397](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L397-L397)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:397–397](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L397-L397)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3345,7 +3345,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_AbsoluteCommand` · L397–397
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:397–397](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L397-L397)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:397–397](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L397-L397)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3360,7 +3360,7 @@ flowchart TD
 
 ### PropertyDeclaration `RelativeCommand` · L398–398
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:398–398](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L398-L398)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:398–398](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L398-L398)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3375,7 +3375,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_RelativeCommand` · L398–398
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:398–398](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L398-L398)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:398–398](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L398-L398)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3390,7 +3390,7 @@ flowchart TD
 
 ### ConstructorDeclaration `.ctor` · L399–404
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:399–404](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L399-L404)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:399–404](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L399-L404)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3412,8 +3412,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:160–160](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L160-L160) | new | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:160–160](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L160-L160) | new | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:160–160](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L160-L160) | new | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:160–160](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L160-L160) | new | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3444,7 +3444,7 @@ flowchart TD
 
 ### MethodDeclaration `SetFeedback` · L405–410
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:405–410](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L405-L410)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:405–410](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L405-L410)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3468,9 +3468,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:213–213](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L213-L213) | axis.SetFeedback | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:220–221](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L220-L221) | axis.SetFeedback | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:234–235](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L234-L235) | axis.SetFeedback | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:213–213](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L213-L213) | axis.SetFeedback | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:220–221](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L220-L221) | axis.SetFeedback | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:234–235](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L234-L235) | axis.SetFeedback | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3520,7 +3520,7 @@ flowchart TD
 
 ### MethodDeclaration `Notify` · L411–411
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:411–411](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L411-L411)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:411–411](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L411-L411)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3539,11 +3539,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:387–387](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L387-L387) | Notify | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:388–388](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L388-L388) | Notify | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:389–389](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L389-L389) | Notify | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:390–390](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L390-L390) | Notify | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:409–409](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L409-L409) | Notify | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:387–387](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L387-L387) | Notify | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:388–388](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L388-L388) | Notify | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:389–389](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L389-L389) | Notify | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:390–390](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L390-L390) | Notify | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:409–409](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L409-L409) | Notify | False |
 
 호출하는 대상과 해석 범위:
 

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-labelledby="title desc">
+<title id="title">MELSEC 화면 갱신과 공용 캐시</title>
+<desc id="desc">전체 조회와 주기 조회의 범위, 공용 캐시에 저장한 값이 Monitor와 자동 운전에 전달되는 과정. master 543678f2c0c5632cfffefca3a42214eb50f93a8c</desc>
+<defs><marker id="tip" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#46627d"/></marker></defs>
+<rect width="1200" height="640" rx="18" fill="#fff"/>
+<g font-family="Malgun Gothic, Noto Sans KR, sans-serif" font-size="17" fill="#243d52">
+<text x="34" y="49" font-size="30" font-weight="700" fill="#102f4b">MELSEC 화면 갱신과 공용 캐시</text>
+<text x="34" y="83" font-size="18">그룹은 표시할 행을 정합니다. 통신 요청 범위는 화면을 갱신한 방식에 따라 달라집니다.</text>
+<rect x="34" y="119" width="326" height="152" rx="14" fill="#eff7ff" stroke="#17568c" stroke-width="1.3" />
+<text x="56" y="155" font-size="21" font-weight="700" fill="#17568c">탭 첫 진입 · REFRESH</text>
+<text x="56" y="188">일반 블록을 즉시 읽도록 예약</text>
+<text x="56" y="215">추가 블록 전체 요청</text>
+<text x="56" y="242">읽기 전용 주소 포함</text>
+<rect x="34" y="308" width="326" height="152" rx="14" fill="#eff7ff" stroke="#17568c" stroke-width="1.3" />
+<text x="56" y="344" font-size="21" font-weight="700" fill="#17568c">탭 표시 중 주기 갱신</text>
+<text x="56" y="377">추가 블록 중 읽기·쓰기 가능 주소</text>
+<text x="56" y="404">직전 요청이 진행 중이면 생략</text>
+<text x="56" y="431">일반 폴링은 기존 주기 유지</text>
+<rect x="436" y="119" width="328" height="152" rx="14" fill="#ebf8f4" stroke="#09695b" stroke-width="1.3" />
+<text x="458" y="155" font-size="21" font-weight="700" fill="#09695b">통신 작업자</text>
+<text x="458" y="188">제어·일반 폴링 우선</text>
+<text x="458" y="215">여유가 생기면 추가 블록 읽기</text>
+<text x="458" y="242">수신 단위별로 값과 배율 해석</text>
+<rect x="436" y="308" width="328" height="152" rx="14" fill="#ebf8f4" stroke="#09695b" stroke-width="1.3" />
+<text x="458" y="344" font-size="21" font-weight="700" fill="#09695b">ID별 공용 캐시</text>
+<text x="458" y="377">값 · 수신 시각 · 유효 상태</text>
+<text x="458" y="404">맵 교체 시 이전 결과 제외</text>
+<text x="458" y="431">블록별로 수신 시각이 다를 수 있음</text>
+<rect x="840" y="119" width="326" height="152" rx="14" fill="#eff7ff" stroke="#17568c" stroke-width="1.3" />
+<text x="862" y="155" font-size="21" font-weight="700" fill="#17568c">Monitor 화면</text>
+<text x="862" y="188">선택 그룹의 Current와 상태 표시</text>
+<text x="862" y="215">WRITE 후 읽을 수 있으면 재조회</text>
+<text x="862" y="242">요청값과 일치 여부는 따로 확인</text>
+<rect x="840" y="308" width="326" height="152" rx="14" fill="#fff8ef" stroke="#865111" stroke-width="1.3" />
+<text x="862" y="344" font-size="21" font-weight="700" fill="#865111">자동 운전의 대기 판단</text>
+<text x="862" y="377">같은 ID의 입력 상태 참조</text>
+<text x="862" y="404">단발 주소는 이전 값이 남을 수 있음</text>
+<text x="862" y="431">실제 맵과 수신 시각 확인</text>
+<path d="M360 194 H431" stroke="#46627d" stroke-width="2.4" fill="none" marker-end="url(#tip)"/><path d="M360 384 H398 V235 H431" stroke="#46627d" stroke-width="2.4" fill="none" marker-end="url(#tip)"/><path d="M600 271 V303" stroke="#46627d" stroke-width="2.4" fill="none" marker-end="url(#tip)"/><path d="M764 349 H804 V194 H835" stroke="#46627d" stroke-width="2.4" fill="none" marker-end="url(#tip)"/><path d="M764 400 H835" stroke="#46627d" stroke-width="2.4" fill="none" marker-end="url(#tip)"/>
+<rect x="34" y="500" width="1132" height="110" rx="14" fill="#fff8ef" stroke="#865111" stroke-width="1.3" />
+<text x="56" y="536" font-size="21" font-weight="700" fill="#865111">현장 확인</text>
+<text x="56" y="569">화면에 표시된 값과 실제 장치 응답을 비교할 때는 전송 성공 여부, 마지막 수신 시각과 장치 연결 상태를 함께 확인합니다.</text>
+</g>
+</svg>

@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
-| 원본 SHA256 | c9562d7943d5006430021f8bb18f3926f9e86ee8ba9996addbc3e1635e0d8d9a |
+| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
+| 원본 SHA256 | a574a5e3b9da7fccc24719c939b787a49c27c2e82898a9206ffaeb8faae52823 |
 | 파일 분류 | code |
-| 원본 크기/행 | 288,142 bytes / 3,925 physical lines |
+| 원본 크기/행 | 288,166 bytes / 3,925 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -22,7 +22,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | 항목 | 추출 값 |
 | --- | --- |
 | 코드 비하인드 후보 | Drilling.UI/Views/CMonitorView.xaml.cs |
-| 이름 있는 요소 | TabBorder, InputBorder, ItemBorder, ToggleButton, Shell, SelectedText, PART_Popup, XpsOperationLockButton, XpsOperationScrollViewer, MelsecReadGrid, MelsecWriteGrid, CoordinatePositionValuesToggle, ToggleBorder, CoordinateGlassPreviewViewport, CoordinateGlassPreviewHoverTip, CoordinateGlassPreviewHoverTipTranslateTransform, CoordinateGlassPreviewHoverTipText, CoordinateShotCoordinateGrid |
+| 이름 있는 요소 | TabBorder, InputBorder, ItemBorder, ToggleButton, Shell, SelectedText, PART_Popup, XpsOperationLockButton, XpsOperationScrollViewer, MelsecGroupPicker, MelsecReadGrid, MelsecWriteGrid, CoordinatePositionValuesToggle, ToggleBorder, CoordinateGlassPreviewViewport, CoordinateGlassPreviewHoverTip, CoordinateGlassPreviewHoverTipTranslateTransform, CoordinateGlassPreviewHoverTipText, CoordinateShotCoordinateGrid |
 | 이벤트 개수 | 50 |
 | Binding 표현 개수 | 432 |
 
@@ -39,6 +39,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | PART_Popup | L180–180 |
 | XpsOperationLockButton | L454–454 |
 | XpsOperationScrollViewer | L500–500 |
+| MelsecGroupPicker | L2952–2952 |
 | MelsecReadGrid | L2980–2980 |
 | MelsecWriteGrid | L3049–3049 |
 | CoordinatePositionValuesToggle | L3279–3279 |
@@ -430,7 +431,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | {Binding CurrentScreen.Monitor.MelsecGroups} | L2953–2953 |
 | {Binding CurrentScreen.Monitor.SelectedMelsecGroupOption, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L2956–2956 |
 | {Binding CurrentScreen.Monitor.SelectMelsecGroupCommand} | L2963–2963 |
-| {Binding CurrentScreen.Monitor.SelectedMelsecGroupOption} | L2964–2964 |
+| {Binding SelectedValue, ElementName=MelsecGroupPicker} | L2964–2964 |
 | {Binding CurrentScreen.Monitor.MelsecReadRows} | L2981–2981 |
 | {Binding Id} | L2995–2995 |
 | {Binding Group} | L2996–2996 |

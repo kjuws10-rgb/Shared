@@ -1,0 +1,128 @@
+{
+  "schemaVersion": "a3-generator-validation-summary/1",
+  "sourceCommit": "9864b096b93ac57652014d5b64393d6f3bd50097",
+  "generatorVersion": "12.02.0",
+  "extractorVersion": "12.02.0",
+  "plannedDocumentVersion": "12.11.1",
+  "passed": true,
+  "coverage": {
+    "trackedFiles": 862,
+    "filePages": 862,
+    "byKind": {
+      "build_or_reference": 49,
+      "code": 741,
+      "binary_reference": 72
+    },
+    "csharpFiles": 275,
+    "typeCount": 1220,
+    "memberCount": 20365,
+    "callSites": 73146,
+    "sourceLines": 387139,
+    "annotatedFiles": 790,
+    "ragRecords": 31325
+  },
+  "xamlCoverage": {
+    "files": 64,
+    "namedElements": 656,
+    "events": 431,
+    "bindings": 3030
+  },
+  "extractorAssertions": 29,
+  "pythonTests": 17,
+  "sourceOriginAssertions": 383856,
+  "staticAssertions": 1274705,
+  "staticErrors": 0,
+  "fullValidatorExecutions": 2,
+  "staticMode": "full-current-source-and-output-validation",
+  "staticReportSameByteAlias": true,
+  "staticReportSha256": "84d3c6ce971dc7117d0468639746d2457e1575cddaba204935f58028ba913306",
+  "consumptionCounts": {
+    "primaryFiles": 405,
+    "optionalFiles": 457,
+    "pyHtmlFiles": 13,
+    "schemaFiles": 0,
+    "assertions": 1067,
+    "trackedFiles": 862,
+    "manualFiles": 43,
+    "manualMarkdown": 20,
+    "manualSvg": 21,
+    "manualExactBytes": 43,
+    "manualNormalizationOnly": 0,
+    "toolSourceFiles": 9
+  },
+  "generatedNavigationCounts": {
+    "generatedMarkdownFiles": 869,
+    "activeSourceUrlOccurrences": 42468,
+    "activeConfigDataSourceUrlOccurrences": 0,
+    "fencedEvidenceSourceUrlOccurrences": 0,
+    "fencedEvidenceConfigDataUrlOccurrences": 0
+  },
+  "sourceUnchanged": true,
+  "partialCompilationDiagnostics": {
+    "Error": 11940,
+    "Hidden": 705,
+    "Warning": 30,
+    "Info": 5
+  },
+  "toolSourceModified": false,
+  "equipmentBuild": "not_run",
+  "equipmentExecution": "not_run",
+  "vendorAssembliesLoaded": false,
+  "coreControllerSubsetTestsByGeneratorAgent": "not_run",
+  "rootFrozenReportAudit": {
+    "file": "report-content-independent.json",
+    "sourceCommit": "9864b096b93ac57652014d5b64393d6f3bd50097",
+    "status": "frozen_after_generation2_coverage_manual_geometry_and_authorship_review",
+    "passed": true,
+    "coverageMetadataFinalized": true,
+    "sha256": "54c83005bebc50028f644f4a5209d7bbb5ee9fa905a070463dbf9ad09f7fa395",
+    "contentVerificationOwner": "parent/root independent reviewer",
+    "observedOnlyByGeneratorReviewer": true
+  },
+  "browserValidationOwner": "parent/root",
+  "browserRunByThisAgent": false,
+  "scope": "Fresh source extraction, generator regressions, one complete annotation/RAG/provenance/navigation validation and small input/routing/tool-copy audit. Current browser/manual/report publishing validation is owned by parent. Historical Core/Controller results are not new results.",
+  "artifacts": [
+    "generation-run.json",
+    "static-validation.json",
+    "reference-validation.json",
+    "static-validation-run.json",
+    "tool-consumption-audit.json",
+    "manual-consumed-snapshot.json",
+    "tools-final-hashes.json",
+    "extractor-regression-validation.json",
+    "python-regression-validation.json",
+    "source-model-extraction.json",
+    "model-source-audit.json",
+    "source-classification-counts.json",
+    "generated-source-link-audit.json",
+    "visual-refresh-protection.json"
+  ],
+  "currentSnapshotFullValidatorExecutions": 1,
+  "generationExecutions": 2,
+  "priorVisualSnapshot": {
+    "report": "private/pre-visual-fix/evidence/static-validation.json",
+    "passedStaticValidation": true,
+    "assertions": 1274705,
+    "reasonForNewSnapshot": "Observed SVG connection-label overlap; manual layout/spec and separately approved attribution wording corrected before the final freeze.",
+    "combinedWithCurrentAssertionCount": false
+  },
+  "unchangedMetadataAndToolRegressionsReused": true,
+  "visualRefreshSourceProtection": {
+    "passed": true,
+    "protectedSourceRagRecords": 31325,
+    "changedManualInputs": [
+      "architecture/09_Log_PM_큐와_이력추적.md",
+      "architecture/diagram-spec.json",
+      "architecture/diagrams/05-device.svg",
+      "architecture/diagrams/06-thread.svg",
+      "architecture/diagrams/07-change.svg",
+      "architecture/diagrams/11-manual-inspection.svg",
+      "review/08_ManualInspection_최종보정_연결.md",
+      "review/diagram-spec.json",
+      "review/diagrams/review-08.svg",
+      "review/diagrams/review-10.svg"
+    ],
+    "file": "validation/doc-generator/visual-refresh-protection.json"
+  }
+}

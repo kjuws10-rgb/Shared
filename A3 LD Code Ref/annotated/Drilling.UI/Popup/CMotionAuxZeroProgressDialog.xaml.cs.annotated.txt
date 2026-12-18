@@ -1,0 +1,91 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: Drilling.UI/Popup/CMotionAuxZeroProgressDialog.xaml.cs
+Commit: 543678f2c0c5632cfffefca3a42214eb50f93a8c
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.ComponentModel;
+L000001 | using System.ComponentModel; ⟦EOL⟧
+// 해설 L2: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows;
+L000002 | using System.Windows; ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Automation;
+L000003 | using Drilling.Common.Automation; ⟦EOL⟧
+L000004 |  ⟦EOL⟧
+// 해설 L5: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.UI.Popup;
+L000005 | namespace Drilling.UI.Popup; ⟦EOL⟧
+L000006 |  ⟦EOL⟧
+// 해설 L7: 타입의 구조/상속 선언입니다: public partial class CMotionAuxZeroProgressDialog : Window
+L000007 | public partial class CMotionAuxZeroProgressDialog : Window ⟦EOL⟧
+// 해설 L8: 구문 블록 경계입니다.
+L000008 | { ⟦EOL⟧
+// 해설 L9: 변수의 초기값을 지정합니다: _running = true
+L000009 |     private bool _running = true; ⟦EOL⟧
+L000010 |  ⟦EOL⟧
+// 해설 L11: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CMotionAuxZeroProgressDialog.CMotionAuxZeroProgressDialog(string, int)
+L000011 |     public CMotionAuxZeroProgressDialog(string firstTarget, int total) ⟦EOL⟧
+// 해설 L12: 구문 블록 경계입니다 · 소속 .ctor.
+L000012 |     { ⟦EOL⟧
+// 해설 L13: 함수·델리게이트 또는 객체 생성자를 호출합니다: InitializeComponent()
+L000013 |         InitializeComponent(); ⟦EOL⟧
+// 해설 L14: 값을 대상에 대입합니다: TargetText.Text = firstTarget
+L000014 |         TargetText.Text = firstTarget; ⟦EOL⟧
+// 해설 L15: 값을 대상에 대입합니다: CountText.Text = $"0 / {total}축 확인"
+L000015 |         CountText.Text = $"0 / {total}축 확인"; ⟦EOL⟧
+// 해설 L16: 구문 블록 경계입니다 · 소속 .ctor.
+L000016 |     } ⟦EOL⟧
+L000017 |  ⟦EOL⟧
+// 해설 L18: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CMotionAuxZeroProgressDialog.UpdateProgress(Drilling.Common.Automation.ST_MOF_ZERO_PROGRESS, string)
+L000018 |     public void UpdateProgress(ST_MOF_ZERO_PROGRESS state, string target) ⟦EOL⟧
+// 해설 L19: 구문 블록 경계입니다 · 소속 UpdateProgress.
+L000019 |     { ⟦EOL⟧
+// 해설 L20: 조건에 따라 분기합니다: if (!_running) / 호출자에게 값 또는 제어를 반환합니다: return;
+L000020 |         if (!_running) return; ⟦EOL⟧
+// 해설 L21: 값을 대상에 대입합니다: TargetText.Text = target
+L000021 |         TargetText.Text = target; ⟦EOL⟧
+// 해설 L22: 값을 대상에 대입합니다: CountText.Text = $"{state.Completed} / {state.Total}축 확인"
+L000022 |         CountText.Text = $"{state.Completed} / {state.Total}축 확인"; ⟦EOL⟧
+// 해설 L23: 값을 대상에 대입합니다: AxisProgress.Maximum = state.Total
+L000023 |         AxisProgress.Maximum = state.Total; ⟦EOL⟧
+// 해설 L24: 값을 대상에 대입합니다: AxisProgress.IsIndeterminate = state.Completed == 0
+L000024 |         AxisProgress.IsIndeterminate = state.Completed == 0; ⟦EOL⟧
+// 해설 L25: 값을 대상에 대입합니다: AxisProgress.Value = state.Completed
+L000025 |         AxisProgress.Value = state.Completed; ⟦EOL⟧
+// 해설 L26: 값을 대상에 대입합니다: PhaseText.Text = state.Phase switch { EN_MOF_ZERO_PHASE.Setting => "AUX 피드백을 0으로 설정하고 있습니다.", EN_MOF_ZERO_PHASE.Verifying => "설정 후 AUX 피드백이 0인지 확인하고 있습니다.", EN_MOF_ZERO_PHASE.Verified => "AUX 피드백이 0임을 확인했습니다.", _ => "현재 AUX 피드백을 읽 / 값별 결과식을 선택합니다: state.Phase switch { EN_MOF_ZERO_PHASE.Setting => "AUX 피드백을 0으로 설정하고 있습니다.", EN_MOF_ZERO_PHASE.Verifying => "설정 후 AUX 피드백이 0인지 확인하고 있습니다.", EN_MOF_ZERO_PHASE.Verified => "AUX 피드백이 0임을 확인했습니다.", _ => "현재 AUX 피드백을 읽고 있습니다." }
+L000026 |         PhaseText.Text = state.Phase switch ⟦EOL⟧
+// 해설 L27: 구문 블록 경계입니다 · 소속 UpdateProgress.
+L000027 |         { ⟦EOL⟧
+// 해설 L28: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CMotionAuxZeroProgressDialog.UpdateProgress(Drilling.Common.Automation.ST_MOF_ZERO_PROGRESS, string)
+L000028 |             EN_MOF_ZERO_PHASE.Setting => "AUX 피드백을 0으로 설정하고 있습니다.", ⟦EOL⟧
+// 해설 L29: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CMotionAuxZeroProgressDialog.UpdateProgress(Drilling.Common.Automation.ST_MOF_ZERO_PROGRESS, string)
+L000029 |             EN_MOF_ZERO_PHASE.Verifying => "설정 후 AUX 피드백이 0인지 확인하고 있습니다.", ⟦EOL⟧
+// 해설 L30: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CMotionAuxZeroProgressDialog.UpdateProgress(Drilling.Common.Automation.ST_MOF_ZERO_PROGRESS, string)
+L000030 |             EN_MOF_ZERO_PHASE.Verified => "AUX 피드백이 0임을 확인했습니다.", ⟦EOL⟧
+// 해설 L31: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CMotionAuxZeroProgressDialog.UpdateProgress(Drilling.Common.Automation.ST_MOF_ZERO_PROGRESS, string)
+L000031 |             _ => "현재 AUX 피드백을 읽고 있습니다." ⟦EOL⟧
+// 해설 L32: 구문 블록 경계입니다 · 소속 UpdateProgress.
+L000032 |         }; ⟦EOL⟧
+// 해설 L33: 구문 블록 경계입니다 · 소속 UpdateProgress.
+L000033 |     } ⟦EOL⟧
+L000034 |  ⟦EOL⟧
+// 해설 L35: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CMotionAuxZeroProgressDialog.Finish()
+L000035 |     public void Finish() ⟦EOL⟧
+// 해설 L36: 구문 블록 경계입니다 · 소속 Finish.
+L000036 |     { ⟦EOL⟧
+// 해설 L37: 값을 대상에 대입합니다: _running = false
+L000037 |         _running = false; ⟦EOL⟧
+// 해설 L38: 함수·델리게이트 또는 객체 생성자를 호출합니다: Close()
+L000038 |         Close(); ⟦EOL⟧
+// 해설 L39: 구문 블록 경계입니다 · 소속 Finish.
+L000039 |     } ⟦EOL⟧
+L000040 |  ⟦EOL⟧
+// 해설 L41: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CMotionAuxZeroProgressDialog.OnClosing(System.ComponentModel.CancelEventArgs)
+L000041 |     protected override void OnClosing(CancelEventArgs e) ⟦EOL⟧
+// 해설 L42: 구문 블록 경계입니다 · 소속 OnClosing.
+L000042 |     { ⟦EOL⟧
+// 해설 L43: 함수·델리게이트 또는 객체 생성자를 호출합니다: base.OnClosing(e)
+L000043 |         base.OnClosing(e); ⟦EOL⟧
+// 해설 L44: 값을 대상에 대입합니다: e.Cancel = true / 조건에 따라 분기합니다: if (_running)
+L000044 |         if (_running) e.Cancel = true; ⟦EOL⟧
+// 해설 L45: 구문 블록 경계입니다 · 소속 OnClosing.
+L000045 |     } ⟦EOL⟧
+// 해설 L46: 구문 블록 경계입니다.
+L000046 | } ⟦EOL⟧

@@ -1,6 +1,6 @@
 {
   "passed": true,
-  "sourceCommit": "c685e8bb1d4a6561222c2760cabffde8882a1e21",
+  "sourceCommit": "543678f2c0c5632cfffefca3a42214eb50f93a8c",
   "checks": [
     {
       "path": "manual\\architecture\\01-startup-and-composition.md",
@@ -190,6 +190,11 @@
     {
       "path": "manual\\architecture\\11-manual-inspection-ui-and-offset-flow.md",
       "block": 3,
+      "passed": true
+    },
+    {
+      "path": "manual\\architecture\\12-17-monitor.md",
+      "block": 1,
       "passed": true
     },
     {
@@ -2873,6 +2878,16 @@
       "passed": true
     },
     {
+      "path": "staging\\A3Ref\\files\\Drilling.Common\\Interface\\Melsec\\CMelsec.cs.md",
+      "block": 121,
+      "passed": true
+    },
+    {
+      "path": "staging\\A3Ref\\files\\Drilling.Common\\Interface\\Melsec\\CMelsec.cs.md",
+      "block": 122,
+      "passed": true
+    },
+    {
       "path": "staging\\A3Ref\\files\\Drilling.Common\\Interface\\Melsec\\CMelsec.InterfaceLog.cs.md",
       "block": 1,
       "passed": true
@@ -4205,6 +4220,11 @@
     {
       "path": "staging\\A3Ref\\files\\Drilling.Common\\Managers\\CSettingManager.cs.md",
       "block": 10,
+      "passed": true
+    },
+    {
+      "path": "staging\\A3Ref\\files\\Drilling.Common\\Managers\\CSettingManager.cs.md",
+      "block": 11,
       "passed": true
     },
     {
@@ -13388,6 +13408,21 @@
       "passed": true
     },
     {
+      "path": "staging\\A3Ref\\files\\Drilling.UI\\Menu\\Menus\\CMenuManual.AuxZero.cs.md",
+      "block": 1,
+      "passed": true
+    },
+    {
+      "path": "staging\\A3Ref\\files\\Drilling.UI\\Menu\\Menus\\CMenuManual.AuxZero.cs.md",
+      "block": 2,
+      "passed": true
+    },
+    {
+      "path": "staging\\A3Ref\\files\\Drilling.UI\\Menu\\Menus\\CMenuManual.AuxZero.cs.md",
+      "block": 3,
+      "passed": true
+    },
+    {
       "path": "staging\\A3Ref\\files\\Drilling.UI\\Menu\\Menus\\CMenuManual.cs.md",
       "block": 1,
       "passed": true
@@ -14668,6 +14703,11 @@
       "passed": true
     },
     {
+      "path": "staging\\A3Ref\\files\\Drilling.UI\\Menu\\Menus\\CMenuManual.cs.md",
+      "block": 257,
+      "passed": true
+    },
+    {
       "path": "staging\\A3Ref\\files\\Drilling.UI\\Menu\\Menus\\CMenuMonitor.cs.md",
       "block": 1,
       "passed": true
@@ -15723,6 +15763,21 @@
       "passed": true
     },
     {
+      "path": "staging\\A3Ref\\files\\Drilling.UI\\Menu\\Menus\\CMenuMonitor.cs.md",
+      "block": 212,
+      "passed": true
+    },
+    {
+      "path": "staging\\A3Ref\\files\\Drilling.UI\\Menu\\Menus\\CMenuMonitor.cs.md",
+      "block": 213,
+      "passed": true
+    },
+    {
+      "path": "staging\\A3Ref\\files\\Drilling.UI\\Menu\\Menus\\CMenuMonitor.cs.md",
+      "block": 214,
+      "passed": true
+    },
+    {
       "path": "staging\\A3Ref\\files\\Drilling.UI\\Menu\\Menus\\CMenuMonitor.PowerLogging.cs.md",
       "block": 1,
       "passed": true
@@ -17588,6 +17643,11 @@
       "passed": true
     },
     {
+      "path": "staging\\A3Ref\\files\\Drilling.UI\\Menu\\Menus\\CMonitorStatusPollingService.cs.md",
+      "block": 16,
+      "passed": true
+    },
+    {
       "path": "staging\\A3Ref\\files\\Drilling.UI\\Menu\\Menus\\CRecipeCellPatternPreviewDrawing.cs.md",
       "block": 1,
       "passed": true
@@ -18255,6 +18315,16 @@
     {
       "path": "staging\\A3Ref\\files\\Drilling.UI\\Popup\\CMofDisableDialog.xaml.cs.md",
       "block": 4,
+      "passed": true
+    },
+    {
+      "path": "staging\\A3Ref\\files\\Drilling.UI\\Popup\\CMotionAuxZeroProgressDialog.xaml.cs.md",
+      "block": 1,
+      "passed": true
+    },
+    {
+      "path": "staging\\A3Ref\\files\\Drilling.UI\\Popup\\CMotionAuxZeroProgressDialog.xaml.cs.md",
+      "block": 2,
       "passed": true
     },
     {

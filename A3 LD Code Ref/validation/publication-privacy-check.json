@@ -1,7 +1,7 @@
 {
   "passed": true,
-  "sourceCommit": "c685e8bb1d4a6561222c2760cabffde8882a1e21",
-  "scannedSourceFiles": 734,
+  "sourceCommit": "543678f2c0c5632cfffefca3a42214eb50f93a8c",
+  "scannedSourceFiles": 736,
   "highConfidenceFindings": [],
   "privateWorkspacePathOccurrencesInDocsJson": [],
   "patternScope": [

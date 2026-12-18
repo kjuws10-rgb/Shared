@@ -1,13 +1,13 @@
-<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs">Git 원본</a></p><h1>Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs</h1>
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs">Git 원본</a></p><h1>Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs</h1>
 <table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
 <tr><td>원본 저장소</td><td>https://github.com/kjuws10-rgb/A3Drilling.git</td></tr>
-<tr><td>원본 Commit</td><td>c685e8bb1d4a6561222c2760cabffde8882a1e21</td></tr>
+<tr><td>원본 Commit</td><td>543678f2c0c5632cfffefca3a42214eb50f93a8c</td></tr>
 <tr><td>원본 SHA256</td><td>2d98d497257156d7aef812cdc03a197a72c41f469fc9c2bd9562b5e9f8e2e5f3</td></tr>
 <tr><td>파일 분류</td><td>code</td></tr>
 <tr><td>원본 크기/행</td><td>21,914 bytes / 412 physical lines</td></tr>
 <tr><td>인코딩</td><td>utf-8-sig</td></tr>
 <tr><td>검토 범위</td><td>구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다.</td></tr>
-<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs">고정 Commit 원본</a></td></tr>
+<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs">고정 Commit 원본</a></td></tr>
 </tbody></table>
 <h2>파일의 역할과 읽는 순서</h2>
 <p>WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트와 코드 비하인드, RootView의 조립 경로를 함께 추적합니다.</p>
@@ -146,7 +146,7 @@
 </tbody></table>
 <h2>멤버별 상세 계약·호출·처리 해설</h2>
 <h3 id="L16">FieldDeclaration <code>_sync</code> · L16–16</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L16-L16">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:16–16</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L16-L16">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:16–16</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>object Drilling.UI.Menu.Menus.CManualStageMoveOperation._sync</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, readonly</td></tr>
@@ -165,7 +165,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L17">FieldDeclaration <code>_cancellation</code> · L17–17</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L17-L17">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:17–17</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L17-L17">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:17–17</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Threading.CancellationTokenSource? Drilling.UI.Menu.Menus.CManualStageMoveOperation._cancellation</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -175,7 +175,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L18">FieldDeclaration <code>_completion</code> · L18–18</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L18-L18">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:18–18</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L18-L18">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:18–18</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Threading.Tasks.TaskCompletionSource&lt;bool&gt;? Drilling.UI.Menu.Menus.CManualStageMoveOperation._completion</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -185,7 +185,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L19">EventFieldDeclaration <code>Changed</code> · L19–19</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L19-L19">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:19–19</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L19-L19">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:19–19</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Action? Drilling.UI.Menu.Menus.CManualStageMoveOperation.Changed</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, event</td></tr>
@@ -195,7 +195,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L20">PropertyDeclaration <code>IsRunning</code> · L20–20</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L20-L20">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:20–20</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L20-L20">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:20–20</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Menu.Menus.CManualStageMoveOperation.IsRunning</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -205,7 +205,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L20">GetAccessorDeclaration <code>get_IsRunning</code> · L20–20</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L20-L20">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:20–20</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L20-L20">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:20–20</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Menu.Menus.CManualStageMoveOperation.IsRunning.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -225,7 +225,7 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L21">PropertyDeclaration <code>IsStopping</code> · L21–21</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L21-L21">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:21–21</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L21-L21">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:21–21</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Menu.Menus.CManualStageMoveOperation.IsStopping</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -235,7 +235,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L21">GetAccessorDeclaration <code>get_IsStopping</code> · L21–21</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L21-L21">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:21–21</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L21-L21">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:21–21</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Menu.Menus.CManualStageMoveOperation.IsStopping.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -255,7 +255,7 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L22">PropertyDeclaration <code>CanStop</code> · L22–22</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L22-L22">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:22–22</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L22-L22">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:22–22</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Menu.Menus.CManualStageMoveOperation.CanStop</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -273,7 +273,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L24">MethodDeclaration <code>Move</code> · L24–49</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L24-L49">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:24–49</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L24-L49">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:24–49</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualStageMoveOperation.Move(Drilling.Common.Motion.EN_MANUAL_STAGE_AXIS, double, bool, double)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, async</td></tr>
@@ -289,10 +289,10 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L262-L262">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:262–262</a></td><td>_stageMove.Move</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L325-L325">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:325–325</a></td><td>_stageMove.Move</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuManual.cs#L3959-L3959">Drilling.UI/Menu/Menus/CMenuManual.cs:3959–3959</a></td><td>ManualStageMoveOperation.Move</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuManual.cs#L7515-L7515">Drilling.UI/Menu/Menus/CMenuManual.cs:7515–7515</a></td><td>_stageMove.Move</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L262-L262">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:262–262</a></td><td>_stageMove.Move</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L325-L325">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:325–325</a></td><td>_stageMove.Move</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L3966-L3966">Drilling.UI/Menu/Menus/CMenuManual.cs:3966–3966</a></td><td>ManualStageMoveOperation.Move</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L7524-L7524">Drilling.UI/Menu/Menus/CMenuManual.cs:7524–7524</a></td><td>_stageMove.Move</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -348,7 +348,7 @@
  N3 --&gt;|포함| N4</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L51">MethodDeclaration <code>StopAsync</code> · L51–51</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L51-L51">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:51–51</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L51-L51">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:51–51</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualStageMoveOperation.StopAsync()</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -357,7 +357,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L63-L63">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:63–63</a></td><td>StopAsync</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L63-L63">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:63–63</a></td><td>StopAsync</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -369,7 +369,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L52">MethodDeclaration <code>StopAsync</code> · L52–62</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L52-L62">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:52–62</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L52-L62">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:52–62</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualStageMoveOperation.StopAsync(bool)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -382,8 +382,8 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L51-L51">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:51–51</a></td><td>StopAsync</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L64-L64">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:64–64</a></td><td>StopAsync</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L51-L51">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:51–51</a></td><td>StopAsync</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L64-L64">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:64–64</a></td><td>StopAsync</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -419,7 +419,7 @@
  M --&gt;|포함| N3</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L63">MethodDeclaration <code>Stop</code> · L63–63</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L63-L63">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:63–63</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L63-L63">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:63–63</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CManualStageMoveOperation.Stop()</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -428,7 +428,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuManual.cs#L461-L461">Drilling.UI/Menu/Menus/CMenuManual.cs:461–461</a></td><td>.Stop</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L461-L461">Drilling.UI/Menu/Menus/CMenuManual.cs:461–461</a></td><td>.Stop</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -441,7 +441,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L64">MethodDeclaration <code>Stop</code> · L64–64</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L64-L64">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:64–64</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L64-L64">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:64–64</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CManualStageMoveOperation.Stop(bool)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -454,9 +454,9 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L363-L363">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:363–363</a></td><td>.Stop</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuManual.cs#L3982-L3982">Drilling.UI/Menu/Menus/CMenuManual.cs:3982–3982</a></td><td>ManualStageMoveOperation.Stop</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuManual.cs#L7540-L7540">Drilling.UI/Menu/Menus/CMenuManual.cs:7540–7540</a></td><td>.Stop</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L363-L363">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:363–363</a></td><td>.Stop</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L3989-L3989">Drilling.UI/Menu/Menus/CMenuManual.cs:3989–3989</a></td><td>ManualStageMoveOperation.Stop</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L7549-L7549">Drilling.UI/Menu/Menus/CMenuManual.cs:7549–7549</a></td><td>.Stop</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -469,7 +469,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L69">FieldDeclaration <code>_readCachedStatus</code> · L69–69</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L69-L69">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:69–69</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L69-L69">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:69–69</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Func&lt;System.Collections.Generic.IReadOnlyList&lt;Drilling.UI.Menu.Menus.ST_MOTOR_STATUS_ITEM&gt;&gt; Drilling.UI.Menu.Menus.CManualPowerStagePanel._readCachedStatus</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, readonly</td></tr>
@@ -479,7 +479,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L70">FieldDeclaration <code>_readConnectionState</code> · L70–70</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L70-L70">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:70–70</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L70-L70">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:70–70</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Func&lt;Drilling.Common.Interface.EN_COMM_STATE&gt; Drilling.UI.Menu.Menus.CManualPowerStagePanel._readConnectionState</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, readonly</td></tr>
@@ -489,7 +489,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L71">FieldDeclaration <code>_confirm</code> · L71–71</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L71-L71">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:71–71</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L71-L71">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:71–71</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Func&lt;string, bool&gt; Drilling.UI.Menu.Menus.CManualPowerStagePanel._confirm</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, readonly</td></tr>
@@ -499,7 +499,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L72">FieldDeclaration <code>_warn</code> · L72–72</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L72-L72">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:72–72</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L72-L72">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:72–72</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Action&lt;string&gt; Drilling.UI.Menu.Menus.CManualPowerStagePanel._warn</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, readonly</td></tr>
@@ -509,7 +509,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L73">FieldDeclaration <code>_simulation</code> · L73–73</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L73-L73">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:73–73</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L73-L73">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:73–73</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Motion.CManualStageMotionSimulation Drilling.UI.Menu.Menus.CManualPowerStagePanel._simulation</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, readonly</td></tr>
@@ -519,7 +519,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L74">FieldDeclaration <code>_stageMove</code> · L74–74</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L74-L74">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:74–74</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L74-L74">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:74–74</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.UI.Menu.Menus.CManualStageMoveOperation? Drilling.UI.Menu.Menus.CManualPowerStagePanel._stageMove</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, readonly</td></tr>
@@ -529,7 +529,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L75">FieldDeclaration <code>_animation</code> · L75–75</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L75-L75">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:75–75</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L75-L75">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:75–75</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>DispatcherTimer Drilling.UI.Menu.Menus.CManualPowerStagePanel._animation</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, readonly</td></tr>
@@ -539,7 +539,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L76">FieldDeclaration <code>_connectionState</code> · L76–76</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L76-L76">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:76–76</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L76-L76">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:76–76</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Interface.EN_COMM_STATE Drilling.UI.Menu.Menus.CManualPowerStagePanel._connectionState</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -553,7 +553,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L77">FieldDeclaration <code>_active</code> · L77–77</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L77-L77">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:77–77</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L77-L77">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:77–77</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Menu.Menus.CManualPowerStagePanel._active</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -563,7 +563,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L78">FieldDeclaration <code>_activeViews</code> · L78–78</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L78-L78">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:78–78</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L78-L78">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:78–78</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Collections.Generic.HashSet&lt;object&gt; Drilling.UI.Menu.Menus.CManualPowerStagePanel._activeViews</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, readonly</td></tr>
@@ -582,7 +582,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L79">FieldDeclaration <code>_measurementRunning</code> · L79–79</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L79-L79">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:79–79</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L79-L79">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:79–79</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Menu.Menus.CManualPowerStagePanel._measurementRunning</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -592,7 +592,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L80">FieldDeclaration <code>_confirming</code> · L80–80</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L80-L80">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:80–80</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L80-L80">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:80–80</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Menu.Menus.CManualPowerStagePanel._confirming</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -602,7 +602,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L81">FieldDeclaration <code>_generation</code> · L81–81</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L81-L81">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:81–81</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L81-L81">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:81–81</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int Drilling.UI.Menu.Menus.CManualPowerStagePanel._generation</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -612,7 +612,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L82">FieldDeclaration <code>_reserved</code> · L82–82</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L82-L82">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:82–82</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L82-L82">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:82–82</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Menu.Menus.CManualPowerStagePanel._reserved</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -622,7 +622,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L83">FieldDeclaration <code>_sharedMoveRunning</code> · L83–83</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L83-L83">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:83–83</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L83-L83">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:83–83</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Menu.Menus.CManualPowerStagePanel._sharedMoveRunning</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -632,7 +632,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L84">FieldDeclaration <code>_isStepJogEnabled</code> · L84–84</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L84-L84">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:84–84</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L84-L84">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:84–84</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Menu.Menus.CManualPowerStagePanel._isStepJogEnabled</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -642,7 +642,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L85">FieldDeclaration <code>_jogStepDistance</code> · L85–85</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L85-L85">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:85–85</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L85-L85">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:85–85</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CManualPowerStagePanel._jogStepDistance</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -656,7 +656,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L85">FieldDeclaration <code>_jogStepSpeed</code> · L85–85</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L85-L85">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:85–85</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L85-L85">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:85–85</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CManualPowerStagePanel._jogStepSpeed</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -670,7 +670,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L86">FieldDeclaration <code>_stepJogRunning</code> · L86–86</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L86-L86">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:86–86</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L86-L86">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:86–86</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Menu.Menus.CManualPowerStagePanel._stepJogRunning</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -680,7 +680,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L87">FieldDeclaration <code>_stepJogCancellation</code> · L87–87</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L87-L87">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:87–87</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L87-L87">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:87–87</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Threading.CancellationTokenSource? Drilling.UI.Menu.Menus.CManualPowerStagePanel._stepJogCancellation</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -690,7 +690,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L88">FieldDeclaration <code>_motionMessage</code> · L88–88</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L88-L88">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:88–88</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L88-L88">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:88–88</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CManualPowerStagePanel._motionMessage</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -704,7 +704,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L89">EventFieldDeclaration <code>PropertyChanged</code> · L89–89</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L89-L89">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:89–89</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L89-L89">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:89–89</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.ComponentModel.PropertyChangedEventHandler? Drilling.UI.Menu.Menus.CManualPowerStagePanel.PropertyChanged</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, event</td></tr>
@@ -714,7 +714,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L90">PropertyDeclaration <code>Axes</code> · L90–90</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L90-L90">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:90–90</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L90-L90">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:90–90</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.UI.Menu.Menus.CManualPowerStageAxis&gt; Drilling.UI.Menu.Menus.CManualPowerStagePanel.Axes</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -724,7 +724,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L90">GetAccessorDeclaration <code>get_Axes</code> · L90–90</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L90-L90">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:90–90</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L90-L90">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:90–90</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.UI.Menu.Menus.CManualPowerStageAxis&gt; Drilling.UI.Menu.Menus.CManualPowerStagePanel.Axes.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -734,7 +734,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L91">PropertyDeclaration <code>StopCommand</code> · L91–91</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L91-L91">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:91–91</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L91-L91">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:91–91</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CManualPowerStagePanel.StopCommand</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -744,7 +744,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L91">GetAccessorDeclaration <code>get_StopCommand</code> · L91–91</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L91-L91">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:91–91</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L91-L91">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:91–91</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CManualPowerStagePanel.StopCommand.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -754,7 +754,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L92">PropertyDeclaration <code>MoveAllowed</code> · L92–92</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L92-L92">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:92–92</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L92-L92">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:92–92</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Func&lt;bool&gt;? Drilling.UI.Menu.Menus.CManualPowerStagePanel.MoveAllowed</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -764,7 +764,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L92">GetAccessorDeclaration <code>get_MoveAllowed</code> · L92–92</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L92-L92">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:92–92</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L92-L92">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:92–92</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Func&lt;bool&gt;? Drilling.UI.Menu.Menus.CManualPowerStagePanel.MoveAllowed.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -774,7 +774,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L92">SetAccessorDeclaration <code>set_MoveAllowed</code> · L92–92</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L92-L92">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:92–92</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L92-L92">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:92–92</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CManualPowerStagePanel.MoveAllowed.set</td></tr>
 <tr><td>접근/수식자</td><td>Public / set</td></tr>
@@ -788,7 +788,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L93">PropertyDeclaration <code>Mode</code> · L93–93</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L93-L93">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:93–93</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L93-L93">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:93–93</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CManualPowerStagePanel.Mode</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -807,7 +807,7 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L94">PropertyDeclaration <code>ModeBackground</code> · L94–99</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L94-L99">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:94–99</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L94-L99">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:94–99</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Brush Drilling.UI.Menu.Menus.CManualPowerStagePanel.ModeBackground</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -826,7 +826,7 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L100">PropertyDeclaration <code>IsSimulation</code> · L100–100</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L100-L100">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:100–100</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L100-L100">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:100–100</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Menu.Menus.CManualPowerStagePanel.IsSimulation</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -836,7 +836,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L101">PropertyDeclaration <code>CanMove</code> · L101–103</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L101-L103">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:101–103</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L101-L103">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:101–103</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Menu.Menus.CManualPowerStagePanel.CanMove</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -846,7 +846,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L104">PropertyDeclaration <code>JogInputGeneration</code> · L104–104</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L104-L104">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:104–104</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L104-L104">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:104–104</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int Drilling.UI.Menu.Menus.CManualPowerStagePanel.JogInputGeneration</td></tr>
 <tr><td>접근/수식자</td><td>Internal / internal</td></tr>
@@ -856,7 +856,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L105">PropertyDeclaration <code>CanJog</code> · L105–105</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L105-L105">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:105–105</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L105-L105">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:105–105</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Menu.Menus.CManualPowerStagePanel.CanJog</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -866,7 +866,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L106">PropertyDeclaration <code>CanStop</code> · L106–106</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L106-L106">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:106–106</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L106-L106">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:106–106</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Menu.Menus.CManualPowerStagePanel.CanStop</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -876,7 +876,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L107">PropertyDeclaration <code>CanEdit</code> · L107–108</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L107-L108">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:107–108</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L107-L108">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:107–108</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Menu.Menus.CManualPowerStagePanel.CanEdit</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -886,7 +886,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L109">PropertyDeclaration <code>IsStepJogEnabled</code> · L109–121</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L109-L121">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:109–121</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L109-L121">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:109–121</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Menu.Menus.CManualPowerStagePanel.IsStepJogEnabled</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -896,7 +896,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L111">GetAccessorDeclaration <code>get_IsStepJogEnabled</code> · L111–111</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L111-L111">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:111–111</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L111-L111">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:111–111</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Menu.Menus.CManualPowerStagePanel.IsStepJogEnabled.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -906,7 +906,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L112">SetAccessorDeclaration <code>set_IsStepJogEnabled</code> · L112–120</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L112-L120">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:112–120</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L112-L120">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:112–120</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CManualPowerStagePanel.IsStepJogEnabled.set</td></tr>
 <tr><td>접근/수식자</td><td>Public / set</td></tr>
@@ -945,7 +945,7 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L122">PropertyDeclaration <code>JogStepDistance</code> · L122–126</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L122-L126">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:122–126</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L122-L126">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:122–126</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CManualPowerStagePanel.JogStepDistance</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -955,7 +955,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L124">GetAccessorDeclaration <code>get_JogStepDistance</code> · L124–124</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L124-L124">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:124–124</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L124-L124">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:124–124</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CManualPowerStagePanel.JogStepDistance.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -965,7 +965,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L125">SetAccessorDeclaration <code>set_JogStepDistance</code> · L125–125</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L125-L125">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:125–125</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L125-L125">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:125–125</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CManualPowerStagePanel.JogStepDistance.set</td></tr>
 <tr><td>접근/수식자</td><td>Public / set</td></tr>
@@ -995,7 +995,7 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L127">PropertyDeclaration <code>JogStepSpeed</code> · L127–131</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L127-L131">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:127–131</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L127-L131">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:127–131</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CManualPowerStagePanel.JogStepSpeed</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -1005,7 +1005,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L129">GetAccessorDeclaration <code>get_JogStepSpeed</code> · L129–129</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L129-L129">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:129–129</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L129-L129">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:129–129</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CManualPowerStagePanel.JogStepSpeed.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -1015,7 +1015,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L130">SetAccessorDeclaration <code>set_JogStepSpeed</code> · L130–130</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L130-L130">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:130–130</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L130-L130">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:130–130</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CManualPowerStagePanel.JogStepSpeed.set</td></tr>
 <tr><td>접근/수식자</td><td>Public / set</td></tr>
@@ -1045,7 +1045,7 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L132">PropertyDeclaration <code>JogHint</code> · L132–132</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L132-L132">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:132–132</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L132-L132">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:132–132</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CManualPowerStagePanel.JogHint</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -1059,7 +1059,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L133">PropertyDeclaration <code>StatusText</code> · L133–142</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L133-L142">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:133–142</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L133-L142">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:133–142</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CManualPowerStagePanel.StatusText</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -1083,7 +1083,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L144">ConstructorDeclaration <code>.ctor</code> · L144–166</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L144-L166">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:144–166</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L144-L166">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:144–166</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.UI.Menu.Menus.CManualPowerStagePanel.CManualPowerStagePanel(System.Func&lt;System.Collections.Generic.IReadOnlyList&lt;Drilling.UI.Menu.Menus.ST_MOTOR_STATUS_ITEM&gt;&gt;, System.Action&lt;string&gt;, System.Func&lt;string, bool&gt;, Drilling.Common.Motion.CManualStageMotionSimulation?, System.Func&lt;Drilling.Common.Interface.EN_COMM_STATE&gt;?, Drilling.UI.Menu.Menus.CManualStageMoveOperation?)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -1101,7 +1101,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerMeasurePanel.cs#L89-L89">Drilling.UI/Menu/Menus/CManualPowerMeasurePanel.cs:89–89</a></td><td>new</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerMeasurePanel.cs#L89-L89">Drilling.UI/Menu/Menus/CManualPowerMeasurePanel.cs:89–89</a></td><td>new</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1147,7 +1147,7 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L170">MethodDeclaration <code>SetViewActive</code> · L170–175</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L170-L175">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:170–175</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L170-L175">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:170–175</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CManualPowerStagePanel.SetViewActive(object, bool)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -1161,8 +1161,8 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L35-L35">Drilling.UI/Views/CManualPowerStageView.xaml.cs:35–35</a></td><td>.SetViewActive</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L47-L47">Drilling.UI/Views/CManualPowerStageView.xaml.cs:47–47</a></td><td>.SetViewActive</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L35-L35">Drilling.UI/Views/CManualPowerStageView.xaml.cs:35–35</a></td><td>.SetViewActive</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L47-L47">Drilling.UI/Views/CManualPowerStageView.xaml.cs:47–47</a></td><td>.SetViewActive</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1187,7 +1187,7 @@
  N0 --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L177">MethodDeclaration <code>SetActive</code> · L177–189</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L177-L189">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:177–189</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L177-L189">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:177–189</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CManualPowerStagePanel.SetActive(bool)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -1200,10 +1200,10 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L174-L174">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:174–174</a></td><td>SetActive</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuManual.cs#L464-L464">Drilling.UI/Menu/Menus/CMenuManual.cs:464–464</a></td><td>.StageMotion.SetActive</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuManual.cs#L6256-L6256">Drilling.UI/Menu/Menus/CMenuManual.cs:6256–6256</a></td><td>.StageMotion.SetActive</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuManual.cs#L6447-L6447">Drilling.UI/Menu/Menus/CMenuManual.cs:6447–6447</a></td><td>.StageMotion.SetActive</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L174-L174">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:174–174</a></td><td>SetActive</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L464-L464">Drilling.UI/Menu/Menus/CMenuManual.cs:464–464</a></td><td>.StageMotion.SetActive</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L6264-L6264">Drilling.UI/Menu/Menus/CMenuManual.cs:6264–6264</a></td><td>.StageMotion.SetActive</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L6456-L6456">Drilling.UI/Menu/Menus/CMenuManual.cs:6456–6456</a></td><td>.StageMotion.SetActive</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1230,7 +1230,7 @@
  M --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L191">MethodDeclaration <code>SetMeasurementRunning</code> · L191–197</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L191-L197">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:191–197</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L191-L197">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:191–197</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CManualPowerStagePanel.SetMeasurementRunning(bool)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -1243,7 +1243,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerMeasurePanel.cs#L211-L211">Drilling.UI/Menu/Menus/CManualPowerMeasurePanel.cs:211–211</a></td><td>StageMotion.SetMeasurementRunning</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerMeasurePanel.cs#L211-L211">Drilling.UI/Menu/Menus/CManualPowerMeasurePanel.cs:211–211</a></td><td>StageMotion.SetMeasurementRunning</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1268,7 +1268,7 @@
  M --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L199">MethodDeclaration <code>Refresh</code> · L199–223</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L199-L223">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:199–223</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L199-L223">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:199–223</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CManualPowerStagePanel.Refresh()</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -1277,17 +1277,17 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerMeasurePanel.cs#L135-L135">Drilling.UI/Menu/Menus/CManualPowerMeasurePanel.cs:135–135</a></td><td>StageMotion.Refresh</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L164-L164">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:164–164</a></td><td>Refresh</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L165-L165">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:165–165</a></td><td>Refresh</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L188-L188">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:188–188</a></td><td>Refresh</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L243-L243">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:243–243</a></td><td>Refresh</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L256-L256">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:256–256</a></td><td>Refresh</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L268-L268">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:268–268</a></td><td>Refresh</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L275-L275">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:275–275</a></td><td>Refresh</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L294-L294">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:294–294</a></td><td>Refresh</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L298-L298">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:298–298</a></td><td>Refresh</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L346-L346">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:346–346</a></td><td>Refresh</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerMeasurePanel.cs#L135-L135">Drilling.UI/Menu/Menus/CManualPowerMeasurePanel.cs:135–135</a></td><td>StageMotion.Refresh</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L164-L164">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:164–164</a></td><td>Refresh</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L165-L165">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:165–165</a></td><td>Refresh</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L188-L188">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:188–188</a></td><td>Refresh</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L243-L243">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:243–243</a></td><td>Refresh</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L256-L256">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:256–256</a></td><td>Refresh</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L268-L268">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:268–268</a></td><td>Refresh</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L275-L275">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:275–275</a></td><td>Refresh</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L294-L294">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:294–294</a></td><td>Refresh</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L298-L298">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:298–298</a></td><td>Refresh</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L346-L346">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:346–346</a></td><td>Refresh</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1364,7 +1364,7 @@
  M --&gt;|포함| N6</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L225">MethodDeclaration <code>RefreshSimulation</code> · L225–238</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L225-L238">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:225–238</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L225-L238">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:225–238</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CManualPowerStagePanel.RefreshSimulation()</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1373,10 +1373,10 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L210-L210">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:210–210</a></td><td>RefreshSimulation</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L284-L284">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:284–284</a></td><td>RefreshSimulation</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L355-L355">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:355–355</a></td><td>RefreshSimulation</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L366-L366">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:366–366</a></td><td>RefreshSimulation</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L210-L210">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:210–210</a></td><td>RefreshSimulation</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L284-L284">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:284–284</a></td><td>RefreshSimulation</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L355-L355">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:355–355</a></td><td>RefreshSimulation</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L366-L366">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:366–366</a></td><td>RefreshSimulation</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1421,7 +1421,7 @@
  M --&gt;|포함| N2</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L240">MethodDeclaration <code>Move</code> · L240–269</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L240-L269">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:240–269</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L240-L269">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:240–269</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualPowerStagePanel.Move(Drilling.UI.Menu.Menus.CManualPowerStageAxis, bool)</td></tr>
 <tr><td>접근/수식자</td><td>Internal / internal, async</td></tr>
@@ -1435,8 +1435,8 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L402-L402">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:402–402</a></td><td>panel.Move</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L403-L403">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:403–403</a></td><td>panel.Move</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L402-L402">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:402–402</a></td><td>panel.Move</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L403-L403">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:403–403</a></td><td>panel.Move</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1554,7 +1554,7 @@
  N7 --&gt;|포함| N13</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L271">MethodDeclaration <code>StartJog</code> · L271–286</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L271-L286">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:271–286</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L271-L286">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:271–286</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Menu.Menus.CManualPowerStagePanel.StartJog(string)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -1618,7 +1618,7 @@
  N5 --&gt;|포함| N6</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L288">MethodDeclaration <code>StepJogAsync</code> · L288–349</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L288-L349">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:288–349</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L288-L349">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:288–349</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualPowerStagePanel.StepJogAsync(string)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, async</td></tr>
@@ -1761,7 +1761,7 @@
  N14 --&gt;|포함| N15</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L351">MethodDeclaration <code>StopHoldJog</code> · L351–356</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L351-L356">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:351–356</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L351-L356">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:351–356</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CManualPowerStagePanel.StopHoldJog()</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -1770,8 +1770,8 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L116-L116">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:116–116</a></td><td>StopHoldJog</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L186-L186">Drilling.UI/Views/CManualPowerStageView.xaml.cs:186–186</a></td><td>.StopHoldJog</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L116-L116">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:116–116</a></td><td>StopHoldJog</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L186-L186">Drilling.UI/Views/CManualPowerStageView.xaml.cs:186–186</a></td><td>.StopHoldJog</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1791,7 +1791,7 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L358">MethodDeclaration <code>Stop</code> · L358–368</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L358-L368">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:358–368</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L358-L368">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:358–368</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CManualPowerStagePanel.Stop(bool)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -1804,11 +1804,11 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L161-L161">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:161–161</a></td><td>Stop</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L195-L195">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:195–195</a></td><td>Stop</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L207-L207">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:207–207</a></td><td>Stop</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuManual.cs#L463-L463">Drilling.UI/Menu/Menus/CMenuManual.cs:463–463</a></td><td>.StageMotion.Stop</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuManual.cs#L6403-L6403">Drilling.UI/Menu/Menus/CMenuManual.cs:6403–6403</a></td><td>.StageMotion.Stop</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L161-L161">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:161–161</a></td><td>Stop</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L195-L195">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:195–195</a></td><td>Stop</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L207-L207">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:207–207</a></td><td>Stop</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L463-L463">Drilling.UI/Menu/Menus/CMenuManual.cs:463–463</a></td><td>.StageMotion.Stop</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L6412-L6412">Drilling.UI/Menu/Menus/CMenuManual.cs:6412–6412</a></td><td>.StageMotion.Stop</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1845,7 +1845,7 @@
  M --&gt;|포함| N3</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L370">MethodDeclaration <code>UpdateCommands</code> · L370–375</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L370-L375">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:370–375</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L370-L375">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:370–375</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CManualPowerStagePanel.UpdateCommands()</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1854,18 +1854,18 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L119-L119">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:119–119</a></td><td>UpdateCommands</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L188-L188">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:188–188</a></td><td>UpdateCommands</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L196-L196">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:196–196</a></td><td>UpdateCommands</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L202-L202">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:202–202</a></td><td>UpdateCommands</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L203-L203">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:203–203</a></td><td>UpdateCommands</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L208-L208">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:208–208</a></td><td>UpdateCommands</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L252-L252">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:252–252</a></td><td>UpdateCommands</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L255-L255">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:255–255</a></td><td>UpdateCommands</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L268-L268">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:268–268</a></td><td>UpdateCommands</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L318-L318">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:318–318</a></td><td>UpdateCommands</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L346-L346">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:346–346</a></td><td>UpdateCommands</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L367-L367">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:367–367</a></td><td>UpdateCommands</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L119-L119">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:119–119</a></td><td>UpdateCommands</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L188-L188">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:188–188</a></td><td>UpdateCommands</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L196-L196">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:196–196</a></td><td>UpdateCommands</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L202-L202">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:202–202</a></td><td>UpdateCommands</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L203-L203">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:203–203</a></td><td>UpdateCommands</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L208-L208">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:208–208</a></td><td>UpdateCommands</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L252-L252">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:252–252</a></td><td>UpdateCommands</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L255-L255">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:255–255</a></td><td>UpdateCommands</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L268-L268">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:268–268</a></td><td>UpdateCommands</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L318-L318">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:318–318</a></td><td>UpdateCommands</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L346-L346">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:346–346</a></td><td>UpdateCommands</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L367-L367">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:367–367</a></td><td>UpdateCommands</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1907,7 +1907,7 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L376">MethodDeclaration <code>Notify</code> · L376–376</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L376-L376">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:376–376</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L376-L376">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:376–376</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CManualPowerStagePanel.Notify(string?)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1920,18 +1920,18 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L119-L119">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:119–119</a></td><td>Notify</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L119-L119">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:119–119</a></td><td>Notify</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L125-L125">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:125–125</a></td><td>Notify</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L130-L130">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:130–130</a></td><td>Notify</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L208-L208">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:208–208</a></td><td>Notify</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L208-L208">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:208–208</a></td><td>Notify</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L208-L208">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:208–208</a></td><td>Notify</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L372-L372">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:372–372</a></td><td>Notify</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L372-L372">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:372–372</a></td><td>Notify</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L372-L372">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:372–372</a></td><td>Notify</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L372-L372">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:372–372</a></td><td>Notify</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L372-L372">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:372–372</a></td><td>Notify</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L119-L119">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:119–119</a></td><td>Notify</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L119-L119">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:119–119</a></td><td>Notify</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L125-L125">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:125–125</a></td><td>Notify</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L130-L130">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:130–130</a></td><td>Notify</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L208-L208">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:208–208</a></td><td>Notify</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L208-L208">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:208–208</a></td><td>Notify</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L208-L208">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:208–208</a></td><td>Notify</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L372-L372">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:372–372</a></td><td>Notify</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L372-L372">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:372–372</a></td><td>Notify</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L372-L372">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:372–372</a></td><td>Notify</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L372-L372">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:372–372</a></td><td>Notify</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L372-L372">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:372–372</a></td><td>Notify</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1945,7 +1945,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L381">FieldDeclaration <code>_absolute</code> · L381–381</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L381-L381">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:381–381</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L381-L381">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:381–381</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CManualPowerStageAxis._absolute</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1959,7 +1959,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L381">FieldDeclaration <code>_relative</code> · L381–381</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L381-L381">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:381–381</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L381-L381">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:381–381</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CManualPowerStageAxis._relative</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1973,7 +1973,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L382">FieldDeclaration <code>_absoluteSpeed</code> · L382–382</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L382-L382">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:382–382</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L382-L382">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:382–382</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CManualPowerStageAxis._absoluteSpeed</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1987,7 +1987,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L382">FieldDeclaration <code>_relativeSpeed</code> · L382–382</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L382-L382">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:382–382</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L382-L382">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:382–382</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CManualPowerStageAxis._relativeSpeed</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -2001,7 +2001,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L383">EventFieldDeclaration <code>PropertyChanged</code> · L383–383</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L383-L383">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:383–383</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L383-L383">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:383–383</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.ComponentModel.PropertyChangedEventHandler? Drilling.UI.Menu.Menus.CManualPowerStageAxis.PropertyChanged</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, event</td></tr>
@@ -2011,7 +2011,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L384">PropertyDeclaration <code>Axis</code> · L384–384</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L384-L384">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:384–384</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L384-L384">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:384–384</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Motion.EN_MANUAL_STAGE_AXIS Drilling.UI.Menu.Menus.CManualPowerStageAxis.Axis</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -2021,7 +2021,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L384">GetAccessorDeclaration <code>get_Axis</code> · L384–384</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L384-L384">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:384–384</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L384-L384">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:384–384</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Motion.EN_MANUAL_STAGE_AXIS Drilling.UI.Menu.Menus.CManualPowerStageAxis.Axis.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -2031,7 +2031,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L385">PropertyDeclaration <code>Name</code> · L385–385</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L385-L385">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:385–385</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L385-L385">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:385–385</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CManualPowerStageAxis.Name</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -2041,7 +2041,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L385">GetAccessorDeclaration <code>get_Name</code> · L385–385</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L385-L385">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:385–385</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L385-L385">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:385–385</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CManualPowerStageAxis.Name.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -2051,7 +2051,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L386">PropertyDeclaration <code>SnapshotName</code> · L386–386</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L386-L386">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:386–386</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L386-L386">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:386–386</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CManualPowerStageAxis.SnapshotName</td></tr>
 <tr><td>접근/수식자</td><td>Internal / internal</td></tr>
@@ -2061,7 +2061,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L386">GetAccessorDeclaration <code>get_SnapshotName</code> · L386–386</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L386-L386">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:386–386</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L386-L386">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:386–386</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CManualPowerStageAxis.SnapshotName.get</td></tr>
 <tr><td>접근/수식자</td><td>Internal / get</td></tr>
@@ -2071,7 +2071,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L387">PropertyDeclaration <code>Absolute</code> · L387–387</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L387-L387">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:387–387</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L387-L387">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:387–387</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CManualPowerStageAxis.Absolute</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -2081,7 +2081,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L387">GetAccessorDeclaration <code>get_Absolute</code> · L387–387</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L387-L387">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:387–387</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L387-L387">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:387–387</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CManualPowerStageAxis.Absolute.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -2091,7 +2091,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L387">SetAccessorDeclaration <code>set_Absolute</code> · L387–387</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L387-L387">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:387–387</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L387-L387">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:387–387</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CManualPowerStageAxis.Absolute.set</td></tr>
 <tr><td>접근/수식자</td><td>Public / set</td></tr>
@@ -2114,7 +2114,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L388">PropertyDeclaration <code>Relative</code> · L388–388</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L388-L388">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:388–388</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L388-L388">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:388–388</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CManualPowerStageAxis.Relative</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -2124,7 +2124,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L388">GetAccessorDeclaration <code>get_Relative</code> · L388–388</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L388-L388">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:388–388</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L388-L388">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:388–388</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CManualPowerStageAxis.Relative.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -2134,7 +2134,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L388">SetAccessorDeclaration <code>set_Relative</code> · L388–388</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L388-L388">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:388–388</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L388-L388">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:388–388</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CManualPowerStageAxis.Relative.set</td></tr>
 <tr><td>접근/수식자</td><td>Public / set</td></tr>
@@ -2157,7 +2157,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L389">PropertyDeclaration <code>AbsoluteSpeed</code> · L389–389</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L389-L389">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:389–389</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L389-L389">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:389–389</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CManualPowerStageAxis.AbsoluteSpeed</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -2167,7 +2167,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L389">GetAccessorDeclaration <code>get_AbsoluteSpeed</code> · L389–389</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L389-L389">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:389–389</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L389-L389">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:389–389</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CManualPowerStageAxis.AbsoluteSpeed.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -2177,7 +2177,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L389">SetAccessorDeclaration <code>set_AbsoluteSpeed</code> · L389–389</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L389-L389">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:389–389</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L389-L389">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:389–389</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CManualPowerStageAxis.AbsoluteSpeed.set</td></tr>
 <tr><td>접근/수식자</td><td>Public / set</td></tr>
@@ -2200,7 +2200,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L390">PropertyDeclaration <code>RelativeSpeed</code> · L390–390</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L390-L390">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:390–390</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L390-L390">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:390–390</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CManualPowerStageAxis.RelativeSpeed</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -2210,7 +2210,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L390">GetAccessorDeclaration <code>get_RelativeSpeed</code> · L390–390</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L390-L390">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:390–390</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L390-L390">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:390–390</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CManualPowerStageAxis.RelativeSpeed.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -2220,7 +2220,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L390">SetAccessorDeclaration <code>set_RelativeSpeed</code> · L390–390</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L390-L390">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:390–390</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L390-L390">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:390–390</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CManualPowerStageAxis.RelativeSpeed.set</td></tr>
 <tr><td>접근/수식자</td><td>Public / set</td></tr>
@@ -2243,7 +2243,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L391">PropertyDeclaration <code>Position</code> · L391–391</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L391-L391">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:391–391</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L391-L391">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:391–391</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CManualPowerStageAxis.Position</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -2253,7 +2253,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L391">GetAccessorDeclaration <code>get_Position</code> · L391–391</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L391-L391">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:391–391</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L391-L391">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:391–391</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CManualPowerStageAxis.Position.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -2263,7 +2263,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L391">SetAccessorDeclaration <code>set_Position</code> · L391–391</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L391-L391">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:391–391</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L391-L391">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:391–391</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CManualPowerStageAxis.Position.set</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, set</td></tr>
@@ -2277,7 +2277,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L392">PropertyDeclaration <code>FPosition</code> · L392–392</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L392-L392">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:392–392</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L392-L392">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:392–392</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CManualPowerStageAxis.FPosition</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -2287,7 +2287,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L392">GetAccessorDeclaration <code>get_FPosition</code> · L392–392</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L392-L392">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:392–392</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L392-L392">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:392–392</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CManualPowerStageAxis.FPosition.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -2297,7 +2297,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L392">SetAccessorDeclaration <code>set_FPosition</code> · L392–392</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L392-L392">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:392–392</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L392-L392">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:392–392</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CManualPowerStageAxis.FPosition.set</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, set</td></tr>
@@ -2311,7 +2311,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L393">PropertyDeclaration <code>Speed</code> · L393–393</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L393-L393">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:393–393</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L393-L393">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:393–393</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CManualPowerStageAxis.Speed</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -2321,7 +2321,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L393">GetAccessorDeclaration <code>get_Speed</code> · L393–393</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L393-L393">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:393–393</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L393-L393">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:393–393</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CManualPowerStageAxis.Speed.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -2331,7 +2331,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L393">SetAccessorDeclaration <code>set_Speed</code> · L393–393</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L393-L393">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:393–393</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L393-L393">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:393–393</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CManualPowerStageAxis.Speed.set</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, set</td></tr>
@@ -2345,7 +2345,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L394">PropertyDeclaration <code>PositionMessage</code> · L394–394</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L394-L394">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:394–394</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L394-L394">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:394–394</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CManualPowerStageAxis.PositionMessage</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -2355,7 +2355,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L394">GetAccessorDeclaration <code>get_PositionMessage</code> · L394–394</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L394-L394">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:394–394</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L394-L394">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:394–394</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CManualPowerStageAxis.PositionMessage.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -2365,7 +2365,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L394">SetAccessorDeclaration <code>set_PositionMessage</code> · L394–394</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L394-L394">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:394–394</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L394-L394">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:394–394</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CManualPowerStageAxis.PositionMessage.set</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, set</td></tr>
@@ -2379,7 +2379,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L395">PropertyDeclaration <code>FPositionMessage</code> · L395–395</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L395-L395">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:395–395</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L395-L395">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:395–395</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CManualPowerStageAxis.FPositionMessage</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -2389,7 +2389,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L395">GetAccessorDeclaration <code>get_FPositionMessage</code> · L395–395</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L395-L395">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:395–395</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L395-L395">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:395–395</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CManualPowerStageAxis.FPositionMessage.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -2399,7 +2399,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L395">SetAccessorDeclaration <code>set_FPositionMessage</code> · L395–395</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L395-L395">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:395–395</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L395-L395">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:395–395</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CManualPowerStageAxis.FPositionMessage.set</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, set</td></tr>
@@ -2413,7 +2413,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L396">PropertyDeclaration <code>SpeedMessage</code> · L396–396</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L396-L396">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:396–396</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L396-L396">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:396–396</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CManualPowerStageAxis.SpeedMessage</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -2423,7 +2423,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L396">GetAccessorDeclaration <code>get_SpeedMessage</code> · L396–396</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L396-L396">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:396–396</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L396-L396">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:396–396</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CManualPowerStageAxis.SpeedMessage.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -2433,7 +2433,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L396">SetAccessorDeclaration <code>set_SpeedMessage</code> · L396–396</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L396-L396">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:396–396</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L396-L396">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:396–396</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CManualPowerStageAxis.SpeedMessage.set</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, set</td></tr>
@@ -2447,7 +2447,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L397">PropertyDeclaration <code>AbsoluteCommand</code> · L397–397</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L397-L397">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:397–397</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L397-L397">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:397–397</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CManualPowerStageAxis.AbsoluteCommand</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -2457,7 +2457,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L397">GetAccessorDeclaration <code>get_AbsoluteCommand</code> · L397–397</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L397-L397">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:397–397</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L397-L397">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:397–397</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CManualPowerStageAxis.AbsoluteCommand.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -2467,7 +2467,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L398">PropertyDeclaration <code>RelativeCommand</code> · L398–398</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L398-L398">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:398–398</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L398-L398">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:398–398</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CManualPowerStageAxis.RelativeCommand</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -2477,7 +2477,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L398">GetAccessorDeclaration <code>get_RelativeCommand</code> · L398–398</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L398-L398">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:398–398</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L398-L398">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:398–398</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CManualPowerStageAxis.RelativeCommand.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -2487,7 +2487,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L399">ConstructorDeclaration <code>.ctor</code> · L399–404</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L399-L404">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:399–404</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L399-L404">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:399–404</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.UI.Menu.Menus.CManualPowerStageAxis.CManualPowerStageAxis(Drilling.UI.Menu.Menus.CManualPowerStagePanel, Drilling.Common.Motion.EN_MANUAL_STAGE_AXIS, string, string)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -2503,8 +2503,8 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L160-L160">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:160–160</a></td><td>new</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L160-L160">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:160–160</a></td><td>new</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L160-L160">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:160–160</a></td><td>new</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L160-L160">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:160–160</a></td><td>new</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -2529,7 +2529,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L405">MethodDeclaration <code>SetFeedback</code> · L405–410</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L405-L410">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:405–410</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L405-L410">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:405–410</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CManualPowerStageAxis.SetFeedback(string, string, string, string, string, string)</td></tr>
 <tr><td>접근/수식자</td><td>Internal / internal</td></tr>
@@ -2547,9 +2547,9 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L213-L213">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:213–213</a></td><td>axis.SetFeedback</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L220-L221">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:220–221</a></td><td>axis.SetFeedback</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L234-L235">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:234–235</a></td><td>axis.SetFeedback</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L213-L213">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:213–213</a></td><td>axis.SetFeedback</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L220-L221">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:220–221</a></td><td>axis.SetFeedback</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L234-L235">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:234–235</a></td><td>axis.SetFeedback</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -2589,7 +2589,7 @@
  M --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L411">MethodDeclaration <code>Notify</code> · L411–411</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L411-L411">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:411–411</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L411-L411">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:411–411</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CManualPowerStageAxis.Notify(string?)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -2602,11 +2602,11 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L387-L387">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:387–387</a></td><td>Notify</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L388-L388">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:388–388</a></td><td>Notify</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L389-L389">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:389–389</a></td><td>Notify</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L390-L390">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:390–390</a></td><td>Notify</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L409-L409">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:409–409</a></td><td>Notify</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L387-L387">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:387–387</a></td><td>Notify</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L388-L388">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:388–388</a></td><td>Notify</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L389-L389">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:389–389</a></td><td>Notify</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L390-L390">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:390–390</a></td><td>Notify</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L409-L409">Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:409–409</a></td><td>Notify</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>

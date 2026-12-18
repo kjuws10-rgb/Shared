@@ -1,6 +1,6 @@
 {
   "schemaVersion": "a3-independent-browser-qa/1",
-  "sourceCommit": "c685e8bb1d4a6561222c2760cabffde8882a1e21",
+  "sourceCommit": "543678f2c0c5632cfffefca3a42214eb50f93a8c",
   "outputPath": "<private-run>\\staging\\A3Ref",
   "offline": true,
   "passed": true,
@@ -22,7 +22,7 @@
       "passed": true
     },
     {
-      "name": "manual_workspace_source_is_in_catalog",
+      "name": "manual_aux_zero_source_is_in_catalog",
       "passed": true
     },
     {
@@ -38,8 +38,38 @@
     {
       "name": "method_name_search",
       "passed": true,
-      "actualCount": 83,
-      "expectedCount": 83
+      "actualCount": 1,
+      "expectedCount": 1
+    },
+    {
+      "name": "changed_path_search_CMotionAuxZeroProgressDialog.xaml",
+      "passed": true,
+      "actualCount": 2,
+      "expectedCount": 2
+    },
+    {
+      "name": "can_find_changed_CMotionAuxZeroProgressDialog.xaml",
+      "passed": true
+    },
+    {
+      "name": "changed_path_search_CMonitorStatusPollingService.cs",
+      "passed": true,
+      "actualCount": 1,
+      "expectedCount": 1
+    },
+    {
+      "name": "can_find_changed_CMonitorStatusPollingService.cs",
+      "passed": true
+    },
+    {
+      "name": "changed_path_search_CMelsec.cs",
+      "passed": true,
+      "actualCount": 1,
+      "expectedCount": 1
+    },
+    {
+      "name": "can_find_changed_CMelsec.cs",
+      "passed": true
     },
     {
       "name": "korean_keyword_search",
@@ -105,8 +135,8 @@
     {
       "name": "kind_filter_code",
       "passed": true,
-      "actualCount": 755,
-      "expectedCount": 755
+      "actualCount": 758,
+      "expectedCount": 758
     },
     {
       "name": "combined_query_and_kind_filter",
@@ -117,8 +147,8 @@
     {
       "name": "reset_restores_all_rows",
       "passed": true,
-      "actualCount": 876,
-      "expectedCount": 876
+      "actualCount": 879,
+      "expectedCount": 879
     },
     {
       "name": "all_file_navigation_targets",
@@ -173,7 +203,7 @@
     {
       "name": "manual_chapters_available",
       "passed": true,
-      "chapterCount": 23
+      "chapterCount": 25
     },
     {
       "name": "all_manual_pages_listed_on_homepage",
@@ -272,15 +302,23 @@
       "passed": true
     },
     {
+      "name": "manual_chapter_readable_heading",
+      "passed": true
+    },
+    {
+      "name": "manual_chapter_readable_heading",
+      "passed": true
+    },
+    {
       "name": "all_manual_pages_open_and_images_render",
       "passed": true,
-      "chapterCount": 23,
+      "chapterCount": 25,
       "brokenImages": 0
     },
     {
       "name": "all_svg_files_render_offline",
       "passed": true,
-      "svgFiles": 925,
+      "svgFiles": 932,
       "brokenSvg": 0
     },
     {

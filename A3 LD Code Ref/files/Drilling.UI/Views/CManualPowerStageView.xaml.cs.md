@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
+| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
 | 원본 SHA256 | 31e64b85de218ec9343dc0b16ca00687c7c337ee88c2cf3d92e55533cabc4956 |
 | 파일 분류 | code |
 | 원본 크기/행 | 9,588 bytes / 189 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -64,7 +64,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_window` · L12–12
 
-[Drilling.UI/Views/CManualPowerStageView.xaml.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L12-L12)
+[Drilling.UI/Views/CManualPowerStageView.xaml.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L12-L12)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -79,7 +79,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_heldJog` · L13–13
 
-[Drilling.UI/Views/CManualPowerStageView.xaml.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L13-L13)
+[Drilling.UI/Views/CManualPowerStageView.xaml.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -94,7 +94,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_heldJogPanel` · L14–14
 
-[Drilling.UI/Views/CManualPowerStageView.xaml.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L14-L14)
+[Drilling.UI/Views/CManualPowerStageView.xaml.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L14-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -109,7 +109,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_stepMouseButton` · L15–15
 
-[Drilling.UI/Views/CManualPowerStageView.xaml.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L15-L15)
+[Drilling.UI/Views/CManualPowerStageView.xaml.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L15-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -124,7 +124,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_stepMousePanel` · L16–16
 
-[Drilling.UI/Views/CManualPowerStageView.xaml.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L16-L16)
+[Drilling.UI/Views/CManualPowerStageView.xaml.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -139,7 +139,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_stepMouseReleased` · L17–17
 
-[Drilling.UI/Views/CManualPowerStageView.xaml.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L17-L17)
+[Drilling.UI/Views/CManualPowerStageView.xaml.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -154,7 +154,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_stepKeyButton` · L18–18
 
-[Drilling.UI/Views/CManualPowerStageView.xaml.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L18-L18)
+[Drilling.UI/Views/CManualPowerStageView.xaml.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L18-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -169,7 +169,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_stepKeyPanel` · L19–19
 
-[Drilling.UI/Views/CManualPowerStageView.xaml.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L19-L19)
+[Drilling.UI/Views/CManualPowerStageView.xaml.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L19-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -184,7 +184,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_stepKey` · L20–20
 
-[Drilling.UI/Views/CManualPowerStageView.xaml.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L20-L20)
+[Drilling.UI/Views/CManualPowerStageView.xaml.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L20-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -199,7 +199,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_stepInputGeneration` · L21–21
 
-[Drilling.UI/Views/CManualPowerStageView.xaml.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L21-L21)
+[Drilling.UI/Views/CManualPowerStageView.xaml.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L21-L21)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -214,7 +214,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_stepMoveInFlight` · L22–22
 
-[Drilling.UI/Views/CManualPowerStageView.xaml.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L22-L22)
+[Drilling.UI/Views/CManualPowerStageView.xaml.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L22-L22)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -229,7 +229,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `Panel` · L23–23
 
-[Drilling.UI/Views/CManualPowerStageView.xaml.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L23-L23)
+[Drilling.UI/Views/CManualPowerStageView.xaml.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L23-L23)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -244,7 +244,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### ConstructorDeclaration `.ctor` · L24–24
 
-[Drilling.UI/Views/CManualPowerStageView.xaml.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L24-L24)
+[Drilling.UI/Views/CManualPowerStageView.xaml.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L24-L24)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -271,7 +271,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `ViewLoaded` · L26–31
 
-[Drilling.UI/Views/CManualPowerStageView.xaml.cs:26–31](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L26-L31)
+[Drilling.UI/Views/CManualPowerStageView.xaml.cs:26–31](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L26-L31)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -319,7 +319,7 @@ flowchart TD
 
 ### MethodDeclaration `ViewUnloaded` · L32–38
 
-[Drilling.UI/Views/CManualPowerStageView.xaml.cs:32–38](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L32-L38)
+[Drilling.UI/Views/CManualPowerStageView.xaml.cs:32–38](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L32-L38)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -369,7 +369,7 @@ flowchart TD
 
 ### MethodDeclaration `ViewVisibilityChanged` · L39–43
 
-[Drilling.UI/Views/CManualPowerStageView.xaml.cs:39–43](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L39-L43)
+[Drilling.UI/Views/CManualPowerStageView.xaml.cs:39–43](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L39-L43)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -417,7 +417,7 @@ flowchart TD
 
 ### MethodDeclaration `ViewDataContextChanged` · L44–49
 
-[Drilling.UI/Views/CManualPowerStageView.xaml.cs:44–49](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L44-L49)
+[Drilling.UI/Views/CManualPowerStageView.xaml.cs:44–49](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L44-L49)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -457,7 +457,7 @@ flowchart TD
 
 ### MethodDeclaration `WindowDeactivated` · L50–50
 
-[Drilling.UI/Views/CManualPowerStageView.xaml.cs:50–50](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L50-L50)
+[Drilling.UI/Views/CManualPowerStageView.xaml.cs:50–50](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L50-L50)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -493,7 +493,7 @@ flowchart TD
 
 ### MethodDeclaration `OpenPositionInput` · L52–68
 
-[Drilling.UI/Views/CManualPowerStageView.xaml.cs:52–68](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L52-L68)
+[Drilling.UI/Views/CManualPowerStageView.xaml.cs:52–68](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L52-L68)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -587,7 +587,7 @@ flowchart TD
 
 ### MethodDeclaration `JogMouseDown` · L70–91
 
-[Drilling.UI/Views/CManualPowerStageView.xaml.cs:70–91](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L70-L91)
+[Drilling.UI/Views/CManualPowerStageView.xaml.cs:70–91](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L70-L91)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -676,7 +676,7 @@ flowchart TD
 
 ### MethodDeclaration `JogMouseUp` · L92–98
 
-[Drilling.UI/Views/CManualPowerStageView.xaml.cs:92–98](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L92-L98)
+[Drilling.UI/Views/CManualPowerStageView.xaml.cs:92–98](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L92-L98)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -735,7 +735,7 @@ flowchart TD
 
 ### MethodDeclaration `JogLostCapture` · L99–104
 
-[Drilling.UI/Views/CManualPowerStageView.xaml.cs:99–104](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L99-L104)
+[Drilling.UI/Views/CManualPowerStageView.xaml.cs:99–104](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L99-L104)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -783,7 +783,7 @@ flowchart TD
 
 ### MethodDeclaration `JogKeyDown` · L105–120
 
-[Drilling.UI/Views/CManualPowerStageView.xaml.cs:105–120](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L105-L120)
+[Drilling.UI/Views/CManualPowerStageView.xaml.cs:105–120](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L105-L120)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -852,7 +852,7 @@ flowchart TD
 
 ### MethodDeclaration `JogKeyUp` · L121–136
 
-[Drilling.UI/Views/CManualPowerStageView.xaml.cs:121–136](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L121-L136)
+[Drilling.UI/Views/CManualPowerStageView.xaml.cs:121–136](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L121-L136)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -923,7 +923,7 @@ flowchart TD
 
 ### MethodDeclaration `JogClick` · L137–155
 
-[Drilling.UI/Views/CManualPowerStageView.xaml.cs:137–155](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L137-L155)
+[Drilling.UI/Views/CManualPowerStageView.xaml.cs:137–155](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L137-L155)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -998,7 +998,7 @@ flowchart TD
 
 ### MethodDeclaration `JogLostKeyboardFocus` · L156–157
 
-[Drilling.UI/Views/CManualPowerStageView.xaml.cs:156–157](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L156-L157)
+[Drilling.UI/Views/CManualPowerStageView.xaml.cs:156–157](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L156-L157)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1034,7 +1034,7 @@ flowchart TD
 
 ### MethodDeclaration `JogModeChanged` · L158–159
 
-[Drilling.UI/Views/CManualPowerStageView.xaml.cs:158–159](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L158-L159)
+[Drilling.UI/Views/CManualPowerStageView.xaml.cs:158–159](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L158-L159)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1070,7 +1070,7 @@ flowchart TD
 
 ### MethodDeclaration `OpenJogStepInput` · L160–170
 
-[Drilling.UI/Views/CManualPowerStageView.xaml.cs:160–170](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L160-L170)
+[Drilling.UI/Views/CManualPowerStageView.xaml.cs:160–170](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L160-L170)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1146,7 +1146,7 @@ flowchart TD
 
 ### MethodDeclaration `ClearStepKeyInput` · L171–172
 
-[Drilling.UI/Views/CManualPowerStageView.xaml.cs:171–172](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L171-L172)
+[Drilling.UI/Views/CManualPowerStageView.xaml.cs:171–172](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L171-L172)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1159,9 +1159,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:131–131](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L131-L131) | ClearStepKeyInput | False |
-| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:150–150](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L150-L150) | ClearStepKeyInput | False |
-| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:179–179](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L179-L179) | ClearStepKeyInput | False |
+| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:131–131](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L131-L131) | ClearStepKeyInput | False |
+| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:150–150](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L150-L150) | ClearStepKeyInput | False |
+| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:179–179](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L179-L179) | ClearStepKeyInput | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -1175,7 +1175,7 @@ flowchart TD
 
 ### MethodDeclaration `ClearStepMouseInput` · L173–178
 
-[Drilling.UI/Views/CManualPowerStageView.xaml.cs:173–178](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L173-L178)
+[Drilling.UI/Views/CManualPowerStageView.xaml.cs:173–178](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L173-L178)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1194,11 +1194,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L103-L103) | ClearStepMouseInput | False |
-| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:113–113](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L113-L113) | ClearStepMouseInput | False |
-| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:147–147](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L147-L147) | ClearStepMouseInput | False |
-| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:150–150](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L150-L150) | ClearStepMouseInput | False |
-| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:179–179](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L179-L179) | ClearStepMouseInput | False |
+| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L103-L103) | ClearStepMouseInput | False |
+| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:113–113](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L113-L113) | ClearStepMouseInput | False |
+| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:147–147](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L147-L147) | ClearStepMouseInput | False |
+| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:150–150](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L150-L150) | ClearStepMouseInput | False |
+| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:179–179](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L179-L179) | ClearStepMouseInput | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1231,7 +1231,7 @@ flowchart TD
 
 ### MethodDeclaration `CancelPendingStepInput` · L179–179
 
-[Drilling.UI/Views/CManualPowerStageView.xaml.cs:179–179](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L179-L179)
+[Drilling.UI/Views/CManualPowerStageView.xaml.cs:179–179](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L179-L179)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1244,14 +1244,14 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L35-L35) | CancelPendingStepInput | False |
-| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L41-L41) | CancelPendingStepInput | False |
-| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L46-L46) | CancelPendingStepInput | False |
-| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:50–50](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L50-L50) | CancelPendingStepInput | False |
-| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L80-L80) | CancelPendingStepInput | False |
-| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:157–157](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L157-L157) | CancelPendingStepInput | False |
-| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:159–159](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L159-L159) | CancelPendingStepInput | False |
-| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:167–167](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L167-L167) | CancelPendingStepInput | False |
+| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L35-L35) | CancelPendingStepInput | False |
+| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L41-L41) | CancelPendingStepInput | False |
+| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L46-L46) | CancelPendingStepInput | False |
+| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:50–50](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L50-L50) | CancelPendingStepInput | False |
+| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L80-L80) | CancelPendingStepInput | False |
+| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:157–157](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L157-L157) | CancelPendingStepInput | False |
+| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:159–159](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L159-L159) | CancelPendingStepInput | False |
+| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:167–167](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L167-L167) | CancelPendingStepInput | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1271,7 +1271,7 @@ flowchart TD
 
 ### MethodDeclaration `ReleaseJog` · L180–188
 
-[Drilling.UI/Views/CManualPowerStageView.xaml.cs:180–188](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L180-L188)
+[Drilling.UI/Views/CManualPowerStageView.xaml.cs:180–188](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L180-L188)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1284,18 +1284,18 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L35-L35) | ReleaseJog | False |
-| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L41-L41) | ReleaseJog | False |
-| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L46-L46) | ReleaseJog | False |
-| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:50–50](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L50-L50) | ReleaseJog | False |
-| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L90-L90) | ReleaseJog | False |
-| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L94-L94) | ReleaseJog | False |
-| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L101-L101) | ReleaseJog | False |
-| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L119-L119) | ReleaseJog | False |
-| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:135–135](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L135-L135) | ReleaseJog | False |
-| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:157–157](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L157-L157) | ReleaseJog | False |
-| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:159–159](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L159-L159) | ReleaseJog | False |
-| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:167–167](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L167-L167) | ReleaseJog | False |
+| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L35-L35) | ReleaseJog | False |
+| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L41-L41) | ReleaseJog | False |
+| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L46-L46) | ReleaseJog | False |
+| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:50–50](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L50-L50) | ReleaseJog | False |
+| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L90-L90) | ReleaseJog | False |
+| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L94-L94) | ReleaseJog | False |
+| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L101-L101) | ReleaseJog | False |
+| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L119-L119) | ReleaseJog | False |
+| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:135–135](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L135-L135) | ReleaseJog | False |
+| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:157–157](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L157-L157) | ReleaseJog | False |
+| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:159–159](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L159-L159) | ReleaseJog | False |
+| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:167–167](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L167-L167) | ReleaseJog | False |
 
 호출하는 대상과 해석 범위:
 

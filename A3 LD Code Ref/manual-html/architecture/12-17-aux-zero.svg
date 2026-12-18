@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="760" viewBox="0 0 1260 760" font-family="Malgun Gothic, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">AUX ZERO SET의 조건과 확인 순서</title>
+<desc id="desc">543678f2c0c5632cfffefca3a42214eb50f93a8c 수동 Head 목록과 MOF의 Head 계획은 같은 축별 확인을 거칩니다. 0이 아닌 축에만 쓴 뒤 다시 읽습니다.</desc>
+<rect width="1260" height="760" fill="#f3f7fa"/>
+<defs><marker id="arr" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#52687b"/></marker></defs>
+<text x="35" y="49" font-weight="700" font-size="31" fill="#17364b">AUX ZERO SET은 어느 축에 쓰고, 언제 완료될까?</text>
+<rect x="34" y="82" width="574" height="128" fill="#e0edfd" stroke="#c2d1dd" rx="12"/>
+<text x="56" y="119" font-weight="700" font-size="22" fill="#195587">수동 · MOTION 화면</text>
+<text x="56" y="156" font-weight="400" font-size="18" fill="#233d51">ZERO SET은 누른 행, ALL은 표에 표시된 Head를 선택</text>
+<text x="56" y="186" font-weight="400" font-size="18" fill="#233d51">확인 후 현재 설정과 저장 파일에서 대상을 다시 대조</text>
+<rect x="652" y="82" width="574" height="128" fill="#e0edfd" stroke="#c2d1dd" rx="12"/>
+<text x="674" y="119" font-weight="700" font-size="22" fill="#195587">가공 · Manual MOF 또는 Stage AUTO</text>
+<text x="674" y="156" font-weight="400" font-size="18" fill="#233d51">가공 계획의 Head별 제어기·축·Task를 사용</text>
+<text x="674" y="186" font-weight="400" font-size="18" fill="#233d51">Task RUN 전에 다시 확인하며 수동 진행창은 사용하지 않음</text>
+<path d="M321 210V234H630V258" fill="none" stroke="#52687b" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M939 210V234H630" fill="none" stroke="#52687b" stroke-width="2.5"/>
+<rect x="247" y="264" width="766" height="104" fill="#ffffff" stroke="#c2d1dd" rx="12"/>
+<text x="269" y="301" font-weight="700" font-size="22" fill="#193b54">공통 · 제어기와 축명이 같은 대상은 한 번만 처리</text>
+<text x="269" y="338" font-weight="400" font-size="18" fill="#233d51">모든 대상 등록 후 축별로 새 피드백 확인  ·  같은 축에 Task가 다르면 첫 번째 Task 사용</text>
+<path d="M630 368V396H325V422" fill="none" stroke="#52687b" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M630 396H935V422" fill="none" stroke="#52687b" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="34" y="429" width="574" height="120" fill="#ddf3ef" stroke="#c2d1dd" rx="12"/>
+<text x="56" y="466" font-weight="700" font-size="22" fill="#116558">처음 읽은 값이 정확히 0</text>
+<text x="56" y="503" font-weight="400" font-size="18" fill="#233d51">쓰기를 생략하고 해당 축을 완료 수에 포함</text>
+<text x="56" y="533" font-weight="400" font-size="18" fill="#233d51">화면의 0.000은 반올림된 표시값</text>
+<rect x="652" y="429" width="574" height="120" fill="#ddf3ef" stroke="#c2d1dd" rx="12"/>
+<text x="674" y="466" font-weight="700" font-size="22" fill="#116558">처음 읽은 값이 0이 아님</text>
+<text x="674" y="503" font-weight="400" font-size="18" fill="#233d51">보조 엔코더를 0으로 설정하고 응답 후 다시 읽음</text>
+<text x="674" y="533" font-weight="400" font-size="18" fill="#233d51">표본 버전이 증가하고 값이 정확히 0일 때 완료 수에 포함</text>
+<path d="M325 549V573H630V595" fill="none" stroke="#52687b" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M935 549V573H630" fill="none" stroke="#52687b" stroke-width="2.5"/>
+<rect x="34" y="601" width="1192" height="99" fill="#fff1d6" stroke="#c2d1dd" rx="12"/>
+<text x="56" y="638" font-weight="700" font-size="22" fill="#84460a">완료 수는 확인된 축의 수입니다. 모든 축을 확인한 뒤 다음 단계로 넘어갑니다.</text>
+<text x="56" y="675" font-weight="400" font-size="18" fill="#233d51">축별 제한은 10초입니다. 중단되면 이미 처리한 축이 0인 상태로 남을 수 있으므로 각 축의 피드백을 따로 확인합니다.</text>
+<text x="36" y="735" font-weight="400" font-size="17" fill="#435e70">시뮬레이션에서는 보조 피드백이 0으로 반환됩니다. 실기에서 필요한 쓰기와 이후 재확인 단계는 별도 검증 대상입니다.</text>
+</svg>

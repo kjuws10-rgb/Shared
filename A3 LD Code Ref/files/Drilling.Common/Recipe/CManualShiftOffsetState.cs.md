@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
+| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
 | 원본 SHA256 | a6a4590fe89a32675d466bd5e30bc20f1fe0848ef967ea8eb8004081a8c26710 |
 | 파일 분류 | code |
 | 원본 크기/행 | 5,381 bytes / 128 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CManualShiftOffsetState.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CManualShiftOffsetState.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -49,7 +49,7 @@
 
 ### FieldDeclaration `RunIdParameter` · L22–22
 
-[Drilling.Common/Recipe/CManualShiftOffsetState.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L22-L22)
+[Drilling.Common/Recipe/CManualShiftOffsetState.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L22-L22)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -70,7 +70,7 @@
 
 ### FieldDeclaration `_sync` · L23–23
 
-[Drilling.Common/Recipe/CManualShiftOffsetState.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L23-L23)
+[Drilling.Common/Recipe/CManualShiftOffsetState.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L23-L23)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -98,7 +98,7 @@
 
 ### FieldDeclaration `_totals` · L24–24
 
-[Drilling.Common/Recipe/CManualShiftOffsetState.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L24-L24)
+[Drilling.Common/Recipe/CManualShiftOffsetState.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L24-L24)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -126,7 +126,7 @@
 
 ### FieldDeclaration `_pending` · L25–25
 
-[Drilling.Common/Recipe/CManualShiftOffsetState.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L25-L25)
+[Drilling.Common/Recipe/CManualShiftOffsetState.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L25-L25)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -141,7 +141,7 @@
 
 ### PropertyDeclaration `IsPending` · L27–30
 
-[Drilling.Common/Recipe/CManualShiftOffsetState.cs:27–30](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L27-L30)
+[Drilling.Common/Recipe/CManualShiftOffsetState.cs:27–30](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L27-L30)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -156,7 +156,7 @@
 
 ### GetAccessorDeclaration `get_IsPending` · L29–29
 
-[Drilling.Common/Recipe/CManualShiftOffsetState.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L29-L29)
+[Drilling.Common/Recipe/CManualShiftOffsetState.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L29-L29)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -187,7 +187,7 @@ flowchart TD
 
 ### MethodDeclaration `GetTotal` · L32–39
 
-[Drilling.Common/Recipe/CManualShiftOffsetState.cs:32–39](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L32-L39)
+[Drilling.Common/Recipe/CManualShiftOffsetState.cs:32–39](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L32-L39)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -236,7 +236,7 @@ flowchart TD
 
 ### MethodDeclaration `Preview` · L42–46
 
-[Drilling.Common/Recipe/CManualShiftOffsetState.cs:42–46](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L42-L46)
+[Drilling.Common/Recipe/CManualShiftOffsetState.cs:42–46](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L42-L46)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -264,7 +264,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:1842–1842](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/CRootView.cs#L1842-L1842) | _manualShiftOffsets.Preview | False |
+| [Drilling.UI/CRootView.cs:1849–1849](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1849-L1849) | _manualShiftOffsets.Preview | False |
 
 호출하는 대상과 해석 범위:
 
@@ -293,7 +293,7 @@ flowchart TD
 
 ### MethodDeclaration `Begin` · L48–59
 
-[Drilling.Common/Recipe/CManualShiftOffsetState.cs:48–59](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L48-L59)
+[Drilling.Common/Recipe/CManualShiftOffsetState.cs:48–59](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L48-L59)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -315,8 +315,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:1849–1849](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/CRootView.cs#L1849-L1849) | _manualShiftOffsets.Begin | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:198–198](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuManual.cs#L198-L198) | fallbackShiftState.Begin | False |
+| [Drilling.UI/CRootView.cs:1856–1856](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1856-L1856) | _manualShiftOffsets.Begin | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:198–198](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L198-L198) | fallbackShiftState.Begin | False |
 
 호출하는 대상과 해석 범위:
 
@@ -356,7 +356,7 @@ flowchart TD
 
 ### MethodDeclaration `Commit` · L62–73
 
-[Drilling.Common/Recipe/CManualShiftOffsetState.cs:62–73](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L62-L73)
+[Drilling.Common/Recipe/CManualShiftOffsetState.cs:62–73](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L62-L73)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -381,8 +381,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:1873–1873](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/CRootView.cs#L1873-L1873) | _manualShiftOffsets.Commit | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:202–202](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuManual.cs#L202-L202) | fallbackShiftState.Commit | False |
+| [Drilling.UI/CRootView.cs:1880–1880](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1880-L1880) | _manualShiftOffsets.Commit | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:202–202](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L202-L202) | fallbackShiftState.Commit | False |
 
 호출하는 대상과 해석 범위:
 
@@ -419,7 +419,7 @@ flowchart TD
 
 ### MethodDeclaration `Cancel` · L76–84
 
-[Drilling.Common/Recipe/CManualShiftOffsetState.cs:76–84](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L76-L84)
+[Drilling.Common/Recipe/CManualShiftOffsetState.cs:76–84](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L76-L84)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -444,9 +444,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:1856–1856](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/CRootView.cs#L1856-L1856) | _manualShiftOffsets.Cancel | False |
-| [Drilling.UI/CRootView.cs:1875–1875](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/CRootView.cs#L1875-L1875) | _manualShiftOffsets.Cancel | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:202–202](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuManual.cs#L202-L202) | fallbackShiftState.Cancel | False |
+| [Drilling.UI/CRootView.cs:1863–1863](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1863-L1863) | _manualShiftOffsets.Cancel | False |
+| [Drilling.UI/CRootView.cs:1882–1882](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1882-L1882) | _manualShiftOffsets.Cancel | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:202–202](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L202-L202) | fallbackShiftState.Cancel | False |
 
 호출하는 대상과 해석 범위:
 
@@ -480,7 +480,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateRun` · L86–96
 
-[Drilling.Common/Recipe/CManualShiftOffsetState.cs:86–96](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L86-L96)
+[Drilling.Common/Recipe/CManualShiftOffsetState.cs:86–96](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L86-L96)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -503,8 +503,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CManualShiftOffsetState.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L45-L45) | CreateRun | False |
-| [Drilling.Common/Recipe/CManualShiftOffsetState.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L55-L55) | CreateRun | False |
+| [Drilling.Common/Recipe/CManualShiftOffsetState.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L45-L45) | CreateRun | False |
+| [Drilling.Common/Recipe/CManualShiftOffsetState.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L55-L55) | CreateRun | False |
 
 호출하는 대상과 해석 범위:
 
@@ -569,7 +569,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeRecipeId` · L98–103
 
-[Drilling.Common/Recipe/CManualShiftOffsetState.cs:98–103](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L98-L103)
+[Drilling.Common/Recipe/CManualShiftOffsetState.cs:98–103](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L98-L103)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -588,8 +588,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CManualShiftOffsetState.cs:36–36](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L36-L36) | NormalizeRecipeId | False |
-| [Drilling.Common/Recipe/CManualShiftOffsetState.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L88-L88) | NormalizeRecipeId | False |
+| [Drilling.Common/Recipe/CManualShiftOffsetState.cs:36–36](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L36-L36) | NormalizeRecipeId | False |
+| [Drilling.Common/Recipe/CManualShiftOffsetState.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L88-L88) | NormalizeRecipeId | False |
 
 호출하는 대상과 해석 범위:
 
@@ -627,7 +627,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeTotal` · L105–113
 
-[Drilling.Common/Recipe/CManualShiftOffsetState.cs:105–113](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L105-L113)
+[Drilling.Common/Recipe/CManualShiftOffsetState.cs:105–113](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L105-L113)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -646,8 +646,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CManualShiftOffsetState.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L93-L93) | NormalizeTotal | False |
-| [Drilling.Common/Recipe/CManualShiftOffsetState.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L94-L94) | NormalizeTotal | False |
+| [Drilling.Common/Recipe/CManualShiftOffsetState.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L93-L93) | NormalizeTotal | False |
+| [Drilling.Common/Recipe/CManualShiftOffsetState.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L94-L94) | NormalizeTotal | False |
 
 호출하는 대상과 해석 범위:
 
@@ -697,7 +697,7 @@ flowchart TD
 
 ### MethodDeclaration `MatchesPending` · L115–125
 
-[Drilling.Common/Recipe/CManualShiftOffsetState.cs:115–125](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L115-L125)
+[Drilling.Common/Recipe/CManualShiftOffsetState.cs:115–125](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L115-L125)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -716,8 +716,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CManualShiftOffsetState.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L66-L66) | MatchesPending | False |
-| [Drilling.Common/Recipe/CManualShiftOffsetState.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L80-L80) | MatchesPending | False |
+| [Drilling.Common/Recipe/CManualShiftOffsetState.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L66-L66) | MatchesPending | False |
+| [Drilling.Common/Recipe/CManualShiftOffsetState.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L80-L80) | MatchesPending | False |
 
 호출하는 대상과 해석 범위:
 
@@ -750,7 +750,7 @@ flowchart TD
 
 ### MethodDeclaration `SameBits` · L127–127
 
-[Drilling.Common/Recipe/CManualShiftOffsetState.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L127-L127)
+[Drilling.Common/Recipe/CManualShiftOffsetState.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L127-L127)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -770,12 +770,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CManualShiftOffsetState.cs:122–122](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L122-L122) | SameBits | False |
-| [Drilling.Common/Recipe/CManualShiftOffsetState.cs:122–122](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L122-L122) | SameBits | False |
-| [Drilling.Common/Recipe/CManualShiftOffsetState.cs:123–123](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L123-L123) | SameBits | False |
-| [Drilling.Common/Recipe/CManualShiftOffsetState.cs:123–123](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L123-L123) | SameBits | False |
-| [Drilling.Common/Recipe/CManualShiftOffsetState.cs:124–124](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L124-L124) | SameBits | False |
-| [Drilling.Common/Recipe/CManualShiftOffsetState.cs:124–124](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L124-L124) | SameBits | False |
+| [Drilling.Common/Recipe/CManualShiftOffsetState.cs:122–122](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L122-L122) | SameBits | False |
+| [Drilling.Common/Recipe/CManualShiftOffsetState.cs:122–122](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L122-L122) | SameBits | False |
+| [Drilling.Common/Recipe/CManualShiftOffsetState.cs:123–123](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L123-L123) | SameBits | False |
+| [Drilling.Common/Recipe/CManualShiftOffsetState.cs:123–123](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L123-L123) | SameBits | False |
+| [Drilling.Common/Recipe/CManualShiftOffsetState.cs:124–124](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L124-L124) | SameBits | False |
+| [Drilling.Common/Recipe/CManualShiftOffsetState.cs:124–124](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CManualShiftOffsetState.cs#L124-L124) | SameBits | False |
 
 호출하는 대상과 해석 범위:
 

@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
+| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
 | 원본 SHA256 | f8609bf60eee4986e9b1128e15a705ff8dca8213160d74333f324310669078df |
 | 파일 분류 | code |
 | 원본 크기/행 | 10,740 bytes / 140 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -35,7 +35,7 @@
 
 ### MethodDeclaration `RunHardeningCases` · L8–137
 
-[tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs:8–137](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs#L8-L137)
+[tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs:8–137](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs#L8-L137)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -738,7 +738,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Write` · L34–34
 
-[tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs#L34-L34)
+[tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs#L34-L34)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -791,7 +791,7 @@ flowchart TD
 
 ### MethodDeclaration `Hash` · L139–139
 
-[tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs#L139-L139)
+[tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs#L139-L139)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

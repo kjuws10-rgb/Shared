@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
+| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
 | 원본 SHA256 | 5d6f5542ef6b1b74f29d456f3641655cef8a27eec5f16738172230d4404fb8ee |
 | 파일 분류 | code |
 | 원본 크기/행 | 8,650 bytes / 152 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -84,7 +84,7 @@
 
 ### PropertyDeclaration `RequestedDeltaAngle` · L15–15
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L15-L15)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L15-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -99,7 +99,7 @@
 
 ### PropertyDeclaration `WasClamped` · L16–16
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L16-L16)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -114,7 +114,7 @@
 
 ### PropertyDeclaration `SlopeRole` · L17–18
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:17–18](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L17-L18)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:17–18](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L17-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -136,7 +136,7 @@
 
 ### PropertyDeclaration `SlopeRoleOverride` · L19–19
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L19-L19)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L19-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -151,7 +151,7 @@
 
 ### GetAccessorDeclaration `get_SlopeRoleOverride` · L19–19
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L19-L19)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L19-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -166,7 +166,7 @@
 
 ### InitAccessorDeclaration `set_SlopeRoleOverride` · L19–19
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L19-L19)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L19-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -187,7 +187,7 @@
 
 ### PropertyDeclaration `RequestedAngle` · L27–27
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L27-L27)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L27-L27)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -202,7 +202,7 @@
 
 ### GetAccessorDeclaration `get_RequestedAngle` · L27–27
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L27-L27)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L27-L27)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -217,7 +217,7 @@
 
 ### InitAccessorDeclaration `set_RequestedAngle` · L27–27
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L27-L27)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L27-L27)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -238,7 +238,7 @@
 
 ### PropertyDeclaration `ActualAngle` · L28–28
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L28-L28)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L28-L28)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -253,7 +253,7 @@
 
 ### GetAccessorDeclaration `get_ActualAngle` · L28–28
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L28-L28)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L28-L28)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -268,7 +268,7 @@
 
 ### InitAccessorDeclaration `set_ActualAngle` · L28–28
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L28-L28)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L28-L28)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -289,7 +289,7 @@
 
 ### PropertyDeclaration `Measurement` · L29–29
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L29-L29)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L29-L29)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -304,7 +304,7 @@
 
 ### GetAccessorDeclaration `get_Measurement` · L29–29
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L29-L29)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L29-L29)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -319,7 +319,7 @@
 
 ### InitAccessorDeclaration `set_Measurement` · L29–29
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L29-L29)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L29-L29)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -340,7 +340,7 @@
 
 ### PropertyDeclaration `Decision` · L30–30
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L30-L30)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L30-L30)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -355,7 +355,7 @@
 
 ### GetAccessorDeclaration `get_Decision` · L30–30
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L30-L30)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L30-L30)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -370,7 +370,7 @@
 
 ### InitAccessorDeclaration `set_Decision` · L30–30
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L30-L30)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L30-L30)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -391,7 +391,7 @@
 
 ### PropertyDeclaration `Start` · L31–31
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L31-L31)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L31-L31)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -406,7 +406,7 @@
 
 ### GetAccessorDeclaration `get_Start` · L31–31
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L31-L31)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L31-L31)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -421,7 +421,7 @@
 
 ### InitAccessorDeclaration `set_Start` · L31–31
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L31-L31)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L31-L31)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -442,7 +442,7 @@
 
 ### PropertyDeclaration `ReferenceAngleBasis` · L32–32
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L32-L32)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L32-L32)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -457,7 +457,7 @@
 
 ### GetAccessorDeclaration `get_ReferenceAngleBasis` · L32–32
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L32-L32)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L32-L32)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -472,7 +472,7 @@
 
 ### InitAccessorDeclaration `set_ReferenceAngleBasis` · L32–32
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L32-L32)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L32-L32)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -493,7 +493,7 @@
 
 ### FieldDeclaration `SchemaVersion` · L38–38
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L38-L38)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L38-L38)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -514,7 +514,7 @@
 
 ### PropertyDeclaration `FieldNames` · L39–45
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:39–45](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L39-L45)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:39–45](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L39-L45)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -541,7 +541,7 @@
 
 ### GetAccessorDeclaration `get_FieldNames` · L39–39
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L39-L39)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L39-L39)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -556,7 +556,7 @@
 
 ### MethodDeclaration `Slope` · L47–52
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:47–52](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L47-L52)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:47–52](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L47-L52)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -576,10 +576,10 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CPowerMeasureService.cs:279–279](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureService.cs#L279-L279) | CPowerMeasureEvidence.Slope | False |
-| [Drilling.Common/Interface/CPowerMeasureService.cs:427–427](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureService.cs#L427-L427) | CPowerMeasureEvidence.Slope | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L47-L47) | CPowerMeasureEvidence.Slope | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:60–60](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L60-L60) | CPowerMeasureEvidence.Slope | False |
+| [Drilling.Common/Interface/CPowerMeasureService.cs:279–279](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureService.cs#L279-L279) | CPowerMeasureEvidence.Slope | False |
+| [Drilling.Common/Interface/CPowerMeasureService.cs:427–427](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureService.cs#L427-L427) | CPowerMeasureEvidence.Slope | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L47-L47) | CPowerMeasureEvidence.Slope | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:60–60](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L60-L60) | CPowerMeasureEvidence.Slope | False |
 
 호출하는 대상과 해석 범위:
 
@@ -612,7 +612,7 @@ flowchart TD
 
 ### PropertyDeclaration `CsvHeaders` · L55–55
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L55-L55)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L55-L55)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -627,7 +627,7 @@ flowchart TD
 
 ### MethodDeclaration `CsvValues` · L56–57
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:56–57](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L56-L57)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:56–57](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L56-L57)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -662,7 +662,7 @@ flowchart TD
 
 ### MethodDeclaration `FieldValues` · L59–84
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:59–84](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L59-L84)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:59–84](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L59-L84)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -683,8 +683,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CPowerMeasureEvidence.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L57-L57) | FieldValues | False |
-| [Drilling.Common/Interface/CPowerMeasureEvidence.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L88-L88) | FieldValues | False |
+| [Drilling.Common/Interface/CPowerMeasureEvidence.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L57-L57) | FieldValues | False |
+| [Drilling.Common/Interface/CPowerMeasureEvidence.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L88-L88) | FieldValues | False |
 
 호출하는 대상과 해석 범위:
 
@@ -743,7 +743,7 @@ flowchart TD
 
 ### MethodDeclaration `Format` · L86–93
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:86–93](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L86-L93)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:86–93](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L86-L93)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -764,7 +764,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:247–247](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureRun.cs#L247-L247) | CPowerMeasureEvidence.Format | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:247–247](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L247-L247) | CPowerMeasureEvidence.Format | False |
 
 호출하는 대상과 해석 범위:
 
@@ -797,7 +797,7 @@ flowchart TD
 
 ### MethodDeclaration `Number` · L95–95
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:95–95](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L95-L95)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:95–95](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L95-L95)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -816,7 +816,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CPowerMeasureEvidence.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L81-L81) | Number | False |
+| [Drilling.Common/Interface/CPowerMeasureEvidence.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L81-L81) | Number | False |
 
 호출하는 대상과 해석 범위:
 
@@ -834,7 +834,7 @@ flowchart TD
 
 ### FieldDeclaration `_queue` · L105–105
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L105-L105)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L105-L105)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -849,7 +849,7 @@ flowchart TD
 
 ### FieldDeclaration `_stateSink` · L106–106
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:106–106](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L106-L106)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:106–106](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L106-L106)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -864,7 +864,7 @@ flowchart TD
 
 ### FieldDeclaration `_completion` · L107–107
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:107–107](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L107-L107)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:107–107](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L107-L107)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -879,7 +879,7 @@ flowchart TD
 
 ### FieldDeclaration `_dropped` · L108–108
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L108-L108)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L108-L108)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -894,7 +894,7 @@ flowchart TD
 
 ### FieldDeclaration `_sinkFailures` · L108–108
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L108-L108)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L108-L108)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -909,7 +909,7 @@ flowchart TD
 
 ### PropertyDeclaration `DroppedCount` · L109–109
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:109–109](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L109-L109)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:109–109](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L109-L109)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -936,7 +936,7 @@ flowchart TD
 
 ### PropertyDeclaration `SinkFailureCount` · L110–110
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L110-L110)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L110-L110)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -963,7 +963,7 @@ flowchart TD
 
 ### PropertyDeclaration `DrainTimedOut` · L111–111
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L111-L111)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L111-L111)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -978,7 +978,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_DrainTimedOut` · L111–111
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L111-L111)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L111-L111)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -993,7 +993,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_DrainTimedOut` · L111–111
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L111-L111)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L111-L111)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1014,7 +1014,7 @@ flowchart TD
 
 ### ConstructorDeclaration `.ctor` · L113–132
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:113–132](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L113-L132)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:113–132](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L113-L132)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1035,7 +1035,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureRun.cs#L27-L27) | new | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L27-L27) | new | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1105,7 +1105,7 @@ flowchart TD
 
 ### MethodDeclaration `Enqueue` · L134–137
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:134–137](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L134-L137)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:134–137](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L134-L137)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1152,7 +1152,7 @@ flowchart TD
 
 ### MethodDeclaration `EnqueueState` · L139–142
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:139–142](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L139-L142)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:139–142](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L139-L142)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1172,7 +1172,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:238–238](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureRun.cs#L238-L238) | EvidenceWriter.EnqueueState | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:238–238](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L238-L238) | EvidenceWriter.EnqueueState | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1204,7 +1204,7 @@ flowchart TD
 
 ### MethodDeclaration `CompleteAsync` · L145–151
 
-[Drilling.Common/Interface/CPowerMeasureEvidence.cs:145–151](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L145-L151)
+[Drilling.Common/Interface/CPowerMeasureEvidence.cs:145–151](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureEvidence.cs#L145-L151)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1229,7 +1229,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:192–192](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureRun.cs#L192-L192) | _evidenceWriter.CompleteAsync | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:192–192](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L192-L192) | _evidenceWriter.CompleteAsync | False |
 
 호출하는 대상과 해석 범위:
 

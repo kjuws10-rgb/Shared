@@ -1,6 +1,6 @@
 # 전체 파일 목차
 
-기준 Commit `c685e8bb1d4a6561222c2760cabffde8882a1e21` · Git 추적 876개를 빠짐없이 분류했습니다.
+기준 Commit `543678f2c0c5632cfffefca3a42214eb50f93a8c` · Git 추적 879개를 빠짐없이 분류했습니다.
 
 | 파일 | 분류 | 줄 | 타입/멤버 | 문서 |
 | --- | --- | --- | --- | --- |
@@ -8,7 +8,7 @@
 | .gitignore | build_or_reference | 363 | 0/0 | [상세]&#40;files/.gitignore.md) |
 | DEBUG_COMMENT_RULES.txt | build_or_reference | 283 | 0/0 | [상세]&#40;files/DEBUG_COMMENT_RULES.txt.md) |
 | Drilling.Common/Alarm/CAlarmManager.cs | code | 730 | 16/100 | [상세]&#40;files/Drilling.Common/Alarm/CAlarmManager.cs.md) |
-| Drilling.Common/Automation/CAutomationManager.cs | code | 1824 | 17/178 | [상세]&#40;files/Drilling.Common/Automation/CAutomationManager.cs.md) |
+| Drilling.Common/Automation/CAutomationManager.cs | code | 1844 | 19/186 | [상세]&#40;files/Drilling.Common/Automation/CAutomationManager.cs.md) |
 | Drilling.Common/Automation/CAutomationStatusSnapshotService.cs | code | 544 | 7/75 | [상세]&#40;files/Drilling.Common/Automation/CAutomationStatusSnapshotService.cs.md) |
 | Drilling.Common/Automation/CScannerAxisConfiguration.cs | code | 339 | 2/21 | [상세]&#40;files/Drilling.Common/Automation/CScannerAxisConfiguration.cs.md) |
 | Drilling.Common/Correction/CAlignInterpolation.cs | code | 499 | 14/91 | [상세]&#40;files/Drilling.Common/Correction/CAlignInterpolation.cs.md) |
@@ -28,7 +28,7 @@
 | Drilling.Common/Interface/CPowerMeasureRun.cs | code | 520 | 3/66 | [상세]&#40;files/Drilling.Common/Interface/CPowerMeasureRun.cs.md) |
 | Drilling.Common/Interface/CPowerMeasureService.cs | code | 435 | 11/98 | [상세]&#40;files/Drilling.Common/Interface/CPowerMeasureService.cs.md) |
 | Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs | code | 336 | 3/25 | [상세]&#40;files/Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs.md) |
-| Drilling.Common/Interface/Melsec/CMelsec.cs | code | 3396 | 23/415 | [상세]&#40;files/Drilling.Common/Interface/Melsec/CMelsec.cs.md) |
+| Drilling.Common/Interface/Melsec/CMelsec.cs | code | 3513 | 23/426 | [상세]&#40;files/Drilling.Common/Interface/Melsec/CMelsec.cs.md) |
 | Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs | code | 157 | 4/17 | [상세]&#40;files/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs.md) |
 | Drilling.Common/Interface/PicoMotor/CPicoMotor.cs | code | 1028 | 6/125 | [상세]&#40;files/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs.md) |
 | Drilling.Common/Interface/PicoMotor/Sdk/CmdLib.dll | binary_reference | 0 | 0/0 | [상세]&#40;files/Drilling.Common/Interface/PicoMotor/Sdk/CmdLib.dll.md) |
@@ -50,7 +50,7 @@
 | Drilling.Common/Managers/CManager.cs | code | 785 | 15/124 | [상세]&#40;files/Drilling.Common/Managers/CManager.cs.md) |
 | Drilling.Common/Managers/CManualMofShiftOffset.cs | code | 71 | 1/9 | [상세]&#40;files/Drilling.Common/Managers/CManualMofShiftOffset.cs.md) |
 | Drilling.Common/Managers/CRecipeManager.cs | code | 454 | 11/60 | [상세]&#40;files/Drilling.Common/Managers/CRecipeManager.cs.md) |
-| Drilling.Common/Managers/CSettingManager.cs | code | 292 | 8/62 | [상세]&#40;files/Drilling.Common/Managers/CSettingManager.cs.md) |
+| Drilling.Common/Managers/CSettingManager.cs | code | 299 | 8/63 | [상세]&#40;files/Drilling.Common/Managers/CSettingManager.cs.md) |
 | Drilling.Common/Managers/CTiltOperationPassword.cs | code | 10 | 1/3 | [상세]&#40;files/Drilling.Common/Managers/CTiltOperationPassword.cs.md) |
 | Drilling.Common/Motion/A3200/CA3200Motion.cs | code | 19 | 1/2 | [상세]&#40;files/Drilling.Common/Motion/A3200/CA3200Motion.cs.md) |
 | Drilling.Common/Motion/ACS/ACS.SPiiPlusNET7.dll | binary_reference | 0 | 0/0 | [상세]&#40;files/Drilling.Common/Motion/ACS/ACS.SPiiPlusNET7.dll.md) |
@@ -110,7 +110,7 @@
 | Drilling.UI/CApp.xaml.cs | code | 301 | 3/35 | [상세]&#40;files/Drilling.UI/CApp.xaml.cs.md) |
 | Drilling.UI/CAppStartup.cs | code | 214 | 1/12 | [상세]&#40;files/Drilling.UI/CAppStartup.cs.md) |
 | Drilling.UI/CPreviewCoordinateBehavior.cs | code | 161 | 1/31 | [상세]&#40;files/Drilling.UI/CPreviewCoordinateBehavior.cs.md) |
-| Drilling.UI/CRootView.cs | code | 3472 | 5/370 | [상세]&#40;files/Drilling.UI/CRootView.cs.md) |
+| Drilling.UI/CRootView.cs | code | 3482 | 5/370 | [상세]&#40;files/Drilling.UI/CRootView.cs.md) |
 | Drilling.UI/CRootView.xaml | code | 403 | 0/0 | [상세]&#40;files/Drilling.UI/CRootView.xaml.md) |
 | Drilling.UI/CSignalBlink.cs | code | 43 | 1/10 | [상세]&#40;files/Drilling.UI/CSignalBlink.cs.md) |
 | Drilling.UI/CStartupProgress.cs | code | 101 | 2/26 | [상세]&#40;files/Drilling.UI/CStartupProgress.cs.md) |
@@ -142,10 +142,11 @@
 | Drilling.UI/Menu/Menus/CMenuCorrection.SampleOffsetHistory.cs | code | 52 | 1/1 | [상세]&#40;files/Drilling.UI/Menu/Menus/CMenuCorrection.SampleOffsetHistory.cs.md) |
 | Drilling.UI/Menu/Menus/CMenuCorrection.cs | code | 8764 | 53/1581 | [상세]&#40;files/Drilling.UI/Menu/Menus/CMenuCorrection.cs.md) |
 | Drilling.UI/Menu/Menus/CMenuMain.cs | code | 4408 | 49/910 | [상세]&#40;files/Drilling.UI/Menu/Menus/CMenuMain.cs.md) |
-| Drilling.UI/Menu/Menus/CMenuManual.cs | code | 8830 | 43/1270 | [상세]&#40;files/Drilling.UI/Menu/Menus/CMenuManual.cs.md) |
+| Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs | code | 187 | 3/16 | [상세]&#40;files/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs.md) |
+| Drilling.UI/Menu/Menus/CMenuManual.cs | code | 8855 | 43/1277 | [상세]&#40;files/Drilling.UI/Menu/Menus/CMenuManual.cs.md) |
 | Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs | code | 115 | 2/13 | [상세]&#40;files/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs.md) |
 | Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs | code | 140 | 1/19 | [상세]&#40;files/Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs.md) |
-| Drilling.UI/Menu/Menus/CMenuMonitor.cs | code | 8226 | 41/1069 | [상세]&#40;files/Drilling.UI/Menu/Menus/CMenuMonitor.cs.md) |
+| Drilling.UI/Menu/Menus/CMenuMonitor.cs | code | 8304 | 41/1074 | [상세]&#40;files/Drilling.UI/Menu/Menus/CMenuMonitor.cs.md) |
 | Drilling.UI/Menu/Menus/CMenuPm.cs | code | 190 | 3/37 | [상세]&#40;files/Drilling.UI/Menu/Menus/CMenuPm.cs.md) |
 | Drilling.UI/Menu/Menus/CMenuRecipe.cs | code | 4895 | 28/816 | [상세]&#40;files/Drilling.UI/Menu/Menus/CMenuRecipe.cs.md) |
 | Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs | code | 268 | 1/22 | [상세]&#40;files/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs.md) |
@@ -155,7 +156,7 @@
 | Drilling.UI/Menu/Menus/CMenuReview.cs | code | 6183 | 22/823 | [상세]&#40;files/Drilling.UI/Menu/Menus/CMenuReview.cs.md) |
 | Drilling.UI/Menu/Menus/CMenuSetting.cs | code | 1727 | 8/330 | [상세]&#40;files/Drilling.UI/Menu/Menus/CMenuSetting.cs.md) |
 | Drilling.UI/Menu/Menus/CMonitorLogViewerPanel.cs | code | 252 | 2/77 | [상세]&#40;files/Drilling.UI/Menu/Menus/CMonitorLogViewerPanel.cs.md) |
-| Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs | code | 488 | 4/66 | [상세]&#40;files/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs.md) |
+| Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs | code | 492 | 4/67 | [상세]&#40;files/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs.md) |
 | Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs | code | 669 | 1/44 | [상세]&#40;files/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs.md) |
 | Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs | code | 1873 | 5/52 | [상세]&#40;files/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs.md) |
 | Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs | code | 55 | 1/10 | [상세]&#40;files/Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs.md) |
@@ -194,6 +195,8 @@
 | Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs | code | 443 | 3/84 | [상세]&#40;files/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs.md) |
 | Drilling.UI/Popup/CMofDisableDialog.xaml | code | 47 | 0/0 | [상세]&#40;files/Drilling.UI/Popup/CMofDisableDialog.xaml.md) |
 | Drilling.UI/Popup/CMofDisableDialog.xaml.cs | code | 55 | 2/13 | [상세]&#40;files/Drilling.UI/Popup/CMofDisableDialog.xaml.cs.md) |
+| Drilling.UI/Popup/CMotionAuxZeroProgressDialog.xaml | code | 22 | 0/0 | [상세]&#40;files/Drilling.UI/Popup/CMotionAuxZeroProgressDialog.xaml.md) |
+| Drilling.UI/Popup/CMotionAuxZeroProgressDialog.xaml.cs | code | 46 | 1/5 | [상세]&#40;files/Drilling.UI/Popup/CMotionAuxZeroProgressDialog.xaml.cs.md) |
 | Drilling.UI/Popup/COffsetApplyProgressDialog.xaml | code | 19 | 0/0 | [상세]&#40;files/Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.md) |
 | Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs | code | 53 | 1/8 | [상세]&#40;files/Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs.md) |
 | Drilling.UI/Popup/CPasswordInputDialog.xaml | code | 56 | 0/0 | [상세]&#40;files/Drilling.UI/Popup/CPasswordInputDialog.xaml.md) |
@@ -266,7 +269,7 @@
 | Drilling.UI/Views/CManualPowerMeasureView.xaml.cs | code | 61 | 1/5 | [상세]&#40;files/Drilling.UI/Views/CManualPowerMeasureView.xaml.cs.md) |
 | Drilling.UI/Views/CManualPowerStageView.xaml | code | 199 | 0/0 | [상세]&#40;files/Drilling.UI/Views/CManualPowerStageView.xaml.md) |
 | Drilling.UI/Views/CManualPowerStageView.xaml.cs | code | 189 | 1/32 | [상세]&#40;files/Drilling.UI/Views/CManualPowerStageView.xaml.cs.md) |
-| Drilling.UI/Views/CManualView.xaml | code | 1759 | 0/0 | [상세]&#40;files/Drilling.UI/Views/CManualView.xaml.md) |
+| Drilling.UI/Views/CManualView.xaml | code | 1774 | 0/0 | [상세]&#40;files/Drilling.UI/Views/CManualView.xaml.md) |
 | Drilling.UI/Views/CManualView.xaml.cs | code | 154 | 1/18 | [상세]&#40;files/Drilling.UI/Views/CManualView.xaml.cs.md) |
 | Drilling.UI/Views/CMonitorLogViewerView.xaml | code | 107 | 0/0 | [상세]&#40;files/Drilling.UI/Views/CMonitorLogViewerView.xaml.md) |
 | Drilling.UI/Views/CMonitorLogViewerView.xaml.cs | code | 37 | 1/8 | [상세]&#40;files/Drilling.UI/Views/CMonitorLogViewerView.xaml.cs.md) |

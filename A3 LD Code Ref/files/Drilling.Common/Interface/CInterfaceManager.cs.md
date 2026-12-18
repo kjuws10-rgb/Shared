@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
+| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
 | 원본 SHA256 | 64c4b80486ce564d220c6e16a02f2543b73b28fa5b6608273c78d2b452c4fae0 |
 | 파일 분류 | code |
 | 원본 크기/행 | 178,939 bytes / 3,754 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -481,7 +481,7 @@
 
 ### FieldDeclaration `AttenuatorSoftwareLimitMessagePrefix` · L19–19
 
-[Drilling.Common/Interface/CInterfaceManager.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L19-L19)
+[Drilling.Common/Interface/CInterfaceManager.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L19-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -502,7 +502,7 @@
 
 ### FieldDeclaration `_attenuatorMoveLocks` · L20–20
 
-[Drilling.Common/Interface/CInterfaceManager.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L20-L20)
+[Drilling.Common/Interface/CInterfaceManager.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L20-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -530,7 +530,7 @@
 
 ### FieldDeclaration `_attenuatorLimitSettings` · L21–21
 
-[Drilling.Common/Interface/CInterfaceManager.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L21-L21)
+[Drilling.Common/Interface/CInterfaceManager.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L21-L21)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -545,7 +545,7 @@
 
 ### FieldDeclaration `_visionLineCapacity` · L22–22
 
-[Drilling.Common/Interface/CInterfaceManager.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L22-L22)
+[Drilling.Common/Interface/CInterfaceManager.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L22-L22)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -560,7 +560,7 @@
 
 ### FieldDeclaration `_visionCountLimitAlarm` · L23–23
 
-[Drilling.Common/Interface/CInterfaceManager.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L23-L23)
+[Drilling.Common/Interface/CInterfaceManager.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L23-L23)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -575,7 +575,7 @@
 
 ### FieldDeclaration `_automationAxisValidator` · L24–24
 
-[Drilling.Common/Interface/CInterfaceManager.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L24-L24)
+[Drilling.Common/Interface/CInterfaceManager.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L24-L24)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -590,7 +590,7 @@
 
 ### FieldDeclaration `_devices` · L25–25
 
-[Drilling.Common/Interface/CInterfaceManager.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L25-L25)
+[Drilling.Common/Interface/CInterfaceManager.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L25-L25)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -618,7 +618,7 @@
 
 ### FieldDeclaration `_logManager` · L26–26
 
-[Drilling.Common/Interface/CInterfaceManager.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L26-L26)
+[Drilling.Common/Interface/CInterfaceManager.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L26-L26)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -633,7 +633,7 @@
 
 ### FieldDeclaration `_betFile` · L27–27
 
-[Drilling.Common/Interface/CInterfaceManager.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L27-L27)
+[Drilling.Common/Interface/CInterfaceManager.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L27-L27)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -648,7 +648,7 @@
 
 ### FieldDeclaration `_melsec` · L28–28
 
-[Drilling.Common/Interface/CInterfaceManager.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L28-L28)
+[Drilling.Common/Interface/CInterfaceManager.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L28-L28)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -663,7 +663,7 @@
 
 ### FieldDeclaration `_picoMotorService` · L29–29
 
-[Drilling.Common/Interface/CInterfaceManager.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L29-L29)
+[Drilling.Common/Interface/CInterfaceManager.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L29-L29)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -691,7 +691,7 @@
 
 ### FieldDeclaration `_simulationMode` · L30–30
 
-[Drilling.Common/Interface/CInterfaceManager.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L30-L30)
+[Drilling.Common/Interface/CInterfaceManager.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L30-L30)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -706,7 +706,7 @@
 
 ### EventFieldDeclaration `MessageReceived` · L31–31
 
-[Drilling.Common/Interface/CInterfaceManager.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L31-L31)
+[Drilling.Common/Interface/CInterfaceManager.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L31-L31)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -721,7 +721,7 @@
 
 ### EventFieldDeclaration `ProtocolTrace` · L32–32
 
-[Drilling.Common/Interface/CInterfaceManager.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L32-L32)
+[Drilling.Common/Interface/CInterfaceManager.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L32-L32)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -736,7 +736,7 @@
 
 ### FieldDeclaration `_laserOnHeads` · L33–33
 
-[Drilling.Common/Interface/CInterfaceManager.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L33-L33)
+[Drilling.Common/Interface/CInterfaceManager.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L33-L33)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -757,7 +757,7 @@
 
 ### FieldDeclaration `_talonStatuses` · L34–34
 
-[Drilling.Common/Interface/CInterfaceManager.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L34-L34)
+[Drilling.Common/Interface/CInterfaceManager.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L34-L34)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -785,7 +785,7 @@
 
 ### FieldDeclaration `_attenuatorStatuses` · L35–35
 
-[Drilling.Common/Interface/CInterfaceManager.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L35-L35)
+[Drilling.Common/Interface/CInterfaceManager.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L35-L35)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -806,7 +806,7 @@
 
 ### FieldDeclaration `_attenuatorStatusLock` · L36–36
 
-[Drilling.Common/Interface/CInterfaceManager.cs:36–36](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L36-L36)
+[Drilling.Common/Interface/CInterfaceManager.cs:36–36](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L36-L36)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -834,7 +834,7 @@
 
 ### FieldDeclaration `_betStatuses` · L37–37
 
-[Drilling.Common/Interface/CInterfaceManager.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L37-L37)
+[Drilling.Common/Interface/CInterfaceManager.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L37-L37)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -862,7 +862,7 @@
 
 ### FieldDeclaration `_powerMeterStatuses` · L38–38
 
-[Drilling.Common/Interface/CInterfaceManager.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L38-L38)
+[Drilling.Common/Interface/CInterfaceManager.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L38-L38)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -890,7 +890,7 @@
 
 ### FieldDeclaration `_powerMeterSimulationAttenuators` · L39–39
 
-[Drilling.Common/Interface/CInterfaceManager.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L39-L39)
+[Drilling.Common/Interface/CInterfaceManager.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L39-L39)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -911,7 +911,7 @@
 
 ### FieldDeclaration `_reloadLock` · L40–40
 
-[Drilling.Common/Interface/CInterfaceManager.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L40-L40)
+[Drilling.Common/Interface/CInterfaceManager.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L40-L40)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -939,7 +939,7 @@
 
 ### FieldDeclaration `_stageMotionSimulations` · L41–41
 
-[Drilling.Common/Interface/CInterfaceManager.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L41-L41)
+[Drilling.Common/Interface/CInterfaceManager.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L41-L41)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -967,7 +967,7 @@
 
 ### ConstructorDeclaration `.ctor` · L44–82
 
-[Drilling.Common/Interface/CInterfaceManager.cs:44–82](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L44-L82)
+[Drilling.Common/Interface/CInterfaceManager.cs:44–82](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L44-L82)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -990,13 +990,13 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CManager.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Managers/CManager.cs#L92-L92) | new CInterfaceManager | False |
+| [Drilling.Common/Managers/CManager.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CManager.cs#L92-L92) | new CInterfaceManager | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 55 | new CMelsec | resolved | Drilling.Common.Interface.CMelsec.CMelsec(Drilling.Common.Interface.CInterfaceManager, Drilling.Common.Log.CLogManager?, System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_MELSEC_MAP_DATA>?, Drilling.Common.Interface.CMelsecNetApi?) · Drilling.Common/Interface/Melsec/CMelsec.cs:66 |
+| 55 | new CMelsec | resolved | Drilling.Common.Interface.CMelsec.CMelsec(Drilling.Common.Interface.CInterfaceManager, Drilling.Common.Log.CLogManager?, System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_MELSEC_MAP_DATA>?, Drilling.Common.Interface.CMelsecNetApi?) · Drilling.Common/Interface/Melsec/CMelsec.cs:67 |
 | 56 | new CStageReviewSequences | resolved | Drilling.Common.Station.CStageReviewSequences.CStageReviewSequences(Drilling.Common.Interface.CInterfaceManager, System.TimeSpan?) · Drilling.Common/Station/CStageReviewSequences.cs:11 |
 | 57 | new CAttenuatorStatusSnapshotService | resolved | Drilling.Common.Interface.CAttenuatorStatusSnapshotService.CAttenuatorStatusSnapshotService(System.Func<System.Collections.Generic.IReadOnlyList<int>>, System.Func<int, bool>, System.Func<int, Drilling.Common.Interface.EN_ATTENUATOR_COMMAND, System.Threading.CancellationToken, System.Threading.Tasks.Task<string>>, System.Func<int, Drilling.Common.Interface.ST_ATTENUATOR_STATUS>?, System.TimeSpan?, System.TimeSpan?, bool) · Drilling.Common/Interface/CInterfaceManager.cs:2605 |
 | 58 | GetInterfaceList(EN_EQP_MODULE.Attenuator).Select(data => data.Number).ToArray | resolved | int[] System.Collections.Generic.IEnumerable<int>.ToArray<int>() |
@@ -1088,7 +1088,7 @@ flowchart TD
 
 ### PropertyDeclaration `AttenuatorSnapshots` · L86–86
 
-[Drilling.Common/Interface/CInterfaceManager.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L86-L86)
+[Drilling.Common/Interface/CInterfaceManager.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L86-L86)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1103,7 +1103,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_AttenuatorSnapshots` · L86–86
 
-[Drilling.Common/Interface/CInterfaceManager.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L86-L86)
+[Drilling.Common/Interface/CInterfaceManager.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L86-L86)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1118,7 +1118,7 @@ flowchart TD
 
 ### PropertyDeclaration `StageReviewSequences` · L87–87
 
-[Drilling.Common/Interface/CInterfaceManager.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L87-L87)
+[Drilling.Common/Interface/CInterfaceManager.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L87-L87)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1133,7 +1133,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_StageReviewSequences` · L87–87
 
-[Drilling.Common/Interface/CInterfaceManager.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L87-L87)
+[Drilling.Common/Interface/CInterfaceManager.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L87-L87)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1148,7 +1148,7 @@ flowchart TD
 
 ### PropertyDeclaration `OpticSnapshots` · L88–88
 
-[Drilling.Common/Interface/CInterfaceManager.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L88-L88)
+[Drilling.Common/Interface/CInterfaceManager.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L88-L88)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1163,7 +1163,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_OpticSnapshots` · L88–88
 
-[Drilling.Common/Interface/CInterfaceManager.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L88-L88)
+[Drilling.Common/Interface/CInterfaceManager.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L88-L88)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1178,7 +1178,7 @@ flowchart TD
 
 ### MethodDeclaration `ConfigureVisionLineProtocol` · L90–98
 
-[Drilling.Common/Interface/CInterfaceManager.cs:90–98](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L90-L98)
+[Drilling.Common/Interface/CInterfaceManager.cs:90–98](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L90-L98)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1198,7 +1198,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CManager.cs:101–102](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Managers/CManager.cs#L101-L102) | _interfaceManager.ConfigureVisionLineProtocol | False |
+| [Drilling.Common/Managers/CManager.cs:101–102](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CManager.cs#L101-L102) | _interfaceManager.ConfigureVisionLineProtocol | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1235,7 +1235,7 @@ flowchart TD
 
 ### MethodDeclaration `ConfigureAutomationAxisValidation` · L100–105
 
-[Drilling.Common/Interface/CInterfaceManager.cs:100–105](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L100-L105)
+[Drilling.Common/Interface/CInterfaceManager.cs:100–105](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L100-L105)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1254,7 +1254,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CManager.cs:103–104](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Managers/CManager.cs#L103-L104) | _interfaceManager.ConfigureAutomationAxisValidation | False |
+| [Drilling.Common/Managers/CManager.cs:103–104](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CManager.cs#L103-L104) | _interfaceManager.ConfigureAutomationAxisValidation | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1283,7 +1283,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsSimulation` · L107–118
 
-[Drilling.Common/Interface/CInterfaceManager.cs:107–118](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L107-L118)
+[Drilling.Common/Interface/CInterfaceManager.cs:107–118](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L107-L118)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1298,7 +1298,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsSimulation` · L109–117
 
-[Drilling.Common/Interface/CInterfaceManager.cs:109–117](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L109-L117)
+[Drilling.Common/Interface/CInterfaceManager.cs:109–117](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L109-L117)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1327,7 +1327,7 @@ flowchart TD
 
 ### LocalFunctionStatement `IsIsSimulation` · L111–114
 
-[Drilling.Common/Interface/CInterfaceManager.cs:111–114](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L111-L114)
+[Drilling.Common/Interface/CInterfaceManager.cs:111–114](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L111-L114)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1354,7 +1354,7 @@ flowchart TD
 
 ### PropertyDeclaration `Devices` · L120–126
 
-[Drilling.Common/Interface/CInterfaceManager.cs:120–126](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L120-L126)
+[Drilling.Common/Interface/CInterfaceManager.cs:120–126](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L120-L126)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1369,7 +1369,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Devices` · L122–125
 
-[Drilling.Common/Interface/CInterfaceManager.cs:122–125](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L122-L125)
+[Drilling.Common/Interface/CInterfaceManager.cs:122–125](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L122-L125)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1397,7 +1397,7 @@ flowchart TD
 
 ### PropertyDeclaration `Melsec` · L128–134
 
-[Drilling.Common/Interface/CInterfaceManager.cs:128–134](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L128-L134)
+[Drilling.Common/Interface/CInterfaceManager.cs:128–134](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L128-L134)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1412,7 +1412,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Melsec` · L130–133
 
-[Drilling.Common/Interface/CInterfaceManager.cs:130–133](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L130-L133)
+[Drilling.Common/Interface/CInterfaceManager.cs:130–133](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L130-L133)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1433,7 +1433,7 @@ flowchart TD
 
 ### MethodDeclaration `SetSimulationMode` · L136–165
 
-[Drilling.Common/Interface/CInterfaceManager.cs:136–165](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L136-L165)
+[Drilling.Common/Interface/CInterfaceManager.cs:136–165](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L136-L165)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1453,7 +1453,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CManager.cs:201–201](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Managers/CManager.cs#L201-L201) | _interfaceManager.SetSimulationMode | False |
+| [Drilling.Common/Managers/CManager.cs:201–201](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CManager.cs#L201-L201) | _interfaceManager.SetSimulationMode | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1462,10 +1462,10 @@ flowchart TD
 | 138 | AttenuatorSnapshots.StopAsync | resolved | System.Threading.Tasks.Task Drilling.Common.Interface.CAttenuatorStatusSnapshotService.StopAsync(System.Threading.CancellationToken) · Drilling.Common/Interface/CInterfaceManager.cs:2663 |
 | 139 | OpticSnapshots.StopAsync | resolved | System.Threading.Tasks.Task Drilling.Common.Interface.COpticStatusSnapshotService.StopAsync() · Drilling.Common/Interface/CInterfaceManager.cs:3559 |
 | 145 | _devices.Values.Any | resolved | bool System.Collections.Generic.IEnumerable<Drilling.Common.Interface.CInterfaceDevice>.Any<Drilling.Common.Interface.CInterfaceDevice>(System.Func<Drilling.Common.Interface.CInterfaceDevice, bool>) |
-| 148 | _melsec.DeInitialize | resolved | void Drilling.Common.Interface.CMelsec.DeInitialize() · Drilling.Common/Interface/Melsec/CMelsec.cs:157 |
+| 148 | _melsec.DeInitialize | resolved | void Drilling.Common.Interface.CMelsec.DeInitialize() · Drilling.Common/Interface/Melsec/CMelsec.cs:158 |
 | 154 | cancellationToken.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
 | 155 | device.SetSimulationMode | resolved | System.Threading.Tasks.Task Drilling.Common.Interface.CInterfaceDevice.SetSimulationMode(bool, System.Threading.CancellationToken) · Drilling.Common/Interface/CInterfaceManager.cs:3176 |
-| 160 | _melsec.Initialize | resolved | void Drilling.Common.Interface.CMelsec.Initialize() · Drilling.Common/Interface/Melsec/CMelsec.cs:142 |
+| 160 | _melsec.Initialize | resolved | void Drilling.Common.Interface.CMelsec.Initialize() · Drilling.Common/Interface/Melsec/CMelsec.cs:143 |
 | 163 | AttenuatorSnapshots.Start | resolved | void Drilling.Common.Interface.CAttenuatorStatusSnapshotService.Start() · Drilling.Common/Interface/CInterfaceManager.cs:2647 |
 | 164 | OpticSnapshots.Start | resolved | void Drilling.Common.Interface.COpticStatusSnapshotService.Start() · Drilling.Common/Interface/CInterfaceManager.cs:3541 |
 
@@ -1509,7 +1509,7 @@ flowchart TD
 
 ### LocalFunctionStatement `IsMelsecDevice` · L140–143
 
-[Drilling.Common/Interface/CInterfaceManager.cs:140–143](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L140-L143)
+[Drilling.Common/Interface/CInterfaceManager.cs:140–143](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L140-L143)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1536,7 +1536,7 @@ flowchart TD
 
 ### MethodDeclaration `Register` · L167–176
 
-[Drilling.Common/Interface/CInterfaceManager.cs:167–176](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L167-L176)
+[Drilling.Common/Interface/CInterfaceManager.cs:167–176](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L167-L176)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1555,7 +1555,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CManager.cs:495–495](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Managers/CManager.cs#L495-L495) | _interfaceManager.Register | False |
+| [Drilling.Common/Managers/CManager.cs:495–495](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CManager.cs#L495-L495) | _interfaceManager.Register | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1595,7 +1595,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateDevice` · L178–193
 
-[Drilling.Common/Interface/CInterfaceManager.cs:178–193](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L178-L193)
+[Drilling.Common/Interface/CInterfaceManager.cs:178–193](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L178-L193)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1614,8 +1614,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:175–175](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L175-L175) | CreateDevice | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2145–2145](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2145-L2145) | CreateDevice | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:175–175](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L175-L175) | CreateDevice | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2145–2145](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2145-L2145) | CreateDevice | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1660,7 +1660,7 @@ flowchart TD
 
 ### MethodDeclaration `Initialize` · L195–198
 
-[Drilling.Common/Interface/CInterfaceManager.cs:195–198](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L195-L198)
+[Drilling.Common/Interface/CInterfaceManager.cs:195–198](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L195-L198)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1679,7 +1679,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CManager.cs:214–214](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Managers/CManager.cs#L214-L214) | _interfaceManager.Initialize | False |
+| [Drilling.Common/Managers/CManager.cs:214–214](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CManager.cs#L214-L214) | _interfaceManager.Initialize | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1698,7 +1698,7 @@ flowchart TD
 
 ### MethodDeclaration `Destroy` · L200–208
 
-[Drilling.Common/Interface/CInterfaceManager.cs:200–208](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L200-L208)
+[Drilling.Common/Interface/CInterfaceManager.cs:200–208](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L200-L208)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1717,7 +1717,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CManager.cs:242–242](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Managers/CManager.cs#L242-L242) | _interfaceManager.Destroy | False |
+| [Drilling.Common/Managers/CManager.cs:242–242](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CManager.cs#L242-L242) | _interfaceManager.Destroy | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1748,7 +1748,7 @@ flowchart TD
 
 ### MethodDeclaration `Connect` · L210–247
 
-[Drilling.Common/Interface/CInterfaceManager.cs:210–247](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L210-L247)
+[Drilling.Common/Interface/CInterfaceManager.cs:210–247](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L210-L247)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1768,8 +1768,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:197–197](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L197-L197) | Connect | False |
-| [Drilling.Common/Managers/CManager.cs:313–313](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Managers/CManager.cs#L313-L313) | _interfaceManager.Connect | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:197–197](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L197-L197) | Connect | False |
+| [Drilling.Common/Managers/CManager.cs:313–313](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CManager.cs#L313-L313) | _interfaceManager.Connect | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1831,7 +1831,7 @@ flowchart TD
 
 ### MethodDeclaration `Disconnect` · L249–272
 
-[Drilling.Common/Interface/CInterfaceManager.cs:249–272](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L249-L272)
+[Drilling.Common/Interface/CInterfaceManager.cs:249–272](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L249-L272)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1850,8 +1850,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:202–202](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L202-L202) | Disconnect | False |
-| [Drilling.Common/Managers/CManager.cs:318–318](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Managers/CManager.cs#L318-L318) | _interfaceManager.Disconnect | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:202–202](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L202-L202) | Disconnect | False |
+| [Drilling.Common/Managers/CManager.cs:318–318](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CManager.cs#L318-L318) | _interfaceManager.Disconnect | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1863,7 +1863,7 @@ flowchart TD
 | 259 | DisconnectMelsecDevice | resolved | void Drilling.Common.Interface.CInterfaceManager.DisconnectMelsecDevice(Drilling.Common.Interface.CInterfaceDevice, System.Threading.CancellationToken) · Drilling.Common/Interface/CInterfaceManager.cs:696 |
 | 263 | device.Disconnect | resolved | System.Threading.Tasks.Task Drilling.Common.Interface.CInterfaceDevice.Disconnect(System.Threading.CancellationToken) · Drilling.Common/Interface/CInterfaceManager.cs:3230 |
 | 266 | WriteConnectionLog | resolved | void Drilling.Common.Interface.CInterfaceManager.WriteConnectionLog(string, Drilling.Common.Interface.CInterfaceDevice, Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CInterfaceManager.cs:772 |
-| 269 | _melsec.DeInitialize | resolved | void Drilling.Common.Interface.CMelsec.DeInitialize() · Drilling.Common/Interface/Melsec/CMelsec.cs:157 |
+| 269 | _melsec.DeInitialize | resolved | void Drilling.Common.Interface.CMelsec.DeInitialize() · Drilling.Common/Interface/Melsec/CMelsec.cs:158 |
 | 270 | _picoMotorService.DisconnectAll | resolved | void Drilling.Common.Interface.CPicoMotorService.DisconnectAll() · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:781 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
@@ -1905,7 +1905,7 @@ flowchart TD
 
 ### MethodDeclaration `ConnectOfflineInterfaces` · L274–325
 
-[Drilling.Common/Interface/CInterfaceManager.cs:274–325](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L274-L325)
+[Drilling.Common/Interface/CInterfaceManager.cs:274–325](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L274-L325)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1926,7 +1926,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CSettingManager.cs:176–176](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Managers/CSettingManager.cs#L176-L176) | interfaceManager.ConnectOfflineInterfaces | False |
+| [Drilling.Common/Managers/CSettingManager.cs:183–183](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CSettingManager.cs#L183-L183) | interfaceManager.ConnectOfflineInterfaces | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2036,7 +2036,7 @@ flowchart TD
 
 ### LocalFunctionStatement `IsTarget` · L281–282
 
-[Drilling.Common/Interface/CInterfaceManager.cs:281–282](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L281-L282)
+[Drilling.Common/Interface/CInterfaceManager.cs:281–282](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L281-L282)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2055,13 +2055,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:296–296](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L296-L296) | IsTarget | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:296–296](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L296-L296) | IsTarget | False |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
 ### MethodDeclaration `Connect` · L327–339
 
-[Drilling.Common/Interface/CInterfaceManager.cs:327–339](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L327-L339)
+[Drilling.Common/Interface/CInterfaceManager.cs:327–339](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L327-L339)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2083,12 +2083,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Automation/CAutomationManager.cs:50–50](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CAutomationManager.cs#L50-L50) | _interfaceManager.Connect | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:304–304](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L304-L304) | Connect | False |
-| [Drilling.Common/Managers/CSettingManager.cs:171–171](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Managers/CSettingManager.cs#L171-L171) | interfaceManager.Connect | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1456–1456](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/CMotionManager.cs#L1456-L1456) | _interfaceManager.Connect | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1586–1586](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/CMotionManager.cs#L1586-L1586) | _interfaceManager.Connect | False |
-| [Drilling.Common/Station/CStageReviewSequences.cs:480–480](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Station/CStageReviewSequences.cs#L480-L480) | _interfaces.Connect | False |
+| [Drilling.Common/Automation/CAutomationManager.cs:50–50](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Automation/CAutomationManager.cs#L50-L50) | _interfaceManager.Connect | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:304–304](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L304-L304) | Connect | False |
+| [Drilling.Common/Managers/CSettingManager.cs:178–178](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CSettingManager.cs#L178-L178) | interfaceManager.Connect | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1456–1456](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/CMotionManager.cs#L1456-L1456) | _interfaceManager.Connect | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1586–1586](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/CMotionManager.cs#L1586-L1586) | _interfaceManager.Connect | False |
+| [Drilling.Common/Station/CStageReviewSequences.cs:480–480](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStageReviewSequences.cs#L480-L480) | _interfaces.Connect | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2129,7 +2129,7 @@ flowchart TD
 
 ### MethodDeclaration `Disconnect` · L341–355
 
-[Drilling.Common/Interface/CInterfaceManager.cs:341–355](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L341-L355)
+[Drilling.Common/Interface/CInterfaceManager.cs:341–355](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L341-L355)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2150,9 +2150,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Automation/CAutomationManager.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CAutomationManager.cs#L55-L55) | _interfaceManager.Disconnect | False |
-| [Drilling.Common/Managers/CSettingManager.cs:180–180](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Managers/CSettingManager.cs#L180-L180) | interfaceManager.Disconnect | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1471–1471](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/CMotionManager.cs#L1471-L1471) | _interfaceManager.Disconnect | False |
+| [Drilling.Common/Automation/CAutomationManager.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Automation/CAutomationManager.cs#L55-L55) | _interfaceManager.Disconnect | False |
+| [Drilling.Common/Managers/CSettingManager.cs:187–187](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CSettingManager.cs#L187-L187) | interfaceManager.Disconnect | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1471–1471](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/CMotionManager.cs#L1471-L1471) | _interfaceManager.Disconnect | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2200,7 +2200,7 @@ flowchart TD
 
 ### MethodDeclaration `Reconnect` · L357–383
 
-[Drilling.Common/Interface/CInterfaceManager.cs:357–383](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L357-L383)
+[Drilling.Common/Interface/CInterfaceManager.cs:357–383](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L357-L383)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2221,8 +2221,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CManager.cs:323–323](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Managers/CManager.cs#L323-L323) | _interfaceManager.Reconnect | False |
-| [Drilling.Common/Managers/CSettingManager.cs:185–185](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Managers/CSettingManager.cs#L185-L185) | interfaceManager.Reconnect | False |
+| [Drilling.Common/Managers/CManager.cs:323–323](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CManager.cs#L323-L323) | _interfaceManager.Reconnect | False |
+| [Drilling.Common/Managers/CSettingManager.cs:192–192](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CSettingManager.cs#L192-L192) | interfaceManager.Reconnect | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2285,7 +2285,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteFunction` · L385–389
 
-[Drilling.Common/Interface/CInterfaceManager.cs:385–389](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L385-L389)
+[Drilling.Common/Interface/CInterfaceManager.cs:385–389](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L385-L389)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2307,18 +2307,18 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Automation/CAutomationManager.cs:183–183](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CAutomationManager.cs#L183-L183) | _interfaceManager.ExecuteFunction | True |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1017–1017](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1017-L1017) | ExecuteFunction | True |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1199–1199](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1199-L1199) | ExecuteFunction | True |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1419–1419](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1419-L1419) | ExecuteFunction | True |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1538–1538](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1538-L1538) | ExecuteFunction | True |
-| [Drilling.Common/Motion/CMotionManager.cs:1507–1507](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/CMotionManager.cs#L1507-L1507) | _interfaceManager.ExecuteFunction | True |
-| [Drilling.Common/Motion/CMotionManager.cs:1607–1607](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/CMotionManager.cs#L1607-L1607) | _interfaceManager.ExecuteFunction | True |
-| [Drilling.Common/Review/CReviewManager.cs:2003–2003](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Review/CReviewManager.cs#L2003-L2003) | interfaceManager.ExecuteFunction | True |
-| [Drilling.Common/Review/CReviewManager.cs:2156–2156](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Review/CReviewManager.cs#L2156-L2156) | interfaceManager.ExecuteFunction | True |
-| [Drilling.Common/Review/CReviewManager.cs:3235–3235](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Review/CReviewManager.cs#L3235-L3235) | interfaceManager.ExecuteFunction | True |
-| [Drilling.Common/Station/CStationProcess.cs:640–640](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Station/CStationProcess.cs#L640-L640) | _interfaceManager.ExecuteFunction | True |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:6487–6487](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuManual.cs#L6487-L6487) | interfaceManager.ExecuteFunction | True |
+| [Drilling.Common/Automation/CAutomationManager.cs:183–183](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Automation/CAutomationManager.cs#L183-L183) | _interfaceManager.ExecuteFunction | True |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1017–1017](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1017-L1017) | ExecuteFunction | True |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1199–1199](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1199-L1199) | ExecuteFunction | True |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1419–1419](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1419-L1419) | ExecuteFunction | True |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1538–1538](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1538-L1538) | ExecuteFunction | True |
+| [Drilling.Common/Motion/CMotionManager.cs:1507–1507](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/CMotionManager.cs#L1507-L1507) | _interfaceManager.ExecuteFunction | True |
+| [Drilling.Common/Motion/CMotionManager.cs:1607–1607](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/CMotionManager.cs#L1607-L1607) | _interfaceManager.ExecuteFunction | True |
+| [Drilling.Common/Review/CReviewManager.cs:2003–2003](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Review/CReviewManager.cs#L2003-L2003) | interfaceManager.ExecuteFunction | True |
+| [Drilling.Common/Review/CReviewManager.cs:2156–2156](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Review/CReviewManager.cs#L2156-L2156) | interfaceManager.ExecuteFunction | True |
+| [Drilling.Common/Review/CReviewManager.cs:3235–3235](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Review/CReviewManager.cs#L3235-L3235) | interfaceManager.ExecuteFunction | True |
+| [Drilling.Common/Station/CStationProcess.cs:640–640](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStationProcess.cs#L640-L640) | _interfaceManager.ExecuteFunction | True |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:6496–6496](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L6496-L6496) | interfaceManager.ExecuteFunction | True |
 
 호출하는 대상과 해석 범위:
 
@@ -2342,7 +2342,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteFunctionNoLog` · L391–395
 
-[Drilling.Common/Interface/CInterfaceManager.cs:391–395](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L391-L395)
+[Drilling.Common/Interface/CInterfaceManager.cs:391–395](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L391-L395)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2364,11 +2364,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Automation/CAutomationManager.cs:183–183](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CAutomationManager.cs#L183-L183) | _interfaceManager.ExecuteFunctionNoLog | True |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1017–1017](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1017-L1017) | ExecuteFunctionNoLog | True |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1199–1199](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1199-L1199) | ExecuteFunctionNoLog | True |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1419–1419](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1419-L1419) | ExecuteFunctionNoLog | True |
-| [Drilling.Common/Motion/CMotionManager.cs:1506–1506](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/CMotionManager.cs#L1506-L1506) | _interfaceManager.ExecuteFunctionNoLog | True |
+| [Drilling.Common/Automation/CAutomationManager.cs:183–183](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Automation/CAutomationManager.cs#L183-L183) | _interfaceManager.ExecuteFunctionNoLog | True |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1017–1017](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1017-L1017) | ExecuteFunctionNoLog | True |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1199–1199](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1199-L1199) | ExecuteFunctionNoLog | True |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1419–1419](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1419-L1419) | ExecuteFunctionNoLog | True |
+| [Drilling.Common/Motion/CMotionManager.cs:1506–1506](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/CMotionManager.cs#L1506-L1506) | _interfaceManager.ExecuteFunctionNoLog | True |
 
 호출하는 대상과 해석 범위:
 
@@ -2392,7 +2392,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteFunctionWithLogText` · L397–401
 
-[Drilling.Common/Interface/CInterfaceManager.cs:397–401](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L397-L401)
+[Drilling.Common/Interface/CInterfaceManager.cs:397–401](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L397-L401)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2435,7 +2435,7 @@ flowchart TD
 
 ### MethodDeclaration `IsConnect` · L403–406
 
-[Drilling.Common/Interface/CInterfaceManager.cs:403–406](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L403-L406)
+[Drilling.Common/Interface/CInterfaceManager.cs:403–406](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L403-L406)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2455,39 +2455,39 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Automation/CAutomationManager.cs:60–60](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CAutomationManager.cs#L60-L60) | _interfaceManager.IsConnect | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L59-L59) | IsConnect | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L62-L62) | IsConnect | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L65-L65) | IsConnect | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1001–1001](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1001-L1001) | IsConnect | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1006–1006](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1006-L1006) | IsConnect | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1172–1172](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1172-L1172) | IsConnect | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1177–1177](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1177-L1177) | IsConnect | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1403–1403](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1403-L1403) | IsConnect | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1408–1408](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1408-L1408) | IsConnect | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1526–1526](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1526-L1526) | IsConnect | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1531–1531](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1531-L1531) | IsConnect | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2092–2092](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2092-L2092) | IsConnect | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2099–2099](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2099-L2099) | IsConnect | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2110–2110](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2110-L2110) | IsConnect | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:938–938](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Melsec/CMelsec.cs#L938-L938) | _interfaceManager.IsConnect | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1168–1168](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Melsec/CMelsec.cs#L1168-L1168) | _interfaceManager.IsConnect | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1443–1443](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/CMotionManager.cs#L1443-L1443) | .IsConnect | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1454–1454](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/CMotionManager.cs#L1454-L1454) | _interfaceManager.IsConnect | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1469–1469](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/CMotionManager.cs#L1469-L1469) | _interfaceManager.IsConnect | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1500–1500](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/CMotionManager.cs#L1500-L1500) | _interfaceManager.IsConnect | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1502–1502](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/CMotionManager.cs#L1502-L1502) | _interfaceManager.IsConnect | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1509–1509](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/CMotionManager.cs#L1509-L1509) | _interfaceManager.IsConnect | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1576–1576](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/CMotionManager.cs#L1576-L1576) | _interfaceManager.IsConnect | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1581–1581](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/CMotionManager.cs#L1581-L1581) | _interfaceManager.IsConnect | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1589–1589](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/CMotionManager.cs#L1589-L1589) | _interfaceManager.IsConnect | False |
-| [Drilling.Common/Review/CReviewManager.cs:2733–2733](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Review/CReviewManager.cs#L2733-L2733) | interfaceManager.IsConnect | False |
-| [Drilling.Common/Review/CReviewManager.cs:3222–3222](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Review/CReviewManager.cs#L3222-L3222) | interfaceManager.IsConnect | False |
-| [Drilling.Common/Review/CReviewManager.cs:3232–3232](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Review/CReviewManager.cs#L3232-L3232) | interfaceManager.IsConnect | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3721–3721](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3721-L3721) | interfaces.IsConnect | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3775–3775](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3775-L3775) | interfaces.IsConnect | False |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:205–205](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L205-L205) | interfaceManager.IsConnect | False |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:243–243](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L243-L243) | interfaceManager.IsConnect | False |
+| [Drilling.Common/Automation/CAutomationManager.cs:60–60](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Automation/CAutomationManager.cs#L60-L60) | _interfaceManager.IsConnect | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L59-L59) | IsConnect | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L62-L62) | IsConnect | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L65-L65) | IsConnect | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1001–1001](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1001-L1001) | IsConnect | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1006–1006](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1006-L1006) | IsConnect | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1172–1172](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1172-L1172) | IsConnect | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1177–1177](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1177-L1177) | IsConnect | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1403–1403](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1403-L1403) | IsConnect | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1408–1408](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1408-L1408) | IsConnect | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1526–1526](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1526-L1526) | IsConnect | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1531–1531](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1531-L1531) | IsConnect | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2092–2092](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2092-L2092) | IsConnect | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2099–2099](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2099-L2099) | IsConnect | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2110–2110](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2110-L2110) | IsConnect | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:939–939](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Melsec/CMelsec.cs#L939-L939) | _interfaceManager.IsConnect | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1169–1169](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Melsec/CMelsec.cs#L1169-L1169) | _interfaceManager.IsConnect | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1443–1443](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/CMotionManager.cs#L1443-L1443) | .IsConnect | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1454–1454](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/CMotionManager.cs#L1454-L1454) | _interfaceManager.IsConnect | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1469–1469](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/CMotionManager.cs#L1469-L1469) | _interfaceManager.IsConnect | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1500–1500](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/CMotionManager.cs#L1500-L1500) | _interfaceManager.IsConnect | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1502–1502](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/CMotionManager.cs#L1502-L1502) | _interfaceManager.IsConnect | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1509–1509](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/CMotionManager.cs#L1509-L1509) | _interfaceManager.IsConnect | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1576–1576](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/CMotionManager.cs#L1576-L1576) | _interfaceManager.IsConnect | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1581–1581](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/CMotionManager.cs#L1581-L1581) | _interfaceManager.IsConnect | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1589–1589](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/CMotionManager.cs#L1589-L1589) | _interfaceManager.IsConnect | False |
+| [Drilling.Common/Review/CReviewManager.cs:2733–2733](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Review/CReviewManager.cs#L2733-L2733) | interfaceManager.IsConnect | False |
+| [Drilling.Common/Review/CReviewManager.cs:3222–3222](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Review/CReviewManager.cs#L3222-L3222) | interfaceManager.IsConnect | False |
+| [Drilling.Common/Review/CReviewManager.cs:3232–3232](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Review/CReviewManager.cs#L3232-L3232) | interfaceManager.IsConnect | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3721–3721](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3721-L3721) | interfaces.IsConnect | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3775–3775](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3775-L3775) | interfaces.IsConnect | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:202–202](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L202-L202) | interfaceManager.IsConnect | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:240–240](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L240-L240) | interfaceManager.IsConnect | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2508,7 +2508,7 @@ flowchart TD
 
 ### MethodDeclaration `IsSimul` · L408–411
 
-[Drilling.Common/Interface/CInterfaceManager.cs:408–411](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L408-L411)
+[Drilling.Common/Interface/CInterfaceManager.cs:408–411](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L408-L411)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2528,28 +2528,28 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Automation/CAutomationManager.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Automation/CAutomationManager.cs#L65-L65) | _interfaceManager.IsSimul | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L59-L59) | IsSimul | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L62-L62) | IsSimul | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L65-L65) | IsSimul | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L69-L69) | IsSimul | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1945–1945](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1945-L1945) | IsSimul | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2092–2092](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2092-L2092) | IsSimul | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2099–2099](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2099-L2099) | IsSimul | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2110–2110](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2110-L2110) | IsSimul | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs#L118-L118) | _interfaceManager.IsSimul | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1848–1848](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Melsec/CMelsec.cs#L1848-L1848) | _interfaceManager.IsSimul | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1440–1440](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/CMotionManager.cs#L1440-L1440) | .IsSimul | False |
-| [Drilling.Common/Station/CStageReviewSequences.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Station/CStageReviewSequences.cs#L42-L42) | interfaces.IsSimul | False |
-| [Drilling.Common/Station/CStationProcess.cs:6498–6498](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Station/CStationProcess.cs#L6498-L6498) | interfaces.IsSimul | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3721–3721](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3721-L3721) | interfaces.IsSimul | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3730–3730](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3730-L3730) | manager.Interface().IsSimul | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3775–3775](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3775-L3775) | interfaces.IsSimul | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5810–5810](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5810-L5810) | _interfaceManager.IsSimul | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5955–5955](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5955-L5955) | _interfaceManager.IsSimul | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5956–5956](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5956-L5956) | _interfaceManager.IsSimul | False |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L102-L102) | interfaces.IsSimul | False |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:198–198](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L198-L198) | interfaces.IsSimul | False |
+| [Drilling.Common/Automation/CAutomationManager.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Automation/CAutomationManager.cs#L65-L65) | _interfaceManager.IsSimul | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L59-L59) | IsSimul | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L62-L62) | IsSimul | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L65-L65) | IsSimul | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L69-L69) | IsSimul | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1945–1945](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1945-L1945) | IsSimul | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2092–2092](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2092-L2092) | IsSimul | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2099–2099](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2099-L2099) | IsSimul | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2110–2110](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2110-L2110) | IsSimul | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs#L118-L118) | _interfaceManager.IsSimul | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1849–1849](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Melsec/CMelsec.cs#L1849-L1849) | _interfaceManager.IsSimul | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1440–1440](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/CMotionManager.cs#L1440-L1440) | .IsSimul | False |
+| [Drilling.Common/Station/CStageReviewSequences.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStageReviewSequences.cs#L42-L42) | interfaces.IsSimul | False |
+| [Drilling.Common/Station/CStationProcess.cs:6498–6498](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStationProcess.cs#L6498-L6498) | interfaces.IsSimul | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3721–3721](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3721-L3721) | interfaces.IsSimul | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3730–3730](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3730-L3730) | manager.Interface().IsSimul | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3775–3775](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3775-L3775) | interfaces.IsSimul | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5888–5888](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5888-L5888) | _interfaceManager.IsSimul | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:6033–6033](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L6033-L6033) | _interfaceManager.IsSimul | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:6034–6034](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L6034-L6034) | _interfaceManager.IsSimul | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L102-L102) | interfaces.IsSimul | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:198–198](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L198-L198) | interfaces.IsSimul | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2570,7 +2570,7 @@ flowchart TD
 
 ### MethodDeclaration `GetInterfaceData` · L413–416
 
-[Drilling.Common/Interface/CInterfaceManager.cs:413–416](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L413-L416)
+[Drilling.Common/Interface/CInterfaceManager.cs:413–416](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L413-L416)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2590,26 +2590,26 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1880–1880](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1880-L1880) | GetInterfaceData | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1900–1900](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1900-L1900) | GetInterfaceData | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1920–1920](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1920-L1920) | GetInterfaceData | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1940–1940](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1940-L1940) | GetInterfaceData | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2281–2281](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2281-L2281) | interfaces.GetInterfaceData | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs#L100-L100) | _interfaceManager.GetInterfaceData | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:720–720](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Melsec/CMelsec.cs#L720-L720) | _interfaceManager.GetInterfaceData | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:808–808](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Melsec/CMelsec.cs#L808-L808) | _interfaceManager.GetInterfaceData | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1843–1843](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Melsec/CMelsec.cs#L1843-L1843) | _interfaceManager.GetInterfaceData | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2199–2199](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Melsec/CMelsec.cs#L2199-L2199) | _interfaceManager.GetInterfaceData | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2434–2434](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Melsec/CMelsec.cs#L2434-L2434) | _interfaceManager.GetInterfaceData | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2956–2956](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Melsec/CMelsec.cs#L2956-L2956) | _interfaceManager.GetInterfaceData | False |
-| [Drilling.Common/Station/CStationProcess.cs:1483–1483](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Station/CStationProcess.cs#L1483-L1483) | _interfaceManager.GetInterfaceData | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3721–3721](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3721-L3721) | interfaces.GetInterfaceData | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:2578–2578](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L2578-L2578) | _interfaceManager.GetInterfaceData | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:2580–2580](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L2580-L2580) | _interfaceManager.GetInterfaceData | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:2582–2582](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L2582-L2582) | _interfaceManager.GetInterfaceData | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:2584–2584](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L2584-L2584) | _interfaceManager.GetInterfaceData | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5916–5916](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5916-L5916) | _interfaceManager.GetInterfaceData | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5921–5921](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5921-L5921) | _interfaceManager.GetInterfaceData | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1880–1880](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1880-L1880) | GetInterfaceData | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1900–1900](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1900-L1900) | GetInterfaceData | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1920–1920](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1920-L1920) | GetInterfaceData | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1940–1940](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1940-L1940) | GetInterfaceData | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2281–2281](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2281-L2281) | interfaces.GetInterfaceData | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs#L100-L100) | _interfaceManager.GetInterfaceData | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:721–721](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Melsec/CMelsec.cs#L721-L721) | _interfaceManager.GetInterfaceData | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:809–809](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Melsec/CMelsec.cs#L809-L809) | _interfaceManager.GetInterfaceData | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1844–1844](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Melsec/CMelsec.cs#L1844-L1844) | _interfaceManager.GetInterfaceData | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2200–2200](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Melsec/CMelsec.cs#L2200-L2200) | _interfaceManager.GetInterfaceData | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2435–2435](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Melsec/CMelsec.cs#L2435-L2435) | _interfaceManager.GetInterfaceData | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3061–3061](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Melsec/CMelsec.cs#L3061-L3061) | _interfaceManager.GetInterfaceData | False |
+| [Drilling.Common/Station/CStationProcess.cs:1483–1483](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStationProcess.cs#L1483-L1483) | _interfaceManager.GetInterfaceData | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3721–3721](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3721-L3721) | interfaces.GetInterfaceData | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:2603–2603](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L2603-L2603) | _interfaceManager.GetInterfaceData | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:2605–2605](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L2605-L2605) | _interfaceManager.GetInterfaceData | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:2607–2607](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L2607-L2607) | _interfaceManager.GetInterfaceData | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:2609–2609](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L2609-L2609) | _interfaceManager.GetInterfaceData | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5994–5994](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5994-L5994) | _interfaceManager.GetInterfaceData | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5999–5999](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5999-L5999) | _interfaceManager.GetInterfaceData | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2631,7 +2631,7 @@ flowchart TD
 
 ### MethodDeclaration `UpdateMelsecCommunicationState` · L418–426
 
-[Drilling.Common/Interface/CInterfaceManager.cs:418–426](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L418-L426)
+[Drilling.Common/Interface/CInterfaceManager.cs:418–426](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L418-L426)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2654,12 +2654,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1707–1707](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Melsec/CMelsec.cs#L1707-L1707) | _interfaceManager.UpdateMelsecCommunicationState | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1723–1723](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Melsec/CMelsec.cs#L1723-L1723) | _interfaceManager.UpdateMelsecCommunicationState | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1739–1739](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Melsec/CMelsec.cs#L1739-L1739) | _interfaceManager.UpdateMelsecCommunicationState | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1760–1760](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Melsec/CMelsec.cs#L1760-L1760) | _interfaceManager.UpdateMelsecCommunicationState | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1837–1837](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Melsec/CMelsec.cs#L1837-L1837) | _interfaceManager.UpdateMelsecCommunicationState | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1895–1895](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Melsec/CMelsec.cs#L1895-L1895) | _interfaceManager.UpdateMelsecCommunicationState | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1708–1708](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Melsec/CMelsec.cs#L1708-L1708) | _interfaceManager.UpdateMelsecCommunicationState | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1724–1724](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Melsec/CMelsec.cs#L1724-L1724) | _interfaceManager.UpdateMelsecCommunicationState | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1740–1740](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Melsec/CMelsec.cs#L1740-L1740) | _interfaceManager.UpdateMelsecCommunicationState | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1761–1761](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Melsec/CMelsec.cs#L1761-L1761) | _interfaceManager.UpdateMelsecCommunicationState | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1838–1838](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Melsec/CMelsec.cs#L1838-L1838) | _interfaceManager.UpdateMelsecCommunicationState | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1896–1896](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Melsec/CMelsec.cs#L1896-L1896) | _interfaceManager.UpdateMelsecCommunicationState | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2693,7 +2693,7 @@ flowchart TD
 
 ### MethodDeclaration `Connect` · L428–440
 
-[Drilling.Common/Interface/CInterfaceManager.cs:428–440](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L428-L440)
+[Drilling.Common/Interface/CInterfaceManager.cs:428–440](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L428-L440)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2751,7 +2751,7 @@ flowchart TD
 
 ### MethodDeclaration `Disconnect` · L442–456
 
-[Drilling.Common/Interface/CInterfaceManager.cs:442–456](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L442-L456)
+[Drilling.Common/Interface/CInterfaceManager.cs:442–456](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L442-L456)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2813,7 +2813,7 @@ flowchart TD
 
 ### MethodDeclaration `Reconnect` · L458–484
 
-[Drilling.Common/Interface/CInterfaceManager.cs:458–484](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L458-L484)
+[Drilling.Common/Interface/CInterfaceManager.cs:458–484](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L458-L484)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2892,7 +2892,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteFunction` · L486–490
 
-[Drilling.Common/Interface/CInterfaceManager.cs:486–490](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L486-L490)
+[Drilling.Common/Interface/CInterfaceManager.cs:486–490](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L486-L490)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2933,7 +2933,7 @@ flowchart TD
 
 ### MethodDeclaration `IsConnect` · L492–495
 
-[Drilling.Common/Interface/CInterfaceManager.cs:492–495](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L492-L495)
+[Drilling.Common/Interface/CInterfaceManager.cs:492–495](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L492-L495)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2967,7 +2967,7 @@ flowchart TD
 
 ### MethodDeclaration `IsSimul` · L497–500
 
-[Drilling.Common/Interface/CInterfaceManager.cs:497–500](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L497-L500)
+[Drilling.Common/Interface/CInterfaceManager.cs:497–500](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L497-L500)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3001,7 +3001,7 @@ flowchart TD
 
 ### MethodDeclaration `GetInterfaceData` · L502–505
 
-[Drilling.Common/Interface/CInterfaceManager.cs:502–505](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L502-L505)
+[Drilling.Common/Interface/CInterfaceManager.cs:502–505](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L502-L505)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3036,7 +3036,7 @@ flowchart TD
 
 ### MethodDeclaration `GetInterfaceList` · L507–535
 
-[Drilling.Common/Interface/CInterfaceManager.cs:507–535](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L507-L535)
+[Drilling.Common/Interface/CInterfaceManager.cs:507–535](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L507-L535)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3055,40 +3055,40 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L58-L58) | GetInterfaceList | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1570–1570](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1570-L1570) | GetInterfaceList | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1591–1591](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1591-L1591) | GetInterfaceList | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1634–1634](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1634-L1634) | GetInterfaceList | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1650–1650](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1650-L1650) | GetInterfaceList | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1677–1677](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1677-L1677) | GetInterfaceList | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1693–1693](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1693-L1693) | GetInterfaceList | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1851–1851](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1851-L1851) | GetInterfaceList | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1875–1875](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1875-L1875) | GetInterfaceList | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1895–1895](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1895-L1895) | GetInterfaceList | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1915–1915](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1915-L1915) | GetInterfaceList | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1935–1935](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1935-L1935) | GetInterfaceList | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2091–2091](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2091-L2091) | GetInterfaceList | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2238–2238](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2238-L2238) | GetInterfaceList | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:413–413](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureRun.cs#L413-L413) | Interfaces.GetInterfaceList | False |
-| [Drilling.Common/Managers/CManager.cs:297–297](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Managers/CManager.cs#L297-L297) | _interfaceManager.GetInterfaceList | False |
-| [Drilling.Common/Managers/CManager.cs:596–596](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Managers/CManager.cs#L596-L596) | _interfaceManager.GetInterfaceList | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1687–1687](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/CMotionManager.cs#L1687-L1687) | _interfaceManager.GetInterfaceList | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1703–1703](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/CMotionManager.cs#L1703-L1703) | _interfaceManager.GetInterfaceList | False |
-| [Drilling.Common/Review/CReviewManager.cs:2591–2591](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Review/CReviewManager.cs#L2591-L2591) | interfaceManager.GetInterfaceList | False |
-| [Drilling.Common/Station/CStationProcess.cs:467–467](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Station/CStationProcess.cs#L467-L467) | _interfaceManager.GetInterfaceList | False |
-| [Drilling.Common/Station/CStationProcess.cs:1377–1377](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Station/CStationProcess.cs#L1377-L1377) | _interfaceManager.GetInterfaceList | False |
-| [Drilling.Common/Station/CStationProcess.cs:1406–1406](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Station/CStationProcess.cs#L1406-L1406) | _interfaceManager.GetInterfaceList | False |
-| [Drilling.Common/Station/CStationProcess.cs:1409–1409](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Station/CStationProcess.cs#L1409-L1409) | _interfaceManager.GetInterfaceList | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:178–178](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L178-L178) | interfaces.GetInterfaceList | False |
-| [Drilling.UI/Menu/Menus/CMenuMain.cs:1612–1612](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMain.cs#L1612-L1612) | interfaceManager.GetInterfaceList | False |
-| [Drilling.UI/Menu/Menus/CMenuMain.cs:2308–2308](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMain.cs#L2308-L2308) | interfaceManager.GetInterfaceList | False |
-| [Drilling.UI/Menu/Menus/CMenuMain.cs:4132–4132](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMain.cs#L4132-L4132) | interfaceManager.GetInterfaceList | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:2262–2262](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuManual.cs#L2262-L2262) | _manager.Interface().GetInterfaceList | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:3334–3334](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuManual.cs#L3334-L3334) | interfaces.GetInterfaceList | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:6341–6341](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuManual.cs#L6341-L6341) | _manager.Interface().GetInterfaceList | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:6470–6470](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuManual.cs#L6470-L6470) | interfaceManager.GetInterfaceList | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5809–5809](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5809-L5809) | _interfaceManager.GetInterfaceList | False |
-| [Drilling.UI/Menu/Menus/CMenuPm.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuPm.cs#L84-L84) | interfaceManager.GetInterfaceList | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L58-L58) | GetInterfaceList | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1570–1570](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1570-L1570) | GetInterfaceList | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1591–1591](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1591-L1591) | GetInterfaceList | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1634–1634](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1634-L1634) | GetInterfaceList | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1650–1650](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1650-L1650) | GetInterfaceList | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1677–1677](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1677-L1677) | GetInterfaceList | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1693–1693](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1693-L1693) | GetInterfaceList | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1851–1851](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1851-L1851) | GetInterfaceList | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1875–1875](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1875-L1875) | GetInterfaceList | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1895–1895](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1895-L1895) | GetInterfaceList | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1915–1915](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1915-L1915) | GetInterfaceList | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1935–1935](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1935-L1935) | GetInterfaceList | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2091–2091](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2091-L2091) | GetInterfaceList | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2238–2238](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2238-L2238) | GetInterfaceList | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:413–413](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L413-L413) | Interfaces.GetInterfaceList | False |
+| [Drilling.Common/Managers/CManager.cs:297–297](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CManager.cs#L297-L297) | _interfaceManager.GetInterfaceList | False |
+| [Drilling.Common/Managers/CManager.cs:596–596](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CManager.cs#L596-L596) | _interfaceManager.GetInterfaceList | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1687–1687](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/CMotionManager.cs#L1687-L1687) | _interfaceManager.GetInterfaceList | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1703–1703](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/CMotionManager.cs#L1703-L1703) | _interfaceManager.GetInterfaceList | False |
+| [Drilling.Common/Review/CReviewManager.cs:2591–2591](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Review/CReviewManager.cs#L2591-L2591) | interfaceManager.GetInterfaceList | False |
+| [Drilling.Common/Station/CStationProcess.cs:467–467](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStationProcess.cs#L467-L467) | _interfaceManager.GetInterfaceList | False |
+| [Drilling.Common/Station/CStationProcess.cs:1377–1377](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStationProcess.cs#L1377-L1377) | _interfaceManager.GetInterfaceList | False |
+| [Drilling.Common/Station/CStationProcess.cs:1406–1406](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStationProcess.cs#L1406-L1406) | _interfaceManager.GetInterfaceList | False |
+| [Drilling.Common/Station/CStationProcess.cs:1409–1409](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStationProcess.cs#L1409-L1409) | _interfaceManager.GetInterfaceList | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:178–178](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L178-L178) | interfaces.GetInterfaceList | False |
+| [Drilling.UI/Menu/Menus/CMenuMain.cs:1612–1612](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMain.cs#L1612-L1612) | interfaceManager.GetInterfaceList | False |
+| [Drilling.UI/Menu/Menus/CMenuMain.cs:2308–2308](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMain.cs#L2308-L2308) | interfaceManager.GetInterfaceList | False |
+| [Drilling.UI/Menu/Menus/CMenuMain.cs:4132–4132](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMain.cs#L4132-L4132) | interfaceManager.GetInterfaceList | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:2268–2268](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L2268-L2268) | _manager.Interface().GetInterfaceList | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:3340–3340](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L3340-L3340) | interfaces.GetInterfaceList | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:6349–6349](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L6349-L6349) | _manager.Interface().GetInterfaceList | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:6479–6479](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L6479-L6479) | interfaceManager.GetInterfaceList | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5887–5887](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5887-L5887) | _interfaceManager.GetInterfaceList | False |
+| [Drilling.UI/Menu/Menus/CMenuPm.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuPm.cs#L84-L84) | interfaceManager.GetInterfaceList | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3117,7 +3117,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesCinterfacedevice` · L509–512
 
-[Drilling.Common/Interface/CInterfaceManager.cs:509–512](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L509-L512)
+[Drilling.Common/Interface/CInterfaceManager.cs:509–512](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L509-L512)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3144,7 +3144,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectData` · L514–517
 
-[Drilling.Common/Interface/CInterfaceManager.cs:514–517](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L514-L517)
+[Drilling.Common/Interface/CInterfaceManager.cs:514–517](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L514-L517)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3171,7 +3171,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectDevice` · L519–522
 
-[Drilling.Common/Interface/CInterfaceManager.cs:519–522](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L519-L522)
+[Drilling.Common/Interface/CInterfaceManager.cs:519–522](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L519-L522)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3198,7 +3198,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectNumber` · L524–527
 
-[Drilling.Common/Interface/CInterfaceManager.cs:524–527](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L524-L527)
+[Drilling.Common/Interface/CInterfaceManager.cs:524–527](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L524-L527)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3225,7 +3225,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectNickName` · L529–532
 
-[Drilling.Common/Interface/CInterfaceManager.cs:529–532](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L529-L532)
+[Drilling.Common/Interface/CInterfaceManager.cs:529–532](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L529-L532)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3252,7 +3252,7 @@ flowchart TD
 
 ### MethodDeclaration `GetInterfaceCommunicationList` · L537–565
 
-[Drilling.Common/Interface/CInterfaceManager.cs:537–565](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L537-L565)
+[Drilling.Common/Interface/CInterfaceManager.cs:537–565](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L537-L565)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3271,43 +3271,43 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:363–363](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Correction/CAlignInterpolation.cs#L363-L363) | interfaces.GetInterfaceCommunicationList | False |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:399–399](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Correction/CAlignInterpolation.cs#L399-L399) | .GetInterfaceCommunicationList | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:268–268](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureRun.cs#L268-L268) | Interfaces.GetInterfaceCommunicationList | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:272–272](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureRun.cs#L272-L272) | Interfaces.GetInterfaceCommunicationList | False |
-| [Drilling.Common/Managers/CSettingManager.cs:172–172](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Managers/CSettingManager.cs#L172-L172) | interfaceManager.GetInterfaceCommunicationList | False |
-| [Drilling.Common/Review/CReviewManager.cs:2598–2598](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Review/CReviewManager.cs#L2598-L2598) | interfaceManager.GetInterfaceCommunicationList | False |
-| [Drilling.Common/Station/CStageReviewSequences.cs:120–120](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Station/CStageReviewSequences.cs#L120-L120) | interfaces.GetInterfaceCommunicationList | False |
-| [Drilling.Common/Station/CStageReviewSequences.cs:146–146](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Station/CStageReviewSequences.cs#L146-L146) | interfaces.GetInterfaceCommunicationList | False |
-| [Drilling.Common/Station/CStageReviewSequences.cs:251–251](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Station/CStageReviewSequences.cs#L251-L251) | interfaces.GetInterfaceCommunicationList | False |
-| [Drilling.Common/Station/CStageReviewSequences.cs:268–268](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Station/CStageReviewSequences.cs#L268-L268) | _interfaces.GetInterfaceCommunicationList | False |
-| [Drilling.Common/Station/CStationProcess.cs:4007–4007](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Station/CStationProcess.cs#L4007-L4007) | _interfaceManager.GetInterfaceCommunicationList | False |
-| [Drilling.Common/Station/CStationProcess.cs:4408–4408](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Station/CStationProcess.cs#L4408-L4408) | interfaces.GetInterfaceCommunicationList | False |
-| [Drilling.Common/Station/CStationProcess.cs:4589–4589](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Station/CStationProcess.cs#L4589-L4589) | interfaces.GetInterfaceCommunicationList | False |
-| [Drilling.Common/Station/CStationProcess.cs:4689–4689](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Station/CStationProcess.cs#L4689-L4689) | interfaces.GetInterfaceCommunicationList | False |
-| [Drilling.Common/Station/CStationProcess.cs:4872–4872](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Station/CStationProcess.cs#L4872-L4872) | interfaces.GetInterfaceCommunicationList | False |
-| [Drilling.Common/Station/CStationProcess.cs:4978–4978](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Station/CStationProcess.cs#L4978-L4978) | interfaces.GetInterfaceCommunicationList | False |
-| [Drilling.Common/Station/CStationProcess.cs:5030–5030](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Station/CStationProcess.cs#L5030-L5030) | interfaces.GetInterfaceCommunicationList | False |
-| [Drilling.Common/Station/CStationProcess.cs:6175–6175](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Station/CStationProcess.cs#L6175-L6175) | interfaces.GetInterfaceCommunicationList | False |
-| [Drilling.UI/CAppStartup.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/CAppStartup.cs#L72-L72) | manager.Interface().GetInterfaceCommunicationList | False |
-| [Drilling.UI/CRootView.cs:1289–1289](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/CRootView.cs#L1289-L1289) | _interfaceManager.GetInterfaceCommunicationList | False |
-| [Drilling.UI/CRootView.cs:1309–1309](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/CRootView.cs#L1309-L1309) | _interfaceManager.GetInterfaceCommunicationList | False |
-| [Drilling.UI/CRootView.cs:3425–3425](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/CRootView.cs#L3425-L3425) | _interfaceManager.GetInterfaceCommunicationList | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:182–182](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L182-L182) | interfaces.GetInterfaceCommunicationList | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:5792–5792](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L5792-L5792) | .GetInterfaceCommunicationList | False |
-| [Drilling.UI/Menu/Menus/CMenuMain.cs:141–141](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMain.cs#L141-L141) | interfaceManager.GetInterfaceCommunicationList | False |
-| [Drilling.UI/Menu/Menus/CMenuMain.cs:4127–4127](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMain.cs#L4127-L4127) | interfaceManager.GetInterfaceCommunicationList | False |
-| [Drilling.UI/Menu/Menus/CMenuMain.cs:4176–4176](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMain.cs#L4176-L4176) | interfaceManager.GetInterfaceCommunicationList | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:3335–3335](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuManual.cs#L3335-L3335) | interfaces.GetInterfaceCommunicationList | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:6630–6630](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuManual.cs#L6630-L6630) | _manager.Interface().GetInterfaceCommunicationList | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:6660–6660](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuManual.cs#L6660-L6660) | _manager.Interface().GetInterfaceCommunicationList | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:6674–6674](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuManual.cs#L6674-L6674) | _manager.Interface().GetInterfaceCommunicationList | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:2609–2609](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L2609-L2609) | _interfaceManager.GetInterfaceCommunicationList | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:2665–2665](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L2665-L2665) | _interfaceManager.GetInterfaceCommunicationList | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:6730–6730](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L6730-L6730) | _interfaceManager.GetInterfaceCommunicationList | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:6777–6777](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L6777-L6777) | _interfaceManager.GetInterfaceCommunicationList | False |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:181–181](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L181-L181) | interfaces.GetInterfaceCommunicationList | False |
-| [Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L65-L65) | _interfaces.GetInterfaceCommunicationList | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:363–363](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Correction/CAlignInterpolation.cs#L363-L363) | interfaces.GetInterfaceCommunicationList | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:399–399](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Correction/CAlignInterpolation.cs#L399-L399) | .GetInterfaceCommunicationList | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:268–268](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L268-L268) | Interfaces.GetInterfaceCommunicationList | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:272–272](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L272-L272) | Interfaces.GetInterfaceCommunicationList | False |
+| [Drilling.Common/Managers/CSettingManager.cs:179–179](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CSettingManager.cs#L179-L179) | interfaceManager.GetInterfaceCommunicationList | False |
+| [Drilling.Common/Review/CReviewManager.cs:2598–2598](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Review/CReviewManager.cs#L2598-L2598) | interfaceManager.GetInterfaceCommunicationList | False |
+| [Drilling.Common/Station/CStageReviewSequences.cs:120–120](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStageReviewSequences.cs#L120-L120) | interfaces.GetInterfaceCommunicationList | False |
+| [Drilling.Common/Station/CStageReviewSequences.cs:146–146](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStageReviewSequences.cs#L146-L146) | interfaces.GetInterfaceCommunicationList | False |
+| [Drilling.Common/Station/CStageReviewSequences.cs:251–251](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStageReviewSequences.cs#L251-L251) | interfaces.GetInterfaceCommunicationList | False |
+| [Drilling.Common/Station/CStageReviewSequences.cs:268–268](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStageReviewSequences.cs#L268-L268) | _interfaces.GetInterfaceCommunicationList | False |
+| [Drilling.Common/Station/CStationProcess.cs:4007–4007](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStationProcess.cs#L4007-L4007) | _interfaceManager.GetInterfaceCommunicationList | False |
+| [Drilling.Common/Station/CStationProcess.cs:4408–4408](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStationProcess.cs#L4408-L4408) | interfaces.GetInterfaceCommunicationList | False |
+| [Drilling.Common/Station/CStationProcess.cs:4589–4589](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStationProcess.cs#L4589-L4589) | interfaces.GetInterfaceCommunicationList | False |
+| [Drilling.Common/Station/CStationProcess.cs:4689–4689](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStationProcess.cs#L4689-L4689) | interfaces.GetInterfaceCommunicationList | False |
+| [Drilling.Common/Station/CStationProcess.cs:4872–4872](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStationProcess.cs#L4872-L4872) | interfaces.GetInterfaceCommunicationList | False |
+| [Drilling.Common/Station/CStationProcess.cs:4978–4978](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStationProcess.cs#L4978-L4978) | interfaces.GetInterfaceCommunicationList | False |
+| [Drilling.Common/Station/CStationProcess.cs:5030–5030](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStationProcess.cs#L5030-L5030) | interfaces.GetInterfaceCommunicationList | False |
+| [Drilling.Common/Station/CStationProcess.cs:6175–6175](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStationProcess.cs#L6175-L6175) | interfaces.GetInterfaceCommunicationList | False |
+| [Drilling.UI/CAppStartup.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CAppStartup.cs#L72-L72) | manager.Interface().GetInterfaceCommunicationList | False |
+| [Drilling.UI/CRootView.cs:1296–1296](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1296-L1296) | _interfaceManager.GetInterfaceCommunicationList | False |
+| [Drilling.UI/CRootView.cs:1316–1316](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1316-L1316) | _interfaceManager.GetInterfaceCommunicationList | False |
+| [Drilling.UI/CRootView.cs:3435–3435](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3435-L3435) | _interfaceManager.GetInterfaceCommunicationList | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:182–182](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L182-L182) | interfaces.GetInterfaceCommunicationList | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:5792–5792](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L5792-L5792) | .GetInterfaceCommunicationList | False |
+| [Drilling.UI/Menu/Menus/CMenuMain.cs:141–141](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMain.cs#L141-L141) | interfaceManager.GetInterfaceCommunicationList | False |
+| [Drilling.UI/Menu/Menus/CMenuMain.cs:4127–4127](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMain.cs#L4127-L4127) | interfaceManager.GetInterfaceCommunicationList | False |
+| [Drilling.UI/Menu/Menus/CMenuMain.cs:4176–4176](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMain.cs#L4176-L4176) | interfaceManager.GetInterfaceCommunicationList | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:3341–3341](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L3341-L3341) | interfaces.GetInterfaceCommunicationList | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:6639–6639](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L6639-L6639) | _manager.Interface().GetInterfaceCommunicationList | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:6669–6669](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L6669-L6669) | _manager.Interface().GetInterfaceCommunicationList | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:6683–6683](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L6683-L6683) | _manager.Interface().GetInterfaceCommunicationList | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:2634–2634](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L2634-L2634) | _interfaceManager.GetInterfaceCommunicationList | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:2690–2690](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L2690-L2690) | _interfaceManager.GetInterfaceCommunicationList | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:6808–6808](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L6808-L6808) | _interfaceManager.GetInterfaceCommunicationList | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:6855–6855](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L6855-L6855) | _interfaceManager.GetInterfaceCommunicationList | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:181–181](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L181-L181) | interfaces.GetInterfaceCommunicationList | False |
+| [Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L65-L65) | _interfaces.GetInterfaceCommunicationList | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3336,7 +3336,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesCinterfacedevice` · L539–542
 
-[Drilling.Common/Interface/CInterfaceManager.cs:539–542](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L539-L542)
+[Drilling.Common/Interface/CInterfaceManager.cs:539–542](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L539-L542)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3363,7 +3363,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectValue` · L544–547
 
-[Drilling.Common/Interface/CInterfaceManager.cs:544–547](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L544-L547)
+[Drilling.Common/Interface/CInterfaceManager.cs:544–547](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L544-L547)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3397,7 +3397,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectModule` · L549–552
 
-[Drilling.Common/Interface/CInterfaceManager.cs:549–552](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L549-L552)
+[Drilling.Common/Interface/CInterfaceManager.cs:549–552](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L549-L552)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3424,7 +3424,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectNumber` · L554–557
 
-[Drilling.Common/Interface/CInterfaceManager.cs:554–557](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L554-L557)
+[Drilling.Common/Interface/CInterfaceManager.cs:554–557](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L554-L557)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3451,7 +3451,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectNickName` · L559–562
 
-[Drilling.Common/Interface/CInterfaceManager.cs:559–562](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L559-L562)
+[Drilling.Common/Interface/CInterfaceManager.cs:559–562](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L559-L562)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3478,7 +3478,7 @@ flowchart TD
 
 ### MethodDeclaration `GetCommunicationStatus` · L567–591
 
-[Drilling.Common/Interface/CInterfaceManager.cs:567–591](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L567-L591)
+[Drilling.Common/Interface/CInterfaceManager.cs:567–591](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L567-L591)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3497,9 +3497,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:1288–1288](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/CRootView.cs#L1288-L1288) | _interfaceManager.GetCommunicationStatus | False |
-| [Drilling.UI/CRootView.cs:1308–1308](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/CRootView.cs#L1308-L1308) | _interfaceManager.GetCommunicationStatus | False |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:150–150](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L150-L150) | interfaceManager.GetCommunicationStatus | False |
+| [Drilling.UI/CRootView.cs:1295–1295](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1295-L1295) | _interfaceManager.GetCommunicationStatus | False |
+| [Drilling.UI/CRootView.cs:1315–1315](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1315-L1315) | _interfaceManager.GetCommunicationStatus | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:147–147](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L147-L147) | interfaceManager.GetCommunicationStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3526,7 +3526,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectValue` · L570–573
 
-[Drilling.Common/Interface/CInterfaceManager.cs:570–573](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L570-L573)
+[Drilling.Common/Interface/CInterfaceManager.cs:570–573](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L570-L573)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3553,7 +3553,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectConnectionState` · L575–578
 
-[Drilling.Common/Interface/CInterfaceManager.cs:575–578](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L575-L578)
+[Drilling.Common/Interface/CInterfaceManager.cs:575–578](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L575-L578)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3580,7 +3580,7 @@ flowchart TD
 
 ### LocalFunctionStatement `BuildDevice` · L580–583
 
-[Drilling.Common/Interface/CInterfaceManager.cs:580–583](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L580-L583)
+[Drilling.Common/Interface/CInterfaceManager.cs:580–583](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L580-L583)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3618,7 +3618,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectModule` · L585–588
 
-[Drilling.Common/Interface/CInterfaceManager.cs:585–588](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L585-L588)
+[Drilling.Common/Interface/CInterfaceManager.cs:585–588](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L585-L588)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3645,7 +3645,7 @@ flowchart TD
 
 ### MethodDeclaration `CollapseConnectionState` · L593–617
 
-[Drilling.Common/Interface/CInterfaceManager.cs:593–617](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L593-L617)
+[Drilling.Common/Interface/CInterfaceManager.cs:593–617](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L593-L617)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3664,7 +3664,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:582–582](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L582-L582) | CollapseConnectionState | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:582–582](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L582-L582) | CollapseConnectionState | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3704,7 +3704,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesItem` · L596–599
 
-[Drilling.Common/Interface/CInterfaceManager.cs:596–599](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L596-L599)
+[Drilling.Common/Interface/CInterfaceManager.cs:596–599](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L596-L599)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3731,7 +3731,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesItem2` · L606–609
 
-[Drilling.Common/Interface/CInterfaceManager.cs:606–609](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L606-L609)
+[Drilling.Common/Interface/CInterfaceManager.cs:606–609](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L606-L609)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3758,7 +3758,7 @@ flowchart TD
 
 ### MethodDeclaration `ConnectDevice` · L619–637
 
-[Drilling.Common/Interface/CInterfaceManager.cs:619–637](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L619-L637)
+[Drilling.Common/Interface/CInterfaceManager.cs:619–637](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L619-L637)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3779,9 +3779,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:331–331](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L331-L331) | ConnectDevice | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:432–432](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L432-L432) | ConnectDevice | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2183–2183](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2183-L2183) | ConnectDevice | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:331–331](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L331-L331) | ConnectDevice | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:432–432](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L432-L432) | ConnectDevice | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2183–2183](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2183-L2183) | ConnectDevice | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3823,7 +3823,7 @@ flowchart TD
 
 ### MethodDeclaration `AutoReconnectDevice` · L639–648
 
-[Drilling.Common/Interface/CInterfaceManager.cs:639–648](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L639-L648)
+[Drilling.Common/Interface/CInterfaceManager.cs:639–648](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L639-L648)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3844,11 +3844,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:655–655](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L655-L655) | AutoReconnectDevice | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1003–1003](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1003-L1003) | AutoReconnectDevice | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1174–1174](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1174-L1174) | AutoReconnectDevice | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1405–1405](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1405-L1405) | AutoReconnectDevice | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1528–1528](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1528-L1528) | AutoReconnectDevice | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:655–655](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L655-L655) | AutoReconnectDevice | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1003–1003](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1003-L1003) | AutoReconnectDevice | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1174–1174](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1174-L1174) | AutoReconnectDevice | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1405–1405](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1405-L1405) | AutoReconnectDevice | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1528–1528](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1528-L1528) | AutoReconnectDevice | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3885,7 +3885,7 @@ flowchart TD
 
 ### MethodDeclaration `AutoReconnectXps` · L651–657
 
-[Drilling.Common/Interface/CInterfaceManager.cs:651–657](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L651-L657)
+[Drilling.Common/Interface/CInterfaceManager.cs:651–657](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L651-L657)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3905,8 +3905,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:1501–1501](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/CMotionManager.cs#L1501-L1501) | _interfaceManager.AutoReconnectXps | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1584–1584](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Motion/CMotionManager.cs#L1584-L1584) | _interfaceManager.AutoReconnectXps | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1501–1501](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/CMotionManager.cs#L1501-L1501) | _interfaceManager.AutoReconnectXps | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1584–1584](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Motion/CMotionManager.cs#L1584-L1584) | _interfaceManager.AutoReconnectXps | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3930,7 +3930,7 @@ flowchart TD
 
 ### MethodDeclaration `DisconnectDevice` · L659–673
 
-[Drilling.Common/Interface/CInterfaceManager.cs:659–673](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L659-L673)
+[Drilling.Common/Interface/CInterfaceManager.cs:659–673](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L659-L673)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3950,9 +3950,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:351–351](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L351-L351) | DisconnectDevice | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:452–452](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L452-L452) | DisconnectDevice | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2165–2165](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2165-L2165) | DisconnectDevice | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:351–351](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L351-L351) | DisconnectDevice | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:452–452](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L452-L452) | DisconnectDevice | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2165–2165](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2165-L2165) | DisconnectDevice | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3992,7 +3992,7 @@ flowchart TD
 
 ### MethodDeclaration `ConnectMelsecDevice` · L675–694
 
-[Drilling.Common/Interface/CInterfaceManager.cs:675–694](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L675-L694)
+[Drilling.Common/Interface/CInterfaceManager.cs:675–694](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L675-L694)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4012,19 +4012,19 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:230–230](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L230-L230) | ConnectMelsecDevice | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:366–366](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L366-L366) | ConnectMelsecDevice | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:467–467](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L467-L467) | ConnectMelsecDevice | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:629–629](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L629-L629) | ConnectMelsecDevice | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:230–230](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L230-L230) | ConnectMelsecDevice | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:366–366](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L366-L366) | ConnectMelsecDevice | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:467–467](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L467-L467) | ConnectMelsecDevice | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:629–629](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L629-L629) | ConnectMelsecDevice | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 677 | _melsec.Initialize | resolved | void Drilling.Common.Interface.CMelsec.Initialize() · Drilling.Common/Interface/Melsec/CMelsec.cs:142 |
-| 680 | _melsec.Open | resolved | void Drilling.Common.Interface.CMelsec.Open(int, System.Threading.CancellationToken) · Drilling.Common/Interface/Melsec/CMelsec.cs:346 |
+| 677 | _melsec.Initialize | resolved | void Drilling.Common.Interface.CMelsec.Initialize() · Drilling.Common/Interface/Melsec/CMelsec.cs:143 |
+| 680 | _melsec.Open | resolved | void Drilling.Common.Interface.CMelsec.Open(int, System.Threading.CancellationToken) · Drilling.Common/Interface/Melsec/CMelsec.cs:347 |
 | 681 | device.SetExternalCommunicationState | resolved | void Drilling.Common.Interface.CInterfaceDevice.SetExternalCommunicationState(Drilling.Common.Interface.EN_COMM_STATE, string, string, string) · Drilling.Common/Interface/CInterfaceManager.cs:3277 |
-| 687 | _melsec.Open | resolved | void Drilling.Common.Interface.CMelsec.Open(int, System.Threading.CancellationToken) · Drilling.Common/Interface/Melsec/CMelsec.cs:346 |
+| 687 | _melsec.Open | resolved | void Drilling.Common.Interface.CMelsec.Open(int, System.Threading.CancellationToken) · Drilling.Common/Interface/Melsec/CMelsec.cs:347 |
 | 688 | device.SetExternalCommunicationState | resolved | void Drilling.Common.Interface.CInterfaceDevice.SetExternalCommunicationState(Drilling.Common.Interface.EN_COMM_STATE, string, string, string) · Drilling.Common/Interface/CInterfaceManager.cs:3277 |
 | 692 | device.SetExternalCommunicationState | resolved | void Drilling.Common.Interface.CInterfaceDevice.SetExternalCommunicationState(Drilling.Common.Interface.EN_COMM_STATE, string, string, string) · Drilling.Common/Interface/CInterfaceManager.cs:3277 |
 
@@ -4060,7 +4060,7 @@ flowchart TD
 
 ### MethodDeclaration `DisconnectMelsecDevice` · L696–702
 
-[Drilling.Common/Interface/CInterfaceManager.cs:696–702](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L696-L702)
+[Drilling.Common/Interface/CInterfaceManager.cs:696–702](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L696-L702)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4080,17 +4080,17 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:259–259](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L259-L259) | DisconnectMelsecDevice | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:365–365](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L365-L365) | DisconnectMelsecDevice | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:466–466](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L466-L466) | DisconnectMelsecDevice | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:665–665](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L665-L665) | DisconnectMelsecDevice | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:259–259](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L259-L259) | DisconnectMelsecDevice | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:365–365](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L365-L365) | DisconnectMelsecDevice | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:466–466](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L466-L466) | DisconnectMelsecDevice | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:665–665](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L665-L665) | DisconnectMelsecDevice | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
 | 698 | cancellationToken.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
-| 699 | _melsec.DeInitialize | resolved | void Drilling.Common.Interface.CMelsec.DeInitialize() · Drilling.Common/Interface/Melsec/CMelsec.cs:157 |
+| 699 | _melsec.DeInitialize | resolved | void Drilling.Common.Interface.CMelsec.DeInitialize() · Drilling.Common/Interface/Melsec/CMelsec.cs:158 |
 | 701 | device.SetExternalCommunicationState | resolved | void Drilling.Common.Interface.CInterfaceDevice.SetExternalCommunicationState(Drilling.Common.Interface.EN_COMM_STATE, string, string, string) · Drilling.Common/Interface/CInterfaceManager.cs:3277 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
@@ -4110,7 +4110,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteDeviceFunction` · L704–730
 
-[Drilling.Common/Interface/CInterfaceManager.cs:704–730](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L704-L730)
+[Drilling.Common/Interface/CInterfaceManager.cs:704–730](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L704-L730)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4133,10 +4133,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:388–388](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L388-L388) | ExecuteDeviceFunction | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:394–394](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L394-L394) | ExecuteDeviceFunction | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:400–400](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L400-L400) | ExecuteDeviceFunction | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:489–489](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L489-L489) | ExecuteDeviceFunction | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:388–388](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L388-L388) | ExecuteDeviceFunction | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:394–394](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L394-L394) | ExecuteDeviceFunction | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:400–400](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L400-L400) | ExecuteDeviceFunction | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:489–489](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L489-L489) | ExecuteDeviceFunction | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4195,7 +4195,7 @@ flowchart TD
 
 ### MethodDeclaration `GetDeviceOrThrow` · L732–735
 
-[Drilling.Common/Interface/CInterfaceManager.cs:732–735](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L732-L735)
+[Drilling.Common/Interface/CInterfaceManager.cs:732–735](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L732-L735)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4215,12 +4215,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:329–329](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L329-L329) | GetDeviceOrThrow | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:359–359](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L359-L359) | GetDeviceOrThrow | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:387–387](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L387-L387) | GetDeviceOrThrow | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:393–393](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L393-L393) | GetDeviceOrThrow | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:399–399](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L399-L399) | GetDeviceOrThrow | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:641–641](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L641-L641) | GetDeviceOrThrow | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:329–329](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L329-L329) | GetDeviceOrThrow | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:359–359](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L359-L359) | GetDeviceOrThrow | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:387–387](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L387-L387) | GetDeviceOrThrow | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:393–393](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L393-L393) | GetDeviceOrThrow | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:399–399](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L399-L399) | GetDeviceOrThrow | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:641–641](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L641-L641) | GetDeviceOrThrow | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4247,7 +4247,7 @@ flowchart TD
 
 ### MethodDeclaration `GetDeviceByNickNameOrThrow` · L737–740
 
-[Drilling.Common/Interface/CInterfaceManager.cs:737–740](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L737-L740)
+[Drilling.Common/Interface/CInterfaceManager.cs:737–740](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L737-L740)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4266,9 +4266,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:430–430](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L430-L430) | GetDeviceByNickNameOrThrow | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:460–460](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L460-L460) | GetDeviceByNickNameOrThrow | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:488–488](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L488-L488) | GetDeviceByNickNameOrThrow | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:430–430](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L430-L430) | GetDeviceByNickNameOrThrow | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:460–460](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L460-L460) | GetDeviceByNickNameOrThrow | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:488–488](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L488-L488) | GetDeviceByNickNameOrThrow | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4291,7 +4291,7 @@ flowchart TD
 
 ### MethodDeclaration `TryGetDeviceByNickName` · L742–770
 
-[Drilling.Common/Interface/CInterfaceManager.cs:742–770](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L742-L770)
+[Drilling.Common/Interface/CInterfaceManager.cs:742–770](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L742-L770)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4312,11 +4312,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:444–444](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L444-L444) | TryGetDeviceByNickName | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:494–494](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L494-L494) | TryGetDeviceByNickName | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:499–499](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L499-L499) | TryGetDeviceByNickName | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:504–504](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L504-L504) | TryGetDeviceByNickName | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:739–739](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L739-L739) | TryGetDeviceByNickName | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:444–444](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L444-L444) | TryGetDeviceByNickName | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:494–494](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L494-L494) | TryGetDeviceByNickName | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:499–499](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L499-L499) | TryGetDeviceByNickName | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:504–504](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L504-L504) | TryGetDeviceByNickName | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:739–739](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L739-L739) | TryGetDeviceByNickName | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4368,7 +4368,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L745–748
 
-[Drilling.Common/Interface/CInterfaceManager.cs:745–748](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L745-L748)
+[Drilling.Common/Interface/CInterfaceManager.cs:745–748](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L745-L748)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4404,7 +4404,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectItem` · L757–760
 
-[Drilling.Common/Interface/CInterfaceManager.cs:757–760](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L757-L760)
+[Drilling.Common/Interface/CInterfaceManager.cs:757–760](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L757-L760)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4438,7 +4438,7 @@ flowchart TD
 
 ### MethodDeclaration `WriteConnectionLog` · L772–787
 
-[Drilling.Common/Interface/CInterfaceManager.cs:772–787](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L772-L787)
+[Drilling.Common/Interface/CInterfaceManager.cs:772–787](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L772-L787)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4459,14 +4459,14 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:237–237](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L237-L237) | WriteConnectionLog | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:266–266](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L266-L266) | WriteConnectionLog | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:375–375](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L375-L375) | WriteConnectionLog | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:476–476](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L476-L476) | WriteConnectionLog | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:636–636](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L636-L636) | WriteConnectionLog | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:646–646](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L646-L646) | WriteConnectionLog | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:672–672](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L672-L672) | WriteConnectionLog | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2161–2161](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2161-L2161) | WriteConnectionLog | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:237–237](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L237-L237) | WriteConnectionLog | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:266–266](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L266-L266) | WriteConnectionLog | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:375–375](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L375-L375) | WriteConnectionLog | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:476–476](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L476-L476) | WriteConnectionLog | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:636–636](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L636-L636) | WriteConnectionLog | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:646–646](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L646-L646) | WriteConnectionLog | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:672–672](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L672-L672) | WriteConnectionLog | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2161–2161](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2161-L2161) | WriteConnectionLog | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4511,7 +4511,7 @@ flowchart TD
 
 ### MethodDeclaration `WriteCommandLog` · L789–806
 
-[Drilling.Common/Interface/CInterfaceManager.cs:789–806](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L789-L806)
+[Drilling.Common/Interface/CInterfaceManager.cs:789–806](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L789-L806)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4533,7 +4533,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:711–711](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L711-L711) | WriteCommandLog | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:711–711](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L711-L711) | WriteCommandLog | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4591,7 +4591,7 @@ flowchart TD
 
 ### MethodDeclaration `WriteErrorLog` · L808–813
 
-[Drilling.Common/Interface/CInterfaceManager.cs:808–813](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L808-L813)
+[Drilling.Common/Interface/CInterfaceManager.cs:808–813](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L808-L813)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4613,7 +4613,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:725–725](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L725-L725) | WriteErrorLog | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:725–725](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L725-L725) | WriteErrorLog | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4643,7 +4643,7 @@ flowchart TD
 
 ### MethodDeclaration `OnDeviceMessageReceived` · L815–836
 
-[Drilling.Common/Interface/CInterfaceManager.cs:815–836](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L815-L836)
+[Drilling.Common/Interface/CInterfaceManager.cs:815–836](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L815-L836)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4719,7 +4719,7 @@ flowchart TD
 
 ### MethodDeclaration `OnDeviceProtocolTrace` · L838–846
 
-[Drilling.Common/Interface/CInterfaceManager.cs:838–846](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L838-L846)
+[Drilling.Common/Interface/CInterfaceManager.cs:838–846](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L838-L846)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4769,7 +4769,7 @@ flowchart TD
 
 ### MethodDeclaration `WriteTalonCommandLog` · L848–851
 
-[Drilling.Common/Interface/CInterfaceManager.cs:848–851](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L848-L851)
+[Drilling.Common/Interface/CInterfaceManager.cs:848–851](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L848-L851)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4790,7 +4790,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:995–995](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L995-L995) | WriteTalonCommandLog | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:995–995](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L995-L995) | WriteTalonCommandLog | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4808,7 +4808,7 @@ flowchart TD
 
 ### MethodDeclaration `WriteTalonErrorLog` · L853–856
 
-[Drilling.Common/Interface/CInterfaceManager.cs:853–856](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L853-L856)
+[Drilling.Common/Interface/CInterfaceManager.cs:853–856](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L853-L856)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4829,8 +4829,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1011–1011](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1011-L1011) | WriteTalonErrorLog | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1025–1025](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1025-L1025) | WriteTalonErrorLog | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1011–1011](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1011-L1011) | WriteTalonErrorLog | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1025–1025](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1025-L1025) | WriteTalonErrorLog | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4848,7 +4848,7 @@ flowchart TD
 
 ### MethodDeclaration `WriteInterfaceCommandLog` · L858–861
 
-[Drilling.Common/Interface/CInterfaceManager.cs:858–861](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L858-L861)
+[Drilling.Common/Interface/CInterfaceManager.cs:858–861](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L858-L861)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4869,12 +4869,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:850–850](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L850-L850) | WriteInterfaceCommandLog | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1166–1166](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1166-L1166) | WriteInterfaceCommandLog | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1397–1397](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1397-L1397) | WriteInterfaceCommandLog | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1522–1522](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1522-L1522) | WriteInterfaceCommandLog | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1660–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1660-L1660) | WriteInterfaceCommandLog | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1703–1703](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1703-L1703) | WriteInterfaceCommandLog | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:850–850](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L850-L850) | WriteInterfaceCommandLog | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1166–1166](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1166-L1166) | WriteInterfaceCommandLog | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1397–1397](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1397-L1397) | WriteInterfaceCommandLog | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1522–1522](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1522-L1522) | WriteInterfaceCommandLog | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1660–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1660-L1660) | WriteInterfaceCommandLog | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1703–1703](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1703-L1703) | WriteInterfaceCommandLog | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4893,7 +4893,7 @@ flowchart TD
 
 ### MethodDeclaration `WriteInterfaceErrorLog` · L863–866
 
-[Drilling.Common/Interface/CInterfaceManager.cs:863–866](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L863-L866)
+[Drilling.Common/Interface/CInterfaceManager.cs:863–866](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L863-L866)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4914,14 +4914,14 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:314–314](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L314-L314) | WriteInterfaceErrorLog | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:855–855](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L855-L855) | WriteInterfaceErrorLog | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1182–1182](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1182-L1182) | WriteInterfaceErrorLog | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1413–1413](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1413-L1413) | WriteInterfaceErrorLog | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1534–1534](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1534-L1534) | WriteInterfaceErrorLog | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1547–1547](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1547-L1547) | WriteInterfaceErrorLog | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1664–1664](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1664-L1664) | WriteInterfaceErrorLog | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1707–1707](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1707-L1707) | WriteInterfaceErrorLog | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:314–314](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L314-L314) | WriteInterfaceErrorLog | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:855–855](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L855-L855) | WriteInterfaceErrorLog | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1182–1182](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1182-L1182) | WriteInterfaceErrorLog | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1413–1413](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1413-L1413) | WriteInterfaceErrorLog | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1534–1534](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1534-L1534) | WriteInterfaceErrorLog | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1547–1547](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1547-L1547) | WriteInterfaceErrorLog | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1664–1664](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1664-L1664) | WriteInterfaceErrorLog | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1707–1707](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1707-L1707) | WriteInterfaceErrorLog | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4939,7 +4939,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatConnectionState` · L868–876
 
-[Drilling.Common/Interface/CInterfaceManager.cs:868–876](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L868-L876)
+[Drilling.Common/Interface/CInterfaceManager.cs:868–876](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L868-L876)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4958,9 +4958,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:780–780](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L780-L780) | FormatConnectionState | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:786–786](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L786-L786) | FormatConnectionState | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:805–805](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L805-L805) | FormatConnectionState | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:780–780](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L780-L780) | FormatConnectionState | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:786–786](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L786-L786) | FormatConnectionState | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:805–805](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L805-L805) | FormatConnectionState | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -4982,7 +4982,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeNickName` · L878–881
 
-[Drilling.Common/Interface/CInterfaceManager.cs:878–881](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L878-L881)
+[Drilling.Common/Interface/CInterfaceManager.cs:878–881](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L878-L881)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5001,8 +5001,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:744–744](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L744-L744) | NormalizeNickName | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:747–747](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L747-L747) | NormalizeNickName | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:744–744](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L744-L744) | NormalizeNickName | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:747–747](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L747-L747) | NormalizeNickName | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5023,7 +5023,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateDeviceKey` · L883–886
 
-[Drilling.Common/Interface/CInterfaceManager.cs:883–886](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L883-L886)
+[Drilling.Common/Interface/CInterfaceManager.cs:883–886](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L883-L886)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5043,17 +5043,17 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:169–169](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L169-L169) | CreateDeviceKey | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:343–343](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L343-L343) | CreateDeviceKey | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:405–405](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L405-L405) | CreateDeviceKey | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:410–410](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L410-L410) | CreateDeviceKey | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:415–415](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L415-L415) | CreateDeviceKey | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:420–420](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L420-L420) | CreateDeviceKey | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:654–654](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L654-L654) | CreateDeviceKey | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:734–734](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L734-L734) | CreateDeviceKey | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:912–912](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L912-L912) | CreateDeviceKey | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:914–914](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L914-L914) | CreateDeviceKey | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2140–2140](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2140-L2140) | CreateDeviceKey | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:169–169](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L169-L169) | CreateDeviceKey | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:343–343](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L343-L343) | CreateDeviceKey | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:405–405](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L405-L405) | CreateDeviceKey | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:410–410](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L410-L410) | CreateDeviceKey | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:415–415](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L415-L415) | CreateDeviceKey | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:420–420](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L420-L420) | CreateDeviceKey | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:654–654](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L654-L654) | CreateDeviceKey | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:734–734](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L734-L734) | CreateDeviceKey | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:912–912](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L912-L912) | CreateDeviceKey | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:914–914](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L914-L914) | CreateDeviceKey | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2140–2140](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2140-L2140) | CreateDeviceKey | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -5065,7 +5065,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatDeviceName` · L888–891
 
-[Drilling.Common/Interface/CInterfaceManager.cs:888–891](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L888-L891)
+[Drilling.Common/Interface/CInterfaceManager.cs:888–891](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L888-L891)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5084,13 +5084,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:172–172](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L172-L172) | FormatDeviceName | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:759–759](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L759-L759) | FormatDeviceName | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1014–1014](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1014-L1014) | FormatDeviceName | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1185–1185](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1185-L1185) | FormatDeviceName | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1416–1416](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1416-L1416) | FormatDeviceName | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1535–1535](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1535-L1535) | FormatDeviceName | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2141–2141](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2141-L2141) | FormatDeviceName | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:172–172](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L172-L172) | FormatDeviceName | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:759–759](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L759-L759) | FormatDeviceName | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1014–1014](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1014-L1014) | FormatDeviceName | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1185–1185](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1185-L1185) | FormatDeviceName | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1416–1416](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1416-L1416) | FormatDeviceName | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1535–1535](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1535-L1535) | FormatDeviceName | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2141–2141](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2141-L2141) | FormatDeviceName | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -5102,7 +5102,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatDeviceName` · L893–896
 
-[Drilling.Common/Interface/CInterfaceManager.cs:893–896](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L893-L896)
+[Drilling.Common/Interface/CInterfaceManager.cs:893–896](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L893-L896)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5122,11 +5122,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:734–734](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L734-L734) | FormatDeviceName | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:986–986](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L986-L986) | FormatDeviceName | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1157–1157](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1157-L1157) | FormatDeviceName | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1388–1388](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1388-L1388) | FormatDeviceName | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1514–1514](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1514-L1514) | FormatDeviceName | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:734–734](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L734-L734) | FormatDeviceName | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:986–986](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L986-L986) | FormatDeviceName | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1157–1157](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1157-L1157) | FormatDeviceName | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1388–1388](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1388-L1388) | FormatDeviceName | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1514–1514](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1514-L1514) | FormatDeviceName | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -5138,7 +5138,7 @@ flowchart TD
 
 ### MethodDeclaration `InitializeSimulatedScannerOutputs` · L899–922
 
-[Drilling.Common/Interface/CInterfaceManager.cs:899–922](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L899-L922)
+[Drilling.Common/Interface/CInterfaceManager.cs:899–922](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L899-L922)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5163,7 +5163,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CManager.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Managers/CManager.cs#L98-L98) | _interfaceManager.InitializeSimulatedScannerOutputs | False |
+| [Drilling.Common/Managers/CManager.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CManager.cs#L98-L98) | _interfaceManager.InitializeSimulatedScannerOutputs | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5236,7 +5236,7 @@ flowchart TD
 
 ### MethodDeclaration `GetLaserStatus` · L924–928
 
-[Drilling.Common/Interface/CInterfaceManager.cs:924–928](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L924-L928)
+[Drilling.Common/Interface/CInterfaceManager.cs:924–928](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L924-L928)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5274,7 +5274,7 @@ flowchart TD
 
 ### MethodDeclaration `GetLaserStatus` · L930–942
 
-[Drilling.Common/Interface/CInterfaceManager.cs:930–942](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L930-L942)
+[Drilling.Common/Interface/CInterfaceManager.cs:930–942](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L930-L942)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5294,8 +5294,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:927–927](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L927-L927) | GetLaserStatus | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:1244–1244](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L1244-L1244) | _interfaceManager.GetLaserStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:927–927](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L927-L927) | GetLaserStatus | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:1268–1268](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L1268-L1268) | _interfaceManager.GetLaserStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5345,7 +5345,7 @@ flowchart TD
 
 ### MethodDeclaration `SetLaser` · L944–948
 
-[Drilling.Common/Interface/CInterfaceManager.cs:944–948](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L944-L948)
+[Drilling.Common/Interface/CInterfaceManager.cs:944–948](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L944-L948)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5385,7 +5385,7 @@ flowchart TD
 
 ### MethodDeclaration `SetLaser` · L950–966
 
-[Drilling.Common/Interface/CInterfaceManager.cs:950–966](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L950-L966)
+[Drilling.Common/Interface/CInterfaceManager.cs:950–966](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L950-L966)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5407,7 +5407,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:947–947](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L947-L947) | SetLaser | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:947–947](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L947-L947) | SetLaser | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5462,7 +5462,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteTalonLaserCommand` · L968–972
 
-[Drilling.Common/Interface/CInterfaceManager.cs:968–972](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L968-L972)
+[Drilling.Common/Interface/CInterfaceManager.cs:968–972](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L968-L972)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5506,7 +5506,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteTalonLaserCommand` · L974–1034
 
-[Drilling.Common/Interface/CInterfaceManager.cs:974–1034](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L974-L1034)
+[Drilling.Common/Interface/CInterfaceManager.cs:974–1034](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L974-L1034)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5529,10 +5529,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:961–961](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L961-L961) | ExecuteTalonLaserCommand | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:971–971](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L971-L971) | ExecuteTalonLaserCommand | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1072–1072](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1072-L1072) | ExecuteTalonLaserCommand | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5410–5410](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5410-L5410) | _interfaceManager.ExecuteTalonLaserCommand | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:961–961](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L961-L961) | ExecuteTalonLaserCommand | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:971–971](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L971-L971) | ExecuteTalonLaserCommand | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1072–1072](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1072-L1072) | ExecuteTalonLaserCommand | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5488–5488](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5488-L5488) | _interfaceManager.ExecuteTalonLaserCommand | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5675,7 +5675,7 @@ flowchart TD
 
 ### MethodDeclaration `RefreshTalonLaserStatus` · L1036–1040
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1036–1040](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1036-L1040)
+[Drilling.Common/Interface/CInterfaceManager.cs:1036–1040](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1036-L1040)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5714,7 +5714,7 @@ flowchart TD
 
 ### MethodDeclaration `RefreshTalonLaserStatus` · L1042–1045
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1042–1045](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1042-L1045)
+[Drilling.Common/Interface/CInterfaceManager.cs:1042–1045](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1042-L1045)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5734,9 +5734,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:935–935](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L935-L935) | RefreshTalonLaserStatus | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1039–1039](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1039-L1039) | RefreshTalonLaserStatus | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5385–5385](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5385-L5385) | _interfaceManager.RefreshTalonLaserStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:935–935](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L935-L935) | RefreshTalonLaserStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1039–1039](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1039-L1039) | RefreshTalonLaserStatus | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5463–5463](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5463-L5463) | _interfaceManager.RefreshTalonLaserStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5755,7 +5755,7 @@ flowchart TD
 
 ### MethodDeclaration `RefreshTalonLaserStatus` · L1047–1047
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1047–1047](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1047-L1047)
+[Drilling.Common/Interface/CInterfaceManager.cs:1047–1047](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1047-L1047)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5776,8 +5776,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1044–1044](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1044-L1044) | RefreshTalonLaserStatus | False |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:206–206](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L206-L206) | interfaceManager.RefreshTalonLaserStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1044–1044](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1044-L1044) | RefreshTalonLaserStatus | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:203–203](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L203-L203) | interfaceManager.RefreshTalonLaserStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5799,7 +5799,7 @@ flowchart TD
 
 ### MethodDeclaration `RefreshTalonLaserStatusAsync` · L1048–1080
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1048–1080](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1048-L1080)
+[Drilling.Common/Interface/CInterfaceManager.cs:1048–1080](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1048-L1080)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5820,8 +5820,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1047–1047](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1047-L1047) | RefreshTalonLaserStatusAsync | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2101–2101](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2101-L2101) | RefreshTalonLaserStatusAsync | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1047–1047](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1047-L1047) | RefreshTalonLaserStatusAsync | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2101–2101](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2101-L2101) | RefreshTalonLaserStatusAsync | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5877,7 +5877,7 @@ flowchart TD
 
 ### MethodDeclaration `GetAttenuatorStatus` · L1082–1086
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1082–1086](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1082-L1086)
+[Drilling.Common/Interface/CInterfaceManager.cs:1082–1086](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1082-L1086)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5896,7 +5896,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1408–1408](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Station/CStationProcess.cs#L1408-L1408) | _interfaceManager.GetAttenuatorStatus | False |
+| [Drilling.Common/Station/CStationProcess.cs:1408–1408](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStationProcess.cs#L1408-L1408) | _interfaceManager.GetAttenuatorStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5919,7 +5919,7 @@ flowchart TD
 
 ### MethodDeclaration `GetAttenuatorStatus` · L1088–1095
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1088–1095](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1088-L1095)
+[Drilling.Common/Interface/CInterfaceManager.cs:1088–1095](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1088-L1095)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5939,11 +5939,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1085–1085](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1085-L1085) | GetAttenuatorStatus | False |
-| [Drilling.UI/Menu/Menus/CMenuMain.cs:1645–1645](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMain.cs#L1645-L1645) | interfaceManager.GetAttenuatorStatus | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:1245–1245](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L1245-L1245) | _interfaceManager.GetAttenuatorStatus | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5936–5936](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5936-L5936) | _interfaceManager.GetAttenuatorStatus | False |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:226–226](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L226-L226) | interfaceManager.GetAttenuatorStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1085–1085](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1085-L1085) | GetAttenuatorStatus | False |
+| [Drilling.UI/Menu/Menus/CMenuMain.cs:1645–1645](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMain.cs#L1645-L1645) | interfaceManager.GetAttenuatorStatus | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:1269–1269](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L1269-L1269) | _interfaceManager.GetAttenuatorStatus | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:6014–6014](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L6014-L6014) | _interfaceManager.GetAttenuatorStatus | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:223–223](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L223-L223) | interfaceManager.GetAttenuatorStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5984,7 +5984,7 @@ flowchart TD
 
 ### MethodDeclaration `GetCachedAttenuatorStatus` · L1097–1100
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1097–1100](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1097-L1100)
+[Drilling.Common/Interface/CInterfaceManager.cs:1097–1100](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1097-L1100)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6003,7 +6003,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CManager.cs:302–302](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Managers/CManager.cs#L302-L302) | _interfaceManager.GetCachedAttenuatorStatus | False |
+| [Drilling.Common/Managers/CManager.cs:302–302](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CManager.cs#L302-L302) | _interfaceManager.GetCachedAttenuatorStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6022,7 +6022,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteAttenuatorCommand` · L1102–1106
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1102–1106](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1102-L1106)
+[Drilling.Common/Interface/CInterfaceManager.cs:1102–1106](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1102-L1106)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6066,7 +6066,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteAttenuatorCommand` · L1108–1128
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1108–1128](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1108-L1128)
+[Drilling.Common/Interface/CInterfaceManager.cs:1108–1128](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1108-L1128)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6089,15 +6089,15 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L64-L64) | ExecuteAttenuatorCommand | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1105–1105](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1105-L1105) | ExecuteAttenuatorCommand | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1227–1227](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1227-L1227) | ExecuteAttenuatorCommand | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1237–1237](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1237-L1237) | ExecuteAttenuatorCommand | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2283–2283](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2283-L2283) | interfaces.ExecuteAttenuatorCommand | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5448–5448](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5448-L5448) | _interfaceManager.ExecuteAttenuatorCommand | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5493–5493](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5493-L5493) | _interfaceManager.ExecuteAttenuatorCommand | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5971–5971](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5971-L5971) | _interfaceManager.ExecuteAttenuatorCommand | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:6058–6058](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L6058-L6058) | _interfaceManager.ExecuteAttenuatorCommand | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L64-L64) | ExecuteAttenuatorCommand | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1105–1105](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1105-L1105) | ExecuteAttenuatorCommand | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1227–1227](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1227-L1227) | ExecuteAttenuatorCommand | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1237–1237](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1237-L1237) | ExecuteAttenuatorCommand | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2283–2283](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2283-L2283) | interfaces.ExecuteAttenuatorCommand | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5526–5526](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5526-L5526) | _interfaceManager.ExecuteAttenuatorCommand | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5571–5571](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5571-L5571) | _interfaceManager.ExecuteAttenuatorCommand | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:6049–6049](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L6049-L6049) | _interfaceManager.ExecuteAttenuatorCommand | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:6136–6136](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L6136-L6136) | _interfaceManager.ExecuteAttenuatorCommand | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6149,7 +6149,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteAttenuatorCommandCore` · L1130–1203
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1130–1203](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1130-L1203)
+[Drilling.Common/Interface/CInterfaceManager.cs:1130–1203](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1130-L1203)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6172,9 +6172,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1120–1120](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1120-L1120) | ExecuteAttenuatorCommandCore | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2033–2033](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2033-L2033) | ExecuteAttenuatorCommandCore | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2058–2058](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2058-L2058) | ExecuteAttenuatorCommandCore | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1120–1120](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1120-L1120) | ExecuteAttenuatorCommandCore | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2033–2033](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2033-L2033) | ExecuteAttenuatorCommandCore | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2058–2058](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2058-L2058) | ExecuteAttenuatorCommandCore | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6325,7 +6325,7 @@ flowchart TD
 
 ### MethodDeclaration `RefreshAttenuatorStatus` · L1205–1209
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1205–1209](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1205-L1209)
+[Drilling.Common/Interface/CInterfaceManager.cs:1205–1209](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1205-L1209)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6366,7 +6366,7 @@ flowchart TD
 
 ### MethodDeclaration `RefreshAttenuatorStatus` · L1211–1214
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1211–1214](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1211-L1214)
+[Drilling.Common/Interface/CInterfaceManager.cs:1211–1214](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1211-L1214)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6386,10 +6386,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1208–1208](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1208-L1208) | RefreshAttenuatorStatus | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5420–5420](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5420-L5420) | _interfaceManager.RefreshAttenuatorStatus | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5464–5464](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5464-L5464) | _interfaceManager.RefreshAttenuatorStatus | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5500–5500](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5500-L5500) | _interfaceManager.RefreshAttenuatorStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1208–1208](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1208-L1208) | RefreshAttenuatorStatus | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5498–5498](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5498-L5498) | _interfaceManager.RefreshAttenuatorStatus | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5542–5542](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5542-L5542) | _interfaceManager.RefreshAttenuatorStatus | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5578–5578](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5578-L5578) | _interfaceManager.RefreshAttenuatorStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6408,7 +6408,7 @@ flowchart TD
 
 ### MethodDeclaration `RefreshAttenuatorStatus` · L1216–1245
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1216–1245](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1216-L1245)
+[Drilling.Common/Interface/CInterfaceManager.cs:1216–1245](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1216-L1245)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6429,8 +6429,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1135–1135](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1135-L1135) | RefreshAttenuatorStatus | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1213–1213](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1213-L1213) | RefreshAttenuatorStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1135–1135](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1135-L1135) | RefreshAttenuatorStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1213–1213](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1213-L1213) | RefreshAttenuatorStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6508,7 +6508,7 @@ flowchart TD
 
 ### MethodDeclaration `IsAttenuatorSelectingCommand` · L1247–1250
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1247–1250](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1247-L1250)
+[Drilling.Common/Interface/CInterfaceManager.cs:1247–1250](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1247-L1250)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6527,7 +6527,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1188–1188](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1188-L1188) | IsAttenuatorSelectingCommand | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1188–1188](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1188-L1188) | IsAttenuatorSelectingCommand | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -6539,7 +6539,7 @@ flowchart TD
 
 ### MethodDeclaration `ValidateAttenuatorCommand` · L1252–1320
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1252–1320](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1252-L1320)
+[Drilling.Common/Interface/CInterfaceManager.cs:1252–1320](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1252-L1320)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6650,7 +6650,7 @@ flowchart TD
 
 ### MethodDeclaration `GetBETStatus` · L1322–1326
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1322–1326](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1322-L1326)
+[Drilling.Common/Interface/CInterfaceManager.cs:1322–1326](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1322-L1326)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6688,7 +6688,7 @@ flowchart TD
 
 ### MethodDeclaration `GetBETStatus` · L1328–1336
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1328–1336](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1328-L1336)
+[Drilling.Common/Interface/CInterfaceManager.cs:1328–1336](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1328-L1336)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6708,8 +6708,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1325–1325](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1325-L1325) | GetBETStatus | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:1246–1246](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L1246-L1246) | _interfaceManager.GetBETStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1325–1325](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1325-L1325) | GetBETStatus | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:1270–1270](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L1270-L1270) | _interfaceManager.GetBETStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6744,7 +6744,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteBETCommand` · L1338–1342
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1338–1342](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1338-L1342)
+[Drilling.Common/Interface/CInterfaceManager.cs:1338–1342](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1338-L1342)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6789,7 +6789,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteBETCommand` · L1344–1424
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1344–1424](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1344-L1424)
+[Drilling.Common/Interface/CInterfaceManager.cs:1344–1424](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1344-L1424)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6813,11 +6813,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1341–1341](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1341-L1341) | ExecuteBETCommand | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1375–1375](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1375-L1375) | ExecuteBETCommand | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1449–1449](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1449-L1449) | ExecuteBETCommand | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5569–5569](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5569-L5569) | _interfaceManager.ExecuteBETCommand | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5589–5589](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5589-L5589) | _interfaceManager.ExecuteBETCommand | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1341–1341](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1341-L1341) | ExecuteBETCommand | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1375–1375](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1375-L1375) | ExecuteBETCommand | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1449–1449](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1449-L1449) | ExecuteBETCommand | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5647–5647](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5647-L5647) | _interfaceManager.ExecuteBETCommand | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5667–5667](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5667-L5667) | _interfaceManager.ExecuteBETCommand | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6984,7 +6984,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesItem` · L1364–1367
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1364–1367](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1364-L1367)
+[Drilling.Common/Interface/CInterfaceManager.cs:1364–1367](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1364-L1367)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7011,7 +7011,7 @@ flowchart TD
 
 ### MethodDeclaration `RefreshBETStatus` · L1426–1430
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1426–1430](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1426-L1430)
+[Drilling.Common/Interface/CInterfaceManager.cs:1426–1430](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1426-L1430)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7052,7 +7052,7 @@ flowchart TD
 
 ### MethodDeclaration `RefreshBETStatus` · L1432–1435
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1432–1435](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1432-L1435)
+[Drilling.Common/Interface/CInterfaceManager.cs:1432–1435](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1432-L1435)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7072,9 +7072,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1332–1332](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1332-L1332) | RefreshBETStatus | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1429–1429](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1429-L1429) | RefreshBETStatus | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5550–5550](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5550-L5550) | _interfaceManager.RefreshBETStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1332–1332](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1332-L1332) | RefreshBETStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1429–1429](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1429-L1429) | RefreshBETStatus | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5628–5628](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5628-L5628) | _interfaceManager.RefreshBETStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7093,7 +7093,7 @@ flowchart TD
 
 ### MethodDeclaration `RefreshBETStatus` · L1437–1437
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1437–1437](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1437-L1437)
+[Drilling.Common/Interface/CInterfaceManager.cs:1437–1437](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1437-L1437)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7114,9 +7114,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1356–1356](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1356-L1356) | RefreshBETStatus | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1434–1434](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1434-L1434) | RefreshBETStatus | False |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:244–244](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L244-L244) | interfaceManager.RefreshBETStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1356–1356](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1356-L1356) | RefreshBETStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1434–1434](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1434-L1434) | RefreshBETStatus | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:241–241](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L241-L241) | interfaceManager.RefreshBETStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7138,7 +7138,7 @@ flowchart TD
 
 ### MethodDeclaration `RefreshBETStatusAsync` · L1438–1457
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1438–1457](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1438-L1457)
+[Drilling.Common/Interface/CInterfaceManager.cs:1438–1457](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1438-L1457)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7159,8 +7159,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1437–1437](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1437-L1437) | RefreshBETStatusAsync | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2112–2112](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2112-L2112) | RefreshBETStatusAsync | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1437–1437](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1437-L1437) | RefreshBETStatusAsync | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2112–2112](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2112-L2112) | RefreshBETStatusAsync | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7216,7 +7216,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadBETData` · L1459–1462
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1459–1462](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1459-L1462)
+[Drilling.Common/Interface/CInterfaceManager.cs:1459–1462](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1459-L1462)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7235,8 +7235,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1362–1362](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1362-L1362) | LoadBETData | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:809–809](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L809-L809) | _interfaceManager.LoadBETData | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1362–1362](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1362-L1362) | LoadBETData | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:825–825](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L825-L825) | _interfaceManager.LoadBETData | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7260,7 +7260,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveBETData` · L1464–1467
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1464–1467](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1464-L1467)
+[Drilling.Common/Interface/CInterfaceManager.cs:1464–1467](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1464-L1467)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7280,7 +7280,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5556–5556](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5556-L5556) | _interfaceManager.SaveBETData | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5634–5634](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5634-L5634) | _interfaceManager.SaveBETData | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7300,7 +7300,7 @@ flowchart TD
 
 ### MethodDeclaration `GetPowerMeterStatus` · L1469–1473
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1469–1473](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1469-L1473)
+[Drilling.Common/Interface/CInterfaceManager.cs:1469–1473](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1469-L1473)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7319,10 +7319,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CManager.cs:304–304](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Managers/CManager.cs#L304-L304) | _interfaceManager.GetPowerMeterStatus | False |
-| [Drilling.Common/Station/CStationProcess.cs:1153–1153](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Station/CStationProcess.cs#L1153-L1153) | _interfaceManager.GetPowerMeterStatus | False |
-| [Drilling.Common/Station/CStationProcess.cs:1411–1411](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Station/CStationProcess.cs#L1411-L1411) | _interfaceManager.GetPowerMeterStatus | False |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:262–262](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L262-L262) | interfaceManager.GetPowerMeterStatus | False |
+| [Drilling.Common/Managers/CManager.cs:304–304](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CManager.cs#L304-L304) | _interfaceManager.GetPowerMeterStatus | False |
+| [Drilling.Common/Station/CStationProcess.cs:1153–1153](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStationProcess.cs#L1153-L1153) | _interfaceManager.GetPowerMeterStatus | False |
+| [Drilling.Common/Station/CStationProcess.cs:1411–1411](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStationProcess.cs#L1411-L1411) | _interfaceManager.GetPowerMeterStatus | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:259–259](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L259-L259) | interfaceManager.GetPowerMeterStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7345,7 +7345,7 @@ flowchart TD
 
 ### MethodDeclaration `GetPowerMeterStatus` · L1475–1478
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1475–1478](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1475-L1478)
+[Drilling.Common/Interface/CInterfaceManager.cs:1475–1478](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1475-L1478)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7365,13 +7365,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1472–1472](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1472-L1472) | GetPowerMeterStatus | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1501–1501](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1501-L1501) | GetPowerMeterStatus | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:498–498](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureRun.cs#L498-L498) | Interfaces.GetPowerMeterStatus | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:1223–1223](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L1223-L1223) | _interfaceManager.GetPowerMeterStatus | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:1247–1247](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L1247-L1247) | _interfaceManager.GetPowerMeterStatus | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:6096–6096](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L6096-L6096) | _interfaceManager.GetPowerMeterStatus | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:6115–6115](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L6115-L6115) | _interfaceManager.GetPowerMeterStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1472–1472](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1472-L1472) | GetPowerMeterStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1501–1501](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1501-L1501) | GetPowerMeterStatus | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:498–498](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L498-L498) | Interfaces.GetPowerMeterStatus | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:1247–1247](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L1247-L1247) | _interfaceManager.GetPowerMeterStatus | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:1271–1271](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L1271-L1271) | _interfaceManager.GetPowerMeterStatus | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:6174–6174](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L6174-L6174) | _interfaceManager.GetPowerMeterStatus | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:6193–6193](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L6193-L6193) | _interfaceManager.GetPowerMeterStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7390,7 +7390,7 @@ flowchart TD
 
 ### MethodDeclaration `SetPowerMeterSimulationAttenuator` · L1480–1488
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1480–1488](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1480-L1488)
+[Drilling.Common/Interface/CInterfaceManager.cs:1480–1488](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1480-L1488)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7410,9 +7410,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:375–375](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureRun.cs#L375-L375) | Interfaces.SetPowerMeterSimulationAttenuator | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5599–5599](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5599-L5599) | _interfaceManager.SetPowerMeterSimulationAttenuator | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5944–5944](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5944-L5944) | _interfaceManager.SetPowerMeterSimulationAttenuator | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:375–375](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L375-L375) | Interfaces.SetPowerMeterSimulationAttenuator | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5677–5677](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5677-L5677) | _interfaceManager.SetPowerMeterSimulationAttenuator | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:6022–6022](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L6022-L6022) | _interfaceManager.SetPowerMeterSimulationAttenuator | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -7435,7 +7435,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecutePowerMeterCommand` · L1490–1494
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1490–1494](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1490-L1494)
+[Drilling.Common/Interface/CInterfaceManager.cs:1490–1494](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1490-L1494)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7479,7 +7479,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecutePowerMeterCommand` · L1496–1549
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1496–1549](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1496-L1549)
+[Drilling.Common/Interface/CInterfaceManager.cs:1496–1549](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1496-L1549)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7501,10 +7501,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1493–1493](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1493-L1493) | ExecutePowerMeterCommand | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:494–494](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureRun.cs#L494-L494) | Interfaces.ExecutePowerMeterCommand | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5630–5630](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5630-L5630) | _interfaceManager.ExecutePowerMeterCommand | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:6090–6090](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L6090-L6090) | _interfaceManager.ExecutePowerMeterCommand | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1493–1493](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1493-L1493) | ExecutePowerMeterCommand | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:494–494](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L494-L494) | Interfaces.ExecutePowerMeterCommand | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5708–5708](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5708-L5708) | _interfaceManager.ExecutePowerMeterCommand | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:6168–6168](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L6168-L6168) | _interfaceManager.ExecutePowerMeterCommand | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7639,7 +7639,7 @@ flowchart TD
 
 ### MethodDeclaration `RefreshPowerMeterStatus` · L1551–1555
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1551–1555](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1551-L1555)
+[Drilling.Common/Interface/CInterfaceManager.cs:1551–1555](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1551-L1555)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7678,7 +7678,7 @@ flowchart TD
 
 ### MethodDeclaration `RefreshPowerMeterStatus` · L1557–1561
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1557–1561](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1557-L1561)
+[Drilling.Common/Interface/CInterfaceManager.cs:1557–1561](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1557-L1561)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7698,8 +7698,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1554–1554](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1554-L1554) | RefreshPowerMeterStatus | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5602–5602](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5602-L5602) | _interfaceManager.RefreshPowerMeterStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1554–1554](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1554-L1554) | RefreshPowerMeterStatus | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5680–5680](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5680-L5680) | _interfaceManager.RefreshPowerMeterStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7720,7 +7720,7 @@ flowchart TD
 
 ### MethodDeclaration `GetPicoMotorStatus` · L1563–1582
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1563–1582](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1563-L1582)
+[Drilling.Common/Interface/CInterfaceManager.cs:1563–1582](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1563-L1582)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7739,9 +7739,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1619–1619](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1619-L1619) | GetPicoMotorStatus | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5884–5884](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5884-L5884) | _interfaceManager.GetPicoMotorStatus | False |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:279–279](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L279-L279) | interfaceManager.GetPicoMotorStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1619–1619](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1619-L1619) | GetPicoMotorStatus | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5962–5962](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5962-L5962) | _interfaceManager.GetPicoMotorStatus | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:276–276](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L276-L276) | interfaceManager.GetPicoMotorStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7782,7 +7782,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectNumber` · L1565–1568
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1565–1568](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1565-L1568)
+[Drilling.Common/Interface/CInterfaceManager.cs:1565–1568](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1565-L1568)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7809,7 +7809,7 @@ flowchart TD
 
 ### MethodDeclaration `GetPicoMotorStatus` · L1584–1615
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1584–1615](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1584-L1615)
+[Drilling.Common/Interface/CInterfaceManager.cs:1584–1615](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1584-L1615)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7829,8 +7829,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1581–1581](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1581-L1581) | GetPicoMotorStatus | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1624–1624](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1624-L1624) | GetPicoMotorStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1581–1581](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1581-L1581) | GetPicoMotorStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1624–1624](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1624-L1624) | GetPicoMotorStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7887,7 +7887,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesItem` · L1586–1589
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1586–1589](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1586-L1589)
+[Drilling.Common/Interface/CInterfaceManager.cs:1586–1589](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1586-L1589)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7914,7 +7914,7 @@ flowchart TD
 
 ### MethodDeclaration `RefreshPicoMotorStatus` · L1617–1620
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1617–1620](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1617-L1620)
+[Drilling.Common/Interface/CInterfaceManager.cs:1617–1620](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1617-L1620)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7948,7 +7948,7 @@ flowchart TD
 
 ### MethodDeclaration `RefreshPicoMotorStatus` · L1622–1625
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1622–1625](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1622-L1625)
+[Drilling.Common/Interface/CInterfaceManager.cs:1622–1625](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1622-L1625)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7983,7 +7983,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecutePicoMotorCommand` · L1627–1641
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1627–1641](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1627-L1641)
+[Drilling.Common/Interface/CInterfaceManager.cs:1627–1641](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1627-L1641)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8005,12 +8005,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5656–5656](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5656-L5656) | _interfaceManager.ExecutePicoMotorCommand | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5728–5728](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5728-L5728) | _interfaceManager.ExecutePicoMotorCommand | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5768–5768](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5768-L5768) | _interfaceManager.ExecutePicoMotorCommand | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5793–5793](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5793-L5793) | _interfaceManager.ExecutePicoMotorCommand | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5820–5820](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5820-L5820) | _interfaceManager.ExecutePicoMotorCommand | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5857–5857](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5857-L5857) | _interfaceManager.ExecutePicoMotorCommand | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5734–5734](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5734-L5734) | _interfaceManager.ExecutePicoMotorCommand | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5806–5806](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5806-L5806) | _interfaceManager.ExecutePicoMotorCommand | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5846–5846](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5846-L5846) | _interfaceManager.ExecutePicoMotorCommand | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5871–5871](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5871-L5871) | _interfaceManager.ExecutePicoMotorCommand | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5898–5898](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5898-L5898) | _interfaceManager.ExecutePicoMotorCommand | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5935–5935](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5935-L5935) | _interfaceManager.ExecutePicoMotorCommand | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8051,7 +8051,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectNumber` · L1629–1632
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1629–1632](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1629-L1632)
+[Drilling.Common/Interface/CInterfaceManager.cs:1629–1632](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1629-L1632)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8078,7 +8078,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecutePicoMotorCommand` · L1643–1668
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1643–1668](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1643-L1668)
+[Drilling.Common/Interface/CInterfaceManager.cs:1643–1668](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1643-L1668)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8101,7 +8101,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1640–1640](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1640-L1640) | ExecutePicoMotorCommand | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1640–1640](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1640-L1640) | ExecutePicoMotorCommand | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8158,7 +8158,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesItem` · L1645–1648
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1645–1648](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1645-L1648)
+[Drilling.Common/Interface/CInterfaceManager.cs:1645–1648](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1645-L1648)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8185,7 +8185,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecutePicoMotorAllMove` · L1670–1684
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1670–1684](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1670-L1684)
+[Drilling.Common/Interface/CInterfaceManager.cs:1670–1684](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1670-L1684)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8207,7 +8207,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5833–5833](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5833-L5833) | _interfaceManager.ExecutePicoMotorAllMove | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5911–5911](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5911-L5911) | _interfaceManager.ExecutePicoMotorAllMove | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8248,7 +8248,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectNumber` · L1672–1675
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1672–1675](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1672-L1675)
+[Drilling.Common/Interface/CInterfaceManager.cs:1672–1675](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1672-L1675)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8275,7 +8275,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecutePicoMotorAllMove` · L1686–1711
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1686–1711](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1686-L1711)
+[Drilling.Common/Interface/CInterfaceManager.cs:1686–1711](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1686-L1711)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8298,7 +8298,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1683–1683](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1683-L1683) | ExecutePicoMotorAllMove | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1683–1683](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1683-L1683) | ExecutePicoMotorAllMove | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8357,7 +8357,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesItem` · L1688–1691
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1688–1691](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1688-L1691)
+[Drilling.Common/Interface/CInterfaceManager.cs:1688–1691](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1688-L1691)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8384,7 +8384,7 @@ flowchart TD
 
 ### MethodDeclaration `SetSimulLaserHead` · L1713–1724
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1713–1724](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1713-L1724)
+[Drilling.Common/Interface/CInterfaceManager.cs:1713–1724](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1713-L1724)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8405,8 +8405,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:955–955](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L955-L955) | SetSimulLaserHead | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:964–964](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L964-L964) | SetSimulLaserHead | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:955–955](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L955-L955) | SetSimulLaserHead | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:964–964](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L964-L964) | SetSimulLaserHead | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8443,7 +8443,7 @@ flowchart TD
 
 ### MethodDeclaration `GetLaserOnHeads` · L1726–1735
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1726–1735](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1726-L1735)
+[Drilling.Common/Interface/CInterfaceManager.cs:1726–1735](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1726-L1735)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8462,7 +8462,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1715–1715](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1715-L1715) | GetLaserOnHeads | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1715–1715](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1715-L1715) | GetLaserOnHeads | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8493,7 +8493,7 @@ flowchart TD
 
 ### MethodDeclaration `GetTalonStatus` · L1737–1740
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1737–1740](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1737-L1740)
+[Drilling.Common/Interface/CInterfaceManager.cs:1737–1740](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1737-L1740)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8512,17 +8512,17 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:939–939](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L939-L939) | GetTalonStatus | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:956–956](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L956-L956) | GetTalonStatus | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:991–991](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L991-L991) | GetTalonStatus | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1008–1008](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1008-L1008) | GetTalonStatus | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1022–1022](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1022-L1022) | GetTalonStatus | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1031–1031](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1031-L1031) | GetTalonStatus | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1053–1053](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1053-L1053) | GetTalonStatus | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1075–1075](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1075-L1075) | GetTalonStatus | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1079–1079](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1079-L1079) | GetTalonStatus | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2120–2120](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2120-L2120) | GetTalonStatus | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2125–2125](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2125-L2125) | GetTalonStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:939–939](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L939-L939) | GetTalonStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:956–956](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L956-L956) | GetTalonStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:991–991](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L991-L991) | GetTalonStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1008–1008](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1008-L1008) | GetTalonStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1022–1022](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1022-L1022) | GetTalonStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1031–1031](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1031-L1031) | GetTalonStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1053–1053](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1053-L1053) | GetTalonStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1075–1075](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1075-L1075) | GetTalonStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1079–1079](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1079-L1079) | GetTalonStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2120–2120](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2120-L2120) | GetTalonStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2125–2125](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2125-L2125) | GetTalonStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8541,7 +8541,7 @@ flowchart TD
 
 ### MethodDeclaration `SetTalonStatus` · L1742–1745
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1742–1745](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1742-L1745)
+[Drilling.Common/Interface/CInterfaceManager.cs:1742–1745](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1742-L1745)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8561,11 +8561,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:957–957](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L957-L957) | SetTalonStatus | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:992–992](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L992-L992) | SetTalonStatus | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1008–1008](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1008-L1008) | SetTalonStatus | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1022–1022](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1022-L1022) | SetTalonStatus | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1032–1032](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1032-L1032) | SetTalonStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:957–957](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L957-L957) | SetTalonStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:992–992](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L992-L992) | SetTalonStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1008–1008](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1008-L1008) | SetTalonStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1022–1022](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1022-L1022) | SetTalonStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1032–1032](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1032-L1032) | SetTalonStatus | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -8577,7 +8577,7 @@ flowchart TD
 
 ### MethodDeclaration `GetAttenuatorStatusValue` · L1747–1759
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1747–1759](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1747-L1759)
+[Drilling.Common/Interface/CInterfaceManager.cs:1747–1759](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1747-L1759)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8596,19 +8596,19 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L71-L71) | GetAttenuatorStatusValue | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1099–1099](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1099-L1099) | GetAttenuatorStatusValue | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1162–1162](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1162-L1162) | GetAttenuatorStatusValue | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1179–1179](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1179-L1179) | GetAttenuatorStatusValue | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1200–1200](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1200-L1200) | GetAttenuatorStatusValue | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1221–1221](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1221-L1221) | GetAttenuatorStatusValue | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1230–1230](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1230-L1230) | GetAttenuatorStatusValue | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1234–1234](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1234-L1234) | GetAttenuatorStatusValue | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1240–1240](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1240-L1240) | GetAttenuatorStatusValue | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1244–1244](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1244-L1244) | GetAttenuatorStatusValue | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1805–1805](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1805-L1805) | GetAttenuatorStatusValue | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2028–2028](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2028-L2028) | GetAttenuatorStatusValue | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2034–2034](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2034-L2034) | GetAttenuatorStatusValue | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L71-L71) | GetAttenuatorStatusValue | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1099–1099](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1099-L1099) | GetAttenuatorStatusValue | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1162–1162](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1162-L1162) | GetAttenuatorStatusValue | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1179–1179](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1179-L1179) | GetAttenuatorStatusValue | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1200–1200](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1200-L1200) | GetAttenuatorStatusValue | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1221–1221](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1221-L1221) | GetAttenuatorStatusValue | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1230–1230](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1230-L1230) | GetAttenuatorStatusValue | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1234–1234](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1234-L1234) | GetAttenuatorStatusValue | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1240–1240](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1240-L1240) | GetAttenuatorStatusValue | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1244–1244](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1244-L1244) | GetAttenuatorStatusValue | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1805–1805](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1805-L1805) | GetAttenuatorStatusValue | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2028–2028](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2028-L2028) | GetAttenuatorStatusValue | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2034–2034](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2034-L2034) | GetAttenuatorStatusValue | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8644,7 +8644,7 @@ flowchart TD
 
 ### MethodDeclaration `SetAttenuatorStatus` · L1761–1765
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1761–1765](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1761-L1765)
+[Drilling.Common/Interface/CInterfaceManager.cs:1761–1765](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1761-L1765)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8664,9 +8664,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1163–1163](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1163-L1163) | SetAttenuatorStatus | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1179–1179](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1179-L1179) | SetAttenuatorStatus | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1201–1201](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1201-L1201) | SetAttenuatorStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1163–1163](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1163-L1163) | SetAttenuatorStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1179–1179](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1179-L1179) | SetAttenuatorStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1201–1201](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1201-L1201) | SetAttenuatorStatus | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -8688,7 +8688,7 @@ flowchart TD
 
 ### MethodDeclaration `GetBETStatusValue` · L1767–1770
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1767–1770](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1767-L1770)
+[Drilling.Common/Interface/CInterfaceManager.cs:1767–1770](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1767-L1770)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8707,14 +8707,14 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1335–1335](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1335-L1335) | GetBETStatusValue | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1393–1393](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1393-L1393) | GetBETStatusValue | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1410–1410](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1410-L1410) | GetBETStatusValue | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1420–1420](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1420-L1420) | GetBETStatusValue | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1443–1443](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1443-L1443) | GetBETStatusValue | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1452–1452](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1452-L1452) | GetBETStatusValue | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1456–1456](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1456-L1456) | GetBETStatusValue | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2127–2127](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2127-L2127) | GetBETStatusValue | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1335–1335](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1335-L1335) | GetBETStatusValue | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1393–1393](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1393-L1393) | GetBETStatusValue | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1410–1410](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1410-L1410) | GetBETStatusValue | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1420–1420](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1420-L1420) | GetBETStatusValue | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1443–1443](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1443-L1443) | GetBETStatusValue | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1452–1452](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1452-L1452) | GetBETStatusValue | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1456–1456](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1456-L1456) | GetBETStatusValue | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2127–2127](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2127-L2127) | GetBETStatusValue | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8735,7 +8735,7 @@ flowchart TD
 
 ### MethodDeclaration `SetBETStatus` · L1772–1775
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1772–1775](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1772-L1775)
+[Drilling.Common/Interface/CInterfaceManager.cs:1772–1775](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1772-L1775)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8755,9 +8755,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1394–1394](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1394-L1394) | SetBETStatus | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1410–1410](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1410-L1410) | SetBETStatus | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1422–1422](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1422-L1422) | SetBETStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1394–1394](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1394-L1394) | SetBETStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1410–1410](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1410-L1410) | SetBETStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1422–1422](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1422-L1422) | SetBETStatus | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -8769,7 +8769,7 @@ flowchart TD
 
 ### MethodDeclaration `GetPowerMeterStatusValue` · L1777–1780
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1777–1780](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1777-L1780)
+[Drilling.Common/Interface/CInterfaceManager.cs:1777–1780](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1777-L1780)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8788,11 +8788,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1477–1477](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1477-L1477) | GetPowerMeterStatusValue | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1520–1520](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1520-L1520) | GetPowerMeterStatusValue | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1533–1533](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1533-L1533) | GetPowerMeterStatusValue | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1539–1539](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1539-L1539) | GetPowerMeterStatusValue | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1560–1560](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1560-L1560) | GetPowerMeterStatusValue | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1477–1477](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1477-L1477) | GetPowerMeterStatusValue | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1520–1520](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1520-L1520) | GetPowerMeterStatusValue | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1533–1533](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1533-L1533) | GetPowerMeterStatusValue | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1539–1539](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1539-L1539) | GetPowerMeterStatusValue | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1560–1560](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1560-L1560) | GetPowerMeterStatusValue | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8811,7 +8811,7 @@ flowchart TD
 
 ### MethodDeclaration `SetPowerMeterStatus` · L1782–1785
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1782–1785](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1782-L1785)
+[Drilling.Common/Interface/CInterfaceManager.cs:1782–1785](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1782-L1785)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8831,9 +8831,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1521–1521](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1521-L1521) | SetPowerMeterStatus | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1533–1533](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1533-L1533) | SetPowerMeterStatus | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1540–1540](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1540-L1540) | SetPowerMeterStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1521–1521](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1521-L1521) | SetPowerMeterStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1533–1533](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1533-L1533) | SetPowerMeterStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1540–1540](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1540-L1540) | SetPowerMeterStatus | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -8845,7 +8845,7 @@ flowchart TD
 
 ### MethodDeclaration `CreatePowerMeterSimulationPower` · L1787–1810
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1787–1810](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1787-L1810)
+[Drilling.Common/Interface/CInterfaceManager.cs:1787–1810](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1787-L1810)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8864,7 +8864,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1519–1519](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1519-L1519) | CreatePowerMeterSimulationPower | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1519–1519](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1519-L1519) | CreatePowerMeterSimulationPower | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8922,7 +8922,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizePowerMeterSimulationAttenuator` · L1812–1820
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1812–1820](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1812-L1820)
+[Drilling.Common/Interface/CInterfaceManager.cs:1812–1820](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1812-L1820)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8941,7 +8941,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1806–1806](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1806-L1806) | NormalizePowerMeterSimulationAttenuator | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1806–1806](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1806-L1806) | NormalizePowerMeterSimulationAttenuator | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8973,7 +8973,7 @@ flowchart TD
 
 ### MethodDeclaration `PruneDeviceStateMaps` · L1822–1831
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1822–1831](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1822-L1831)
+[Drilling.Common/Interface/CInterfaceManager.cs:1822–1831](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1822-L1831)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8986,7 +8986,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2179–2179](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2179-L2179) | PruneDeviceStateMaps | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2179–2179](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2179-L2179) | PruneDeviceStateMaps | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9024,7 +9024,7 @@ flowchart TD
 
 ### MethodDeclaration `ClearDeviceStateMaps` · L1833–1842
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1833–1842](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1833-L1842)
+[Drilling.Common/Interface/CInterfaceManager.cs:1833–1842](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1833-L1842)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9037,7 +9037,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:207–207](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L207-L207) | ClearDeviceStateMaps | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:207–207](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L207-L207) | ClearDeviceStateMaps | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9075,7 +9075,7 @@ flowchart TD
 
 ### MethodDeclaration `PruneDeviceStateMap` · L1844–1861
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1844–1861](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1844-L1861)
+[Drilling.Common/Interface/CInterfaceManager.cs:1844–1861](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1844-L1861)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9095,12 +9095,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1824–1824](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1824-L1824) | PruneDeviceStateMap | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1825–1825](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1825-L1825) | PruneDeviceStateMap | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1827–1827](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1827-L1827) | PruneDeviceStateMap | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1828–1828](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1828-L1828) | PruneDeviceStateMap | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1829–1829](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1829-L1829) | PruneDeviceStateMap | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1830–1830](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1830-L1830) | PruneDeviceStateMap | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1824–1824](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1824-L1824) | PruneDeviceStateMap | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1825–1825](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1825-L1825) | PruneDeviceStateMap | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1827–1827](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1827-L1827) | PruneDeviceStateMap | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1828–1828](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1828-L1828) | PruneDeviceStateMap | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1829–1829](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1829-L1829) | PruneDeviceStateMap | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1830–1830](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1830-L1830) | PruneDeviceStateMap | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9140,7 +9140,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectNumber` · L1846–1849
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1846–1849](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1846-L1849)
+[Drilling.Common/Interface/CInterfaceManager.cs:1846–1849](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1846-L1849)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9167,7 +9167,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L1852–1855
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1852–1855](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1852-L1855)
+[Drilling.Common/Interface/CInterfaceManager.cs:1852–1855](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1852-L1855)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9201,7 +9201,7 @@ flowchart TD
 
 ### MethodDeclaration `GetTalonInterfaceData` · L1863–1876
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1863–1876](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1863-L1876)
+[Drilling.Common/Interface/CInterfaceManager.cs:1863–1876](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1863-L1876)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9214,11 +9214,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:926–926](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L926-L926) | GetTalonInterfaceData | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:946–946](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L946-L946) | GetTalonInterfaceData | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:970–970](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L970-L970) | GetTalonInterfaceData | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1038–1038](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1038-L1038) | GetTalonInterfaceData | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2076–2076](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2076-L2076) | GetTalonInterfaceData | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:926–926](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L926-L926) | GetTalonInterfaceData | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:946–946](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L946-L946) | GetTalonInterfaceData | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:970–970](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L970-L970) | GetTalonInterfaceData | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1038–1038](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1038-L1038) | GetTalonInterfaceData | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2076–2076](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2076-L2076) | GetTalonInterfaceData | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9243,7 +9243,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectNumber` · L1865–1868
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1865–1868](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1865-L1868)
+[Drilling.Common/Interface/CInterfaceManager.cs:1865–1868](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1865-L1868)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9270,7 +9270,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectNickName` · L1870–1873
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1870–1873](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1870-L1873)
+[Drilling.Common/Interface/CInterfaceManager.cs:1870–1873](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1870-L1873)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9297,7 +9297,7 @@ flowchart TD
 
 ### MethodDeclaration `GetTalonInterfaceData` · L1878–1881
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1878–1881](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1878-L1881)
+[Drilling.Common/Interface/CInterfaceManager.cs:1878–1881](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1878-L1881)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9316,10 +9316,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:932–932](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L932-L932) | GetTalonInterfaceData | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:952–952](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L952-L952) | GetTalonInterfaceData | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:983–983](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L983-L983) | GetTalonInterfaceData | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1050–1050](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1050-L1050) | GetTalonInterfaceData | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:932–932](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L932-L932) | GetTalonInterfaceData | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:952–952](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L952-L952) | GetTalonInterfaceData | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:983–983](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L983-L983) | GetTalonInterfaceData | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1050–1050](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1050-L1050) | GetTalonInterfaceData | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9338,7 +9338,7 @@ flowchart TD
 
 ### MethodDeclaration `GetAttenuatorInterfaceData` · L1883–1896
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1883–1896](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1883-L1896)
+[Drilling.Common/Interface/CInterfaceManager.cs:1883–1896](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1883-L1896)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9351,10 +9351,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1084–1084](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1084-L1084) | GetAttenuatorInterfaceData | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1104–1104](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1104-L1104) | GetAttenuatorInterfaceData | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1207–1207](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1207-L1207) | GetAttenuatorInterfaceData | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1791–1791](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1791-L1791) | GetAttenuatorInterfaceData | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1084–1084](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1084-L1084) | GetAttenuatorInterfaceData | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1104–1104](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1104-L1104) | GetAttenuatorInterfaceData | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1207–1207](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1207-L1207) | GetAttenuatorInterfaceData | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1791–1791](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1791-L1791) | GetAttenuatorInterfaceData | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9379,7 +9379,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectNumber` · L1885–1888
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1885–1888](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1885-L1888)
+[Drilling.Common/Interface/CInterfaceManager.cs:1885–1888](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1885-L1888)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9406,7 +9406,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectNickName` · L1890–1893
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1890–1893](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1890-L1893)
+[Drilling.Common/Interface/CInterfaceManager.cs:1890–1893](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1890-L1893)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9433,7 +9433,7 @@ flowchart TD
 
 ### MethodDeclaration `GetAttenuatorInterfaceData` · L1898–1901
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1898–1901](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1898-L1901)
+[Drilling.Common/Interface/CInterfaceManager.cs:1898–1901](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1898-L1901)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9452,10 +9452,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1154–1154](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1154-L1154) | GetAttenuatorInterfaceData | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1218–1218](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1218-L1218) | GetAttenuatorInterfaceData | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1800–1800](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1800-L1800) | GetAttenuatorInterfaceData | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2023–2023](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2023-L2023) | GetAttenuatorInterfaceData | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1154–1154](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1154-L1154) | GetAttenuatorInterfaceData | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1218–1218](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1218-L1218) | GetAttenuatorInterfaceData | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1800–1800](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1800-L1800) | GetAttenuatorInterfaceData | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2023–2023](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2023-L2023) | GetAttenuatorInterfaceData | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9474,7 +9474,7 @@ flowchart TD
 
 ### MethodDeclaration `GetBETInterfaceData` · L1903–1916
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1903–1916](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1903-L1916)
+[Drilling.Common/Interface/CInterfaceManager.cs:1903–1916](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1903-L1916)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9487,10 +9487,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1324–1324](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1324-L1324) | GetBETInterfaceData | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1340–1340](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1340-L1340) | GetBETInterfaceData | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1428–1428](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1428-L1428) | GetBETInterfaceData | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2083–2083](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2083-L2083) | GetBETInterfaceData | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1324–1324](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1324-L1324) | GetBETInterfaceData | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1340–1340](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1340-L1340) | GetBETInterfaceData | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1428–1428](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1428-L1428) | GetBETInterfaceData | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2083–2083](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2083-L2083) | GetBETInterfaceData | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9515,7 +9515,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectNumber` · L1905–1908
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1905–1908](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1905-L1908)
+[Drilling.Common/Interface/CInterfaceManager.cs:1905–1908](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1905-L1908)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9542,7 +9542,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectNickName` · L1910–1913
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1910–1913](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1910-L1913)
+[Drilling.Common/Interface/CInterfaceManager.cs:1910–1913](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1910-L1913)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9569,7 +9569,7 @@ flowchart TD
 
 ### MethodDeclaration `GetBETInterfaceData` · L1918–1921
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1918–1921](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1918-L1921)
+[Drilling.Common/Interface/CInterfaceManager.cs:1918–1921](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1918-L1921)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9588,9 +9588,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1330–1330](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1330-L1330) | GetBETInterfaceData | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1385–1385](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1385-L1385) | GetBETInterfaceData | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1440–1440](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1440-L1440) | GetBETInterfaceData | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1330–1330](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1330-L1330) | GetBETInterfaceData | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1385–1385](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1385-L1385) | GetBETInterfaceData | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1440–1440](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1440-L1440) | GetBETInterfaceData | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9609,7 +9609,7 @@ flowchart TD
 
 ### MethodDeclaration `GetPowerMeterInterfaceData` · L1923–1936
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1923–1936](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1923-L1936)
+[Drilling.Common/Interface/CInterfaceManager.cs:1923–1936](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1923-L1936)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9622,9 +9622,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1471–1471](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1471-L1471) | GetPowerMeterInterfaceData | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1492–1492](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1492-L1492) | GetPowerMeterInterfaceData | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1553–1553](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1553-L1553) | GetPowerMeterInterfaceData | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1471–1471](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1471-L1471) | GetPowerMeterInterfaceData | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1492–1492](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1492-L1492) | GetPowerMeterInterfaceData | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1553–1553](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1553-L1553) | GetPowerMeterInterfaceData | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9651,7 +9651,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectNumber` · L1925–1928
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1925–1928](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1925-L1928)
+[Drilling.Common/Interface/CInterfaceManager.cs:1925–1928](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1925-L1928)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9678,7 +9678,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectNickName` · L1930–1933
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1930–1933](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1930-L1933)
+[Drilling.Common/Interface/CInterfaceManager.cs:1930–1933](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1930-L1933)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9705,7 +9705,7 @@ flowchart TD
 
 ### MethodDeclaration `GetPowerMeterInterfaceData` · L1938–1941
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1938–1941](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1938-L1941)
+[Drilling.Common/Interface/CInterfaceManager.cs:1938–1941](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1938-L1941)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9724,7 +9724,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1511–1511](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1511-L1511) | GetPowerMeterInterfaceData | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1511–1511](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1511-L1511) | GetPowerMeterInterfaceData | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9743,7 +9743,7 @@ flowchart TD
 
 ### MethodDeclaration `IsInterfaceSimulation` · L1943–1946
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1943–1946](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1943-L1946)
+[Drilling.Common/Interface/CInterfaceManager.cs:1943–1946](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1943-L1946)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9762,20 +9762,20 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:933–933](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L933-L933) | IsInterfaceSimulation | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:953–953](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L953-L953) | IsInterfaceSimulation | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:989–989](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L989-L989) | IsInterfaceSimulation | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1051–1051](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1051-L1051) | IsInterfaceSimulation | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1160–1160](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1160-L1160) | IsInterfaceSimulation | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1219–1219](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1219-L1219) | IsInterfaceSimulation | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1330–1330](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1330-L1330) | IsInterfaceSimulation | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1391–1391](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1391-L1391) | IsInterfaceSimulation | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1441–1441](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1441-L1441) | IsInterfaceSimulation | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1517–1517](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1517-L1517) | IsInterfaceSimulation | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1604–1604](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1604-L1604) | IsInterfaceSimulation | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1656–1656](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1656-L1656) | IsInterfaceSimulation | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1699–1699](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1699-L1699) | IsInterfaceSimulation | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2026–2026](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2026-L2026) | IsInterfaceSimulation | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:933–933](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L933-L933) | IsInterfaceSimulation | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:953–953](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L953-L953) | IsInterfaceSimulation | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:989–989](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L989-L989) | IsInterfaceSimulation | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1051–1051](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1051-L1051) | IsInterfaceSimulation | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1160–1160](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1160-L1160) | IsInterfaceSimulation | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1219–1219](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1219-L1219) | IsInterfaceSimulation | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1330–1330](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1330-L1330) | IsInterfaceSimulation | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1391–1391](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1391-L1391) | IsInterfaceSimulation | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1441–1441](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1441-L1441) | IsInterfaceSimulation | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1517–1517](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1517-L1517) | IsInterfaceSimulation | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1604–1604](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1604-L1604) | IsInterfaceSimulation | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1656–1656](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1656-L1656) | IsInterfaceSimulation | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1699–1699](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1699-L1699) | IsInterfaceSimulation | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2026–2026](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2026-L2026) | IsInterfaceSimulation | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9794,7 +9794,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateDefaultAttenuatorStatus` · L1948–1951
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1948–1951](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1948-L1951)
+[Drilling.Common/Interface/CInterfaceManager.cs:1948–1951](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1948-L1951)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9807,8 +9807,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1208–1208](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1208-L1208) | CreateDefaultAttenuatorStatus | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1753–1753](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1753-L1753) | CreateDefaultAttenuatorStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1208–1208](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1208-L1208) | CreateDefaultAttenuatorStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1753–1753](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1753-L1753) | CreateDefaultAttenuatorStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9827,7 +9827,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateDefaultBETStatus` · L1953–1956
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1953–1956](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1953-L1956)
+[Drilling.Common/Interface/CInterfaceManager.cs:1953–1956](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1953-L1956)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9840,9 +9840,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1429–1429](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1429-L1429) | CreateDefaultBETStatus | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1769–1769](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1769-L1769) | CreateDefaultBETStatus | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2084–2084](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2084-L2084) | CreateDefaultBETStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1429–1429](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1429-L1429) | CreateDefaultBETStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1769–1769](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1769-L1769) | CreateDefaultBETStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2084–2084](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2084-L2084) | CreateDefaultBETStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9861,7 +9861,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateDefaultBETData` · L1958–1961
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1958–1961](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1958-L1961)
+[Drilling.Common/Interface/CInterfaceManager.cs:1958–1961](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1958-L1961)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9874,7 +9874,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1461–1461](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1461-L1461) | CreateDefaultBETData | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1461–1461](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1461-L1461) | CreateDefaultBETData | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9901,7 +9901,7 @@ flowchart TD
 
 ### MethodDeclaration `ValidateAttenuatorAbsoluteMoveTarget` · L1966–1986
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1966–1986](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1966-L1986)
+[Drilling.Common/Interface/CInterfaceManager.cs:1966–1986](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1966-L1986)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9927,7 +9927,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3722–3722](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3722-L3722) | interfaces.ValidateAttenuatorAbsoluteMoveTarget | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3722–3722](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3722-L3722) | interfaces.ValidateAttenuatorAbsoluteMoveTarget | False |
 
 호출하는 대상과 해석 범위:
 
@@ -10001,7 +10001,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ReadLimit` · L1969–1973
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1969–1973](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1969-L1973)
+[Drilling.Common/Interface/CInterfaceManager.cs:1969–1973](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1969-L1973)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10020,8 +10020,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1975–1975](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1975-L1975) | ReadLimit | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1976–1976](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1976-L1976) | ReadLimit | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1975–1975](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1975-L1975) | ReadLimit | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1976–1976](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1976-L1976) | ReadLimit | False |
 
 호출하는 대상과 해석 범위:
 
@@ -10047,7 +10047,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Block` · L1985–1985
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1985–1985](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1985-L1985)
+[Drilling.Common/Interface/CInterfaceManager.cs:1985–1985](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1985-L1985)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10066,9 +10066,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1978–1978](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1978-L1978) | Block | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1980–1980](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1980-L1980) | Block | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1983–1983](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1983-L1983) | Block | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1978–1978](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1978-L1978) | Block | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1980–1980](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1980-L1980) | Block | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1983–1983](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1983-L1983) | Block | False |
 
 호출하는 대상과 해석 범위:
 
@@ -10086,7 +10086,7 @@ flowchart TD
 
 ### MethodDeclaration `ConfigureAttenuatorSoftwareLimits` · L1990–1993
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1990–1993](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1990-L1993)
+[Drilling.Common/Interface/CInterfaceManager.cs:1990–1993](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1990-L1993)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10105,7 +10105,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CManager.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Managers/CManager.cs#L105-L105) | _interfaceManager.ConfigureAttenuatorSoftwareLimits | False |
+| [Drilling.Common/Managers/CManager.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CManager.cs#L105-L105) | _interfaceManager.ConfigureAttenuatorSoftwareLimits | False |
 
 호출하는 대상과 해석 범위:
 
@@ -10127,7 +10127,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteAttenuatorMoveWithinLimits` · L1995–2070
 
-[Drilling.Common/Interface/CInterfaceManager.cs:1995–2070](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1995-L2070)
+[Drilling.Common/Interface/CInterfaceManager.cs:1995–2070](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1995-L2070)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10150,7 +10150,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1117–1117](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1117-L1117) | ExecuteAttenuatorMoveWithinLimits | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1117–1117](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1117-L1117) | ExecuteAttenuatorMoveWithinLimits | False |
 
 호출하는 대상과 해석 범위:
 
@@ -10301,7 +10301,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ReadLimit` · L2002–2006
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2002–2006](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2002-L2006)
+[Drilling.Common/Interface/CInterfaceManager.cs:2002–2006](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2002-L2006)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10320,8 +10320,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2008–2008](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2008-L2008) | ReadLimit | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2009–2009](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2009-L2009) | ReadLimit | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2008–2008](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2008-L2008) | ReadLimit | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2009–2009](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2009-L2009) | ReadLimit | False |
 
 호출하는 대상과 해석 범위:
 
@@ -10347,7 +10347,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Block` · L2069–2069
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2069–2069](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2069-L2069)
+[Drilling.Common/Interface/CInterfaceManager.cs:2069–2069](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2069-L2069)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10366,12 +10366,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2012–2012](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2012-L2012) | Block | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2017–2017](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2017-L2017) | Block | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2025–2025](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2025-L2025) | Block | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2036–2036](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2036-L2036) | Block | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2054–2054](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2054-L2054) | Block | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2062–2062](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2062-L2062) | Block | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2012–2012](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2012-L2012) | Block | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2017–2017](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2017-L2017) | Block | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2025–2025](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2025-L2025) | Block | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2036–2036](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2036-L2036) | Block | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2054–2054](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2054-L2054) | Block | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2062–2062](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2062-L2062) | Block | False |
 
 호출하는 대상과 해석 범위:
 
@@ -10389,7 +10389,7 @@ flowchart TD
 
 ### MethodDeclaration `GetAlarmLaserSnapshot` · L2074–2079
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2074–2079](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2074-L2079)
+[Drilling.Common/Interface/CInterfaceManager.cs:2074–2079](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2074-L2079)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10402,7 +10402,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CManager.cs:288–288](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Managers/CManager.cs#L288-L288) | _interfaceManager.GetAlarmLaserSnapshot | False |
+| [Drilling.Common/Managers/CManager.cs:288–288](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CManager.cs#L288-L288) | _interfaceManager.GetAlarmLaserSnapshot | False |
 
 호출하는 대상과 해석 범위:
 
@@ -10430,7 +10430,7 @@ flowchart TD
 
 ### MethodDeclaration `GetAlarmBetSnapshot` · L2081–2086
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2081–2086](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2081-L2086)
+[Drilling.Common/Interface/CInterfaceManager.cs:2081–2086](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2081-L2086)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10443,7 +10443,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CManager.cs:289–289](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Managers/CManager.cs#L289-L289) | _interfaceManager.GetAlarmBetSnapshot | False |
+| [Drilling.Common/Managers/CManager.cs:289–289](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CManager.cs#L289-L289) | _interfaceManager.GetAlarmBetSnapshot | False |
 
 호출하는 대상과 해석 범위:
 
@@ -10471,7 +10471,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateOpticSnapshots` · L2090–2095
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2090–2095](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2090-L2095)
+[Drilling.Common/Interface/CInterfaceManager.cs:2090–2095](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2090-L2095)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10484,7 +10484,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L81-L81) | CreateOpticSnapshots | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L81-L81) | CreateOpticSnapshots | False |
 
 호출하는 대상과 해석 범위:
 
@@ -10514,7 +10514,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadOpticLaserStatus` · L2096–2105
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2096–2105](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2096-L2105)
+[Drilling.Common/Interface/CInterfaceManager.cs:2096–2105](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2096-L2105)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10583,7 +10583,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadOpticBetStatus` · L2107–2116
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2107–2116](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2107-L2116)
+[Drilling.Common/Interface/CInterfaceManager.cs:2107–2116](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2107-L2116)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10650,7 +10650,7 @@ flowchart TD
 
 ### MethodDeclaration `GetCachedLaserStatus` · L2118–2122
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2118–2122](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2118-L2122)
+[Drilling.Common/Interface/CInterfaceManager.cs:2118–2122](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2118-L2122)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10669,7 +10669,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1407–1407](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Station/CStationProcess.cs#L1407-L1407) | _interfaceManager.GetCachedLaserStatus | False |
+| [Drilling.Common/Station/CStationProcess.cs:1407–1407](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStationProcess.cs#L1407-L1407) | _interfaceManager.GetCachedLaserStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -10692,7 +10692,7 @@ flowchart TD
 
 ### MethodDeclaration `GetCachedTalonStatus` · L2125–2125
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2125–2125](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2125-L2125)
+[Drilling.Common/Interface/CInterfaceManager.cs:2125–2125](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2125-L2125)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10717,7 +10717,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuPm.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuPm.cs#L104-L104) | interfaceManager.GetCachedTalonStatus | False |
+| [Drilling.UI/Menu/Menus/CMenuPm.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuPm.cs#L104-L104) | interfaceManager.GetCachedTalonStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -10735,7 +10735,7 @@ flowchart TD
 
 ### MethodDeclaration `GetCachedBetStatus` · L2127–2127
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2127–2127](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2127-L2127)
+[Drilling.Common/Interface/CInterfaceManager.cs:2127–2127](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2127-L2127)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10754,8 +10754,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1410–1410](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Station/CStationProcess.cs#L1410-L1410) | _interfaceManager.GetCachedBetStatus | False |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:245–245](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L245-L245) | interfaceManager.GetCachedBetStatus | False |
+| [Drilling.Common/Station/CStationProcess.cs:1410–1410](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStationProcess.cs#L1410-L1410) | _interfaceManager.GetCachedBetStatus | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:242–242](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L242-L242) | interfaceManager.GetCachedBetStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -10773,7 +10773,7 @@ flowchart TD
 
 ### MethodDeclaration `Reload` · L2131–2195
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2131–2195](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2131-L2195)
+[Drilling.Common/Interface/CInterfaceManager.cs:2131–2195](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2131-L2195)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10800,7 +10800,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CSettingManager.cs:166–166](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Managers/CSettingManager.cs#L166-L166) | interfaceManager.Reload | False |
+| [Drilling.Common/Managers/CSettingManager.cs:173–173](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CSettingManager.cs#L173-L173) | interfaceManager.Reload | False |
 
 호출하는 대상과 해석 범위:
 
@@ -10824,7 +10824,7 @@ flowchart TD
 | 2146 | replacements.ContainsKey | resolved | bool System.Collections.Generic.Dictionary<string, Drilling.Common.Interface.CInterfaceDevice>.ContainsKey(string) |
 | 2152 | cancellationToken.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
 | 2155 | AttenuatorSnapshots.Invalidate | resolved | void Drilling.Common.Interface.CAttenuatorStatusSnapshotService.Invalidate(int, string, string) · Drilling.Common/Interface/CInterfaceManager.cs:2704 |
-| 2159 | _melsec.CloseDevice | resolved | void Drilling.Common.Interface.CMelsec.CloseDevice(int, System.Threading.CancellationToken) · Drilling.Common/Interface/Melsec/CMelsec.cs:2393 |
+| 2159 | _melsec.CloseDevice | resolved | void Drilling.Common.Interface.CMelsec.CloseDevice(int, System.Threading.CancellationToken) · Drilling.Common/Interface/Melsec/CMelsec.cs:2394 |
 | 2160 | device.SetExternalCommunicationState | resolved | void Drilling.Common.Interface.CInterfaceDevice.SetExternalCommunicationState(Drilling.Common.Interface.EN_COMM_STATE, string, string, string) · Drilling.Common/Interface/CInterfaceManager.cs:3277 |
 | 2161 | WriteConnectionLog | resolved | void Drilling.Common.Interface.CInterfaceManager.WriteConnectionLog(string, Drilling.Common.Interface.CInterfaceDevice, Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CInterfaceManager.cs:772 |
 | 2165 | DisconnectDevice | resolved | System.Threading.Tasks.Task Drilling.Common.Interface.CInterfaceManager.DisconnectDevice(Drilling.Common.Interface.CInterfaceDevice, System.Threading.CancellationToken) · Drilling.Common/Interface/CInterfaceManager.cs:659 |
@@ -10945,7 +10945,7 @@ flowchart TD
 
 ### MethodDeclaration `SameInterfaceSettings` · L2197–2206
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2197–2206](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2197-L2206)
+[Drilling.Common/Interface/CInterfaceManager.cs:2197–2206](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2197-L2206)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10965,7 +10965,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2145–2145](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2145-L2145) | SameInterfaceSettings | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2145–2145](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2145-L2145) | SameInterfaceSettings | False |
 
 호출하는 대상과 해석 범위:
 
@@ -11039,7 +11039,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeExtra` · L2208–2208
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2208–2208](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2208-L2208)
+[Drilling.Common/Interface/CInterfaceManager.cs:2208–2208](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2208-L2208)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11058,8 +11058,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2203–2203](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2203-L2203) | NormalizeExtra | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2204–2204](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2204-L2204) | NormalizeExtra | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2203–2203](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2203-L2203) | NormalizeExtra | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2204–2204](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2204-L2204) | NormalizeExtra | False |
 
 호출하는 대상과 해석 범위:
 
@@ -11087,7 +11087,7 @@ flowchart TD
 
 ### MethodDeclaration `ClearDeviceState` · L2209–2231
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2209–2231](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2209-L2231)
+[Drilling.Common/Interface/CInterfaceManager.cs:2209–2231](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2209-L2231)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11106,7 +11106,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2173–2173](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2173-L2173) | ClearDeviceState | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2173–2173](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2173-L2173) | ClearDeviceState | False |
 
 호출하는 대상과 해석 범위:
 
@@ -11159,7 +11159,7 @@ flowchart TD
 
 ### MethodDeclaration `GetStageMotionSimulation` · L2236–2240
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2236–2240](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2236-L2240)
+[Drilling.Common/Interface/CInterfaceManager.cs:2236–2240](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2236-L2240)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11184,10 +11184,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2244–2244](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2244-L2244) | GetStageMotionSimulation | False |
-| [Drilling.Common/Station/CStageReviewSequences.cs:257–257](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Station/CStageReviewSequences.cs#L257-L257) | interfaces.GetStageMotionSimulation | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:3322–3322](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuManual.cs#L3322-L3322) | _manager.Interface().GetStageMotionSimulation | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:6347–6347](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuManual.cs#L6347-L6347) | _manager.Interface().GetStageMotionSimulation | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2244–2244](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2244-L2244) | GetStageMotionSimulation | False |
+| [Drilling.Common/Station/CStageReviewSequences.cs:257–257](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStageReviewSequences.cs#L257-L257) | interfaces.GetStageMotionSimulation | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:3328–3328](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L3328-L3328) | _manager.Interface().GetStageMotionSimulation | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:6355–6355](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L6355-L6355) | _manager.Interface().GetStageMotionSimulation | False |
 
 호출하는 대상과 해석 범위:
 
@@ -11218,7 +11218,7 @@ flowchart TD
 
 ### MethodDeclaration `GetStageMotionSimulationFeedback` · L2242–2261
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2242–2261](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2242-L2261)
+[Drilling.Common/Interface/CInterfaceManager.cs:2242–2261](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2242-L2261)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11237,9 +11237,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3086–3086](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Melsec/CMelsec.cs#L3086-L3086) | _interfaceManager.GetStageMotionSimulationFeedback | False |
-| [Drilling.Common/Station/CStageReviewSequences.cs:293–293](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Station/CStageReviewSequences.cs#L293-L293) | _interfaces.GetStageMotionSimulationFeedback | False |
-| [Drilling.UI/Menu/Menus/CMenuMain.cs:4137–4137](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMain.cs#L4137-L4137) | interfaceManager.GetStageMotionSimulationFeedback | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3203–3203](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Melsec/CMelsec.cs#L3203-L3203) | _interfaceManager.GetStageMotionSimulationFeedback | False |
+| [Drilling.Common/Station/CStageReviewSequences.cs:293–293](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStageReviewSequences.cs#L293-L293) | _interfaces.GetStageMotionSimulationFeedback | False |
+| [Drilling.UI/Menu/Menus/CMenuMain.cs:4137–4137](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMain.cs#L4137-L4137) | interfaceManager.GetStageMotionSimulationFeedback | False |
 
 호출하는 대상과 해석 범위:
 
@@ -11284,7 +11284,7 @@ flowchart TD
 
 ### FieldDeclaration `PositionTolerance` · L2269–2269
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2269–2269](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2269-L2269)
+[Drilling.Common/Interface/CInterfaceManager.cs:2269–2269](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2269-L2269)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11305,7 +11305,7 @@ flowchart TD
 
 ### FieldDeclaration `MaximumSnapshotAge` · L2270–2270
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2270–2270](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2270-L2270)
+[Drilling.Common/Interface/CInterfaceManager.cs:2270–2270](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2270-L2270)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11333,7 +11333,7 @@ flowchart TD
 
 ### FieldDeclaration `_isRegistered` · L2271–2271
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2271–2271](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2271-L2271)
+[Drilling.Common/Interface/CInterfaceManager.cs:2271–2271](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2271-L2271)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11348,7 +11348,7 @@ flowchart TD
 
 ### FieldDeclaration `_validateTarget` · L2272–2272
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2272–2272](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2272-L2272)
+[Drilling.Common/Interface/CInterfaceManager.cs:2272–2272](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2272-L2272)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11363,7 +11363,7 @@ flowchart TD
 
 ### FieldDeclaration `_executeCommand` · L2273–2273
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2273–2273](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2273-L2273)
+[Drilling.Common/Interface/CInterfaceManager.cs:2273–2273](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2273-L2273)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11378,7 +11378,7 @@ flowchart TD
 
 ### FieldDeclaration `_getSnapshot` · L2274–2274
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2274–2274](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2274-L2274)
+[Drilling.Common/Interface/CInterfaceManager.cs:2274–2274](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2274-L2274)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11393,7 +11393,7 @@ flowchart TD
 
 ### FieldDeclaration `_moveTimeout` · L2275–2275
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2275–2275](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2275-L2275)
+[Drilling.Common/Interface/CInterfaceManager.cs:2275–2275](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2275-L2275)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11408,7 +11408,7 @@ flowchart TD
 
 ### FieldDeclaration `_pollInterval` · L2276–2276
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2276–2276](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2276-L2276)
+[Drilling.Common/Interface/CInterfaceManager.cs:2276–2276](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2276-L2276)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11423,7 +11423,7 @@ flowchart TD
 
 ### FieldDeclaration `_operationLock` · L2277–2277
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2277–2277](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2277-L2277)
+[Drilling.Common/Interface/CInterfaceManager.cs:2277–2277](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2277-L2277)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11451,7 +11451,7 @@ flowchart TD
 
 ### FieldDeclaration `_pendingLock` · L2278–2278
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2278–2278](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2278-L2278)
+[Drilling.Common/Interface/CInterfaceManager.cs:2278–2278](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2278-L2278)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11479,7 +11479,7 @@ flowchart TD
 
 ### FieldDeclaration `_pendingStops` · L2279–2279
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2279–2279](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2279-L2279)
+[Drilling.Common/Interface/CInterfaceManager.cs:2279–2279](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2279-L2279)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11500,7 +11500,7 @@ flowchart TD
 
 ### ConstructorDeclaration `.ctor` · L2280–2288
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2280–2288](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2280-L2288)
+[Drilling.Common/Interface/CInterfaceManager.cs:2280–2288](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2280-L2288)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11519,9 +11519,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:374–374](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureRun.cs#L374-L374) | new | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3856–3856](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3856-L3856) | new CAttenuatorPositioningService | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:4600–4600](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuManual.cs#L4600-L4600) | new CAttenuatorPositioningService | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:374–374](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L374-L374) | new | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3856–3856](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3856-L3856) | new CAttenuatorPositioningService | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:4607–4607](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L4607-L4607) | new CAttenuatorPositioningService | False |
 
 호출하는 대상과 해석 범위:
 
@@ -11545,7 +11545,7 @@ flowchart TD
 
 ### ConstructorDeclaration `.ctor` · L2291–2310
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2291–2310](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2291-L2310)
+[Drilling.Common/Interface/CInterfaceManager.cs:2291–2310](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2291-L2310)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11634,7 +11634,7 @@ flowchart TD
 
 ### PropertyDeclaration `HasPendingStops` · L2312–2319
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2312–2319](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2312-L2319)
+[Drilling.Common/Interface/CInterfaceManager.cs:2312–2319](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2312-L2319)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11649,7 +11649,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_HasPendingStops` · L2314–2318
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2314–2318](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2314-L2318)
+[Drilling.Common/Interface/CInterfaceManager.cs:2314–2318](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2314-L2318)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11680,7 +11680,7 @@ flowchart TD
 
 ### MethodDeclaration `MoveAndWaitAsync` · L2321–2369
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2321–2369](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2321-L2369)
+[Drilling.Common/Interface/CInterfaceManager.cs:2321–2369](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2321-L2369)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11700,9 +11700,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:450–450](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureRun.cs#L450-L450) | _attenuators[target.HeadNo].MoveAndWaitAsync | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3857–3857](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3857-L3857) | att.MoveAndWaitAsync | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:4601–4601](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuManual.cs#L4601-L4601) | positioning.MoveAndWaitAsync | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:450–450](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L450-L450) | _attenuators[target.HeadNo].MoveAndWaitAsync | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3857–3857](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3857-L3857) | att.MoveAndWaitAsync | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:4608–4608](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L4608-L4608) | positioning.MoveAndWaitAsync | False |
 
 호출하는 대상과 해석 범위:
 
@@ -11817,7 +11817,7 @@ flowchart TD
 
 ### MethodDeclaration `StopPendingAsync` · L2371–2387
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2371–2387](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2371-L2387)
+[Drilling.Common/Interface/CInterfaceManager.cs:2371–2387](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2371-L2387)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11836,10 +11836,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:509–509](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureRun.cs#L509-L509) | mover.StopPendingAsync | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3861–3861](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3861-L3861) | att.StopPendingAsync | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:4394–4394](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuManual.cs#L4394-L4394) | _manualShapeScanAttenuatorPositioning.StopPendingAsync | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:4855–4855](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuManual.cs#L4855-L4855) | _manualShapeScanAttenuatorPositioning.StopPendingAsync | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:509–509](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L509-L509) | mover.StopPendingAsync | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3861–3861](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3861-L3861) | att.StopPendingAsync | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:4401–4401](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L4401-L4401) | _manualShapeScanAttenuatorPositioning.StopPendingAsync | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:4862–4862](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L4862-L4862) | _manualShapeScanAttenuatorPositioning.StopPendingAsync | False |
 
 호출하는 대상과 해석 범위:
 
@@ -11897,7 +11897,7 @@ flowchart TD
 
 ### MethodDeclaration `ValidateTargets` · L2389–2410
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2389–2410](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2389-L2410)
+[Drilling.Common/Interface/CInterfaceManager.cs:2389–2410](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2389-L2410)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11916,7 +11916,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2330–2330](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2330-L2330) | ValidateTargets | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2330–2330](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2330-L2330) | ValidateTargets | False |
 
 호출하는 대상과 해석 범위:
 
@@ -11998,7 +11998,7 @@ flowchart TD
 
 ### MethodDeclaration `MoveOneAndWait` · L2412–2436
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2412–2436](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2412-L2436)
+[Drilling.Common/Interface/CInterfaceManager.cs:2412–2436](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2412-L2436)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12018,7 +12018,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2342–2342](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2342-L2342) | MoveOneAndWait | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2342–2342](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2342-L2342) | MoveOneAndWait | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12107,7 +12107,7 @@ flowchart TD
 
 ### MethodDeclaration `WaitForInitialSnapshot` · L2438–2459
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2438–2459](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2438-L2459)
+[Drilling.Common/Interface/CInterfaceManager.cs:2438–2459](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2438-L2459)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12127,7 +12127,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2335–2335](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2335-L2335) | WaitForInitialSnapshot | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2335–2335](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2335-L2335) | WaitForInitialSnapshot | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12197,7 +12197,7 @@ flowchart TD
 
 ### MethodDeclaration `WaitForFreshSnapshot` · L2461–2487
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2461–2487](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2461-L2487)
+[Drilling.Common/Interface/CInterfaceManager.cs:2461–2487](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2461-L2487)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12218,9 +12218,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2348–2348](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2348-L2348) | WaitForFreshSnapshot | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2424–2424](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2424-L2424) | WaitForFreshSnapshot | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2527–2527](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2527-L2527) | WaitForFreshSnapshot | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2348–2348](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2348-L2348) | WaitForFreshSnapshot | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2424–2424](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2424-L2424) | WaitForFreshSnapshot | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2527–2527](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2527-L2527) | WaitForFreshSnapshot | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12298,7 +12298,7 @@ flowchart TD
 
 ### MethodDeclaration `GetSnapshot` · L2489–2495
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2489–2495](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2489-L2495)
+[Drilling.Common/Interface/CInterfaceManager.cs:2489–2495](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2489-L2495)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12317,10 +12317,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2419–2419](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2419-L2419) | GetSnapshot | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2447–2447](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2447-L2447) | GetSnapshot | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2470–2470](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2470-L2470) | GetSnapshot | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2522–2522](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2522-L2522) | GetSnapshot | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2419–2419](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2419-L2419) | GetSnapshot | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2447–2447](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2447-L2447) | GetSnapshot | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2470–2470](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2470-L2470) | GetSnapshot | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2522–2522](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2522-L2522) | GetSnapshot | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12354,7 +12354,7 @@ flowchart TD
 
 ### MethodDeclaration `Execute` · L2497–2510
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2497–2510](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2497-L2510)
+[Drilling.Common/Interface/CInterfaceManager.cs:2497–2510](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2497-L2510)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12376,8 +12376,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2420–2420](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2420-L2420) | Execute | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2523–2523](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2523-L2523) | Execute | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2420–2420](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2420-L2420) | Execute | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2523–2523](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2523-L2523) | Execute | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12427,7 +12427,7 @@ flowchart TD
 
 ### MethodDeclaration `StopTargets` · L2512–2546
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2512–2546](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2512-L2546)
+[Drilling.Common/Interface/CInterfaceManager.cs:2512–2546](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2512-L2546)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12447,8 +12447,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2358–2358](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2358-L2358) | StopTargets | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2379–2379](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2379-L2379) | StopTargets | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2358–2358](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2358-L2358) | StopTargets | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2379–2379](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2379-L2379) | StopTargets | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12549,7 +12549,7 @@ flowchart TD
 
 ### MethodDeclaration `IsAtTarget` · L2548–2548
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2548–2548](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2548-L2548)
+[Drilling.Common/Interface/CInterfaceManager.cs:2548–2548](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2548-L2548)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12569,8 +12569,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2425–2425](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2425-L2425) | IsAtTarget | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2558–2558](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2558-L2558) | IsAtTarget | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2425–2425](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2425-L2425) | IsAtTarget | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2558–2558](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2558-L2558) | IsAtTarget | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12590,7 +12590,7 @@ flowchart TD
 
 ### MethodDeclaration `RequireReady` · L2549–2553
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2549–2553](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2549-L2553)
+[Drilling.Common/Interface/CInterfaceManager.cs:2549–2553](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2549-L2553)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12610,8 +12610,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2335–2335](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2335-L2335) | RequireReady | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2557–2557](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2557-L2557) | RequireReady | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2335–2335](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2335-L2335) | RequireReady | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2557–2557](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2557-L2557) | RequireReady | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12646,7 +12646,7 @@ flowchart TD
 
 ### MethodDeclaration `RequireAtTarget` · L2555–2560
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2555–2560](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2555-L2560)
+[Drilling.Common/Interface/CInterfaceManager.cs:2555–2560](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2555-L2560)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12666,7 +12666,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2349–2349](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2349-L2349) | RequireAtTarget | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2349–2349](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2349-L2349) | RequireAtTarget | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12701,7 +12701,7 @@ flowchart TD
 
 ### MethodDeclaration `Describe` · L2562–2562
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2562–2562](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2562-L2562)
+[Drilling.Common/Interface/CInterfaceManager.cs:2562–2562](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2562-L2562)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12720,13 +12720,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2428–2428](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2428-L2428) | Describe | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2434–2434](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2434-L2434) | Describe | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2451–2451](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2451-L2451) | Describe | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2474–2474](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2474-L2474) | Describe | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2479–2479](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2479-L2479) | Describe | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2552–2552](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2552-L2552) | Describe | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2559–2559](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2559-L2559) | Describe | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2428–2428](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2428-L2428) | Describe | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2434–2434](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2434-L2434) | Describe | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2451–2451](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2451-L2451) | Describe | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2474–2474](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2474-L2474) | Describe | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2479–2479](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2479-L2479) | Describe | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2552–2552](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2552-L2552) | Describe | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2559–2559](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2559-L2559) | Describe | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12745,7 +12745,7 @@ flowchart TD
 
 ### MethodDeclaration `Prefix` · L2563–2563
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2563–2563](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2563-L2563)
+[Drilling.Common/Interface/CInterfaceManager.cs:2563–2563](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2563-L2563)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12764,12 +12764,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2434–2434](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2434-L2434) | Prefix | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2457–2457](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2457-L2457) | Prefix | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2485–2485](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2485-L2485) | Prefix | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2508–2508](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2508-L2508) | Prefix | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2539–2539](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2539-L2539) | Prefix | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2564–2564](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2564-L2564) | Prefix | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2434–2434](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2434-L2434) | Prefix | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2457–2457](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2457-L2457) | Prefix | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2485–2485](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2485-L2485) | Prefix | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2508–2508](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2508-L2508) | Prefix | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2539–2539](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2539-L2539) | Prefix | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2564–2564](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2564-L2564) | Prefix | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12787,7 +12787,7 @@ flowchart TD
 
 ### MethodDeclaration `Failure` · L2564–2564
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2564–2564](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2564-L2564)
+[Drilling.Common/Interface/CInterfaceManager.cs:2564–2564](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2564-L2564)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12807,18 +12807,18 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2400–2400](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2400-L2400) | Failure | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2402–2402](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2402-L2402) | Failure | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2405–2405](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2405-L2405) | Failure | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2428–2428](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2428-L2428) | Failure | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2451–2451](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2451-L2451) | Failure | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2474–2474](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2474-L2474) | Failure | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2479–2479](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2479-L2479) | Failure | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2493–2493](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2493-L2493) | Failure | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2503–2503](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2503-L2503) | Failure | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2532–2532](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2532-L2532) | Failure | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2552–2552](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2552-L2552) | Failure | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2559–2559](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2559-L2559) | Failure | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2400–2400](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2400-L2400) | Failure | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2402–2402](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2402-L2402) | Failure | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2405–2405](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2405-L2405) | Failure | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2428–2428](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2428-L2428) | Failure | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2451–2451](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2451-L2451) | Failure | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2474–2474](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2474-L2474) | Failure | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2479–2479](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2479-L2479) | Failure | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2493–2493](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2493-L2493) | Failure | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2503–2503](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2503-L2503) | Failure | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2532–2532](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2532-L2532) | Failure | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2552–2552](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2552-L2552) | Failure | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2559–2559](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2559-L2559) | Failure | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12838,7 +12838,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsValid` · L2570–2570
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2570–2570](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2570-L2570)
+[Drilling.Common/Interface/CInterfaceManager.cs:2570–2570](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2570-L2570)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12865,7 +12865,7 @@ flowchart TD
 
 ### MethodDeclaration `IsFresh` · L2572–2578
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2572–2578](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2572-L2578)
+[Drilling.Common/Interface/CInterfaceManager.cs:2572–2578](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2572-L2578)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12884,17 +12884,17 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/InterLock/CInterLockManager.cs:310–310](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/InterLock/CInterLockManager.cs#L310-L310) | status.IsFresh | False |
-| [Drilling.Common/InterLock/CInterLockManager.cs:315–315](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/InterLock/CInterLockManager.cs#L315-L315) | status.IsFresh | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1092–1092](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1092-L1092) | snapshot.IsFresh | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2448–2448](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2448-L2448) | snapshot.IsFresh | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2450–2450](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2450-L2450) | snapshot.IsFresh | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2471–2471](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2471-L2471) | snapshot.IsFresh | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2551–2551](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2551-L2551) | snapshot.IsFresh | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:439–439](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureRun.cs#L439-L439) | snapshot.IsFresh | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3777–3777](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3777-L3777) | att.IsFresh | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3778–3778](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3778-L3778) | att.IsFresh | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L75-L75) | position.IsFresh | False |
+| [Drilling.Common/InterLock/CInterLockManager.cs:310–310](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/InterLock/CInterLockManager.cs#L310-L310) | status.IsFresh | False |
+| [Drilling.Common/InterLock/CInterLockManager.cs:315–315](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/InterLock/CInterLockManager.cs#L315-L315) | status.IsFresh | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1092–1092](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1092-L1092) | snapshot.IsFresh | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2448–2448](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2448-L2448) | snapshot.IsFresh | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2450–2450](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2450-L2450) | snapshot.IsFresh | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2471–2471](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2471-L2471) | snapshot.IsFresh | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2551–2551](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2551-L2551) | snapshot.IsFresh | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:439–439](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L439-L439) | snapshot.IsFresh | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3777–3777](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3777-L3777) | att.IsFresh | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3778–3778](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3778-L3778) | att.IsFresh | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L75-L75) | position.IsFresh | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12926,7 +12926,7 @@ flowchart TD
 
 ### FieldDeclaration `_deviceNumbers` · L2584–2584
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2584–2584](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2584-L2584)
+[Drilling.Common/Interface/CInterfaceManager.cs:2584–2584](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2584-L2584)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12941,7 +12941,7 @@ flowchart TD
 
 ### FieldDeclaration `_isConnected` · L2585–2585
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2585–2585](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2585-L2585)
+[Drilling.Common/Interface/CInterfaceManager.cs:2585–2585](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2585-L2585)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12956,7 +12956,7 @@ flowchart TD
 
 ### FieldDeclaration `_read` · L2586–2586
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2586–2586](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2586-L2586)
+[Drilling.Common/Interface/CInterfaceManager.cs:2586–2586](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2586-L2586)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12971,7 +12971,7 @@ flowchart TD
 
 ### FieldDeclaration `_cachedValue` · L2587–2587
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2587–2587](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2587-L2587)
+[Drilling.Common/Interface/CInterfaceManager.cs:2587–2587](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2587-L2587)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12986,7 +12986,7 @@ flowchart TD
 
 ### FieldDeclaration `_period` · L2588–2588
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2588–2588](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2588-L2588)
+[Drilling.Common/Interface/CInterfaceManager.cs:2588–2588](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2588-L2588)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13001,7 +13001,7 @@ flowchart TD
 
 ### FieldDeclaration `_readTimeout` · L2589–2589
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2589–2589](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2589-L2589)
+[Drilling.Common/Interface/CInterfaceManager.cs:2589–2589](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2589-L2589)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13016,7 +13016,7 @@ flowchart TD
 
 ### FieldDeclaration `_autoStartOnRead` · L2590–2590
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2590–2590](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2590-L2590)
+[Drilling.Common/Interface/CInterfaceManager.cs:2590–2590](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2590-L2590)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13031,7 +13031,7 @@ flowchart TD
 
 ### FieldDeclaration `_lifecycle` · L2591–2591
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2591–2591](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2591-L2591)
+[Drilling.Common/Interface/CInterfaceManager.cs:2591–2591](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2591-L2591)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13059,7 +13059,7 @@ flowchart TD
 
 ### FieldDeclaration `_publication` · L2592–2592
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2592–2592](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2592-L2592)
+[Drilling.Common/Interface/CInterfaceManager.cs:2592–2592](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2592-L2592)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13087,7 +13087,7 @@ flowchart TD
 
 ### FieldDeclaration `_snapshots` · L2593–2593
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2593–2593](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2593-L2593)
+[Drilling.Common/Interface/CInterfaceManager.cs:2593–2593](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2593-L2593)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13115,7 +13115,7 @@ flowchart TD
 
 ### FieldDeclaration `_reads` · L2594–2594
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2594–2594](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2594-L2594)
+[Drilling.Common/Interface/CInterfaceManager.cs:2594–2594](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2594-L2594)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13143,7 +13143,7 @@ flowchart TD
 
 ### FieldDeclaration `_epochs` · L2595–2595
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2595–2595](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2595-L2595)
+[Drilling.Common/Interface/CInterfaceManager.cs:2595–2595](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2595-L2595)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13171,7 +13171,7 @@ flowchart TD
 
 ### FieldDeclaration `_workers` · L2596–2596
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2596–2596](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2596-L2596)
+[Drilling.Common/Interface/CInterfaceManager.cs:2596–2596](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2596-L2596)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13199,7 +13199,7 @@ flowchart TD
 
 ### FieldDeclaration `_cancellation` · L2597–2597
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2597–2597](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2597-L2597)
+[Drilling.Common/Interface/CInterfaceManager.cs:2597–2597](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2597-L2597)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13214,7 +13214,7 @@ flowchart TD
 
 ### FieldDeclaration `_discovery` · L2598–2598
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2598–2598](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2598-L2598)
+[Drilling.Common/Interface/CInterfaceManager.cs:2598–2598](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2598-L2598)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13229,7 +13229,7 @@ flowchart TD
 
 ### FieldDeclaration `_version` · L2599–2599
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2599–2599](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2599-L2599)
+[Drilling.Common/Interface/CInterfaceManager.cs:2599–2599](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2599-L2599)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13244,7 +13244,7 @@ flowchart TD
 
 ### FieldDeclaration `_generation` · L2600–2600
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2600–2600](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2600-L2600)
+[Drilling.Common/Interface/CInterfaceManager.cs:2600–2600](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2600-L2600)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13259,7 +13259,7 @@ flowchart TD
 
 ### FieldDeclaration `_allowAutoStart` · L2601–2601
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2601–2601](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2601-L2601)
+[Drilling.Common/Interface/CInterfaceManager.cs:2601–2601](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2601-L2601)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13280,7 +13280,7 @@ flowchart TD
 
 ### FieldDeclaration `_disposed` · L2602–2602
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2602–2602](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2602-L2602)
+[Drilling.Common/Interface/CInterfaceManager.cs:2602–2602](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2602-L2602)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13295,7 +13295,7 @@ flowchart TD
 
 ### FieldDeclaration `_stopping` · L2603–2603
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2603–2603](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2603-L2603)
+[Drilling.Common/Interface/CInterfaceManager.cs:2603–2603](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2603-L2603)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13310,7 +13310,7 @@ flowchart TD
 
 ### ConstructorDeclaration `.ctor` · L2605–2626
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2605–2626](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2605-L2626)
+[Drilling.Common/Interface/CInterfaceManager.cs:2605–2626](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2605-L2626)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13335,7 +13335,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:57–80](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L57-L80) | new CAttenuatorStatusSnapshotService | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:57–80](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L57-L80) | new CAttenuatorStatusSnapshotService | False |
 
 호출하는 대상과 해석 범위:
 
@@ -13400,7 +13400,7 @@ flowchart TD
 
 ### MethodDeclaration `GetSnapshot` · L2628–2645
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2628–2645](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2628-L2645)
+[Drilling.Common/Interface/CInterfaceManager.cs:2628–2645](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2628-L2645)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13419,11 +13419,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1091–1091](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1091-L1091) | AttenuatorSnapshots.GetSnapshot | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2284–2284](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2284-L2284) | interfaces.AttenuatorSnapshots.GetSnapshot | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:438–438](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureRun.cs#L438-L438) | Interfaces.AttenuatorSnapshots.GetSnapshot | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3776–3776](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3776-L3776) | interfaces.AttenuatorSnapshots.GetSnapshot | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5982–5982](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5982-L5982) | _interfaceManager.AttenuatorSnapshots.GetSnapshot | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1091–1091](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1091-L1091) | AttenuatorSnapshots.GetSnapshot | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2284–2284](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2284-L2284) | interfaces.AttenuatorSnapshots.GetSnapshot | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:438–438](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L438-L438) | Interfaces.AttenuatorSnapshots.GetSnapshot | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3776–3776](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3776-L3776) | interfaces.AttenuatorSnapshots.GetSnapshot | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:6060–6060](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L6060-L6060) | _interfaceManager.AttenuatorSnapshots.GetSnapshot | False |
 
 호출하는 대상과 해석 범위:
 
@@ -13482,7 +13482,7 @@ flowchart TD
 
 ### MethodDeclaration `Start` · L2647–2661
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2647–2661](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2647-L2661)
+[Drilling.Common/Interface/CInterfaceManager.cs:2647–2661](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2647-L2661)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13495,14 +13495,14 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:163–163](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L163-L163) | AttenuatorSnapshots.Start | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:244–244](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L244-L244) | AttenuatorSnapshots.Start | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:335–335](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L335-L335) | AttenuatorSnapshots.Start | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:379–379](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L379-L379) | AttenuatorSnapshots.Start | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:436–436](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L436-L436) | AttenuatorSnapshots.Start | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:480–480](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L480-L480) | AttenuatorSnapshots.Start | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2187–2187](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2187-L2187) | AttenuatorSnapshots.Start | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2633–2633](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2633-L2633) | Start | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:163–163](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L163-L163) | AttenuatorSnapshots.Start | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:244–244](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L244-L244) | AttenuatorSnapshots.Start | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:335–335](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L335-L335) | AttenuatorSnapshots.Start | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:379–379](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L379-L379) | AttenuatorSnapshots.Start | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:436–436](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L436-L436) | AttenuatorSnapshots.Start | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:480–480](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L480-L480) | AttenuatorSnapshots.Start | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2187–2187](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2187-L2187) | AttenuatorSnapshots.Start | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2633–2633](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2633-L2633) | Start | False |
 
 호출하는 대상과 해석 범위:
 
@@ -13556,7 +13556,7 @@ flowchart TD
 
 ### MethodDeclaration `StopAsync` · L2663–2694
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2663–2694](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2663-L2694)
+[Drilling.Common/Interface/CInterfaceManager.cs:2663–2694](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2663-L2694)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13575,9 +13575,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:138–138](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L138-L138) | AttenuatorSnapshots.StopAsync | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:251–251](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L251-L251) | AttenuatorSnapshots.StopAsync | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2698–2698](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2698-L2698) | StopAsync | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:138–138](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L138-L138) | AttenuatorSnapshots.StopAsync | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:251–251](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L251-L251) | AttenuatorSnapshots.StopAsync | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2698–2698](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2698-L2698) | StopAsync | False |
 
 호출하는 대상과 해석 범위:
 
@@ -13659,7 +13659,7 @@ flowchart TD
 
 ### MethodDeclaration `DisposeAsync` · L2696–2701
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2696–2701](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2696-L2701)
+[Drilling.Common/Interface/CInterfaceManager.cs:2696–2701](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2696-L2701)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13672,7 +13672,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:203–203](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L203-L203) | AttenuatorSnapshots.DisposeAsync | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:203–203](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L203-L203) | AttenuatorSnapshots.DisposeAsync | False |
 
 호출하는 대상과 해석 범위:
 
@@ -13704,7 +13704,7 @@ flowchart TD
 
 ### MethodDeclaration `Invalidate` · L2704–2711
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2704–2711](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2704-L2711)
+[Drilling.Common/Interface/CInterfaceManager.cs:2704–2711](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2704-L2711)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13731,31 +13731,31 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:334–334](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L334-L334) | AttenuatorSnapshots.Invalidate | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:350–350](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L350-L350) | AttenuatorSnapshots.Invalidate | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:354–354](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L354-L354) | AttenuatorSnapshots.Invalidate | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:361–361](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L361-L361) | AttenuatorSnapshots.Invalidate | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:378–378](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L378-L378) | AttenuatorSnapshots.Invalidate | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:435–435](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L435-L435) | AttenuatorSnapshots.Invalidate | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:451–451](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L451-L451) | AttenuatorSnapshots.Invalidate | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:455–455](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L455-L455) | AttenuatorSnapshots.Invalidate | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:462–462](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L462-L462) | AttenuatorSnapshots.Invalidate | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:479–479](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L479-L479) | AttenuatorSnapshots.Invalidate | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1112–1112](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1112-L1112) | AttenuatorSnapshots.Invalidate | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1126–1126](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1126-L1126) | AttenuatorSnapshots.Invalidate | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2155–2155](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2155-L2155) | AttenuatorSnapshots.Invalidate | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2186–2186](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2186-L2186) | AttenuatorSnapshots.Invalidate | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2221–2221](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2221-L2221) | AttenuatorSnapshots.Invalidate | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2641–2641](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2641-L2641) | Invalidate | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2656–2656](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2656-L2656) | Invalidate | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2678–2678](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2678-L2678) | Invalidate | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2755–2755](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2755-L2755) | Invalidate | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2762–2762](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2762-L2762) | Invalidate | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2768–2768](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2768-L2768) | Invalidate | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2789–2789](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2789-L2789) | Invalidate | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2814–2814](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2814-L2814) | Invalidate | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2824–2824](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2824-L2824) | Invalidate | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2829–2829](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2829-L2829) | Invalidate | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:334–334](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L334-L334) | AttenuatorSnapshots.Invalidate | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:350–350](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L350-L350) | AttenuatorSnapshots.Invalidate | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:354–354](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L354-L354) | AttenuatorSnapshots.Invalidate | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:361–361](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L361-L361) | AttenuatorSnapshots.Invalidate | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:378–378](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L378-L378) | AttenuatorSnapshots.Invalidate | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:435–435](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L435-L435) | AttenuatorSnapshots.Invalidate | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:451–451](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L451-L451) | AttenuatorSnapshots.Invalidate | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:455–455](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L455-L455) | AttenuatorSnapshots.Invalidate | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:462–462](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L462-L462) | AttenuatorSnapshots.Invalidate | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:479–479](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L479-L479) | AttenuatorSnapshots.Invalidate | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1112–1112](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1112-L1112) | AttenuatorSnapshots.Invalidate | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1126–1126](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1126-L1126) | AttenuatorSnapshots.Invalidate | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2155–2155](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2155-L2155) | AttenuatorSnapshots.Invalidate | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2186–2186](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2186-L2186) | AttenuatorSnapshots.Invalidate | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2221–2221](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2221-L2221) | AttenuatorSnapshots.Invalidate | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2641–2641](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2641-L2641) | Invalidate | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2656–2656](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2656-L2656) | Invalidate | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2678–2678](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2678-L2678) | Invalidate | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2755–2755](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2755-L2755) | Invalidate | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2762–2762](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2762-L2762) | Invalidate | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2768–2768](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2768-L2768) | Invalidate | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2789–2789](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2789-L2789) | Invalidate | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2814–2814](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2814-L2814) | Invalidate | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2824–2824](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2824-L2824) | Invalidate | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2829–2829](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2829-L2829) | Invalidate | False |
 
 호출하는 대상과 해석 범위:
 
@@ -13788,7 +13788,7 @@ flowchart TD
 
 ### MethodDeclaration `CollectOnceAsync` · L2714–2714
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2714–2714](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2714-L2714)
+[Drilling.Common/Interface/CInterfaceManager.cs:2714–2714](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2714-L2714)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13830,7 +13830,7 @@ flowchart TD
 
 ### MethodDeclaration `Discover` · L2715–2731
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2715–2731](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2715-L2731)
+[Drilling.Common/Interface/CInterfaceManager.cs:2715–2731](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2715-L2731)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13850,7 +13850,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2659–2659](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2659-L2659) | Discover | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2659–2659](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2659-L2659) | Discover | False |
 
 호출하는 대상과 해석 범위:
 
@@ -13906,7 +13906,7 @@ flowchart TD
 
 ### MethodDeclaration `PollDevice` · L2733–2743
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2733–2743](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2733-L2743)
+[Drilling.Common/Interface/CInterfaceManager.cs:2733–2743](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2733-L2743)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13927,7 +13927,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2726–2726](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2726-L2726) | PollDevice | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2726–2726](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2726-L2726) | PollDevice | False |
 
 호출하는 대상과 해석 범위:
 
@@ -13978,7 +13978,7 @@ flowchart TD
 
 ### MethodDeclaration `Collect` · L2745–2855
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2745–2855](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2745-L2855)
+[Drilling.Common/Interface/CInterfaceManager.cs:2745–2855](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2745-L2855)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13999,8 +13999,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2714–2714](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2714-L2714) | Collect | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2738–2738](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2738-L2738) | Collect | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2714–2714](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2714-L2714) | Collect | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2738–2738](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2738-L2738) | Collect | False |
 
 호출하는 대상과 해석 범위:
 
@@ -14200,7 +14200,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadFrame` · L2857–2891
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2857–2891](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2857-L2891)
+[Drilling.Common/Interface/CInterfaceManager.cs:2857–2891](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2857-L2891)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14220,7 +14220,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2776–2776](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2776-L2776) | ReadFrame | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2776–2776](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2776-L2776) | ReadFrame | False |
 
 호출하는 대상과 해석 범위:
 
@@ -14335,7 +14335,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Read` · L2883–2890
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2883–2890](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2883-L2890)
+[Drilling.Common/Interface/CInterfaceManager.cs:2883–2890](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2883-L2890)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14354,10 +14354,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2860–2860](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2860-L2860) | Read | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2863–2863](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2863-L2863) | Read | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2871–2871](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2871-L2871) | Read | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2879–2879](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2879-L2879) | Read | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2860–2860](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2860-L2860) | Read | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2863–2863](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2863-L2863) | Read | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2871–2871](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2871-L2871) | Read | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2879–2879](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2879-L2879) | Read | False |
 
 호출하는 대상과 해석 범위:
 
@@ -14399,7 +14399,7 @@ flowchart TD
 
 ### MethodDeclaration `ParseState` · L2893–2914
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2893–2914](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2893-L2914)
+[Drilling.Common/Interface/CInterfaceManager.cs:2893–2914](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2893-L2914)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14418,8 +14418,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2862–2862](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2862-L2862) | ParseState | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2881–2881](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2881-L2881) | ParseState | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2862–2862](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2862-L2862) | ParseState | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2881–2881](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2881-L2881) | ParseState | False |
 
 호출하는 대상과 해석 범위:
 
@@ -14482,7 +14482,7 @@ flowchart TD
 
 ### MethodDeclaration `Unavailable` · L2916–2916
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2916–2916](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2916-L2916)
+[Drilling.Common/Interface/CInterfaceManager.cs:2916–2916](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2916-L2916)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14503,8 +14503,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2637–2637](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2637-L2637) | Unavailable | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2644–2644](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2644-L2644) | Unavailable | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2637–2637](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2637-L2637) | Unavailable | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2644–2644](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2644-L2644) | Unavailable | False |
 
 호출하는 대상과 해석 범위:
 
@@ -14522,7 +14522,7 @@ flowchart TD
 
 ### MethodDeclaration `Observe` · L2917–2921
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2917–2921](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2917-L2921)
+[Drilling.Common/Interface/CInterfaceManager.cs:2917–2921](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2917-L2921)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14541,9 +14541,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2725–2725](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2725-L2725) | Observe | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2835–2835](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2835-L2835) | Observe | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2842–2842](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2842-L2842) | Observe | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2725–2725](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2725-L2725) | Observe | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2835–2835](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2835-L2835) | Observe | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2842–2842](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2842-L2842) | Observe | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -14565,7 +14565,7 @@ flowchart TD
 
 ### MethodDeclaration `IgnoreCancellation` · L2923–2932
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2923–2932](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2923-L2932)
+[Drilling.Common/Interface/CInterfaceManager.cs:2923–2932](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2923-L2932)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14584,8 +14584,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2684–2684](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2684-L2684) | IgnoreCancellation | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2685–2685](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2685-L2685) | IgnoreCancellation | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2684–2684](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2684-L2684) | IgnoreCancellation | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2685–2685](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2685-L2685) | IgnoreCancellation | False |
 
 호출하는 대상과 해석 범위:
 
@@ -14617,7 +14617,7 @@ flowchart TD
 
 ### PropertyDeclaration `Gate` · L2936–2936
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2936–2936](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2936-L2936)
+[Drilling.Common/Interface/CInterfaceManager.cs:2936–2936](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2936-L2936)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14644,7 +14644,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Gate` · L2936–2936
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2936–2936](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2936-L2936)
+[Drilling.Common/Interface/CInterfaceManager.cs:2936–2936](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2936-L2936)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14659,7 +14659,7 @@ flowchart TD
 
 ### PropertyDeclaration `InFlight` · L2937–2937
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2937–2937](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2937-L2937)
+[Drilling.Common/Interface/CInterfaceManager.cs:2937–2937](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2937-L2937)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14674,7 +14674,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_InFlight` · L2937–2937
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2937–2937](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2937-L2937)
+[Drilling.Common/Interface/CInterfaceManager.cs:2937–2937](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2937-L2937)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14689,7 +14689,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_InFlight` · L2937–2937
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2937–2937](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2937-L2937)
+[Drilling.Common/Interface/CInterfaceManager.cs:2937–2937](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2937-L2937)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14710,7 +14710,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Offline` · L2945–2945
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2945–2945](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2945-L2945)
+[Drilling.Common/Interface/CInterfaceManager.cs:2945–2945](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2945-L2945)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14725,7 +14725,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Simulation` · L2946–2946
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2946–2946](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2946-L2946)
+[Drilling.Common/Interface/CInterfaceManager.cs:2946–2946](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2946-L2946)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14740,7 +14740,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Online` · L2947–2947
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2947–2947](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2947-L2947)
+[Drilling.Common/Interface/CInterfaceManager.cs:2947–2947](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2947-L2947)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14755,7 +14755,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `WonikCtrl` · L2952–2952
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2952–2952](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2952-L2952)
+[Drilling.Common/Interface/CInterfaceManager.cs:2952–2952](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2952-L2952)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14770,7 +14770,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Vision` · L2953–2953
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2953–2953](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2953-L2953)
+[Drilling.Common/Interface/CInterfaceManager.cs:2953–2953](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2953-L2953)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14785,7 +14785,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Automation1` · L2954–2954
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2954–2954](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2954-L2954)
+[Drilling.Common/Interface/CInterfaceManager.cs:2954–2954](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2954-L2954)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14800,7 +14800,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Motion` · L2955–2955
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2955–2955](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2955-L2955)
+[Drilling.Common/Interface/CInterfaceManager.cs:2955–2955](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2955-L2955)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14815,7 +14815,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `TalonLaser` · L2956–2956
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2956–2956](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2956-L2956)
+[Drilling.Common/Interface/CInterfaceManager.cs:2956–2956](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2956-L2956)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14830,7 +14830,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Attenuator` · L2957–2957
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2957–2957](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2957-L2957)
+[Drilling.Common/Interface/CInterfaceManager.cs:2957–2957](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2957-L2957)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14845,7 +14845,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Bet` · L2958–2958
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2958–2958](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2958-L2958)
+[Drilling.Common/Interface/CInterfaceManager.cs:2958–2958](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2958-L2958)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14860,7 +14860,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `PowerMeter` · L2959–2959
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2959–2959](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2959-L2959)
+[Drilling.Common/Interface/CInterfaceManager.cs:2959–2959](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2959-L2959)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14875,7 +14875,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `PicoMotor` · L2960–2960
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2960–2960](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2960-L2960)
+[Drilling.Common/Interface/CInterfaceManager.cs:2960–2960](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2960-L2960)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14890,7 +14890,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Melsec` · L2961–2961
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2961–2961](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2961-L2961)
+[Drilling.Common/Interface/CInterfaceManager.cs:2961–2961](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2961-L2961)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14905,7 +14905,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `OpcUa` · L2966–2966
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2966–2966](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2966-L2966)
+[Drilling.Common/Interface/CInterfaceManager.cs:2966–2966](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2966-L2966)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14920,7 +14920,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `ModbusSerial` · L2967–2967
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2967–2967](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2967-L2967)
+[Drilling.Common/Interface/CInterfaceManager.cs:2967–2967](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2967-L2967)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14935,7 +14935,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `ModbusTcp` · L2968–2968
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2968–2968](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2968-L2968)
+[Drilling.Common/Interface/CInterfaceManager.cs:2968–2968](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2968-L2968)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14950,7 +14950,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Serial` · L2969–2969
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2969–2969](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2969-L2969)
+[Drilling.Common/Interface/CInterfaceManager.cs:2969–2969](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2969-L2969)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14965,7 +14965,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `SocketClient` · L2970–2970
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2970–2970](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2970-L2970)
+[Drilling.Common/Interface/CInterfaceManager.cs:2970–2970](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2970-L2970)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14980,7 +14980,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `SocketServer` · L2971–2971
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2971–2971](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2971-L2971)
+[Drilling.Common/Interface/CInterfaceManager.cs:2971–2971](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2971-L2971)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14995,7 +14995,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `SocketClientUdp` · L2972–2972
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2972–2972](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2972-L2972)
+[Drilling.Common/Interface/CInterfaceManager.cs:2972–2972](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2972-L2972)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15010,7 +15010,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `SocketServerUdp` · L2973–2973
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2973–2973](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2973-L2973)
+[Drilling.Common/Interface/CInterfaceManager.cs:2973–2973](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2973-L2973)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15025,7 +15025,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `AcsNet` · L2974–2974
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2974–2974](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2974-L2974)
+[Drilling.Common/Interface/CInterfaceManager.cs:2974–2974](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2974-L2974)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15040,7 +15040,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `XpsNet` · L2975–2975
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2975–2975](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2975-L2975)
+[Drilling.Common/Interface/CInterfaceManager.cs:2975–2975](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2975-L2975)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15055,7 +15055,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Automation1Net` · L2976–2976
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2976–2976](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2976-L2976)
+[Drilling.Common/Interface/CInterfaceManager.cs:2976–2976](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2976-L2976)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15070,7 +15070,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `PicoMotor` · L2977–2977
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2977–2977](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2977-L2977)
+[Drilling.Common/Interface/CInterfaceManager.cs:2977–2977](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2977-L2977)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15085,7 +15085,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `MelsecNet` · L2978–2978
 
-[Drilling.Common/Interface/CInterfaceManager.cs:2978–2978](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2978-L2978)
+[Drilling.Common/Interface/CInterfaceManager.cs:2978–2978](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2978-L2978)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15100,7 +15100,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsClientConnected` · L3015–3015
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3015–3015](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3015-L3015)
+[Drilling.Common/Interface/CInterfaceManager.cs:3015–3015](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3015-L3015)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15121,7 +15121,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsClientConnected` · L3015–3015
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3015–3015](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3015-L3015)
+[Drilling.Common/Interface/CInterfaceManager.cs:3015–3015](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3015-L3015)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15136,7 +15136,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_IsClientConnected` · L3015–3015
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3015–3015](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3015-L3015)
+[Drilling.Common/Interface/CInterfaceManager.cs:3015–3015](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3015-L3015)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15157,7 +15157,7 @@ flowchart TD
 
 ### PropertyDeclaration `ConnectionText` · L3016–3022
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3016–3022](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3016-L3022)
+[Drilling.Common/Interface/CInterfaceManager.cs:3016–3022](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3016-L3022)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15188,7 +15188,7 @@ flowchart TD
 
 ### PropertyDeclaration `InstanceKey` · L3023–3029
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3023–3029](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3023-L3029)
+[Drilling.Common/Interface/CInterfaceManager.cs:3023–3029](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3023-L3029)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15203,7 +15203,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_InstanceKey` · L3025–3028
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3025–3028](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3025-L3028)
+[Drilling.Common/Interface/CInterfaceManager.cs:3025–3028](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3025-L3028)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15224,7 +15224,7 @@ flowchart TD
 
 ### PropertyDeclaration `InstanceKey` · L3047–3053
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3047–3053](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3047-L3053)
+[Drilling.Common/Interface/CInterfaceManager.cs:3047–3053](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3047-L3053)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15239,7 +15239,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_InstanceKey` · L3049–3052
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3049–3052](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3049-L3052)
+[Drilling.Common/Interface/CInterfaceManager.cs:3049–3052](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3049-L3052)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15260,7 +15260,7 @@ flowchart TD
 
 ### MethodDeclaration `Load` · L3059–3059
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3059–3059](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3059-L3059)
+[Drilling.Common/Interface/CInterfaceManager.cs:3059–3059](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3059-L3059)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15279,13 +15279,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1461–1461](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1461-L1461) | _betFile.Load | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1461–1461](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1461-L1461) | _betFile.Load | False |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
 ### MethodDeclaration `Save` · L3060–3060
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3060–3060](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3060-L3060)
+[Drilling.Common/Interface/CInterfaceManager.cs:3060–3060](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3060-L3060)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15305,13 +15305,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1466–1466](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L1466-L1466) | _betFile.Save | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1466–1466](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1466-L1466) | _betFile.Save | False |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
 ### FieldDeclaration `_simulationMode` · L3065–3065
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3065–3065](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3065-L3065)
+[Drilling.Common/Interface/CInterfaceManager.cs:3065–3065](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3065-L3065)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15326,7 +15326,7 @@ flowchart TD
 
 ### FieldDeclaration `_comm` · L3066–3066
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3066–3066](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3066-L3066)
+[Drilling.Common/Interface/CInterfaceManager.cs:3066–3066](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3066-L3066)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15341,7 +15341,7 @@ flowchart TD
 
 ### FieldDeclaration `_simulationLastSent` · L3067–3067
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3067–3067](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3067-L3067)
+[Drilling.Common/Interface/CInterfaceManager.cs:3067–3067](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3067-L3067)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15362,7 +15362,7 @@ flowchart TD
 
 ### FieldDeclaration `_simulationLastReceived` · L3068–3068
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3068–3068](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3068-L3068)
+[Drilling.Common/Interface/CInterfaceManager.cs:3068–3068](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3068-L3068)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15383,7 +15383,7 @@ flowchart TD
 
 ### FieldDeclaration `_simulationLastError` · L3069–3069
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3069–3069](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3069-L3069)
+[Drilling.Common/Interface/CInterfaceManager.cs:3069–3069](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3069-L3069)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15404,7 +15404,7 @@ flowchart TD
 
 ### FieldDeclaration `_simulationLastChangedAt` · L3070–3070
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3070–3070](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3070-L3070)
+[Drilling.Common/Interface/CInterfaceManager.cs:3070–3070](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3070-L3070)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15419,7 +15419,7 @@ flowchart TD
 
 ### FieldDeclaration `_externalCommunication` · L3071–3071
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3071–3071](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3071-L3071)
+[Drilling.Common/Interface/CInterfaceManager.cs:3071–3071](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3071-L3071)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15434,7 +15434,7 @@ flowchart TD
 
 ### FieldDeclaration `_externalConnectionState` · L3072–3072
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3072–3072](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3072-L3072)
+[Drilling.Common/Interface/CInterfaceManager.cs:3072–3072](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3072-L3072)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15455,7 +15455,7 @@ flowchart TD
 
 ### FieldDeclaration `_externalLastSent` · L3073–3073
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3073–3073](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3073-L3073)
+[Drilling.Common/Interface/CInterfaceManager.cs:3073–3073](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3073-L3073)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15476,7 +15476,7 @@ flowchart TD
 
 ### FieldDeclaration `_externalLastReceived` · L3074–3074
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3074–3074](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3074-L3074)
+[Drilling.Common/Interface/CInterfaceManager.cs:3074–3074](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3074-L3074)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15497,7 +15497,7 @@ flowchart TD
 
 ### FieldDeclaration `_externalLastError` · L3075–3075
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3075–3075](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3075-L3075)
+[Drilling.Common/Interface/CInterfaceManager.cs:3075–3075](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3075-L3075)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15518,7 +15518,7 @@ flowchart TD
 
 ### FieldDeclaration `_externalLastChangedAt` · L3076–3076
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3076–3076](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3076-L3076)
+[Drilling.Common/Interface/CInterfaceManager.cs:3076–3076](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3076-L3076)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15533,7 +15533,7 @@ flowchart TD
 
 ### EventFieldDeclaration `MessageReceived` · L3077–3077
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3077–3077](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3077-L3077)
+[Drilling.Common/Interface/CInterfaceManager.cs:3077–3077](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3077-L3077)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15548,7 +15548,7 @@ flowchart TD
 
 ### EventFieldDeclaration `ProtocolTrace` · L3078–3078
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3078–3078](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3078-L3078)
+[Drilling.Common/Interface/CInterfaceManager.cs:3078–3078](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3078-L3078)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15563,7 +15563,7 @@ flowchart TD
 
 ### ConstructorDeclaration `.ctor` · L3079–3099
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3079–3099](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3079-L3099)
+[Drilling.Common/Interface/CInterfaceManager.cs:3079–3099](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3079-L3099)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15583,7 +15583,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:180–180](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L180-L180) | new CInterfaceDevice | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:180–180](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L180-L180) | new CInterfaceDevice | False |
 
 호출하는 대상과 해석 범위:
 
@@ -15627,7 +15627,7 @@ flowchart TD
 
 ### PropertyDeclaration `Data` · L3101–3101
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3101–3101](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3101-L3101)
+[Drilling.Common/Interface/CInterfaceManager.cs:3101–3101](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3101-L3101)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15642,7 +15642,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Data` · L3101–3101
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3101–3101](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3101-L3101)
+[Drilling.Common/Interface/CInterfaceManager.cs:3101–3101](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3101-L3101)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15657,7 +15657,7 @@ flowchart TD
 
 ### PropertyDeclaration `ConnectOption` · L3102–3102
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3102–3102](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3102-L3102)
+[Drilling.Common/Interface/CInterfaceManager.cs:3102–3102](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3102-L3102)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15672,7 +15672,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ConnectOption` · L3102–3102
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3102–3102](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3102-L3102)
+[Drilling.Common/Interface/CInterfaceManager.cs:3102–3102](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3102-L3102)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15687,7 +15687,7 @@ flowchart TD
 
 ### MethodDeclaration `ConfigureVisionLineProtocol` · L3104–3108
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3104–3108](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3104-L3108)
+[Drilling.Common/Interface/CInterfaceManager.cs:3104–3108](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3104-L3108)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15706,8 +15706,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L97-L97) | device.ConfigureVisionLineProtocol | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:182–182](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L182-L182) | device.ConfigureVisionLineProtocol | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L97-L97) | device.ConfigureVisionLineProtocol | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:182–182](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L182-L182) | device.ConfigureVisionLineProtocol | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -15729,7 +15729,7 @@ flowchart TD
 
 ### MethodDeclaration `ConfigureAutomationAxisValidation` · L3110–3114
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3110–3114](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3110-L3114)
+[Drilling.Common/Interface/CInterfaceManager.cs:3110–3114](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3110-L3114)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15748,8 +15748,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L104-L104) | device.ConfigureAutomationAxisValidation | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:184–184](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L184-L184) | device.ConfigureAutomationAxisValidation | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L104-L104) | device.ConfigureAutomationAxisValidation | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:184–184](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L184-L184) | device.ConfigureAutomationAxisValidation | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -15771,7 +15771,7 @@ flowchart TD
 
 ### PropertyDeclaration `ConnectionState` · L3116–3122
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3116–3122](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3116-L3122)
+[Drilling.Common/Interface/CInterfaceManager.cs:3116–3122](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3116-L3122)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15786,7 +15786,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ConnectionState` · L3118–3121
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3118–3121](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3118-L3121)
+[Drilling.Common/Interface/CInterfaceManager.cs:3118–3121](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3118-L3121)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15809,7 +15809,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsSimulation` · L3124–3130
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3124–3130](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3124-L3130)
+[Drilling.Common/Interface/CInterfaceManager.cs:3124–3130](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3124-L3130)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15824,7 +15824,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsSimulation` · L3126–3129
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3126–3129](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3126-L3129)
+[Drilling.Common/Interface/CInterfaceManager.cs:3126–3129](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3126-L3129)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15845,7 +15845,7 @@ flowchart TD
 
 ### MethodDeclaration `GetCommunicationStatus` · L3132–3174
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3132–3174](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3132-L3174)
+[Drilling.Common/Interface/CInterfaceManager.cs:3132–3174](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3132-L3174)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15858,11 +15858,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:305–305](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L305-L305) | device.GetCommunicationStatus | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:546–546](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L546-L546) | device.GetCommunicationStatus | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:779–779](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L779-L779) | device.GetCommunicationStatus | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:796–796](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L796-L796) | device.GetCommunicationStatus | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:810–810](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L810-L810) | device.GetCommunicationStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:305–305](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L305-L305) | device.GetCommunicationStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:546–546](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L546-L546) | device.GetCommunicationStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:779–779](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L779-L779) | device.GetCommunicationStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:796–796](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L796-L796) | device.GetCommunicationStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:810–810](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L810-L810) | device.GetCommunicationStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -15903,7 +15903,7 @@ flowchart TD
 
 ### MethodDeclaration `SetSimulationMode` · L3176–3197
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3176–3197](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3176-L3197)
+[Drilling.Common/Interface/CInterfaceManager.cs:3176–3197](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3176-L3197)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15923,7 +15923,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:155–155](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L155-L155) | device.SetSimulationMode | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:155–155](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L155-L155) | device.SetSimulationMode | False |
 
 호출하는 대상과 해석 범위:
 
@@ -15967,7 +15967,7 @@ flowchart TD
 
 ### MethodDeclaration `Connect` · L3199–3218
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3199–3218](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3199-L3218)
+[Drilling.Common/Interface/CInterfaceManager.cs:3199–3218](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3199-L3218)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15986,11 +15986,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:234–234](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L234-L234) | device.Connect | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:372–372](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L372-L372) | device.Connect | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:473–473](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L473-L473) | device.Connect | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:633–633](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L633-L633) | device.Connect | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:643–643](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L643-L643) | device.Connect | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:234–234](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L234-L234) | device.Connect | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:372–372](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L372-L372) | device.Connect | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:473–473](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L473-L473) | device.Connect | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:633–633](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L633-L633) | device.Connect | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:643–643](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L643-L643) | device.Connect | False |
 
 호출하는 대상과 해석 범위:
 
@@ -16034,7 +16034,7 @@ flowchart TD
 
 ### MethodDeclaration `ResetAutoReconnectPolicy` · L3220–3223
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3220–3223](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3220-L3223)
+[Drilling.Common/Interface/CInterfaceManager.cs:3220–3223](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3220-L3223)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16047,11 +16047,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:227–227](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L227-L227) | device.ResetAutoReconnectPolicy | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:330–330](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L330-L330) | device.ResetAutoReconnectPolicy | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:371–371](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L371-L371) | device.ResetAutoReconnectPolicy | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:431–431](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L431-L431) | device.ResetAutoReconnectPolicy | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:472–472](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L472-L472) | device.ResetAutoReconnectPolicy | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:227–227](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L227-L227) | device.ResetAutoReconnectPolicy | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:330–330](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L330-L330) | device.ResetAutoReconnectPolicy | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:371–371](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L371-L371) | device.ResetAutoReconnectPolicy | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:431–431](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L431-L431) | device.ResetAutoReconnectPolicy | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:472–472](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L472-L472) | device.ResetAutoReconnectPolicy | False |
 
 호출하는 대상과 해석 범위:
 
@@ -16069,7 +16069,7 @@ flowchart TD
 
 ### MethodDeclaration `SuppressAutoReconnect` · L3225–3228
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3225–3228](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3225-L3228)
+[Drilling.Common/Interface/CInterfaceManager.cs:3225–3228](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3225-L3228)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16082,8 +16082,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:256–256](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L256-L256) | device.SuppressAutoReconnect | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:662–662](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L662-L662) | device.SuppressAutoReconnect | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:256–256](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L256-L256) | device.SuppressAutoReconnect | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:662–662](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L662-L662) | device.SuppressAutoReconnect | False |
 
 호출하는 대상과 해석 범위:
 
@@ -16101,7 +16101,7 @@ flowchart TD
 
 ### MethodDeclaration `Disconnect` · L3230–3248
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3230–3248](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3230-L3248)
+[Drilling.Common/Interface/CInterfaceManager.cs:3230–3248](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3230-L3248)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16120,10 +16120,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:263–263](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L263-L263) | device.Disconnect | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:370–370](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L370-L370) | device.Disconnect | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:471–471](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L471-L471) | device.Disconnect | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:669–669](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L669-L669) | device.Disconnect | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:263–263](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L263-L263) | device.Disconnect | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:370–370](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L370-L370) | device.Disconnect | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:471–471](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L471-L471) | device.Disconnect | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:669–669](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L669-L669) | device.Disconnect | False |
 
 호출하는 대상과 해석 범위:
 
@@ -16165,7 +16165,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteFunction` · L3250–3268
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3250–3268](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3250-L3268)
+[Drilling.Common/Interface/CInterfaceManager.cs:3250–3268](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3250-L3268)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16185,7 +16185,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:708–708](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L708-L708) | device.ExecuteFunction | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:708–708](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L708-L708) | device.ExecuteFunction | False |
 
 호출하는 대상과 해석 범위:
 
@@ -16230,7 +16230,7 @@ flowchart TD
 
 ### MethodDeclaration `EnableExternalCommunication` · L3270–3275
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3270–3275](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3270-L3275)
+[Drilling.Common/Interface/CInterfaceManager.cs:3270–3275](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3270-L3275)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16243,7 +16243,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:187–187](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L187-L187) | device.EnableExternalCommunication | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:187–187](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L187-L187) | device.EnableExternalCommunication | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -16258,7 +16258,7 @@ flowchart TD
 
 ### MethodDeclaration `SetExternalCommunicationState` · L3277–3284
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3277–3284](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3277-L3284)
+[Drilling.Common/Interface/CInterfaceManager.cs:3277–3284](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3277-L3284)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16280,12 +16280,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:425–425](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L425-L425) | device.SetExternalCommunicationState | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:681–681](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L681-L681) | device.SetExternalCommunicationState | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:688–688](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L688-L688) | device.SetExternalCommunicationState | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:692–692](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L692-L692) | device.SetExternalCommunicationState | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:701–701](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L701-L701) | device.SetExternalCommunicationState | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2160–2160](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2160-L2160) | device.SetExternalCommunicationState | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:425–425](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L425-L425) | device.SetExternalCommunicationState | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:681–681](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L681-L681) | device.SetExternalCommunicationState | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:688–688](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L688-L688) | device.SetExternalCommunicationState | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:692–692](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L692-L692) | device.SetExternalCommunicationState | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:701–701](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L701-L701) | device.SetExternalCommunicationState | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2160–2160](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2160-L2160) | device.SetExternalCommunicationState | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -16301,7 +16301,7 @@ flowchart TD
 
 ### MethodDeclaration `TouchSimulationState` · L3286–3289
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3286–3289](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3286-L3289)
+[Drilling.Common/Interface/CInterfaceManager.cs:3286–3289](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3286-L3289)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16314,11 +16314,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3097–3097](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3097-L3097) | TouchSimulationState | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3195–3195](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3195-L3195) | TouchSimulationState | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3213–3213](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3213-L3213) | TouchSimulationState | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3243–3243](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3243-L3243) | TouchSimulationState | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3263–3263](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3263-L3263) | TouchSimulationState | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3097–3097](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3097-L3097) | TouchSimulationState | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3195–3195](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3195-L3195) | TouchSimulationState | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3213–3213](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3213-L3213) | TouchSimulationState | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3243–3243](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3243-L3243) | TouchSimulationState | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3263–3263](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3263-L3263) | TouchSimulationState | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -16330,7 +16330,7 @@ flowchart TD
 
 ### MethodDeclaration `OnCommMessageReceived` · L3291–3310
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3291–3310](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3291-L3310)
+[Drilling.Common/Interface/CInterfaceManager.cs:3291–3310](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3291-L3310)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16399,7 +16399,7 @@ flowchart TD
 
 ### MethodDeclaration `OnCommProtocolTrace` · L3312–3315
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3312–3315](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3312-L3315)
+[Drilling.Common/Interface/CInterfaceManager.cs:3312–3315](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3312-L3315)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16432,7 +16432,7 @@ flowchart TD
 
 ### MethodDeclaration `Parse` · L3320–3339
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3320–3339](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3320-L3339)
+[Drilling.Common/Interface/CInterfaceManager.cs:3320–3339](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3320-L3339)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16451,8 +16451,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3082–3082](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3082-L3082) | CInterfaceConnectOption.Parse | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1017–1017](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Melsec/CMelsec.cs#L1017-L1017) | CInterfaceConnectOption.Parse | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3082–3082](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3082-L3082) | CInterfaceConnectOption.Parse | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1018–1018](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Melsec/CMelsec.cs#L1018-L1018) | CInterfaceConnectOption.Parse | False |
 
 호출하는 대상과 해석 범위:
 
@@ -16509,7 +16509,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectItem` · L3322–3325
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3322–3325](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3322-L3325)
+[Drilling.Common/Interface/CInterfaceManager.cs:3322–3325](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3322-L3325)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16543,7 +16543,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateSocketOption` · L3341–3353
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3341–3353](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3341-L3353)
+[Drilling.Common/Interface/CInterfaceManager.cs:3341–3353](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3341-L3353)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16563,8 +16563,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3331–3331](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3331-L3331) | CreateSocketOption | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3338–3338](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3338-L3338) | CreateSocketOption | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3331–3331](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3331-L3331) | CreateSocketOption | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3338–3338](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3338-L3338) | CreateSocketOption | False |
 
 호출하는 대상과 해석 범위:
 
@@ -16620,7 +16620,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateAcsOption` · L3355–3363
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3355–3363](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3355-L3363)
+[Drilling.Common/Interface/CInterfaceManager.cs:3355–3363](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3355-L3363)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16639,7 +16639,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3332–3332](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3332-L3332) | CreateAcsOption | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3332–3332](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3332-L3332) | CreateAcsOption | False |
 
 호출하는 대상과 해석 범위:
 
@@ -16678,7 +16678,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateXpsOption` · L3365–3373
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3365–3373](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3365-L3373)
+[Drilling.Common/Interface/CInterfaceManager.cs:3365–3373](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3365-L3373)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16697,7 +16697,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3333–3333](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3333-L3333) | CreateXpsOption | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3333–3333](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3333-L3333) | CreateXpsOption | False |
 
 호출하는 대상과 해석 범위:
 
@@ -16736,7 +16736,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateAutomation1Option` · L3375–3383
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3375–3383](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3375-L3383)
+[Drilling.Common/Interface/CInterfaceManager.cs:3375–3383](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3375-L3383)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16755,7 +16755,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3334–3334](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3334-L3334) | CreateAutomation1Option | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3334–3334](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3334-L3334) | CreateAutomation1Option | False |
 
 호출하는 대상과 해석 범위:
 
@@ -16794,7 +16794,7 @@ flowchart TD
 
 ### MethodDeclaration `CreatePicoMotorOption` · L3385–3388
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3385–3388](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3385-L3388)
+[Drilling.Common/Interface/CInterfaceManager.cs:3385–3388](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3385-L3388)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16807,7 +16807,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3335–3335](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3335-L3335) | CreatePicoMotorOption | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3335–3335](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3335-L3335) | CreatePicoMotorOption | False |
 
 호출하는 대상과 해석 범위:
 
@@ -16826,7 +16826,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateMelsecNetOption` · L3390–3399
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3390–3399](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3390-L3399)
+[Drilling.Common/Interface/CInterfaceManager.cs:3390–3399](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3390-L3399)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16845,7 +16845,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3336–3336](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3336-L3336) | CreateMelsecNetOption | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3336–3336](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3336-L3336) | CreateMelsecNetOption | False |
 
 호출하는 대상과 해석 범위:
 
@@ -16886,7 +16886,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateSerialOption` · L3401–3410
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3401–3410](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3401-L3410)
+[Drilling.Common/Interface/CInterfaceManager.cs:3401–3410](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3401-L3410)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16906,7 +16906,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3330–3330](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3330-L3330) | CreateSerialOption | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3330–3330](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3330-L3330) | CreateSerialOption | False |
 
 호출하는 대상과 해석 범위:
 
@@ -16949,7 +16949,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateOpcUaOption` · L3412–3418
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3412–3418](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3412-L3418)
+[Drilling.Common/Interface/CInterfaceManager.cs:3412–3418](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3412-L3418)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16968,7 +16968,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3337–3337](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3337-L3337) | CreateOpcUaOption | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3337–3337](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3337-L3337) | CreateOpcUaOption | False |
 
 호출하는 대상과 해석 범위:
 
@@ -16999,7 +16999,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadExtra` · L3420–3436
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3420–3436](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3420-L3436)
+[Drilling.Common/Interface/CInterfaceManager.cs:3420–3436](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3420-L3436)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17019,8 +17019,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3349–3349](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3349-L3349) | ReadExtra | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3408–3408](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3408-L3408) | ReadExtra | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3349–3349](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3349-L3349) | ReadExtra | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3408–3408](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3408-L3408) | ReadExtra | False |
 
 호출하는 대상과 해석 범위:
 
@@ -17061,7 +17061,7 @@ flowchart TD
 
 ### MethodDeclaration `DefaultIfBlank` · L3438–3441
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3438–3441](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3438-L3441)
+[Drilling.Common/Interface/CInterfaceManager.cs:3438–3441](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3438-L3441)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17081,21 +17081,21 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3344–3344](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3344-L3344) | DefaultIfBlank | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3345–3345](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3345-L3345) | DefaultIfBlank | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3357–3357](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3357-L3357) | DefaultIfBlank | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3358–3358](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3358-L3358) | DefaultIfBlank | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3367–3367](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3367-L3367) | DefaultIfBlank | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3368–3368](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3368-L3368) | DefaultIfBlank | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3377–3377](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3377-L3377) | DefaultIfBlank | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3378–3378](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3378-L3378) | DefaultIfBlank | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3392–3392](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3392-L3392) | DefaultIfBlank | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3393–3393](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3393-L3393) | DefaultIfBlank | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3394–3394](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3394-L3394) | DefaultIfBlank | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3403–3403](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3403-L3403) | DefaultIfBlank | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3405–3405](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3405-L3405) | DefaultIfBlank | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3407–3407](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3407-L3407) | DefaultIfBlank | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3414–3414](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3414-L3414) | DefaultIfBlank | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3344–3344](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3344-L3344) | DefaultIfBlank | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3345–3345](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3345-L3345) | DefaultIfBlank | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3357–3357](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3357-L3357) | DefaultIfBlank | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3358–3358](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3358-L3358) | DefaultIfBlank | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3367–3367](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3367-L3367) | DefaultIfBlank | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3368–3368](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3368-L3368) | DefaultIfBlank | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3377–3377](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3377-L3377) | DefaultIfBlank | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3378–3378](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3378-L3378) | DefaultIfBlank | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3392–3392](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3392-L3392) | DefaultIfBlank | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3393–3393](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3393-L3393) | DefaultIfBlank | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3394–3394](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3394-L3394) | DefaultIfBlank | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3403–3403](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3403-L3403) | DefaultIfBlank | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3405–3405](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3405-L3405) | DefaultIfBlank | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3407–3407](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3407-L3407) | DefaultIfBlank | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3414–3414](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3414-L3414) | DefaultIfBlank | False |
 
 호출하는 대상과 해석 범위:
 
@@ -17117,7 +17117,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadInt` · L3443–3446
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3443–3446](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3443-L3446)
+[Drilling.Common/Interface/CInterfaceManager.cs:3443–3446](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3443-L3446)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17137,25 +17137,25 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3346–3346](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3346-L3346) | ReadInt | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3347–3347](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3347-L3347) | ReadInt | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3348–3348](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3348-L3348) | ReadInt | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3349–3349](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3349-L3349) | ReadInt | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3359–3359](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3359-L3359) | ReadInt | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3360–3360](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3360-L3360) | ReadInt | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3361–3361](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3361-L3361) | ReadInt | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3369–3369](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3369-L3369) | ReadInt | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3370–3370](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3370-L3370) | ReadInt | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3371–3371](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3371-L3371) | ReadInt | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3379–3379](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3379-L3379) | ReadInt | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3380–3380](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3380-L3380) | ReadInt | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3381–3381](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3381-L3381) | ReadInt | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3395–3395](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3395-L3395) | ReadInt | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3396–3396](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3396-L3396) | ReadInt | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3404–3404](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3404-L3404) | ReadInt | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3406–3406](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3406-L3406) | ReadInt | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3415–3415](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3415-L3415) | ReadInt | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3416–3416](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3416-L3416) | ReadInt | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3346–3346](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3346-L3346) | ReadInt | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3347–3347](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3347-L3347) | ReadInt | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3348–3348](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3348-L3348) | ReadInt | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3349–3349](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3349-L3349) | ReadInt | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3359–3359](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3359-L3359) | ReadInt | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3360–3360](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3360-L3360) | ReadInt | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3361–3361](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3361-L3361) | ReadInt | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3369–3369](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3369-L3369) | ReadInt | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3370–3370](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3370-L3370) | ReadInt | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3371–3371](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3371-L3371) | ReadInt | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3379–3379](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3379-L3379) | ReadInt | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3380–3380](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3380-L3380) | ReadInt | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3381–3381](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3381-L3381) | ReadInt | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3395–3395](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3395-L3395) | ReadInt | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3396–3396](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3396-L3396) | ReadInt | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3404–3404](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3404-L3404) | ReadInt | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3406–3406](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3406-L3406) | ReadInt | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3415–3415](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3415-L3415) | ReadInt | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3416–3416](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3416-L3416) | ReadInt | False |
 
 호출하는 대상과 해석 범위:
 
@@ -17175,7 +17175,7 @@ flowchart TD
 
 ### FieldDeclaration `Version` · L3457–3457
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3457–3457](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3457-L3457)
+[Drilling.Common/Interface/CInterfaceManager.cs:3457–3457](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3457-L3457)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17190,7 +17190,7 @@ flowchart TD
 
 ### FieldDeclaration `Reader` · L3458–3458
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3458–3458](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3458-L3458)
+[Drilling.Common/Interface/CInterfaceManager.cs:3458–3458](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3458-L3458)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17211,7 +17211,7 @@ flowchart TD
 
 ### FieldDeclaration `_devices` · L3461–3461
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3461–3461](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3461-L3461)
+[Drilling.Common/Interface/CInterfaceManager.cs:3461–3461](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3461-L3461)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17226,7 +17226,7 @@ flowchart TD
 
 ### FieldDeclaration `_connected` · L3462–3462
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3462–3462](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3462-L3462)
+[Drilling.Common/Interface/CInterfaceManager.cs:3462–3462](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3462-L3462)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17241,7 +17241,7 @@ flowchart TD
 
 ### FieldDeclaration `_laserRead` · L3463–3463
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3463–3463](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3463-L3463)
+[Drilling.Common/Interface/CInterfaceManager.cs:3463–3463](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3463-L3463)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17256,7 +17256,7 @@ flowchart TD
 
 ### FieldDeclaration `_betRead` · L3464–3464
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3464–3464](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3464-L3464)
+[Drilling.Common/Interface/CInterfaceManager.cs:3464–3464](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3464-L3464)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17271,7 +17271,7 @@ flowchart TD
 
 ### FieldDeclaration `_lasers` · L3465–3465
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3465–3465](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3465-L3465)
+[Drilling.Common/Interface/CInterfaceManager.cs:3465–3465](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3465-L3465)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17292,7 +17292,7 @@ flowchart TD
 
 ### FieldDeclaration `_bets` · L3466–3466
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3466–3466](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3466-L3466)
+[Drilling.Common/Interface/CInterfaceManager.cs:3466–3466](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3466-L3466)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17313,7 +17313,7 @@ flowchart TD
 
 ### FieldDeclaration `_sync` · L3467–3467
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3467–3467](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3467-L3467)
+[Drilling.Common/Interface/CInterfaceManager.cs:3467–3467](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3467-L3467)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17341,7 +17341,7 @@ flowchart TD
 
 ### FieldDeclaration `_running` · L3468–3468
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3468–3468](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3468-L3468)
+[Drilling.Common/Interface/CInterfaceManager.cs:3468–3468](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3468-L3468)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17362,7 +17362,7 @@ flowchart TD
 
 ### FieldDeclaration `_disposed` · L3469–3469
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3469–3469](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3469-L3469)
+[Drilling.Common/Interface/CInterfaceManager.cs:3469–3469](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3469-L3469)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17377,7 +17377,7 @@ flowchart TD
 
 ### ConstructorDeclaration `.ctor` · L3470–3481
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3470–3481](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3470-L3481)
+[Drilling.Common/Interface/CInterfaceManager.cs:3470–3481](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3470-L3481)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17399,7 +17399,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2090–2095](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2090-L2095) | new | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2090–2095](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2090-L2095) | new | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -17414,7 +17414,7 @@ flowchart TD
 
 ### MethodDeclaration `GetLaser` · L3483–3483
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3483–3483](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3483-L3483)
+[Drilling.Common/Interface/CInterfaceManager.cs:3483–3483](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3483-L3483)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17433,11 +17433,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2078–2078](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2078-L2078) | OpticSnapshots.GetLaser | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3553–3553](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3553-L3553) | GetLaser | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:419–419](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CPowerMeasureRun.cs#L419-L419) | Interfaces.OpticSnapshots.GetLaser | False |
-| [Drilling.UI/Menu/Menus/CMenuMain.cs:1624–1624](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMain.cs#L1624-L1624) | interfaceManager.OpticSnapshots.GetLaser | False |
-| [Drilling.UI/Menu/Menus/CMenuPm.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuPm.cs#L100-L100) | interfaceManager.OpticSnapshots.GetLaser | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2078–2078](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2078-L2078) | OpticSnapshots.GetLaser | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3553–3553](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3553-L3553) | GetLaser | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:419–419](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L419-L419) | Interfaces.OpticSnapshots.GetLaser | False |
+| [Drilling.UI/Menu/Menus/CMenuMain.cs:1624–1624](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMain.cs#L1624-L1624) | interfaceManager.OpticSnapshots.GetLaser | False |
+| [Drilling.UI/Menu/Menus/CMenuPm.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuPm.cs#L100-L100) | interfaceManager.OpticSnapshots.GetLaser | False |
 
 호출하는 대상과 해석 범위:
 
@@ -17455,7 +17455,7 @@ flowchart TD
 
 ### MethodDeclaration `GetBet` · L3484–3484
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3484–3484](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3484-L3484)
+[Drilling.Common/Interface/CInterfaceManager.cs:3484–3484](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3484-L3484)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17474,9 +17474,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2085–2085](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2085-L2085) | OpticSnapshots.GetBet | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3555–3555](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3555-L3555) | GetBet | False |
-| [Drilling.UI/Menu/Menus/CMenuMain.cs:1676–1676](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMain.cs#L1676-L1676) | interfaceManager.OpticSnapshots.GetBet | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2085–2085](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2085-L2085) | OpticSnapshots.GetBet | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3555–3555](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3555-L3555) | GetBet | False |
+| [Drilling.UI/Menu/Menus/CMenuMain.cs:1676–1676](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMain.cs#L1676-L1676) | interfaceManager.OpticSnapshots.GetBet | False |
 
 호출하는 대상과 해석 범위:
 
@@ -17494,7 +17494,7 @@ flowchart TD
 
 ### MethodDeclaration `Get` · L3485–3528
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3485–3528](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3485-L3528)
+[Drilling.Common/Interface/CInterfaceManager.cs:3485–3528](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3485-L3528)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17516,8 +17516,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3483–3483](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3483-L3483) | Get | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3484–3484](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3484-L3484) | Get | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3483–3483](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3483-L3483) | Get | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3484–3484](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3484-L3484) | Get | False |
 
 호출하는 대상과 해석 범위:
 
@@ -17633,7 +17633,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ReadVersioned` · L3514–3515
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3514–3515](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3514-L3515)
+[Drilling.Common/Interface/CInterfaceManager.cs:3514–3515](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3514-L3515)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17653,7 +17653,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3512–3512](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3512-L3512) | ReadVersioned | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3512–3512](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3512-L3512) | ReadVersioned | False |
 
 호출하는 대상과 해석 범위:
 
@@ -17674,7 +17674,7 @@ flowchart TD
 
 ### MethodDeclaration `Invalidate` · L3530–3539
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3530–3539](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3530-L3539)
+[Drilling.Common/Interface/CInterfaceManager.cs:3530–3539](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3530-L3539)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17694,11 +17694,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:348–348](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L348-L348) | OpticSnapshots.Invalidate | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:352–352](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L352-L352) | OpticSnapshots.Invalidate | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:449–449](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L449-L449) | OpticSnapshots.Invalidate | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:453–453](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L453-L453) | OpticSnapshots.Invalidate | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2211–2211](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2211-L2211) | OpticSnapshots.Invalidate | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:348–348](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L348-L348) | OpticSnapshots.Invalidate | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:352–352](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L352-L352) | OpticSnapshots.Invalidate | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:449–449](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L449-L449) | OpticSnapshots.Invalidate | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:453–453](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L453-L453) | OpticSnapshots.Invalidate | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2211–2211](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2211-L2211) | OpticSnapshots.Invalidate | False |
 
 호출하는 대상과 해석 범위:
 
@@ -17738,7 +17738,7 @@ flowchart TD
 
 ### MethodDeclaration `Start` · L3541–3557
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3541–3557](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3541-L3557)
+[Drilling.Common/Interface/CInterfaceManager.cs:3541–3557](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3541-L3557)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17751,13 +17751,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:164–164](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L164-L164) | OpticSnapshots.Start | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:245–245](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L245-L245) | OpticSnapshots.Start | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:338–338](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L338-L338) | OpticSnapshots.Start | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:382–382](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L382-L382) | OpticSnapshots.Start | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:439–439](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L439-L439) | OpticSnapshots.Start | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:483–483](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L483-L483) | OpticSnapshots.Start | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2178–2178](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L2178-L2178) | OpticSnapshots.Start | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:164–164](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L164-L164) | OpticSnapshots.Start | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:245–245](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L245-L245) | OpticSnapshots.Start | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:338–338](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L338-L338) | OpticSnapshots.Start | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:382–382](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L382-L382) | OpticSnapshots.Start | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:439–439](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L439-L439) | OpticSnapshots.Start | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:483–483](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L483-L483) | OpticSnapshots.Start | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2178–2178](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L2178-L2178) | OpticSnapshots.Start | False |
 
 호출하는 대상과 해석 범위:
 
@@ -17803,7 +17803,7 @@ flowchart TD
 
 ### MethodDeclaration `StopAsync` · L3559–3569
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3559–3569](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3559-L3569)
+[Drilling.Common/Interface/CInterfaceManager.cs:3559–3569](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3559-L3569)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17816,9 +17816,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L139-L139) | OpticSnapshots.StopAsync | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:252–252](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L252-L252) | OpticSnapshots.StopAsync | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3575–3575](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3575-L3575) | StopAsync | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L139-L139) | OpticSnapshots.StopAsync | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:252–252](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L252-L252) | OpticSnapshots.StopAsync | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3575–3575](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3575-L3575) | StopAsync | False |
 
 호출하는 대상과 해석 범위:
 
@@ -17864,7 +17864,7 @@ flowchart TD
 
 ### MethodDeclaration `DisposeAsync` · L3571–3576
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3571–3576](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3571-L3576)
+[Drilling.Common/Interface/CInterfaceManager.cs:3571–3576](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3571-L3576)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17877,7 +17877,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:204–204](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L204-L204) | OpticSnapshots.DisposeAsync | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:204–204](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L204-L204) | OpticSnapshots.DisposeAsync | False |
 
 호출하는 대상과 해석 범위:
 
@@ -17909,7 +17909,7 @@ flowchart TD
 
 ### FieldDeclaration `_read` · L3585–3585
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3585–3585](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3585-L3585)
+[Drilling.Common/Interface/CInterfaceManager.cs:3585–3585](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3585-L3585)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17924,7 +17924,7 @@ flowchart TD
 
 ### FieldDeclaration `_period` · L3586–3586
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3586–3586](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3586-L3586)
+[Drilling.Common/Interface/CInterfaceManager.cs:3586–3586](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3586-L3586)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17939,7 +17939,7 @@ flowchart TD
 
 ### FieldDeclaration `_timeout` · L3587–3587
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3587–3587](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3587-L3587)
+[Drilling.Common/Interface/CInterfaceManager.cs:3587–3587](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3587-L3587)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17954,7 +17954,7 @@ flowchart TD
 
 ### FieldDeclaration `_maximumAge` · L3588–3588
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3588–3588](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3588-L3588)
+[Drilling.Common/Interface/CInterfaceManager.cs:3588–3588](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3588-L3588)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17969,7 +17969,7 @@ flowchart TD
 
 ### FieldDeclaration `_sync` · L3589–3589
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3589–3589](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3589-L3589)
+[Drilling.Common/Interface/CInterfaceManager.cs:3589–3589](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3589-L3589)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17997,7 +17997,7 @@ flowchart TD
 
 ### FieldDeclaration `_stop` · L3590–3590
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3590–3590](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3590-L3590)
+[Drilling.Common/Interface/CInterfaceManager.cs:3590–3590](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3590-L3590)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18012,7 +18012,7 @@ flowchart TD
 
 ### FieldDeclaration `_worker` · L3591–3591
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3591–3591](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3591-L3591)
+[Drilling.Common/Interface/CInterfaceManager.cs:3591–3591](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3591-L3591)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18027,7 +18027,7 @@ flowchart TD
 
 ### FieldDeclaration `_inflight` · L3592–3592
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3592–3592](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3592-L3592)
+[Drilling.Common/Interface/CInterfaceManager.cs:3592–3592](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3592-L3592)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18042,7 +18042,7 @@ flowchart TD
 
 ### FieldDeclaration `_stopping` · L3593–3593
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3593–3593](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3593-L3593)
+[Drilling.Common/Interface/CInterfaceManager.cs:3593–3593](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3593-L3593)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18057,7 +18057,7 @@ flowchart TD
 
 ### FieldDeclaration `_generation` · L3594–3594
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3594–3594](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3594-L3594)
+[Drilling.Common/Interface/CInterfaceManager.cs:3594–3594](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3594-L3594)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18072,7 +18072,7 @@ flowchart TD
 
 ### FieldDeclaration `_collectedAt` · L3595–3595
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3595–3595](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3595-L3595)
+[Drilling.Common/Interface/CInterfaceManager.cs:3595–3595](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3595-L3595)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18087,7 +18087,7 @@ flowchart TD
 
 ### FieldDeclaration `_snapshot` · L3596–3596
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3596–3596](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3596-L3596)
+[Drilling.Common/Interface/CInterfaceManager.cs:3596–3596](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3596-L3596)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18115,7 +18115,7 @@ flowchart TD
 
 ### ConstructorDeclaration `.ctor` · L3597–3605
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3597–3605](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3597-L3605)
+[Drilling.Common/Interface/CInterfaceManager.cs:3597–3605](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3597-L3605)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18137,8 +18137,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3506–3516](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3506-L3516) | new | False |
-| [Drilling.Common/Managers/CManager.cs:115–115](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Managers/CManager.cs#L115-L115) | new | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3506–3516](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3506-L3516) | new | False |
+| [Drilling.Common/Managers/CManager.cs:115–115](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CManager.cs#L115-L115) | new | False |
 
 호출하는 대상과 해석 범위:
 
@@ -18184,7 +18184,7 @@ flowchart TD
 
 ### MethodDeclaration `GetSnapshot` · L3607–3620
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3607–3620](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3607-L3620)
+[Drilling.Common/Interface/CInterfaceManager.cs:3607–3620](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3607-L3620)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18197,8 +18197,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3521–3521](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3521-L3521) | entry.Reader.GetSnapshot | False |
-| [Drilling.Common/Managers/CManager.cs:287–287](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Managers/CManager.cs#L287-L287) | _alarmMotorSnapshots.GetSnapshot | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3521–3521](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3521-L3521) | entry.Reader.GetSnapshot | False |
+| [Drilling.Common/Managers/CManager.cs:287–287](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CManager.cs#L287-L287) | _alarmMotorSnapshots.GetSnapshot | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -18227,7 +18227,7 @@ flowchart TD
 
 ### MethodDeclaration `Start` · L3622–3634
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3622–3634](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3622-L3634)
+[Drilling.Common/Interface/CInterfaceManager.cs:3622–3634](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3622-L3634)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18240,8 +18240,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3520–3520](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3520-L3520) | entry.Reader.Start | False |
-| [Drilling.Common/Managers/CManager.cs:270–270](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Managers/CManager.cs#L270-L270) | _alarmMotorSnapshots.Start | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3520–3520](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3520-L3520) | entry.Reader.Start | False |
+| [Drilling.Common/Managers/CManager.cs:270–270](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CManager.cs#L270-L270) | _alarmMotorSnapshots.Start | False |
 
 호출하는 대상과 해석 범위:
 
@@ -18286,7 +18286,7 @@ flowchart TD
 
 ### MethodDeclaration `StopAsync` · L3636–3662
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3636–3662](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3636-L3662)
+[Drilling.Common/Interface/CInterfaceManager.cs:3636–3662](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3636-L3662)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18299,9 +18299,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3565–3565](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3565-L3565) | entry.Reader.StopAsync | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3565–3565](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3565-L3565) | entry.Reader.StopAsync | False |
-| [Drilling.Common/Managers/CManager.cs:280–280](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Managers/CManager.cs#L280-L280) | _alarmMotorSnapshots.StopAsync | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3565–3565](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3565-L3565) | entry.Reader.StopAsync | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3565–3565](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3565-L3565) | entry.Reader.StopAsync | False |
+| [Drilling.Common/Managers/CManager.cs:280–280](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CManager.cs#L280-L280) | _alarmMotorSnapshots.StopAsync | False |
 
 호출하는 대상과 해석 범위:
 
@@ -18356,7 +18356,7 @@ flowchart TD
 
 ### MethodDeclaration `Collect` · L3664–3740
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3664–3740](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3664-L3740)
+[Drilling.Common/Interface/CInterfaceManager.cs:3664–3740](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3664-L3740)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18376,7 +18376,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3632–3632](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3632-L3632) | Collect | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3632–3632](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3632-L3632) | Collect | False |
 
 호출하는 대상과 해석 범위:
 
@@ -18498,7 +18498,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadAsTask` · L3742–3752
 
-[Drilling.Common/Interface/CInterfaceManager.cs:3742–3752](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3742-L3752)
+[Drilling.Common/Interface/CInterfaceManager.cs:3742–3752](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3742-L3752)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18517,7 +18517,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3689–3689](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/CInterfaceManager.cs#L3689-L3689) | ReadAsTask | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3689–3689](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L3689-L3689) | ReadAsTask | False |
 
 호출하는 대상과 해석 범위:
 

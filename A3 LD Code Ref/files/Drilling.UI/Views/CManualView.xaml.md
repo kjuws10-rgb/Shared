@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
-| 원본 SHA256 | 7266f07351ffd4b45d04cf47a7a7be3beef14674fdbbf15ebfa6c372b20b64ad |
+| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
+| 원본 SHA256 | fa5747a5043975b2547f4cb6b88415c048a764a542f0abc2cf40b1593eb1d9e0 |
 | 파일 분류 | code |
-| 원본 크기/행 | 138,571 bytes / 1,759 physical lines |
+| 원본 크기/행 | 140,668 bytes / 1,774 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualView.xaml) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualView.xaml) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -22,9 +22,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | 항목 | 추출 값 |
 | --- | --- |
 | 코드 비하인드 후보 | Drilling.UI/Views/CManualView.xaml.cs |
-| 이름 있는 요소 | ToggleButton, Shell, Popup, ManualMofAutomationStatusPanel, ManualMofActionPanel, ManualMofActionBody, ManualMofAlignAvailableBox, ManualMofAlignCompleteBox, ManualMofAlignRequestBox, ManualMofAlignRequestButton, ManualMofAlignCancelButton, ManualMofReadyMoveSection, ManualMofRunSection, ManualMofInterlockState, ManualMofInterlockListButton, ManualMofRunButton, ManualMofStopButton, ManualMofShiftOffsetButton, ManualMofProgress, MofActionBlink, ManualControllerPanel, ManualControllerActions, ManualControllerStatusGrid, ManualMotionPanel, MotionHeadTable, RowBackground, ManualScanPanel, ManualScanActionPanel, ManualScanAutomationStatusPanel, ManualStageReviewPanel |
+| 이름 있는 요소 | ToggleButton, Shell, Popup, ManualMofAutomationStatusPanel, ManualMofActionPanel, ManualMofActionBody, ManualMofAlignAvailableBox, ManualMofAlignCompleteBox, ManualMofAlignRequestBox, ManualMofAlignRequestButton, ManualMofAlignCancelButton, ManualMofReadyMoveSection, ManualMofRunSection, ManualMofInterlockState, ManualMofInterlockListButton, ManualMofRunButton, ManualMofStopButton, ManualMofShiftOffsetButton, ManualMofProgress, MofActionBlink, ManualControllerPanel, ManualControllerActions, ManualControllerStatusGrid, ManualMotionPanel, MotionAuxZeroAllButton, MotionHeadTable, RowBackground, MotionAuxZeroButton, ManualScanPanel, ManualScanActionPanel, ManualScanAutomationStatusPanel, ManualStageReviewPanel |
 | 이벤트 개수 | 14 |
-| Binding 표현 개수 | 226 |
+| Binding 표현 개수 | 231 |
 
 이름 있는 요소는 WPF가 필드를 생성할 수 있는 XAML 선언입니다. 문서 추출기는 WPF 생성 코드를 만들거나 로드하지 않으므로 C# 원문 멤버 수에 합산하지 않습니다.
 
@@ -54,29 +54,31 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | ManualControllerActions | L766–766 |
 | ManualControllerStatusGrid | L818–818 |
 | ManualMotionPanel | L916–916 |
-| MotionHeadTable | L935–935 |
-| RowBackground | L943–943 |
-| ManualScanPanel | L1048–1048 |
-| ManualScanActionPanel | L1333–1333 |
-| ManualScanAutomationStatusPanel | L1422–1422 |
-| ManualStageReviewPanel | L1429–1429 |
+| MotionAuxZeroAllButton | L939–939 |
+| MotionHeadTable | L945–945 |
+| RowBackground | L953–953 |
+| MotionAuxZeroButton | L980–980 |
+| ManualScanPanel | L1063–1063 |
+| ManualScanActionPanel | L1348–1348 |
+| ManualScanAutomationStatusPanel | L1437–1437 |
+| ManualStageReviewPanel | L1444–1444 |
 
 | 이벤트 | 핸들러 이름 | 원본 범위 | 해석 |
 | --- | --- | --- | --- |
 | Click | OpenShiftOffsetDialog | L699–699 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
 | IsVisibleChanged | MotionVisibilityChanged | L916–916 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| PreviewMouseLeftButtonDown | OpenTextInput | L995–995 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| PreviewMouseLeftButtonDown | OpenTextInput | L1009–1009 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| PreviewMouseLeftButtonDown | JogPressed | L1024–1024 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| PreviewMouseLeftButtonUp | JogReleased | L1024–1024 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| LostMouseCapture | JogCaptureLost | L1024–1024 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| PreviewMouseLeftButtonDown | JogPressed | L1026–1026 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| PreviewMouseLeftButtonUp | JogReleased | L1026–1026 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| LostMouseCapture | JogCaptureLost | L1026–1026 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Loaded | FitManualParameterRows | L1183–1183 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| SizeChanged | FitManualParameterRows | L1184–1184 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| TargetUpdated | FitManualParameterRows | L1185–1185 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | OpenManualParameterInput | L1213–1213 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| PreviewMouseLeftButtonDown | OpenTextInput | L1010–1010 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| PreviewMouseLeftButtonDown | OpenTextInput | L1024–1024 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| PreviewMouseLeftButtonDown | JogPressed | L1039–1039 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| PreviewMouseLeftButtonUp | JogReleased | L1039–1039 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| LostMouseCapture | JogCaptureLost | L1039–1039 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| PreviewMouseLeftButtonDown | JogPressed | L1041–1041 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| PreviewMouseLeftButtonUp | JogReleased | L1041–1041 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| LostMouseCapture | JogCaptureLost | L1041–1041 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Loaded | FitManualParameterRows | L1198–1198 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| SizeChanged | FitManualParameterRows | L1199–1199 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| TargetUpdated | FitManualParameterRows | L1200–1200 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | OpenManualParameterInput | L1228–1228 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
 
 | Binding 표현 | 원본 범위 |
 | --- | --- |
@@ -202,110 +204,115 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | {Binding CanControlDio} | L905–905 |
 | {Binding CurrentScreen.Manual.MotionPanel} | L916–916 |
 | {Binding CurrentScreen.Manual.IsManualMotionTab, Converter={StaticResource BooleanToVisibilityConverter}} | L918–918 |
-| {Binding CurrentScreen.Manual.ManualControllerHeads} | L935–935 |
-| {Binding CurrentScreen.Manual.MotionPanel.SelectedHead, Mode=TwoWay} | L936–936 |
-| {Binding HeadName} | L961–961 |
-| {Binding XAxis.AxisReference, TargetNullValue=-, FallbackValue=-} | L962–962 |
-| {Binding XAxis.Detail} | L962–962 |
-| {Binding XCurrentPosition} | L963–963 |
-| {Binding XAxis.Detail} | L963–963 |
-| {Binding YAxis.AxisReference, TargetNullValue=-, FallbackValue=-} | L964–964 |
-| {Binding YAxis.Detail} | L964–964 |
-| {Binding YCurrentPosition} | L965–965 |
-| {Binding YAxis.Detail} | L965–965 |
-| {Binding ZAxis.AxisReference, TargetNullValue=-, FallbackValue=-} | L966–966 |
-| {Binding ZAxis.Detail} | L966–966 |
-| {Binding ZCurrentPosition} | L967–967 |
-| {Binding ZAxis.Detail} | L967–967 |
-| {Binding CurrentScreen.Manual.ManualControllerHeads.Count} | L977–977 |
-| {Binding CurrentScreen.Manual.MotionPanel} | L983–983 |
-| {Binding Title} | L985–985 |
-| {Binding Axes} | L991–991 |
-| {Binding CanMove} | L992–992 |
-| {Binding AxisName, StringFormat=ABS {0}} | L994–994 |
-| {Binding AxisName} | L994–994 |
-| {Binding Absolute, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L995–995 |
-| {Binding AbsoluteCommand} | L996–996 |
-| {Binding Axes} | L1005–1005 |
-| {Binding CanMove} | L1006–1006 |
-| {Binding AxisName, StringFormat=REL {0}} | L1008–1008 |
-| {Binding AxisName} | L1008–1008 |
-| {Binding Relative, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L1009–1009 |
-| {Binding RelativeCommand} | L1010–1010 |
-| {Binding Axes} | L1019–1019 |
-| {Binding CanMove} | L1020–1020 |
-| {Binding AxisName, StringFormat=JOG {0}} | L1022–1022 |
-| {Binding AxisName} | L1022–1022 |
-| {Binding CenterCommand} | L1033–1033 |
-| {Binding RecipeCommand} | L1034–1034 |
-| {Binding StopCommand} | L1035–1035 |
-| {Binding CurrentScreen.Manual.IsManualScanTab, Converter={StaticResource BooleanToVisibilityConverter}} | L1043–1043 |
-| {Binding CurrentScreen.Manual.SettingFiles} | L1083–1083 |
-| {Binding DataContext.CurrentScreen.Manual.SelectSettingCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L1086–1086 |
-| {Binding Name} | L1087–1087 |
-| {Binding IsSelected} | L1095–1095 |
-| {Binding Name} | L1101–1101 |
-| {Binding IsSelected} | L1105–1105 |
-| {Binding CurrentScreen.Manual.PreviousSettingPageCommand} | L1129–1129 |
-| {Binding CurrentScreen.Manual.SettingFilesPageText} | L1135–1135 |
-| {Binding CurrentScreen.Manual.NextSettingPageCommand} | L1143–1143 |
-| {Binding CurrentScreen.Manual.CreateCommand} | L1155–1155 |
-| {Binding CurrentScreen.Manual.DeleteCommand} | L1160–1160 |
-| {Binding CurrentScreen.Manual.RenameCommand} | L1165–1165 |
-| {Binding CurrentScreen.Manual.SaveCommand} | L1170–1170 |
-| {Binding CurrentScreen.Manual.SettingParameters, NotifyOnTargetUpdated=True} | L1182–1182 |
-| {Binding Parameter} | L1199–1199 |
-| {Binding Value} | L1212–1212 |
-| {Binding UsesSelectionEditor} | L1225–1225 |
-| {Binding ValueOptions} | L1232–1232 |
-| {Binding Value, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L1233–1233 |
-| {Binding} | L1242–1242 |
-| {Binding UsesSelectionEditor} | L1249–1249 |
-| {Binding Unit} | L1260–1260 |
-| {Binding CurrentScreen.Manual.ScanAssignments.Heads} | L1282–1282 |
-| {Binding HeadName} | L1295–1295 |
-| {Binding SettingNames} | L1301–1301 |
-| {Binding SelectedSettingName, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L1302–1302 |
-| {Binding} | L1309–1309 |
-| {Binding CurrentScreen.Manual.ScanAssignments.Heads.Count} | L1324–1324 |
-| {Binding CurrentScreen.Manual.LaserOnCommand} | L1352–1352 |
-| {Binding CurrentScreen.Manual.LaserOnCommand} | L1362–1362 |
-| {Binding CurrentScreen.Manual.LaserOffCommand} | L1372–1372 |
-| {Binding CurrentScreen.Manual.ShapeStartCommand} | L1393–1393 |
-| {Binding CurrentScreen.Manual.ShapeStartCommand} | L1403–1403 |
-| {Binding CurrentScreen.Manual.ShapeStopCommand} | L1413–1413 |
-| {Binding CurrentScreen.Manual.AutomationControllerStatusItems} | L1424–1424 |
-| {Binding CurrentScreen.Manual.IsManualStageReviewTab, Converter={StaticResource BooleanToVisibilityConverter}} | L1430–1430 |
-| {Binding CurrentScreen.Manual.PowerMeasurePanel.StageMotion} | L1433–1433 |
-| {Binding CurrentScreen.Manual.IsStageVisionWorkspace, Converter={StaticResource BooleanToVisibilityConverter}} | L1439–1439 |
-| {Binding CurrentScreen.Manual.VisionProtocolEndpoint} | L1485–1485 |
-| {Binding CurrentScreen.Manual.VisionProtocolRefreshCommand} | L1492–1492 |
-| {Binding CurrentScreen.Manual.VisionProtocolStatus} | L1500–1500 |
-| {Binding CurrentScreen.Manual.VisionProtocolKeepAlive} | L1511–1511 |
-| {Binding CurrentScreen.Manual.VisionProtocolCommands} | L1535–1535 |
-| {Binding CurrentScreen.Manual.SelectedVisionProtocolCommand, Mode=TwoWay} | L1536–1536 |
-| {Binding CurrentScreen.Manual.VisionProtocolCommandDescription} | L1547–1547 |
-| {Binding CurrentScreen.Manual.VisionProtocolIsFlyingReady, Converter={StaticResource BooleanToVisibilityConverter}} | L1555–1555 |
-| {Binding CurrentScreen.Manual.VisionProtocolInspectionType, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L1566–1566 |
-| {Binding CurrentScreen.Manual.VisionProtocolUsesMarkRows, Converter={StaticResource BooleanToVisibilityConverter}} | L1580–1580 |
-| {Binding CurrentScreen.Manual.VisionProtocolIsFlyingReady, Converter={StaticResource BooleanToVisibilityConverter}} | L1598–1598 |
-| {Binding CurrentScreen.Manual.VisionProtocolMarkRowCountText} | L1599–1599 |
-| {Binding CurrentScreen.Manual.VisionProtocolAddMarkCommand} | L1604–1604 |
-| {Binding CurrentScreen.Manual.VisionProtocolRemoveMarkCommand} | L1611–1611 |
-| {Binding CurrentScreen.Manual.VisionProtocolMarkRows} | L1640–1640 |
-| {Binding CellNo, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L1652–1652 |
-| {Binding DoeNo, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L1653–1653 |
-| {Binding LineNo, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L1654–1654 |
-| {Binding IndexX, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L1655–1655 |
-| {Binding IndexY, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L1656–1656 |
-| {Binding HeadNo, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L1657–1657 |
-| {Binding CurrentScreen.Manual.VisionProtocolHasNoArguments, Converter={StaticResource BooleanToVisibilityConverter}} | L1676–1676 |
-| {Binding CurrentScreen.Manual.VisionProtocolRequestPreview} | L1697–1697 |
-| {Binding CurrentScreen.Manual.VisionProtocolRequestPreview} | L1703–1703 |
-| {Binding CurrentScreen.Manual.VisionProtocolSendCommand} | L1707–1707 |
-| {Binding CurrentScreen.Manual.VisionProtocolClearLogCommand} | L1725–1725 |
-| {Binding CurrentScreen.Manual.VisionProtocolLogs} | L1736–1736 |
-| {Binding} | L1746–1746 |
+| {Binding CurrentScreen.Manual.MotionAuxZeroCommand} | L942–942 |
+| {Binding CurrentScreen.Manual.ManualControllerHeads} | L945–945 |
+| {Binding CurrentScreen.Manual.MotionPanel.SelectedHead, Mode=TwoWay} | L946–946 |
+| {Binding HeadName} | L972–972 |
+| {Binding XAxis.AxisReference, TargetNullValue=-, FallbackValue=-} | L973–973 |
+| {Binding XAxis.Detail} | L973–973 |
+| {Binding XCurrentPosition} | L974–974 |
+| {Binding XAxis.Detail} | L974–974 |
+| {Binding YAxis.AxisReference, TargetNullValue=-, FallbackValue=-} | L975–975 |
+| {Binding YAxis.Detail} | L975–975 |
+| {Binding YCurrentPosition} | L976–976 |
+| {Binding YAxis.Detail} | L976–976 |
+| {Binding ZAxis.AxisReference, TargetNullValue=-, FallbackValue=-} | L977–977 |
+| {Binding ZAxis.Detail} | L977–977 |
+| {Binding ZCurrentPosition} | L978–978 |
+| {Binding ZAxis.Detail} | L978–978 |
+| {Binding MotionAuxFeedback} | L979–979 |
+| {Binding MotionAuxAxis} | L979–979 |
+| {Binding} | L981–981 |
+| {Binding DataContext.CurrentScreen.Manual.MotionAuxZeroCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L982–982 |
+| {Binding CurrentScreen.Manual.ManualControllerHeads.Count} | L992–992 |
+| {Binding CurrentScreen.Manual.MotionPanel} | L998–998 |
+| {Binding Title} | L1000–1000 |
+| {Binding Axes} | L1006–1006 |
+| {Binding CanMove} | L1007–1007 |
+| {Binding AxisName, StringFormat=ABS {0}} | L1009–1009 |
+| {Binding AxisName} | L1009–1009 |
+| {Binding Absolute, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L1010–1010 |
+| {Binding AbsoluteCommand} | L1011–1011 |
+| {Binding Axes} | L1020–1020 |
+| {Binding CanMove} | L1021–1021 |
+| {Binding AxisName, StringFormat=REL {0}} | L1023–1023 |
+| {Binding AxisName} | L1023–1023 |
+| {Binding Relative, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L1024–1024 |
+| {Binding RelativeCommand} | L1025–1025 |
+| {Binding Axes} | L1034–1034 |
+| {Binding CanMove} | L1035–1035 |
+| {Binding AxisName, StringFormat=JOG {0}} | L1037–1037 |
+| {Binding AxisName} | L1037–1037 |
+| {Binding CenterCommand} | L1048–1048 |
+| {Binding RecipeCommand} | L1049–1049 |
+| {Binding StopCommand} | L1050–1050 |
+| {Binding CurrentScreen.Manual.IsManualScanTab, Converter={StaticResource BooleanToVisibilityConverter}} | L1058–1058 |
+| {Binding CurrentScreen.Manual.SettingFiles} | L1098–1098 |
+| {Binding DataContext.CurrentScreen.Manual.SelectSettingCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L1101–1101 |
+| {Binding Name} | L1102–1102 |
+| {Binding IsSelected} | L1110–1110 |
+| {Binding Name} | L1116–1116 |
+| {Binding IsSelected} | L1120–1120 |
+| {Binding CurrentScreen.Manual.PreviousSettingPageCommand} | L1144–1144 |
+| {Binding CurrentScreen.Manual.SettingFilesPageText} | L1150–1150 |
+| {Binding CurrentScreen.Manual.NextSettingPageCommand} | L1158–1158 |
+| {Binding CurrentScreen.Manual.CreateCommand} | L1170–1170 |
+| {Binding CurrentScreen.Manual.DeleteCommand} | L1175–1175 |
+| {Binding CurrentScreen.Manual.RenameCommand} | L1180–1180 |
+| {Binding CurrentScreen.Manual.SaveCommand} | L1185–1185 |
+| {Binding CurrentScreen.Manual.SettingParameters, NotifyOnTargetUpdated=True} | L1197–1197 |
+| {Binding Parameter} | L1214–1214 |
+| {Binding Value} | L1227–1227 |
+| {Binding UsesSelectionEditor} | L1240–1240 |
+| {Binding ValueOptions} | L1247–1247 |
+| {Binding Value, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L1248–1248 |
+| {Binding} | L1257–1257 |
+| {Binding UsesSelectionEditor} | L1264–1264 |
+| {Binding Unit} | L1275–1275 |
+| {Binding CurrentScreen.Manual.ScanAssignments.Heads} | L1297–1297 |
+| {Binding HeadName} | L1310–1310 |
+| {Binding SettingNames} | L1316–1316 |
+| {Binding SelectedSettingName, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L1317–1317 |
+| {Binding} | L1324–1324 |
+| {Binding CurrentScreen.Manual.ScanAssignments.Heads.Count} | L1339–1339 |
+| {Binding CurrentScreen.Manual.LaserOnCommand} | L1367–1367 |
+| {Binding CurrentScreen.Manual.LaserOnCommand} | L1377–1377 |
+| {Binding CurrentScreen.Manual.LaserOffCommand} | L1387–1387 |
+| {Binding CurrentScreen.Manual.ShapeStartCommand} | L1408–1408 |
+| {Binding CurrentScreen.Manual.ShapeStartCommand} | L1418–1418 |
+| {Binding CurrentScreen.Manual.ShapeStopCommand} | L1428–1428 |
+| {Binding CurrentScreen.Manual.AutomationControllerStatusItems} | L1439–1439 |
+| {Binding CurrentScreen.Manual.IsManualStageReviewTab, Converter={StaticResource BooleanToVisibilityConverter}} | L1445–1445 |
+| {Binding CurrentScreen.Manual.PowerMeasurePanel.StageMotion} | L1448–1448 |
+| {Binding CurrentScreen.Manual.IsStageVisionWorkspace, Converter={StaticResource BooleanToVisibilityConverter}} | L1454–1454 |
+| {Binding CurrentScreen.Manual.VisionProtocolEndpoint} | L1500–1500 |
+| {Binding CurrentScreen.Manual.VisionProtocolRefreshCommand} | L1507–1507 |
+| {Binding CurrentScreen.Manual.VisionProtocolStatus} | L1515–1515 |
+| {Binding CurrentScreen.Manual.VisionProtocolKeepAlive} | L1526–1526 |
+| {Binding CurrentScreen.Manual.VisionProtocolCommands} | L1550–1550 |
+| {Binding CurrentScreen.Manual.SelectedVisionProtocolCommand, Mode=TwoWay} | L1551–1551 |
+| {Binding CurrentScreen.Manual.VisionProtocolCommandDescription} | L1562–1562 |
+| {Binding CurrentScreen.Manual.VisionProtocolIsFlyingReady, Converter={StaticResource BooleanToVisibilityConverter}} | L1570–1570 |
+| {Binding CurrentScreen.Manual.VisionProtocolInspectionType, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L1581–1581 |
+| {Binding CurrentScreen.Manual.VisionProtocolUsesMarkRows, Converter={StaticResource BooleanToVisibilityConverter}} | L1595–1595 |
+| {Binding CurrentScreen.Manual.VisionProtocolIsFlyingReady, Converter={StaticResource BooleanToVisibilityConverter}} | L1613–1613 |
+| {Binding CurrentScreen.Manual.VisionProtocolMarkRowCountText} | L1614–1614 |
+| {Binding CurrentScreen.Manual.VisionProtocolAddMarkCommand} | L1619–1619 |
+| {Binding CurrentScreen.Manual.VisionProtocolRemoveMarkCommand} | L1626–1626 |
+| {Binding CurrentScreen.Manual.VisionProtocolMarkRows} | L1655–1655 |
+| {Binding CellNo, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L1667–1667 |
+| {Binding DoeNo, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L1668–1668 |
+| {Binding LineNo, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L1669–1669 |
+| {Binding IndexX, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L1670–1670 |
+| {Binding IndexY, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L1671–1671 |
+| {Binding HeadNo, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L1672–1672 |
+| {Binding CurrentScreen.Manual.VisionProtocolHasNoArguments, Converter={StaticResource BooleanToVisibilityConverter}} | L1691–1691 |
+| {Binding CurrentScreen.Manual.VisionProtocolRequestPreview} | L1712–1712 |
+| {Binding CurrentScreen.Manual.VisionProtocolRequestPreview} | L1718–1718 |
+| {Binding CurrentScreen.Manual.VisionProtocolSendCommand} | L1722–1722 |
+| {Binding CurrentScreen.Manual.VisionProtocolClearLogCommand} | L1740–1740 |
+| {Binding CurrentScreen.Manual.VisionProtocolLogs} | L1751–1751 |
+| {Binding} | L1761–1761 |
 
 ## 원문 전체 주석 해설본
 

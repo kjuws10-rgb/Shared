@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
+| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
 | 원본 SHA256 | 971a663e2595a274c629938de179d013351eb989455e54a37b566cc660cec994 |
 | 파일 분류 | code |
 | 원본 크기/행 | 19,518 bytes / 615 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -75,7 +75,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_hostWindow` · L12–12
 
-[Drilling.UI/Views/CMonitorView.xaml.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L12-L12)
+[Drilling.UI/Views/CMonitorView.xaml.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L12-L12)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -90,7 +90,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_rootView` · L13–13
 
-[Drilling.UI/Views/CMonitorView.xaml.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L13-L13)
+[Drilling.UI/Views/CMonitorView.xaml.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -105,7 +105,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_monitorMenu` · L14–14
 
-[Drilling.UI/Views/CMonitorView.xaml.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L14-L14)
+[Drilling.UI/Views/CMonitorView.xaml.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L14-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -120,7 +120,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### ConstructorDeclaration `.ctor` · L16–19
 
-[Drilling.UI/Views/CMonitorView.xaml.cs:16–19](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L16-L19)
+[Drilling.UI/Views/CMonitorView.xaml.cs:16–19](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L16-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -147,7 +147,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `MonitorViewLoaded` · L21–55
 
-[Drilling.UI/Views/CMonitorView.xaml.cs:21–55](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L21-L55)
+[Drilling.UI/Views/CMonitorView.xaml.cs:21–55](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L21-L55)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -222,7 +222,7 @@ flowchart TD
 
 ### MethodDeclaration `RootViewCurrentScreenChanged` · L57–71
 
-[Drilling.UI/Views/CMonitorView.xaml.cs:57–71](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L57-L71)
+[Drilling.UI/Views/CMonitorView.xaml.cs:57–71](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L57-L71)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -244,7 +244,7 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 66 | .HideAndLockMelsecWrite | resolved | void Drilling.UI.Menu.Menus.CMenuMonitor.HideAndLockMelsecWrite() · Drilling.UI/Menu/Menus/CMenuMonitor.cs:740 |
+| 66 | .HideAndLockMelsecWrite | resolved | void Drilling.UI.Menu.Menus.CMenuMonitor.HideAndLockMelsecWrite() · Drilling.UI/Menu/Menus/CMenuMonitor.cs:743 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -272,7 +272,7 @@ flowchart TD
 
 ### MethodDeclaration `MonitorViewPreviewKeyDown` · L73–86
 
-[Drilling.UI/Views/CMonitorView.xaml.cs:73–86](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L73-L86)
+[Drilling.UI/Views/CMonitorView.xaml.cs:73–86](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L73-L86)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -294,7 +294,7 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 84 | monitor.ToggleMelsecWriteLockVisibility | resolved | void Drilling.UI.Menu.Menus.CMenuMonitor.ToggleMelsecWriteLockVisibility() · Drilling.UI/Menu/Menus/CMenuMonitor.cs:721 |
+| 84 | monitor.ToggleMelsecWriteLockVisibility | resolved | void Drilling.UI.Menu.Menus.CMenuMonitor.ToggleMelsecWriteLockVisibility() · Drilling.UI/Menu/Menus/CMenuMonitor.cs:724 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -322,7 +322,7 @@ flowchart TD
 
 ### MethodDeclaration `MonitorViewUnloaded` · L88–105
 
-[Drilling.UI/Views/CMonitorView.xaml.cs:88–105](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L88-L105)
+[Drilling.UI/Views/CMonitorView.xaml.cs:88–105](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L88-L105)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -344,7 +344,7 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 102 | .HideAndLockMelsecWrite | resolved | void Drilling.UI.Menu.Menus.CMenuMonitor.HideAndLockMelsecWrite() · Drilling.UI/Menu/Menus/CMenuMonitor.cs:740 |
+| 102 | .HideAndLockMelsecWrite | resolved | void Drilling.UI.Menu.Menus.CMenuMonitor.HideAndLockMelsecWrite() · Drilling.UI/Menu/Menus/CMenuMonitor.cs:743 |
 | 103 | .LockTiltOperation | resolved | void Drilling.UI.Menu.Menus.CMenuMonitor.LockTiltOperation() · Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:66 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
@@ -376,7 +376,7 @@ flowchart TD
 
 ### MethodDeclaration `XpsMultiMoveGrid_PreviewMouseWheel` · L107–119
 
-[Drilling.UI/Views/CMonitorView.xaml.cs:107–119](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L107-L119)
+[Drilling.UI/Views/CMonitorView.xaml.cs:107–119](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L107-L119)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -428,7 +428,7 @@ flowchart TD
 
 ### MethodDeclaration `OuterScrollViewer_PreviewMouseWheel` · L121–137
 
-[Drilling.UI/Views/CMonitorView.xaml.cs:121–137](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L121-L137)
+[Drilling.UI/Views/CMonitorView.xaml.cs:121–137](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L121-L137)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -482,7 +482,7 @@ flowchart TD
 
 ### MethodDeclaration `CoordinateCellPreviewLabel_MouseMove` · L139–150
 
-[Drilling.UI/Views/CMonitorView.xaml.cs:139–150](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L139-L150)
+[Drilling.UI/Views/CMonitorView.xaml.cs:139–150](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L139-L150)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -533,7 +533,7 @@ flowchart TD
 
 ### MethodDeclaration `CoordinateCellPreviewLabel_MouseLeave` · L152–155
 
-[Drilling.UI/Views/CMonitorView.xaml.cs:152–155](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L152-L155)
+[Drilling.UI/Views/CMonitorView.xaml.cs:152–155](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L152-L155)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -567,7 +567,7 @@ flowchart TD
 
 ### MethodDeclaration `CoordinateShotMap_MouseLeftButtonDown` · L157–168
 
-[Drilling.UI/Views/CMonitorView.xaml.cs:157–168](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L157-L168)
+[Drilling.UI/Views/CMonitorView.xaml.cs:157–168](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L157-L168)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -620,7 +620,7 @@ flowchart TD
 
 ### MethodDeclaration `CoordinateShotCoordinateGrid_SelectionChanged` · L170–187
 
-[Drilling.UI/Views/CMonitorView.xaml.cs:170–187](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L170-L187)
+[Drilling.UI/Views/CMonitorView.xaml.cs:170–187](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L170-L187)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -644,7 +644,7 @@ flowchart TD
 | --- | --- | --- | --- |
 | 180 | grid.ScrollIntoView | unresolved | None |
 | 181 | ReferenceEquals | resolved | bool object.ReferenceEquals(object?, object?) |
-| 186 | monitor.SelectCoordinateShotFromGrid | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.SelectCoordinateShotFromGrid(string) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:2986 |
+| 186 | monitor.SelectCoordinateShotFromGrid | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.SelectCoordinateShotFromGrid(string) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:3010 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -676,7 +676,7 @@ flowchart TD
 
 ### MethodDeclaration `PositionCoordinateGlassPreviewHoverTip` · L189–210
 
-[Drilling.UI/Views/CMonitorView.xaml.cs:189–210](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L189-L210)
+[Drilling.UI/Views/CMonitorView.xaml.cs:189–210](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L189-L210)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -748,7 +748,7 @@ flowchart TD
 
 ### MethodDeclaration `HideCoordinateGlassPreviewHoverTip` · L212–216
 
-[Drilling.UI/Views/CMonitorView.xaml.cs:212–216](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L212-L216)
+[Drilling.UI/Views/CMonitorView.xaml.cs:212–216](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L212-L216)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -761,8 +761,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CMonitorView.xaml.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L143-L143) | HideCoordinateGlassPreviewHoverTip | False |
-| [Drilling.UI/Views/CMonitorView.xaml.cs:154–154](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L154-L154) | HideCoordinateGlassPreviewHoverTip | False |
+| [Drilling.UI/Views/CMonitorView.xaml.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L143-L143) | HideCoordinateGlassPreviewHoverTip | False |
+| [Drilling.UI/Views/CMonitorView.xaml.cs:154–154](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L154-L154) | HideCoordinateGlassPreviewHoverTip | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -775,7 +775,7 @@ flowchart TD
 
 ### MethodDeclaration `AttenuatorScrollViewer_ScrollChanged` · L218–226
 
-[Drilling.UI/Views/CMonitorView.xaml.cs:218–226](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L218-L226)
+[Drilling.UI/Views/CMonitorView.xaml.cs:218–226](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L218-L226)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -820,7 +820,7 @@ flowchart TD
 
 ### MethodDeclaration `MelsecGrid_SizeChanged` · L228–247
 
-[Drilling.UI/Views/CMonitorView.xaml.cs:228–247](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L228-L247)
+[Drilling.UI/Views/CMonitorView.xaml.cs:228–247](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L228-L247)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -879,7 +879,7 @@ flowchart TD
 
 ### MethodDeclaration `CloseOpenComboBoxes` · L249–260
 
-[Drilling.UI/Views/CMonitorView.xaml.cs:249–260](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L249-L260)
+[Drilling.UI/Views/CMonitorView.xaml.cs:249–260](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L249-L260)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -898,7 +898,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CMonitorView.xaml.cs:225–225](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L225-L225) | CloseOpenComboBoxes | False |
+| [Drilling.UI/Views/CMonitorView.xaml.cs:225–225](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L225-L225) | CloseOpenComboBoxes | False |
 
 호출하는 대상과 해석 범위:
 
@@ -935,7 +935,7 @@ flowchart TD
 
 ### MethodDeclaration `OpenPowerMeterSettingInput` · L262–284
 
-[Drilling.UI/Views/CMonitorView.xaml.cs:262–284](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L262-L284)
+[Drilling.UI/Views/CMonitorView.xaml.cs:262–284](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L262-L284)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -958,7 +958,7 @@ flowchart TD
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
 | 270 | GetMonitorMenu | resolved | Drilling.UI.Menu.Menus.CMenuMonitor? Drilling.UI.Views.CMonitorView.GetMonitorMenu() · Drilling.UI/Views/CMonitorView.xaml.cs:475 |
-| 271 | .TryNotifyPowerMeterTuneLocked | resolved | bool Drilling.UI.Menu.Menus.CMenuMonitor.TryNotifyPowerMeterTuneLocked(string) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:6141 |
+| 271 | .TryNotifyPowerMeterTuneLocked | resolved | bool Drilling.UI.Menu.Menus.CMenuMonitor.TryNotifyPowerMeterTuneLocked(string) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:6219 |
 | 276 | new CValueInputDialog | resolved | Drilling.UI.Popup.CValueInputDialog.CValueInputDialog(string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, double, double) · Drilling.UI/Popup/CValueInputDialog.xaml.cs:18 |
 | 278 | Window.GetWindow | unresolved | None |
 | 280 | dialog.ShowDialog | unresolved | None |
@@ -1002,7 +1002,7 @@ flowchart TD
 
 ### MethodDeclaration `PowerMeterSettingSelection_PreviewMouseDown` · L286–293
 
-[Drilling.UI/Views/CMonitorView.xaml.cs:286–293](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L286-L293)
+[Drilling.UI/Views/CMonitorView.xaml.cs:286–293](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L286-L293)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1025,7 +1025,7 @@ flowchart TD
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
 | 288 | GetMonitorMenu | resolved | Drilling.UI.Menu.Menus.CMenuMonitor? Drilling.UI.Views.CMonitorView.GetMonitorMenu() · Drilling.UI/Views/CMonitorView.xaml.cs:475 |
-| 289 | .TryNotifyPowerMeterTuneLocked | resolved | bool Drilling.UI.Menu.Menus.CMenuMonitor.TryNotifyPowerMeterTuneLocked(string) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:6141 |
+| 289 | .TryNotifyPowerMeterTuneLocked | resolved | bool Drilling.UI.Menu.Menus.CMenuMonitor.TryNotifyPowerMeterTuneLocked(string) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:6219 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -1051,7 +1051,7 @@ flowchart TD
 
 ### MethodDeclaration `PowerMeterSettingSelection_PreviewKeyDown` · L295–307
 
-[Drilling.UI/Views/CMonitorView.xaml.cs:295–307](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L295-L307)
+[Drilling.UI/Views/CMonitorView.xaml.cs:295–307](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L295-L307)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1075,7 +1075,7 @@ flowchart TD
 | --- | --- | --- | --- |
 | 297 | IsPowerMeterSettingSelectionKey | candidate | OverloadResolutionFailure |
 | 302 | GetMonitorMenu | resolved | Drilling.UI.Menu.Menus.CMenuMonitor? Drilling.UI.Views.CMonitorView.GetMonitorMenu() · Drilling.UI/Views/CMonitorView.xaml.cs:475 |
-| 303 | .TryNotifyPowerMeterTuneLocked | resolved | bool Drilling.UI.Menu.Menus.CMenuMonitor.TryNotifyPowerMeterTuneLocked(string) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:6141 |
+| 303 | .TryNotifyPowerMeterTuneLocked | resolved | bool Drilling.UI.Menu.Menus.CMenuMonitor.TryNotifyPowerMeterTuneLocked(string) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:6219 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -1106,7 +1106,7 @@ flowchart TD
 
 ### MethodDeclaration `PowerMeterSettingSelection_PreviewMouseWheel` · L309–316
 
-[Drilling.UI/Views/CMonitorView.xaml.cs:309–316](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L309-L316)
+[Drilling.UI/Views/CMonitorView.xaml.cs:309–316](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L309-L316)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1129,7 +1129,7 @@ flowchart TD
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
 | 311 | GetMonitorMenu | resolved | Drilling.UI.Menu.Menus.CMenuMonitor? Drilling.UI.Views.CMonitorView.GetMonitorMenu() · Drilling.UI/Views/CMonitorView.xaml.cs:475 |
-| 312 | .TryNotifyPowerMeterTuneLocked | resolved | bool Drilling.UI.Menu.Menus.CMenuMonitor.TryNotifyPowerMeterTuneLocked(string) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:6141 |
+| 312 | .TryNotifyPowerMeterTuneLocked | resolved | bool Drilling.UI.Menu.Menus.CMenuMonitor.TryNotifyPowerMeterTuneLocked(string) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:6219 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -1155,7 +1155,7 @@ flowchart TD
 
 ### MethodDeclaration `PowerMeterSettingSelection_DropDownOpened` · L318–327
 
-[Drilling.UI/Views/CMonitorView.xaml.cs:318–327](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L318-L327)
+[Drilling.UI/Views/CMonitorView.xaml.cs:318–327](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L318-L327)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1178,7 +1178,7 @@ flowchart TD
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
 | 320 | GetMonitorMenu | resolved | Drilling.UI.Menu.Menus.CMenuMonitor? Drilling.UI.Views.CMonitorView.GetMonitorMenu() · Drilling.UI/Views/CMonitorView.xaml.cs:475 |
-| 321 | .TryNotifyPowerMeterTuneLocked | resolved | bool Drilling.UI.Menu.Menus.CMenuMonitor.TryNotifyPowerMeterTuneLocked(string) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:6141 |
+| 321 | .TryNotifyPowerMeterTuneLocked | resolved | bool Drilling.UI.Menu.Menus.CMenuMonitor.TryNotifyPowerMeterTuneLocked(string) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:6219 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -1205,7 +1205,7 @@ flowchart TD
 
 ### MethodDeclaration `IsPowerMeterSettingSelectionKey` · L329–345
 
-[Drilling.UI/Views/CMonitorView.xaml.cs:329–345](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L329-L345)
+[Drilling.UI/Views/CMonitorView.xaml.cs:329–345](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L329-L345)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1252,7 +1252,7 @@ flowchart TD
 
 ### MethodDeclaration `OpenLaserSettingInput` · L347–364
 
-[Drilling.UI/Views/CMonitorView.xaml.cs:347–364](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L347-L364)
+[Drilling.UI/Views/CMonitorView.xaml.cs:347–364](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L347-L364)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1310,7 +1310,7 @@ flowchart TD
 
 ### MethodDeclaration `XpsOperationLockClick` · L366–371
 
-[Drilling.UI/Views/CMonitorView.xaml.cs:366–371](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L366-L371)
+[Drilling.UI/Views/CMonitorView.xaml.cs:366–371](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L366-L371)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1359,7 +1359,7 @@ flowchart TD
 
 ### MethodDeclaration `OpenMotorOperationInput` · L373–394
 
-[Drilling.UI/Views/CMonitorView.xaml.cs:373–394](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L373-L394)
+[Drilling.UI/Views/CMonitorView.xaml.cs:373–394](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L373-L394)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1430,7 +1430,7 @@ flowchart TD
 
 ### MethodDeclaration `OpenXpsMultiMoveTargetInput` · L396–412
 
-[Drilling.UI/Views/CMonitorView.xaml.cs:396–412](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L396-L412)
+[Drilling.UI/Views/CMonitorView.xaml.cs:396–412](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L396-L412)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1487,7 +1487,7 @@ flowchart TD
 
 ### MethodDeclaration `StartXpsJogNegative` · L414–418
 
-[Drilling.UI/Views/CMonitorView.xaml.cs:414–418](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L414-L418)
+[Drilling.UI/Views/CMonitorView.xaml.cs:414–418](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L414-L418)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1523,7 +1523,7 @@ flowchart TD
 
 ### MethodDeclaration `StartXpsJogPositive` · L420–424
 
-[Drilling.UI/Views/CMonitorView.xaml.cs:420–424](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L420-L424)
+[Drilling.UI/Views/CMonitorView.xaml.cs:420–424](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L420-L424)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1559,7 +1559,7 @@ flowchart TD
 
 ### MethodDeclaration `StopXpsJog` · L426–430
 
-[Drilling.UI/Views/CMonitorView.xaml.cs:426–430](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L426-L430)
+[Drilling.UI/Views/CMonitorView.xaml.cs:426–430](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L426-L430)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1595,7 +1595,7 @@ flowchart TD
 
 ### MethodDeclaration `StopXpsJogOnMouseLeave` · L432–435
 
-[Drilling.UI/Views/CMonitorView.xaml.cs:432–435](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L432-L435)
+[Drilling.UI/Views/CMonitorView.xaml.cs:432–435](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L432-L435)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1630,7 +1630,7 @@ flowchart TD
 
 ### MethodDeclaration `StopXpsJogOnLostMouseCapture` · L437–440
 
-[Drilling.UI/Views/CMonitorView.xaml.cs:437–440](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L437-L440)
+[Drilling.UI/Views/CMonitorView.xaml.cs:437–440](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L437-L440)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1665,7 +1665,7 @@ flowchart TD
 
 ### MethodDeclaration `StopXpsJogOnLostKeyboardFocus` · L442–445
 
-[Drilling.UI/Views/CMonitorView.xaml.cs:442–445](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L442-L445)
+[Drilling.UI/Views/CMonitorView.xaml.cs:442–445](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L442-L445)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1700,7 +1700,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteXpsJogEvent` · L447–473
 
-[Drilling.UI/Views/CMonitorView.xaml.cs:447–473](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L447-L473)
+[Drilling.UI/Views/CMonitorView.xaml.cs:447–473](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L447-L473)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1719,21 +1719,21 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CMonitorView.xaml.cs:417–417](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L417-L417) | ExecuteXpsJogEvent | False |
-| [Drilling.UI/Views/CMonitorView.xaml.cs:423–423](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L423-L423) | ExecuteXpsJogEvent | False |
-| [Drilling.UI/Views/CMonitorView.xaml.cs:429–429](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L429-L429) | ExecuteXpsJogEvent | False |
-| [Drilling.UI/Views/CMonitorView.xaml.cs:434–434](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L434-L434) | ExecuteXpsJogEvent | False |
-| [Drilling.UI/Views/CMonitorView.xaml.cs:439–439](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L439-L439) | ExecuteXpsJogEvent | False |
-| [Drilling.UI/Views/CMonitorView.xaml.cs:444–444](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L444-L444) | ExecuteXpsJogEvent | False |
+| [Drilling.UI/Views/CMonitorView.xaml.cs:417–417](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L417-L417) | ExecuteXpsJogEvent | False |
+| [Drilling.UI/Views/CMonitorView.xaml.cs:423–423](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L423-L423) | ExecuteXpsJogEvent | False |
+| [Drilling.UI/Views/CMonitorView.xaml.cs:429–429](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L429-L429) | ExecuteXpsJogEvent | False |
+| [Drilling.UI/Views/CMonitorView.xaml.cs:434–434](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L434-L434) | ExecuteXpsJogEvent | False |
+| [Drilling.UI/Views/CMonitorView.xaml.cs:439–439](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L439-L439) | ExecuteXpsJogEvent | False |
+| [Drilling.UI/Views/CMonitorView.xaml.cs:444–444](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L444-L444) | ExecuteXpsJogEvent | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
 | 449 | GetMonitorMenu | resolved | Drilling.UI.Menu.Menus.CMenuMonitor? Drilling.UI.Views.CMonitorView.GetMonitorMenu() · Drilling.UI/Views/CMonitorView.xaml.cs:475 |
-| 458 | monitor.StartXpsJog | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.StartXpsJog(bool) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:5199 |
-| 462 | monitor.StopXpsJog | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.StopXpsJog() · Drilling.UI/Menu/Menus/CMenuMonitor.cs:5282 |
-| 471 | monitor.ReportXpsJogFailure | resolved | void Drilling.UI.Menu.Menus.CMenuMonitor.ReportXpsJogFailure(System.Exception) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:5318 |
+| 458 | monitor.StartXpsJog | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.StartXpsJog(bool) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:5277 |
+| 462 | monitor.StopXpsJog | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.StopXpsJog() · Drilling.UI/Menu/Menus/CMenuMonitor.cs:5360 |
+| 471 | monitor.ReportXpsJogFailure | resolved | void Drilling.UI.Menu.Menus.CMenuMonitor.ReportXpsJogFailure(System.Exception) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:5396 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -1776,7 +1776,7 @@ flowchart TD
 
 ### MethodDeclaration `GetMonitorMenu` · L475–478
 
-[Drilling.UI/Views/CMonitorView.xaml.cs:475–478](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L475-L478)
+[Drilling.UI/Views/CMonitorView.xaml.cs:475–478](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L475-L478)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1789,15 +1789,15 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CMonitorView.xaml.cs:270–270](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L270-L270) | GetMonitorMenu | False |
-| [Drilling.UI/Views/CMonitorView.xaml.cs:288–288](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L288-L288) | GetMonitorMenu | False |
-| [Drilling.UI/Views/CMonitorView.xaml.cs:302–302](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L302-L302) | GetMonitorMenu | False |
-| [Drilling.UI/Views/CMonitorView.xaml.cs:311–311](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L311-L311) | GetMonitorMenu | False |
-| [Drilling.UI/Views/CMonitorView.xaml.cs:320–320](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L320-L320) | GetMonitorMenu | False |
-| [Drilling.UI/Views/CMonitorView.xaml.cs:369–369](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L369-L369) | GetMonitorMenu | False |
-| [Drilling.UI/Views/CMonitorView.xaml.cs:381–381](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L381-L381) | GetMonitorMenu | False |
-| [Drilling.UI/Views/CMonitorView.xaml.cs:449–449](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L449-L449) | GetMonitorMenu | False |
-| [Drilling.UI/Views/CMonitorView.xaml.cs:599–599](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L599-L599) | GetMonitorMenu | False |
+| [Drilling.UI/Views/CMonitorView.xaml.cs:270–270](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L270-L270) | GetMonitorMenu | False |
+| [Drilling.UI/Views/CMonitorView.xaml.cs:288–288](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L288-L288) | GetMonitorMenu | False |
+| [Drilling.UI/Views/CMonitorView.xaml.cs:302–302](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L302-L302) | GetMonitorMenu | False |
+| [Drilling.UI/Views/CMonitorView.xaml.cs:311–311](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L311-L311) | GetMonitorMenu | False |
+| [Drilling.UI/Views/CMonitorView.xaml.cs:320–320](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L320-L320) | GetMonitorMenu | False |
+| [Drilling.UI/Views/CMonitorView.xaml.cs:369–369](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L369-L369) | GetMonitorMenu | False |
+| [Drilling.UI/Views/CMonitorView.xaml.cs:381–381](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L381-L381) | GetMonitorMenu | False |
+| [Drilling.UI/Views/CMonitorView.xaml.cs:449–449](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L449-L449) | GetMonitorMenu | False |
+| [Drilling.UI/Views/CMonitorView.xaml.cs:599–599](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L599-L599) | GetMonitorMenu | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -1810,7 +1810,7 @@ flowchart TD
 
 ### MethodDeclaration `OpenAttenuatorPositionInput` · L480–499
 
-[Drilling.UI/Views/CMonitorView.xaml.cs:480–499](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L480-L499)
+[Drilling.UI/Views/CMonitorView.xaml.cs:480–499](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L480-L499)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1875,7 +1875,7 @@ flowchart TD
 
 ### MethodDeclaration `OpenBetTableInput` · L501–541
 
-[Drilling.UI/Views/CMonitorView.xaml.cs:501–541](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L501-L541)
+[Drilling.UI/Views/CMonitorView.xaml.cs:501–541](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L501-L541)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1956,7 +1956,7 @@ flowchart TD
 
 ### MethodDeclaration `OpenBetPositionInput` · L543–560
 
-[Drilling.UI/Views/CMonitorView.xaml.cs:543–560](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L543-L560)
+[Drilling.UI/Views/CMonitorView.xaml.cs:543–560](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L543-L560)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2014,7 +2014,7 @@ flowchart TD
 
 ### MethodDeclaration `OpenMelsecWriteInput` · L562–583
 
-[Drilling.UI/Views/CMonitorView.xaml.cs:562–583](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L562-L583)
+[Drilling.UI/Views/CMonitorView.xaml.cs:562–583](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L562-L583)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2079,7 +2079,7 @@ flowchart TD
 
 ### MethodDeclaration `MelsecWriteSelectionPreviewInput` · L585–595
 
-[Drilling.UI/Views/CMonitorView.xaml.cs:585–595](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L585-L595)
+[Drilling.UI/Views/CMonitorView.xaml.cs:585–595](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L585-L595)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2124,7 +2124,7 @@ flowchart TD
 
 ### MethodDeclaration `EnsureMelsecWriteInputUnlocked` · L597–613
 
-[Drilling.UI/Views/CMonitorView.xaml.cs:597–613](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L597-L613)
+[Drilling.UI/Views/CMonitorView.xaml.cs:597–613](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L597-L613)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2143,9 +2143,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CMonitorView.xaml.cs:570–570](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L570-L570) | EnsureMelsecWriteInputUnlocked | False |
-| [Drilling.UI/Views/CMonitorView.xaml.cs:579–579](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L579-L579) | EnsureMelsecWriteInputUnlocked | False |
-| [Drilling.UI/Views/CMonitorView.xaml.cs:594–594](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CMonitorView.xaml.cs#L594-L594) | EnsureMelsecWriteInputUnlocked | False |
+| [Drilling.UI/Views/CMonitorView.xaml.cs:570–570](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L570-L570) | EnsureMelsecWriteInputUnlocked | False |
+| [Drilling.UI/Views/CMonitorView.xaml.cs:579–579](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L579-L579) | EnsureMelsecWriteInputUnlocked | False |
+| [Drilling.UI/Views/CMonitorView.xaml.cs:594–594](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CMonitorView.xaml.cs#L594-L594) | EnsureMelsecWriteInputUnlocked | False |
 
 호출하는 대상과 해석 범위:
 

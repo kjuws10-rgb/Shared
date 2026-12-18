@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
+| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
 | 원본 SHA256 | 253d1b876f897972fe9a9eda7f660dc62faf2925d4dd62e49ce49573f7ddc475 |
 | 파일 분류 | code |
 | 원본 크기/행 | 16,369 bytes / 256 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerTableFile.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerTableFile.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -46,7 +46,7 @@
 
 ### FieldDeclaration `_directory` · L13–13
 
-[Drilling.File/PowerTable/CPowerTableFile.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerTableFile.cs#L13-L13)
+[Drilling.File/PowerTable/CPowerTableFile.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerTableFile.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -61,7 +61,7 @@
 
 ### FieldDeclaration `_initialDirectory` · L14–14
 
-[Drilling.File/PowerTable/CPowerTableFile.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerTableFile.cs#L14-L14)
+[Drilling.File/PowerTable/CPowerTableFile.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerTableFile.cs#L14-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -76,7 +76,7 @@
 
 ### FieldDeclaration `MeasurementLocks` · L15–15
 
-[Drilling.File/PowerTable/CPowerTableFile.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerTableFile.cs#L15-L15)
+[Drilling.File/PowerTable/CPowerTableFile.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerTableFile.cs#L15-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -104,7 +104,7 @@
 
 ### ConstructorDeclaration `.ctor` · L19–28
 
-[Drilling.File/PowerTable/CPowerTableFile.cs:19–28](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerTableFile.cs#L19-L28)
+[Drilling.File/PowerTable/CPowerTableFile.cs:19–28](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerTableFile.cs#L19-L28)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -130,11 +130,11 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/PowerTable/CPowerTableFile.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerTableFile.cs#L38-L38) | new CPowerTableFile | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3701–3701](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3701-L3701) | new Drilling.File.PowerTable.CPowerTableFile | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3854–3854](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3854-L3854) | new Drilling.File.PowerTable.CPowerTableFile | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:4593–4593](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuManual.cs#L4593-L4593) | new CPowerTableFile | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:6342–6342](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuManual.cs#L6342-L6342) | new CPowerTableFile | False |
+| [Drilling.File/PowerTable/CPowerTableFile.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerTableFile.cs#L38-L38) | new CPowerTableFile | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3701–3701](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3701-L3701) | new Drilling.File.PowerTable.CPowerTableFile | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3854–3854](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3854-L3854) | new Drilling.File.PowerTable.CPowerTableFile | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:4600–4600](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L4600-L4600) | new CPowerTableFile | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:6350–6350](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L6350-L6350) | new CPowerTableFile | False |
 
 호출하는 대상과 해석 범위:
 
@@ -171,7 +171,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateRun` · L32–33
 
-[Drilling.File/PowerTable/CPowerTableFile.cs:32–33](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerTableFile.cs#L32-L33)
+[Drilling.File/PowerTable/CPowerTableFile.cs:32–33](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerTableFile.cs#L32-L33)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -207,7 +207,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateRun` · L35–40
 
-[Drilling.File/PowerTable/CPowerTableFile.cs:35–40](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerTableFile.cs#L35-L40)
+[Drilling.File/PowerTable/CPowerTableFile.cs:35–40](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerTableFile.cs#L35-L40)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -230,9 +230,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/PowerTable/CPowerTableFile.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerTableFile.cs#L33-L33) | CreateRun | False |
-| [Drilling.UI/CRootView.cs:3286–3287](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/CRootView.cs#L3286-L3287) | Drilling.File.PowerTable.CPowerTableFile.CreateRun | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:6352–6352](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuManual.cs#L6352-L6352) | CPowerTableFile.CreateRun | False |
+| [Drilling.File/PowerTable/CPowerTableFile.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerTableFile.cs#L33-L33) | CreateRun | False |
+| [Drilling.UI/CRootView.cs:3296–3297](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3296-L3297) | Drilling.File.PowerTable.CPowerTableFile.CreateRun | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:6360–6360](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L6360-L6360) | CPowerTableFile.CreateRun | False |
 
 호출하는 대상과 해석 범위:
 
@@ -256,7 +256,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveReport` · L42–63
 
-[Drilling.File/PowerTable/CPowerTableFile.cs:42–63](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerTableFile.cs#L42-L63)
+[Drilling.File/PowerTable/CPowerTableFile.cs:42–63](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerTableFile.cs#L42-L63)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -276,7 +276,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/PowerTable/CPowerTableFile.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerTableFile.cs#L39-L39) | SaveReport | False |
+| [Drilling.File/PowerTable/CPowerTableFile.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerTableFile.cs#L39-L39) | SaveReport | False |
 
 호출하는 대상과 해석 범위:
 
@@ -389,7 +389,7 @@ flowchart TD
 
 ### MethodDeclaration `GetPath` · L65–70
 
-[Drilling.File/PowerTable/CPowerTableFile.cs:65–70](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerTableFile.cs#L65-L70)
+[Drilling.File/PowerTable/CPowerTableFile.cs:65–70](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerTableFile.cs#L65-L70)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -408,9 +408,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/PowerTable/CPowerTableFile.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerTableFile.cs#L81-L81) | GetPath | False |
-| [Drilling.File/PowerTable/CPowerTableFile.cs:160–160](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerTableFile.cs#L160-L160) | GetPath | False |
-| [Drilling.File/PowerTable/CPowerTableFile.cs:199–199](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerTableFile.cs#L199-L199) | GetPath | False |
+| [Drilling.File/PowerTable/CPowerTableFile.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerTableFile.cs#L81-L81) | GetPath | False |
+| [Drilling.File/PowerTable/CPowerTableFile.cs:160–160](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerTableFile.cs#L160-L160) | GetPath | False |
+| [Drilling.File/PowerTable/CPowerTableFile.cs:199–199](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerTableFile.cs#L199-L199) | GetPath | False |
 
 호출하는 대상과 해석 범위:
 
@@ -444,7 +444,7 @@ flowchart TD
 
 ### MethodDeclaration `ResolveAttenuatorAngle` · L76–144
 
-[Drilling.File/PowerTable/CPowerTableFile.cs:76–144](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerTableFile.cs#L76-L144)
+[Drilling.File/PowerTable/CPowerTableFile.cs:76–144](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerTableFile.cs#L76-L144)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -474,9 +474,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3719–3719](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3719-L3719) | table.ResolveAttenuatorAngle | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3855–3855](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3855-L3855) | table.ResolveAttenuatorAngle | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:4597–4597](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuManual.cs#L4597-L4597) | table.ResolveAttenuatorAngle | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3719–3719](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3719-L3719) | table.ResolveAttenuatorAngle | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3855–3855](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3855-L3855) | table.ResolveAttenuatorAngle | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:4604–4604](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L4604-L4604) | table.ResolveAttenuatorAngle | False |
 
 호출하는 대상과 해석 범위:
 
@@ -659,7 +659,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadNumber` · L146–152
 
-[Drilling.File/PowerTable/CPowerTableFile.cs:146–152](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerTableFile.cs#L146-L152)
+[Drilling.File/PowerTable/CPowerTableFile.cs:146–152](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerTableFile.cs#L146-L152)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -680,10 +680,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/PowerTable/CPowerTableFile.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerTableFile.cs#L99-L99) | ReadNumber | False |
-| [Drilling.File/PowerTable/CPowerTableFile.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerTableFile.cs#L100-L100) | ReadNumber | False |
-| [Drilling.File/PowerTable/CPowerTableFile.cs:242–242](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerTableFile.cs#L242-L242) | ReadNumber | False |
-| [Drilling.File/PowerTable/CPowerTableFile.cs:243–243](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerTableFile.cs#L243-L243) | ReadNumber | False |
+| [Drilling.File/PowerTable/CPowerTableFile.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerTableFile.cs#L99-L99) | ReadNumber | False |
+| [Drilling.File/PowerTable/CPowerTableFile.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerTableFile.cs#L100-L100) | ReadNumber | False |
+| [Drilling.File/PowerTable/CPowerTableFile.cs:242–242](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerTableFile.cs#L242-L242) | ReadNumber | False |
+| [Drilling.File/PowerTable/CPowerTableFile.cs:243–243](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerTableFile.cs#L243-L243) | ReadNumber | False |
 
 호출하는 대상과 해석 범위:
 
@@ -721,7 +721,7 @@ flowchart TD
 
 ### MethodDeclaration `Format` · L154–154
 
-[Drilling.File/PowerTable/CPowerTableFile.cs:154–154](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerTableFile.cs#L154-L154)
+[Drilling.File/PowerTable/CPowerTableFile.cs:154–154](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerTableFile.cs#L154-L154)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -740,9 +740,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/PowerTable/CPowerTableFile.cs:113–113](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerTableFile.cs#L113-L113) | Format | False |
-| [Drilling.File/PowerTable/CPowerTableFile.cs:121–121](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerTableFile.cs#L121-L121) | Format | False |
-| [Drilling.File/PowerTable/CPowerTableFile.cs:121–121](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerTableFile.cs#L121-L121) | Format | False |
+| [Drilling.File/PowerTable/CPowerTableFile.cs:113–113](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerTableFile.cs#L113-L113) | Format | False |
+| [Drilling.File/PowerTable/CPowerTableFile.cs:121–121](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerTableFile.cs#L121-L121) | Format | False |
+| [Drilling.File/PowerTable/CPowerTableFile.cs:121–121](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerTableFile.cs#L121-L121) | Format | False |
 
 호출하는 대상과 해석 범위:
 
@@ -760,7 +760,7 @@ flowchart TD
 
 ### MethodDeclaration `FindStart` · L157–194
 
-[Drilling.File/PowerTable/CPowerTableFile.cs:157–194](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerTableFile.cs#L157-L194)
+[Drilling.File/PowerTable/CPowerTableFile.cs:157–194](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerTableFile.cs#L157-L194)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -908,7 +908,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveMeasurement` · L197–232
 
-[Drilling.File/PowerTable/CPowerTableFile.cs:197–232](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerTableFile.cs#L197-L232)
+[Drilling.File/PowerTable/CPowerTableFile.cs:197–232](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerTableFile.cs#L197-L232)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1053,7 +1053,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadMeasurementPoints` · L234–253
 
-[Drilling.File/PowerTable/CPowerTableFile.cs:234–253](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerTableFile.cs#L234-L253)
+[Drilling.File/PowerTable/CPowerTableFile.cs:234–253](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerTableFile.cs#L234-L253)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1073,8 +1073,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/PowerTable/CPowerTableFile.cs:170–170](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerTableFile.cs#L170-L170) | LoadMeasurementPoints | False |
-| [Drilling.File/PowerTable/CPowerTableFile.cs:206–206](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/PowerTable/CPowerTableFile.cs#L206-L206) | LoadMeasurementPoints | False |
+| [Drilling.File/PowerTable/CPowerTableFile.cs:170–170](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerTableFile.cs#L170-L170) | LoadMeasurementPoints | False |
+| [Drilling.File/PowerTable/CPowerTableFile.cs:206–206](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerTableFile.cs#L206-L206) | LoadMeasurementPoints | False |
 
 호출하는 대상과 해석 범위:
 

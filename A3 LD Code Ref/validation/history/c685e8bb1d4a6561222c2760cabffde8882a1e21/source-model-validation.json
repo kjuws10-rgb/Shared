@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "a3-independent-source-model/1",
+  "passed": true,
+  "sourceCommit": "0219666f9053b907d96d7e0aa7d0c6c1be3a73d4",
+  "trackedFiles": 2289,
+  "csharpFiles": 159,
+  "sourceHashesVerified": 159,
+  "physicalRangesVerified": 159479,
+  "typeDeclarations": 946,
+  "uniqueTypeIds": 935,
+  "partialSharedTypeIds": 4,
+  "members": 16543,
+  "uniqueMemberIds": 16543,
+  "duplicateMemberIds": 0,
+  "callSites": 43603,
+  "unownedCallRows": 0,
+  "unownedOperationRows": 0,
+  "compilationDiagnostics": {
+    "Error": 4361,
+    "Hidden": 431,
+    "Warning": 3
+  },
+  "errors": [],
+  "scope": "Independent Git/C# inventory, byte SHA and physical range/ID checks; no generator helpers imported. Roslyn terminal empty line is counted explicitly. Partial type declarations intentionally share a type ID. Partial compilation diagnostics are documentation limitations, not equipment-build results."
+}

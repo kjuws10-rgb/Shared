@@ -1,107 +1,123 @@
 {
   "passed": true,
-  "sourceCommit": "c685e8bb1d4a6561222c2760cabffde8882a1e21",
-  "sourceLinksChecked": 1856,
+  "sourceCommit": "543678f2c0c5632cfffefca3a42214eb50f93a8c",
+  "sourceLinksChecked": 1839,
   "files": [
     {
       "path": "manual/architecture/01-startup-and-composition.md",
-      "sha256": "2139698371c8b1f5feac7b769b3989bdc7460554e23643598bfde0e0a741c72c"
+      "sha256": "1963c45039d8930647f7a3d07b2120a1301bbf818d87ac188ffaa112013cfabe"
     },
     {
       "path": "manual/architecture/02-recipe-settings-and-csv.md",
-      "sha256": "dfc1cde491c01979fd8a5bee35f12883e019df5a3824441d561cf83d3ce4d8fe"
+      "sha256": "ddad13b1d2446fce966aa25a74ae4b61c3ed8ae6ea94e2857ac98e08931bfffe"
     },
     {
       "path": "manual/architecture/03-coordinate-script-and-mof.md",
-      "sha256": "04920afa80b2dbecebbb95676be78f290605586728bb6401c05733ea31b89a6d"
+      "sha256": "d56315494a676316bdea0b9b4f21fcd31e54637100508bc28c4025f29ca8fced"
     },
     {
       "path": "manual/architecture/04-product-and-station-lifecycle.md",
-      "sha256": "ab772e445d1a36ca07c9cfd55a0a5980cc6b66a847d24f7fd5e0a10461622812"
+      "sha256": "07c1df291adbde1ea5fed5ed9d7c4d9727d373b7440a486296f72db9f94c8832"
     },
     {
       "path": "manual/architecture/05-device-interfaces-and-drivers.md",
-      "sha256": "08d8c1c678c607391b45c9896ccd182550a03f6f4ff84bffbe6550186b3c3385"
+      "sha256": "3b2ef8ae7e0e161ffc9bcb27f38ad0e08651f8477620307916cd5788473ca013"
     },
     {
       "path": "manual/architecture/06-threading-snapshots-and-logs.md",
-      "sha256": "f7e77e5ba7404e827995281c966976082a83ce14d7e07fecd08c41961be46e6a"
+      "sha256": "19fcb7eb73799f5a2c45948f702574b42b8447e1a54b44ceaaae14f4213478a8"
     },
     {
       "path": "manual/architecture/07-change-impact-and-offline-reference.md",
-      "sha256": "ec93d3fd66b8661a062f0aeedb65fcd0ec7db419f77150e8c82eb4dc67cdd012"
+      "sha256": "930282a9c0d1f9c4b137f5aeed18236eb1cc74b490bd9cf95617ea92fb4f9679"
     },
     {
       "path": "manual/architecture/08-alarm-cause-analysis.md",
-      "sha256": "e1bdb6d7822557926da807de27ac78ada88d41616e7c26911538012784f6f460"
+      "sha256": "2e1b070bedaf6506f1e447cc252ea99a24bb97d1595d9b9cc572f256534de12b"
     },
     {
       "path": "manual/architecture/09_Log_PM_큐와_이력추적.md",
-      "sha256": "3d8a79ef3ca9d539af9e9e11e70e7a0fc9838a5bf14278dc5ee840c21f7bd412"
+      "sha256": "fab867b258c6ce4b43222f45c7983e009419b8cc7e2c093e0e6ebc54ffc16b0b"
     },
     {
       "path": "manual/architecture/10-stage-glass-data-and-product-fields.md",
-      "sha256": "a493d97a7a6609d704601160b41f8f4dbe1ea5284ec0af78931ebf9a8410a987"
+      "sha256": "976ccc82294cff4a66903d9ad3a365685af92e2679a80d8375d22d5b0f133005"
     },
     {
       "path": "manual/architecture/11-manual-inspection-ui-and-offset-flow.md",
-      "sha256": "8a3e48f22d99d11cfe1fe08a17b45cc1b082a277793c424ec8f90c21c457fb90"
+      "sha256": "b9e7950ffa5ef626c69c31ca16a5d0a26185d296f0914cd274901d5e98f83b40"
     },
     {
       "path": "manual/architecture/12-16-process.md",
-      "sha256": "7cceae32083bf762aa3cb8eeefd85d63c367610db72e4213e87db0cbd44e4a66"
+      "sha256": "532cc85b808c95e4e80aec1af4972a25429dabf55b75c30517e8b25a8b362a0a"
     },
     {
       "path": "manual/architecture/12-16-process.svg",
-      "sha256": "5f5abff7244eedf349c62b1b7749223dd8ad54bf1561a9ee5ebeff9b94b07b1a"
+      "sha256": "0b9ee37c0fcf72c79313629f720aaa44371188032976fb7dc3d1e8135319a163"
     },
     {
       "path": "manual/architecture/12-16-runtime.md",
-      "sha256": "e2a41b4dbcf7ecb8e1a37ea591345329b67531a5f3953f08fe411f92b3ca2cbe"
+      "sha256": "7e729bb36f09b804d34c059575c71c03547c71e2eff2225f67994869ccc01407"
     },
     {
       "path": "manual/architecture/12-16-runtime.svg",
-      "sha256": "3f719fb1cc67a2669716a7c7ba8f419f8f1836487a76a6fd26b2db785987161d"
+      "sha256": "a4d83a1fd9e4666d5ea1260b6b22cfa7435042ef21c38dccbf2924fe5b48264f"
+    },
+    {
+      "path": "manual/architecture/12-17-aux-zero.md",
+      "sha256": "b30c20d10846c94af4deb4aa04cc7361a5b4015552f8f0c5fe4853f70fc57312"
+    },
+    {
+      "path": "manual/architecture/12-17-aux-zero.svg",
+      "sha256": "0cc275a430b636ae75a2f925bac56db8ab34d9ad045b0b6966ee7928421ed9ef"
+    },
+    {
+      "path": "manual/architecture/12-17-monitor.md",
+      "sha256": "e5ac27ec8586436b406659b2907d3417763f4ea298efa36c09dcce63dc40e2e8"
+    },
+    {
+      "path": "manual/architecture/12-17-monitor.svg",
+      "sha256": "0a1296c326051ad6c4471aa0929db75c3c22967b5cfec597842da3e7d2b932ef"
     },
     {
       "path": "manual/architecture/README.md",
-      "sha256": "47a3c3f398f3b3a242cca709079ba959e84aa6b20480415c88188a36a811ae65"
+      "sha256": "b6716c8a881db988058af98e152a3a88202ebb524cc2f662814e61678f5e9da6"
     },
     {
       "path": "manual/review/01_Review_계획과_좌표계.md",
-      "sha256": "63e7454d8d634436a871f33b13e16f0af8083d8076833ec481dd49bea726b827"
+      "sha256": "c99d343625997499fca5e294dca66f5c797c2b0a7dcdab1231a6db8707ffc276"
     },
     {
       "path": "manual/review/02_Masking_Sampling_IOF.md",
-      "sha256": "c90b7dfbaa4b4ca99035b6fb4cb0206e5bb7120e6f7a58997259c815ce750342"
+      "sha256": "a5820070496ee69b521978a99258616c9ffeb22d82264c44d033cc88921f8816"
     },
     {
       "path": "manual/review/03_Vision_패킷과_단위.md",
-      "sha256": "4bcf1c0757c7b8016a25eb30257465b2ad624ce098825b43de4618ed79de381f"
+      "sha256": "dbaa47cfbf30fe6ce0d68558227bc26edcf4fd3090cc20f9818d2d976cb40c07"
     },
     {
       "path": "manual/review/04_ReviewOffset_적용과_롤백.md",
-      "sha256": "7104241f9ee3c832561231294c71fda6e4c4fab9ef49b93097694a8a418450af"
+      "sha256": "17bac169d1c2ef3d2b4f6b1f01ea5a70dd453c55b14a20b343d37ff1ee1c0b2d"
     },
     {
       "path": "manual/review/05_결과_Revision_Product_연결.md",
-      "sha256": "bd949972efb205cbd4441f03bb3f1743e38a8a70d014e7e4fb7425ab60494993"
+      "sha256": "78c5e01e9d27de5f14b100cf6c49fd555ac99677972a6f484cadd67db489de4d"
     },
     {
       "path": "manual/review/06_DefaultOffset_ZeroOrder_FirstBeam.md",
-      "sha256": "e3cc88643cd3469043a0b0cca62cb108d50b75aa19241862cb6f5d00555191d5"
+      "sha256": "635f86fa0bd7f616a9620351259ba9d6a2d7247da9ec515e5dd651f414ca70c8"
     },
     {
       "path": "manual/review/07_Align_Distortion_윈도우_복구.md",
-      "sha256": "2912398297a868f641c5b8e72d97ecb9b204ea853aba7debdebff0b82280f5e4"
+      "sha256": "d3771ae104469ae31002e1c3c47d233d0eb43edd096bff4ea69aaa1253def5cf"
     },
     {
       "path": "manual/review/08_ManualInspection_최종보정_연결.md",
-      "sha256": "1630d65cb51f6a000b44e8f923fc2bce6278ce14b6ea83dbadd0f3ad194550f0"
+      "sha256": "005531a942632e9606d8866e510c0a6f1b9855ccd4e9bd58bba7072aaee7c286"
     },
     {
       "path": "manual/review/12-16-review.md",
-      "sha256": "614dc63c1abf86cdb42de9e672e538d9a4996f56246588fb35ee865bb0d171d4"
+      "sha256": "8e6b42ddea25979dd1a4c400ba65d0b0f98ace3739519ed6764ed5043937836b"
     },
     {
       "path": "manual/review/12-16-review.svg",
@@ -109,119 +125,119 @@
     },
     {
       "path": "manual/architecture/diagrams/01-startup.svg",
-      "sha256": "667ab9f869fbe30b862fde6c45f8f94ab68732b9dc9d80949412286c9a92c7e1"
+      "sha256": "3d50e6bbc708c6afdade482076a0bd4d530854828c1ebd8cf83f77db09d1a3de"
     },
     {
       "path": "manual/architecture/diagrams/02-recipe.svg",
-      "sha256": "2a64de7c82ca9fd61d9a86994f55d769d4dae802ee3352c7dd3e34334d65467b"
+      "sha256": "9de2baa5f121ca270ccd3f61abef309daf9b80b6b137cfdb768aa15010dd5d2f"
     },
     {
       "path": "manual/architecture/diagrams/03-coordinate.svg",
-      "sha256": "a1575c20f5abee1d18fc948c7865da1f62433469cabddffda5fb609ce93f87cc"
+      "sha256": "ec493207c9da24495437354a955dd3469020df824e955c01ba4a7ecba0504cc2"
     },
     {
       "path": "manual/architecture/diagrams/04-product.svg",
-      "sha256": "55de5812870ae50ba385a5b7d62f84ffa1923c952e00406aa7a21e435866f0c5"
+      "sha256": "3f313bf91ab89599274c6e98913d0fa3250e05e1c1e74151fe10ad589400a687"
     },
     {
       "path": "manual/architecture/diagrams/05-device.svg",
-      "sha256": "7ed75649a5422b619bbe907f34e77c8d2e6bd59f19d243265d69a9847ac38183"
+      "sha256": "0eaa7d7b6094acc2fbdfc7e9643d0929370cc3bb95e04d9dac4c6c21d1118733"
     },
     {
       "path": "manual/architecture/diagrams/06-thread.svg",
-      "sha256": "d585f001d3b786a6d36d5f4098aaa00ee02a401719b1a465849825f8ea59a2a6"
+      "sha256": "8816cf9ad578b2776e674e73682d671a5df68bb15c6a3dccc9421a2a44c49190"
     },
     {
       "path": "manual/architecture/diagrams/07-change.svg",
-      "sha256": "2faba04b40dd7a76f91724d456baa4e322993102242466d3d8cc5cb7e2787aee"
+      "sha256": "2887517d5262f0382b230b72e6fb3d63ea2800cd0eac507f37adf05dd62e4cbd"
     },
     {
       "path": "manual/architecture/diagrams/08-alarm.svg",
-      "sha256": "e24a01fe077092880f9b83ef3dc3a78ebcbddca3c4dcbce158ecea6247f7e223"
+      "sha256": "28e49106c1ac84715b5cb1386138a696597053944f24d95bae1b1f1a23e599f6"
     },
     {
       "path": "manual/architecture/diagrams/09-log.svg",
-      "sha256": "9050eca8f3d99ad4e1f1d2286dcc37de4c757881aaf0466664be3f4e69c94ea0"
+      "sha256": "a664d2880b1934ab9f423e417c05c2575eb48dc6f0c1ede165a19402aaa3fbcb"
     },
     {
       "path": "manual/architecture/diagrams/10-stage-glass.svg",
-      "sha256": "fa7bef8e563061b1c454bc503b3e99eb0251c716a94f9d98f66e7fc4dea248f6"
+      "sha256": "8159554a71d9ff94d97c7c3dc125628cb82901f01ca6eff9ef282fff5dc664be"
     },
     {
       "path": "manual/architecture/diagrams/11-manual-inspection.svg",
-      "sha256": "4371c4b2548347f01c0819c18e500138aa781e0463f6c5aef3b6ba301e6d645b"
+      "sha256": "7c51919225ebc7f20e10f9c651f039237c097e6c5f4ac57a8b3bfbcd2fe398c0"
     },
     {
       "path": "manual/review/diagrams/review-01.svg",
-      "sha256": "c0de32f74202bb9a230e60cf5c08d78151612257e5e1cd5dc3459a62879278d9"
+      "sha256": "fc7e375163ae2c0feb0b47efdc10d0a854d9affeb71eb4ad4b1256d3b0749a44"
     },
     {
       "path": "manual/review/diagrams/review-02.svg",
-      "sha256": "20bf96035f32ccac65ae20c5b01d068c119d42332015603d0a837ec3bff42f02"
+      "sha256": "daf89ae176937273f3034081d0fcbf5a5faa98ea7048693a6c70ba39b6370579"
     },
     {
       "path": "manual/review/diagrams/review-03.svg",
-      "sha256": "a7f1c029c9aa892d9bedd387df076e7787632485027169fab24dda78d4c26271"
+      "sha256": "1012778e77cae7dcc9941d699ff3d91c09ac792713aff44f4ee341e05b1cd02e"
     },
     {
       "path": "manual/review/diagrams/review-04.svg",
-      "sha256": "63dd2c7fe21106b0b627b9fa2db0aa70478ed7407a91519138bf3fa4c4ba58d5"
+      "sha256": "280b70443d2e48c2fb9a0a4ff964ebe5229a45d45bc2c80bd2a2258c50d1fd71"
     },
     {
       "path": "manual/review/diagrams/review-05.svg",
-      "sha256": "450ca1cf3a91c2c9416838db63d109b594915affc8c4ed0fa4fc2acb35fe45e2"
+      "sha256": "93e5a103e97310dfacd419088b026047551523c07d04ab7c9d57eaa7fca1db8e"
     },
     {
       "path": "manual/review/diagrams/review-06.svg",
-      "sha256": "16139d87dc24c849ab6a46ad21cd5652f6f08ba00185b6d53cf9a0a15e411cc3"
+      "sha256": "6bf72fb38f48fa01a8c93114a767a0f774c5c879073abc84d47751c14051c123"
     },
     {
       "path": "manual/review/diagrams/review-07.svg",
-      "sha256": "866fe9a25d2e9b76b28c410e409ce3c5ad5379da5471e5b5a2734c25cd48354a"
+      "sha256": "282a608910598f7cb758d95f26f8e173a3a92e271038822633ed60eda0d17533"
     },
     {
       "path": "manual/review/diagrams/review-08.svg",
-      "sha256": "6e5fd41e12cfb7df914d95c76e6a205f76a72a774727a29d7dbd2c4c6a7452ea"
+      "sha256": "14d9833ce5955c2b87e103d29cd92c1945524439f1a29e65397b2ad17ac71bd5"
     },
     {
       "path": "manual/review/diagrams/review-09.svg",
-      "sha256": "86489ef6cd09f922fc5b1a306b96a68572a852bce2ab58da3619ab76e23ebc61"
+      "sha256": "38b7457367f8853f5f7a519814bdba1fc62e0e42366502f7c08bd9dea5e485e9"
     },
     {
       "path": "manual/review/diagrams/review-10.svg",
-      "sha256": "f46ee7cdb49c9bbb7b7fa8c37d962a7215045892ea1f85113aeb749e9937f7b0"
+      "sha256": "812a2adc0b764ba14a40d0ae68cc820ef2cf8e40be57480d7d9ef03d72d2bf78"
     },
     {
       "path": "report/00_Commit_변경요약.md",
-      "sha256": "157aade5989b77fdfc349f5bb56f6b18e573a8cb53b39b4dfb3b0f1563fd969e"
+      "sha256": "725b7ab187732f3dfb5dc4e350eb2624250ed59d1c4dfcd68e5f2e4c4714b551"
     },
     {
       "path": "report/01_데이터구조와흐름.md",
-      "sha256": "18a78bed8f561381031e28a4438eb4359bca19b59b0797b8cbb77c6c8b496bac"
+      "sha256": "00929cddc9cae1f06f5cee4e10b6c243447e0396ff7e29237218b1b4f3ed2406"
     },
     {
       "path": "report/02_가공_Review_영향.md",
-      "sha256": "da34b09500907f46d5a4b184b36685f5201cc0c98ec0d7fd5b13d2b624d29687"
+      "sha256": "2b27cfb7fb85c2c312d6b2be8b81a3283dab7d4136a7af647ef54bcdc8aed208"
     },
     {
       "path": "report/03_통합흐름도.md",
-      "sha256": "a5f68cd2cd23ccc35df3ed942f062e510d0dc82ca766978c3b94cc2c02b62558"
+      "sha256": "bfa907be54155075970a0b30eb69372fcd5e7d27fc88b920a0b7a44622de69d7"
     },
     {
       "path": "report/04_위험도별발견사항.md",
-      "sha256": "9726e7f4944d9e10307dfd0e22c9ab155643db435f8d35555daade09ee95afc3"
+      "sha256": "539e667356914847e5194a60bf4fee85db2295d985e2681e4798e687a175aaaa"
     },
     {
       "path": "report/05_근거와검증.md",
-      "sha256": "ab806fb567726397959d77dd83cacfa10eefc8277c85e1286d428b407bafb980"
+      "sha256": "8a325460440eac23a86195e56e05d3ea6172bbae75b74cf209f807dfad63d7de"
     },
     {
       "path": "report/README.md",
-      "sha256": "5aae0b650ee000d498e480d2e520954b0bdf5805808706b079ea85d8f76f285a"
+      "sha256": "687f21af816397fd126c3b25944e2720ea7d1865aa83c2e213ca8e8db621423d"
     },
     {
       "path": "report/diagrams/integrated-flow.svg",
-      "sha256": "d44990e63f26b16afab70f0718594280fef34120550124f4f0d82d2a1b41b43a"
+      "sha256": "3389ac3b431a763056c64a691bdd614faa244dbe1a599b5a41e35e4140c5e867"
     }
   ],
   "errors": [],

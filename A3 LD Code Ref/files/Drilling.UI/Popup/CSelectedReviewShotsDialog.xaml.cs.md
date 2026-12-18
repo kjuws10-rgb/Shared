@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
+| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
 | 원본 SHA256 | 4b757e8aa88cfb586ef7d1c93a4aeedc240399be2e9f20246739d07d61f8fed9 |
 | 파일 분류 | code |
 | 원본 크기/행 | 2,018 bytes / 38 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CSelectedReviewShotsDialog.xaml.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CSelectedReviewShotsDialog.xaml.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -40,7 +40,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### ConstructorDeclaration `.ctor` · L8–28
 
-[Drilling.UI/Popup/CSelectedReviewShotsDialog.xaml.cs:8–28](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CSelectedReviewShotsDialog.xaml.cs#L8-L28)
+[Drilling.UI/Popup/CSelectedReviewShotsDialog.xaml.cs:8–28](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CSelectedReviewShotsDialog.xaml.cs#L8-L28)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -61,8 +61,8 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:3523–3526](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuReview.cs#L3523-L3526) | new CSelectedReviewShotsDialog | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:76–80](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L76-L80) | new CSelectedReviewShotsDialog | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:3523–3526](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L3523-L3526) | new CSelectedReviewShotsDialog | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:76–80](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L76-L80) | new CSelectedReviewShotsDialog | False |
 
 호출하는 대상과 해석 범위:
 
@@ -139,7 +139,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `OnCloseClicked` · L30–30
 
-[Drilling.UI/Popup/CSelectedReviewShotsDialog.xaml.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CSelectedReviewShotsDialog.xaml.cs#L30-L30)
+[Drilling.UI/Popup/CSelectedReviewShotsDialog.xaml.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CSelectedReviewShotsDialog.xaml.cs#L30-L30)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -173,7 +173,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `IsEmpty` · L35–35
 
-[Drilling.UI/Popup/CSelectedReviewShotsDialog.xaml.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CSelectedReviewShotsDialog.xaml.cs#L35-L35)
+[Drilling.UI/Popup/CSelectedReviewShotsDialog.xaml.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CSelectedReviewShotsDialog.xaml.cs#L35-L35)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -188,7 +188,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_IsEmpty` · L35–35
 
-[Drilling.UI/Popup/CSelectedReviewShotsDialog.xaml.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CSelectedReviewShotsDialog.xaml.cs#L35-L35)
+[Drilling.UI/Popup/CSelectedReviewShotsDialog.xaml.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CSelectedReviewShotsDialog.xaml.cs#L35-L35)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -203,7 +203,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### InitAccessorDeclaration `set_IsEmpty` · L35–35
 
-[Drilling.UI/Popup/CSelectedReviewShotsDialog.xaml.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CSelectedReviewShotsDialog.xaml.cs#L35-L35)
+[Drilling.UI/Popup/CSelectedReviewShotsDialog.xaml.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CSelectedReviewShotsDialog.xaml.cs#L35-L35)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -224,7 +224,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `Head` · L36–36
 
-[Drilling.UI/Popup/CSelectedReviewShotsDialog.xaml.cs:36–36](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CSelectedReviewShotsDialog.xaml.cs#L36-L36)
+[Drilling.UI/Popup/CSelectedReviewShotsDialog.xaml.cs:36–36](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CSelectedReviewShotsDialog.xaml.cs#L36-L36)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -245,7 +245,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `Cell` · L37–37
 
-[Drilling.UI/Popup/CSelectedReviewShotsDialog.xaml.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CSelectedReviewShotsDialog.xaml.cs#L37-L37)
+[Drilling.UI/Popup/CSelectedReviewShotsDialog.xaml.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CSelectedReviewShotsDialog.xaml.cs#L37-L37)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

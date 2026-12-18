@@ -1,32 +1,32 @@
 {
-  "sourceCommit": "c685e8bb1d4a6561222c2760cabffde8882a1e21",
+  "sourceCommit": "543678f2c0c5632cfffefca3a42214eb50f93a8c",
   "scope": "Metadata-only document extraction. Not the separate product compilation.",
-  "trackedFiles": 876,
-  "csharpFiles": 288,
-  "sourceLines": 158327,
-  "types": 1260,
-  "members": 20960,
-  "calls": 74744,
-  "operations": 160789,
+  "trackedFiles": 879,
+  "csharpFiles": 290,
+  "sourceLines": 158823,
+  "types": 1266,
+  "members": 21014,
+  "calls": 74900,
+  "operations": 161187,
   "callResolution": {
-    "resolved": 53622,
-    "unresolved": 6536,
-    "candidate": 14586
+    "resolved": 53764,
+    "unresolved": 6545,
+    "candidate": 14591
   },
   "compilationDiagnostics": {
-    "Error": 12091,
-    "Hidden": 711,
+    "Error": 12112,
+    "Hidden": 713,
     "Warning": 30,
     "Info": 5
   },
   "diagnosticCodes": [
     {
       "code": "CS0246",
-      "count": 3756
+      "count": 3757
     },
     {
       "code": "CS0103",
-      "count": 2924
+      "count": 2939
     },
     {
       "code": "CS0121",
@@ -34,11 +34,11 @@
     },
     {
       "code": "CS1061",
-      "count": 1436
+      "count": 1438
     },
     {
       "code": "CS8019",
-      "count": 627
+      "count": 629
     },
     {
       "code": "CS0229",
@@ -50,7 +50,7 @@
     },
     {
       "code": "CS0234",
-      "count": 238
+      "count": 240
     },
     {
       "code": "CS0119",
@@ -62,7 +62,7 @@
     },
     {
       "code": "CS0117",
-      "count": 133
+      "count": 134
     },
     {
       "code": "CS8933",

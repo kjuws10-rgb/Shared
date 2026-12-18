@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
+| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
 | 원본 SHA256 | 25e28b47757043b489b90e470b361f9d6eda400f8b31b8049335e9e5de68e771 |
 | 파일 분류 | code |
 | 원본 크기/행 | 14,629 bytes / 405 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -61,7 +61,7 @@
 
 ### FieldDeclaration `MaxMessageLength` · L10–10
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L10-L10)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L10-L10)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -82,7 +82,7 @@
 
 ### FieldDeclaration `_clients` · L11–11
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L11-L11)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L11-L11)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -110,7 +110,7 @@
 
 ### PropertyDeclaration `HasConnectedClient` · L12–12
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L12-L12)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L12-L12)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -125,7 +125,7 @@
 
 ### FieldDeclaration `_clientTasks` · L13–13
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L13-L13)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -153,7 +153,7 @@
 
 ### FieldDeclaration `_serverLock` · L14–14
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L14-L14)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L14-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -181,7 +181,7 @@
 
 ### FieldDeclaration `_listener` · L15–15
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L15-L15)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L15-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -196,7 +196,7 @@
 
 ### FieldDeclaration `_serverCts` · L16–16
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L16-L16)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -211,7 +211,7 @@
 
 ### FieldDeclaration `_acceptTask` · L17–17
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L17-L17)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -226,7 +226,7 @@
 
 ### FieldDeclaration `_clientSequence` · L18–18
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L18-L18)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L18-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -241,7 +241,7 @@
 
 ### EventFieldDeclaration `MessageReceived` · L19–19
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L19-L19)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L19-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -256,7 +256,7 @@
 
 ### MethodDeclaration `Connect` · L20–64
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:20–64](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L20-L64)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:20–64](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L20-L64)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -275,7 +275,7 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L85-L85) | Connect | True |
+| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L85-L85) | Connect | True |
 
 호출하는 대상과 해석 범위:
 
@@ -355,7 +355,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectValue` · L44–47
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:44–47](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L44-L47)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:44–47](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L44-L47)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -383,7 +383,7 @@ flowchart TD
 
 ### MethodDeclaration `Disconnect` · L66–79
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:66–79](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L66-L79)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:66–79](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L66-L79)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -439,7 +439,7 @@ flowchart TD
 
 ### MethodDeclaration `Execute` · L81–117
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:81–117](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L81-L117)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:81–117](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L81-L117)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -523,7 +523,7 @@ flowchart TD
 
 ### MethodDeclaration `AcceptLoop` · L119–171
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:119–171](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L119-L171)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:119–171](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L119-L171)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -543,7 +543,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L46-L46) | AcceptLoop | False |
+| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L46-L46) | AcceptLoop | False |
 
 호출하는 대상과 해석 범위:
 
@@ -625,7 +625,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectValue` · L147–150
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:147–150](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L147-L150)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:147–150](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L147-L150)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -653,7 +653,7 @@ flowchart TD
 
 ### LocalFunctionStatement `CleanupClientTaskCallback` · L152–155
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:152–155](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L152-L155)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:152–155](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L152-L155)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -686,7 +686,7 @@ flowchart TD
 
 ### MethodDeclaration `ReceiveLoop` · L173–223
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:173–223](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L173-L223)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:173–223](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L173-L223)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -707,7 +707,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:149–149](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L149-L149) | ReceiveLoop | False |
+| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:149–149](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L149-L149) | ReceiveLoop | False |
 
 호출하는 대상과 해석 범위:
 
@@ -810,7 +810,7 @@ flowchart TD
 
 ### MethodDeclaration `CleanupClientTask` · L225–235
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:225–235](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L225-L235)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:225–235](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L225-L235)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -830,7 +830,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:154–154](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L154-L154) | CleanupClientTask | False |
+| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:154–154](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L154-L154) | CleanupClientTask | False |
 
 호출하는 대상과 해석 범위:
 
@@ -864,7 +864,7 @@ flowchart TD
 
 ### MethodDeclaration `RaiseMessageReceived` · L237–263
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:237–263](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L237-L263)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:237–263](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L237-L263)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -885,7 +885,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:201–201](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L201-L201) | RaiseMessageReceived | False |
+| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:201–201](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L201-L201) | RaiseMessageReceived | False |
 
 호출하는 대상과 해석 범위:
 
@@ -944,7 +944,7 @@ flowchart TD
 
 ### MethodDeclaration `StopServer` · L265–306
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:265–306](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L265-L306)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:265–306](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L265-L306)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -957,9 +957,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L32-L32) | StopServer | False |
-| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L57-L57) | StopServer | False |
-| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L72-L72) | StopServer | False |
+| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L32-L32) | StopServer | False |
+| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L57-L57) | StopServer | False |
+| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L72-L72) | StopServer | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1036,7 +1036,7 @@ flowchart TD
 
 ### MethodDeclaration `CloseAllClients` · L308–317
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:308–317](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L308-L317)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:308–317](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L308-L317)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1049,8 +1049,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L105-L105) | CloseAllClients | False |
-| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:275–275](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L275-L275) | CloseAllClients | False |
+| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L105-L105) | CloseAllClients | False |
+| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:275–275](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L275-L275) | CloseAllClients | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1085,7 +1085,7 @@ flowchart TD
 
 ### MethodDeclaration `IsAllowedRemote` · L319–338
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:319–338](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L319-L338)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:319–338](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L319-L338)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1104,7 +1104,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L127-L127) | IsAllowedRemote | False |
+| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L127-L127) | IsAllowedRemote | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1160,7 +1160,7 @@ flowchart TD
 
 ### MethodDeclaration `ResolveBindAddress` · L340–348
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:340–348](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L340-L348)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:340–348](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L340-L348)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1179,7 +1179,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L39-L39) | ResolveBindAddress | False |
+| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L39-L39) | ResolveBindAddress | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1219,7 +1219,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadProtocolLine` · L350–375
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:350–375](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L350-L375)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:350–375](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L350-L375)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1239,7 +1239,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:383–383](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L383-L383) | ReadProtocolLine | False |
+| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:383–383](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L383-L383) | ReadProtocolLine | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1303,7 +1303,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadProtocolLineWithTimeout` · L377–389
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:377–389](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L377-L389)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:377–389](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L377-L389)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1323,7 +1323,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:189–189](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L189-L189) | ReadProtocolLineWithTimeout | False |
+| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:189–189](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L189-L189) | ReadProtocolLineWithTimeout | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1371,7 +1371,7 @@ flowchart TD
 
 ### MethodDeclaration `GetRemoteEndPoint` · L391–394
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:391–394](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L391-L394)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:391–394](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L391-L394)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1390,7 +1390,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:175–175](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L175-L175) | GetRemoteEndPoint | False |
+| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:175–175](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L175-L175) | GetRemoteEndPoint | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1409,7 +1409,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeReceivedMessage` · L396–399
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:396–399](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L396-L399)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:396–399](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L396-L399)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1428,7 +1428,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:195–195](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L195-L195) | NormalizeReceivedMessage | False |
+| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:195–195](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L195-L195) | NormalizeReceivedMessage | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1449,7 +1449,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeProtocolLine` · L401–404
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:401–404](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L401-L404)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:401–404](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L401-L404)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1468,8 +1468,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:204–204](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L204-L204) | NormalizeProtocolLine | False |
-| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:261–261](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L261-L261) | NormalizeProtocolLine | False |
+| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:204–204](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L204-L204) | NormalizeProtocolLine | False |
+| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:261–261](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L261-L261) | NormalizeProtocolLine | False |
 
 호출하는 대상과 해석 범위:
 

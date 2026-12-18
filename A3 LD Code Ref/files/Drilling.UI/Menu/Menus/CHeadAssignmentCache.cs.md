@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
+| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
 | 원본 SHA256 | 44572f7f04c858437190c786bcbfc85537c03a7ae1f30517539e4392b6e846cf |
 | 파일 분류 | code |
 | 원본 크기/행 | 4,172 bytes / 79 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CHeadAssignmentCache.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentCache.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -38,7 +38,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_last` · L15–15
 
-[Drilling.UI/Menu/Menus/CHeadAssignmentCache.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CHeadAssignmentCache.cs#L15-L15)
+[Drilling.UI/Menu/Menus/CHeadAssignmentCache.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentCache.cs#L15-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -53,7 +53,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `GetCounts` · L17–58
 
-[Drilling.UI/Menu/Menus/CHeadAssignmentCache.cs:17–58](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CHeadAssignmentCache.cs#L17-L58)
+[Drilling.UI/Menu/Menus/CHeadAssignmentCache.cs:17–58](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentCache.cs#L17-L58)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -75,7 +75,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:168–168](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L168-L168) | CHeadAssignmentCache.GetCounts | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:168–168](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L168-L168) | CHeadAssignmentCache.GetCounts | False |
 
 호출하는 대상과 해석 범위:
 
@@ -202,7 +202,7 @@ flowchart TD
 
 ### MethodDeclaration `FindHead` · L60–78
 
-[Drilling.UI/Menu/Menus/CHeadAssignmentCache.cs:60–78](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CHeadAssignmentCache.cs#L60-L78)
+[Drilling.UI/Menu/Menus/CHeadAssignmentCache.cs:60–78](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentCache.cs#L60-L78)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -223,7 +223,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentCache.cs:48–48](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CHeadAssignmentCache.cs#L48-L48) | FindHead | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentCache.cs:48–48](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentCache.cs#L48-L48) | FindHead | False |
 
 호출하는 대상과 해석 범위:
 

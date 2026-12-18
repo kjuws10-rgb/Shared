@@ -1,0 +1,618 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs">Git 원본</a></p><h1>Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs</h1>
+<table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
+<tr><td>원본 저장소</td><td>https://github.com/kjuws10-rgb/A3Drilling.git</td></tr>
+<tr><td>원본 Commit</td><td>543678f2c0c5632cfffefca3a42214eb50f93a8c</td></tr>
+<tr><td>원본 SHA256</td><td>769968efc80fc2e2e449cdf6d2e1eac5f32fec01a46b31b79d573613a4022d56</td></tr>
+<tr><td>파일 분류</td><td>code</td></tr>
+<tr><td>원본 크기/행</td><td>9,808 bytes / 187 physical lines</td></tr>
+<tr><td>인코딩</td><td>utf-8-sig</td></tr>
+<tr><td>검토 범위</td><td>구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다.</td></tr>
+<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs">고정 Commit 원본</a></td></tr>
+</tbody></table>
+<h2>파일의 역할과 읽는 순서</h2>
+<p>WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트와 코드 비하인드, RootView의 조립 경로를 함께 추적합니다.</p>
+<p><img alt="파일 관계도" src="../diagrams/files/fbf48a7a6f4a43e6994b.svg"></p>
+<h2>네임스페이스·타입·상속</h2>
+<table><thead><tr><th>타입</th><th>구분</th><th>원본 범위</th><th>선언/상속</th></tr></thead><tbody>
+<tr><td>CMenuManual</td><td>ClassDeclaration</td><td>10–187</td><td>CMenuManual</td></tr>
+<tr><td>AuxTarget</td><td>RecordDeclaration</td><td>12–15</td><td>AuxTarget</td></tr>
+<tr><td>AuxProgress</td><td>ClassDeclaration</td><td>17–25</td><td>AuxProgress: IProgress&lt;ST_MOF_ZERO_PROGRESS&gt;</td></tr>
+</tbody></table>
+<h2>멤버 빠른 목록</h2>
+<table><thead><tr><th>이름</th><th>종류</th><th>범위</th><th>서명</th></tr></thead><tbody>
+<tr><td>Label</td><td>PropertyDeclaration</td><td>L14–14</td><td>string Drilling.UI.Menu.Menus.CMenuManual.AuxTarget.Label</td></tr>
+<tr><td>Report</td><td>MethodDeclaration</td><td>L19–24</td><td>void Drilling.UI.Menu.Menus.CMenuManual.AuxProgress.Report(Drilling.Common.Automation.ST_MOF_ZERO_PROGRESS)</td></tr>
+<tr><td>_motionAuxZeroCommand</td><td>FieldDeclaration</td><td>L27–27</td><td>Drilling.UI.Menu.CButtonCommand? Drilling.UI.Menu.Menus.CMenuManual._motionAuxZeroCommand</td></tr>
+<tr><td>_motionAuxZeroRun</td><td>FieldDeclaration</td><td>L28–28</td><td>System.Threading.CancellationTokenSource? Drilling.UI.Menu.Menus.CMenuManual._motionAuxZeroRun</td></tr>
+<tr><td>_motionAuxEnabled</td><td>FieldDeclaration</td><td>L29–29</td><td>bool Drilling.UI.Menu.Menus.CMenuManual._motionAuxEnabled</td></tr>
+<tr><td>IsMotionAuxZeroBusy</td><td>PropertyDeclaration</td><td>L30–30</td><td>bool Drilling.UI.Menu.Menus.CMenuManual.IsMotionAuxZeroBusy</td></tr>
+<tr><td>MotionAuxZeroAllowed</td><td>PropertyDeclaration</td><td>L31–31</td><td>System.Func&lt;bool&gt;? Drilling.UI.Menu.Menus.CMenuManual.MotionAuxZeroAllowed</td></tr>
+<tr><td>get_MotionAuxZeroAllowed</td><td>GetAccessorDeclaration</td><td>L31–31</td><td>System.Func&lt;bool&gt;? Drilling.UI.Menu.Menus.CMenuManual.MotionAuxZeroAllowed.get</td></tr>
+<tr><td>set_MotionAuxZeroAllowed</td><td>SetAccessorDeclaration</td><td>L31–31</td><td>void Drilling.UI.Menu.Menus.CMenuManual.MotionAuxZeroAllowed.set</td></tr>
+<tr><td>MotionAuxZeroCommand</td><td>PropertyDeclaration</td><td>L32–35</td><td>Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CMenuManual.MotionAuxZeroCommand</td></tr>
+<tr><td>MotionEncoderAxis</td><td>MethodDeclaration</td><td>L37–38</td><td>string Drilling.UI.Menu.Menus.CMenuManual.MotionEncoderAxis(System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Managers.ST_SYSTEM_PARAMETER&gt;, int)</td></tr>
+<tr><td>CanStartMotionAuxZero</td><td>MethodDeclaration</td><td>L40–44</td><td>bool Drilling.UI.Menu.Menus.CMenuManual.CanStartMotionAuxZero()</td></tr>
+<tr><td>RefreshMotionAux</td><td>MethodDeclaration</td><td>L46–73</td><td>void Drilling.UI.Menu.Menus.CMenuManual.RefreshMotionAux(Drilling.UI.Menu.Menus.CMenuManual.AuxTarget[]?)</td></tr>
+<tr><td>GetMotionAuxTargets</td><td>MethodDeclaration</td><td>L75–98</td><td>Drilling.UI.Menu.Menus.CMenuManual.AuxTarget[] Drilling.UI.Menu.Menus.CMenuManual.GetMotionAuxTargets(object?, System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Managers.ST_SYSTEM_PARAMETER&gt;)</td></tr>
+<tr><td>RefreshMotionAuxCommands</td><td>MethodDeclaration</td><td>L100–107</td><td>void Drilling.UI.Menu.Menus.CMenuManual.RefreshMotionAuxCommands(Drilling.UI.Menu.Menus.CMenuManual.AuxTarget[]?)</td></tr>
+<tr><td>RunMotionAuxZero</td><td>MethodDeclaration</td><td>L109–186</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuManual.RunMotionAuxZero(object?)</td></tr>
+</tbody></table>
+<h2>멤버별 상세 계약·호출·처리 해설</h2>
+<h3 id="L14">PropertyDeclaration <code>Label</code> · L14–14</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L14-L14">Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:14–14</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CMenuManual.AuxTarget.Label</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:282:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L19">MethodDeclaration <code>Report</code> · L19–24</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L19-L24">Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:19–24</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CMenuManual.AuxProgress.Report(Drilling.Common.Automation.ST_MOF_ZERO_PROGRESS)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:443:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>Drilling.Common.Automation.ST_MOF_ZERO_PROGRESS</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>22</td><td>dialog.Dispatcher.InvokeAsync</td><td>unresolved</td><td>None</td></tr>
+<tr><td>23</td><td>dialog.UpdateProgress</td><td>resolved</td><td>void Drilling.UI.Popup.CMotionAuxZeroProgressDialog.UpdateProgress(Drilling.Common.Automation.ST_MOF_ZERO_PROGRESS, string) · Drilling.UI/Popup/CMotionAuxZeroProgressDialog.xaml.cs:18</td></tr>
+<tr><td>23</td><td>axes.First</td><td>resolved</td><td>Drilling.UI.Menu.Menus.CMenuManual.AuxTarget System.Collections.Generic.IEnumerable&lt;Drilling.UI.Menu.Menus.CMenuManual.AuxTarget&gt;.First&lt;Drilling.UI.Menu.Menus.CMenuManual.AuxTarget&gt;(System.Func&lt;Drilling.UI.Menu.Menus.CMenuManual.AuxTarget, bool&gt;)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>22</td><td>assignment</td><td>값을 대상에 대입합니다: _ = dialog.Dispatcher.InvokeAsync(() =&gt; dialog.UpdateProgress(value, axes.First(t =&gt; t.Encoder == value.Target).Label), DispatcherPriority.Normal)</td></tr>
+<tr><td>22</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.Dispatcher.InvokeAsync(() =&gt; dialog.UpdateProgress(value, axes.First(t =&gt; t.Encoder == value.Target).Label), DispatcherPriority.Normal)</td></tr>
+<tr><td>23</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.UpdateProgress(value, axes.First(t =&gt; t.Encoder == value.Target).Label)</td></tr>
+<tr><td>23</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: axes.First(t =&gt; t.Encoder == value.Target)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L27">FieldDeclaration <code>_motionAuxZeroCommand</code> · L27–27</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L27-L27">Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:27–27</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.UI.Menu.CButtonCommand? Drilling.UI.Menu.Menus.CMenuManual._motionAuxZeroCommand</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.UI.Menu.CButtonCommand?</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:234:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L28">FieldDeclaration <code>_motionAuxZeroRun</code> · L28–28</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L28-L28">Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:28–28</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Threading.CancellationTokenSource? Drilling.UI.Menu.Menus.CMenuManual._motionAuxZeroRun</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>System.Threading.CancellationTokenSource?</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:234:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L29">FieldDeclaration <code>_motionAuxEnabled</code> · L29–29</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L29-L29">Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:29–29</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>bool Drilling.UI.Menu.Menus.CMenuManual._motionAuxEnabled</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>bool</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:234:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L30">PropertyDeclaration <code>IsMotionAuxZeroBusy</code> · L30–30</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L30-L30">Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:30–30</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>bool Drilling.UI.Menu.Menus.CMenuManual.IsMotionAuxZeroBusy</td></tr>
+<tr><td>접근/수식자</td><td>Internal / internal</td></tr>
+<tr><td>반환/값 타입</td><td>bool</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:234:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L31">PropertyDeclaration <code>MotionAuxZeroAllowed</code> · L31–31</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L31-L31">Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:31–31</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Func&lt;bool&gt;? Drilling.UI.Menu.Menus.CMenuManual.MotionAuxZeroAllowed</td></tr>
+<tr><td>접근/수식자</td><td>Internal / internal</td></tr>
+<tr><td>반환/값 타입</td><td>System.Func&lt;bool&gt;?</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:234:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L31">GetAccessorDeclaration <code>get_MotionAuxZeroAllowed</code> · L31–31</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L31-L31">Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:31–31</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Func&lt;bool&gt;? Drilling.UI.Menu.Menus.CMenuManual.MotionAuxZeroAllowed.get</td></tr>
+<tr><td>접근/수식자</td><td>Internal / get</td></tr>
+<tr><td>반환/값 타입</td><td>System.Func&lt;bool&gt;?</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:234:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L31">SetAccessorDeclaration <code>set_MotionAuxZeroAllowed</code> · L31–31</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L31-L31">Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:31–31</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CMenuManual.MotionAuxZeroAllowed.set</td></tr>
+<tr><td>접근/수식자</td><td>Internal / set</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:234:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>System.Func&lt;bool&gt;?</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L32">PropertyDeclaration <code>MotionAuxZeroCommand</code> · L32–35</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L32-L35">Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:32–35</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CMenuManual.MotionAuxZeroCommand</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.UI.Menu.CButtonCommand</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:234:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>32</td><td>new</td><td>resolved</td><td>Drilling.UI.Menu.CButtonCommand.CButtonCommand(System.Action&lt;object?&gt;, System.Predicate&lt;object?&gt;?) · Drilling.UI/Menu/CButtonCommand.cs:9</td></tr>
+<tr><td>33</td><td>RunMotionAuxZero</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuManual.RunMotionAuxZero(object?) · Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:109</td></tr>
+<tr><td>35</td><td>ManualControllerHeads.Contains</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;Drilling.UI.Menu.Menus.ST_MANUAL_CONTROLLER_HEAD&gt;.Contains&lt;Drilling.UI.Menu.Menus.ST_MANUAL_CONTROLLER_HEAD&gt;(Drilling.UI.Menu.Menus.ST_MANUAL_CONTROLLER_HEAD)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>32</td><td>assignment</td><td>값을 대상에 대입합니다: _motionAuxZeroCommand ??= new( async parameter =&gt; await RunMotionAuxZero(parameter), parameter =&gt; _motionAuxEnabled &amp;&amp; (parameter is &quot;ALL&quot; || parameter is ST_MANUAL_CONTROLLER_HEAD row &amp;&amp; ManualControllerHeads.Contains(row)))</td></tr>
+<tr><td>32</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new( async parameter =&gt; await RunMotionAuxZero(parameter), parameter =&gt; _motionAuxEnabled &amp;&amp; (parameter is &quot;ALL&quot; || parameter is ST_MANUAL_CONTROLLER_HEAD row &amp;&amp; ManualControllerHeads.Contains(row)))</td></tr>
+<tr><td>33</td><td>await</td><td>비동기 완료를 기다립니다: await RunMotionAuxZero(parameter)</td></tr>
+<tr><td>33</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: RunMotionAuxZero(parameter)</td></tr>
+<tr><td>35</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ManualControllerHeads.Contains(row)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L37">MethodDeclaration <code>MotionEncoderAxis</code> · L37–38</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L37-L38">Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:37–38</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CMenuManual.MotionEncoderAxis(System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Managers.ST_SYSTEM_PARAMETER&gt;, int)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:234:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>options</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Managers.ST_SYSTEM_PARAMETER&gt;</td><td>None</td><td>False /</td></tr>
+<tr><td>head</td><td>int</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L52-L52">Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:52–52</a></td><td>MotionEncoderAxis</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L88-L88">Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:88–88</a></td><td>MotionEncoderAxis</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>38</td><td>ReadHeadSettingText</td><td>resolved</td><td>string Drilling.UI.Menu.Menus.CMenuManual.ReadHeadSettingText(System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Managers.ST_SYSTEM_PARAMETER&gt;, string, int, params string[]) · Drilling.UI/Menu/Menus/CMenuManual.cs:1277</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>38</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ReadHeadSettingText(options, &quot;&quot;, head, &quot;ENCODER_AXIS&quot;, &quot;X_AXIS&quot;)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L40">MethodDeclaration <code>CanStartMotionAuxZero</code> · L40–44</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L40-L44">Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:40–44</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>bool Drilling.UI.Menu.Menus.CMenuManual.CanStartMotionAuxZero()</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>bool</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:234:ClassDeclaration</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L68-L68">Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:68–68</a></td><td>CanStartMotionAuxZero</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L114-L114">Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:114–114</a></td><td>CanStartMotionAuxZero</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L134-L134">Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:134–134</a></td><td>CanStartMotionAuxZero</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>43</td><td>ManualControllerHeads.Any</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;Drilling.UI.Menu.Menus.ST_MANUAL_CONTROLLER_HEAD&gt;.Any&lt;Drilling.UI.Menu.Menus.ST_MANUAL_CONTROLLER_HEAD&gt;(System.Func&lt;Drilling.UI.Menu.Menus.ST_MANUAL_CONTROLLER_HEAD, bool&gt;)</td></tr>
+<tr><td>44</td><td>.Invoke</td><td>resolved · 동적 구현 선택 가능</td><td>bool System.Func&lt;bool&gt;.Invoke()</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>43</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ManualControllerHeads.Any(row =&gt; row.IsDioBusy)</td></tr>
+<tr><td>44</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: .Invoke()</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L46">MethodDeclaration <code>RefreshMotionAux</code> · L46–73</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L46-L73">Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:46–73</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CMenuManual.RefreshMotionAux(Drilling.UI.Menu.Menus.CMenuManual.AuxTarget[]?)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:234:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>verified</td><td>Drilling.UI.Menu.Menus.CMenuManual.AuxTarget[]?</td><td>None</td><td>True / null</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L106-L106">Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:106–106</a></td><td>RefreshMotionAux</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L131-L131">Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:131–131</a></td><td>RefreshMotionAux</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L1757-L1757">Drilling.UI/Menu/Menus/CMenuManual.cs:1757–1757</a></td><td>RefreshMotionAux</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L6260-L6260">Drilling.UI/Menu/Menus/CMenuManual.cs:6260–6260</a></td><td>RefreshMotionAux</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>52</td><td>MotionEncoderAxis</td><td>resolved</td><td>string Drilling.UI.Menu.Menus.CMenuManual.MotionEncoderAxis(System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Managers.ST_SYSTEM_PARAMETER&gt;, int) · Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:37</td></tr>
+<tr><td>54</td><td>row.Axes.FirstOrDefault</td><td>resolved</td><td>Drilling.UI.Menu.Menus.ST_MANUAL_SCANNER_AXIS? System.Collections.Generic.IEnumerable&lt;Drilling.UI.Menu.Menus.ST_MANUAL_SCANNER_AXIS&gt;.FirstOrDefault&lt;Drilling.UI.Menu.Menus.ST_MANUAL_SCANNER_AXIS&gt;(System.Func&lt;Drilling.UI.Menu.Menus.ST_MANUAL_SCANNER_AXIS, bool&gt;)</td></tr>
+<tr><td>55</td><td>axis.Equals</td><td>resolved</td><td>bool string.Equals(string?, System.StringComparison)</td></tr>
+<tr><td>58</td><td>.Any</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;Drilling.UI.Menu.Menus.CMenuManual.AuxTarget&gt;.Any&lt;Drilling.UI.Menu.Menus.CMenuManual.AuxTarget&gt;(System.Func&lt;Drilling.UI.Menu.Menus.CMenuManual.AuxTarget, bool&gt;)</td></tr>
+<tr><td>60</td><td>_manager.automation.StatusSnapshots.GetAuxiliaryFeedback</td><td>resolved</td><td>Drilling.Common.Automation.ST_AUTOMATION_STATUS_SNAPSHOT&lt;Drilling.Common.Automation.ST_AUXILIARY_FEEDBACK&gt; Drilling.Common.Automation.CAutomationStatusSnapshotService.GetAuxiliaryFeedback(string, int) · Drilling.Common/Automation/CAutomationStatusSnapshotService.cs:354</td></tr>
+<tr><td>61</td><td>sample.IsFresh</td><td>resolved</td><td>bool Drilling.Common.Automation.ST_AUTOMATION_STATUS_SNAPSHOT&lt;Drilling.Common.Automation.ST_AUXILIARY_FEEDBACK&gt;.IsFresh(System.TimeSpan) · Drilling.Common/Automation/CAutomationStatusSnapshotService.cs:399</td></tr>
+<tr><td>61</td><td>TimeSpan.FromSeconds</td><td>resolved</td><td>System.TimeSpan System.TimeSpan.FromSeconds(long)</td></tr>
+<tr><td>62</td><td>feedback.Position.ToString</td><td>resolved</td><td>string double.ToString(string?, System.IFormatProvider?)</td></tr>
+<tr><td>64</td><td>row.SetMotionAux</td><td>resolved</td><td>void Drilling.UI.Menu.Menus.ST_MANUAL_CONTROLLER_HEAD.SetMotionAux(string, string) · Drilling.UI/Menu/Menus/CMenuManual.cs:7956</td></tr>
+<tr><td>68</td><td>CanStartMotionAuxZero</td><td>resolved</td><td>bool Drilling.UI.Menu.Menus.CMenuManual.CanStartMotionAuxZero() · Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:40</td></tr>
+<tr><td>72</td><td>.NotifyCanExecuteChanged</td><td>resolved</td><td>void Drilling.UI.Menu.CButtonCommand.NotifyCanExecuteChanged() · Drilling.UI/Menu/CButtonCommand.cs:24</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>48</td><td>if</td><td>조건에 따라 분기합니다: if (IsScannerWorkspace &amp;&amp; IsManualMotionTab)</td></tr>
+<tr><td>50</td><td>foreach</td><td>컬렉션 요소를 순회합니다: foreach (var row in ManualControllerHeads)</td></tr>
+<tr><td>52</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: MotionEncoderAxis(_manualScannerOptionSettings, row.HeadNo)</td></tr>
+<tr><td>52</td><td>local-declaration</td><td>지역 변수를 선언합니다: var axis = MotionEncoderAxis(_manualScannerOptionSettings, row.HeadNo);</td></tr>
+<tr><td>52</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: axis = MotionEncoderAxis(_manualScannerOptionSettings, row.HeadNo)</td></tr>
+<tr><td>54</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: row.Axes.FirstOrDefault(a =&gt; a.AxisRole is &quot;X&quot; or &quot;Y&quot; &amp;&amp; axis.Equals(a.AxisReference, StringComparison.OrdinalIgnoreCase))</td></tr>
+<tr><td>54</td><td>local-declaration</td><td>지역 변수를 선언합니다: var scanner = row.Axes.FirstOrDefault(a =&gt; a.AxisRole is &quot;X&quot; or &quot;Y&quot; &amp;&amp; axis.Equals(a.AxisReference, StringComparison.OrdinalIgnoreCase));</td></tr>
+<tr><td>54</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: scanner = row.Axes.FirstOrDefault(a =&gt; a.AxisRole is &quot;X&quot; or &quot;Y&quot; &amp;&amp; axis.Equals(a.AxisReference, StringComparison.OrdinalIgnoreCase))</td></tr>
+<tr><td>55</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: axis.Equals(a.AxisReference, StringComparison.OrdinalIgnoreCase)</td></tr>
+<tr><td>56</td><td>local-declaration</td><td>지역 변수를 선언합니다: var value = scanner?.AuxFeedback ?? &quot;-&quot;;</td></tr>
+<tr><td>56</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: value = scanner?.AuxFeedback ?? &quot;-&quot;</td></tr>
+<tr><td>57</td><td>if</td><td>조건에 따라 분기합니다: if (axis.Length &gt; 0 &amp;&amp; row.XAxis is { } x &amp;&amp; (scanner is null || verified?.Any(t =&gt; t.Head == row.HeadNo) == true))</td></tr>
+<tr><td>58</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: .Any(t =&gt; t.Head == row.HeadNo)</td></tr>
+<tr><td>60</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _manager.automation.StatusSnapshots.GetAuxiliaryFeedback(axis, x.AutomationNo)</td></tr>
+<tr><td>60</td><td>local-declaration</td><td>지역 변수를 선언합니다: var sample = _manager.automation.StatusSnapshots.GetAuxiliaryFeedback(axis, x.AutomationNo);</td></tr>
+<tr><td>60</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: sample = _manager.automation.StatusSnapshots.GetAuxiliaryFeedback(axis, x.AutomationNo)</td></tr>
+<tr><td>61</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: sample.IsFresh(TimeSpan.FromSeconds(5))</td></tr>
+<tr><td>61</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(5)</td></tr>
+<tr><td>61</td><td>if</td><td>조건에 따라 분기합니다: if (sample.IsFresh(TimeSpan.FromSeconds(5)) &amp;&amp; sample.Value is { } feedback)</td></tr>
+<tr><td>62</td><td>assignment</td><td>값을 대상에 대입합니다: value = feedback.Position.ToString(&quot;F3&quot;, CultureInfo.InvariantCulture)</td></tr>
+<tr><td>62</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: feedback.Position.ToString(&quot;F3&quot;, CultureInfo.InvariantCulture)</td></tr>
+<tr><td>64</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: row.SetMotionAux(axis, value)</td></tr>
+<tr><td>68</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CanStartMotionAuxZero()</td></tr>
+<tr><td>68</td><td>local-declaration</td><td>지역 변수를 선언합니다: var enabled = CanStartMotionAuxZero();</td></tr>
+<tr><td>68</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: enabled = CanStartMotionAuxZero()</td></tr>
+<tr><td>69</td><td>if</td><td>조건에 따라 분기합니다: if (_motionAuxEnabled == enabled)</td></tr>
+<tr><td>70</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
+<tr><td>71</td><td>assignment</td><td>값을 대상에 대입합니다: _motionAuxEnabled = enabled</td></tr>
+<tr><td>72</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: .NotifyCanExecuteChanged()</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;RefreshMotionAux&quot;]
+ N0[&quot;L48 if&quot;]
+ M --&gt;|포함| N0
+ N1[&quot;L50 foreach&quot;]
+ N0 --&gt;|포함| N1
+ N2[&quot;L57 if&quot;]
+ N1 --&gt;|포함| N2
+ N3[&quot;L61 if&quot;]
+ N2 --&gt;|포함| N3
+ N4[&quot;L69 if&quot;]
+ M --&gt;|포함| N4</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L75">MethodDeclaration <code>GetMotionAuxTargets</code> · L75–98</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L75-L98">Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:75–98</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.UI.Menu.Menus.CMenuManual.AuxTarget[] Drilling.UI.Menu.Menus.CMenuManual.GetMotionAuxTargets(object?, System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Managers.ST_SYSTEM_PARAMETER&gt;)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.UI.Menu.Menus.CMenuManual.AuxTarget[]</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:234:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>parameter</td><td>object?</td><td>None</td><td>False /</td></tr>
+<tr><td>options</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Managers.ST_SYSTEM_PARAMETER&gt;</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L118-L118">Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:118–118</a></td><td>GetMotionAuxTargets</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L140-L140">Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:140–140</a></td><td>GetMotionAuxTargets</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L141-L141">Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:141–141</a></td><td>GetMotionAuxTargets</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>80</td><td>ManualControllerHeads.Contains</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;Drilling.UI.Menu.Menus.ST_MANUAL_CONTROLLER_HEAD&gt;.Contains&lt;Drilling.UI.Menu.Menus.ST_MANUAL_CONTROLLER_HEAD&gt;(Drilling.UI.Menu.Menus.ST_MANUAL_CONTROLLER_HEAD)</td></tr>
+<tr><td>81</td><td>new InvalidOperationException</td><td>resolved</td><td>System.InvalidOperationException.InvalidOperationException(string?)</td></tr>
+<tr><td>84</td><td>CScannerStatusSnapshotReader.BuildEnabledHeadNumbers</td><td>resolved</td><td>System.Collections.Generic.IReadOnlyList&lt;int&gt; Drilling.UI.Menu.Menus.CScannerStatusSnapshotReader.BuildEnabledHeadNumbers(System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Managers.ST_SYSTEM_PARAMETER&gt;, int) · Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:126</td></tr>
+<tr><td>85</td><td>rows.Select(row =&gt; { var head = row.HeadNo; var axis = MotionEncoderAxis(options, head); var controller = ReadManualHeadAutomationNo(options, head); var task = ReadManualHeadAutomationTaskNo(options, head); if (!_selectedManualHeadNos.Contains(head) || !enabled.Contains(head) || !Regex.IsMatch(axis, @&quot;\A[A-Za-z][A-Za-z0-9_]*\z&quot;) || controller &lt; 0) …</td><td>resolved</td><td>Drilling.UI.Menu.Menus.CMenuManual.AuxTarget[] System.Collections.Generic.IEnumerable&lt;Drilling.UI.Menu.Menus.CMenuManual.AuxTarget&gt;.ToArray&lt;Drilling.UI.Menu.Menus.CMenuManual.AuxTarget&gt;()</td></tr>
+<tr><td>85</td><td>rows.Select</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;Drilling.UI.Menu.Menus.CMenuManual.AuxTarget&gt; System.Collections.Generic.IEnumerable&lt;Drilling.UI.Menu.Menus.ST_MANUAL_CONTROLLER_HEAD&gt;.Select&lt;Drilling.UI.Menu.Menus.ST_MANUAL_CONTROLLER_HEAD, Drilling.UI.Menu.Menus.CMenuManual.AuxTarget&gt;(System.Func&lt;Drilling.UI.Menu.Menus.ST_MANUAL_CONTROLLER_HEAD, Drilling.UI.Menu.Menus.CMenuManual.AuxTarget&gt;)</td></tr>
+<tr><td>88</td><td>MotionEncoderAxis</td><td>resolved</td><td>string Drilling.UI.Menu.Menus.CMenuManual.MotionEncoderAxis(System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Managers.ST_SYSTEM_PARAMETER&gt;, int) · Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:37</td></tr>
+<tr><td>89</td><td>ReadManualHeadAutomationNo</td><td>resolved</td><td>int Drilling.UI.Menu.Menus.CMenuManual.ReadManualHeadAutomationNo(System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Managers.ST_SYSTEM_PARAMETER&gt;, int) · Drilling.UI/Menu/Menus/CMenuManual.cs:1484</td></tr>
+<tr><td>90</td><td>ReadManualHeadAutomationTaskNo</td><td>resolved</td><td>int Drilling.UI.Menu.Menus.CMenuManual.ReadManualHeadAutomationTaskNo(System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Managers.ST_SYSTEM_PARAMETER&gt;, int) · Drilling.UI/Menu/Menus/CMenuManual.cs:1489</td></tr>
+<tr><td>91</td><td>_selectedManualHeadNos.Contains</td><td>resolved</td><td>bool System.Collections.Generic.HashSet&lt;int&gt;.Contains(int)</td></tr>
+<tr><td>91</td><td>enabled.Contains</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;int&gt;.Contains&lt;int&gt;(int)</td></tr>
+<tr><td>92</td><td>Regex.IsMatch</td><td>resolved</td><td>bool System.Text.RegularExpressions.Regex.IsMatch(string, string)</td></tr>
+<tr><td>93</td><td>new InvalidOperationException</td><td>resolved</td><td>System.InvalidOperationException.InvalidOperationException(string?)</td></tr>
+<tr><td>94</td><td>_manager.automation.IsSimul</td><td>resolved</td><td>bool Drilling.Common.Automation.CAutomationManager.IsSimul(int) · Drilling.Common/Automation/CAutomationManager.cs:63</td></tr>
+<tr><td>94</td><td>_manager.automation.IsConnect</td><td>resolved</td><td>bool Drilling.Common.Automation.CAutomationManager.IsConnect(int) · Drilling.Common/Automation/CAutomationManager.cs:58</td></tr>
+<tr><td>95</td><td>new InvalidOperationException</td><td>resolved</td><td>System.InvalidOperationException.InvalidOperationException(string?)</td></tr>
+<tr><td>96</td><td>new AuxTarget</td><td>resolved</td><td>Drilling.UI.Menu.Menus.CMenuManual.AuxTarget.AuxTarget(int, Drilling.Common.Automation.ST_MOF_ZERO_TARGET) · Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:12</td></tr>
+<tr><td>96</td><td>new</td><td>resolved</td><td>Drilling.Common.Automation.ST_MOF_ZERO_TARGET.ST_MOF_ZERO_TARGET(int, int, string) · Drilling.Common/Automation/CAutomationManager.cs:1478</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>77</td><td>local-declaration</td><td>지역 변수를 선언합니다: IReadOnlyList&lt;ST_MANUAL_CONTROLLER_HEAD&gt; rows = parameter switch { &quot;ALL&quot; =&gt; ManualControllerHeads, ST_MANUAL_CONTROLLER_HEAD row when ManualControllerHeads.Contains(row) =&gt; [row], _ =&gt; throw new InvalidOperationException(&quot;표에서 대상 H</td></tr>
+<tr><td>77</td><td>switch-expression</td><td>값별 결과식을 선택합니다: parameter switch { &quot;ALL&quot; =&gt; ManualControllerHeads, ST_MANUAL_CONTROLLER_HEAD row when ManualControllerHeads.Contains(row) =&gt; [row], _ =&gt; throw new InvalidOperationException(&quot;표에서 대상 HEAD를 다시 선택해 주세요.&quot;) }</td></tr>
+<tr><td>77</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: rows = parameter switch { &quot;ALL&quot; =&gt; ManualControllerHeads, ST_MANUAL_CONTROLLER_HEAD row when ManualControllerHeads.Contains(row) =&gt; [row], _ =&gt; throw new InvalidOperationException(&quot;표에서 대상 HEAD를 다시 선택해 주세요.&quot;) }</td></tr>
+<tr><td>80</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ManualControllerHeads.Contains(row)</td></tr>
+<tr><td>81</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException(&quot;표에서 대상 HEAD를 다시 선택해 주세요.&quot;)</td></tr>
+<tr><td>81</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidOperationException(&quot;표에서 대상 HEAD를 다시 선택해 주세요.&quot;)</td></tr>
+<tr><td>84</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CScannerStatusSnapshotReader.BuildEnabledHeadNumbers(options)</td></tr>
+<tr><td>84</td><td>local-declaration</td><td>지역 변수를 선언합니다: var enabled = CScannerStatusSnapshotReader.BuildEnabledHeadNumbers(options);</td></tr>
+<tr><td>84</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: enabled = CScannerStatusSnapshotReader.BuildEnabledHeadNumbers(options)</td></tr>
+<tr><td>85</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Select(row =&gt; { var head = row.HeadNo; var axis = MotionEncoderAxis(options, head); var controller = ReadManualHeadAutomationNo(options, head); var task = ReadManualHeadAutomationTaskNo(options, head); if (!_selecte…</td></tr>
+<tr><td>85</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Select(row =&gt; { var head = row.HeadNo; var axis = MotionEncoderAxis(options, head); var controller = ReadManualHeadAutomationNo(options, head); var task = ReadManualHeadAutomationTaskNo(options, head); if (!_selecte…</td></tr>
+<tr><td>85</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return rows.Select(row =&gt; { var head = row.HeadNo; var axis = MotionEncoderAxis(options, head); var controller = ReadManualHeadAutomationNo(options, head); var task = ReadManualHeadAutomationTaskNo(options, head); if (!_selectedMa</td></tr>
+<tr><td>87</td><td>local-declaration</td><td>지역 변수를 선언합니다: var head = row.HeadNo;</td></tr>
+<tr><td>87</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: head = row.HeadNo</td></tr>
+<tr><td>88</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: MotionEncoderAxis(options, head)</td></tr>
+<tr><td>88</td><td>local-declaration</td><td>지역 변수를 선언합니다: var axis = MotionEncoderAxis(options, head);</td></tr>
+<tr><td>88</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: axis = MotionEncoderAxis(options, head)</td></tr>
+<tr><td>89</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ReadManualHeadAutomationNo(options, head)</td></tr>
+<tr><td>89</td><td>local-declaration</td><td>지역 변수를 선언합니다: var controller = ReadManualHeadAutomationNo(options, head);</td></tr>
+<tr><td>89</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: controller = ReadManualHeadAutomationNo(options, head)</td></tr>
+<tr><td>90</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ReadManualHeadAutomationTaskNo(options, head)</td></tr>
+<tr><td>90</td><td>local-declaration</td><td>지역 변수를 선언합니다: var task = ReadManualHeadAutomationTaskNo(options, head);</td></tr>
+<tr><td>90</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: task = ReadManualHeadAutomationTaskNo(options, head)</td></tr>
+<tr><td>91</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _selectedManualHeadNos.Contains(head)</td></tr>
+<tr><td>91</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: enabled.Contains(head)</td></tr>
+<tr><td>91</td><td>if</td><td>조건에 따라 분기합니다: if (!_selectedManualHeadNos.Contains(head) || !enabled.Contains(head) || !Regex.IsMatch(axis, @&quot;\A[A-Za-z][A-Za-z0-9_]*\z&quot;) || controller &lt; 0)</td></tr>
+<tr><td>92</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Regex.IsMatch(axis, @&quot;\A[A-Za-z][A-Za-z0-9_]*\z&quot;)</td></tr>
+<tr><td>93</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($&quot;HEAD {head:00}의 사용 여부와 엔코더 축 설정을 확인해 주세요.&quot;)</td></tr>
+<tr><td>93</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidOperationException($&quot;HEAD {head:00}의 사용 여부와 엔코더 축 설정을 확인해 주세요.&quot;);</td></tr>
+<tr><td>94</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _manager.automation.IsSimul(controller)</td></tr>
+<tr><td>94</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _manager.automation.IsConnect(controller)</td></tr>
+<tr><td>94</td><td>if</td><td>조건에 따라 분기합니다: if (!_manager.automation.IsSimul(controller) &amp;&amp; !_manager.automation.IsConnect(controller))</td></tr>
+<tr><td>95</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($&quot;HEAD {head:00} · {axis} Automation {controller + 1} OFFLINE&quot;)</td></tr>
+<tr><td>95</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidOperationException($&quot;HEAD {head:00} · {axis} Automation {controller + 1} OFFLINE&quot;);</td></tr>
+<tr><td>96</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new AuxTarget(head, new(controller, task, axis))</td></tr>
+<tr><td>96</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(controller, task, axis)</td></tr>
+<tr><td>96</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return new AuxTarget(head, new(controller, task, axis));</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;GetMotionAuxTargets&quot;]
+ N0[&quot;L77 switch-expression&quot;]
+ M --&gt;|포함| N0
+ N1[&quot;L91 if&quot;]
+ M --&gt;|포함| N1
+ N2[&quot;L94 if&quot;]
+ M --&gt;|포함| N2</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L100">MethodDeclaration <code>RefreshMotionAuxCommands</code> · L100–107</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L100-L107">Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:100–107</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CMenuManual.RefreshMotionAuxCommands(Drilling.UI.Menu.Menus.CMenuManual.AuxTarget[]?)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:234:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>verified</td><td>Drilling.UI.Menu.Menus.CMenuManual.AuxTarget[]?</td><td>None</td><td>True / null</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L156-L156">Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:156–156</a></td><td>RefreshMotionAuxCommands</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L171-L171">Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:171–171</a></td><td>RefreshMotionAuxCommands</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>102</td><td>SelectHeadCommand.NotifyCanExecuteChanged</td><td>resolved</td><td>void Drilling.UI.Menu.CButtonCommand.NotifyCanExecuteChanged() · Drilling.UI/Menu/CButtonCommand.cs:24</td></tr>
+<tr><td>103</td><td>SelectManualHeadsCommand.NotifyCanExecuteChanged</td><td>resolved</td><td>void Drilling.UI.Menu.CButtonCommand.NotifyCanExecuteChanged() · Drilling.UI/Menu/CButtonCommand.cs:24</td></tr>
+<tr><td>104</td><td>SelectManualControlTabCommand.NotifyCanExecuteChanged</td><td>resolved</td><td>void Drilling.UI.Menu.CButtonCommand.NotifyCanExecuteChanged() · Drilling.UI/Menu/CButtonCommand.cs:24</td></tr>
+<tr><td>105</td><td>SelectManualWorkspaceCommand.NotifyCanExecuteChanged</td><td>resolved</td><td>void Drilling.UI.Menu.CButtonCommand.NotifyCanExecuteChanged() · Drilling.UI/Menu/CButtonCommand.cs:24</td></tr>
+<tr><td>106</td><td>RefreshMotionAux</td><td>resolved</td><td>void Drilling.UI.Menu.Menus.CMenuManual.RefreshMotionAux(Drilling.UI.Menu.Menus.CMenuManual.AuxTarget[]?) · Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:46</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>102</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SelectHeadCommand.NotifyCanExecuteChanged()</td></tr>
+<tr><td>103</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SelectManualHeadsCommand.NotifyCanExecuteChanged()</td></tr>
+<tr><td>104</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SelectManualControlTabCommand.NotifyCanExecuteChanged()</td></tr>
+<tr><td>105</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SelectManualWorkspaceCommand.NotifyCanExecuteChanged()</td></tr>
+<tr><td>106</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshMotionAux(verified)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L109">MethodDeclaration <code>RunMotionAuxZero</code> · L109–186</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L109-L186">Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:109–186</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuManual.RunMotionAuxZero(object?)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, async</td></tr>
+<tr><td>반환/값 타입</td><td>System.Threading.Tasks.Task</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:234:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>parameter</td><td>object?</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L33-L33">Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:33–33</a></td><td>RunMotionAuxZero</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>114</td><td>CanStartMotionAuxZero</td><td>resolved</td><td>bool Drilling.UI.Menu.Menus.CMenuManual.CanStartMotionAuxZero() · Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:40</td></tr>
+<tr><td>114</td><td>TryBlockManualAutomationCommand</td><td>resolved</td><td>bool Drilling.UI.Menu.Menus.CMenuManual.TryBlockManualAutomationCommand(string) · Drilling.UI/Menu/Menus/CMenuManual.cs:1298</td></tr>
+<tr><td>118</td><td>GetMotionAuxTargets</td><td>resolved</td><td>Drilling.UI.Menu.Menus.CMenuManual.AuxTarget[] Drilling.UI.Menu.Menus.CMenuManual.GetMotionAuxTargets(object?, System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Managers.ST_SYSTEM_PARAMETER&gt;) · Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:75</td></tr>
+<tr><td>119</td><td>string.Join</td><td>resolved</td><td>string string.Join(string?, System.Collections.Generic.IEnumerable&lt;string?&gt;)</td></tr>
+<tr><td>119</td><td>requested.Select</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;string&gt; System.Collections.Generic.IEnumerable&lt;Drilling.UI.Menu.Menus.CMenuManual.AuxTarget&gt;.Select&lt;Drilling.UI.Menu.Menus.CMenuManual.AuxTarget, string&gt;(System.Func&lt;Drilling.UI.Menu.Menus.CMenuManual.AuxTarget, string&gt;)</td></tr>
+<tr><td>124</td><td>CRecipeConfirmDialog.ShowConfirmation</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>131</td><td>RefreshMotionAux</td><td>resolved</td><td>void Drilling.UI.Menu.Menus.CMenuManual.RefreshMotionAux(Drilling.UI.Menu.Menus.CMenuManual.AuxTarget[]?) · Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:46</td></tr>
+<tr><td>134</td><td>CanStartMotionAuxZero</td><td>resolved</td><td>bool Drilling.UI.Menu.Menus.CMenuManual.CanStartMotionAuxZero() · Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:40</td></tr>
+<tr><td>135</td><td>new InvalidOperationException</td><td>resolved</td><td>System.InvalidOperationException.InvalidOperationException(string?)</td></tr>
+<tr><td>136</td><td>TryBlockManualAutomationCommand</td><td>resolved</td><td>bool Drilling.UI.Menu.Menus.CMenuManual.TryBlockManualAutomationCommand(string) · Drilling.UI/Menu/Menus/CMenuManual.cs:1298</td></tr>
+<tr><td>139</td><td>_manager.Setting</td><td>resolved</td><td>Drilling.Common.Managers.CSettingManager Drilling.Common.Managers.CManager.Setting() · Drilling.Common/Managers/CManager.cs:336</td></tr>
+<tr><td>140</td><td>GetMotionAuxTargets</td><td>resolved</td><td>Drilling.UI.Menu.Menus.CMenuManual.AuxTarget[] Drilling.UI.Menu.Menus.CMenuManual.GetMotionAuxTargets(object?, System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Managers.ST_SYSTEM_PARAMETER&gt;) · Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:75</td></tr>
+<tr><td>140</td><td>settings.LoadSection</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>141</td><td>GetMotionAuxTargets</td><td>resolved</td><td>Drilling.UI.Menu.Menus.CMenuManual.AuxTarget[] Drilling.UI.Menu.Menus.CMenuManual.GetMotionAuxTargets(object?, System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Managers.ST_SYSTEM_PARAMETER&gt;) · Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:75</td></tr>
+<tr><td>141</td><td>settings.ReadPersistedSection</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>142</td><td>requested.SequenceEqual</td><td>resolved</td><td>bool System.ReadOnlySpan&lt;Drilling.UI.Menu.Menus.CMenuManual.AuxTarget&gt;.SequenceEqual&lt;Drilling.UI.Menu.Menus.CMenuManual.AuxTarget&gt;(System.ReadOnlySpan&lt;Drilling.UI.Menu.Menus.CMenuManual.AuxTarget&gt;)</td></tr>
+<tr><td>142</td><td>requested.SequenceEqual</td><td>resolved</td><td>bool System.ReadOnlySpan&lt;Drilling.UI.Menu.Menus.CMenuManual.AuxTarget&gt;.SequenceEqual&lt;Drilling.UI.Menu.Menus.CMenuManual.AuxTarget&gt;(System.ReadOnlySpan&lt;Drilling.UI.Menu.Menus.CMenuManual.AuxTarget&gt;)</td></tr>
+<tr><td>143</td><td>new InvalidOperationException</td><td>resolved</td><td>System.InvalidOperationException.InvalidOperationException(string?)</td></tr>
+<tr><td>145</td><td>CancellationTokenSource.CreateLinkedTokenSource</td><td>resolved</td><td>System.Threading.CancellationTokenSource System.Threading.CancellationTokenSource.CreateLinkedTokenSource(System.Threading.CancellationToken)</td></tr>
+<tr><td>146</td><td>requested.DistinctBy(t =&gt; (t.Encoder.Controller, t.Encoder.Axis.ToUpperInvariant())).ToArray</td><td>resolved</td><td>Drilling.UI.Menu.Menus.CMenuManual.AuxTarget[] System.Collections.Generic.IEnumerable&lt;Drilling.UI.Menu.Menus.CMenuManual.AuxTarget&gt;.ToArray&lt;Drilling.UI.Menu.Menus.CMenuManual.AuxTarget&gt;()</td></tr>
+<tr><td>146</td><td>requested.DistinctBy</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;Drilling.UI.Menu.Menus.CMenuManual.AuxTarget&gt; System.Collections.Generic.IEnumerable&lt;Drilling.UI.Menu.Menus.CMenuManual.AuxTarget&gt;.DistinctBy&lt;Drilling.UI.Menu.Menus.CMenuManual.AuxTarget, (int Controller, string)&gt;(System.Func&lt;Drilling.UI.Menu.Menus.CMenuManual.AuxTarget, (int Controller, string)&gt;)</td></tr>
+<tr><td>146</td><td>t.Encoder.Axis.ToUpperInvariant</td><td>resolved</td><td>string string.ToUpperInvariant()</td></tr>
+<tr><td>147</td><td>new CMotionAuxZeroProgressDialog</td><td>resolved</td><td>Drilling.UI.Popup.CMotionAuxZeroProgressDialog.CMotionAuxZeroProgressDialog(string, int) · Drilling.UI/Popup/CMotionAuxZeroProgressDialog.xaml.cs:11</td></tr>
+<tr><td>151</td><td>new AuxProgress</td><td>resolved</td><td>Drilling.UI.Menu.Menus.CMenuManual.AuxProgress.AuxProgress(Drilling.UI.Popup.CMotionAuxZeroProgressDialog, Drilling.UI.Menu.Menus.CMenuManual.AuxTarget[]) · Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:17</td></tr>
+<tr><td>156</td><td>RefreshMotionAuxCommands</td><td>resolved</td><td>void Drilling.UI.Menu.Menus.CMenuManual.RefreshMotionAuxCommands(Drilling.UI.Menu.Menus.CMenuManual.AuxTarget[]?) · Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:100</td></tr>
+<tr><td>157</td><td>_setStatusMessage</td><td>resolved · 동적 구현 선택 가능</td><td>void System.Action&lt;string&gt;.Invoke(string)</td></tr>
+<tr><td>159</td><td>dialog.Show</td><td>unresolved</td><td>None</td></tr>
+<tr><td>160</td><td>Dispatcher.Yield</td><td>unresolved</td><td>None</td></tr>
+<tr><td>161</td><td>_manager.automation.ZeroMofFeedbackIfNeeded</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.Common.Automation.CAutomationManager.ZeroMofFeedbackIfNeeded(System.Collections.Generic.IEnumerable&lt;Drilling.Common.Automation.ST_MOF_ZERO_TARGET&gt;, System.Threading.CancellationToken, System.IProgress&lt;Drilling.Common.Automation.ST_MOF_ZERO_PROGRESS&gt;?) · Drilling.Common/Automation/CAutomationManager.cs:1163</td></tr>
+<tr><td>161</td><td>axes.Select</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;Drilling.Common.Automation.ST_MOF_ZERO_TARGET&gt; System.Collections.Generic.IEnumerable&lt;Drilling.UI.Menu.Menus.CMenuManual.AuxTarget&gt;.Select&lt;Drilling.UI.Menu.Menus.CMenuManual.AuxTarget, Drilling.Common.Automation.ST_MOF_ZERO_TARGET&gt;(System.Func&lt;Drilling.UI.Menu.Menus.CMenuManual.AuxTarget, Drilling.Common.Automation.ST_MOF_ZERO_TARGET&gt;)</td></tr>
+<tr><td>163</td><td>Dispatcher.Yield</td><td>unresolved</td><td>None</td></tr>
+<tr><td>164</td><td>run.Token.ThrowIfCancellationRequested</td><td>resolved</td><td>void System.Threading.CancellationToken.ThrowIfCancellationRequested()</td></tr>
+<tr><td>170</td><td>dialog.Finish</td><td>resolved</td><td>void Drilling.UI.Popup.CMotionAuxZeroProgressDialog.Finish() · Drilling.UI/Popup/CMotionAuxZeroProgressDialog.xaml.cs:35</td></tr>
+<tr><td>171</td><td>RefreshMotionAuxCommands</td><td>resolved</td><td>void Drilling.UI.Menu.Menus.CMenuManual.RefreshMotionAuxCommands(Drilling.UI.Menu.Menus.CMenuManual.AuxTarget[]?) · Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:100</td></tr>
+<tr><td>174</td><td>_setStatusMessage</td><td>resolved · 동적 구현 선택 가능</td><td>void System.Action&lt;string&gt;.Invoke(string)</td></tr>
+<tr><td>175</td><td>CRecipeConfirmDialog.ShowCompletion</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>179</td><td>_setStatusMessage</td><td>resolved · 동적 구현 선택 가능</td><td>void System.Action&lt;string&gt;.Invoke(string)</td></tr>
+<tr><td>183</td><td>_setStatusMessage</td><td>resolved · 동적 구현 선택 가능</td><td>void System.Action&lt;string&gt;.Invoke(string)</td></tr>
+<tr><td>184</td><td>CRecipeConfirmDialog.ShowWarning</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>184</td><td>$&quot;{error.Message}\n\n{targets}&quot;.Trim</td><td>resolved</td><td>string string.Trim()</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>111</td><td>local-declaration</td><td>지역 변수를 선언합니다: string targets = &quot;&quot;;</td></tr>
+<tr><td>111</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: targets = &quot;&quot;</td></tr>
+<tr><td>112</td><td>try</td><td>예외 처리 범위입니다: try</td></tr>
+<tr><td>114</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CanStartMotionAuxZero()</td></tr>
+<tr><td>114</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: TryBlockManualAutomationCommand(&quot;AUX_ZERO_SET&quot;)</td></tr>
+<tr><td>114</td><td>if</td><td>조건에 따라 분기합니다: if (!CanStartMotionAuxZero() || TryBlockManualAutomationCommand(&quot;AUX_ZERO_SET&quot;))</td></tr>
+<tr><td>115</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
+<tr><td>118</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: GetMotionAuxTargets(parameter, _manualScannerOptionSettings)</td></tr>
+<tr><td>118</td><td>local-declaration</td><td>지역 변수를 선언합니다: var requested = GetMotionAuxTargets(parameter, _manualScannerOptionSettings);</td></tr>
+<tr><td>118</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: requested = GetMotionAuxTargets(parameter, _manualScannerOptionSettings)</td></tr>
+<tr><td>119</td><td>assignment</td><td>값을 대상에 대입합니다: targets = string.Join(&quot;\n&quot;, requested.Select(item =&gt; item.Label))</td></tr>
+<tr><td>119</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(&quot;\n&quot;, requested.Select(item =&gt; item.Label))</td></tr>
+<tr><td>119</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: requested.Select(item =&gt; item.Label)</td></tr>
+<tr><td>120</td><td>local-declaration</td><td>지역 변수를 선언합니다: var generation = MotionSession.Generation;</td></tr>
+<tr><td>120</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: generation = MotionSession.Generation</td></tr>
+<tr><td>121</td><td>assignment</td><td>값을 대상에 대입합니다: IsMotionConfirmationOpen = true</td></tr>
+<tr><td>122</td><td>try</td><td>예외 처리 범위입니다: try</td></tr>
+<tr><td>124</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowConfirmation(&quot;AUX ZERO SET&quot;, $&quot;{targets}\n\n위 {requested.Length}개 HEAD의 AUX 피드백을 0으로 설정하시겠습니까?&quot;, &quot;확인&quot;)</td></tr>
+<tr><td>124</td><td>if</td><td>조건에 따라 분기합니다: if (!CRecipeConfirmDialog.ShowConfirmation(&quot;AUX ZERO SET&quot;, $&quot;{targets}\n\n위 {requested.Length}개 HEAD의 AUX 피드백을 0으로 설정하시겠습니까?&quot;, &quot;확인&quot;))</td></tr>
+<tr><td>126</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
+<tr><td>128</td><td>finally</td><td>종료 정리 구간입니다: finally</td></tr>
+<tr><td>130</td><td>assignment</td><td>값을 대상에 대입합니다: IsMotionConfirmationOpen = false</td></tr>
+<tr><td>131</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshMotionAux()</td></tr>
+<tr><td>134</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CanStartMotionAuxZero()</td></tr>
+<tr><td>134</td><td>if</td><td>조건에 따라 분기합니다: if (!CanStartMotionAuxZero() || generation != MotionSession.Generation)</td></tr>
+<tr><td>135</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException(&quot;동작 상태가 변경되었습니다. 대상을 다시 확인해 주세요.&quot;)</td></tr>
+<tr><td>135</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidOperationException(&quot;동작 상태가 변경되었습니다. 대상을 다시 확인해 주세요.&quot;);</td></tr>
+<tr><td>136</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: TryBlockManualAutomationCommand(&quot;AUX_ZERO_SET&quot;)</td></tr>
+<tr><td>136</td><td>if</td><td>조건에 따라 분기합니다: if (TryBlockManualAutomationCommand(&quot;AUX_ZERO_SET&quot;))</td></tr>
+<tr><td>137</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
+<tr><td>139</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _manager.Setting()</td></tr>
+<tr><td>139</td><td>local-declaration</td><td>지역 변수를 선언합니다: var settings = _manager.Setting();</td></tr>
+<tr><td>139</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: settings = _manager.Setting()</td></tr>
+<tr><td>140</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: GetMotionAuxTargets(parameter, settings.LoadSection(EN_SETTING_TAB.Option))</td></tr>
+<tr><td>140</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: settings.LoadSection(EN_SETTING_TAB.Option)</td></tr>
+<tr><td>140</td><td>local-declaration</td><td>지역 변수를 선언합니다: var current = GetMotionAuxTargets(parameter, settings.LoadSection(EN_SETTING_TAB.Option));</td></tr>
+<tr><td>140</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: current = GetMotionAuxTargets(parameter, settings.LoadSection(EN_SETTING_TAB.Option))</td></tr>
+<tr><td>141</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: GetMotionAuxTargets(parameter, settings.ReadPersistedSection(EN_SETTING_TAB.Option))</td></tr>
+<tr><td>141</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: settings.ReadPersistedSection(EN_SETTING_TAB.Option)</td></tr>
+<tr><td>141</td><td>local-declaration</td><td>지역 변수를 선언합니다: var saved = GetMotionAuxTargets(parameter, settings.ReadPersistedSection(EN_SETTING_TAB.Option));</td></tr>
+<tr><td>141</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: saved = GetMotionAuxTargets(parameter, settings.ReadPersistedSection(EN_SETTING_TAB.Option))</td></tr>
+<tr><td>142</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: requested.SequenceEqual(current)</td></tr>
+<tr><td>142</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: requested.SequenceEqual(saved)</td></tr>
+<tr><td>142</td><td>if</td><td>조건에 따라 분기합니다: if (!requested.SequenceEqual(current) || !requested.SequenceEqual(saved))</td></tr>
+<tr><td>143</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException(&quot;확인한 HEAD 또는 축 설정이 변경되었습니다. 화면을 다시 확인해 주세요.&quot;)</td></tr>
+<tr><td>143</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidOperationException(&quot;확인한 HEAD 또는 축 설정이 변경되었습니다. 화면을 다시 확인해 주세요.&quot;);</td></tr>
+<tr><td>145</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CancellationTokenSource.CreateLinkedTokenSource(_menuLifetimeCancellation.Token)</td></tr>
+<tr><td>145</td><td>using-declaration</td><td>정리할 자원을 선언합니다: using var run = CancellationTokenSource.CreateLinkedTokenSource(_menuLifetimeCancellation.Token);</td></tr>
+<tr><td>145</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: run = CancellationTokenSource.CreateLinkedTokenSource(_menuLifetimeCancellation.Token)</td></tr>
+<tr><td>146</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: requested.DistinctBy(t =&gt; (t.Encoder.Controller, t.Encoder.Axis.ToUpperInvariant())).ToArray()</td></tr>
+<tr><td>146</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: requested.DistinctBy(t =&gt; (t.Encoder.Controller, t.Encoder.Axis.ToUpperInvariant()))</td></tr>
+<tr><td>146</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: t.Encoder.Axis.ToUpperInvariant()</td></tr>
+<tr><td>146</td><td>local-declaration</td><td>지역 변수를 선언합니다: var axes = requested.DistinctBy(t =&gt; (t.Encoder.Controller, t.Encoder.Axis.ToUpperInvariant())).ToArray();</td></tr>
+<tr><td>146</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: axes = requested.DistinctBy(t =&gt; (t.Encoder.Controller, t.Encoder.Axis.ToUpperInvariant())).ToArray()</td></tr>
+<tr><td>147</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CMotionAuxZeroProgressDialog(axes[0].Label, axes.Length) { Owner = System.Windows.Application.Current.MainWindow }</td></tr>
+<tr><td>147</td><td>local-declaration</td><td>지역 변수를 선언합니다: var dialog = new CMotionAuxZeroProgressDialog(axes[0].Label, axes.Length) { Owner = System.Windows.Application.Current.MainWindow };</td></tr>
+<tr><td>147</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: dialog = new CMotionAuxZeroProgressDialog(axes[0].Label, axes.Length) { Owner = System.Windows.Application.Current.MainWindow }</td></tr>
+<tr><td>149</td><td>assignment</td><td>값을 대상에 대입합니다: Owner = System.Windows.Application.Current.MainWindow</td></tr>
+<tr><td>151</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new AuxProgress(dialog, axes)</td></tr>
+<tr><td>151</td><td>local-declaration</td><td>지역 변수를 선언합니다: var progress = new AuxProgress(dialog, axes);</td></tr>
+<tr><td>151</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: progress = new AuxProgress(dialog, axes)</td></tr>
+<tr><td>152</td><td>local-declaration</td><td>지역 변수를 선언합니다: AuxTarget[]? verified = null;</td></tr>
+<tr><td>152</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: verified = null</td></tr>
+<tr><td>153</td><td>assignment</td><td>값을 대상에 대입합니다: _motionAuxZeroRun = run</td></tr>
+<tr><td>154</td><td>try</td><td>예외 처리 범위입니다: try</td></tr>
+<tr><td>156</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshMotionAuxCommands()</td></tr>
+<tr><td>157</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage($&quot;AUX ZERO SET 진행 중 · {requested.Length} HEAD&quot;)</td></tr>
+<tr><td>159</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.Show()</td></tr>
+<tr><td>160</td><td>await</td><td>비동기 완료를 기다립니다: await Dispatcher.Yield(DispatcherPriority.Loaded)</td></tr>
+<tr><td>160</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Dispatcher.Yield(DispatcherPriority.Loaded)</td></tr>
+<tr><td>161</td><td>await</td><td>비동기 완료를 기다립니다: await _manager.automation.ZeroMofFeedbackIfNeeded(axes.Select(item =&gt; item.Encoder), run.Token, progress)</td></tr>
+<tr><td>161</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _manager.automation.ZeroMofFeedbackIfNeeded(axes.Select(item =&gt; item.Encoder), run.Token, progress)</td></tr>
+<tr><td>161</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: axes.Select(item =&gt; item.Encoder)</td></tr>
+<tr><td>163</td><td>await</td><td>비동기 완료를 기다립니다: await Dispatcher.Yield(DispatcherPriority.Background)</td></tr>
+<tr><td>163</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Dispatcher.Yield(DispatcherPriority.Background)</td></tr>
+<tr><td>164</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: run.Token.ThrowIfCancellationRequested()</td></tr>
+<tr><td>165</td><td>assignment</td><td>값을 대상에 대입합니다: verified = requested</td></tr>
+<tr><td>167</td><td>finally</td><td>종료 정리 구간입니다: finally</td></tr>
+<tr><td>169</td><td>assignment</td><td>값을 대상에 대입합니다: _motionAuxZeroRun = null</td></tr>
+<tr><td>170</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.Finish()</td></tr>
+<tr><td>171</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshMotionAuxCommands(verified)</td></tr>
+<tr><td>174</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage($&quot;AUX ZERO SET 완료 · {requested.Length} HEAD&quot;)</td></tr>
+<tr><td>175</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowCompletion(&quot;AUX ZERO SET 완료&quot;, $&quot;{targets}\n\nAUX 피드백이 0임을 확인했습니다.&quot;)</td></tr>
+<tr><td>177</td><td>catch</td><td>지정 예외를 처리합니다: catch (OperationCanceledException)</td></tr>
+<tr><td>179</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage(&quot;AUX ZERO SET이 중지되었습니다. 각 HEAD의 AUX 값을 확인해 주세요.&quot;)</td></tr>
+<tr><td>181</td><td>catch</td><td>지정 예외를 처리합니다: catch (Exception error)</td></tr>
+<tr><td>183</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage($&quot;AUX ZERO SET 실패 · {error.Message}&quot;)</td></tr>
+<tr><td>184</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowWarning(&quot;AUX ZERO SET 실패&quot;, $&quot;{error.Message}\n\n{targets}&quot;.Trim())</td></tr>
+<tr><td>184</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: $&quot;{error.Message}\n\n{targets}&quot;.Trim()</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;RunMotionAuxZero&quot;]
+ N0[&quot;L112 try&quot;]
+ M --&gt;|포함| N0
+ N1[&quot;L114 if&quot;]
+ N0 --&gt;|포함| N1
+ N2[&quot;L122 try&quot;]
+ N0 --&gt;|포함| N2
+ N3[&quot;L124 if&quot;]
+ N2 --&gt;|포함| N3
+ N4[&quot;L128 finally&quot;]
+ N2 --&gt;|포함| N4
+ N5[&quot;L134 if&quot;]
+ N0 --&gt;|포함| N5
+ N6[&quot;L136 if&quot;]
+ N0 --&gt;|포함| N6
+ N7[&quot;L142 if&quot;]
+ N0 --&gt;|포함| N7
+ N8[&quot;L154 try&quot;]
+ N0 --&gt;|포함| N8
+ N9[&quot;L167 finally&quot;]
+ N8 --&gt;|포함| N9
+ N10[&quot;L177 catch&quot;]
+ N0 --&gt;|포함| N10
+ N11[&quot;L181 catch&quot;]
+ N0 --&gt;|포함| N11</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h2>구문·바인딩 한계</h2>
+<p>전체 WPF/벤더 SDK/프로젝트별 빌드 조건을 로드한 정식 빌드가 아닙니다. <code>resolved</code>는 이 부분 컴파일에서의 심볼 연결이며 virtual/interface/delegate/이벤트/Reflection/XAML의 실제 런타임 구현을 확정하지 않습니다. <code>candidate</code>와 <code>unresolved</code>는 후속 확인 대상으로 남깁니다.</p>
+<h2>원문 전체 주석 해설본</h2>
+<p><a href="../annotated/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs.annotated.txt">원본 모든 행과 행별 해설 보기</a></p>
+<p>원본을 빠뜨리거나 임의로 줄이지 않았습니다. <code>L000001 |</code> 표시는 원본 행 번호, <code>// 해설</code>은 별도 설명입니다. 실행용 소스가 아닌 문서입니다.</p>
+<h2>수정·재검증 체크</h2>
+<p>• 원본 Commit과 현재 작업 파일 SHA가 같은지 먼저 확인합니다. 다르면 이 문서를 과거 버전 자료로 취급합니다.</p>
+<p>• 선언·직접 호출·이벤트/인터페이스 경계·설정 소비를 함께 확인합니다. 정적 연결의 빈 곳을 정상 경로로 추정하지 않습니다.</p>
+<p>• 저장 형식/단위/식별자·재시도·취소·예외·롤백에 영향을 주는 변경은 상세 해설장과 호출자를 다시 검토합니다.</p>
+<p>• 도구의 구문 추출과 별도 정적 추적 해설, 실제 빌드·시뮬레이션·실장비 검증 결과를 분리합니다.</p></main></html>

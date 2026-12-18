@@ -1,16 +1,16 @@
 {
-  "sourceCommit": "c685e8bb1d4a6561222c2760cabffde8882a1e21",
+  "sourceCommit": "543678f2c0c5632cfffefca3a42214eb50f93a8c",
   "passed": true,
   "counts": {
-    "identicalCsharpMetadata": 288,
-    "types": 1260,
-    "members": 20960,
-    "calls": 74744,
-    "operations": 160789,
-    "detailHeaderCount": 20960,
-    "typesListed": 1260,
-    "membersListed": 20960,
-    "indexMembers": 20960
+    "identicalCsharpMetadata": 290,
+    "types": 1266,
+    "members": 21014,
+    "calls": 74900,
+    "operations": 161187,
+    "detailHeaderCount": 21014,
+    "typesListed": 1266,
+    "membersListed": 21014,
+    "indexMembers": 21014
   },
   "errors": []
 }

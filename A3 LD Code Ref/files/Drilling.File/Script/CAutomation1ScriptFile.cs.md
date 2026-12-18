@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
+| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
 | 원본 SHA256 | d9887658c09654b9c6a656d9e7433f8bd3bca4c20338a02da0e2e1e765b5995b |
 | 파일 분류 | code |
 | 원본 크기/행 | 105,970 bytes / 2,524 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -273,7 +273,7 @@
 
 ### FieldDeclaration `DefaultScriptFileName` · L12–12
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L12-L12)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L12-L12)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -294,7 +294,7 @@
 
 ### FieldDeclaration `ProcessCoordinateListFileName` · L13–13
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L13-L13)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -315,7 +315,7 @@
 
 ### FieldDeclaration `ProcessShotCoordinateCsvFileName` · L14–14
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L14-L14)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L14-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -336,7 +336,7 @@
 
 ### FieldDeclaration `StandardDirectoryName` · L15–15
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L15-L15)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L15-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -357,7 +357,7 @@
 
 ### FieldDeclaration `BufferedRunDirectoryName` · L16–16
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L16-L16)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -378,7 +378,7 @@
 
 ### FieldDeclaration `SuppressedShotLines` · L17–17
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L17-L17)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -399,7 +399,7 @@
 
 ### FieldDeclaration `SimulatorHeader` · L18–18
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L18-L18)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L18-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -420,7 +420,7 @@
 
 ### FieldDeclaration `Automation1SimulatorUseKey` · L19–19
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L19-L19)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L19-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -441,7 +441,7 @@
 
 ### FieldDeclaration `Automation1SimulatorWaitMilliseconds` · L20–20
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L20-L20)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L20-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -462,7 +462,7 @@
 
 ### FieldDeclaration `MinimumEncoderScaleMagnitude` · L21–21
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L21-L21)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L21-L21)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -483,7 +483,7 @@
 
 ### FieldDeclaration `MofSetupDelayMsec` · L22–22
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L22-L22)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L22-L22)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -504,7 +504,7 @@
 
 ### EnumMemberDeclaration `X` · L25–25
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L25-L25)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L25-L25)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -519,7 +519,7 @@
 
 ### EnumMemberDeclaration `Y` · L26–26
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L26-L26)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L26-L26)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -534,7 +534,7 @@
 
 ### FieldDeclaration `_scriptDirectory` · L29–29
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L29-L29)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L29-L29)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -549,7 +549,7 @@
 
 ### ConstructorDeclaration `.ctor` · L30–34
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:30–34](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L30-L34)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:30–34](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L30-L34)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -568,9 +568,9 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CAppStartup.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/CAppStartup.cs#L26-L26) | new CAutomation1ScriptFile | False |
-| [Drilling.UI/CRootView.cs:2694–2694](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/CRootView.cs#L2694-L2694) | new Drilling.File.Script.CAutomation1ScriptFile | False |
-| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L59-L59) | new CAutomation1ScriptFile | False |
+| [Drilling.UI/CAppStartup.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CAppStartup.cs#L26-L26) | new CAutomation1ScriptFile | False |
+| [Drilling.UI/CRootView.cs:2701–2701](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2701-L2701) | new Drilling.File.Script.CAutomation1ScriptFile | False |
+| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L59-L59) | new CAutomation1ScriptFile | False |
 
 호출하는 대상과 해석 범위:
 
@@ -596,7 +596,7 @@
 
 ### PropertyDeclaration `ScriptFileName` · L36–42
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:36–42](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L36-L42)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:36–42](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L36-L42)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -611,7 +611,7 @@
 
 ### GetAccessorDeclaration `get_ScriptFileName` · L38–41
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:38–41](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L38-L41)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:38–41](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L38-L41)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -632,7 +632,7 @@
 
 ### MethodDeclaration `Create` · L44–47
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:44–47](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L44-L47)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:44–47](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L44-L47)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -668,7 +668,7 @@
 
 ### MethodDeclaration `Build` · L49–52
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:49–52](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L49-L52)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:49–52](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L49-L52)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -703,7 +703,7 @@
 
 ### MethodDeclaration `Build` · L54–115
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:54–115](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L54-L115)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:54–115](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L54-L115)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -724,15 +724,15 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:51–51](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L51-L51) | Build | True |
-| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L62-L62) | writer.Build | True |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:51–51](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L51-L51) | Build | True |
+| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L62-L62) | writer.Build | True |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
 | 57 | cancellationToken.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
-| 59 | CMofReadiness.CreateRunId | resolved | long Drilling.Common.Automation.CMofReadiness.CreateRunId() · Drilling.Common/Automation/CAutomationManager.cs:1807 |
+| 59 | CMofReadiness.CreateRunId | resolved | long Drilling.Common.Automation.CMofReadiness.CreateRunId() · Drilling.Common/Automation/CAutomationManager.cs:1827 |
 | 60 | CRecipeShotMaskingPlan.Build | resolved | Drilling.Common.Recipe.CRecipeShotMaskingPlan Drilling.Common.Recipe.CRecipeShotMaskingPlan.Build(System.Collections.Generic.IReadOnlyDictionary<string, string>) · Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:879 |
 | 79 | processModel.HeadPlans.Where(ShouldIncludeItem).Select(SelectItem).Where(ShouldIncludeHead).ToArray | resolved | Drilling.Common.Station.ST_HEAD_PROCESS_PLAN[] System.Collections.Generic.IEnumerable<Drilling.Common.Station.ST_HEAD_PROCESS_PLAN>.ToArray<Drilling.Common.Station.ST_HEAD_PROCESS_PLAN>() |
 | 79 | processModel.HeadPlans.Where(ShouldIncludeItem).Select(SelectItem).Where | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.Station.ST_HEAD_PROCESS_PLAN> System.Collections.Generic.IEnumerable<Drilling.Common.Station.ST_HEAD_PROCESS_PLAN>.Where<Drilling.Common.Station.ST_HEAD_PROCESS_PLAN>(System.Func<Drilling.Common.Station.ST_HEAD_PROCESS_PLAN, bool>) |
@@ -848,7 +848,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L61–64
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:61–64](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L61-L64)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:61–64](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L61-L64)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -884,7 +884,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectItem` · L66–72
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:66–72](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L66-L72)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:66–72](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L66-L72)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -925,7 +925,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeHead` · L74–77
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:74–77](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L74-L77)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:74–77](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L74-L77)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -952,7 +952,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectTotalShots` · L108–111
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:108–111](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L108-L111)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:108–111](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L108-L111)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -979,7 +979,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadLatest` · L117–188
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:117–188](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L117-L188)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:117–188](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L117-L188)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1280,7 +1280,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Header` · L133–134
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:133–134](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L133-L134)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:133–134](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L133-L134)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1299,10 +1299,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:135–135](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L135-L135) | Header | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:136–136](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L136-L136) | Header | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:137–137](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L137-L137) | Header | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:182–182](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L182-L182) | Header | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:135–135](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L135-L135) | Header | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:136–136](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L136-L136) | Header | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:137–137](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L137-L137) | Header | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:182–182](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L182-L182) | Header | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1325,7 +1325,7 @@ flowchart TD
 
 ### MethodDeclaration `PrepareMofReplay` · L190–231
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:190–231](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L190-L231)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:190–231](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L190-L231)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1350,7 +1350,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:178–178](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L178-L178) | PrepareMofReplay | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:178–178](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L178-L178) | PrepareMofReplay | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1467,7 +1467,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildShotCoordinateCsvLines` · L233–383
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:233–383](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L233-L383)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:233–383](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L233-L383)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1488,7 +1488,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L88-L88) | BuildShotCoordinateCsvLines | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L88-L88) | BuildShotCoordinateCsvLines | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1614,7 +1614,7 @@ flowchart TD
 
 ### MethodDeclaration `ShotCellNo` · L385–388
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:385–388](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L385-L388)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:385–388](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L385-L388)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1641,7 +1641,7 @@ flowchart TD
 
 ### MethodDeclaration `ShotRowNo` · L390–393
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:390–393](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L390-L393)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:390–393](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L390-L393)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1668,7 +1668,7 @@ flowchart TD
 
 ### MethodDeclaration `ShotColumnNo` · L395–398
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:395–398](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L395-L398)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:395–398](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L395-L398)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1695,7 +1695,7 @@ flowchart TD
 
 ### MethodDeclaration `ShotHeadNo` · L400–403
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:400–403](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L400-L403)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:400–403](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L400-L403)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1722,7 +1722,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadParameterText` · L405–410
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:405–410](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L405-L410)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:405–410](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L405-L410)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1743,8 +1743,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:426–426](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L426-L426) | ReadParameterText | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:427–427](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L427-L427) | ReadParameterText | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:426–426](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L426-L426) | ReadParameterText | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:427–427](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L427-L427) | ReadParameterText | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1766,7 +1766,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildCoordinateListLines` · L412–448
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:412–448](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L412-L448)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:412–448](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L412-L448)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1789,7 +1789,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L104-L104) | BuildCoordinateListLines | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L104-L104) | BuildCoordinateListLines | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1869,7 +1869,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectHeadNo` · L415–418
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:415–418](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L415-L418)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:415–418](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L415-L418)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1896,7 +1896,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectTotalShots` · L428–431
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:428–431](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L428-L431)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:428–431](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L428-L431)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1923,7 +1923,7 @@ flowchart TD
 
 ### MethodDeclaration `IsMofLaserEnabled` · L450–453
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:450–453](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L450-L453)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:450–453](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L450-L453)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1942,8 +1942,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L83-L83) | IsMofLaserEnabled | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L139-L139) | IsMofLaserEnabled | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L83-L83) | IsMofLaserEnabled | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L139-L139) | IsMofLaserEnabled | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1962,7 +1962,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildHeadLines` · L455–651
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:455–651](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L455-L651)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:455–651](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L455-L651)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1987,7 +1987,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L97-L97) | BuildHeadLines | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L97-L97) | BuildHeadLines | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2035,7 +2035,7 @@ flowchart TD
 | 503 | lines.Add | resolved | void System.Collections.Generic.List<string>.Add(string) |
 | 504 | lines.Add | resolved | void System.Collections.Generic.List<string>.Add(string) |
 | 505 | lines.Add | resolved | void System.Collections.Generic.List<string>.Add(string) |
-| 506 | CMofReadiness.VariableIndex | resolved | int Drilling.Common.Automation.CMofReadiness.VariableIndex(int) · Drilling.Common/Automation/CAutomationManager.cs:1808 |
+| 506 | CMofReadiness.VariableIndex | resolved | int Drilling.Common.Automation.CMofReadiness.VariableIndex(int) · Drilling.Common/Automation/CAutomationManager.cs:1828 |
 | 507 | lines.Add | resolved | void System.Collections.Generic.List<string>.Add(string) |
 | 507 | readyRunId.ToString | resolved | string long.ToString(System.IFormatProvider?) |
 | 508 | lines.Add | resolved | void System.Collections.Generic.List<string>.Add(string) |
@@ -2421,7 +2421,7 @@ flowchart TD
 
 ### MethodDeclaration `ResolveMachiningAxis` · L653–675
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:653–675](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L653-L675)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:653–675](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L653-L675)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2441,7 +2441,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:499–499](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L499-L499) | ResolveMachiningAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:499–499](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L499-L499) | ResolveMachiningAxis | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2504,7 +2504,7 @@ flowchart TD
 
 ### MethodDeclaration `ResolveLineMachiningAxis` · L677–692
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:677–692](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L677-L692)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:677–692](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L677-L692)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2526,7 +2526,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:597–597](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L597-L597) | ResolveLineMachiningAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:597–597](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L597-L597) | ResolveLineMachiningAxis | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2573,7 +2573,7 @@ flowchart TD
 
 ### MethodDeclaration `IsScanLineFirstShot` · L694–702
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:694–702](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L694-L702)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:694–702](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L694-L702)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2593,7 +2593,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:594–594](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L594-L594) | IsScanLineFirstShot | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:594–594](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L594-L594) | IsScanLineFirstShot | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2623,7 +2623,7 @@ flowchart TD
 
 ### MethodDeclaration `FindNextPointInSameScanLine` · L704–719
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:704–719](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L704-L719)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:704–719](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L704-L719)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2644,7 +2644,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:596–596](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L596-L596) | FindNextPointInSameScanLine | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:596–596](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L596-L596) | FindNextPointInSameScanLine | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2682,7 +2682,7 @@ flowchart TD
 
 ### MethodDeclaration `AppendLinePreApproachMove` · L721–745
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:721–745](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L721-L745)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:721–745](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L721-L745)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2709,7 +2709,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:598–598](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L598-L598) | AppendLinePreApproachMove | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:598–598](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L598-L598) | AppendLinePreApproachMove | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2766,7 +2766,7 @@ flowchart TD
 
 ### MethodDeclaration `ResolveLinePreApproachDirection` · L747–759
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:747–759](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L747-L759)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:747–759](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L747-L759)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2788,7 +2788,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:734–734](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L734-L734) | ResolveLinePreApproachDirection | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:734–734](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L734-L734) | ResolveLinePreApproachDirection | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2828,7 +2828,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadHeadScanFieldHalfWidth` · L761–770
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:761–770](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L761-L770)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:761–770](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L761-L770)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2848,7 +2848,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:500–500](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L500-L500) | ReadHeadScanFieldHalfWidth | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:500–500](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L500-L500) | ReadHeadScanFieldHalfWidth | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2884,7 +2884,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadScriptAxisPosition` · L772–780
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:772–780](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L772-L780)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:772–780](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L772-L780)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2905,9 +2905,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:733–733](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L733-L733) | ReadScriptAxisPosition | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:751–751](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L751-L751) | ReadScriptAxisPosition | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:751–751](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L751-L751) | ReadScriptAxisPosition | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:733–733](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L733-L733) | ReadScriptAxisPosition | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:751–751](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L751-L751) | ReadScriptAxisPosition | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:751–751](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L751-L751) | ReadScriptAxisPosition | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2937,7 +2937,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadScriptScannerY` · L782–785
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:782–785](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L782-L785)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:782–785](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L782-L785)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2957,15 +2957,15 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:314–314](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L314-L314) | ReadScriptScannerY | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:588–588](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L588-L588) | ReadScriptScannerY | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:662–662](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L662-L662) | ReadScriptScannerY | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:663–663](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L663-L663) | ReadScriptScannerY | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:667–667](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L667-L667) | ReadScriptScannerY | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:685–685](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L685-L685) | ReadScriptScannerY | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:685–685](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L685-L685) | ReadScriptScannerY | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:742–742](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L742-L742) | ReadScriptScannerY | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:779–779](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L779-L779) | ReadScriptScannerY | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:314–314](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L314-L314) | ReadScriptScannerY | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:588–588](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L588-L588) | ReadScriptScannerY | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:662–662](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L662-L662) | ReadScriptScannerY | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:663–663](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L663-L663) | ReadScriptScannerY | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:667–667](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L667-L667) | ReadScriptScannerY | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:685–685](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L685-L685) | ReadScriptScannerY | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:685–685](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L685-L685) | ReadScriptScannerY | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:742–742](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L742-L742) | ReadScriptScannerY | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:779–779](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L779-L779) | ReadScriptScannerY | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -2978,7 +2978,7 @@ flowchart TD
 
 ### MethodDeclaration `Clamp` · L787–790
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:787–790](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L787-L790)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:787–790](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L787-L790)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2999,7 +2999,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:735–735](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L735-L735) | Clamp | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:735–735](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L735-L735) | Clamp | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3020,7 +3020,7 @@ flowchart TD
 
 ### MethodDeclaration `ResolveScriptBuildDirectory` · L792–819
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:792–819](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L792-L819)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:792–819](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L792-L819)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3041,7 +3041,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L81-L81) | ResolveScriptBuildDirectory | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L81-L81) | ResolveScriptBuildDirectory | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3120,7 +3120,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeScriptBuildName` · L821–833
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:821–833](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L821-L833)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:821–833](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L821-L833)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3139,7 +3139,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:802–802](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L802-L802) | NormalizeScriptBuildName | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:802–802](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L802-L802) | NormalizeScriptBuildName | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3195,7 +3195,7 @@ flowchart TD
 
 ### MethodDeclaration `IsBufferedRunDirectory` · L835–839
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:835–839](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L835-L839)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:835–839](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L835-L839)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3214,7 +3214,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L82-L82) | IsBufferedRunDirectory | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L82-L82) | IsBufferedRunDirectory | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3239,7 +3239,7 @@ flowchart TD
 
 ### MethodDeclaration `ValidateActiveHeads` · L841–907
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:841–907](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L841-L907)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:841–907](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L841-L907)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3258,7 +3258,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L80-L80) | ValidateActiveHeads | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L80-L80) | ValidateActiveHeads | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3348,7 +3348,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectHeadNo` · L843–846
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:843–846](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L843-L846)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:843–846](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L843-L846)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3375,7 +3375,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L848–851
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:848–851](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L848-L851)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:848–851](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L848-L851)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3409,7 +3409,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectKey` · L853–856
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:853–856](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L853-L856)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:853–856](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L853-L856)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3436,7 +3436,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectHeadNo2` · L858–861
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:858–861](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L858-L861)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:858–861](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L858-L861)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3463,7 +3463,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectScriptFileName` · L882–885
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:882–885](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L882-L885)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:882–885](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L882-L885)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3490,7 +3490,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeHead` · L887–890
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:887–890](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L887-L890)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:887–890](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L887-L890)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3524,7 +3524,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectDuplicateScriptFileName` · L892–895
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:892–895](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L892-L895)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:892–895](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L892-L895)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3551,7 +3551,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectFileName` · L897–900
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:897–900](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L897-L900)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:897–900](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L897-L900)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3578,7 +3578,7 @@ flowchart TD
 
 ### MethodDeclaration `AppendStartFollowMoves` · L909–955
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:909–955](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L909-L955)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:909–955](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L909-L955)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3604,7 +3604,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:581–581](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L581-L581) | AppendStartFollowMoves | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:581–581](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L581-L581) | AppendStartFollowMoves | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3696,7 +3696,7 @@ flowchart TD
 
 ### MethodDeclaration `AppendFollowTransitionMoves` · L957–1003
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:957–1003](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L957-L1003)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:957–1003](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L957-L1003)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3723,7 +3723,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:591–591](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L591-L591) | AppendFollowTransitionMoves | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:591–591](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L591-L591) | AppendFollowTransitionMoves | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3819,7 +3819,7 @@ flowchart TD
 
 ### MethodDeclaration `ResolveFollowAxis` · L1005–1014
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1005–1014](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1005-L1014)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1005–1014](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1005-L1014)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3838,7 +3838,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:982–982](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L982-L982) | ResolveFollowAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:982–982](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L982-L982) | ResolveFollowAxis | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3874,7 +3874,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadFollowAxisPosition` · L1016–1024
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1016–1024](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1016-L1024)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1016–1024](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1016-L1024)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3894,8 +3894,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:983–983](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L983-L983) | ReadFollowAxisPosition | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:984–984](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L984-L984) | ReadFollowAxisPosition | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:983–983](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L983-L983) | ReadFollowAxisPosition | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:984–984](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L984-L984) | ReadFollowAxisPosition | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -3918,7 +3918,7 @@ flowchart TD
 
 ### MethodDeclaration `AppendEncoderWait` · L1026–1036
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1026–1036](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1026-L1036)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1026–1036](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1026-L1036)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3940,9 +3940,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:608–608](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L608-L608) | AppendEncoderWait | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:953–953](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L953-L953) | AppendEncoderWait | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1001–1001](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1001-L1001) | AppendEncoderWait | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:608–608](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L608-L608) | AppendEncoderWait | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:953–953](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L953-L953) | AppendEncoderWait | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1001–1001](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1001-L1001) | AppendEncoderWait | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3981,7 +3981,7 @@ flowchart TD
 
 ### MethodDeclaration `AppendHeadShotList` · L1038–1058
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1038–1058](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1038-L1058)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1038–1058](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1038-L1058)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4001,7 +4001,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:443–443](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L443-L443) | AppendHeadShotList | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:443–443](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L443-L443) | AppendHeadShotList | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4044,7 +4044,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectCellNo` · L1041–1044
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1041–1044](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1041-L1044)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1041–1044](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1041-L1044)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4071,7 +4071,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectKey` · L1046–1049
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1046–1049](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1046-L1049)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1046–1049](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1046-L1049)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4098,7 +4098,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatShotName` · L1060–1063
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1060–1063](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1060-L1063)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1060–1063](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1060-L1063)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4117,7 +4117,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:333–333](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L333-L333) | FormatShotName | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:333–333](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L333-L333) | FormatShotName | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4138,7 +4138,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatRowName` · L1065–1076
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1065–1076](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1065-L1076)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1065–1076](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1065-L1076)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4157,7 +4157,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1062–1062](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1062-L1062) | FormatRowName | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1062–1062](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1062-L1062) | FormatRowName | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4192,7 +4192,7 @@ flowchart TD
 
 ### MethodDeclaration `AppendDefaultSetting` · L1078–1093
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1078–1093](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1078-L1093)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1078–1093](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1078-L1093)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4258,7 +4258,7 @@ flowchart TD
 
 ### MethodDeclaration `AppendScriptEnd` · L1095–1103
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1095–1103](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1095-L1103)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1095–1103](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1095-L1103)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4306,7 +4306,7 @@ flowchart TD
 
 ### MethodDeclaration `CalculateLaserPeriod` · L1105–1108
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1105–1108](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1105-L1108)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1105–1108](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1105-L1108)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4325,8 +4325,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:493–493](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L493-L493) | CalculateLaserPeriod | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1620–1620](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1620-L1620) | CalculateLaserPeriod | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:493–493](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L493-L493) | CalculateLaserPeriod | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1620–1620](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1620-L1620) | CalculateLaserPeriod | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -4339,7 +4339,7 @@ flowchart TD
 
 ### MethodDeclaration `CalculateShotDelaySeconds` · L1110–1119
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1110–1119](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1110-L1119)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1110–1119](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1110-L1119)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4359,7 +4359,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:494–494](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L494-L494) | CalculateShotDelaySeconds | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:494–494](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L494-L494) | CalculateShotDelaySeconds | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -4382,7 +4382,7 @@ flowchart TD
 
 ### MethodDeclaration `AppendSingleAxisMoveDelay` · L1121–1129
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1121–1129](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1121-L1129)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1121–1129](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1121-L1129)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4403,8 +4403,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:617–617](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L617-L617) | AppendSingleAxisMoveDelay | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:623–623](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L623-L623) | AppendSingleAxisMoveDelay | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:617–617](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L617-L617) | AppendSingleAxisMoveDelay | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:623–623](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L623-L623) | AppendSingleAxisMoveDelay | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4435,7 +4435,7 @@ flowchart TD
 
 ### MethodDeclaration `ResolveCoordinatedRampRate` · L1131–1144
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1131–1144](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1131-L1144)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1131–1144](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1131-L1144)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4455,7 +4455,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:488–488](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L488-L488) | ResolveCoordinatedRampRate | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:488–488](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L488-L488) | ResolveCoordinatedRampRate | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4489,7 +4489,7 @@ flowchart TD
 
 ### MethodDeclaration `ToAutomationSpeed` · L1146–1149
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1146–1149](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1146-L1149)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1146–1149](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1146-L1149)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4508,9 +4508,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:553–553](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L553-L553) | ToAutomationSpeed | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:554–554](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L554-L554) | ToAutomationSpeed | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:555–555](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L555-L555) | ToAutomationSpeed | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:553–553](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L553-L553) | ToAutomationSpeed | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:554–554](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L554-L554) | ToAutomationSpeed | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:555–555](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L555-L555) | ToAutomationSpeed | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -4522,7 +4522,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadDelaySeconds` · L1151–1169
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1151–1169](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1151-L1169)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1151–1169](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1151-L1169)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4543,7 +4543,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:491–491](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L491-L491) | ReadDelaySeconds | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:491–491](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L491-L491) | ReadDelaySeconds | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4584,7 +4584,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L1153–1156
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1153–1156](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1153-L1156)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1153–1156](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1153-L1156)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4618,7 +4618,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateHeadKeys` · L1171–1179
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1171–1179](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1171-L1179)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1171–1179](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1171-L1179)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4638,18 +4638,18 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:63–63](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L63-L63) | CreateHeadKeys | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:181–181](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L181-L181) | CreateHeadKeys | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:463–463](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L463-L463) | CreateHeadKeys | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:465–465](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L465-L465) | CreateHeadKeys | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:467–467](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L467-L467) | CreateHeadKeys | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:473–473](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L473-L473) | CreateHeadKeys | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:495–495](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L495-L495) | CreateHeadKeys | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:496–496](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L496-L496) | CreateHeadKeys | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:763–763](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L763-L763) | CreateHeadKeys | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:975–975](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L975-L975) | CreateHeadKeys | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1183–1183](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1183-L1183) | CreateHeadKeys | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1190–1190](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1190-L1190) | CreateHeadKeys | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:63–63](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L63-L63) | CreateHeadKeys | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:181–181](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L181-L181) | CreateHeadKeys | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:463–463](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L463-L463) | CreateHeadKeys | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:465–465](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L465-L465) | CreateHeadKeys | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:467–467](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L467-L467) | CreateHeadKeys | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:473–473](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L473-L473) | CreateHeadKeys | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:495–495](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L495-L495) | CreateHeadKeys | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:496–496](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L496-L496) | CreateHeadKeys | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:763–763](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L763-L763) | CreateHeadKeys | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:975–975](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L975-L975) | CreateHeadKeys | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1183–1183](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1183-L1183) | CreateHeadKeys | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1190–1190](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1190-L1190) | CreateHeadKeys | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4670,7 +4670,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectItem` · L1173–1176
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1173–1176](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1173-L1176)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1173–1176](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1173-L1176)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4697,7 +4697,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateEncoderScaleKeys` · L1181–1186
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1181–1186](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1181-L1186)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1181–1186](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1181-L1186)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4716,7 +4716,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:479–479](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L479-L479) | CreateEncoderScaleKeys | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:479–479](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L479-L479) | CreateEncoderScaleKeys | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4739,7 +4739,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateEncoderFeedbackFlipKeys` · L1188–1193
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1188–1193](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1188-L1193)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1188–1193](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1188-L1193)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4758,7 +4758,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:487–487](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L487-L487) | CreateEncoderFeedbackFlipKeys | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:487–487](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L487-L487) | CreateEncoderFeedbackFlipKeys | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4781,7 +4781,7 @@ flowchart TD
 
 ### MethodDeclaration `ResolveParameterName` · L1195–1206
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1195–1206](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1195-L1206)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1195–1206](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1195-L1206)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4802,7 +4802,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:480–480](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L480-L480) | ResolveParameterName | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:480–480](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L480-L480) | ResolveParameterName | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4837,7 +4837,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadText` · L1208–1224
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1208–1224](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1208-L1224)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1208–1224](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1208-L1224)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4858,10 +4858,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:463–463](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L463-L463) | ReadText | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:465–465](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L465-L465) | ReadText | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:467–467](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L467-L467) | ReadText | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:473–473](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L473-L473) | ReadText | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:463–463](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L463-L463) | ReadText | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:465–465](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L465-L465) | ReadText | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:467–467](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L467-L467) | ReadText | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:473–473](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L473-L473) | ReadText | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4900,7 +4900,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L1210–1213
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1210–1213](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1210-L1213)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1210–1213](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1210-L1213)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4934,7 +4934,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadDouble` · L1226–1229
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1226–1229](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1226-L1229)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1226–1229](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1226-L1229)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4955,11 +4955,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:492–492](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L492-L492) | ReadDouble | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:498–498](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L498-L498) | ReadDouble | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:932–932](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L932-L932) | ReadDouble | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:969–969](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L969-L969) | ReadDouble | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1080–1080](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1080-L1080) | ReadDouble | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:492–492](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L492-L492) | ReadDouble | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:498–498](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L498-L498) | ReadDouble | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:932–932](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L932-L932) | ReadDouble | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:969–969](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L969-L969) | ReadDouble | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1080–1080](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1080-L1080) | ReadDouble | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4978,7 +4978,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadDouble` · L1231–1247
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1231–1247](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1231-L1247)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1231–1247](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1231-L1247)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4999,12 +4999,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:481–481](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L481-L481) | ReadDouble | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:495–495](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L495-L495) | ReadDouble | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:496–496](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L496-L496) | ReadDouble | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:763–763](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L763-L763) | ReadDouble | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:975–975](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L975-L975) | ReadDouble | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1228–1228](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1228-L1228) | ReadDouble | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:481–481](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L481-L481) | ReadDouble | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:495–495](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L495-L495) | ReadDouble | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:496–496](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L496-L496) | ReadDouble | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:763–763](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L763-L763) | ReadDouble | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:975–975](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L975-L975) | ReadDouble | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1228–1228](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1228-L1228) | ReadDouble | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5041,7 +5041,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L1233–1236
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1233–1236](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1233-L1236)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1233–1236](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1233-L1236)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5075,7 +5075,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadOnOff` · L1249–1265
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1249–1265](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1249-L1265)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1249–1265](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1249-L1265)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5096,8 +5096,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:452–452](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L452-L452) | ReadOnOff | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:487–487](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L487-L487) | ReadOnOff | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:452–452](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L452-L452) | ReadOnOff | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:487–487](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L487-L487) | ReadOnOff | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5138,7 +5138,7 @@ flowchart TD
 
 ### MethodDeclaration `ParseOnOff` · L1267–1286
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1267–1286](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1267-L1286)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1267–1286](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1267-L1286)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5159,7 +5159,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1260–1260](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1260-L1260) | ParseOnOff | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1260–1260](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1260-L1260) | ParseOnOff | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5205,7 +5205,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadInt` · L1288–1291
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1288–1291](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1288-L1291)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1288–1291](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1288-L1291)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5226,9 +5226,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:489–489](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L489-L489) | ReadInt | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:490–490](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L490-L490) | ReadInt | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1081–1081](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1081-L1081) | ReadInt | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:489–489](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L489-L489) | ReadInt | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:490–490](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L490-L490) | ReadInt | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1081–1081](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1081-L1081) | ReadInt | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5247,7 +5247,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadInt` · L1293–1309
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1293–1309](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1293-L1309)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1293–1309](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1293-L1309)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5268,7 +5268,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1290–1290](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1290-L1290) | ReadInt | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1290–1290](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1290-L1290) | ReadInt | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5305,7 +5305,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L1295–1298
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1295–1298](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1295-L1298)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1295–1298](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1295-L1298)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5339,7 +5339,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadBool` · L1311–1314
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1311–1314](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1311-L1314)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1311–1314](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1311-L1314)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5360,11 +5360,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L140-L140) | ReadBool | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:237–237](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L237-L237) | ReadBool | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:462–462](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L462-L462) | ReadBool | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:497–497](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L497-L497) | ReadBool | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1097–1097](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1097-L1097) | ReadBool | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L140-L140) | ReadBool | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:237–237](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L237-L237) | ReadBool | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:462–462](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L462-L462) | ReadBool | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:497–497](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L497-L497) | ReadBool | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1097–1097](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1097-L1097) | ReadBool | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5383,7 +5383,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadBool` · L1316–1352
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1316–1352](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1316-L1352)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1316–1352](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1316-L1352)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5404,9 +5404,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:63–63](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L63-L63) | ReadBool | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:181–181](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L181-L181) | ReadBool | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1313–1313](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1313-L1313) | ReadBool | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:63–63](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L63-L63) | ReadBool | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:181–181](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L181-L181) | ReadBool | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1313–1313](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1313-L1313) | ReadBool | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5479,7 +5479,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L1318–1321
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1318–1321](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1318-L1321)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1318–1321](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1318-L1321)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5513,7 +5513,7 @@ flowchart TD
 
 ### MethodDeclaration `Format` · L1354–1357
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1354–1357](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1354-L1357)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1354–1357](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1354-L1357)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5532,120 +5532,120 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:341–341](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L341-L341) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:343–343](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L343-L343) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:345–345](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L345-L345) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:347–347](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L347-L347) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:349–349](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L349-L349) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:351–351](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L351-L351) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:353–353](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L353-L353) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:355–355](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L355-L355) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:357–357](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L357-L357) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:359–359](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L359-L359) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:361–361](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L361-L361) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:363–363](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L363-L363) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:369–369](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L369-L369) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:371–371](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L371-L371) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:373–373](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L373-L373) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:375–375](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L375-L375) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:510–510](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L510-L510) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:510–510](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L510-L510) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:513–513](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L513-L513) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:547–547](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L547-L547) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:547–547](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L547-L547) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:549–549](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L549-L549) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:550–550](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L550-L550) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:552–552](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L552-L552) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:553–553](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L553-L553) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:554–554](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L554-L554) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:555–555](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L555-L555) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:564–564](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L564-L564) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:566–566](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L566-L566) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:567–567](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L567-L567) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:568–568](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L568-L568) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:569–569](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L569-L569) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:571–571](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L571-L571) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:601–601](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L601-L601) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:601–601](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L601-L601) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:611–611](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L611-L611) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:621–621](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L621-L621) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:744–744](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L744-L744) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:744–744](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L744-L744) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:952–952](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L952-L952) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:952–952](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L952-L952) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1000–1000](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1000-L1000) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1000–1000](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1000-L1000) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1035–1035](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1035-L1035) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1086–1086](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1086-L1086) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1128–1128](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1128-L1128) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1412–1412](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1412-L1412) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1623–1623](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1623-L1623) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1635–1635](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1635-L1635) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1639–1639](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1639-L1639) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1646–1646](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1646-L1646) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1650–1650](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1650-L1650) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1662–1662](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1662-L1662) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1666–1666](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1666-L1666) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1684–1684](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1684-L1684) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1684–1684](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1684-L1684) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1689–1689](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1689-L1689) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1690–1690](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1690-L1690) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1701–1701](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1701-L1701) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1702–1702](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1702-L1702) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1708–1708](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1708-L1708) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1716–1716](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1716-L1716) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1721–1721](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1721-L1721) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1733–1733](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1733-L1733) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1734–1734](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1734-L1734) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1736–1736](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1736-L1736) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1747–1747](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1747-L1747) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1832–1832](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1832-L1832) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1889–1889](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1889-L1889) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1910–1910](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1910-L1910) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1916–1916](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1916-L1916) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2061–2061](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2061-L2061) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2062–2062](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2062-L2062) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2073–2073](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2073-L2073) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2074–2074](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2074-L2074) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2096–2096](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2096-L2096) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2100–2100](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2100-L2100) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2107–2107](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2107-L2107) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2108–2108](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2108-L2108) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2120–2120](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2120-L2120) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2166–2166](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2166-L2166) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2174–2174](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2174-L2174) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2180–2180](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2180-L2180) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2180–2180](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2180-L2180) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2187–2187](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2187-L2187) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2192–2192](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2192-L2192) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2202–2202](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2202-L2202) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2202–2202](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2202-L2202) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2202–2202](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2202-L2202) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2202–2202](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2202-L2202) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2206–2206](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2206-L2206) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2206–2206](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2206-L2206) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2206–2206](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2206-L2206) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2206–2206](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2206-L2206) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2218–2218](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2218-L2218) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2225–2225](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2225-L2225) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2232–2232](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2232-L2232) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2232–2232](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2232-L2232) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2267–2267](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2267-L2267) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2336–2336](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2336-L2336) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2336–2336](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2336-L2336) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2350–2350](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2350-L2350) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2350–2350](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2350-L2350) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2358–2358](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2358-L2358) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2358–2358](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2358-L2358) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2379–2379](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2379-L2379) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2379–2379](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2379-L2379) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2379–2379](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2379-L2379) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2379–2379](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2379-L2379) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2386–2386](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2386-L2386) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2389–2389](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2389-L2389) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2389–2389](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2389-L2389) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2390–2390](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2390-L2390) | Format | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2407–2407](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2407-L2407) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:341–341](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L341-L341) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:343–343](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L343-L343) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:345–345](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L345-L345) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:347–347](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L347-L347) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:349–349](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L349-L349) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:351–351](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L351-L351) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:353–353](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L353-L353) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:355–355](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L355-L355) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:357–357](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L357-L357) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:359–359](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L359-L359) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:361–361](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L361-L361) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:363–363](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L363-L363) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:369–369](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L369-L369) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:371–371](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L371-L371) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:373–373](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L373-L373) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:375–375](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L375-L375) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:510–510](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L510-L510) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:510–510](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L510-L510) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:513–513](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L513-L513) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:547–547](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L547-L547) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:547–547](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L547-L547) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:549–549](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L549-L549) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:550–550](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L550-L550) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:552–552](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L552-L552) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:553–553](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L553-L553) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:554–554](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L554-L554) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:555–555](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L555-L555) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:564–564](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L564-L564) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:566–566](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L566-L566) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:567–567](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L567-L567) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:568–568](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L568-L568) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:569–569](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L569-L569) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:571–571](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L571-L571) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:601–601](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L601-L601) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:601–601](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L601-L601) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:611–611](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L611-L611) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:621–621](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L621-L621) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:744–744](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L744-L744) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:744–744](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L744-L744) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:952–952](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L952-L952) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:952–952](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L952-L952) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1000–1000](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1000-L1000) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1000–1000](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1000-L1000) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1035–1035](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1035-L1035) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1086–1086](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1086-L1086) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1128–1128](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1128-L1128) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1412–1412](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1412-L1412) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1623–1623](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1623-L1623) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1635–1635](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1635-L1635) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1639–1639](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1639-L1639) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1646–1646](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1646-L1646) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1650–1650](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1650-L1650) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1662–1662](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1662-L1662) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1666–1666](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1666-L1666) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1684–1684](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1684-L1684) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1684–1684](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1684-L1684) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1689–1689](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1689-L1689) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1690–1690](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1690-L1690) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1701–1701](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1701-L1701) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1702–1702](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1702-L1702) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1708–1708](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1708-L1708) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1716–1716](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1716-L1716) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1721–1721](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1721-L1721) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1733–1733](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1733-L1733) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1734–1734](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1734-L1734) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1736–1736](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1736-L1736) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1747–1747](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1747-L1747) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1832–1832](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1832-L1832) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1889–1889](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1889-L1889) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1910–1910](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1910-L1910) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1916–1916](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1916-L1916) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2061–2061](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2061-L2061) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2062–2062](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2062-L2062) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2073–2073](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2073-L2073) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2074–2074](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2074-L2074) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2096–2096](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2096-L2096) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2100–2100](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2100-L2100) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2107–2107](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2107-L2107) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2108–2108](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2108-L2108) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2120–2120](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2120-L2120) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2166–2166](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2166-L2166) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2174–2174](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2174-L2174) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2180–2180](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2180-L2180) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2180–2180](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2180-L2180) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2187–2187](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2187-L2187) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2192–2192](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2192-L2192) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2202–2202](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2202-L2202) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2202–2202](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2202-L2202) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2202–2202](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2202-L2202) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2202–2202](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2202-L2202) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2206–2206](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2206-L2206) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2206–2206](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2206-L2206) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2206–2206](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2206-L2206) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2206–2206](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2206-L2206) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2218–2218](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2218-L2218) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2225–2225](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2225-L2225) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2232–2232](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2232-L2232) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2232–2232](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2232-L2232) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2267–2267](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2267-L2267) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2336–2336](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2336-L2336) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2336–2336](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2336-L2336) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2350–2350](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2350-L2350) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2350–2350](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2350-L2350) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2358–2358](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2358-L2358) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2358–2358](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2358-L2358) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2379–2379](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2379-L2379) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2379–2379](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2379-L2379) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2379–2379](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2379-L2379) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2379–2379](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2379-L2379) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2386–2386](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2386-L2386) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2389–2389](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2389-L2389) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2389–2389](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2389-L2389) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2390–2390](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2390-L2390) | Format | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2407–2407](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2407-L2407) | Format | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5664,7 +5664,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateCsvLine` · L1359–1373
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1359–1373](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1359-L1373)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1359–1373](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1359-L1373)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5683,8 +5683,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:239–302](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L239-L302) | CreateCsvLine | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:315–378](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L315-L378) | CreateCsvLine | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:239–302](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L239-L302) | CreateCsvLine | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:315–378](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L315-L378) | CreateCsvLine | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5725,7 +5725,7 @@ flowchart TD
 
 ### MethodDeclaration `AppendCsvField` · L1375–1397
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1375–1397](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1375-L1397)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1375–1397](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1375-L1397)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5745,7 +5745,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1369–1369](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1369-L1369) | AppendCsvField | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1369–1369](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1369-L1369) | AppendCsvField | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5793,7 +5793,7 @@ flowchart TD
 
 ### MethodDeclaration `IsReservedBuildFileName` · L1399–1403
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1399–1403](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1399-L1403)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1399–1403](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1399-L1403)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5812,7 +5812,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:876–876](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L876-L876) | IsReservedBuildFileName | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:876–876](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L876-L876) | IsReservedBuildFileName | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5833,7 +5833,7 @@ flowchart TD
 
 ### MethodDeclaration `ValidateEncoderScale` · L1405–1419
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1405–1419](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1405-L1419)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1405–1419](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1405-L1419)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5853,7 +5853,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:484–484](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L484-L484) | ValidateEncoderScale | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:484–484](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L484-L484) | ValidateEncoderScale | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5910,7 +5910,7 @@ flowchart TD
 
 ### MethodDeclaration `ValidateAeroScriptAxisName` · L1421–1440
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1421–1440](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1421-L1440)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1421–1440](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1421-L1440)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5930,10 +5930,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:464–464](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L464-L464) | ValidateAeroScriptAxisName | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:466–466](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L466-L466) | ValidateAeroScriptAxisName | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:470–470](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L470-L470) | ValidateAeroScriptAxisName | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:476–476](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L476-L476) | ValidateAeroScriptAxisName | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:464–464](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L464-L464) | ValidateAeroScriptAxisName | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:466–466](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L466-L466) | ValidateAeroScriptAxisName | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:470–470](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L470-L470) | ValidateAeroScriptAxisName | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:476–476](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L476-L476) | ValidateAeroScriptAxisName | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5981,7 +5981,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesItem` · L1429–1432
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1429–1432](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1429-L1432)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1429–1432](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1429-L1432)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6017,7 +6017,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeFileName` · L1442–1451
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1442–1451](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1442-L1451)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1442–1451](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1442-L1451)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6036,7 +6036,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L46-L46) | NormalizeFileName | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L46-L46) | NormalizeFileName | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6075,7 +6075,7 @@ flowchart TD
 
 ### FieldDeclaration `_scriptDirectory` · L1455–1455
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1455–1455](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1455-L1455)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1455–1455](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1455-L1455)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6090,7 +6090,7 @@ flowchart TD
 
 ### FieldDeclaration `_lines` · L1456–1456
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1456–1456](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1456-L1456)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1456–1456](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1456-L1456)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6111,7 +6111,7 @@ flowchart TD
 
 ### FieldDeclaration `_xAxis` · L1457–1457
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1457–1457](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1457-L1457)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1457–1457](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1457-L1457)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6132,7 +6132,7 @@ flowchart TD
 
 ### FieldDeclaration `_yAxis` · L1458–1458
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1458–1458](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1458-L1458)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1458–1458](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1458-L1458)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6153,7 +6153,7 @@ flowchart TD
 
 ### FieldDeclaration `_laserAxis` · L1459–1459
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1459–1459](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1459-L1459)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1459–1459](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1459-L1459)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6174,7 +6174,7 @@ flowchart TD
 
 ### FieldDeclaration `_stageXAxis` · L1460–1460
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1460–1460](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1460-L1460)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1460–1460](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1460-L1460)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6195,7 +6195,7 @@ flowchart TD
 
 ### FieldDeclaration `_stageYAxis` · L1461–1461
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1461–1461](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1461-L1461)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1461–1461](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1461-L1461)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6216,7 +6216,7 @@ flowchart TD
 
 ### FieldDeclaration `_deviceNo` · L1462–1462
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1462–1462](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1462-L1462)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1462–1462](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1462-L1462)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6231,7 +6231,7 @@ flowchart TD
 
 ### FieldDeclaration `_pointCount` · L1463–1463
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1463–1463](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1463-L1463)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1463–1463](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1463-L1463)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6246,7 +6246,7 @@ flowchart TD
 
 ### FieldDeclaration `_currentX` · L1464–1464
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1464–1464](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1464-L1464)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1464–1464](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1464-L1464)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6261,7 +6261,7 @@ flowchart TD
 
 ### FieldDeclaration `_currentY` · L1465–1465
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1465–1465](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1465-L1465)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1465–1465](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1465-L1465)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6276,7 +6276,7 @@ flowchart TD
 
 ### FieldDeclaration `_laserOutputPeriod` · L1466–1466
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1466–1466](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1466-L1466)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1466–1466](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1466-L1466)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6291,7 +6291,7 @@ flowchart TD
 
 ### FieldDeclaration `_jumpSpeedMeterPerSec` · L1467–1467
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1467–1467](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1467-L1467)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1467–1467](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1467-L1467)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6306,7 +6306,7 @@ flowchart TD
 
 ### FieldDeclaration `_markSpeedMeterPerSec` · L1468–1468
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1468–1468](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1468-L1468)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1468–1468](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1468-L1468)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6321,7 +6321,7 @@ flowchart TD
 
 ### FieldDeclaration `_tactTime` · L1469–1469
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1469–1469](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1469-L1469)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1469–1469](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1469-L1469)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6336,7 +6336,7 @@ flowchart TD
 
 ### FieldDeclaration `_nMarkDriveLaserControl` · L1470–1470
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1470–1470](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1470-L1470)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1470–1470](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1470-L1470)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6351,7 +6351,7 @@ flowchart TD
 
 ### FieldDeclaration `_scanPlannerStageEncoderMode` · L1471–1471
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1471–1471](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1471-L1471)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1471–1471](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1471-L1471)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6366,7 +6366,7 @@ flowchart TD
 
 ### FieldDeclaration `_createdAt` · L1472–1472
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1472–1472](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1472-L1472)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1472–1472](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1472-L1472)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6387,7 +6387,7 @@ flowchart TD
 
 ### ConstructorDeclaration `.ctor` · L1473–1477
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1473–1477](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1473-L1477)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1473–1477](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1473-L1477)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6407,7 +6407,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L46-L46) | new CAutomation1Script | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L46-L46) | new CAutomation1Script | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -6420,7 +6420,7 @@ flowchart TD
 
 ### PropertyDeclaration `FileName` · L1479–1479
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1479–1479](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1479-L1479)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1479–1479](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1479-L1479)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6435,7 +6435,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_FileName` · L1479–1479
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1479–1479](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1479-L1479)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1479–1479](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1479-L1479)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6450,7 +6450,7 @@ flowchart TD
 
 ### PropertyDeclaration `FilePath` · L1481–1487
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1481–1487](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1481-L1487)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1481–1487](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1481-L1487)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6465,7 +6465,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_FilePath` · L1483–1486
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1483–1486](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1483-L1486)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1483–1486](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1483-L1486)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6493,7 +6493,7 @@ flowchart TD
 
 ### PropertyDeclaration `Lines` · L1489–1495
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1489–1495](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1489-L1495)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1489–1495](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1489-L1495)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6508,7 +6508,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Lines` · L1491–1494
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1491–1494](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1491-L1494)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1491–1494](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1491-L1494)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6529,7 +6529,7 @@ flowchart TD
 
 ### MethodDeclaration `Clear` · L1497–1516
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1497–1516](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1497-L1516)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1497–1516](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1497-L1516)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6572,7 +6572,7 @@ flowchart TD
 
 ### MethodDeclaration `AddLine` · L1518–1524
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1518–1524](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1518-L1524)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1518–1524](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1518-L1524)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6617,7 +6617,7 @@ flowchart TD
 
 ### MethodDeclaration `Start` · L1526–1536
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1526–1536](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1526-L1536)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1526–1536](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1526-L1536)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6669,7 +6669,7 @@ flowchart TD
 
 ### MethodDeclaration `SetDeviceNo` · L1538–1541
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1538–1541](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1538-L1541)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1538–1541](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1538-L1541)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6703,7 +6703,7 @@ flowchart TD
 
 ### MethodDeclaration `SetNMarkDriveLaserControl` · L1543–1546
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1543–1546](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1543-L1546)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1543–1546](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1543-L1546)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6730,7 +6730,7 @@ flowchart TD
 
 ### MethodDeclaration `SetScanPlannerStageEncoderMode` · L1548–1551
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1548–1551](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1548-L1551)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1548–1551](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1548-L1551)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6757,7 +6757,7 @@ flowchart TD
 
 ### MethodDeclaration `DefaultSetting` · L1553–1578
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1553–1578](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1553-L1578)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1553–1578](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1553-L1578)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6831,7 +6831,7 @@ flowchart TD
 
 ### MethodDeclaration `DefaultFigureScanSetting` · L1580–1603
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1580–1603](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1580-L1603)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1580–1603](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1580-L1603)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6906,7 +6906,7 @@ flowchart TD
 
 ### MethodDeclaration `SetAxis` · L1605–1610
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1605–1610](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1605-L1610)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1605–1610](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1605-L1610)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6948,7 +6948,7 @@ flowchart TD
 
 ### MethodDeclaration `SetStageAxis` · L1612–1616
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1612–1616](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1612-L1616)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1612–1616](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1612-L1616)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6986,7 +6986,7 @@ flowchart TD
 
 ### MethodDeclaration `SetFrequency` · L1618–1625
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1618–1625](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1618-L1625)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1618–1625](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1618-L1625)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7034,7 +7034,7 @@ flowchart TD
 
 ### MethodDeclaration `SetLaserPower` · L1627–1641
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1627–1641](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1627-L1641)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1627–1641](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1627-L1641)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7094,7 +7094,7 @@ flowchart TD
 
 ### MethodDeclaration `SetLaserPowerNoDelay` · L1643–1652
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1643–1652](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1643-L1652)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1643–1652](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1643-L1652)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7148,7 +7148,7 @@ flowchart TD
 
 ### MethodDeclaration `SetPulseOnTimeLaserPower` · L1654–1670
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1654–1670](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1654-L1670)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1654–1670](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1654-L1670)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7210,7 +7210,7 @@ flowchart TD
 
 ### MethodDeclaration `SetLaserMode` · L1672–1678
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1672–1678](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1672-L1678)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1672–1678](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1672-L1678)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7229,9 +7229,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1565–1565](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1565-L1565) | SetLaserMode | True |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1592–1592](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1592-L1592) | SetLaserMode | True |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1669–1669](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1669-L1669) | SetLaserMode | True |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1565–1565](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1565-L1565) | SetLaserMode | True |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1592–1592](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1592-L1592) | SetLaserMode | True |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1669–1669](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1669-L1669) | SetLaserMode | True |
 
 호출하는 대상과 해석 범위:
 
@@ -7259,7 +7259,7 @@ flowchart TD
 
 ### MethodDeclaration `SetLaserDelay` · L1680–1685
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1680–1685](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1680-L1685)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1680–1685](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1680-L1685)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7297,7 +7297,7 @@ flowchart TD
 
 ### MethodDeclaration `SetJumpSpeed` · L1687–1692
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1687–1692](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1687-L1692)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1687–1692](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1687-L1692)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7337,7 +7337,7 @@ flowchart TD
 
 ### MethodDeclaration `SetJumpSpeedRate` · L1694–1704
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1694–1704](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1694-L1704)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1694–1704](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1694-L1704)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7389,7 +7389,7 @@ flowchart TD
 
 ### MethodDeclaration `SetMarkSpeed` · L1706–1710
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1706–1710](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1706-L1710)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1706–1710](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1706-L1710)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7425,7 +7425,7 @@ flowchart TD
 
 ### MethodDeclaration `SetStageSpeed` · L1712–1723
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1712–1723](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1712-L1723)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1712–1723](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1712-L1723)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7482,7 +7482,7 @@ flowchart TD
 
 ### MethodDeclaration `SetScannerAcc` · L1725–1737
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1725–1737](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1725-L1737)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1725–1737](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1725-L1737)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7501,7 +7501,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1560–1560](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1560-L1560) | SetScannerAcc | True |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1560–1560](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1560-L1560) | SetScannerAcc | True |
 
 호출하는 대상과 해석 범위:
 
@@ -7544,7 +7544,7 @@ flowchart TD
 
 ### MethodDeclaration `SetMarkAcc` · L1739–1748
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1739–1748](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1739-L1748)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1739–1748](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1739-L1748)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7592,7 +7592,7 @@ flowchart TD
 
 ### MethodDeclaration `SetIFOV` · L1750–1753
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1750–1753](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1750-L1753)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1750–1753](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1750-L1753)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7611,7 +7611,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1582–1582](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1582-L1582) | SetIFOV | True |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1582–1582](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1582-L1582) | SetIFOV | True |
 
 호출하는 대상과 해석 범위:
 
@@ -7630,7 +7630,7 @@ flowchart TD
 
 ### MethodDeclaration `SetIFOVEmulatedQuadratureDivider` · L1755–1778
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1755–1778](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1755-L1778)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1755–1778](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1755-L1778)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7643,7 +7643,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2068–2068](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2068-L2068) | SetIFOVEmulatedQuadratureDivider | True |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2068–2068](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2068-L2068) | SetIFOVEmulatedQuadratureDivider | True |
 
 호출하는 대상과 해석 범위:
 
@@ -7698,7 +7698,7 @@ flowchart TD
 
 ### MethodDeclaration `SetIFOVIO` · L1780–1810
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1780–1810](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1780-L1810)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1780–1810](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1780-L1810)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7776,7 +7776,7 @@ flowchart TD
 
 ### MethodDeclaration `SetIFOVScaleXY` · L1812–1823
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1812–1823](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1812-L1823)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1812–1823](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1812-L1823)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7822,7 +7822,7 @@ flowchart TD
 
 ### MethodDeclaration `SetIFOVTime` · L1825–1828
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1825–1828](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1825-L1828)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1825–1828](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1825-L1828)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7855,7 +7855,7 @@ flowchart TD
 
 ### MethodDeclaration `SetIFOVSize` · L1830–1833
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1830–1833](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1830-L1833)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1830–1833](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1830-L1833)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7890,7 +7890,7 @@ flowchart TD
 
 ### MethodDeclaration `SetIFOVTrackingSpeed` · L1835–1838
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1835–1838](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1835-L1838)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1835–1838](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1835-L1838)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7923,7 +7923,7 @@ flowchart TD
 
 ### MethodDeclaration `SetIFOVTrackingAccel` · L1840–1843
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1840–1843](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1840-L1843)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1840–1843](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1840-L1843)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7956,7 +7956,7 @@ flowchart TD
 
 ### MethodDeclaration `SetIFOVPair` · L1845–1850
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1845–1850](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1845-L1850)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1845–1850](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1845-L1850)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8002,7 +8002,7 @@ flowchart TD
 
 ### MethodDeclaration `SetIFOVSyncAxis` · L1852–1855
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1852–1855](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1852-L1855)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1852–1855](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1852-L1855)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8017,7 +8017,7 @@ flowchart TD
 
 ### MethodDeclaration `SetMoveBlending` · L1857–1860
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1857–1860](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1857-L1860)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1857–1860](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1857-L1860)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8036,8 +8036,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1557–1557](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1557-L1557) | SetMoveBlending | True |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1585–1585](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1585-L1585) | SetMoveBlending | True |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1557–1557](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1557-L1557) | SetMoveBlending | True |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1585–1585](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1585-L1585) | SetMoveBlending | True |
 
 호출하는 대상과 해석 범위:
 
@@ -8056,7 +8056,7 @@ flowchart TD
 
 ### MethodDeclaration `SetAbsoluteMode` · L1862–1865
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1862–1865](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1862-L1865)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1862–1865](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1862-L1865)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8069,8 +8069,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1559–1559](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1559-L1559) | SetAbsoluteMode | True |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1587–1587](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1587-L1587) | SetAbsoluteMode | True |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1559–1559](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1559-L1559) | SetAbsoluteMode | True |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1587–1587](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1587-L1587) | SetAbsoluteMode | True |
 
 호출하는 대상과 해석 범위:
 
@@ -8088,7 +8088,7 @@ flowchart TD
 
 ### MethodDeclaration `SetIncrementalMode` · L1867–1870
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1867–1870](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1867-L1870)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1867–1870](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1867-L1870)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8115,7 +8115,7 @@ flowchart TD
 
 ### MethodDeclaration `SetWaitModeAuto` · L1872–1875
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1872–1875](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1872-L1875)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1872–1875](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1872-L1875)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8128,8 +8128,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1558–1558](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1558-L1558) | SetWaitModeAuto | True |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1586–1586](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1586-L1586) | SetWaitModeAuto | True |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1558–1558](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1558-L1558) | SetWaitModeAuto | True |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1586–1586](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1586-L1586) | SetWaitModeAuto | True |
 
 호출하는 대상과 해석 범위:
 
@@ -8147,7 +8147,7 @@ flowchart TD
 
 ### MethodDeclaration `SetMoveDelay` · L1877–1894
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1877–1894](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1877-L1894)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1877–1894](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1877-L1894)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8168,8 +8168,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1631–1631](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1631-L1631) | SetMoveDelay | True |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1658–1658](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1658-L1658) | SetMoveDelay | True |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1631–1631](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1631-L1631) | SetMoveDelay | True |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1658–1658](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1658-L1658) | SetMoveDelay | True |
 
 호출하는 대상과 해석 범위:
 
@@ -8208,7 +8208,7 @@ flowchart TD
 
 ### MethodDeclaration `SetExecuteLineCount` · L1896–1904
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1896–1904](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1896-L1904)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1896–1904](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1896-L1904)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8227,8 +8227,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1573–1573](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1573-L1573) | SetExecuteLineCount | True |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1596–1596](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1596-L1596) | SetExecuteLineCount | True |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1573–1573](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1573-L1573) | SetExecuteLineCount | True |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1596–1596](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1596-L1596) | SetExecuteLineCount | True |
 
 호출하는 대상과 해석 범위:
 
@@ -8257,7 +8257,7 @@ flowchart TD
 
 ### MethodDeclaration `SetScannerRotate` · L1906–1912
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1906–1912](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1906-L1912)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1906–1912](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1906-L1912)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8302,7 +8302,7 @@ flowchart TD
 
 ### MethodDeclaration `SetScannerRotate` · L1914–1917
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1914–1917](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1914-L1917)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1914–1917](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1914-L1917)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8340,7 +8340,7 @@ flowchart TD
 
 ### MethodDeclaration `SetMoveUpdateRate` · L1919–1922
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1919–1922](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1919-L1922)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1919–1922](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1919-L1922)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8359,8 +8359,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1570–1570](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1570-L1570) | SetMoveUpdateRate | True |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1595–1595](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1595-L1595) | SetMoveUpdateRate | True |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1570–1570](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1570-L1570) | SetMoveUpdateRate | True |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1595–1595](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1595-L1595) | SetMoveUpdateRate | True |
 
 호출하는 대상과 해석 범위:
 
@@ -8378,7 +8378,7 @@ flowchart TD
 
 ### MethodDeclaration `SetCoordinatedAccelLimit` · L1924–1927
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1924–1927](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1924-L1927)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1924–1927](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1924-L1927)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8412,7 +8412,7 @@ flowchart TD
 
 ### MethodDeclaration `SetTaskAccelLimit` · L1929–1933
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1929–1933](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1929-L1933)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1929–1933](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1929-L1933)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8448,7 +8448,7 @@ flowchart TD
 
 ### MethodDeclaration `SetScanTrajectoryFIRFilterX` · L1935–1938
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1935–1938](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1935-L1938)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1935–1938](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1935-L1938)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8481,7 +8481,7 @@ flowchart TD
 
 ### MethodDeclaration `SetScanTrajectoryFIRFilterY` · L1940–1943
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1940–1943](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1940-L1943)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1940–1943](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1940-L1943)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8514,7 +8514,7 @@ flowchart TD
 
 ### MethodDeclaration `SetStageTrajectoryFIRFilterX` · L1945–1951
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1945–1951](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1945-L1951)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1945–1951](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1945-L1951)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8559,7 +8559,7 @@ flowchart TD
 
 ### MethodDeclaration `SetStageTrajectoryFIRFilterY` · L1953–1959
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1953–1959](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1953-L1959)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1953–1959](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1953-L1959)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8604,7 +8604,7 @@ flowchart TD
 
 ### MethodDeclaration `SetProjection` · L1961–1964
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1961–1964](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1961-L1964)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1961–1964](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1961-L1964)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8628,7 +8628,7 @@ flowchart TD
 
 ### MethodDeclaration `SetProjectionOff` · L1966–1969
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1966–1969](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1966-L1969)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1966–1969](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1966-L1969)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8649,7 +8649,7 @@ flowchart TD
 
 ### MethodDeclaration `SetGearing` · L1971–1974
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1971–1974](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1971-L1974)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1971–1974](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1971-L1974)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8671,7 +8671,7 @@ flowchart TD
 
 ### MethodDeclaration `SetGearingOff` · L1976–1979
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1976–1979](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1976-L1979)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1976–1979](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1976-L1979)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8692,7 +8692,7 @@ flowchart TD
 
 ### MethodDeclaration `SetSoftwareLimitSetup` · L1981–1990
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1981–1990](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1981-L1990)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1981–1990](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1981-L1990)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8738,7 +8738,7 @@ flowchart TD
 
 ### MethodDeclaration `SetAerotechEncoderReset` · L1992–2005
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:1992–2005](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1992-L2005)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:1992–2005](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1992-L2005)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8799,7 +8799,7 @@ flowchart TD
 
 ### MethodDeclaration `SetScanPlannerStageEncoder` · L2007–2014
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2007–2014](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2007-L2014)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2007–2014](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2007-L2014)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8848,7 +8848,7 @@ flowchart TD
 
 ### MethodDeclaration `SetEmulatedQuadratureDividerX` · L2016–2019
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2016–2019](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2016-L2019)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2016–2019](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2016-L2019)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8881,7 +8881,7 @@ flowchart TD
 
 ### MethodDeclaration `SetEmulatedQuadratureDividerY` · L2021–2024
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2021–2024](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2021-L2024)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2021–2024](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2021-L2024)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8914,7 +8914,7 @@ flowchart TD
 
 ### MethodDeclaration `SetStageEmulatedQuadratureDivider` · L2026–2037
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2026–2037](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2026-L2037)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2026–2037](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2026-L2037)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8967,7 +8967,7 @@ flowchart TD
 
 ### MethodDeclaration `SetPSO` · L2039–2116
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2039–2116](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2039-L2116)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2039–2116](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2039-L2116)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9124,7 +9124,7 @@ flowchart TD
 
 ### MethodDeclaration `SetPSODistance` · L2118–2121
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2118–2121](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2118-L2121)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2118–2121](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2118-L2121)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9159,7 +9159,7 @@ flowchart TD
 
 ### MethodDeclaration `SetPSOOnOff` · L2123–2126
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2123–2126](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2123-L2126)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2123–2126](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2123-L2126)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9178,8 +9178,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2088–2088](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2088-L2088) | SetPSOOnOff | True |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2111–2111](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2111-L2111) | SetPSOOnOff | True |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2088–2088](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2088-L2088) | SetPSOOnOff | True |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2111–2111](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2111-L2111) | SetPSOOnOff | True |
 
 호출하는 대상과 해석 범위:
 
@@ -9198,7 +9198,7 @@ flowchart TD
 
 ### MethodDeclaration `SetPSOChangePower` · L2128–2131
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2128–2131](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2128-L2131)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2128–2131](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2128-L2131)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9220,7 +9220,7 @@ flowchart TD
 
 ### MethodDeclaration `SetPSOFire` · L2133–2136
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2133–2136](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2133-L2136)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2133–2136](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2133-L2136)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9245,7 +9245,7 @@ flowchart TD
 
 ### MethodDeclaration `SetPSOLaserWindowMask` · L2138–2141
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2138–2141](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2138-L2141)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2138–2141](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2138-L2141)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9268,7 +9268,7 @@ flowchart TD
 
 ### MethodDeclaration `DeclareEncoderVariable` · L2143–2145
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2143–2145](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2143-L2145)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2143–2145](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2143-L2145)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9290,7 +9290,7 @@ flowchart TD
 
 ### MethodDeclaration `InitDeclareVariable` · L2147–2154
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2147–2154](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2147-L2154)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2147–2154](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2147-L2154)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9325,7 +9325,7 @@ flowchart TD
 
 ### MethodDeclaration `InitDeclareVariableIFOV` · L2156–2159
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2156–2159](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2156-L2159)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2156–2159](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2156-L2159)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9340,7 +9340,7 @@ flowchart TD
 
 ### MethodDeclaration `SetWaitForEncoder` · L2161–2167
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2161–2167](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2161-L2167)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2161–2167](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2161-L2167)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9387,7 +9387,7 @@ flowchart TD
 
 ### MethodDeclaration `SetWaitForEncoder` · L2169–2194
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2169–2194](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2169-L2194)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2169–2194](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2169-L2194)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9479,7 +9479,7 @@ flowchart TD
 
 ### MethodDeclaration `SetWaitForEncoder2Axis` · L2196–2210
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2196–2210](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2196-L2210)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2196–2210](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2196-L2210)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9559,7 +9559,7 @@ flowchart TD
 
 ### MethodDeclaration `SetWaitForStartAxis2` · L2212–2235
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2212–2235](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2212-L2235)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2212–2235](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2212-L2235)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9654,7 +9654,7 @@ flowchart TD
 
 ### MethodDeclaration `SetEncoderScaleFactor` · L2237–2247
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2237–2247](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2237-L2247)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2237–2247](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2237-L2247)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9708,7 +9708,7 @@ flowchart TD
 
 ### MethodDeclaration `SetEncoderScaleFactor` · L2249–2256
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2249–2256](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2249-L2256)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2249–2256](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2249-L2256)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9756,7 +9756,7 @@ flowchart TD
 
 ### MethodDeclaration `SetEncoderScaleFactor` · L2258–2269
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2258–2269](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2258-L2269)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2258–2269](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2258-L2269)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9819,7 +9819,7 @@ flowchart TD
 
 ### MethodDeclaration `SetEncoderScaleFactorByPrimaryDivider` · L2271–2283
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2271–2283](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2271-L2283)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2271–2283](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2271-L2283)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9880,7 +9880,7 @@ flowchart TD
 
 ### MethodDeclaration `InitEncoderCount` · L2285–2289
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2285–2289](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2285-L2289)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2285–2289](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2285-L2289)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9917,7 +9917,7 @@ flowchart TD
 
 ### MethodDeclaration `EncoderNotFeedback` · L2291–2295
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2291–2295](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2291-L2295)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2291–2295](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2291-L2295)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9954,7 +9954,7 @@ flowchart TD
 
 ### MethodDeclaration `ReleaseEncoderScaleFactor` · L2297–2301
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2297–2301](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2297-L2301)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2297–2301](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2297-L2301)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9991,7 +9991,7 @@ flowchart TD
 
 ### MethodDeclaration `LaserAuto` · L2303–2306
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2303–2306](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2303-L2306)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2303–2306](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2303-L2306)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10004,8 +10004,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2089–2089](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2089-L2089) | LaserAuto | True |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2115–2115](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2115-L2115) | LaserAuto | True |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2089–2089](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2089-L2089) | LaserAuto | True |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2115–2115](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2115-L2115) | LaserAuto | True |
 
 호출하는 대상과 해석 범위:
 
@@ -10023,7 +10023,7 @@ flowchart TD
 
 ### MethodDeclaration `LaserOn` · L2308–2311
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2308–2311](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2308-L2311)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2308–2311](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2308-L2311)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10050,7 +10050,7 @@ flowchart TD
 
 ### MethodDeclaration `LaserOff` · L2313–2316
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2313–2316](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2313-L2316)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2313–2316](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2313-L2316)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10063,7 +10063,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2387–2387](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2387-L2387) | LaserOff | True |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2387–2387](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2387-L2387) | LaserOff | True |
 
 호출하는 대상과 해석 범위:
 
@@ -10081,7 +10081,7 @@ flowchart TD
 
 ### MethodDeclaration `PsoLaserControl` · L2318–2321
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2318–2321](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2318-L2321)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2318–2321](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2318-L2321)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10103,7 +10103,7 @@ flowchart TD
 
 ### MethodDeclaration `LaserFire` · L2323–2326
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2323–2326](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2323-L2326)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2323–2326](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2323-L2326)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10124,7 +10124,7 @@ flowchart TD
 
 ### MethodDeclaration `Jump` · L2328–2340
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2328–2340](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2328-L2340)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2328–2340](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2328-L2340)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10144,7 +10144,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2365–2365](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2365-L2365) | Jump | True |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2365–2365](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2365-L2365) | Jump | True |
 
 호출하는 대상과 해석 범위:
 
@@ -10181,7 +10181,7 @@ flowchart TD
 
 ### MethodDeclaration `Mark` · L2342–2354
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2342–2354](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2342-L2354)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2342–2354](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2342-L2354)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10201,7 +10201,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2370–2370](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2370-L2370) | Mark | True |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2370–2370](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2370-L2370) | Mark | True |
 
 호출하는 대상과 해석 범위:
 
@@ -10238,7 +10238,7 @@ flowchart TD
 
 ### MethodDeclaration `GCodeMove` · L2356–2361
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2356–2361](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2356-L2361)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2356–2361](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2356-L2361)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10258,7 +10258,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1602–1602](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1602-L1602) | GCodeMove | True |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1602–1602](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1602-L1602) | GCodeMove | True |
 
 호출하는 대상과 해석 범위:
 
@@ -10282,7 +10282,7 @@ flowchart TD
 
 ### MethodDeclaration `JumpRel` · L2363–2366
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2363–2366](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2363-L2366)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2363–2366](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2363-L2366)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10316,7 +10316,7 @@ flowchart TD
 
 ### MethodDeclaration `MarkRel` · L2368–2371
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2368–2371](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2368-L2371)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2368–2371](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2368-L2371)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10350,7 +10350,7 @@ flowchart TD
 
 ### MethodDeclaration `Arc` · L2373–2382
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2373–2382](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2373-L2382)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2373–2382](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2373-L2382)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10406,7 +10406,7 @@ flowchart TD
 
 ### MethodDeclaration `JumpLinear` · L2384–2393
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2384–2393](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2384-L2393)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2384–2393](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2384-L2393)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10456,7 +10456,7 @@ flowchart TD
 
 ### MethodDeclaration `WaitMoveDone` · L2395–2398
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2395–2398](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2395-L2398)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2395–2398](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2395-L2398)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10469,8 +10469,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2060–2060](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2060-L2060) | WaitMoveDone | True |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2072–2072](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2072-L2072) | WaitMoveDone | True |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2060–2060](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2060-L2060) | WaitMoveDone | True |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2072–2072](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2072-L2072) | WaitMoveDone | True |
 
 호출하는 대상과 해석 범위:
 
@@ -10488,7 +10488,7 @@ flowchart TD
 
 ### MethodDeclaration `Dwell` · L2400–2408
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2400–2408](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2400-L2408)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2400–2408](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2400-L2408)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10534,7 +10534,7 @@ flowchart TD
 
 ### MethodDeclaration `EnableAxisPair` · L2410–2413
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2410–2413](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2410-L2413)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2410–2413](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2410-L2413)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10561,7 +10561,7 @@ flowchart TD
 
 ### MethodDeclaration `DisableAxisPair` · L2415–2418
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2415–2418](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2415-L2418)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2415–2418](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2415-L2418)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10588,7 +10588,7 @@ flowchart TD
 
 ### MethodDeclaration `FaultAckAxisPair` · L2420–2423
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2420–2423](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2420-L2423)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2420–2423](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2420-L2423)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10603,7 +10603,7 @@ flowchart TD
 
 ### MethodDeclaration `HomeAxisPair` · L2425–2428
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2425–2428](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2425-L2428)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2425–2428](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2425-L2428)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10630,7 +10630,7 @@ flowchart TD
 
 ### MethodDeclaration `OffsetClearAxisPair` · L2430–2433
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2430–2433](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2430-L2433)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2430–2433](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2430-L2433)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10645,7 +10645,7 @@ flowchart TD
 
 ### MethodDeclaration `OffsetSetAxisPair` · L2435–2438
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2435–2438](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2435-L2438)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2435–2438](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2435-L2438)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10667,7 +10667,7 @@ flowchart TD
 
 ### MethodDeclaration `SetSignalLogTrigger` · L2440–2443
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2440–2443](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2440-L2443)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2440–2443](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2440-L2443)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10688,7 +10688,7 @@ flowchart TD
 
 ### MethodDeclaration `ProgramStart` · L2445–2448
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2445–2448](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2445-L2448)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2445–2448](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2445-L2448)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10715,7 +10715,7 @@ flowchart TD
 
 ### MethodDeclaration `ProgramEnd` · L2450–2453
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2450–2453](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2450-L2453)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2450–2453](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2450-L2453)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10742,7 +10742,7 @@ flowchart TD
 
 ### MethodDeclaration `BufferedEnd` · L2455–2458
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2455–2458](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2455-L2458)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2455–2458](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2455-L2458)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10769,7 +10769,7 @@ flowchart TD
 
 ### MethodDeclaration `WaitInpos` · L2460–2463
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2460–2463](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2460-L2463)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2460–2463](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2460-L2463)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10784,7 +10784,7 @@ flowchart TD
 
 ### MethodDeclaration `SetHomePos` · L2465–2468
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2465–2468](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2465-L2468)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2465–2468](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2465-L2468)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10799,7 +10799,7 @@ flowchart TD
 
 ### MethodDeclaration `SetGalvoPosZero` · L2470–2475
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2470–2475](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2470-L2475)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2470–2475](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2470-L2475)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10828,7 +10828,7 @@ flowchart TD
 
 ### MethodDeclaration `End` · L2477–2488
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2477–2488](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2477-L2488)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2477–2488](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2477-L2488)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10847,7 +10847,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2495–2495](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2495-L2495) | End | True |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2495–2495](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2495-L2495) | End | True |
 
 호출하는 대상과 해석 범위:
 
@@ -10884,7 +10884,7 @@ flowchart TD
 
 ### MethodDeclaration `Save` · L2490–2501
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2490–2501](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2490-L2501)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2490–2501](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2490-L2501)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10940,7 +10940,7 @@ flowchart TD
 
 ### MethodDeclaration `AddMoveTactTime` · L2503–2512
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2503–2512](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2503-L2512)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2503–2512](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2503-L2512)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10961,8 +10961,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2337–2337](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2337-L2337) | AddMoveTactTime | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2351–2351](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2351-L2351) | AddMoveTactTime | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2337–2337](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2337-L2337) | AddMoveTactTime | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2351–2351](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2351-L2351) | AddMoveTactTime | False |
 
 호출하는 대상과 해석 범위:
 
@@ -10998,7 +10998,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeAxis` · L2514–2517
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2514–2517](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2514-L2517)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2514–2517](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2514-L2517)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11018,33 +11018,33 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1607–1607](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1607-L1607) | NormalizeAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1608–1608](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1608-L1608) | NormalizeAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1609–1609](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1609-L1609) | NormalizeAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1614–1614](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1614-L1614) | NormalizeAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1615–1615](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1615-L1615) | NormalizeAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1849–1849](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1849-L1849) | NormalizeAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1849–1849](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1849-L1849) | NormalizeAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1916–1916](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1916-L1916) | NormalizeAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1994–1994](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1994-L1994) | NormalizeAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1995–1995](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1995-L1995) | NormalizeAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2009–2009](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2009-L2009) | NormalizeAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2163–2163](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2163-L2163) | NormalizeAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2171–2171](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2171-L2171) | NormalizeAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2198–2198](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2198-L2198) | NormalizeAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2199–2199](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2199-L2199) | NormalizeAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2214–2214](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2214-L2214) | NormalizeAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2215–2215](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2215-L2215) | NormalizeAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2244–2244](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2244-L2244) | NormalizeAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2245–2245](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2245-L2245) | NormalizeAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2251–2251](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2251-L2251) | NormalizeAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2252–2252](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2252-L2252) | NormalizeAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2265–2265](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2265-L2265) | NormalizeAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2273–2273](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2273-L2273) | NormalizeAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2274–2274](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2274-L2274) | NormalizeAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2287–2287](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2287-L2287) | NormalizeAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2293–2293](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2293-L2293) | NormalizeAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2299–2299](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2299-L2299) | NormalizeAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1607–1607](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1607-L1607) | NormalizeAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1608–1608](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1608-L1608) | NormalizeAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1609–1609](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1609-L1609) | NormalizeAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1614–1614](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1614-L1614) | NormalizeAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1615–1615](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1615-L1615) | NormalizeAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1849–1849](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1849-L1849) | NormalizeAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1849–1849](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1849-L1849) | NormalizeAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1916–1916](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1916-L1916) | NormalizeAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1994–1994](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1994-L1994) | NormalizeAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1995–1995](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1995-L1995) | NormalizeAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2009–2009](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2009-L2009) | NormalizeAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2163–2163](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2163-L2163) | NormalizeAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2171–2171](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2171-L2171) | NormalizeAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2198–2198](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2198-L2198) | NormalizeAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2199–2199](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2199-L2199) | NormalizeAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2214–2214](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2214-L2214) | NormalizeAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2215–2215](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2215-L2215) | NormalizeAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2244–2244](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2244-L2244) | NormalizeAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2245–2245](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2245-L2245) | NormalizeAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2251–2251](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2251-L2251) | NormalizeAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2252–2252](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2252-L2252) | NormalizeAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2265–2265](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2265-L2265) | NormalizeAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2273–2273](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2273-L2273) | NormalizeAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2274–2274](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2274-L2274) | NormalizeAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2287–2287](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2287-L2287) | NormalizeAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2293–2293](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2293-L2293) | NormalizeAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2299–2299](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2299-L2299) | NormalizeAxis | False |
 
 호출하는 대상과 해석 범위:
 
@@ -11066,7 +11066,7 @@ flowchart TD
 
 ### MethodDeclaration `IsUsableAxis` · L2519–2522
 
-[Drilling.File/Script/CAutomation1ScriptFile.cs:2519–2522](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2519-L2522)
+[Drilling.File/Script/CAutomation1ScriptFile.cs:2519–2522](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2519-L2522)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11085,32 +11085,32 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1714–1714](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1714-L1714) | IsUsableAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1719–1719](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1719-L1719) | IsUsableAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1757–1757](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1757-L1757) | IsUsableAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1762–1762](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1762-L1762) | IsUsableAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1767–1767](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1767-L1767) | IsUsableAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1773–1773](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1773-L1773) | IsUsableAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1784–1784](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1784-L1784) | IsUsableAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1791–1791](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1791-L1791) | IsUsableAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1801–1801](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1801-L1801) | IsUsableAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1806–1806](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1806-L1806) | IsUsableAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1814–1814](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1814-L1814) | IsUsableAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1819–1819](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1819-L1819) | IsUsableAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1947–1947](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1947-L1947) | IsUsableAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1955–1955](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1955-L1955) | IsUsableAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1996–1996](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L1996-L1996) | IsUsableAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2001–2001](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2001-L2001) | IsUsableAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2010–2010](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2010-L2010) | IsUsableAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2028–2028](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2028-L2028) | IsUsableAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2033–2033](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2033-L2033) | IsUsableAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2216–2216](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2216-L2216) | IsUsableAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2216–2216](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2216-L2216) | IsUsableAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2223–2223](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2223-L2223) | IsUsableAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2223–2223](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2223-L2223) | IsUsableAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2230–2230](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2230-L2230) | IsUsableAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2230–2230](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2230-L2230) | IsUsableAxis | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:2275–2275](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Script/CAutomation1ScriptFile.cs#L2275-L2275) | IsUsableAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1714–1714](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1714-L1714) | IsUsableAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1719–1719](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1719-L1719) | IsUsableAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1757–1757](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1757-L1757) | IsUsableAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1762–1762](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1762-L1762) | IsUsableAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1767–1767](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1767-L1767) | IsUsableAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1773–1773](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1773-L1773) | IsUsableAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1784–1784](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1784-L1784) | IsUsableAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1791–1791](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1791-L1791) | IsUsableAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1801–1801](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1801-L1801) | IsUsableAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1806–1806](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1806-L1806) | IsUsableAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1814–1814](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1814-L1814) | IsUsableAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1819–1819](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1819-L1819) | IsUsableAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1947–1947](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1947-L1947) | IsUsableAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1955–1955](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1955-L1955) | IsUsableAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1996–1996](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1996-L1996) | IsUsableAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2001–2001](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2001-L2001) | IsUsableAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2010–2010](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2010-L2010) | IsUsableAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2028–2028](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2028-L2028) | IsUsableAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2033–2033](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2033-L2033) | IsUsableAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2216–2216](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2216-L2216) | IsUsableAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2216–2216](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2216-L2216) | IsUsableAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2223–2223](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2223-L2223) | IsUsableAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2223–2223](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2223-L2223) | IsUsableAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2230–2230](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2230-L2230) | IsUsableAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2230–2230](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2230-L2230) | IsUsableAxis | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:2275–2275](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L2275-L2275) | IsUsableAxis | False |
 
 호출하는 대상과 해석 범위:
 

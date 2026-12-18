@@ -1,6 +1,6 @@
 {
   "schema": "a3-diagram-spec-v1",
-  "sourceCommit": "c685e8bb1d4a6561222c2760cabffde8882a1e21",
+  "sourceCommit": "543678f2c0c5632cfffefca3a42214eb50f93a8c",
   "evidenceScope": "static_source_only",
   "runtimeValidated": false,
   "diagrams": [
@@ -487,10 +487,10 @@
         },
         {
           "id": "n5",
-          "label": "실제 장치 응답 대조 · CONNECT는 Ready 아님",
+          "label": "MELSEC 재조회 · 전송과 수신 구분",
           "lines": [
-            "실제 장치 응답 대조",
-            "CONNECT는 Ready 아님"
+            "MELSEC 재조회",
+            "전송과 수신 구분"
           ],
           "x": 830,
           "y": 315,
@@ -611,10 +611,10 @@
         },
         {
           "id": "n2",
-          "label": "UI 모듈·peer 표시 · 응답 품질과 구분",
+          "label": "MELSEC 값 게시 · 최신 그룹·잠금",
           "lines": [
-            "UI 모듈·peer 표시",
-            "응답 품질과 구분"
+            "MELSEC 값 게시",
+            "최신 그룹·잠금"
           ],
           "x": 830,
           "y": 100,
@@ -733,14 +733,14 @@
     },
     {
       "id": "07-change",
-      "title": "12.17.0 변경 영향과 검증 범위",
+      "title": "12.18.0 변경 영향과 검증 범위",
       "nodes": [
         {
           "id": "n0",
-          "label": "9864b096 → c685e8bb · 원본 master Ver12.16.0",
+          "label": "c685e8bb → 543678f2 · 원본 master Ver12.17.0",
           "lines": [
-            "9864b096 → c685e8bb",
-            "원본 master Ver12.16.0"
+            "c685e8bb → 543678f2",
+            "원본 master Ver12.17.0"
           ],
           "x": 30,
           "y": 100,
@@ -750,10 +750,10 @@
         },
         {
           "id": "n1",
-          "label": "Shift·최종 보정·파워 · 범위와 재사용 조건",
+          "label": "보조축·MELSEC 조회 · 완료·수신값 구분",
           "lines": [
-            "Shift·최종 보정·파워",
-            "범위와 재사용 조건"
+            "보조축·MELSEC 조회",
+            "완료·수신값 구분"
           ],
           "x": 430,
           "y": 100,
@@ -802,10 +802,10 @@
         },
         {
           "id": "n5",
-          "label": "현장 검증이 남은 경계 · Head 경계·복구·재사용",
+          "label": "현장 검증이 남은 경계 · 중단·재조회·공유 축",
           "lines": [
             "현장 검증이 남은 경계",
-            "Head 경계·복구·재사용"
+            "중단·재조회·공유 축"
           ],
           "x": 830,
           "y": 315,
@@ -1443,5 +1443,5 @@
       }
     }
   ],
-  "documentVersion": "12.17.0"
+  "documentVersion": "12.18.0"
 }

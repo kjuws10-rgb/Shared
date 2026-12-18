@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
+| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
 | 원본 SHA256 | 2e3987634b3afa57f2ff544a7cbd094306797f8bc8c6fc4a52d3ce51a3e7ff12 |
 | 파일 분류 | code |
 | 원본 크기/행 | 12,877 bytes / 306 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -72,7 +72,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### EnumMemberDeclaration `Cancel` · L8–8
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:8–8](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L8-L8)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:8–8](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L8-L8)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -87,7 +87,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### EnumMemberDeclaration `AllFromStart` · L8–8
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:8–8](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L8-L8)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:8–8](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L8-L8)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -102,7 +102,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### EnumMemberDeclaration `InspectionFromStart` · L8–8
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:8–8](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L8-L8)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:8–8](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L8-L8)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -117,7 +117,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### EnumMemberDeclaration `Cancel` · L9–9
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L9-L9)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L9-L9)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -132,7 +132,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### EnumMemberDeclaration `Dummy` · L9–9
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L9-L9)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L9-L9)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -147,7 +147,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### EnumMemberDeclaration `StagePcData` · L9–9
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L9-L9)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L9-L9)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -162,7 +162,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_alternateSelected` · L13–13
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L13-L13)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -177,7 +177,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `ShowConfirmation` · L14–21
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:14–21](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L14-L21)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:14–21](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L14-L21)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -219,7 +219,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `ShowReinspectionBeamChoice` · L23–27
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:23–27](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L23-L27)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:23–27](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L23-L27)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -259,7 +259,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `CreateReinspectionBeamChoice` · L29–41
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:29–41](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L29-L41)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:29–41](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L29-L41)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -314,7 +314,7 @@ flowchart TD
 
 ### MethodDeclaration `ShowDuplicateOffsetConfirmation` · L43–52
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:43–52](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L43-L52)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:43–52](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L43-L52)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -359,7 +359,7 @@ flowchart TD
 
 ### MethodDeclaration `ShowSavedResultLoadConfirmation` · L54–62
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:54–62](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L54-L62)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:54–62](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L54-L62)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -400,7 +400,7 @@ flowchart TD
 
 ### MethodDeclaration `ShowRecipeFolderCopy` · L64–72
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:64–72](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L64-L72)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:64–72](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L64-L72)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -441,7 +441,7 @@ flowchart TD
 
 ### MethodDeclaration `ShowGlassDataSourceChoice` · L74–95
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:74–95](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L74-L95)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:74–95](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L74-L95)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -487,7 +487,7 @@ flowchart TD
 
 ### MethodDeclaration `ShowRecipeFolderRename` · L98–102
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:98–102](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L98-L102)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:98–102](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L98-L102)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -528,7 +528,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateRecipeFolderRename` · L104–115
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:104–115](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L104-L115)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:104–115](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L104-L115)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -586,7 +586,7 @@ flowchart TD
 
 ### MethodDeclaration `ShowRecipeFolderDelete` · L117–117
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L117-L117)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L117-L117)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -620,7 +620,7 @@ flowchart TD
 
 ### MethodDeclaration `ShowRecipeFolderAction` · L118–126
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:118–126](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L118-L126)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:118–126](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L118-L126)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -663,7 +663,7 @@ flowchart TD
 
 ### MethodDeclaration `PostPowerLogWarning` · L129–143
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:129–143](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L129-L143)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:129–143](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L129-L143)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -725,7 +725,7 @@ flowchart TD
 
 ### MethodDeclaration `ShowCompletion` · L145–148
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:145–148](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L145-L148)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:145–148](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L145-L148)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -760,7 +760,7 @@ flowchart TD
 
 ### MethodDeclaration `ShowWarning` · L150–153
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:150–153](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L150-L153)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:150–153](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L150-L153)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -795,7 +795,7 @@ flowchart TD
 
 ### MethodDeclaration `ShowStartupFailure` · L155–166
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:155–166](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L155-L166)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:155–166](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L155-L166)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -840,7 +840,7 @@ flowchart TD
 
 ### MethodDeclaration `ShowReviewResumeChoice` · L168–182
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:168–182](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L168-L182)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:168–182](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L168-L182)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -894,7 +894,7 @@ flowchart TD
 
 ### MethodDeclaration `ShowFineRetryChoice` · L184–189
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:184–189](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L184-L189)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:184–189](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L184-L189)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -936,7 +936,7 @@ flowchart TD
 
 ### MethodDeclaration `ShowDefaultRestartChoice` · L191–196
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:191–196](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L191-L196)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:191–196](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L191-L196)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -978,7 +978,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateDefaultRestartChoice` · L198–208
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:198–208](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L198-L208)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:198–208](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L198-L208)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1035,7 +1035,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateFineRetryChoice` · L210–218
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:210–218](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L210-L218)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:210–218](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L210-L218)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1085,7 +1085,7 @@ flowchart TD
 
 ### MethodDeclaration `ShowMessage` · L220–229
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:220–229](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L220-L229)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:220–229](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L220-L229)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1129,7 +1129,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateOffsetApplyConfirmation` · L231–254
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:231–254](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L231-L254)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:231–254](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L231-L254)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1197,7 +1197,7 @@ flowchart TD
 
 ### ConstructorDeclaration `.ctor` · L256–271
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:256–271](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L256-L271)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:256–271](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L256-L271)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1256,7 +1256,7 @@ flowchart TD
 
 ### MethodDeclaration `OnKeyDown` · L273–281
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:273–281](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L273-L281)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:273–281](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L273-L281)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1301,7 +1301,7 @@ flowchart TD
 
 ### MethodDeclaration `OnConfirmClicked` · L283–286
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:283–286](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L283-L286)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:283–286](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L283-L286)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1329,7 +1329,7 @@ flowchart TD
 
 ### MethodDeclaration `OnCancelClicked` · L288–292
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:288–292](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L288-L292)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:288–292](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L288-L292)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1358,7 +1358,7 @@ flowchart TD
 
 ### MethodDeclaration `OnAbortClicked` · L294–298
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:294–298](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L294-L298)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:294–298](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L294-L298)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1387,7 +1387,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Cancel` · L303–303
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:303–303](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L303-L303)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:303–303](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L303-L303)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1402,7 +1402,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Resume` · L304–304
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:304–304](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L304-L304)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:304–304](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L304-L304)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1417,7 +1417,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Restart` · L305–305
 
-[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:305–305](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L305-L305)
+[Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:305–305](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L305-L305)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
+| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
 | 원본 SHA256 | 708a13c6dfeb7dd58f3296a4562ed18962a85c8529193b90f2d7568233ca2a04 |
 | 파일 분류 | code |
 | 원본 크기/행 | 20,537 bytes / 520 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -80,7 +80,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_headRowsProvider` · L13–13
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L13-L13)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -95,7 +95,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_validateApply` · L14–14
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L14-L14)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L14-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -110,7 +110,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_lifetime` · L15–15
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L15-L15)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L15-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -138,7 +138,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_range` · L16–16
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L16-L16)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -153,7 +153,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_totalProvider` · L17–17
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L17-L17)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -168,7 +168,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_isLoading` · L18–18
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L18-L18)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L18-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -189,7 +189,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_ready` · L19–19
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L19-L19)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L19-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -204,7 +204,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### ConstructorDeclaration `.ctor` · L20–28
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:20–28](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L20-L28)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:20–28](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L20-L28)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -243,7 +243,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### ConstructorDeclaration `.ctor` · L30–37
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:30–37](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L30-L37)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:30–37](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L30-L37)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -284,7 +284,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### ConstructorDeclaration `.ctor` · L39–48
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:39–48](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L39-L48)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:39–48](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L39-L48)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -310,7 +310,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### ConstructorDeclaration `.ctor` · L50–108
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:50–108](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L50-L108)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:50–108](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L50-L108)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -336,7 +336,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:1928–1936](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/CRootView.cs#L1928-L1936) | new CShiftOffsetDialog | False |
+| [Drilling.UI/CRootView.cs:1935–1943](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1935-L1943) | new CShiftOffsetDialog | False |
 
 호출하는 대상과 해석 범위:
 
@@ -385,7 +385,7 @@ flowchart TD
 
 ### LocalFunctionStatement `OnLoaded` · L78–107
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:78–107](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L78-L107)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:78–107](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L78-L107)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -468,7 +468,7 @@ flowchart TD
 
 ### MethodDeclaration `OnClosed` · L110–115
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:110–115](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L110-L115)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:110–115](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L110-L115)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -505,7 +505,7 @@ flowchart TD
 
 ### PropertyDeclaration `ResultIsRelative` · L117–117
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L117-L117)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L117-L117)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -520,7 +520,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ResultIsRelative` · L117–117
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L117-L117)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L117-L117)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -535,7 +535,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_ResultIsRelative` · L117–117
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L117-L117)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L117-L117)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -556,7 +556,7 @@ flowchart TD
 
 ### PropertyDeclaration `ResultShiftOffsetX` · L118–118
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L118-L118)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L118-L118)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -571,7 +571,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ResultShiftOffsetX` · L118–118
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L118-L118)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L118-L118)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -586,7 +586,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_ResultShiftOffsetX` · L118–118
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L118-L118)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L118-L118)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -607,7 +607,7 @@ flowchart TD
 
 ### PropertyDeclaration `ResultShiftOffsetY` · L119–119
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L119-L119)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L119-L119)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -622,7 +622,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ResultShiftOffsetY` · L119–119
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L119-L119)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L119-L119)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -637,7 +637,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_ResultShiftOffsetY` · L119–119
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L119-L119)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L119-L119)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -658,7 +658,7 @@ flowchart TD
 
 ### MethodDeclaration `ShowRange` · L121–153
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:121–153](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L121-L153)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:121–153](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L121-L153)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -677,7 +677,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L65-L65) | ShowRange | False |
+| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L65-L65) | ShowRange | False |
 
 호출하는 대상과 해석 범위:
 
@@ -744,7 +744,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Limit` · L123–128
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:123–128](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L123-L128)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:123–128](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L123-L128)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -763,10 +763,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:134–134](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L134-L134) | Limit | False |
-| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:142–142](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L142-L142) | Limit | False |
-| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:149–149](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L149-L149) | Limit | False |
-| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:151–151](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L151-L151) | Limit | False |
+| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:134–134](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L134-L134) | Limit | False |
+| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:142–142](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L142-L142) | Limit | False |
+| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:149–149](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L149-L149) | Limit | False |
+| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:151–151](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L151-L151) | Limit | False |
 
 호출하는 대상과 해석 범위:
 
@@ -791,7 +791,7 @@ flowchart TD
 
 ### MethodDeclaration `OnShiftInputChanged` · L155–163
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:155–163](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L155-L163)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:155–163](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L155-L163)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -836,7 +836,7 @@ flowchart TD
 
 ### MethodDeclaration `OnShiftModeChanged` · L165–165
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:165–165](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L165-L165)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:165–165](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L165-L165)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -870,7 +870,7 @@ flowchart TD
 
 ### MethodDeclaration `RefreshPreview` · L167–194
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:167–194](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L167-L194)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:167–194](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L167-L194)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -883,10 +883,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L83-L83) | RefreshPreview | False |
-| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L97-L97) | RefreshPreview | False |
-| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:162–162](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L162-L162) | RefreshPreview | False |
-| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:165–165](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L165-L165) | RefreshPreview | False |
+| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L83-L83) | RefreshPreview | False |
+| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L97-L97) | RefreshPreview | False |
+| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:162–162](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L162-L162) | RefreshPreview | False |
+| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:165–165](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L165-L165) | RefreshPreview | False |
 
 호출하는 대상과 해석 범위:
 
@@ -948,7 +948,7 @@ flowchart TD
 
 ### MethodDeclaration `TryResolveTotal` · L196–217
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:196–217](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L196-L217)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:196–217](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L196-L217)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -972,8 +972,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:178–178](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L178-L178) | TryResolveTotal | False |
-| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:451–451](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L451-L451) | TryResolveTotal | False |
+| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:178–178](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L178-L178) | TryResolveTotal | False |
+| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:451–451](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L451-L451) | TryResolveTotal | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1021,7 +1021,7 @@ flowchart TD
 
 ### MethodDeclaration `ShowPreviewError` · L219–226
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:219–226](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L219-L226)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:219–226](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L219-L226)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1040,8 +1040,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:180–180](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L180-L180) | ShowPreviewError | False |
-| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:192–192](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L192-L192) | ShowPreviewError | False |
+| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:180–180](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L180-L180) | ShowPreviewError | False |
+| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:192–192](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L192-L192) | ShowPreviewError | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1065,7 +1065,7 @@ flowchart TD
 
 ### MethodDeclaration `TryReadInputs` · L228–252
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:228–252](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L228-L252)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:228–252](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L228-L252)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1086,8 +1086,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:177–177](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L177-L177) | TryReadInputs | False |
-| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:450–450](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L450-L450) | TryReadInputs | False |
+| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:177–177](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L177-L177) | TryReadInputs | False |
+| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:450–450](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L450-L450) | TryReadInputs | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1140,7 +1140,7 @@ flowchart TD
 
 ### MethodDeclaration `RoundForApply` · L254–254
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:254–254](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L254-L254)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:254–254](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L254-L254)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1159,10 +1159,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:249–249](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L249-L249) | RoundForApply | False |
-| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:250–250](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L250-L250) | RoundForApply | False |
-| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:259–259](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L259-L259) | RoundForApply | False |
-| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:259–259](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L259-L259) | RoundForApply | False |
+| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:249–249](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L249-L249) | RoundForApply | False |
+| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:250–250](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L250-L250) | RoundForApply | False |
+| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:259–259](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L259-L259) | RoundForApply | False |
+| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:259–259](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L259-L259) | RoundForApply | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1182,7 +1182,7 @@ flowchart TD
 
 ### MethodDeclaration `GetRangeError` · L257–259
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:257–259](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L257-L259)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:257–259](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L257-L259)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1202,9 +1202,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:244–244](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L244-L244) | GetRangeError | False |
-| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:399–399](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L399-L399) | GetRangeError | False |
-| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:399–399](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L399-L399) | GetRangeError | False |
+| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:244–244](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L244-L244) | GetRangeError | False |
+| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:399–399](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L399-L399) | GetRangeError | False |
+| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:399–399](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L399-L399) | GetRangeError | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1228,7 +1228,7 @@ flowchart TD
 
 ### MethodDeclaration `TryParseFinite` · L261–264
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:261–264](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L261-L264)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:261–264](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L261-L264)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1267,7 +1267,7 @@ flowchart TD
 
 ### MethodDeclaration `DrawPreview` · L266–319
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:266–319](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L266-L319)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:266–319](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L266-L319)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1288,7 +1288,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:186–186](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L186-L186) | DrawPreview | False |
+| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:186–186](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L186-L186) | DrawPreview | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1425,7 +1425,7 @@ flowchart TD
 
 ### MethodDeclaration `AddPoint` · L321–334
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:321–334](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L321-L334)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:321–334](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L321-L334)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1476,7 +1476,7 @@ flowchart TD
 
 ### MethodDeclaration `AddLine` · L336–339
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:336–339](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L336-L339)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:336–339](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L336-L339)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1500,9 +1500,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:349–349](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L349-L349) | AddLine | False |
-| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:353–353](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L353-L353) | AddLine | False |
-| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:354–354](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L354-L354) | AddLine | False |
+| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:349–349](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L349-L349) | AddLine | False |
+| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:353–353](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L353-L353) | AddLine | False |
+| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:354–354](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L354-L354) | AddLine | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1528,7 +1528,7 @@ flowchart TD
 
 ### MethodDeclaration `AddArrow` · L341–355
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:341–355](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L341-L355)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:341–355](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L341-L355)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1605,7 +1605,7 @@ flowchart TD
 
 ### MethodDeclaration `AddText` · L357–369
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:357–369](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L357-L369)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:357–369](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L357-L369)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1627,7 +1627,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:317–317](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L317-L317) | AddText | False |
+| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:317–317](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L317-L317) | AddText | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1657,7 +1657,7 @@ flowchart TD
 
 ### MethodDeclaration `NumericTextBoxPreviewTextInput` · L371–379
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:371–379](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L371-L379)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:371–379](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L371-L379)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1703,7 +1703,7 @@ flowchart TD
 
 ### MethodDeclaration `NumericTextBoxPasting` · L381–387
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:381–387](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L381-L387)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:381–387](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L381-L387)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1753,7 +1753,7 @@ flowchart TD
 
 ### MethodDeclaration `CanEnterValue` · L389–407
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:389–407](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L389-L407)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:389–407](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L389-L407)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1773,7 +1773,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:383–383](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L383-L383) | CanEnterValue | False |
+| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:383–383](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L383-L383) | CanEnterValue | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1834,7 +1834,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateProspectiveValue` · L409–415
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:409–415](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L409-L415)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:409–415](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L409-L415)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1854,7 +1854,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:391–391](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L391-L391) | CreateProspectiveValue | False |
+| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:391–391](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L391-L391) | CreateProspectiveValue | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1885,7 +1885,7 @@ flowchart TD
 
 ### MethodDeclaration `IsValidNumericInput` · L417–442
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:417–442](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L417-L442)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:417–442](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L417-L442)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1904,7 +1904,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:392–392](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L392-L392) | IsValidNumericInput | False |
+| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:392–392](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L392-L392) | IsValidNumericInput | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1951,7 +1951,7 @@ flowchart TD
 
 ### MethodDeclaration `OnApplyClicked` · L444–498
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:444–498](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L444-L498)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:444–498](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L444-L498)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2069,7 +2069,7 @@ flowchart TD
 
 ### MethodDeclaration `OnCloseClicked` · L500–503
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:500–503](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L500-L503)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:500–503](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L500-L503)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2097,7 +2097,7 @@ flowchart TD
 
 ### MethodDeclaration `WindowKeyDown` · L505–512
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:505–512](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L505-L512)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:505–512](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L505-L512)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2136,7 +2136,7 @@ flowchart TD
 
 ### MethodDeclaration `Format` · L514–517
 
-[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:514–517](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L514-L517)
+[Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:514–517](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L514-L517)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2155,13 +2155,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:187–187](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L187-L187) | Format | False |
-| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:187–187](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L187-L187) | Format | False |
-| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:254–254](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L254-L254) | Format | False |
-| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:318–318](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L318-L318) | Format | False |
-| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:318–318](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L318-L318) | Format | False |
-| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:495–495](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L495-L495) | Format | False |
-| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:496–496](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L496-L496) | Format | False |
+| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:187–187](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L187-L187) | Format | False |
+| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:187–187](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L187-L187) | Format | False |
+| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:254–254](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L254-L254) | Format | False |
+| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:318–318](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L318-L318) | Format | False |
+| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:318–318](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L318-L318) | Format | False |
+| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:495–495](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L495-L495) | Format | False |
+| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:496–496](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L496-L496) | Format | False |
 
 호출하는 대상과 해석 범위:
 

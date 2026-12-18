@@ -1,0 +1,363 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs
+Commit: 543678f2c0c5632cfffefca3a42214eb50f93a8c
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.Globalization;
+L000001 | using System.Globalization; ⟦EOL⟧
+// 해설 L2: 네임스페이스 또는 자원 사용 선언입니다: using System.Text.RegularExpressions;
+L000002 | using System.Text.RegularExpressions; ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows.Threading;
+L000003 | using System.Windows.Threading; ⟦EOL⟧
+// 해설 L4: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Automation;
+L000004 | using Drilling.Common.Automation; ⟦EOL⟧
+// 해설 L5: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Managers;
+L000005 | using Drilling.Common.Managers; ⟦EOL⟧
+// 해설 L6: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Popup;
+L000006 | using Drilling.UI.Popup; ⟦EOL⟧
+L000007 |  ⟦EOL⟧
+// 해설 L8: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.UI.Menu.Menus;
+L000008 | namespace Drilling.UI.Menu.Menus; ⟦EOL⟧
+L000009 |  ⟦EOL⟧
+// 해설 L10: 타입의 구조/상속 선언입니다: public sealed partial class CMenuManual
+L000010 | public sealed partial class CMenuManual ⟦EOL⟧
+// 해설 L11: 구문 블록 경계입니다.
+L000011 | { ⟦EOL⟧
+// 해설 L12: 타입의 구조/상속 선언입니다: private sealed record AuxTarget(int Head, ST_MOF_ZERO_TARGET Encoder)
+L000012 |     private sealed record AuxTarget(int Head, ST_MOF_ZERO_TARGET Encoder) ⟦EOL⟧
+// 해설 L13: 구문 블록 경계입니다.
+L000013 |     { ⟦EOL⟧
+// 해설 L14: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Menu.Menus.CMenuManual.AuxTarget.Label
+L000014 |         public string Label => $"HEAD {Head:00}  ·  {Encoder.Axis}"; ⟦EOL⟧
+// 해설 L15: 구문 블록 경계입니다.
+L000015 |     } ⟦EOL⟧
+L000016 |  ⟦EOL⟧
+// 해설 L17: 타입의 구조/상속 선언입니다: private sealed class AuxProgress(CMotionAuxZeroProgressDialog dialog, AuxTarget[] axes) : IProgress<ST_MOF_ZERO_PROGRESS>
+L000017 |     private sealed class AuxProgress(CMotionAuxZeroProgressDialog dialog, AuxTarget[] axes) : IProgress<ST_MOF_ZERO_PROGRESS> ⟦EOL⟧
+// 해설 L18: 구문 블록 경계입니다.
+L000018 |     { ⟦EOL⟧
+// 해설 L19: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CMenuManual.AuxProgress.Report(Drilling.Common.Automation.ST_MOF_ZERO_PROGRESS)
+L000019 |         public void Report(ST_MOF_ZERO_PROGRESS value) ⟦EOL⟧
+// 해설 L20: 구문 블록 경계입니다 · 소속 Report.
+L000020 |         { ⟦EOL⟧
+// 해설 L21: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000021 |             // @스레드 [수동모션] 진행 통지 - 최초 클릭의 우선순위와 무관하게 닫기 전에 모든 확인 결과를 순서대로 처리한다. ⟦EOL⟧
+// 해설 L22: 값을 대상에 대입합니다: _ = dialog.Dispatcher.InvokeAsync(() => dialog.UpdateProgress(value, axes.First(t => t.Encoder == value.Target).Label), DispatcherPriority.Normal) / 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.Dispatcher.InvokeAsync(() => dialog.UpdateProgress(value, axes.First(t => t.Encoder == value.Target).Label), DispatcherPriority.Normal)
+L000022 |             _ = dialog.Dispatcher.InvokeAsync(() => ⟦EOL⟧
+// 해설 L23: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.UpdateProgress(value, axes.First(t => t.Encoder == value.Target).Label) / 함수·델리게이트 또는 객체 생성자를 호출합니다: axes.First(t => t.Encoder == value.Target)
+L000023 |                 dialog.UpdateProgress(value, axes.First(t => t.Encoder == value.Target).Label), DispatcherPriority.Normal); ⟦EOL⟧
+// 해설 L24: 구문 블록 경계입니다 · 소속 Report.
+L000024 |         } ⟦EOL⟧
+// 해설 L25: 구문 블록 경계입니다.
+L000025 |     } ⟦EOL⟧
+L000026 |  ⟦EOL⟧
+// 해설 L27: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.CButtonCommand? Drilling.UI.Menu.Menus.CMenuManual._motionAuxZeroCommand
+L000027 |     private CButtonCommand? _motionAuxZeroCommand; ⟦EOL⟧
+// 해설 L28: 선언·서명/매개변수·접근 조건입니다 · System.Threading.CancellationTokenSource? Drilling.UI.Menu.Menus.CMenuManual._motionAuxZeroRun
+L000028 |     private CancellationTokenSource? _motionAuxZeroRun; ⟦EOL⟧
+// 해설 L29: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Menu.Menus.CMenuManual._motionAuxEnabled
+L000029 |     private bool _motionAuxEnabled; ⟦EOL⟧
+// 해설 L30: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Menu.Menus.CMenuManual.IsMotionAuxZeroBusy
+L000030 |     internal bool IsMotionAuxZeroBusy => _motionAuxZeroRun is not null; ⟦EOL⟧
+// 해설 L31: 선언·서명/매개변수·접근 조건입니다 · System.Func<bool>? Drilling.UI.Menu.Menus.CMenuManual.MotionAuxZeroAllowed
+L000031 |     internal Func<bool>? MotionAuxZeroAllowed { get; set; } ⟦EOL⟧
+// 해설 L32: 값을 대상에 대입합니다: _motionAuxZeroCommand ??= new( async parameter => await RunMotionAuxZero(parameter), parameter => _motionAuxEnabled && (parameter is "ALL" || parameter is ST_MANUAL_CONTROLLER_HEAD row && ManualControllerHeads.Contains(row))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new( async parameter => await RunMotionAuxZero(parameter), parameter => _motionAuxEnabled && (parameter is "ALL" || parameter is ST_MANUAL_CONTROLLER_HEAD row && ManualControllerHeads.Contains(row)))
+L000032 |     public CButtonCommand MotionAuxZeroCommand => _motionAuxZeroCommand ??= new( ⟦EOL⟧
+// 해설 L33: 비동기 완료를 기다립니다: await RunMotionAuxZero(parameter) / 함수·델리게이트 또는 객체 생성자를 호출합니다: RunMotionAuxZero(parameter)
+L000033 |         async parameter => await RunMotionAuxZero(parameter), ⟦EOL⟧
+// 해설 L34: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CMenuManual.MotionAuxZeroCommand
+L000034 |         parameter => _motionAuxEnabled && (parameter is "ALL" || ⟦EOL⟧
+// 해설 L35: 함수·델리게이트 또는 객체 생성자를 호출합니다: ManualControllerHeads.Contains(row)
+L000035 |             parameter is ST_MANUAL_CONTROLLER_HEAD row && ManualControllerHeads.Contains(row))); ⟦EOL⟧
+L000036 |  ⟦EOL⟧
+// 해설 L37: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Menu.Menus.CMenuManual.MotionEncoderAxis(System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>, int)
+L000037 |     private static string MotionEncoderAxis(IReadOnlyList<ST_SYSTEM_PARAMETER> options, int head) => ⟦EOL⟧
+// 해설 L38: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadHeadSettingText(options, "", head, "ENCODER_AXIS", "X_AXIS")
+L000038 |         ReadHeadSettingText(options, "", head, "ENCODER_AXIS", "X_AXIS"); ⟦EOL⟧
+L000039 |  ⟦EOL⟧
+// 해설 L40: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Menu.Menus.CMenuManual.CanStartMotionAuxZero()
+L000040 |     private bool CanStartMotionAuxZero() => ⟦EOL⟧
+// 해설 L41: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Menu.Menus.CMenuManual.CanStartMotionAuxZero()
+L000041 |         IsScannerWorkspace && IsManualMotionTab && ManualControllerHeads.Count > 0 ⟦EOL⟧
+// 해설 L42: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Menu.Menus.CMenuManual.CanStartMotionAuxZero()
+L000042 |         && !HasActiveOperation && !IsMotionConfirmationOpen && !_mofDisableBusy && !IsDioControlBusy ⟦EOL⟧
+// 해설 L43: 함수·델리게이트 또는 객체 생성자를 호출합니다: ManualControllerHeads.Any(row => row.IsDioBusy)
+L000043 |         && _clearingAxisFaults is not { Count: > 0 } && !ManualControllerHeads.Any(row => row.IsDioBusy) ⟦EOL⟧
+// 해설 L44: 함수·델리게이트 또는 객체 생성자를 호출합니다: .Invoke()
+L000044 |         && MotionAuxZeroAllowed?.Invoke() == true; ⟦EOL⟧
+L000045 |  ⟦EOL⟧
+// 해설 L46: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CMenuManual.RefreshMotionAux(Drilling.UI.Menu.Menus.CMenuManual.AuxTarget[]?)
+L000046 |     private void RefreshMotionAux(AuxTarget[]? verified = null) ⟦EOL⟧
+// 해설 L47: 구문 블록 경계입니다 · 소속 RefreshMotionAux.
+L000047 |     { ⟦EOL⟧
+// 해설 L48: 조건에 따라 분기합니다: if (IsScannerWorkspace && IsManualMotionTab)
+L000048 |         if (IsScannerWorkspace && IsManualMotionTab) ⟦EOL⟧
+// 해설 L49: 구문 블록 경계입니다 · 소속 RefreshMotionAux.
+L000049 |         { ⟦EOL⟧
+// 해설 L50: 컬렉션 요소를 순회합니다: foreach (var row in ManualControllerHeads)
+L000050 |             foreach (var row in ManualControllerHeads) ⟦EOL⟧
+// 해설 L51: 구문 블록 경계입니다 · 소속 RefreshMotionAux.
+L000051 |             { ⟦EOL⟧
+// 해설 L52: 함수·델리게이트 또는 객체 생성자를 호출합니다: MotionEncoderAxis(_manualScannerOptionSettings, row.HeadNo) / 지역 변수를 선언합니다: var axis = MotionEncoderAxis(_manualScannerOptionSettings, row.HeadNo); / 변수의 초기값을 지정합니다: axis = MotionEncoderAxis(_manualScannerOptionSettings, row.HeadNo)
+L000052 |                 var axis = MotionEncoderAxis(_manualScannerOptionSettings, row.HeadNo); ⟦EOL⟧
+// 해설 L53: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000053 |                 // @통신 [수동모션] AUX 표시 - X/Y는 기존 수집값을 재사용하고, 전용 축과 초기화 직후에는 MOF의 검증값을 읽는다. ⟦EOL⟧
+// 해설 L54: 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Axes.FirstOrDefault(a => a.AxisRole is "X" or "Y" && axis.Equals(a.AxisReference, StringComparison.OrdinalIgnoreCase)) / 지역 변수를 선언합니다: var scanner = row.Axes.FirstOrDefault(a => a.AxisRole is "X" or "Y" && axis.Equals(a.AxisReference, StringComparison.OrdinalIgnoreCase)); / 변수의 초기값을 지정합니다: scanner = row.Axes.FirstOrDefault(a => a.AxisRole is "X" or "Y" && axis.Equals(a.AxisReference, StringComparison.OrdinalIgnoreCase))
+L000054 |                 var scanner = row.Axes.FirstOrDefault(a => a.AxisRole is "X" or "Y" ⟦EOL⟧
+// 해설 L55: 함수·델리게이트 또는 객체 생성자를 호출합니다: axis.Equals(a.AxisReference, StringComparison.OrdinalIgnoreCase)
+L000055 |                     && axis.Equals(a.AxisReference, StringComparison.OrdinalIgnoreCase)); ⟦EOL⟧
+// 해설 L56: 지역 변수를 선언합니다: var value = scanner?.AuxFeedback ?? "-"; / 변수의 초기값을 지정합니다: value = scanner?.AuxFeedback ?? "-"
+L000056 |                 var value = scanner?.AuxFeedback ?? "-"; ⟦EOL⟧
+// 해설 L57: 조건에 따라 분기합니다: if (axis.Length > 0 && row.XAxis is { } x && (scanner is null || verified?.Any(t => t.Head == row.HeadNo) == true))
+L000057 |                 if (axis.Length > 0 && row.XAxis is { } x ⟦EOL⟧
+// 해설 L58: 함수·델리게이트 또는 객체 생성자를 호출합니다: .Any(t => t.Head == row.HeadNo)
+L000058 |                     && (scanner is null || verified?.Any(t => t.Head == row.HeadNo) == true)) ⟦EOL⟧
+// 해설 L59: 구문 블록 경계입니다 · 소속 RefreshMotionAux.
+L000059 |                 { ⟦EOL⟧
+// 해설 L60: 함수·델리게이트 또는 객체 생성자를 호출합니다: _manager.automation.StatusSnapshots.GetAuxiliaryFeedback(axis, x.AutomationNo) / 지역 변수를 선언합니다: var sample = _manager.automation.StatusSnapshots.GetAuxiliaryFeedback(axis, x.AutomationNo); / 변수의 초기값을 지정합니다: sample = _manager.automation.StatusSnapshots.GetAuxiliaryFeedback(axis, x.AutomationNo)
+L000060 |                     var sample = _manager.automation.StatusSnapshots.GetAuxiliaryFeedback(axis, x.AutomationNo); ⟦EOL⟧
+// 해설 L61: 함수·델리게이트 또는 객체 생성자를 호출합니다: sample.IsFresh(TimeSpan.FromSeconds(5)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(5) / 조건에 따라 분기합니다: if (sample.IsFresh(TimeSpan.FromSeconds(5)) && sample.Value is { } feedback)
+L000061 |                     if (sample.IsFresh(TimeSpan.FromSeconds(5)) && sample.Value is { } feedback) ⟦EOL⟧
+// 해설 L62: 값을 대상에 대입합니다: value = feedback.Position.ToString("F3", CultureInfo.InvariantCulture) / 함수·델리게이트 또는 객체 생성자를 호출합니다: feedback.Position.ToString("F3", CultureInfo.InvariantCulture)
+L000062 |                         value = feedback.Position.ToString("F3", CultureInfo.InvariantCulture); ⟦EOL⟧
+// 해설 L63: 구문 블록 경계입니다 · 소속 RefreshMotionAux.
+L000063 |                 } ⟦EOL⟧
+// 해설 L64: 함수·델리게이트 또는 객체 생성자를 호출합니다: row.SetMotionAux(axis, value)
+L000064 |                 row.SetMotionAux(axis, value); ⟦EOL⟧
+// 해설 L65: 구문 블록 경계입니다 · 소속 RefreshMotionAux.
+L000065 |             } ⟦EOL⟧
+// 해설 L66: 구문 블록 경계입니다 · 소속 RefreshMotionAux.
+L000066 |         } ⟦EOL⟧
+L000067 |  ⟦EOL⟧
+// 해설 L68: 함수·델리게이트 또는 객체 생성자를 호출합니다: CanStartMotionAuxZero() / 지역 변수를 선언합니다: var enabled = CanStartMotionAuxZero(); / 변수의 초기값을 지정합니다: enabled = CanStartMotionAuxZero()
+L000068 |         var enabled = CanStartMotionAuxZero(); ⟦EOL⟧
+// 해설 L69: 조건에 따라 분기합니다: if (_motionAuxEnabled == enabled)
+L000069 |         if (_motionAuxEnabled == enabled) ⟦EOL⟧
+// 해설 L70: 호출자에게 값 또는 제어를 반환합니다: return;
+L000070 |             return; ⟦EOL⟧
+// 해설 L71: 값을 대상에 대입합니다: _motionAuxEnabled = enabled
+L000071 |         _motionAuxEnabled = enabled; ⟦EOL⟧
+// 해설 L72: 함수·델리게이트 또는 객체 생성자를 호출합니다: .NotifyCanExecuteChanged()
+L000072 |         _motionAuxZeroCommand?.NotifyCanExecuteChanged(); ⟦EOL⟧
+// 해설 L73: 구문 블록 경계입니다 · 소속 RefreshMotionAux.
+L000073 |     } ⟦EOL⟧
+L000074 |  ⟦EOL⟧
+// 해설 L75: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.CMenuManual.AuxTarget[] Drilling.UI.Menu.Menus.CMenuManual.GetMotionAuxTargets(object?, System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>)
+L000075 |     private AuxTarget[] GetMotionAuxTargets(object? parameter, IReadOnlyList<ST_SYSTEM_PARAMETER> options) ⟦EOL⟧
+// 해설 L76: 구문 블록 경계입니다 · 소속 GetMotionAuxTargets.
+L000076 |     { ⟦EOL⟧
+// 해설 L77: 지역 변수를 선언합니다: IReadOnlyList<ST_MANUAL_CONTROLLER_HEAD> rows = parameter switch { "ALL" => ManualControllerHeads, ST_MANUAL_CONTROLLER_HEAD row when ManualControllerHeads.Contains(row) => [row], _ => throw new InvalidOperationException("표에서 대상 H / 값별 결과식을 선택합니다: parameter switch { "ALL" => ManualControllerHeads, ST_MANUAL_CONTROLLER_HEAD row when ManualControllerHeads.Contains(row) => [row], _ => throw new InvalidOperationException("표에서 대상 HEAD를 다시 선택해 주세요.") } / 변수의 초기값을 지정합니다: rows = parameter switch { "ALL" => ManualControllerHeads,
+L000077 |         IReadOnlyList<ST_MANUAL_CONTROLLER_HEAD> rows = parameter switch ⟦EOL⟧
+// 해설 L78: 구문 블록 경계입니다 · 소속 GetMotionAuxTargets.
+L000078 |         { ⟦EOL⟧
+// 해설 L79: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.CMenuManual.AuxTarget[] Drilling.UI.Menu.Menus.CMenuManual.GetMotionAuxTargets(object?, System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>)
+L000079 |             "ALL" => ManualControllerHeads, ⟦EOL⟧
+// 해설 L80: 함수·델리게이트 또는 객체 생성자를 호출합니다: ManualControllerHeads.Contains(row)
+L000080 |             ST_MANUAL_CONTROLLER_HEAD row when ManualControllerHeads.Contains(row) => [row], ⟦EOL⟧
+// 해설 L81: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("표에서 대상 HEAD를 다시 선택해 주세요.") / 예외를 발생/전달합니다: throw new InvalidOperationException("표에서 대상 HEAD를 다시 선택해 주세요.")
+L000081 |             _ => throw new InvalidOperationException("표에서 대상 HEAD를 다시 선택해 주세요.") ⟦EOL⟧
+// 해설 L82: 구문 블록 경계입니다 · 소속 GetMotionAuxTargets.
+L000082 |         }; ⟦EOL⟧
+L000083 |  ⟦EOL⟧
+// 해설 L84: 함수·델리게이트 또는 객체 생성자를 호출합니다: CScannerStatusSnapshotReader.BuildEnabledHeadNumbers(options) / 지역 변수를 선언합니다: var enabled = CScannerStatusSnapshotReader.BuildEnabledHeadNumbers(options); / 변수의 초기값을 지정합니다: enabled = CScannerStatusSnapshotReader.BuildEnabledHeadNumbers(options)
+L000084 |         var enabled = CScannerStatusSnapshotReader.BuildEnabledHeadNumbers(options); ⟦EOL⟧
+// 해설 L85: 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Select(row => { var head = row.HeadNo; var axis = MotionEncoderAxis(options, head); var controller = ReadManualHeadAutomationNo(options, head); var task = ReadManualHeadAutomationTaskNo(options, head); if (!_selecte… / 호출자에게 값 또는 제어를 반환합니다: return rows.Select(row => { var head = row.HeadNo; var axis = MotionEncoderAxis(options, head); var controller = ReadManualHeadAutomationNo(options, head); var task = ReadManualHeadAutomationTaskNo(options, head); if (!_selectedMa
+L000085 |         return rows.Select(row => ⟦EOL⟧
+// 해설 L86: 구문 블록 경계입니다 · 소속 GetMotionAuxTargets.
+L000086 |         { ⟦EOL⟧
+// 해설 L87: 지역 변수를 선언합니다: var head = row.HeadNo; / 변수의 초기값을 지정합니다: head = row.HeadNo
+L000087 |             var head = row.HeadNo; ⟦EOL⟧
+// 해설 L88: 함수·델리게이트 또는 객체 생성자를 호출합니다: MotionEncoderAxis(options, head) / 지역 변수를 선언합니다: var axis = MotionEncoderAxis(options, head); / 변수의 초기값을 지정합니다: axis = MotionEncoderAxis(options, head)
+L000088 |             var axis = MotionEncoderAxis(options, head); ⟦EOL⟧
+// 해설 L89: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadManualHeadAutomationNo(options, head) / 지역 변수를 선언합니다: var controller = ReadManualHeadAutomationNo(options, head); / 변수의 초기값을 지정합니다: controller = ReadManualHeadAutomationNo(options, head)
+L000089 |             var controller = ReadManualHeadAutomationNo(options, head); ⟦EOL⟧
+// 해설 L90: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadManualHeadAutomationTaskNo(options, head) / 지역 변수를 선언합니다: var task = ReadManualHeadAutomationTaskNo(options, head); / 변수의 초기값을 지정합니다: task = ReadManualHeadAutomationTaskNo(options, head)
+L000090 |             var task = ReadManualHeadAutomationTaskNo(options, head); ⟦EOL⟧
+// 해설 L91: 함수·델리게이트 또는 객체 생성자를 호출합니다: _selectedManualHeadNos.Contains(head) / 함수·델리게이트 또는 객체 생성자를 호출합니다: enabled.Contains(head) / 조건에 따라 분기합니다: if (!_selectedManualHeadNos.Contains(head) || !enabled.Contains(head) || !Regex.IsMatch(axis, @"\A[A-Za-z][A-Za-z0-9_]*\z") || controller < 0)
+L000091 |             if (!_selectedManualHeadNos.Contains(head) || !enabled.Contains(head) ⟦EOL⟧
+// 해설 L92: 함수·델리게이트 또는 객체 생성자를 호출합니다: Regex.IsMatch(axis, @"\A[A-Za-z][A-Za-z0-9_]*\z")
+L000092 |                 || !Regex.IsMatch(axis, @"\A[A-Za-z][A-Za-z0-9_]*\z") || controller < 0) ⟦EOL⟧
+// 해설 L93: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"HEAD {head:00}의 사용 여부와 엔코더 축 설정을 확인해 주세요.") / 예외를 발생/전달합니다: throw new InvalidOperationException($"HEAD {head:00}의 사용 여부와 엔코더 축 설정을 확인해 주세요.");
+L000093 |                 throw new InvalidOperationException($"HEAD {head:00}의 사용 여부와 엔코더 축 설정을 확인해 주세요."); ⟦EOL⟧
+// 해설 L94: 함수·델리게이트 또는 객체 생성자를 호출합니다: _manager.automation.IsSimul(controller) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _manager.automation.IsConnect(controller) / 조건에 따라 분기합니다: if (!_manager.automation.IsSimul(controller) && !_manager.automation.IsConnect(controller))
+L000094 |             if (!_manager.automation.IsSimul(controller) && !_manager.automation.IsConnect(controller)) ⟦EOL⟧
+// 해설 L95: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"HEAD {head:00} · {axis} Automation {controller + 1} OFFLINE") / 예외를 발생/전달합니다: throw new InvalidOperationException($"HEAD {head:00} · {axis} Automation {controller + 1} OFFLINE");
+L000095 |                 throw new InvalidOperationException($"HEAD {head:00} · {axis}  Automation {controller + 1} OFFLINE"); ⟦EOL⟧
+// 해설 L96: 함수·델리게이트 또는 객체 생성자를 호출합니다: new AuxTarget(head, new(controller, task, axis)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(controller, task, axis) / 호출자에게 값 또는 제어를 반환합니다: return new AuxTarget(head, new(controller, task, axis));
+L000096 |             return new AuxTarget(head, new(controller, task, axis)); ⟦EOL⟧
+// 해설 L97: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.CMenuManual.AuxTarget[] Drilling.UI.Menu.Menus.CMenuManual.GetMotionAuxTargets(object?, System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>)
+L000097 |         }).ToArray(); ⟦EOL⟧
+// 해설 L98: 구문 블록 경계입니다 · 소속 GetMotionAuxTargets.
+L000098 |     } ⟦EOL⟧
+L000099 |  ⟦EOL⟧
+// 해설 L100: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CMenuManual.RefreshMotionAuxCommands(Drilling.UI.Menu.Menus.CMenuManual.AuxTarget[]?)
+L000100 |     private void RefreshMotionAuxCommands(AuxTarget[]? verified = null) ⟦EOL⟧
+// 해설 L101: 구문 블록 경계입니다 · 소속 RefreshMotionAuxCommands.
+L000101 |     { ⟦EOL⟧
+// 해설 L102: 함수·델리게이트 또는 객체 생성자를 호출합니다: SelectHeadCommand.NotifyCanExecuteChanged()
+L000102 |         SelectHeadCommand.NotifyCanExecuteChanged(); ⟦EOL⟧
+// 해설 L103: 함수·델리게이트 또는 객체 생성자를 호출합니다: SelectManualHeadsCommand.NotifyCanExecuteChanged()
+L000103 |         SelectManualHeadsCommand.NotifyCanExecuteChanged(); ⟦EOL⟧
+// 해설 L104: 함수·델리게이트 또는 객체 생성자를 호출합니다: SelectManualControlTabCommand.NotifyCanExecuteChanged()
+L000104 |         SelectManualControlTabCommand.NotifyCanExecuteChanged(); ⟦EOL⟧
+// 해설 L105: 함수·델리게이트 또는 객체 생성자를 호출합니다: SelectManualWorkspaceCommand.NotifyCanExecuteChanged()
+L000105 |         SelectManualWorkspaceCommand.NotifyCanExecuteChanged(); ⟦EOL⟧
+// 해설 L106: 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshMotionAux(verified)
+L000106 |         RefreshMotionAux(verified); ⟦EOL⟧
+// 해설 L107: 구문 블록 경계입니다 · 소속 RefreshMotionAuxCommands.
+L000107 |     } ⟦EOL⟧
+L000108 |  ⟦EOL⟧
+// 해설 L109: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuManual.RunMotionAuxZero(object?)
+L000109 |     private async Task RunMotionAuxZero(object? parameter) ⟦EOL⟧
+// 해설 L110: 구문 블록 경계입니다 · 소속 RunMotionAuxZero.
+L000110 |     { ⟦EOL⟧
+// 해설 L111: 지역 변수를 선언합니다: string targets = ""; / 변수의 초기값을 지정합니다: targets = ""
+L000111 |         string targets = ""; ⟦EOL⟧
+// 해설 L112: 예외 처리 범위입니다: try
+L000112 |         try ⟦EOL⟧
+// 해설 L113: 구문 블록 경계입니다 · 소속 RunMotionAuxZero.
+L000113 |         { ⟦EOL⟧
+// 해설 L114: 함수·델리게이트 또는 객체 생성자를 호출합니다: CanStartMotionAuxZero() / 함수·델리게이트 또는 객체 생성자를 호출합니다: TryBlockManualAutomationCommand("AUX_ZERO_SET") / 조건에 따라 분기합니다: if (!CanStartMotionAuxZero() || TryBlockManualAutomationCommand("AUX_ZERO_SET"))
+L000114 |             if (!CanStartMotionAuxZero() || TryBlockManualAutomationCommand("AUX_ZERO_SET")) ⟦EOL⟧
+// 해설 L115: 호출자에게 값 또는 제어를 반환합니다: return;
+L000115 |                 return; ⟦EOL⟧
+L000116 |  ⟦EOL⟧
+// 해설 L117: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000117 |             // @보호 [수동모션] 대상 동결 - MOTION 이동용 선택 행과 ZERO SET을 누른 행은 다를 수 있다. ⟦EOL⟧
+// 해설 L118: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetMotionAuxTargets(parameter, _manualScannerOptionSettings) / 지역 변수를 선언합니다: var requested = GetMotionAuxTargets(parameter, _manualScannerOptionSettings); / 변수의 초기값을 지정합니다: requested = GetMotionAuxTargets(parameter, _manualScannerOptionSettings)
+L000118 |             var requested = GetMotionAuxTargets(parameter, _manualScannerOptionSettings); ⟦EOL⟧
+// 해설 L119: 값을 대상에 대입합니다: targets = string.Join("\n", requested.Select(item => item.Label)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join("\n", requested.Select(item => item.Label)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: requested.Select(item => item.Label)
+L000119 |             targets = string.Join("\n", requested.Select(item => item.Label)); ⟦EOL⟧
+// 해설 L120: 지역 변수를 선언합니다: var generation = MotionSession.Generation; / 변수의 초기값을 지정합니다: generation = MotionSession.Generation
+L000120 |             var generation = MotionSession.Generation; ⟦EOL⟧
+// 해설 L121: 값을 대상에 대입합니다: IsMotionConfirmationOpen = true
+L000121 |             IsMotionConfirmationOpen = true; ⟦EOL⟧
+// 해설 L122: 예외 처리 범위입니다: try
+L000122 |             try ⟦EOL⟧
+// 해설 L123: 구문 블록 경계입니다 · 소속 RunMotionAuxZero.
+L000123 |             { ⟦EOL⟧
+// 해설 L124: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowConfirmation("AUX ZERO SET", $"{targets}\n\n위 {requested.Length}개 HEAD의 AUX 피드백을 0으로 설정하시겠습니까?", "확인") / 조건에 따라 분기합니다: if (!CRecipeConfirmDialog.ShowConfirmation("AUX ZERO SET", $"{targets}\n\n위 {requested.Length}개 HEAD의 AUX 피드백을 0으로 설정하시겠습니까?", "확인"))
+L000124 |                 if (!CRecipeConfirmDialog.ShowConfirmation("AUX ZERO SET", ⟦EOL⟧
+// 해설 L125: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuManual.RunMotionAuxZero(object?)
+L000125 |                     $"{targets}\n\n위 {requested.Length}개 HEAD의 AUX 피드백을 0으로 설정하시겠습니까?", "확인")) ⟦EOL⟧
+// 해설 L126: 호출자에게 값 또는 제어를 반환합니다: return;
+L000126 |                     return; ⟦EOL⟧
+// 해설 L127: 구문 블록 경계입니다 · 소속 RunMotionAuxZero.
+L000127 |             } ⟦EOL⟧
+// 해설 L128: 종료 정리 구간입니다: finally
+L000128 |             finally ⟦EOL⟧
+// 해설 L129: 구문 블록 경계입니다 · 소속 RunMotionAuxZero.
+L000129 |             { ⟦EOL⟧
+// 해설 L130: 값을 대상에 대입합니다: IsMotionConfirmationOpen = false
+L000130 |                 IsMotionConfirmationOpen = false; ⟦EOL⟧
+// 해설 L131: 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshMotionAux()
+L000131 |                 RefreshMotionAux(); ⟦EOL⟧
+// 해설 L132: 구문 블록 경계입니다 · 소속 RunMotionAuxZero.
+L000132 |             } ⟦EOL⟧
+L000133 |  ⟦EOL⟧
+// 해설 L134: 함수·델리게이트 또는 객체 생성자를 호출합니다: CanStartMotionAuxZero() / 조건에 따라 분기합니다: if (!CanStartMotionAuxZero() || generation != MotionSession.Generation)
+L000134 |             if (!CanStartMotionAuxZero() || generation != MotionSession.Generation) ⟦EOL⟧
+// 해설 L135: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("동작 상태가 변경되었습니다. 대상을 다시 확인해 주세요.") / 예외를 발생/전달합니다: throw new InvalidOperationException("동작 상태가 변경되었습니다. 대상을 다시 확인해 주세요.");
+L000135 |                 throw new InvalidOperationException("동작 상태가 변경되었습니다. 대상을 다시 확인해 주세요."); ⟦EOL⟧
+// 해설 L136: 함수·델리게이트 또는 객체 생성자를 호출합니다: TryBlockManualAutomationCommand("AUX_ZERO_SET") / 조건에 따라 분기합니다: if (TryBlockManualAutomationCommand("AUX_ZERO_SET"))
+L000136 |             if (TryBlockManualAutomationCommand("AUX_ZERO_SET")) ⟦EOL⟧
+// 해설 L137: 호출자에게 값 또는 제어를 반환합니다: return;
+L000137 |                 return; ⟦EOL⟧
+// 해설 L138: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000138 |             // @보호 [수동모션] 확인 후 재검증 - 설정 화면의 적용값과 디스크의 실제 축 지정이 모두 일치해야 한다. ⟦EOL⟧
+// 해설 L139: 함수·델리게이트 또는 객체 생성자를 호출합니다: _manager.Setting() / 지역 변수를 선언합니다: var settings = _manager.Setting(); / 변수의 초기값을 지정합니다: settings = _manager.Setting()
+L000139 |             var settings = _manager.Setting(); ⟦EOL⟧
+// 해설 L140: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetMotionAuxTargets(parameter, settings.LoadSection(EN_SETTING_TAB.Option)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: settings.LoadSection(EN_SETTING_TAB.Option) / 지역 변수를 선언합니다: var current = GetMotionAuxTargets(parameter, settings.LoadSection(EN_SETTING_TAB.Option)); / 변수의 초기값을 지정합니다: current = GetMotionAuxTargets(parameter, settings.LoadSection(EN_SETTING_TAB.Option))
+L000140 |             var current = GetMotionAuxTargets(parameter, settings.LoadSection(EN_SETTING_TAB.Option)); ⟦EOL⟧
+// 해설 L141: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetMotionAuxTargets(parameter, settings.ReadPersistedSection(EN_SETTING_TAB.Option)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: settings.ReadPersistedSection(EN_SETTING_TAB.Option) / 지역 변수를 선언합니다: var saved = GetMotionAuxTargets(parameter, settings.ReadPersistedSection(EN_SETTING_TAB.Option)); / 변수의 초기값을 지정합니다: saved = GetMotionAuxTargets(parameter, settings.ReadPersistedSection(EN_SETTING_TAB.Option))
+L000141 |             var saved = GetMotionAuxTargets(parameter, settings.ReadPersistedSection(EN_SETTING_TAB.Option)); ⟦EOL⟧
+// 해설 L142: 함수·델리게이트 또는 객체 생성자를 호출합니다: requested.SequenceEqual(current) / 함수·델리게이트 또는 객체 생성자를 호출합니다: requested.SequenceEqual(saved) / 조건에 따라 분기합니다: if (!requested.SequenceEqual(current) || !requested.SequenceEqual(saved))
+L000142 |             if (!requested.SequenceEqual(current) || !requested.SequenceEqual(saved)) ⟦EOL⟧
+// 해설 L143: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("확인한 HEAD 또는 축 설정이 변경되었습니다. 화면을 다시 확인해 주세요.") / 예외를 발생/전달합니다: throw new InvalidOperationException("확인한 HEAD 또는 축 설정이 변경되었습니다. 화면을 다시 확인해 주세요.");
+L000143 |                 throw new InvalidOperationException("확인한 HEAD 또는 축 설정이 변경되었습니다. 화면을 다시 확인해 주세요."); ⟦EOL⟧
+L000144 |  ⟦EOL⟧
+// 해설 L145: 함수·델리게이트 또는 객체 생성자를 호출합니다: CancellationTokenSource.CreateLinkedTokenSource(_menuLifetimeCancellation.Token) / 정리할 자원을 선언합니다: using var run = CancellationTokenSource.CreateLinkedTokenSource(_menuLifetimeCancellation.Token); / 변수의 초기값을 지정합니다: run = CancellationTokenSource.CreateLinkedTokenSource(_menuLifetimeCancellation.Token)
+L000145 |             using var run = CancellationTokenSource.CreateLinkedTokenSource(_menuLifetimeCancellation.Token); ⟦EOL⟧
+// 해설 L146: 함수·델리게이트 또는 객체 생성자를 호출합니다: requested.DistinctBy(t => (t.Encoder.Controller, t.Encoder.Axis.ToUpperInvariant())).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: requested.DistinctBy(t => (t.Encoder.Controller, t.Encoder.Axis.ToUpperInvariant())) / 함수·델리게이트 또는 객체 생성자를 호출합니다: t.Encoder.Axis.ToUpperInvariant() / 지역 변수를 선언합니다: var axes = requested.DistinctBy(t => (t.Encoder.Controller, t.Encoder.Axis.ToUpperInvariant())).ToArray(); / 변수의 초기값을 지정합니다: axes = requested.DistinctBy(t => (t.Encoder.Controller, t.Encoder.Axis.ToUpperInvariant())).ToArray(
+L000146 |             var axes = requested.DistinctBy(t => (t.Encoder.Controller, t.Encoder.Axis.ToUpperInvariant())).ToArray(); ⟦EOL⟧
+// 해설 L147: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CMotionAuxZeroProgressDialog(axes[0].Label, axes.Length) { Owner = System.Windows.Application.Current.MainWindow } / 지역 변수를 선언합니다: var dialog = new CMotionAuxZeroProgressDialog(axes[0].Label, axes.Length) { Owner = System.Windows.Application.Current.MainWindow }; / 변수의 초기값을 지정합니다: dialog = new CMotionAuxZeroProgressDialog(axes[0].Label, axes.Length) { Owner = System.Windows.Application.Current.MainWindow }
+L000147 |             var dialog = new CMotionAuxZeroProgressDialog(axes[0].Label, axes.Length) ⟦EOL⟧
+// 해설 L148: 구문 블록 경계입니다 · 소속 RunMotionAuxZero.
+L000148 |             { ⟦EOL⟧
+// 해설 L149: 값을 대상에 대입합니다: Owner = System.Windows.Application.Current.MainWindow
+L000149 |                 Owner = System.Windows.Application.Current.MainWindow ⟦EOL⟧
+// 해설 L150: 구문 블록 경계입니다 · 소속 RunMotionAuxZero.
+L000150 |             }; ⟦EOL⟧
+// 해설 L151: 함수·델리게이트 또는 객체 생성자를 호출합니다: new AuxProgress(dialog, axes) / 지역 변수를 선언합니다: var progress = new AuxProgress(dialog, axes); / 변수의 초기값을 지정합니다: progress = new AuxProgress(dialog, axes)
+L000151 |             var progress = new AuxProgress(dialog, axes); ⟦EOL⟧
+// 해설 L152: 지역 변수를 선언합니다: AuxTarget[]? verified = null; / 변수의 초기값을 지정합니다: verified = null
+L000152 |             AuxTarget[]? verified = null; ⟦EOL⟧
+// 해설 L153: 값을 대상에 대입합니다: _motionAuxZeroRun = run
+L000153 |             _motionAuxZeroRun = run; ⟦EOL⟧
+// 해설 L154: 예외 처리 범위입니다: try
+L000154 |             try ⟦EOL⟧
+// 해설 L155: 구문 블록 경계입니다 · 소속 RunMotionAuxZero.
+L000155 |             { ⟦EOL⟧
+// 해설 L156: 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshMotionAuxCommands()
+L000156 |                 RefreshMotionAuxCommands(); ⟦EOL⟧
+// 해설 L157: 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage($"AUX ZERO SET 진행 중 · {requested.Length} HEAD")
+L000157 |                 _setStatusMessage($"AUX ZERO SET 진행 중 · {requested.Length} HEAD"); ⟦EOL⟧
+// 해설 L158: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000158 |                 // @화면 [수동모션] 진행 표시 - STOP을 사용할 수 있도록 소유 창을 활성 상태로 유지한다. ⟦EOL⟧
+// 해설 L159: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.Show()
+L000159 |                 dialog.Show(); ⟦EOL⟧
+// 해설 L160: 비동기 완료를 기다립니다: await Dispatcher.Yield(DispatcherPriority.Loaded) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Dispatcher.Yield(DispatcherPriority.Loaded)
+L000160 |                 await Dispatcher.Yield(DispatcherPriority.Loaded); ⟦EOL⟧
+// 해설 L161: 비동기 완료를 기다립니다: await _manager.automation.ZeroMofFeedbackIfNeeded(axes.Select(item => item.Encoder), run.Token, progress) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _manager.automation.ZeroMofFeedbackIfNeeded(axes.Select(item => item.Encoder), run.Token, progress) / 함수·델리게이트 또는 객체 생성자를 호출합니다: axes.Select(item => item.Encoder)
+L000161 |                 await _manager.automation.ZeroMofFeedbackIfNeeded(axes.Select(item => item.Encoder), run.Token, progress); ⟦EOL⟧
+// 해설 L162: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000162 |                 // @화면 [수동모션] 완료 표시 - 마지막 확인 건수까지 UI에 반영한 다음 진행창을 닫는다. ⟦EOL⟧
+// 해설 L163: 비동기 완료를 기다립니다: await Dispatcher.Yield(DispatcherPriority.Background) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Dispatcher.Yield(DispatcherPriority.Background)
+L000163 |                 await Dispatcher.Yield(DispatcherPriority.Background); ⟦EOL⟧
+// 해설 L164: 함수·델리게이트 또는 객체 생성자를 호출합니다: run.Token.ThrowIfCancellationRequested()
+L000164 |                 run.Token.ThrowIfCancellationRequested(); ⟦EOL⟧
+// 해설 L165: 값을 대상에 대입합니다: verified = requested
+L000165 |                 verified = requested; ⟦EOL⟧
+// 해설 L166: 구문 블록 경계입니다 · 소속 RunMotionAuxZero.
+L000166 |             } ⟦EOL⟧
+// 해설 L167: 종료 정리 구간입니다: finally
+L000167 |             finally ⟦EOL⟧
+// 해설 L168: 구문 블록 경계입니다 · 소속 RunMotionAuxZero.
+L000168 |             { ⟦EOL⟧
+// 해설 L169: 값을 대상에 대입합니다: _motionAuxZeroRun = null
+L000169 |                 _motionAuxZeroRun = null; ⟦EOL⟧
+// 해설 L170: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.Finish()
+L000170 |                 dialog.Finish(); ⟦EOL⟧
+// 해설 L171: 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshMotionAuxCommands(verified)
+L000171 |                 RefreshMotionAuxCommands(verified); ⟦EOL⟧
+// 해설 L172: 구문 블록 경계입니다 · 소속 RunMotionAuxZero.
+L000172 |             } ⟦EOL⟧
+L000173 |  ⟦EOL⟧
+// 해설 L174: 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage($"AUX ZERO SET 완료 · {requested.Length} HEAD")
+L000174 |             _setStatusMessage($"AUX ZERO SET 완료 · {requested.Length} HEAD"); ⟦EOL⟧
+// 해설 L175: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowCompletion("AUX ZERO SET 완료", $"{targets}\n\nAUX 피드백이 0임을 확인했습니다.")
+L000175 |             CRecipeConfirmDialog.ShowCompletion("AUX ZERO SET 완료", $"{targets}\n\nAUX 피드백이 0임을 확인했습니다."); ⟦EOL⟧
+// 해설 L176: 구문 블록 경계입니다 · 소속 RunMotionAuxZero.
+L000176 |         } ⟦EOL⟧
+// 해설 L177: 지정 예외를 처리합니다: catch (OperationCanceledException)
+L000177 |         catch (OperationCanceledException) ⟦EOL⟧
+// 해설 L178: 구문 블록 경계입니다 · 소속 RunMotionAuxZero.
+L000178 |         { ⟦EOL⟧
+// 해설 L179: 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage("AUX ZERO SET이 중지되었습니다. 각 HEAD의 AUX 값을 확인해 주세요.")
+L000179 |             _setStatusMessage("AUX ZERO SET이 중지되었습니다. 각 HEAD의 AUX 값을 확인해 주세요."); ⟦EOL⟧
+// 해설 L180: 구문 블록 경계입니다 · 소속 RunMotionAuxZero.
+L000180 |         } ⟦EOL⟧
+// 해설 L181: 지정 예외를 처리합니다: catch (Exception error)
+L000181 |         catch (Exception error) ⟦EOL⟧
+// 해설 L182: 구문 블록 경계입니다 · 소속 RunMotionAuxZero.
+L000182 |         { ⟦EOL⟧
+// 해설 L183: 함수·델리게이트 또는 객체 생성자를 호출합니다: _setStatusMessage($"AUX ZERO SET 실패 · {error.Message}")
+L000183 |             _setStatusMessage($"AUX ZERO SET 실패 · {error.Message}"); ⟦EOL⟧
+// 해설 L184: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowWarning("AUX ZERO SET 실패", $"{error.Message}\n\n{targets}".Trim()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: $"{error.Message}\n\n{targets}".Trim()
+L000184 |             CRecipeConfirmDialog.ShowWarning("AUX ZERO SET 실패", $"{error.Message}\n\n{targets}".Trim()); ⟦EOL⟧
+// 해설 L185: 구문 블록 경계입니다 · 소속 RunMotionAuxZero.
+L000185 |         } ⟦EOL⟧
+// 해설 L186: 구문 블록 경계입니다 · 소속 RunMotionAuxZero.
+L000186 |     } ⟦EOL⟧
+// 해설 L187: 구문 블록 경계입니다.
+L000187 | } ⟦EOL⟧

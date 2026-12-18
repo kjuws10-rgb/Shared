@@ -1,0 +1,144 @@
+{
+  "sourceCommit": "c685e8bb1d4a6561222c2760cabffde8882a1e21",
+  "scope": "Metadata-only document extraction. Not the separate product compilation.",
+  "trackedFiles": 876,
+  "csharpFiles": 288,
+  "sourceLines": 158327,
+  "types": 1260,
+  "members": 20960,
+  "calls": 74744,
+  "operations": 160789,
+  "callResolution": {
+    "resolved": 53622,
+    "unresolved": 6536,
+    "candidate": 14586
+  },
+  "compilationDiagnostics": {
+    "Error": 12091,
+    "Hidden": 711,
+    "Warning": 30,
+    "Info": 5
+  },
+  "diagnosticCodes": [
+    {
+      "code": "CS0246",
+      "count": 3756
+    },
+    {
+      "code": "CS0103",
+      "count": 2924
+    },
+    {
+      "code": "CS0121",
+      "count": 2032
+    },
+    {
+      "code": "CS1061",
+      "count": 1436
+    },
+    {
+      "code": "CS8019",
+      "count": 627
+    },
+    {
+      "code": "CS0229",
+      "count": 540
+    },
+    {
+      "code": "CS1503",
+      "count": 357
+    },
+    {
+      "code": "CS0234",
+      "count": 238
+    },
+    {
+      "code": "CS0119",
+      "count": 205
+    },
+    {
+      "code": "CS0708",
+      "count": 156
+    },
+    {
+      "code": "CS0117",
+      "count": 133
+    },
+    {
+      "code": "CS8933",
+      "count": 80
+    },
+    {
+      "code": "CS0111",
+      "count": 68
+    },
+    {
+      "code": "CS0723",
+      "count": 36
+    },
+    {
+      "code": "CS0101",
+      "count": 27
+    },
+    {
+      "code": "CS0534",
+      "count": 24
+    },
+    {
+      "code": "CS0712",
+      "count": 23
+    },
+    {
+      "code": "CS8863",
+      "count": 19
+    },
+    {
+      "code": "CS8422",
+      "count": 18
+    },
+    {
+      "code": "CS0165",
+      "count": 16
+    },
+    {
+      "code": "CS0721",
+      "count": 15
+    },
+    {
+      "code": "CS8618",
+      "count": 12
+    },
+    {
+      "code": "CS0029",
+      "count": 11
+    },
+    {
+      "code": "CS0102",
+      "count": 10
+    },
+    {
+      "code": "CS1069",
+      "count": 9
+    },
+    {
+      "code": "CS0169",
+      "count": 8
+    },
+    {
+      "code": "CS0722",
+      "count": 7
+    },
+    {
+      "code": "CS8602",
+      "count": 6
+    },
+    {
+      "code": "CS9236",
+      "count": 5
+    },
+    {
+      "code": "CS8130",
+      "count": 5
+    }
+  ]
+}

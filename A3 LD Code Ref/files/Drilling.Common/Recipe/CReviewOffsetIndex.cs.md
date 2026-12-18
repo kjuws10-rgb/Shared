@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
+| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
 | 원본 SHA256 | b9b85ed620b53fac8d0faa3f298f9532a1f16c522d004d7bee2bf8df6754489c |
 | 파일 분류 | code |
 | 원본 크기/행 | 3,963 bytes / 80 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CReviewOffsetIndex.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CReviewOffsetIndex.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -52,7 +52,7 @@
 
 ### PropertyDeclaration `Count` · L11–11
 
-[Drilling.Common/Recipe/CReviewOffsetIndex.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L11-L11)
+[Drilling.Common/Recipe/CReviewOffsetIndex.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L11-L11)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -67,7 +67,7 @@
 
 ### IndexerDeclaration `this[]` · L12–12
 
-[Drilling.Common/Recipe/CReviewOffsetIndex.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L12-L12)
+[Drilling.Common/Recipe/CReviewOffsetIndex.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L12-L12)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -88,7 +88,7 @@
 
 ### MethodDeclaration `Find` · L13–14
 
-[Drilling.Common/Recipe/CReviewOffsetIndex.cs:13–14](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L13-L14)
+[Drilling.Common/Recipe/CReviewOffsetIndex.cs:13–14](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L13-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -108,8 +108,8 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CReviewOffsetIndex.cs:61–61](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L61-L61) | Index.Find | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:335–335](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L335-L335) | .Index.Find | False |
+| [Drilling.Common/Recipe/CReviewOffsetIndex.cs:61–61](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L61-L61) | Index.Find | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:335–335](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L335-L335) | .Index.Find | False |
 
 호출하는 대상과 해석 범위:
 
@@ -128,7 +128,7 @@
 
 ### MethodDeclaration `GetEnumerator` · L15–16
 
-[Drilling.Common/Recipe/CReviewOffsetIndex.cs:15–16](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L15-L16)
+[Drilling.Common/Recipe/CReviewOffsetIndex.cs:15–16](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L15-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -141,7 +141,7 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CReviewOffsetIndex.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L17-L17) | GetEnumerator | False |
+| [Drilling.Common/Recipe/CReviewOffsetIndex.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L17-L17) | GetEnumerator | False |
 
 호출하는 대상과 해석 범위:
 
@@ -159,7 +159,7 @@
 
 ### MethodDeclaration `System.Collections.IEnumerable.GetEnumerator` · L17–17
 
-[Drilling.Common/Recipe/CReviewOffsetIndex.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L17-L17)
+[Drilling.Common/Recipe/CReviewOffsetIndex.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -186,7 +186,7 @@
 
 ### PropertyDeclaration `Settings` · L23–23
 
-[Drilling.Common/Recipe/CReviewOffsetIndex.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L23-L23)
+[Drilling.Common/Recipe/CReviewOffsetIndex.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L23-L23)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -201,7 +201,7 @@
 
 ### GetAccessorDeclaration `get_Settings` · L23–23
 
-[Drilling.Common/Recipe/CReviewOffsetIndex.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L23-L23)
+[Drilling.Common/Recipe/CReviewOffsetIndex.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L23-L23)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -216,7 +216,7 @@
 
 ### PropertyDeclaration `Index` · L24–24
 
-[Drilling.Common/Recipe/CReviewOffsetIndex.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L24-L24)
+[Drilling.Common/Recipe/CReviewOffsetIndex.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L24-L24)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -231,7 +231,7 @@
 
 ### GetAccessorDeclaration `get_Index` · L24–24
 
-[Drilling.Common/Recipe/CReviewOffsetIndex.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L24-L24)
+[Drilling.Common/Recipe/CReviewOffsetIndex.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L24-L24)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -246,7 +246,7 @@
 
 ### ConstructorDeclaration `.ctor` · L26–33
 
-[Drilling.Common/Recipe/CReviewOffsetIndex.cs:26–33](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L26-L33)
+[Drilling.Common/Recipe/CReviewOffsetIndex.cs:26–33](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L26-L33)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -266,9 +266,9 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1235–1235](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1235-L1235) | new CIndexedReviewParameters | False |
-| [Drilling.Common/Station/CStationProcess.cs:465–465](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Station/CStationProcess.cs#L465-L465) | new CIndexedReviewParameters | False |
-| [Drilling.Common/Station/CStationProcess.cs:1700–1700](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Station/CStationProcess.cs#L1700-L1700) | new CIndexedReviewParameters | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1235–1235](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1235-L1235) | new CIndexedReviewParameters | False |
+| [Drilling.Common/Station/CStationProcess.cs:465–465](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStationProcess.cs#L465-L465) | new CIndexedReviewParameters | False |
+| [Drilling.Common/Station/CStationProcess.cs:1700–1700](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStationProcess.cs#L1700-L1700) | new CIndexedReviewParameters | False |
 
 호출하는 대상과 해석 범위:
 
@@ -293,7 +293,7 @@
 
 ### PropertyDeclaration `Count` · L35–35
 
-[Drilling.Common/Recipe/CReviewOffsetIndex.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L35-L35)
+[Drilling.Common/Recipe/CReviewOffsetIndex.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L35-L35)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -308,7 +308,7 @@
 
 ### PropertyDeclaration `Keys` · L36–36
 
-[Drilling.Common/Recipe/CReviewOffsetIndex.cs:36–36](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L36-L36)
+[Drilling.Common/Recipe/CReviewOffsetIndex.cs:36–36](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L36-L36)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -335,7 +335,7 @@
 
 ### PropertyDeclaration `Values` · L37–37
 
-[Drilling.Common/Recipe/CReviewOffsetIndex.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L37-L37)
+[Drilling.Common/Recipe/CReviewOffsetIndex.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L37-L37)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -362,7 +362,7 @@
 
 ### IndexerDeclaration `this[]` · L38–38
 
-[Drilling.Common/Recipe/CReviewOffsetIndex.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L38-L38)
+[Drilling.Common/Recipe/CReviewOffsetIndex.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L38-L38)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -383,7 +383,7 @@
 
 ### MethodDeclaration `ContainsKey` · L39–39
 
-[Drilling.Common/Recipe/CReviewOffsetIndex.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L39-L39)
+[Drilling.Common/Recipe/CReviewOffsetIndex.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L39-L39)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -416,7 +416,7 @@
 
 ### MethodDeclaration `Field` · L41–48
 
-[Drilling.Common/Recipe/CReviewOffsetIndex.cs:41–48](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L41-L48)
+[Drilling.Common/Recipe/CReviewOffsetIndex.cs:41–48](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L41-L48)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -436,11 +436,11 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CReviewOffsetIndex.cs:63–63](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L63-L63) | Field | False |
-| [Drilling.Common/Recipe/CReviewOffsetIndex.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L73-L73) | Field | False |
-| [Drilling.Common/Recipe/CReviewOffsetIndex.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L74-L74) | Field | False |
-| [Drilling.Common/Recipe/CReviewOffsetIndex.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L75-L75) | Field | False |
-| [Drilling.Common/Recipe/CReviewOffsetIndex.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L76-L76) | Field | False |
+| [Drilling.Common/Recipe/CReviewOffsetIndex.cs:63–63](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L63-L63) | Field | False |
+| [Drilling.Common/Recipe/CReviewOffsetIndex.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L73-L73) | Field | False |
+| [Drilling.Common/Recipe/CReviewOffsetIndex.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L74-L74) | Field | False |
+| [Drilling.Common/Recipe/CReviewOffsetIndex.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L75-L75) | Field | False |
+| [Drilling.Common/Recipe/CReviewOffsetIndex.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L76-L76) | Field | False |
 
 호출하는 대상과 해석 범위:
 
@@ -477,7 +477,7 @@ flowchart TD
 
 ### MethodDeclaration `TryGetValue` · L50–65
 
-[Drilling.Common/Recipe/CReviewOffsetIndex.cs:50–65](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L50-L65)
+[Drilling.Common/Recipe/CReviewOffsetIndex.cs:50–65](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L50-L65)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -497,8 +497,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CReviewOffsetIndex.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L38-L38) | TryGetValue | False |
-| [Drilling.Common/Recipe/CReviewOffsetIndex.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L39-L39) | TryGetValue | False |
+| [Drilling.Common/Recipe/CReviewOffsetIndex.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L38-L38) | TryGetValue | False |
+| [Drilling.Common/Recipe/CReviewOffsetIndex.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L39-L39) | TryGetValue | False |
 
 호출하는 대상과 해석 범위:
 
@@ -572,7 +572,7 @@ flowchart TD
 
 ### MethodDeclaration `GetEnumerator` · L67–78
 
-[Drilling.Common/Recipe/CReviewOffsetIndex.cs:67–78](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L67-L78)
+[Drilling.Common/Recipe/CReviewOffsetIndex.cs:67–78](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L67-L78)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -585,7 +585,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CReviewOffsetIndex.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L79-L79) | GetEnumerator | False |
+| [Drilling.Common/Recipe/CReviewOffsetIndex.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L79-L79) | GetEnumerator | False |
 
 호출하는 대상과 해석 범위:
 
@@ -637,7 +637,7 @@ flowchart TD
 
 ### MethodDeclaration `System.Collections.IEnumerable.GetEnumerator` · L79–79
 
-[Drilling.Common/Recipe/CReviewOffsetIndex.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L79-L79)
+[Drilling.Common/Recipe/CReviewOffsetIndex.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L79-L79)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

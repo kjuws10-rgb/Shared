@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "scope": "Headless Chromium text bounds, text pairs and smallest surrounding rectangular boxes. Tolerance ≤1px for boxes and pairs.",
+  "rows": [
+    {
+      "file": "staging\\A3Ref\\manual\\architecture\\12-16-process.svg",
+      "sha256": "5f5abff7244eedf349c62b1b7749223dd8ad54bf1561a9ee5ebeff9b94b07b1a",
+      "texts": 29,
+      "boxes": 8,
+      "issues": []
+    },
+    {
+      "file": "staging\\A3Ref\\manual\\architecture\\12-16-runtime.svg",
+      "sha256": "3f719fb1cc67a2669716a7c7ba8f419f8f1836487a76a6fd26b2db785987161d",
+      "texts": 21,
+      "boxes": 7,
+      "issues": []
+    },
+    {
+      "file": "staging\\A3Ref\\manual\\review\\12-16-review.svg",
+      "sha256": "72b9ee2f865e6e462dde179fdebe6561fefcc67171b9257c0b2bbcd6a74b4300",
+      "texts": 25,
+      "boxes": 11,
+      "issues": []
+    },
+    {
+      "file": "report\\diagrams\\integrated-flow.svg",
+      "sha256": "d44990e63f26b16afab70f0718594280fef34120550124f4f0d82d2a1b41b43a",
+      "texts": 47,
+      "boxes": 16,
+      "issues": []
+    }
+  ]
+}

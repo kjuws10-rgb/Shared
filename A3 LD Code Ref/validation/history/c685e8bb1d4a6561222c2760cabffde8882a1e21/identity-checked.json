@@ -1,0 +1,16 @@
+{
+  "sourceCommit": "c685e8bb1d4a6561222c2760cabffde8882a1e21",
+  "passed": true,
+  "counts": {
+    "identicalCsharpMetadata": 288,
+    "types": 1260,
+    "members": 20960,
+    "calls": 74744,
+    "operations": 160789,
+    "detailHeaderCount": 20960,
+    "typesListed": 1260,
+    "membersListed": 20960,
+    "indexMembers": 20960
+  },
+  "errors": []
+}

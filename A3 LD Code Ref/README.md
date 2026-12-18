@@ -4,16 +4,16 @@
 
 - [오프라인 HTML 목차](index.html) · [전체 파일 목차](FILE_INDEX.md)
 - [전체 구조 그림](diagrams/architecture.svg) · [Offline Studio 첨부 방법](offline-studio/README.md)
-- [원본 저장소](https://github.com/kjuws10-rgb/A3Drilling) · 기준 master Commit `c685e8bb1d4a6561222c2760cabffde8882a1e21`
+- [원본 저장소](https://github.com/kjuws10-rgb/A3Drilling) · 기준 master Commit `543678f2c0c5632cfffefca3a42214eb50f93a8c`
 
 |범위|수량|
 |---|---:|
-|Git 추적 파일/개별 문서|876 / 876|
-|C#|288|
-|타입/멤버|1260 / 20960|
-|호출 구문|74744|
-|전체 행 주석 해설본|804파일|
-|RAG 근거 레코드|32035|
+|Git 추적 파일/개별 문서|879 / 879|
+|C#|290|
+|타입/멤버|1266 / 21014|
+|호출 구문|74900|
+|전체 행 주석 해설본|807파일|
+|RAG 근거 레코드|32106|
 
 ## 읽는 순서
 
@@ -37,6 +37,8 @@
 - [11. Manual Inspection 계층: 현행 INSPECTION 화면과 최종 Review Offset](manual/architecture/11-manual-inspection-ui-and-offset-flow.md)
 - [수동 Shift와 자동 가공에서 실제로 쓰는 좌표](manual/architecture/12-16-process.md)
 - [시작 화면부터 파워 보정 기록까지](manual/architecture/12-16-runtime.md)
+- [Manual MOTION의 AUX ZERO SET](manual/architecture/12-17-aux-zero.md)
+- [Monitor에서 읽은 MELSEC 값은 언제 갱신되는가](manual/architecture/12-17-monitor.md)
 - [A3 전체 구조·데이터 흐름 상세 안내](manual/architecture/README.md)
 - [Review 계획과 좌표계: 설계 Shot이 카메라 측정점이 되는 과정](manual/review/01_Review_%EA%B3%84%ED%9A%8D%EA%B3%BC_%EC%A2%8C%ED%91%9C%EA%B3%84.md)
 - [Masking·Sampling·IOF: 검사점 제외와 실제 이동을 구별하기](manual/review/02_Masking_Sampling_IOF.md)

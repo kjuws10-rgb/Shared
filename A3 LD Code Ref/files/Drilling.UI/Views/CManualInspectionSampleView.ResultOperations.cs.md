@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
+| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
 | 원본 SHA256 | 7b5e20ae094e0da9f018cae3bfe88241cb0d90fbbeca137fec849d4fa60d6e3f |
 | 파일 분류 | code |
 | 원본 크기/행 | 13,262 bytes / 246 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -46,7 +46,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_sampleCopyReference` · L10–10
 
-[Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L10-L10)
+[Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L10-L10)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -61,7 +61,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `GetFindMarkSelection` · L12–13
 
-[Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:12–13](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L12-L13)
+[Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:12–13](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L12-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -74,8 +74,8 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L19-L19) | GetFindMarkSelection | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L58-L58) | GetFindMarkSelection | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L19-L19) | GetFindMarkSelection | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L58-L58) | GetFindMarkSelection | False |
 
 호출하는 대상과 해석 범위:
 
@@ -101,7 +101,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `FindMarkButton_Click` · L15–62
 
-[Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:15–62](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L15-L62)
+[Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:15–62](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L15-L62)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -226,7 +226,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildSampleSelectedShotRows` · L64–69
 
-[Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:64–69](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L64-L69)
+[Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:64–69](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L64-L69)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -239,8 +239,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L74-L74) | BuildSampleSelectedShotRows | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1471–1471](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1471-L1471) | BuildSampleSelectedShotRows | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L74-L74) | BuildSampleSelectedShotRows | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1471–1471](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1471-L1471) | BuildSampleSelectedShotRows | False |
 
 호출하는 대상과 해석 범위:
 
@@ -278,7 +278,7 @@ flowchart TD
 
 ### MethodDeclaration `SampleSelectedShotList_Click` · L71–81
 
-[Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:71–81](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L71-L81)
+[Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:71–81](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L71-L81)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -337,7 +337,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildSampleResultOperationMenu` · L83–175
 
-[Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:83–175](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L83-L175)
+[Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:83–175](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L83-L175)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -523,7 +523,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Add` · L134–143
 
-[Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:134–143](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L134-L143)
+[Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:134–143](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L134-L143)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -544,12 +544,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:109–113](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L109-L113) | Add | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:114–115](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L114-L115) | Add | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:116–117](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L116-L117) | Add | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:120–128](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L120-L128) | Add | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:150–159](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L150-L159) | Add | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:167–173](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L167-L173) | Add | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:109–113](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L109-L113) | Add | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:114–115](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L114-L115) | Add | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:116–117](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L116-L117) | Add | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:120–128](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L120-L128) | Add | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:150–159](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L150-L159) | Add | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:167–173](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L167-L173) | Add | False |
 
 호출하는 대상과 해석 범위:
 
@@ -589,7 +589,7 @@ flowchart TD
 
 ### LocalFunctionStatement `AddCopy` · L145–160
 
-[Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:145–160](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L145-L160)
+[Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:145–160](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L145-L160)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -609,9 +609,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L129-L129) | AddCopy | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:130–130](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L130-L130) | AddCopy | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:131–131](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L131-L131) | AddCopy | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L129-L129) | AddCopy | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:130–130](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L130-L130) | AddCopy | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:131–131](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L131-L131) | AddCopy | False |
 
 호출하는 대상과 해석 범위:
 
@@ -662,7 +662,7 @@ flowchart TD
 
 ### LocalFunctionStatement `AddJudge` · L162–174
 
-[Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:162–174](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L162-L174)
+[Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:162–174](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L162-L174)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -681,7 +681,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L118-L118) | AddJudge | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L118-L118) | AddJudge | False |
 
 호출하는 대상과 해석 범위:
 
@@ -732,7 +732,7 @@ flowchart TD
 
 ### MethodDeclaration `SampleResultShotLabel` · L177–178
 
-[Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:177–178](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L177-L178)
+[Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:177–178](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L177-L178)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -751,11 +751,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L104-L104) | SampleResultShotLabel | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:106–106](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L106-L106) | SampleResultShotLabel | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L156-L156) | SampleResultShotLabel | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:188–188](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L188-L188) | SampleResultShotLabel | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1468–1468](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1468-L1468) | SampleResultShotLabel | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L104-L104) | SampleResultShotLabel | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:106–106](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L106-L106) | SampleResultShotLabel | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L156-L156) | SampleResultShotLabel | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:188–188](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L188-L188) | SampleResultShotLabel | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1468–1468](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1468-L1468) | SampleResultShotLabel | False |
 
 호출하는 대상과 해석 범위:
 
@@ -773,7 +773,7 @@ flowchart TD
 
 ### MethodDeclaration `HasSampleCopyValue` · L180–181
 
-[Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:180–181](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L180-L181)
+[Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:180–181](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L180-L181)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -792,9 +792,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L101-L101) | HasSampleCopyValue | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:120–120](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L120-L120) | HasSampleCopyValue | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:165–165](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L165-L165) | HasSampleCopyValue | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L101-L101) | HasSampleCopyValue | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:120–120](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L120-L120) | HasSampleCopyValue | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:165–165](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L165-L165) | HasSampleCopyValue | False |
 
 호출하는 대상과 해석 범위:
 
@@ -814,7 +814,7 @@ flowchart TD
 
 ### MethodDeclaration `EnterSampleResultAsync` · L183–199
 
-[Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:183–199](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L183-L199)
+[Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:183–199](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L183-L199)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -836,7 +836,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L117-L117) | EnterSampleResultAsync | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L117-L117) | EnterSampleResultAsync | False |
 
 호출하는 대상과 해석 범위:
 
@@ -886,7 +886,7 @@ flowchart TD
 
 ### LocalFunctionStatement `FormatValue` · L197–198
 
-[Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:197–198](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L197-L198)
+[Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:197–198](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L197-L198)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -905,8 +905,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:189–189](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L189-L189) | FormatValue | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:189–189](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L189-L189) | FormatValue | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:189–189](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L189-L189) | FormatValue | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:189–189](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L189-L189) | FormatValue | False |
 
 호출하는 대상과 해석 범위:
 
@@ -924,7 +924,7 @@ flowchart TD
 
 ### MethodDeclaration `RunSampleResultActionAsync` · L201–245
 
-[Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:201–245](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L201-L245)
+[Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:201–245](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L201-L245)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -945,11 +945,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:109–113](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L109-L113) | RunSampleResultActionAsync | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:114–115](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L114-L115) | RunSampleResultActionAsync | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:116–117](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L116-L117) | RunSampleResultActionAsync | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:150–159](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L150-L159) | RunSampleResultActionAsync | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:167–173](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L167-L173) | RunSampleResultActionAsync | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:109–113](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L109-L113) | RunSampleResultActionAsync | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:114–115](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L114-L115) | RunSampleResultActionAsync | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:116–117](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L116-L117) | RunSampleResultActionAsync | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:150–159](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L150-L159) | RunSampleResultActionAsync | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:167–173](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L167-L173) | RunSampleResultActionAsync | False |
 
 호출하는 대상과 해석 범위:
 

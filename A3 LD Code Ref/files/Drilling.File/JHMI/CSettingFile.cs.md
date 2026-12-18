@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
+| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
 | 원본 SHA256 | 4adffbd938e607a16553e1ece3b3b1fc53475ae6be2430034db80bb05c1ad572 |
 | 파일 분류 | code |
 | 원본 크기/행 | 34,767 bytes / 670 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -94,7 +94,7 @@
 
 ### FieldDeclaration `FormHeaders` · L16–16
 
-[Drilling.File/JHMI/CSettingFile.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L16-L16)
+[Drilling.File/JHMI/CSettingFile.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -115,7 +115,7 @@
 
 ### FieldDeclaration `ValueHeaders` · L17–17
 
-[Drilling.File/JHMI/CSettingFile.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L17-L17)
+[Drilling.File/JHMI/CSettingFile.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -136,7 +136,7 @@
 
 ### FieldDeclaration `_settingDirectory` · L18–18
 
-[Drilling.File/JHMI/CSettingFile.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L18-L18)
+[Drilling.File/JHMI/CSettingFile.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L18-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -164,7 +164,7 @@
 
 ### FieldDeclaration `_logManager` · L19–19
 
-[Drilling.File/JHMI/CSettingFile.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L19-L19)
+[Drilling.File/JHMI/CSettingFile.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L19-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -192,7 +192,7 @@
 
 ### MethodDeclaration `Load` · L20–51
 
-[Drilling.File/JHMI/CSettingFile.cs:20–51](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L20-L51)
+[Drilling.File/JHMI/CSettingFile.cs:20–51](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L20-L51)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -239,7 +239,7 @@
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L24–27
 
-[Drilling.File/JHMI/CSettingFile.cs:24–27](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L24-L27)
+[Drilling.File/JHMI/CSettingFile.cs:24–27](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L24-L27)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -275,7 +275,7 @@
 
 ### LocalFunctionStatement `BuildSystem` · L29–48
 
-[Drilling.File/JHMI/CSettingFile.cs:29–48](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L29-L48)
+[Drilling.File/JHMI/CSettingFile.cs:29–48](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L29-L48)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -311,7 +311,7 @@
 
 ### MethodDeclaration `Save` · L53–137
 
-[Drilling.File/JHMI/CSettingFile.cs:53–137](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L53-L137)
+[Drilling.File/JHMI/CSettingFile.cs:53–137](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L53-L137)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -432,7 +432,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L60–63
 
-[Drilling.File/JHMI/CSettingFile.cs:60–63](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L60-L63)
+[Drilling.File/JHMI/CSettingFile.cs:60–63](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L60-L63)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -466,7 +466,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectName` · L65–68
 
-[Drilling.File/JHMI/CSettingFile.cs:65–68](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L65-L68)
+[Drilling.File/JHMI/CSettingFile.cs:65–68](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L65-L68)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -493,7 +493,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectValue` · L70–73
 
-[Drilling.File/JHMI/CSettingFile.cs:70–73](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L70-L73)
+[Drilling.File/JHMI/CSettingFile.cs:70–73](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L70-L73)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -527,7 +527,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeSystem` · L76–79
 
-[Drilling.File/JHMI/CSettingFile.cs:76–79](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L76-L79)
+[Drilling.File/JHMI/CSettingFile.cs:76–79](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L76-L79)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -563,7 +563,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectEditedParameterValue` · L81–84
 
-[Drilling.File/JHMI/CSettingFile.cs:81–84](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L81-L84)
+[Drilling.File/JHMI/CSettingFile.cs:81–84](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L81-L84)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -590,7 +590,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeSetting` · L87–90
 
-[Drilling.File/JHMI/CSettingFile.cs:87–90](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L87-L90)
+[Drilling.File/JHMI/CSettingFile.cs:87–90](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L87-L90)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -624,7 +624,7 @@ flowchart TD
 
 ### LocalFunctionStatement `BuildSystem` · L92–111
 
-[Drilling.File/JHMI/CSettingFile.cs:92–111](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L92-L111)
+[Drilling.File/JHMI/CSettingFile.cs:92–111](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L92-L111)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -663,7 +663,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadHistory` · L139–143
 
-[Drilling.File/JHMI/CSettingFile.cs:139–143](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L139-L143)
+[Drilling.File/JHMI/CSettingFile.cs:139–143](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L139-L143)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -700,7 +700,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadFormItems` · L145–210
 
-[Drilling.File/JHMI/CSettingFile.cs:145–210](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L145-L210)
+[Drilling.File/JHMI/CSettingFile.cs:145–210](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L145-L210)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -713,8 +713,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:50–50](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L50-L50) | LoadFormItems | False |
-| [Drilling.File/JHMI/CSettingFile.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L57-L57) | LoadFormItems | False |
+| [Drilling.File/JHMI/CSettingFile.cs:50–50](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L50-L50) | LoadFormItems | False |
+| [Drilling.File/JHMI/CSettingFile.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L57-L57) | LoadFormItems | False |
 
 호출하는 대상과 해석 범위:
 
@@ -751,7 +751,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectItem` · L147–153
 
-[Drilling.File/JHMI/CSettingFile.cs:147–153](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L147-L153)
+[Drilling.File/JHMI/CSettingFile.cs:147–153](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L147-L153)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -778,7 +778,7 @@ flowchart TD
 
 ### LocalFunctionStatement `BuildSetting` · L156–201
 
-[Drilling.File/JHMI/CSettingFile.cs:156–201](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L156-L201)
+[Drilling.File/JHMI/CSettingFile.cs:156–201](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L156-L201)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -928,7 +928,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L203–206
 
-[Drilling.File/JHMI/CSettingFile.cs:203–206](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L203-L206)
+[Drilling.File/JHMI/CSettingFile.cs:203–206](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L203-L206)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -964,7 +964,7 @@ flowchart TD
 
 ### MethodDeclaration `AppendBuiltInFormItems` · L212–248
 
-[Drilling.File/JHMI/CSettingFile.cs:212–248](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L212-L248)
+[Drilling.File/JHMI/CSettingFile.cs:212–248](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L212-L248)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -983,7 +983,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:209–209](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L209-L209) | AppendBuiltInFormItems | False |
+| [Drilling.File/JHMI/CSettingFile.cs:209–209](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L209-L209) | AppendBuiltInFormItems | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1073,7 +1073,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectItem` · L214–217
 
-[Drilling.File/JHMI/CSettingFile.cs:214–217](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L214-L217)
+[Drilling.File/JHMI/CSettingFile.cs:214–217](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L214-L217)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1107,7 +1107,7 @@ flowchart TD
 
 ### FieldDeclaration `AxisLimit` · L250–250
 
-[Drilling.File/JHMI/CSettingFile.cs:250–250](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L250-L250)
+[Drilling.File/JHMI/CSettingFile.cs:250–250](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L250-L250)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1128,7 +1128,7 @@ flowchart TD
 
 ### FieldDeclaration `AxisMinDescription` · L251–251
 
-[Drilling.File/JHMI/CSettingFile.cs:251–251](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L251-L251)
+[Drilling.File/JHMI/CSettingFile.cs:251–251](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L251-L251)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1149,7 +1149,7 @@ flowchart TD
 
 ### FieldDeclaration `AxisMaxDescription` · L252–252
 
-[Drilling.File/JHMI/CSettingFile.cs:252–252](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L252-L252)
+[Drilling.File/JHMI/CSettingFile.cs:252–252](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L252-L252)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1170,7 +1170,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateTiltFormItems` · L254–276
 
-[Drilling.File/JHMI/CSettingFile.cs:254–276](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L254-L276)
+[Drilling.File/JHMI/CSettingFile.cs:254–276](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L254-L276)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1183,7 +1183,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:232–232](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L232-L232) | CreateTiltFormItems | False |
+| [Drilling.File/JHMI/CSettingFile.cs:232–232](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L232-L232) | CreateTiltFormItems | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1232,7 +1232,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateDistortionRunOptionFormItems` · L278–284
 
-[Drilling.File/JHMI/CSettingFile.cs:278–284](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L278-L284)
+[Drilling.File/JHMI/CSettingFile.cs:278–284](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L278-L284)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1245,7 +1245,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:231–231](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L231-L231) | CreateDistortionRunOptionFormItems | False |
+| [Drilling.File/JHMI/CSettingFile.cs:231–231](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L231-L231) | CreateDistortionRunOptionFormItems | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1277,7 +1277,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateOffsetScaleFormItems` · L286–292
 
-[Drilling.File/JHMI/CSettingFile.cs:286–292](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L286-L292)
+[Drilling.File/JHMI/CSettingFile.cs:286–292](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L286-L292)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1290,7 +1290,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:229–229](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L229-L229) | CreateOffsetScaleFormItems | False |
+| [Drilling.File/JHMI/CSettingFile.cs:229–229](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L229-L229) | CreateOffsetScaleFormItems | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1312,7 +1312,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateReviewLevelFormItems` · L294–320
 
-[Drilling.File/JHMI/CSettingFile.cs:294–320](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L294-L320)
+[Drilling.File/JHMI/CSettingFile.cs:294–320](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L294-L320)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1325,7 +1325,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:230–230](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L230-L230) | CreateReviewLevelFormItems | False |
+| [Drilling.File/JHMI/CSettingFile.cs:230–230](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L230-L230) | CreateReviewLevelFormItems | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1368,7 +1368,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateAlignFormItems` · L322–344
 
-[Drilling.File/JHMI/CSettingFile.cs:322–344](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L322-L344)
+[Drilling.File/JHMI/CSettingFile.cs:322–344](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L322-L344)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1381,7 +1381,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:228–228](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L228-L228) | CreateAlignFormItems | False |
+| [Drilling.File/JHMI/CSettingFile.cs:228–228](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L228-L228) | CreateAlignFormItems | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1433,7 +1433,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateScannerFormItems` · L346–382
 
-[Drilling.File/JHMI/CSettingFile.cs:346–382](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L346-L382)
+[Drilling.File/JHMI/CSettingFile.cs:346–382](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L346-L382)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1446,7 +1446,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:221–221](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L221-L221) | CreateScannerFormItems | False |
+| [Drilling.File/JHMI/CSettingFile.cs:221–221](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L221-L221) | CreateScannerFormItems | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1482,7 +1482,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadSettingValues` · L384–421
 
-[Drilling.File/JHMI/CSettingFile.cs:384–421](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L384-L421)
+[Drilling.File/JHMI/CSettingFile.cs:384–421](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L384-L421)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1495,9 +1495,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L23-L23) | LoadSettingValues | False |
-| [Drilling.File/JHMI/CSettingFile.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L58-L58) | LoadSettingValues | False |
-| [Drilling.File/JHMI/CSettingFile.cs:447–447](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L447-L447) | LoadSettingValues | False |
+| [Drilling.File/JHMI/CSettingFile.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L23-L23) | LoadSettingValues | False |
+| [Drilling.File/JHMI/CSettingFile.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L58-L58) | LoadSettingValues | False |
+| [Drilling.File/JHMI/CSettingFile.cs:447–447](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L447-L447) | LoadSettingValues | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1544,7 +1544,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectItem` · L387–393
 
-[Drilling.File/JHMI/CSettingFile.cs:387–393](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L387-L393)
+[Drilling.File/JHMI/CSettingFile.cs:387–393](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L387-L393)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1571,7 +1571,7 @@ flowchart TD
 
 ### LocalFunctionStatement `HasSettingValueKey` · L400–403
 
-[Drilling.File/JHMI/CSettingFile.cs:400–403](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L400-L403)
+[Drilling.File/JHMI/CSettingFile.cs:400–403](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L400-L403)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1611,7 +1611,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectGroupKey` · L405–408
 
-[Drilling.File/JHMI/CSettingFile.cs:405–408](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L405-L408)
+[Drilling.File/JHMI/CSettingFile.cs:405–408](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L405-L408)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1649,7 +1649,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectKey` · L410–413
 
-[Drilling.File/JHMI/CSettingFile.cs:410–413](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L410-L413)
+[Drilling.File/JHMI/CSettingFile.cs:410–413](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L410-L413)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1676,7 +1676,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectValue` · L415–418
 
-[Drilling.File/JHMI/CSettingFile.cs:415–418](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L415-L418)
+[Drilling.File/JHMI/CSettingFile.cs:415–418](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L415-L418)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1712,7 +1712,7 @@ flowchart TD
 
 ### MethodDeclaration `WriteSettingValues` · L423–443
 
-[Drilling.File/JHMI/CSettingFile.cs:423–443](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L423-L443)
+[Drilling.File/JHMI/CSettingFile.cs:423–443](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L423-L443)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1732,7 +1732,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:122–122](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L122-L122) | WriteSettingValues | False |
+| [Drilling.File/JHMI/CSettingFile.cs:122–122](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L122-L122) | WriteSettingValues | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1758,7 +1758,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldWriteValue` · L425–429
 
-[Drilling.File/JHMI/CSettingFile.cs:425–429](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L425-L429)
+[Drilling.File/JHMI/CSettingFile.cs:425–429](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L425-L429)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1794,7 +1794,7 @@ flowchart TD
 
 ### LocalFunctionStatement `BuildSettingValueRow` · L431–439
 
-[Drilling.File/JHMI/CSettingFile.cs:431–439](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L431-L439)
+[Drilling.File/JHMI/CSettingFile.cs:431–439](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L431-L439)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1833,7 +1833,7 @@ flowchart TD
 
 ### MethodDeclaration `ValidateSavedSection` · L445–463
 
-[Drilling.File/JHMI/CSettingFile.cs:445–463](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L445-L463)
+[Drilling.File/JHMI/CSettingFile.cs:445–463](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L445-L463)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1853,7 +1853,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:123–123](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L123-L123) | ValidateSavedSection | False |
+| [Drilling.File/JHMI/CSettingFile.cs:123–123](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L123-L123) | ValidateSavedSection | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1911,7 +1911,7 @@ flowchart TD
 
 ### MethodDeclaration `ValidateSectionParameters` · L465–509
 
-[Drilling.File/JHMI/CSettingFile.cs:465–509](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L465-L509)
+[Drilling.File/JHMI/CSettingFile.cs:465–509](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L465-L509)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1932,7 +1932,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:115–115](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L115-L115) | ValidateSectionParameters | False |
+| [Drilling.File/JHMI/CSettingFile.cs:115–115](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L115-L115) | ValidateSectionParameters | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2015,7 +2015,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L467–470
 
-[Drilling.File/JHMI/CSettingFile.cs:467–470](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L467-L470)
+[Drilling.File/JHMI/CSettingFile.cs:467–470](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L467-L470)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2049,7 +2049,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectName` · L472–475
 
-[Drilling.File/JHMI/CSettingFile.cs:472–475](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L472-L475)
+[Drilling.File/JHMI/CSettingFile.cs:472–475](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L472-L475)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2076,7 +2076,7 @@ flowchart TD
 
 ### MethodDeclaration `GetParameterKey` · L511–514
 
-[Drilling.File/JHMI/CSettingFile.cs:511–514](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L511-L514)
+[Drilling.File/JHMI/CSettingFile.cs:511–514](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L511-L514)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2095,12 +2095,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L78-L78) | GetParameterKey | False |
-| [Drilling.File/JHMI/CSettingFile.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L118-L118) | GetParameterKey | False |
-| [Drilling.File/JHMI/CSettingFile.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L126-L126) | GetParameterKey | False |
-| [Drilling.File/JHMI/CSettingFile.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L129-L129) | GetParameterKey | False |
-| [Drilling.File/JHMI/CSettingFile.cs:451–451](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L451-L451) | GetParameterKey | False |
-| [Drilling.File/JHMI/CSettingFile.cs:480–480](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L480-L480) | GetParameterKey | False |
+| [Drilling.File/JHMI/CSettingFile.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L78-L78) | GetParameterKey | False |
+| [Drilling.File/JHMI/CSettingFile.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L118-L118) | GetParameterKey | False |
+| [Drilling.File/JHMI/CSettingFile.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L126-L126) | GetParameterKey | False |
+| [Drilling.File/JHMI/CSettingFile.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L129-L129) | GetParameterKey | False |
+| [Drilling.File/JHMI/CSettingFile.cs:451–451](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L451-L451) | GetParameterKey | False |
+| [Drilling.File/JHMI/CSettingFile.cs:480–480](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L480-L480) | GetParameterKey | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2120,7 +2120,7 @@ flowchart TD
 
 ### MethodDeclaration `ValidateIntParameter` · L516–524
 
-[Drilling.File/JHMI/CSettingFile.cs:516–524](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L516-L524)
+[Drilling.File/JHMI/CSettingFile.cs:516–524](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L516-L524)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2140,7 +2140,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:494–494](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L494-L494) | ValidateIntParameter | False |
+| [Drilling.File/JHMI/CSettingFile.cs:494–494](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L494-L494) | ValidateIntParameter | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2172,7 +2172,7 @@ flowchart TD
 
 ### MethodDeclaration `ValidateDoubleParameter` · L526–548
 
-[Drilling.File/JHMI/CSettingFile.cs:526–548](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L526-L548)
+[Drilling.File/JHMI/CSettingFile.cs:526–548](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L526-L548)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2192,7 +2192,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:495–495](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L495-L495) | ValidateDoubleParameter | False |
+| [Drilling.File/JHMI/CSettingFile.cs:495–495](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L495-L495) | ValidateDoubleParameter | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2254,7 +2254,7 @@ flowchart TD
 
 ### MethodDeclaration `ValidateBoolParameter` · L550–554
 
-[Drilling.File/JHMI/CSettingFile.cs:550–554](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L550-L554)
+[Drilling.File/JHMI/CSettingFile.cs:550–554](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L550-L554)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2274,7 +2274,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:496–496](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L496-L496) | ValidateBoolParameter | False |
+| [Drilling.File/JHMI/CSettingFile.cs:496–496](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L496-L496) | ValidateBoolParameter | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2298,7 +2298,7 @@ flowchart TD
 
 ### MethodDeclaration `ValidateNumericRange` · L556–564
 
-[Drilling.File/JHMI/CSettingFile.cs:556–564](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L556-L564)
+[Drilling.File/JHMI/CSettingFile.cs:556–564](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L556-L564)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2318,8 +2318,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:523–523](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L523-L523) | ValidateNumericRange | False |
-| [Drilling.File/JHMI/CSettingFile.cs:547–547](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L547-L547) | ValidateNumericRange | False |
+| [Drilling.File/JHMI/CSettingFile.cs:523–523](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L523-L523) | ValidateNumericRange | False |
+| [Drilling.File/JHMI/CSettingFile.cs:547–547](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L547-L547) | ValidateNumericRange | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2349,7 +2349,7 @@ flowchart TD
 
 ### MethodDeclaration `GetFormPath` · L566–569
 
-[Drilling.File/JHMI/CSettingFile.cs:566–569](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L566-L569)
+[Drilling.File/JHMI/CSettingFile.cs:566–569](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L566-L569)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2362,8 +2362,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:155–155](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L155-L155) | GetFormPath | False |
-| [Drilling.File/JHMI/CSettingFile.cs:208–208](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L208-L208) | GetFormPath | False |
+| [Drilling.File/JHMI/CSettingFile.cs:155–155](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L155-L155) | GetFormPath | False |
+| [Drilling.File/JHMI/CSettingFile.cs:208–208](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L208-L208) | GetFormPath | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2382,7 +2382,7 @@ flowchart TD
 
 ### MethodDeclaration `GetValuePath` · L571–574
 
-[Drilling.File/JHMI/CSettingFile.cs:571–574](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L571-L574)
+[Drilling.File/JHMI/CSettingFile.cs:571–574](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L571-L574)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2395,9 +2395,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:386–386](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L386-L386) | GetValuePath | False |
-| [Drilling.File/JHMI/CSettingFile.cs:420–420](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L420-L420) | GetValuePath | False |
-| [Drilling.File/JHMI/CSettingFile.cs:442–442](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L442-L442) | GetValuePath | False |
+| [Drilling.File/JHMI/CSettingFile.cs:386–386](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L386-L386) | GetValuePath | False |
+| [Drilling.File/JHMI/CSettingFile.cs:420–420](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L420-L420) | GetValuePath | False |
+| [Drilling.File/JHMI/CSettingFile.cs:442–442](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L442-L442) | GetValuePath | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2416,7 +2416,7 @@ flowchart TD
 
 ### MethodDeclaration `GetValue` · L576–585
 
-[Drilling.File/JHMI/CSettingFile.cs:576–585](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L576-L585)
+[Drilling.File/JHMI/CSettingFile.cs:576–585](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L576-L585)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2438,10 +2438,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L34-L34) | GetValue | False |
-| [Drilling.File/JHMI/CSettingFile.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L72-L72) | GetValue | False |
-| [Drilling.File/JHMI/CSettingFile.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L97-L97) | GetValue | False |
-| [Drilling.File/JHMI/CSettingFile.cs:437–437](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L437-L437) | GetValue | False |
+| [Drilling.File/JHMI/CSettingFile.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L34-L34) | GetValue | False |
+| [Drilling.File/JHMI/CSettingFile.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L72-L72) | GetValue | False |
+| [Drilling.File/JHMI/CSettingFile.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L97-L97) | GetValue | False |
+| [Drilling.File/JHMI/CSettingFile.cs:437–437](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L437-L437) | GetValue | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2485,7 +2485,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateKey` · L587–590
 
-[Drilling.File/JHMI/CSettingFile.cs:587–590](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L587-L590)
+[Drilling.File/JHMI/CSettingFile.cs:587–590](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L587-L590)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2505,14 +2505,14 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L118-L118) | CreateKey | False |
-| [Drilling.File/JHMI/CSettingFile.cs:216–216](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L216-L216) | CreateKey | False |
-| [Drilling.File/JHMI/CSettingFile.cs:241–241](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L241-L241) | CreateKey | False |
-| [Drilling.File/JHMI/CSettingFile.cs:407–407](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L407-L407) | CreateKey | False |
-| [Drilling.File/JHMI/CSettingFile.cs:428–428](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L428-L428) | CreateKey | False |
-| [Drilling.File/JHMI/CSettingFile.cs:452–452](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L452-L452) | CreateKey | False |
-| [Drilling.File/JHMI/CSettingFile.cs:578–578](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L578-L578) | CreateKey | False |
-| [Drilling.File/JHMI/CSettingFile.cs:582–582](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L582-L582) | CreateKey | False |
+| [Drilling.File/JHMI/CSettingFile.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L118-L118) | CreateKey | False |
+| [Drilling.File/JHMI/CSettingFile.cs:216–216](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L216-L216) | CreateKey | False |
+| [Drilling.File/JHMI/CSettingFile.cs:241–241](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L241-L241) | CreateKey | False |
+| [Drilling.File/JHMI/CSettingFile.cs:407–407](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L407-L407) | CreateKey | False |
+| [Drilling.File/JHMI/CSettingFile.cs:428–428](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L428-L428) | CreateKey | False |
+| [Drilling.File/JHMI/CSettingFile.cs:452–452](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L452-L452) | CreateKey | False |
+| [Drilling.File/JHMI/CSettingFile.cs:578–578](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L578-L578) | CreateKey | False |
+| [Drilling.File/JHMI/CSettingFile.cs:582–582](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L582-L582) | CreateKey | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2535,7 +2535,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeTab` · L592–602
 
-[Drilling.File/JHMI/CSettingFile.cs:592–602](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L592-L602)
+[Drilling.File/JHMI/CSettingFile.cs:592–602](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L592-L602)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2554,8 +2554,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:158–158](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L158-L158) | NormalizeTab | False |
-| [Drilling.File/JHMI/CSettingFile.cs:589–589](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L589-L589) | NormalizeTab | False |
+| [Drilling.File/JHMI/CSettingFile.cs:158–158](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L158-L158) | NormalizeTab | False |
+| [Drilling.File/JHMI/CSettingFile.cs:589–589](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L589-L589) | NormalizeTab | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2588,7 +2588,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeSettingText` · L604–607
 
-[Drilling.File/JHMI/CSettingFile.cs:604–607](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L604-L607)
+[Drilling.File/JHMI/CSettingFile.cs:604–607](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L604-L607)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2608,7 +2608,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:159–159](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L159-L159) | NormalizeSettingText | False |
+| [Drilling.File/JHMI/CSettingFile.cs:159–159](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L159-L159) | NormalizeSettingText | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2632,7 +2632,7 @@ flowchart TD
 
 ### MethodDeclaration `GetOrDefault` · L609–612
 
-[Drilling.File/JHMI/CSettingFile.cs:609–612](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L609-L612)
+[Drilling.File/JHMI/CSettingFile.cs:609–612](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L609-L612)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2652,7 +2652,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:161–161](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L161-L161) | GetOrDefault | False |
+| [Drilling.File/JHMI/CSettingFile.cs:161–161](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L161-L161) | GetOrDefault | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2672,7 +2672,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadDataType` · L614–623
 
-[Drilling.File/JHMI/CSettingFile.cs:614–623](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L614-L623)
+[Drilling.File/JHMI/CSettingFile.cs:614–623](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L614-L623)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2691,7 +2691,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:189–189](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L189-L189) | ReadDataType | False |
+| [Drilling.File/JHMI/CSettingFile.cs:189–189](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L189-L189) | ReadDataType | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2722,7 +2722,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadBool` · L625–633
 
-[Drilling.File/JHMI/CSettingFile.cs:625–633](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L625-L633)
+[Drilling.File/JHMI/CSettingFile.cs:625–633](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L625-L633)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2742,8 +2742,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L191-L191) | ReadBool | False |
-| [Drilling.File/JHMI/CSettingFile.cs:192–192](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L192-L192) | ReadBool | False |
+| [Drilling.File/JHMI/CSettingFile.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L191-L191) | ReadBool | False |
+| [Drilling.File/JHMI/CSettingFile.cs:192–192](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L192-L192) | ReadBool | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2781,7 +2781,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadInt` · L635–638
 
-[Drilling.File/JHMI/CSettingFile.cs:635–638](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L635-L638)
+[Drilling.File/JHMI/CSettingFile.cs:635–638](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L635-L638)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2817,7 +2817,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadDouble` · L640–643
 
-[Drilling.File/JHMI/CSettingFile.cs:640–643](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L640-L643)
+[Drilling.File/JHMI/CSettingFile.cs:640–643](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L640-L643)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2837,8 +2837,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:194–194](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L194-L194) | ReadDouble | False |
-| [Drilling.File/JHMI/CSettingFile.cs:195–195](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L195-L195) | ReadDouble | False |
+| [Drilling.File/JHMI/CSettingFile.cs:194–194](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L194-L194) | ReadDouble | False |
+| [Drilling.File/JHMI/CSettingFile.cs:195–195](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L195-L195) | ReadDouble | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2858,7 +2858,7 @@ flowchart TD
 
 ### MethodDeclaration `ToTabText` · L645–651
 
-[Drilling.File/JHMI/CSettingFile.cs:645–651](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L645-L651)
+[Drilling.File/JHMI/CSettingFile.cs:645–651](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L645-L651)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2877,9 +2877,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L26-L26) | ToTabText | False |
-| [Drilling.File/JHMI/CSettingFile.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L59-L59) | ToTabText | False |
-| [Drilling.File/JHMI/CSettingFile.cs:448–448](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/JHMI/CSettingFile.cs#L448-L448) | ToTabText | False |
+| [Drilling.File/JHMI/CSettingFile.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L26-L26) | ToTabText | False |
+| [Drilling.File/JHMI/CSettingFile.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L59-L59) | ToTabText | False |
+| [Drilling.File/JHMI/CSettingFile.cs:448–448](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L448-L448) | ToTabText | False |
 
 호출하는 대상과 해석 범위:
 

@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
+| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
 | 원본 SHA256 | 2ee409a303ddff55183a1db27cf336ba68a47a800357dba3952f55adc2e85079 |
 | 파일 분류 | code |
 | 원본 크기/행 | 10,317 bytes / 205 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Correction/CAlignOffsetLogFile.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Correction/CAlignOffsetLogFile.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -47,7 +47,7 @@
 
 ### FieldDeclaration `Headers` · L10–11
 
-[Drilling.File/Correction/CAlignOffsetLogFile.cs:10–11](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Correction/CAlignOffsetLogFile.cs#L10-L11)
+[Drilling.File/Correction/CAlignOffsetLogFile.cs:10–11](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Correction/CAlignOffsetLogFile.cs#L10-L11)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -68,7 +68,7 @@
 
 ### MethodDeclaration `Save` · L13–64
 
-[Drilling.File/Correction/CAlignOffsetLogFile.cs:13–64](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Correction/CAlignOffsetLogFile.cs#L13-L64)
+[Drilling.File/Correction/CAlignOffsetLogFile.cs:13–64](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Correction/CAlignOffsetLogFile.cs#L13-L64)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -88,7 +88,7 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4052–4053](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4052-L4053) | new Drilling.File.Correction.CDefaultOffsetLogFile(_defaultManager!.ConfigRoot).Save | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4052–4053](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4052-L4053) | new Drilling.File.Correction.CDefaultOffsetLogFile(_defaultManager!.ConfigRoot).Save | False |
 
 호출하는 대상과 해석 범위:
 
@@ -249,7 +249,7 @@ flowchart TD
 
 ### LocalFunctionStatement `BuildRow` · L48–63
 
-[Drilling.File/Correction/CAlignOffsetLogFile.cs:48–63](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Correction/CAlignOffsetLogFile.cs#L48-L63)
+[Drilling.File/Correction/CAlignOffsetLogFile.cs:48–63](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Correction/CAlignOffsetLogFile.cs#L48-L63)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -317,7 +317,7 @@ flowchart TD
 
 ### MethodDeclaration `Read` · L66–68
 
-[Drilling.File/Correction/CAlignOffsetLogFile.cs:66–68](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Correction/CAlignOffsetLogFile.cs#L66-L68)
+[Drilling.File/Correction/CAlignOffsetLogFile.cs:66–68](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Correction/CAlignOffsetLogFile.cs#L66-L68)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -337,8 +337,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Correction/CAlignOffsetLogFile.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Correction/CAlignOffsetLogFile.cs#L55-L55) | Read | False |
-| [Drilling.File/Correction/CAlignOffsetLogFile.cs:56–56](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Correction/CAlignOffsetLogFile.cs#L56-L56) | Read | False |
+| [Drilling.File/Correction/CAlignOffsetLogFile.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Correction/CAlignOffsetLogFile.cs#L55-L55) | Read | False |
+| [Drilling.File/Correction/CAlignOffsetLogFile.cs:56–56](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Correction/CAlignOffsetLogFile.cs#L56-L56) | Read | False |
 
 호출하는 대상과 해석 범위:
 
@@ -362,7 +362,7 @@ flowchart TD
 
 ### MethodDeclaration `Format` · L70–70
 
-[Drilling.File/Correction/CAlignOffsetLogFile.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Correction/CAlignOffsetLogFile.cs#L70-L70)
+[Drilling.File/Correction/CAlignOffsetLogFile.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Correction/CAlignOffsetLogFile.cs#L70-L70)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -381,9 +381,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Correction/CAlignOffsetLogFile.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Correction/CAlignOffsetLogFile.cs#L58-L58) | Format | False |
-| [Drilling.File/Correction/CAlignOffsetLogFile.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Correction/CAlignOffsetLogFile.cs#L59-L59) | Format | False |
-| [Drilling.File/Correction/CAlignOffsetLogFile.cs:60–60](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Correction/CAlignOffsetLogFile.cs#L60-L60) | Format | False |
+| [Drilling.File/Correction/CAlignOffsetLogFile.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Correction/CAlignOffsetLogFile.cs#L58-L58) | Format | False |
+| [Drilling.File/Correction/CAlignOffsetLogFile.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Correction/CAlignOffsetLogFile.cs#L59-L59) | Format | False |
+| [Drilling.File/Correction/CAlignOffsetLogFile.cs:60–60](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Correction/CAlignOffsetLogFile.cs#L60-L60) | Format | False |
 
 호출하는 대상과 해석 범위:
 
@@ -401,7 +401,7 @@ flowchart TD
 
 ### FieldDeclaration `Headers` · L75–107
 
-[Drilling.File/Correction/CAlignOffsetLogFile.cs:75–107](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Correction/CAlignOffsetLogFile.cs#L75-L107)
+[Drilling.File/Correction/CAlignOffsetLogFile.cs:75–107](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Correction/CAlignOffsetLogFile.cs#L75-L107)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -422,7 +422,7 @@ flowchart TD
 
 ### PropertyDeclaration `RootPath` · L109–109
 
-[Drilling.File/Correction/CAlignOffsetLogFile.cs:109–109](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Correction/CAlignOffsetLogFile.cs#L109-L109)
+[Drilling.File/Correction/CAlignOffsetLogFile.cs:109–109](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Correction/CAlignOffsetLogFile.cs#L109-L109)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -453,7 +453,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_RootPath` · L109–109
 
-[Drilling.File/Correction/CAlignOffsetLogFile.cs:109–109](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Correction/CAlignOffsetLogFile.cs#L109-L109)
+[Drilling.File/Correction/CAlignOffsetLogFile.cs:109–109](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Correction/CAlignOffsetLogFile.cs#L109-L109)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -468,7 +468,7 @@ flowchart TD
 
 ### MethodDeclaration `Save` · L111–112
 
-[Drilling.File/Correction/CAlignOffsetLogFile.cs:111–112](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Correction/CAlignOffsetLogFile.cs#L111-L112)
+[Drilling.File/Correction/CAlignOffsetLogFile.cs:111–112](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Correction/CAlignOffsetLogFile.cs#L111-L112)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -504,7 +504,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveCore` · L114–189
 
-[Drilling.File/Correction/CAlignOffsetLogFile.cs:114–189](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Correction/CAlignOffsetLogFile.cs#L114-L189)
+[Drilling.File/Correction/CAlignOffsetLogFile.cs:114–189](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Correction/CAlignOffsetLogFile.cs#L114-L189)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -524,7 +524,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Correction/CAlignOffsetLogFile.cs:112–112](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Correction/CAlignOffsetLogFile.cs#L112-L112) | SaveCore | False |
+| [Drilling.File/Correction/CAlignOffsetLogFile.cs:112–112](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Correction/CAlignOffsetLogFile.cs#L112-L112) | SaveCore | False |
 
 호출하는 대상과 해석 범위:
 
@@ -617,7 +617,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Rows` · L143–173
 
-[Drilling.File/Correction/CAlignOffsetLogFile.cs:143–173](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Correction/CAlignOffsetLogFile.cs#L143-L173)
+[Drilling.File/Correction/CAlignOffsetLogFile.cs:143–173](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Correction/CAlignOffsetLogFile.cs#L143-L173)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -630,7 +630,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Correction/CAlignOffsetLogFile.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Correction/CAlignOffsetLogFile.cs#L126-L126) | Rows | False |
+| [Drilling.File/Correction/CAlignOffsetLogFile.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Correction/CAlignOffsetLogFile.cs#L126-L126) | Rows | False |
 
 호출하는 대상과 해석 범위:
 
@@ -714,7 +714,7 @@ flowchart TD
 
 ### LocalFunctionStatement `CommonRow` · L175–188
 
-[Drilling.File/Correction/CAlignOffsetLogFile.cs:175–188](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Correction/CAlignOffsetLogFile.cs#L175-L188)
+[Drilling.File/Correction/CAlignOffsetLogFile.cs:175–188](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Correction/CAlignOffsetLogFile.cs#L175-L188)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -737,8 +737,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Correction/CAlignOffsetLogFile.cs:148–148](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Correction/CAlignOffsetLogFile.cs#L148-L148) | CommonRow | False |
-| [Drilling.File/Correction/CAlignOffsetLogFile.cs:162–162](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Correction/CAlignOffsetLogFile.cs#L162-L162) | CommonRow | False |
+| [Drilling.File/Correction/CAlignOffsetLogFile.cs:148–148](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Correction/CAlignOffsetLogFile.cs#L148-L148) | CommonRow | False |
+| [Drilling.File/Correction/CAlignOffsetLogFile.cs:162–162](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Correction/CAlignOffsetLogFile.cs#L162-L162) | CommonRow | False |
 
 호출하는 대상과 해석 범위:
 
@@ -786,7 +786,7 @@ flowchart TD
 
 ### MethodDeclaration `Number` · L191–191
 
-[Drilling.File/Correction/CAlignOffsetLogFile.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Correction/CAlignOffsetLogFile.cs#L191-L191)
+[Drilling.File/Correction/CAlignOffsetLogFile.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Correction/CAlignOffsetLogFile.cs#L191-L191)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -805,19 +805,19 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Correction/CAlignOffsetLogFile.cs:151–151](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Correction/CAlignOffsetLogFile.cs#L151-L151) | Number | False |
-| [Drilling.File/Correction/CAlignOffsetLogFile.cs:152–152](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Correction/CAlignOffsetLogFile.cs#L152-L152) | Number | False |
-| [Drilling.File/Correction/CAlignOffsetLogFile.cs:153–153](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Correction/CAlignOffsetLogFile.cs#L153-L153) | Number | False |
-| [Drilling.File/Correction/CAlignOffsetLogFile.cs:154–154](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Correction/CAlignOffsetLogFile.cs#L154-L154) | Number | False |
-| [Drilling.File/Correction/CAlignOffsetLogFile.cs:155–155](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Correction/CAlignOffsetLogFile.cs#L155-L155) | Number | False |
-| [Drilling.File/Correction/CAlignOffsetLogFile.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Correction/CAlignOffsetLogFile.cs#L156-L156) | Number | False |
-| [Drilling.File/Correction/CAlignOffsetLogFile.cs:168–168](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Correction/CAlignOffsetLogFile.cs#L168-L168) | Number | False |
-| [Drilling.File/Correction/CAlignOffsetLogFile.cs:169–169](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Correction/CAlignOffsetLogFile.cs#L169-L169) | Number | False |
-| [Drilling.File/Correction/CAlignOffsetLogFile.cs:183–183](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Correction/CAlignOffsetLogFile.cs#L183-L183) | Number | False |
-| [Drilling.File/Correction/CAlignOffsetLogFile.cs:185–185](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Correction/CAlignOffsetLogFile.cs#L185-L185) | Number | False |
-| [Drilling.File/Correction/CAlignOffsetLogFile.cs:185–185](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Correction/CAlignOffsetLogFile.cs#L185-L185) | Number | False |
-| [Drilling.File/Correction/CAlignOffsetLogFile.cs:187–187](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Correction/CAlignOffsetLogFile.cs#L187-L187) | Number | False |
-| [Drilling.File/Correction/CAlignOffsetLogFile.cs:187–187](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Correction/CAlignOffsetLogFile.cs#L187-L187) | Number | False |
+| [Drilling.File/Correction/CAlignOffsetLogFile.cs:151–151](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Correction/CAlignOffsetLogFile.cs#L151-L151) | Number | False |
+| [Drilling.File/Correction/CAlignOffsetLogFile.cs:152–152](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Correction/CAlignOffsetLogFile.cs#L152-L152) | Number | False |
+| [Drilling.File/Correction/CAlignOffsetLogFile.cs:153–153](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Correction/CAlignOffsetLogFile.cs#L153-L153) | Number | False |
+| [Drilling.File/Correction/CAlignOffsetLogFile.cs:154–154](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Correction/CAlignOffsetLogFile.cs#L154-L154) | Number | False |
+| [Drilling.File/Correction/CAlignOffsetLogFile.cs:155–155](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Correction/CAlignOffsetLogFile.cs#L155-L155) | Number | False |
+| [Drilling.File/Correction/CAlignOffsetLogFile.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Correction/CAlignOffsetLogFile.cs#L156-L156) | Number | False |
+| [Drilling.File/Correction/CAlignOffsetLogFile.cs:168–168](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Correction/CAlignOffsetLogFile.cs#L168-L168) | Number | False |
+| [Drilling.File/Correction/CAlignOffsetLogFile.cs:169–169](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Correction/CAlignOffsetLogFile.cs#L169-L169) | Number | False |
+| [Drilling.File/Correction/CAlignOffsetLogFile.cs:183–183](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Correction/CAlignOffsetLogFile.cs#L183-L183) | Number | False |
+| [Drilling.File/Correction/CAlignOffsetLogFile.cs:185–185](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Correction/CAlignOffsetLogFile.cs#L185-L185) | Number | False |
+| [Drilling.File/Correction/CAlignOffsetLogFile.cs:185–185](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Correction/CAlignOffsetLogFile.cs#L185-L185) | Number | False |
+| [Drilling.File/Correction/CAlignOffsetLogFile.cs:187–187](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Correction/CAlignOffsetLogFile.cs#L187-L187) | Number | False |
+| [Drilling.File/Correction/CAlignOffsetLogFile.cs:187–187](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Correction/CAlignOffsetLogFile.cs#L187-L187) | Number | False |
 
 호출하는 대상과 해석 범위:
 
@@ -836,7 +836,7 @@ flowchart TD
 
 ### MethodDeclaration `SafeRecipeName` · L193–204
 
-[Drilling.File/Correction/CAlignOffsetLogFile.cs:193–204](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Correction/CAlignOffsetLogFile.cs#L193-L204)
+[Drilling.File/Correction/CAlignOffsetLogFile.cs:193–204](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Correction/CAlignOffsetLogFile.cs#L193-L204)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -855,7 +855,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Correction/CAlignOffsetLogFile.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.File/Correction/CAlignOffsetLogFile.cs#L117-L117) | SafeRecipeName | False |
+| [Drilling.File/Correction/CAlignOffsetLogFile.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Correction/CAlignOffsetLogFile.cs#L117-L117) | SafeRecipeName | False |
 
 호출하는 대상과 해석 범위:
 

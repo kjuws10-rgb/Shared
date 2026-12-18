@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "sourceCommit": "c685e8bb1d4a6561222c2760cabffde8882a1e21",
+  "command": "dotnet build Drilling.sln -c Debug --nologo -p:UseSharedCompilation=false -p:NuGetAudit=false -m:1",
+  "warnings": 0,
+  "errors": 0,
+  "separateClone": true,
+  "scope": "Compilation only. No deployment, equipment execution or vendor calls.",
+  "logSha256": "62164260138f310a4bf60b78c7bd2ab333c7a1e806b1fa92632fa0aa7ec37d73"
+}

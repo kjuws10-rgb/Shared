@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c685e8bb1d4a6561222c2760cabffde8882a1e21 |
+| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
 | 원본 SHA256 | ecc1edb65d34914c2fcb293096bda0ae3c4ac9aa7c6e39e5f213986c8bf9bc88 |
 | 파일 분류 | code |
 | 원본 크기/행 | 3,362 bytes / 122 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CPasswordInputDialog.xaml.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CPasswordInputDialog.xaml.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -46,7 +46,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `SelectPasswordText` · L9–11
 
-[Drilling.UI/Popup/CPasswordInputDialog.xaml.cs:9–11](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CPasswordInputDialog.xaml.cs#L9-L11)
+[Drilling.UI/Popup/CPasswordInputDialog.xaml.cs:9–11](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CPasswordInputDialog.xaml.cs#L9-L11)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -74,7 +74,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### ConstructorDeclaration `.ctor` · L13–20
 
-[Drilling.UI/Popup/CPasswordInputDialog.xaml.cs:13–20](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CPasswordInputDialog.xaml.cs#L13-L20)
+[Drilling.UI/Popup/CPasswordInputDialog.xaml.cs:13–20](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CPasswordInputDialog.xaml.cs#L13-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -94,8 +94,8 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:1460–1463](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/CRootView.cs#L1460-L1463) | new CPasswordInputDialog | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs#L41-L41) | new CPasswordInputDialog | False |
+| [Drilling.UI/CRootView.cs:1467–1470](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1467-L1470) | new CPasswordInputDialog | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.Tilt.cs#L41-L41) | new CPasswordInputDialog | False |
 
 호출하는 대상과 해석 범위:
 
@@ -120,7 +120,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `ResultPassword` · L22–28
 
-[Drilling.UI/Popup/CPasswordInputDialog.xaml.cs:22–28](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CPasswordInputDialog.xaml.cs#L22-L28)
+[Drilling.UI/Popup/CPasswordInputDialog.xaml.cs:22–28](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CPasswordInputDialog.xaml.cs#L22-L28)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -135,7 +135,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_ResultPassword` · L24–27
 
-[Drilling.UI/Popup/CPasswordInputDialog.xaml.cs:24–27](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CPasswordInputDialog.xaml.cs#L24-L27)
+[Drilling.UI/Popup/CPasswordInputDialog.xaml.cs:24–27](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CPasswordInputDialog.xaml.cs#L24-L27)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -156,7 +156,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `BuildKeys` · L30–61
 
-[Drilling.UI/Popup/CPasswordInputDialog.xaml.cs:30–61](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CPasswordInputDialog.xaml.cs#L30-L61)
+[Drilling.UI/Popup/CPasswordInputDialog.xaml.cs:30–61](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CPasswordInputDialog.xaml.cs#L30-L61)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -169,7 +169,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CPasswordInputDialog.xaml.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CPasswordInputDialog.xaml.cs#L18-L18) | BuildKeys | False |
+| [Drilling.UI/Popup/CPasswordInputDialog.xaml.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CPasswordInputDialog.xaml.cs#L18-L18) | BuildKeys | False |
 
 호출하는 대상과 해석 범위:
 
@@ -240,7 +240,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectItem` · L32–35
 
-[Drilling.UI/Popup/CPasswordInputDialog.xaml.cs:32–35](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CPasswordInputDialog.xaml.cs#L32-L35)
+[Drilling.UI/Popup/CPasswordInputDialog.xaml.cs:32–35](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CPasswordInputDialog.xaml.cs#L32-L35)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -274,7 +274,7 @@ flowchart TD
 
 ### MethodDeclaration `KeyClick` · L63–70
 
-[Drilling.UI/Popup/CPasswordInputDialog.xaml.cs:63–70](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CPasswordInputDialog.xaml.cs#L63-L70)
+[Drilling.UI/Popup/CPasswordInputDialog.xaml.cs:63–70](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CPasswordInputDialog.xaml.cs#L63-L70)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -319,7 +319,7 @@ flowchart TD
 
 ### MethodDeclaration `SpaceClick` · L72–76
 
-[Drilling.UI/Popup/CPasswordInputDialog.xaml.cs:72–76](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CPasswordInputDialog.xaml.cs#L72-L76)
+[Drilling.UI/Popup/CPasswordInputDialog.xaml.cs:72–76](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CPasswordInputDialog.xaml.cs#L72-L76)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -354,7 +354,7 @@ flowchart TD
 
 ### MethodDeclaration `BackClick` · L78–85
 
-[Drilling.UI/Popup/CPasswordInputDialog.xaml.cs:78–85](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CPasswordInputDialog.xaml.cs#L78-L85)
+[Drilling.UI/Popup/CPasswordInputDialog.xaml.cs:78–85](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CPasswordInputDialog.xaml.cs#L78-L85)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -399,7 +399,7 @@ flowchart TD
 
 ### MethodDeclaration `ClearClick` · L87–91
 
-[Drilling.UI/Popup/CPasswordInputDialog.xaml.cs:87–91](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CPasswordInputDialog.xaml.cs#L87-L91)
+[Drilling.UI/Popup/CPasswordInputDialog.xaml.cs:87–91](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CPasswordInputDialog.xaml.cs#L87-L91)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -435,7 +435,7 @@ flowchart TD
 
 ### MethodDeclaration `MoveCaretToEnd` · L93–97
 
-[Drilling.UI/Popup/CPasswordInputDialog.xaml.cs:93–97](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CPasswordInputDialog.xaml.cs#L93-L97)
+[Drilling.UI/Popup/CPasswordInputDialog.xaml.cs:93–97](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CPasswordInputDialog.xaml.cs#L93-L97)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -448,12 +448,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CPasswordInputDialog.xaml.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CPasswordInputDialog.xaml.cs#L19-L19) | MoveCaretToEnd | False |
-| [Drilling.UI/Popup/CPasswordInputDialog.xaml.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CPasswordInputDialog.xaml.cs#L58-L58) | MoveCaretToEnd | False |
-| [Drilling.UI/Popup/CPasswordInputDialog.xaml.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CPasswordInputDialog.xaml.cs#L68-L68) | MoveCaretToEnd | False |
-| [Drilling.UI/Popup/CPasswordInputDialog.xaml.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CPasswordInputDialog.xaml.cs#L75-L75) | MoveCaretToEnd | False |
-| [Drilling.UI/Popup/CPasswordInputDialog.xaml.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CPasswordInputDialog.xaml.cs#L83-L83) | MoveCaretToEnd | False |
-| [Drilling.UI/Popup/CPasswordInputDialog.xaml.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CPasswordInputDialog.xaml.cs#L90-L90) | MoveCaretToEnd | False |
+| [Drilling.UI/Popup/CPasswordInputDialog.xaml.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CPasswordInputDialog.xaml.cs#L19-L19) | MoveCaretToEnd | False |
+| [Drilling.UI/Popup/CPasswordInputDialog.xaml.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CPasswordInputDialog.xaml.cs#L58-L58) | MoveCaretToEnd | False |
+| [Drilling.UI/Popup/CPasswordInputDialog.xaml.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CPasswordInputDialog.xaml.cs#L68-L68) | MoveCaretToEnd | False |
+| [Drilling.UI/Popup/CPasswordInputDialog.xaml.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CPasswordInputDialog.xaml.cs#L75-L75) | MoveCaretToEnd | False |
+| [Drilling.UI/Popup/CPasswordInputDialog.xaml.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CPasswordInputDialog.xaml.cs#L83-L83) | MoveCaretToEnd | False |
+| [Drilling.UI/Popup/CPasswordInputDialog.xaml.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CPasswordInputDialog.xaml.cs#L90-L90) | MoveCaretToEnd | False |
 
 호출하는 대상과 해석 범위:
 
@@ -473,7 +473,7 @@ flowchart TD
 
 ### MethodDeclaration `CancelClick` · L99–102
 
-[Drilling.UI/Popup/CPasswordInputDialog.xaml.cs:99–102](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CPasswordInputDialog.xaml.cs#L99-L102)
+[Drilling.UI/Popup/CPasswordInputDialog.xaml.cs:99–102](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CPasswordInputDialog.xaml.cs#L99-L102)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -501,7 +501,7 @@ flowchart TD
 
 ### MethodDeclaration `OkClick` · L104–107
 
-[Drilling.UI/Popup/CPasswordInputDialog.xaml.cs:104–107](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CPasswordInputDialog.xaml.cs#L104-L107)
+[Drilling.UI/Popup/CPasswordInputDialog.xaml.cs:104–107](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CPasswordInputDialog.xaml.cs#L104-L107)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -529,7 +529,7 @@ flowchart TD
 
 ### MethodDeclaration `WindowKeyDown` · L109–121
 
-[Drilling.UI/Popup/CPasswordInputDialog.xaml.cs:109–121](https://github.com/kjuws10-rgb/A3Drilling/blob/c685e8bb1d4a6561222c2760cabffde8882a1e21/Drilling.UI/Popup/CPasswordInputDialog.xaml.cs#L109-L121)
+[Drilling.UI/Popup/CPasswordInputDialog.xaml.cs:109–121](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CPasswordInputDialog.xaml.cs#L109-L121)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
