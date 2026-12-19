@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
+| 원본 Commit | f5126ea4caf51660a4c20e40aceaacddb32e705d |
 | 원본 SHA256 | 75f312f33eea5174ad41a1548be6ddeeb44090ec7ade416158e475c5756b4738 |
 | 파일 분류 | code |
 | 원본 크기/행 | 89,863 bytes / 1,950 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -170,7 +170,7 @@
 
 ### FieldDeclaration `DefaultTaskIndex` · L13–13
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L13-L13)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -191,7 +191,7 @@
 
 ### FieldDeclaration `CommandQueuePollIntervalMs` · L14–14
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L14-L14)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L14-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -212,7 +212,7 @@
 
 ### FieldDeclaration `CommandQueueCleanupTimeoutMs` · L15–15
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L15-L15)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L15-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -233,7 +233,7 @@
 
 ### FieldDeclaration `_commLock` · L16–16
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L16-L16)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -261,7 +261,7 @@
 
 ### FieldDeclaration `_statusReadLock` · L19–19
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L19-L19)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L19-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -289,7 +289,7 @@
 
 ### FieldDeclaration `_activeBufferedRunLock` · L20–20
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L20-L20)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L20-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -317,7 +317,7 @@
 
 ### FieldDeclaration `_controller` · L21–21
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L21-L21)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L21-L21)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -332,7 +332,7 @@
 
 ### FieldDeclaration `_activeBufferedRunCancellation` · L22–22
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L22-L22)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L22-L22)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -347,7 +347,7 @@
 
 ### FieldDeclaration `_bufferedRunChanged` · L23–23
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L23-L23)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L23-L23)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -375,7 +375,7 @@
 
 ### FieldDeclaration `_activeBufferedRunTaskStates` · L24–24
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L24-L24)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L24-L24)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -403,7 +403,7 @@
 
 ### FieldDeclaration `_activeBufferedRunRequestedTasks` · L25–25
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L25-L25)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L25-L25)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -431,7 +431,7 @@
 
 ### FieldDeclaration `_lastTaskStatusResponses` · L26–26
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L26-L26)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L26-L26)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -459,7 +459,7 @@
 
 ### PropertyDeclaration `AxisValidator` · L27–27
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L27-L27)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L27-L27)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -474,7 +474,7 @@
 
 ### GetAccessorDeclaration `get_AxisValidator` · L27–27
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L27-L27)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L27-L27)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -489,7 +489,7 @@
 
 ### SetAccessorDeclaration `set_AxisValidator` · L27–27
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L27-L27)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L27-L27)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -510,7 +510,7 @@
 
 ### MethodDeclaration `Connect` · L30–55
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:30–55](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L30-L55)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:30–55](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L30-L55)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -588,7 +588,7 @@ flowchart TD
 
 ### MethodDeclaration `Disconnect` · L57–75
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:57–75](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L57-L75)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:57–75](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L57-L75)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -656,7 +656,7 @@ flowchart TD
 
 ### MethodDeclaration `Execute` · L77–163
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:77–163](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L77-L163)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:77–163](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L77-L163)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -825,7 +825,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectValue` · L114–117
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:114–117](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L114-L117)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:114–117](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L114-L117)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -853,7 +853,7 @@ flowchart TD
 
 ### MethodDeclaration `AcquireCommandLockOrReadBufferedStatus` · L165–201
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:165–201](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L165-L201)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:165–201](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L165-L201)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -873,7 +873,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L80-L80) | AcquireCommandLockOrReadBufferedStatus | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L80-L80) | AcquireCommandLockOrReadBufferedStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -966,7 +966,7 @@ flowchart TD
 
 ### MethodDeclaration `FinishBufferedRunAfterStatusReads` · L203–216
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:203–216](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L203-L216)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:203–216](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L203-L216)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -985,7 +985,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L156-L156) | FinishBufferedRunAfterStatusReads | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L156-L156) | FinishBufferedRunAfterStatusReads | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1025,7 +1025,7 @@ flowchart TD
 
 ### MethodDeclaration `RegisterActiveBufferedRun` · L218–237
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:218–237](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L218-L237)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:218–237](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L218-L237)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1045,7 +1045,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L108-L108) | RegisterActiveBufferedRun | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L108-L108) | RegisterActiveBufferedRun | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1109,7 +1109,7 @@ flowchart TD
 
 ### MethodDeclaration `UnregisterActiveBufferedRun` · L239–251
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:239–251](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L239-L251)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:239–251](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L239-L251)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1128,7 +1128,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:209–209](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L209-L209) | UnregisterActiveBufferedRun | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:209–209](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L209-L209) | UnregisterActiveBufferedRun | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1168,7 +1168,7 @@ flowchart TD
 
 ### MethodDeclaration `SignalBufferedRunChanged` · L254–259
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:254–259](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L254-L259)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:254–259](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L254-L259)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1181,8 +1181,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:235–235](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L235-L235) | SignalBufferedRunChanged | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:248–248](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L248-L248) | SignalBufferedRunChanged | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:235–235](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L235-L235) | SignalBufferedRunChanged | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:248–248](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L248-L248) | SignalBufferedRunChanged | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1205,7 +1205,7 @@ flowchart TD
 
 ### MethodDeclaration `TryReadActiveBufferedRunTaskStatus` · L261–298
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:261–298](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L261-L298)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:261–298](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L261-L298)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1225,7 +1225,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:179–179](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L179-L179) | TryReadActiveBufferedRunTaskStatus | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:179–179](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L179-L179) | TryReadActiveBufferedRunTaskStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1292,7 +1292,7 @@ flowchart TD
 
 ### MethodDeclaration `TryExecuteActiveBufferedRunStatusRead` · L300–358
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:300–358](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L300-L358)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:300–358](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L300-L358)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1312,7 +1312,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:181–181](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L181-L181) | TryExecuteActiveBufferedRunStatusRead | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:181–181](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L181-L181) | TryExecuteActiveBufferedRunStatusRead | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1414,7 +1414,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ReadBufferedRunStatus` · L320–323
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:320–323](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L320-L323)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:320–323](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L320-L323)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1442,7 +1442,7 @@ flowchart TD
 
 ### MethodDeclaration `TryGetActiveBufferedRunController` · L360–373
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:360–373](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L360-L373)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:360–373](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L360-L373)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1461,7 +1461,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:318–318](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L318-L318) | TryGetActiveBufferedRunController | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:318–318](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L318-L318) | TryGetActiveBufferedRunController | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -1489,7 +1489,7 @@ flowchart TD
 
 ### MethodDeclaration `IsBufferedRunReadOnlyStatusRequest` · L375–425
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:375–425](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L375-L425)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:375–425](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L375-L425)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1508,8 +1508,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:167–167](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L167-L167) | IsBufferedRunReadOnlyStatusRequest | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:302–302](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L302-L302) | IsBufferedRunReadOnlyStatusRequest | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:167–167](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L167-L167) | IsBufferedRunReadOnlyStatusRequest | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:302–302](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L302-L302) | IsBufferedRunReadOnlyStatusRequest | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1623,7 +1623,7 @@ flowchart TD
 
 ### MethodDeclaration `RememberTaskStatusResponse` · L427–445
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:427–445](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L427-L445)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:427–445](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L427-L445)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1643,8 +1643,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:120–120](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L120-L120) | RememberTaskStatusResponse | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:326–326](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L326-L326) | RememberTaskStatusResponse | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:120–120](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L120-L120) | RememberTaskStatusResponse | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:326–326](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L326-L326) | RememberTaskStatusResponse | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1693,7 +1693,7 @@ flowchart TD
 
 ### MethodDeclaration `InvalidateTaskStatusForScriptRun` · L447–454
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:447–454](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L447-L454)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:447–454](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L447-L454)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1712,7 +1712,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L103-L103) | InvalidateTaskStatusForScriptRun | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L103-L103) | InvalidateTaskStatusForScriptRun | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1746,7 +1746,7 @@ flowchart TD
 
 ### MethodDeclaration `TryReadScriptRunTaskRequest` · L456–465
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:456–465](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L456-L465)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:456–465](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L456-L465)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1766,8 +1766,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:429–429](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L429-L429) | TryReadScriptRunTaskRequest | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:449–449](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L449-L449) | TryReadScriptRunTaskRequest | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:429–429](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L429-L429) | TryReadScriptRunTaskRequest | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:449–449](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L449-L449) | TryReadScriptRunTaskRequest | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1808,7 +1808,7 @@ flowchart TD
 
 ### MethodDeclaration `CancelActiveBufferedRunIfStopCommand` · L467–473
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:467–473](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L467-L473)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:467–473](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L467-L473)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1827,7 +1827,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L79-L79) | CancelActiveBufferedRunIfStopCommand | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L79-L79) | CancelActiveBufferedRunIfStopCommand | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1857,7 +1857,7 @@ flowchart TD
 
 ### MethodDeclaration `CancelActiveBufferedRun` · L475–481
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:475–481](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L475-L481)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:475–481](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L475-L481)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1870,8 +1870,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L59-L59) | CancelActiveBufferedRun | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:471–471](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L471-L471) | CancelActiveBufferedRun | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L59-L59) | CancelActiveBufferedRun | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:471–471](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L471-L471) | CancelActiveBufferedRun | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1899,7 +1899,7 @@ flowchart TD
 
 ### MethodDeclaration `IsBufferedRunCommand` · L483–498
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:483–498](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L483-L498)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:483–498](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L483-L498)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1918,7 +1918,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L104-L104) | IsBufferedRunCommand | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L104-L104) | IsBufferedRunCommand | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1966,7 +1966,7 @@ flowchart TD
 
 ### MethodDeclaration `IsBufferedRunStopCommand` · L500–526
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:500–526](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L500-L526)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:500–526](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L500-L526)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1985,7 +1985,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:469–469](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L469-L469) | IsBufferedRunStopCommand | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:469–469](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L469-L469) | IsBufferedRunStopCommand | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2051,7 +2051,7 @@ flowchart TD
 
 ### MethodDeclaration `IsTaskStopCommand` · L528–538
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:528–538](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L528-L538)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:528–538](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L528-L538)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2070,7 +2070,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:516–516](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L516-L516) | IsTaskStopCommand | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:516–516](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L516-L516) | IsTaskStopCommand | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2112,7 +2112,7 @@ flowchart TD
 
 ### MethodDeclaration `TryReadTaskStatusRequest` · L540–589
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:540–589](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L540-L589)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:540–589](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L540-L589)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2132,9 +2132,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:167–167](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L167-L167) | TryReadTaskStatusRequest | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:264–264](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L264-L264) | TryReadTaskStatusRequest | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:429–429](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L429-L429) | TryReadTaskStatusRequest | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:167–167](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L167-L167) | TryReadTaskStatusRequest | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:264–264](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L264-L264) | TryReadTaskStatusRequest | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:429–429](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L429-L429) | TryReadTaskStatusRequest | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2233,7 +2233,7 @@ flowchart TD
 
 ### MethodDeclaration `TryGetAutomationBody` · L591–613
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:591–613](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L591-L613)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:591–613](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L591-L613)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2253,13 +2253,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:220–220](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L220-L220) | TryGetAutomationBody | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:377–377](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L377-L377) | TryGetAutomationBody | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:459–459](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L459-L459) | TryGetAutomationBody | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:485–485](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L485-L485) | TryGetAutomationBody | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:502–502](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L502-L502) | TryGetAutomationBody | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:543–543](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L543-L543) | TryGetAutomationBody | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1910–1910](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1910-L1910) | TryGetAutomationBody | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:220–220](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L220-L220) | TryGetAutomationBody | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:377–377](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L377-L377) | TryGetAutomationBody | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:459–459](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L459-L459) | TryGetAutomationBody | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:485–485](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L485-L485) | TryGetAutomationBody | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:502–502](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L502-L502) | TryGetAutomationBody | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:543–543](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L543-L543) | TryGetAutomationBody | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1910–1910](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1910-L1910) | TryGetAutomationBody | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2311,7 +2311,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadAutomationSection` · L615–619
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:615–619](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L615-L619)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:615–619](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L615-L619)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2330,10 +2330,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:382–382](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L382-L382) | ReadAutomationSection | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:490–490](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L490-L490) | ReadAutomationSection | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:507–507](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L507-L507) | ReadAutomationSection | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:550–550](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L550-L550) | ReadAutomationSection | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:382–382](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L382-L382) | ReadAutomationSection | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:490–490](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L490-L490) | ReadAutomationSection | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:507–507](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L507-L507) | ReadAutomationSection | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:550–550](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L550-L550) | ReadAutomationSection | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2355,7 +2355,7 @@ flowchart TD
 
 ### MethodDeclaration `ConnectLocked` · L621–657
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:621–657](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L621-L657)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:621–657](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L621-L657)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2368,7 +2368,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L94-L94) | ConnectLocked | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L94-L94) | ConnectLocked | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2443,7 +2443,7 @@ flowchart TD
 
 ### MethodDeclaration `ConnectController` · L659–672
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:659–672](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L659-L672)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:659–672](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L659-L672)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2456,7 +2456,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:630–630](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L630-L630) | ConnectController | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:630–630](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L630-L630) | ConnectController | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2500,7 +2500,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteAutomation1Function` · L674–709
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:674–709](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L674-L709)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:674–709](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L674-L709)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2521,8 +2521,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:116–116](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L116-L116) | ExecuteAutomation1Function | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:322–322](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L322-L322) | ExecuteAutomation1Function | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:116–116](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L116-L116) | ExecuteAutomation1Function | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:322–322](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L322-L322) | ExecuteAutomation1Function | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2629,7 +2629,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteFeedbackFunction` · L711–729
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:711–729](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L711-L729)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:711–729](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L711-L729)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2649,7 +2649,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:705–705](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L705-L705) | ExecuteFeedbackFunction | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:705–705](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L705-L705) | ExecuteFeedbackFunction | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2717,7 +2717,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteScriptFunction` · L731–751
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:731–751](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L731-L751)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:731–751](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L731-L751)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2738,7 +2738,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:700–700](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L700-L700) | ExecuteScriptFunction | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:700–700](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L700-L700) | ExecuteScriptFunction | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2802,7 +2802,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteTaskFunction` · L753–787
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:753–787](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L753-L787)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:753–787](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L753-L787)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2822,7 +2822,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:701–701](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L701-L701) | ExecuteTaskFunction | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:701–701](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L701-L701) | ExecuteTaskFunction | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2912,7 +2912,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteCommandFunction` · L789–802
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:789–802](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L789-L802)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:789–802](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L789-L802)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2932,7 +2932,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:702–702](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L702-L702) | ExecuteCommandFunction | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:702–702](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L702-L702) | ExecuteCommandFunction | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2976,7 +2976,7 @@ flowchart TD
 
 ### MethodDeclaration `UploadScript` · L804–815
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:804–815](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L804-L815)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:804–815](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L804-L815)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2996,7 +2996,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:742–742](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L742-L742) | UploadScript | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:742–742](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L742-L742) | UploadScript | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3034,7 +3034,7 @@ flowchart TD
 
 ### MethodDeclaration `RunControllerScript` · L817–838
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:817–838](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L817-L838)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:817–838](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L817-L838)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3055,8 +3055,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:743–743](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L743-L743) | RunControllerScript | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:744–744](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L744-L744) | RunControllerScript | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:743–743](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L743-L743) | RunControllerScript | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:744–744](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L744-L744) | RunControllerScript | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3123,7 +3123,7 @@ flowchart TD
 
 ### MethodDeclaration `RunLocalScript` · L840–855
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:840–855](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L840-L855)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:840–855](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L840-L855)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3143,7 +3143,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:745–745](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L745-L745) | RunLocalScript | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:745–745](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L745-L745) | RunLocalScript | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3193,7 +3193,7 @@ flowchart TD
 
 ### MethodDeclaration `RunBufferedScript` · L857–871
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:857–871](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L857-L871)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:857–871](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L857-L871)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3214,7 +3214,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:746–746](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L746-L746) | RunBufferedScript | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:746–746](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L746-L746) | RunBufferedScript | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3274,7 +3274,7 @@ flowchart TD
 
 ### MethodDeclaration `RunBufferedScriptGroup` · L873–899
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:873–899](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L873-L899)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:873–899](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L873-L899)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3295,7 +3295,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:747–747](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L747-L747) | RunBufferedScriptGroup | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:747–747](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L747-L747) | RunBufferedScriptGroup | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3378,7 +3378,7 @@ flowchart TD
 
 ### MethodDeclaration `RunBufferedControllerFiles` · L901–953
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:901–953](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L901-L953)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:901–953](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L901-L953)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3402,8 +3402,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:870–870](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L870-L870) | RunBufferedControllerFiles | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:898–898](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L898-L898) | RunBufferedControllerFiles | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:870–870](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L870-L870) | RunBufferedControllerFiles | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:898–898](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L898-L898) | RunBufferedControllerFiles | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3510,7 +3510,7 @@ flowchart TD
 
 ### MethodDeclaration `WaitForBufferedRunTasksComplete` · L955–979
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:955–979](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L955-L979)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:955–979](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L955-L979)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3532,7 +3532,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:928–928](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L928-L928) | WaitForBufferedRunTasksComplete | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:928–928](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L928-L928) | WaitForBufferedRunTasksComplete | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3597,7 +3597,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadBufferedRunTaskState` · L981–998
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:981–998](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L981-L998)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:981–998](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L981-L998)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3617,8 +3617,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1005–1005](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1005-L1005) | ReadBufferedRunTaskState | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1090–1090](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1090-L1090) | ReadBufferedRunTaskState | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1005–1005](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1005-L1005) | ReadBufferedRunTaskState | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1090–1090](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1090-L1090) | ReadBufferedRunTaskState | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3647,7 +3647,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadBufferedRunTaskStates` · L1000–1009
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1000–1009](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1000-L1009)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1000–1009](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1000-L1009)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3667,7 +3667,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:963–963](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L963-L963) | ReadBufferedRunTaskStates | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:963–963](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L963-L963) | ReadBufferedRunTaskStates | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3700,7 +3700,7 @@ flowchart TD
 
 ### MethodDeclaration `FindBufferedRunErrorState` · L1011–1022
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1011–1022](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1011-L1022)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1011–1022](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1011-L1022)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3719,7 +3719,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:965–965](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L965-L965) | FindBufferedRunErrorState | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:965–965](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L965-L965) | FindBufferedRunErrorState | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -3745,7 +3745,7 @@ flowchart TD
 
 ### MethodDeclaration `AreBufferedRunQueuesComplete` · L1024–1035
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1024–1035](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1024-L1035)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1024–1035](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1024-L1035)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3764,7 +3764,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:971–971](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L971-L971) | AreBufferedRunQueuesComplete | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:971–971](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L971-L971) | AreBufferedRunQueuesComplete | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3797,7 +3797,7 @@ flowchart TD
 
 ### MethodDeclaration `ThrowIfBufferedRunTimeout` · L1037–1049
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1037–1049](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1037-L1049)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1037–1049](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1037-L1049)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3818,7 +3818,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:976–976](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L976-L976) | ThrowIfBufferedRunTimeout | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:976–976](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L976-L976) | ThrowIfBufferedRunTimeout | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3855,7 +3855,7 @@ flowchart TD
 
 ### MethodDeclaration `WaitBufferedRunPollInterval` · L1051–1072
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1051–1072](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1051-L1072)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1051–1072](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1051-L1072)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3876,7 +3876,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:977–977](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L977-L977) | WaitBufferedRunPollInterval | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:977–977](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L977-L977) | WaitBufferedRunPollInterval | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3921,7 +3921,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadBufferedRunRequests` · L1074–1083
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1074–1083](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1074-L1083)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1074–1083](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1074-L1083)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3940,7 +3940,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:933–933](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L933-L933) | ReadBufferedRunRequests | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:933–933](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L933-L933) | ReadBufferedRunRequests | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3973,7 +3973,7 @@ flowchart TD
 
 ### MethodDeclaration `UpdateActiveBufferedRunTaskStates` · L1085–1094
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1085–1094](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1085-L1094)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1085–1094](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1085-L1094)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3993,8 +3993,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:920–920](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L920-L920) | UpdateActiveBufferedRunTaskStates | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:927–927](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L927-L927) | UpdateActiveBufferedRunTaskStates | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:920–920](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L920-L920) | UpdateActiveBufferedRunTaskStates | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:927–927](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L927-L927) | UpdateActiveBufferedRunTaskStates | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4028,7 +4028,7 @@ flowchart TD
 
 ### MethodDeclaration `SetActiveBufferedRunTaskStates` · L1096–1111
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1096–1111](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1096-L1111)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1096–1111](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1096-L1111)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4047,8 +4047,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:964–964](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L964-L964) | SetActiveBufferedRunTaskStates | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1093–1093](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1093-L1093) | SetActiveBufferedRunTaskStates | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:964–964](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L964-L964) | SetActiveBufferedRunTaskStates | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1093–1093](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1093-L1093) | SetActiveBufferedRunTaskStates | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4086,7 +4086,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatActiveBufferedRunTaskStatus` · L1113–1118
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1113–1118](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1113-L1118)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1113–1118](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1113-L1118)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4105,7 +4105,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:289–289](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L289-L289) | FormatActiveBufferedRunTaskStatus | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:289–289](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L289-L289) | FormatActiveBufferedRunTaskStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4145,7 +4145,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatBufferedRunTaskStatusStarting` · L1120–1123
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1120–1123](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1120-L1123)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1120–1123](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1120-L1123)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4164,7 +4164,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:284–284](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L284-L284) | FormatBufferedRunTaskStatusStarting | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:284–284](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L284-L284) | FormatBufferedRunTaskStatusStarting | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4185,7 +4185,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatActiveBufferedRunTaskState` · L1125–1147
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1125–1147](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1125-L1147)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1125–1147](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1125-L1147)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4204,7 +4204,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1115–1115](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1115-L1115) | FormatActiveBufferedRunTaskState | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1115–1115](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1115-L1115) | FormatActiveBufferedRunTaskState | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4258,7 +4258,7 @@ flowchart TD
 
 ### MethodDeclaration `HasBufferedRunQueueActivity` · L1149–1152
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1149–1152](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1149-L1152)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1149–1152](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1149-L1152)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4277,7 +4277,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1141–1141](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1141-L1141) | HasBufferedRunQueueActivity | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1141–1141](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1141-L1141) | HasBufferedRunQueueActivity | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -4289,7 +4289,7 @@ flowchart TD
 
 ### MethodDeclaration `IsBufferedRunQueueComplete` · L1154–1163
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1154–1163](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1154-L1163)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1154–1163](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1154-L1163)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4308,9 +4308,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1028–1028](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1028-L1028) | IsBufferedRunQueueComplete | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1132–1132](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1132-L1132) | IsBufferedRunQueueComplete | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1141–1141](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1141-L1141) | IsBufferedRunQueueComplete | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1028–1028](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1028-L1028) | IsBufferedRunQueueComplete | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1132–1132](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1132-L1132) | IsBufferedRunQueueComplete | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1141–1141](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1141-L1141) | IsBufferedRunQueueComplete | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -4333,7 +4333,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatBufferedRunTaskStates` · L1165–1174
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1165–1174](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1165-L1174)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1165–1174](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1165-L1174)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4352,7 +4352,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1047–1047](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1047-L1047) | FormatBufferedRunTaskStates | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1047–1047](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1047-L1047) | FormatBufferedRunTaskStates | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4390,7 +4390,7 @@ flowchart TD
 
 ### MethodDeclaration `StopBufferedRunTasks` · L1176–1194
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1176–1194](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1176-L1194)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1176–1194](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1176-L1194)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4411,7 +4411,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:933–933](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L933-L933) | StopBufferedRunTasks | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:933–933](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L933-L933) | StopBufferedRunTasks | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4453,7 +4453,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectTaskIndex` · L1178–1181
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1178–1181](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1178-L1181)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1178–1181](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1178-L1181)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4480,7 +4480,7 @@ flowchart TD
 
 ### MethodDeclaration `EndBufferedCommandQueues` · L1196–1216
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1196–1216](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1196-L1216)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1196–1216](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1196-L1216)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4502,7 +4502,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:938–938](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L938-L938) | EndBufferedCommandQueues | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:938–938](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L938-L938) | EndBufferedCommandQueues | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4552,7 +4552,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadCommandQueueCleanupTimeoutMs` · L1218–1231
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1218–1231](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1218-L1231)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1218–1231](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1218-L1231)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4572,7 +4572,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:937–937](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L937-L937) | ReadCommandQueueCleanupTimeoutMs | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:937–937](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L937-L937) | ReadCommandQueueCleanupTimeoutMs | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4606,7 +4606,7 @@ flowchart TD
 
 ### MethodDeclaration `AddCleanupExceptions` · L1233–1246
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1233–1246](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1233-L1246)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1233–1246](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1233-L1246)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4626,7 +4626,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:943–943](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L943-L943) | AddCleanupExceptions | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:943–943](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L943-L943) | AddCleanupExceptions | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4658,7 +4658,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectMessage` · L1240–1243
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1240–1243](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1240-L1243)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1240–1243](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1240-L1243)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4685,7 +4685,7 @@ flowchart TD
 
 ### MethodDeclaration `StopTask` · L1248–1253
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1248–1253](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1248-L1253)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1248–1253](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1248-L1253)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4705,9 +4705,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:748–748](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L748-L748) | StopTask | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:769–769](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L769-L769) | StopTask | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:785–785](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L785-L785) | StopTask | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:748–748](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L748-L748) | StopTask | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:769–769](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L769-L769) | StopTask | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:785–785](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L785-L785) | StopTask | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4730,7 +4730,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadTaskStatus` · L1255–1261
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1255–1261](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1255-L1261)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1255–1261](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1255-L1261)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4750,13 +4750,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:749–749](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L749-L749) | ReadTaskStatus | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:767–767](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L767-L767) | ReadTaskStatus | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:783–783](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L783-L783) | ReadTaskStatus | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:830–830](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L830-L830) | ReadTaskStatus | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:837–837](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L837-L837) | ReadTaskStatus | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:854–854](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L854-L854) | ReadTaskStatus | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1252–1252](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1252-L1252) | ReadTaskStatus | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:749–749](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L749-L749) | ReadTaskStatus | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:767–767](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L767-L767) | ReadTaskStatus | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:783–783](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L783-L783) | ReadTaskStatus | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:830–830](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L830-L830) | ReadTaskStatus | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:837–837](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L837-L837) | ReadTaskStatus | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:854–854](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L854-L854) | ReadTaskStatus | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1252–1252](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1252-L1252) | ReadTaskStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4793,7 +4793,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadTaskLineStatus` · L1263–1271
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1263–1271](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1263-L1271)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1263–1271](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1263-L1271)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4813,8 +4813,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:768–768](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L768-L768) | ReadTaskLineStatus | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:784–784](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L784-L784) | ReadTaskLineStatus | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:768–768](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L768-L768) | ReadTaskLineStatus | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:784–784](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L784-L784) | ReadTaskLineStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4853,7 +4853,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteAxisFunction` · L1273–1417
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1273–1417](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1273-L1417)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1273–1417](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1273-L1417)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4873,7 +4873,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:703–703](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L703-L703) | ExecuteAxisFunction | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:703–703](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L703-L703) | ExecuteAxisFunction | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5064,7 +5064,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ExecuteIntCallback` · L1286–1289
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1286–1289](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1286-L1289)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1286–1289](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1286-L1289)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5097,7 +5097,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ExecuteStringCallback` · L1291–1294
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1291–1294](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1291-L1294)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1291–1294](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1291-L1294)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5130,7 +5130,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ExecuteIntCallback2` · L1296–1299
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1296–1299](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1296-L1299)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1296–1299](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1296-L1299)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5163,7 +5163,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ExecuteStringCallback2` · L1301–1304
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1301–1304](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1301-L1304)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1301–1304](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1301-L1304)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5196,7 +5196,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ExecuteIntCallback3` · L1306–1309
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1306–1309](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1306-L1309)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1306–1309](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1306-L1309)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5229,7 +5229,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ExecuteStringCallback3` · L1311–1314
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1311–1314](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1311-L1314)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1311–1314](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1311-L1314)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5262,7 +5262,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ExecuteIntCallback4` · L1316–1319
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1316–1319](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1316-L1319)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1316–1319](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1316-L1319)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5295,7 +5295,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ExecuteStringCallback4` · L1321–1324
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1321–1324](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1321-L1324)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1321–1324](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1321-L1324)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5328,7 +5328,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ExecuteIntCallback5` · L1326–1329
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1326–1329](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1326-L1329)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1326–1329](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1326-L1329)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5363,7 +5363,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ExecuteStringCallback5` · L1331–1334
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1331–1334](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1331-L1334)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1331–1334](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1331-L1334)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5398,7 +5398,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ExecuteIntCallback6` · L1336–1339
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1336–1339](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1336-L1339)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1336–1339](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1336-L1339)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5433,7 +5433,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ExecuteStringCallback6` · L1341–1344
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1341–1344](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1341-L1344)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1341–1344](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1341-L1344)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5468,7 +5468,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ExecuteIntCallback7` · L1346–1349
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1346–1349](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1346-L1349)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1346–1349](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1346-L1349)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5501,7 +5501,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ExecuteStringCallback7` · L1351–1354
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1351–1354](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1351-L1354)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1351–1354](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1351-L1354)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5534,7 +5534,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadAxisStatus` · L1419–1505
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1419–1505](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1419-L1505)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1419–1505](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1419-L1505)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5557,7 +5557,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1413–1413](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1413-L1413) | ReadAxisStatus | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1413–1413](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1413-L1413) | ReadAxisStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5732,7 +5732,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadStatusFlag` · L1507–1516
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1507–1516](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1507-L1516)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1507–1516](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1507-L1516)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5793,7 +5793,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadMotorTemperatureFromAnalogInput` · L1518–1521
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1518–1521](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1518-L1521)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1518–1521](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1518-L1521)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5831,7 +5831,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadAxisStatusAnalogInputNo` · L1523–1536
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1523–1536](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1523-L1536)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1523–1536](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1523-L1536)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5851,7 +5851,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1411–1411](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1411-L1411) | ReadAxisStatusAnalogInputNo | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1411–1411](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1411-L1411) | ReadAxisStatusAnalogInputNo | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5887,7 +5887,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadAxisStatusExtendedFlag` · L1538–1551
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1538–1551](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1538-L1551)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1538–1551](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1538-L1551)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5907,7 +5907,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1412–1412](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1412-L1412) | ReadAxisStatusExtendedFlag | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1412–1412](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1412-L1412) | ReadAxisStatusExtendedFlag | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5941,7 +5941,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadAnalogInputNo` · L1553–1562
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1553–1562](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1553-L1562)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1553–1562](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1553-L1562)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5960,7 +5960,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1535–1535](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1535-L1535) | ReadAnalogInputNo | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1535–1535](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1535-L1535) | ReadAnalogInputNo | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5994,7 +5994,7 @@ flowchart TD
 
 ### MethodDeclaration `ToAnalogInputStatusItem` · L1564–1579
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1564–1579](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1564-L1579)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1564–1579](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1564-L1579)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6013,7 +6013,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1422–1422](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1422-L1422) | ToAnalogInputStatusItem | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1422–1422](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1422-L1422) | ToAnalogInputStatusItem | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6051,7 +6051,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateAxisReference` · L1581–1595
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1581–1595](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1581-L1595)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1581–1595](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1581-L1595)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6070,7 +6070,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1280–1280](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1280-L1280) | CreateAxisReference | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1280–1280](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1280-L1280) | CreateAxisReference | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6116,7 +6116,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteAxis` · L1597–1606
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1597–1606](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1597-L1606)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1597–1606](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1597-L1606)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6137,14 +6137,14 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1367–1367](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1367-L1367) | ExecuteAxis | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1381–1381](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1381-L1381) | ExecuteAxis | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1384–1384](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1384-L1384) | ExecuteAxis | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1387–1387](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1387-L1387) | ExecuteAxis | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1390–1390](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1390-L1390) | ExecuteAxis | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1393–1393](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1393-L1393) | ExecuteAxis | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1396–1396](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1396-L1396) | ExecuteAxis | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1408–1408](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1408-L1408) | ExecuteAxis | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1367–1367](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1367-L1367) | ExecuteAxis | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1381–1381](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1381-L1381) | ExecuteAxis | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1384–1384](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1384-L1384) | ExecuteAxis | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1387–1387](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1387-L1387) | ExecuteAxis | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1390–1390](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1390-L1390) | ExecuteAxis | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1393–1393](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1393-L1393) | ExecuteAxis | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1396–1396](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1396-L1396) | ExecuteAxis | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1408–1408](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1408-L1408) | ExecuteAxis | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6175,7 +6175,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteAxis` · L1608–1617
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1608–1617](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1608-L1617)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1608–1617](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1608-L1617)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6198,10 +6198,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1374–1374](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1374-L1374) | ExecuteAxis | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1376–1376](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1376-L1376) | ExecuteAxis | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1399–1399](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1399-L1399) | ExecuteAxis | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1402–1402](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1402-L1402) | ExecuteAxis | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1374–1374](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1374-L1374) | ExecuteAxis | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1376–1376](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1376-L1376) | ExecuteAxis | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1399–1399](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1399-L1399) | ExecuteAxis | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1402–1402](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1402-L1402) | ExecuteAxis | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6232,7 +6232,7 @@ flowchart TD
 
 ### MethodDeclaration `GetAxisStatusValue` · L1619–1622
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1619–1622](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1619-L1622)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1619–1622](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1619-L1622)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6253,7 +6253,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1520–1520](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1520-L1520) | GetAxisStatusValue | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1520–1520](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1520-L1520) | GetAxisStatusValue | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -6266,7 +6266,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteIoFunction` · L1624–1651
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1624–1651](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1624-L1651)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1624–1651](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1624-L1651)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6286,7 +6286,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:707–707](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L707-L707) | ExecuteIoFunction | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:707–707](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L707-L707) | ExecuteIoFunction | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6348,7 +6348,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadIo` · L1653–1662
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1653–1662](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1653-L1662)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1653–1662](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1653-L1662)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6371,7 +6371,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1636–1636](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1636-L1636) | ReadIo | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1636–1636](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1636-L1636) | ReadIo | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6410,7 +6410,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteSystemFunction` · L1664–1683
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1664–1683](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1664-L1683)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1664–1683](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1664-L1683)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6430,7 +6430,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:695–695](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L695-L695) | ExecuteSystemFunction | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:695–695](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L695-L695) | ExecuteSystemFunction | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6486,7 +6486,7 @@ flowchart TD
 
 ### MethodDeclaration `ResetController` · L1685–1689
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1685–1689](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1685-L1689)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1685–1689](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1685-L1689)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6505,7 +6505,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1679–1679](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1679-L1679) | ResetController | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1679–1679](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1679-L1679) | ResetController | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6524,7 +6524,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadProcessorUsage` · L1691–1698
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1691–1698](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1691-L1698)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1691–1698](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1691-L1698)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6543,7 +6543,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1677–1677](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1677-L1677) | ReadProcessorUsage | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1677–1677](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1677-L1677) | ReadProcessorUsage | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6576,7 +6576,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteStatus` · L1700–1707
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1700–1707](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1700-L1707)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1700–1707](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1700-L1707)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6595,7 +6595,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:679–679](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L679-L679) | ExecuteStatus | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:679–679](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L679-L679) | ExecuteStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6624,7 +6624,7 @@ flowchart TD
 
 ### MethodDeclaration `EnsureController` · L1709–1722
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1709–1722](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1709-L1722)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1709–1722](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1709-L1722)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6637,7 +6637,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L101-L101) | EnsureController | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L101-L101) | EnsureController | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6673,7 +6673,7 @@ flowchart TD
 
 ### MethodDeclaration `CloseController` · L1724–1743
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1724–1743](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1724-L1743)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1724–1743](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1724-L1743)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6686,11 +6686,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L46-L46) | CloseController | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L66-L66) | CloseController | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:623–623](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L623-L623) | CloseController | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:640–640](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L640-L640) | CloseController | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:652–652](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L652-L652) | CloseController | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L46-L46) | CloseController | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L66-L66) | CloseController | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:623–623](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L623-L623) | CloseController | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:640–640](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L640-L640) | CloseController | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:652–652](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L652-L652) | CloseController | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6729,7 +6729,7 @@ flowchart TD
 
 ### MethodDeclaration `ValidateTask` · L1745–1752
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1745–1752](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1745-L1752)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1745–1752](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1745-L1752)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6749,15 +6749,15 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:799–799](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L799-L799) | ValidateTask | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:826–826](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L826-L826) | ValidateTask | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:850–850](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L850-L850) | ValidateTask | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:869–869](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L869-L869) | ValidateTask | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:894–894](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L894-L894) | ValidateTask | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:984–984](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L984-L984) | ValidateTask | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1250–1250](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1250-L1250) | ValidateTask | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1257–1257](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1257-L1257) | ValidateTask | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1265–1265](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1265-L1265) | ValidateTask | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:799–799](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L799-L799) | ValidateTask | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:826–826](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L826-L826) | ValidateTask | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:850–850](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L850-L850) | ValidateTask | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:869–869](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L869-L869) | ValidateTask | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:894–894](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L894-L894) | ValidateTask | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:984–984](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L984-L984) | ValidateTask | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1250–1250](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1250-L1250) | ValidateTask | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1257–1257](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1257-L1257) | ValidateTask | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1265–1265](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1265-L1265) | ValidateTask | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6788,7 +6788,7 @@ flowchart TD
 
 ### MethodDeclaration `SplitColon` · L1754–1757
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1754–1757](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1754-L1757)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1754–1757](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1754-L1757)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6807,18 +6807,18 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:396–396](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L396-L396) | SplitColon | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:402–402](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L402-L402) | SplitColon | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:414–414](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L414-L414) | SplitColon | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:420–420](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L420-L420) | SplitColon | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:521–521](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L521-L521) | SplitColon | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:536–536](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L536-L536) | SplitColon | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:574–574](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L574-L574) | SplitColon | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:695–695](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L695-L695) | SplitColon | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:703–703](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L703-L703) | SplitColon | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:704–704](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L704-L704) | SplitColon | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:707–707](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L707-L707) | SplitColon | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:773–773](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L773-L773) | SplitColon | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:396–396](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L396-L396) | SplitColon | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:402–402](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L402-L402) | SplitColon | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:414–414](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L414-L414) | SplitColon | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:420–420](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L420-L420) | SplitColon | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:521–521](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L521-L521) | SplitColon | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:536–536](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L536-L536) | SplitColon | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:574–574](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L574-L574) | SplitColon | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:695–695](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L695-L695) | SplitColon | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:703–703](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L703-L703) | SplitColon | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:704–704](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L704-L704) | SplitColon | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:707–707](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L707-L707) | SplitColon | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:773–773](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L773-L773) | SplitColon | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6837,7 +6837,7 @@ flowchart TD
 
 ### MethodDeclaration `SplitPipe` · L1759–1762
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1759–1762](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1759-L1762)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1759–1762](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1759-L1762)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6856,21 +6856,21 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:221–221](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L221-L221) | SplitPipe | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:390–390](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L390-L390) | SplitPipe | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:410–410](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L410-L410) | SplitPipe | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:461–461](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L461-L461) | SplitPipe | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:496–496](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L496-L496) | SplitPipe | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:510–510](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L510-L510) | SplitPipe | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:532–532](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L532-L532) | SplitPipe | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:553–553](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L553-L553) | SplitPipe | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:565–565](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L565-L565) | SplitPipe | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:705–705](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L705-L705) | SplitPipe | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:706–706](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L706-L706) | SplitPipe | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:733–733](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L733-L733) | SplitPipe | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:757–757](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L757-L757) | SplitPipe | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:791–791](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L791-L791) | SplitPipe | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1912–1912](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1912-L1912) | SplitPipe | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:221–221](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L221-L221) | SplitPipe | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:390–390](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L390-L390) | SplitPipe | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:410–410](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L410-L410) | SplitPipe | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:461–461](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L461-L461) | SplitPipe | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:496–496](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L496-L496) | SplitPipe | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:510–510](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L510-L510) | SplitPipe | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:532–532](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L532-L532) | SplitPipe | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:553–553](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L553-L553) | SplitPipe | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:565–565](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L565-L565) | SplitPipe | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:705–705](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L705-L705) | SplitPipe | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:706–706](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L706-L706) | SplitPipe | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:733–733](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L733-L733) | SplitPipe | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:757–757](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L757-L757) | SplitPipe | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:791–791](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L791-L791) | SplitPipe | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1912–1912](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1912-L1912) | SplitPipe | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6889,7 +6889,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadInt` · L1764–1767
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1764–1767](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1764-L1767)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1764–1767](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1764-L1767)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6909,13 +6909,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:226–226](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L226-L226) | ReadInt | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:577–577](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L577-L577) | ReadInt | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:727–727](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L727-L727) | ReadInt | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:779–779](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L779-L779) | ReadInt | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1285–1285](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1285-L1285) | ReadInt | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1555–1555](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1555-L1555) | ReadInt | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1771–1771](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1771-L1771) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:226–226](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L226-L226) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:577–577](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L577-L577) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:727–727](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L727-L727) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:779–779](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L779-L779) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1285–1285](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1285-L1285) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1555–1555](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1555-L1555) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1771–1771](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1771-L1771) | ReadInt | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6938,7 +6938,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadInt` · L1769–1772
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1769–1772](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1769-L1772)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1769–1772](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1769-L1772)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6960,23 +6960,23 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:229–229](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L229-L229) | ReadInt | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:556–556](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L556-L556) | ReadInt | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:568–568](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L568-L568) | ReadInt | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:748–748](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L748-L748) | ReadInt | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:749–749](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L749-L749) | ReadInt | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:764–764](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L764-L764) | ReadInt | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:797–797](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L797-L797) | ReadInt | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:824–824](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L824-L824) | ReadInt | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:847–847](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L847-L847) | ReadInt | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:864–864](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L864-L864) | ReadInt | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:866–866](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L866-L866) | ReadInt | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:867–867](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L867-L867) | ReadInt | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:868–868](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L868-L868) | ReadInt | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:880–880](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L880-L880) | ReadInt | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:881–881](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L881-L881) | ReadInt | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:882–882](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L882-L882) | ReadInt | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:887–887](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L887-L887) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:229–229](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L229-L229) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:556–556](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L556-L556) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:568–568](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L568-L568) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:748–748](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L748-L748) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:749–749](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L749-L749) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:764–764](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L764-L764) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:797–797](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L797-L797) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:824–824](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L824-L824) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:847–847](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L847-L847) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:864–864](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L864-L864) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:866–866](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L866-L866) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:867–867](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L867-L867) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:868–868](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L868-L868) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:880–880](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L880-L880) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:881–881](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L881-L881) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:882–882](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L882-L882) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:887–887](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L887-L887) | ReadInt | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6998,7 +6998,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadDouble` · L1774–1782
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1774–1782](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1774-L1782)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1774–1782](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1774-L1782)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7019,13 +7019,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1366–1366](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1366-L1366) | ReadDouble | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1371–1371](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1371-L1371) | ReadDouble | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1372–1372](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1372-L1372) | ReadDouble | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1399–1399](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1399-L1399) | ReadDouble | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1402–1402](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1402-L1402) | ReadDouble | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1786–1786](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1786-L1786) | ReadDouble | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1877–1877](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1877-L1877) | ReadDouble | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1366–1366](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1366-L1366) | ReadDouble | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1371–1371](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1371-L1371) | ReadDouble | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1372–1372](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1372-L1372) | ReadDouble | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1399–1399](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1399-L1399) | ReadDouble | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1402–1402](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1402-L1402) | ReadDouble | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1786–1786](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1786-L1786) | ReadDouble | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1877–1877](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1877-L1877) | ReadDouble | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7057,7 +7057,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadDouble` · L1784–1787
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1784–1787](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1784-L1787)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1784–1787](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1784-L1787)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7079,8 +7079,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1399–1399](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1399-L1399) | ReadDouble | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1402–1402](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1402-L1402) | ReadDouble | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1399–1399](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1399-L1399) | ReadDouble | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1402–1402](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1402-L1402) | ReadDouble | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7102,7 +7102,7 @@ flowchart TD
 
 ### MethodDeclaration `ParseIoAddress` · L1789–1801
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1789–1801](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1789-L1801)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1789–1801](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1789-L1801)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7121,7 +7121,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1632–1632](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1632-L1632) | ParseIoAddress | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1632–1632](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1632-L1632) | ParseIoAddress | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7184,7 +7184,7 @@ flowchart TD
 
 ### MethodDeclaration `Sanitize` · L1803–1806
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1803–1806](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1803-L1806)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1803–1806](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1803-L1806)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7203,27 +7203,27 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L97-L97) | Sanitize | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:814–814](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L814-L814) | Sanitize | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1117–1117](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1117-L1117) | Sanitize | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1117–1117](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1117-L1117) | Sanitize | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1117–1117](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1117-L1117) | Sanitize | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1379–1379](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1379-L1379) | Sanitize | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1382–1382](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1382-L1382) | Sanitize | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1385–1385](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1385-L1385) | Sanitize | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1388–1388](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1388-L1388) | Sanitize | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1391–1391](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1391-L1391) | Sanitize | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1394–1394](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1394-L1394) | Sanitize | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1397–1397](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1397-L1397) | Sanitize | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1400–1400](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1400-L1400) | Sanitize | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1403–1403](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1403-L1403) | Sanitize | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1406–1406](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1406-L1406) | Sanitize | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1409–1409](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1409-L1409) | Sanitize | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1466–1466](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1466-L1466) | Sanitize | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1650–1650](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1650-L1650) | Sanitize | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1661–1661](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1661-L1661) | Sanitize | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1810–1810](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1810-L1810) | Sanitize | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1810–1810](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1810-L1810) | Sanitize | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L97-L97) | Sanitize | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:814–814](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L814-L814) | Sanitize | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1117–1117](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1117-L1117) | Sanitize | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1117–1117](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1117-L1117) | Sanitize | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1117–1117](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1117-L1117) | Sanitize | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1379–1379](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1379-L1379) | Sanitize | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1382–1382](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1382-L1382) | Sanitize | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1385–1385](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1385-L1385) | Sanitize | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1388–1388](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1388-L1388) | Sanitize | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1391–1391](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1391-L1391) | Sanitize | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1394–1394](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1394-L1394) | Sanitize | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1397–1397](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1397-L1397) | Sanitize | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1400–1400](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1400-L1400) | Sanitize | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1403–1403](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1403-L1403) | Sanitize | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1406–1406](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1406-L1406) | Sanitize | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1409–1409](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1409-L1409) | Sanitize | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1466–1466](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1466-L1466) | Sanitize | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1650–1650](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1650-L1650) | Sanitize | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1661–1661](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1661-L1661) | Sanitize | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1810–1810](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1810-L1810) | Sanitize | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1810–1810](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1810-L1810) | Sanitize | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7248,7 +7248,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateErrorResponse` · L1808–1811
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1808–1811](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1808-L1811)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1808–1811](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1808-L1811)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7267,8 +7267,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L143-L143) | CreateErrorResponse | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:348–348](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L348-L348) | CreateErrorResponse | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L143-L143) | CreateErrorResponse | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:348–348](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L348-L348) | CreateErrorResponse | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7295,7 +7295,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateErrorMessage` · L1813–1822
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1813–1822](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1813-L1822)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1813–1822](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1813-L1822)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7314,7 +7314,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1810–1810](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1810-L1810) | CreateErrorMessage | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1810–1810](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1810-L1810) | CreateErrorMessage | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7355,7 +7355,7 @@ flowchart TD
 
 ### PropertyDeclaration `CommandText` · L1826–1832
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1826–1832](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1826-L1832)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1826–1832](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1826-L1832)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7370,7 +7370,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_CommandText` · L1828–1831
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1828–1831](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1828-L1831)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1828–1831](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1828-L1831)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7399,7 +7399,7 @@ flowchart TD
 
 ### PropertyDeclaration `FeedComplete` · L1849–1849
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1849–1849](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1849-L1849)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1849–1849](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1849-L1849)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7414,7 +7414,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_FeedComplete` · L1849–1849
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1849–1849](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1849-L1849)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1849–1849](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1849-L1849)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7429,7 +7429,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_FeedComplete` · L1849–1849
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1849–1849](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1849-L1849)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1849–1849](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1849-L1849)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7450,7 +7450,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteConfiguredHomeSpeedFunction` · L1856–1893
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1856–1893](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1856-L1893)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1856–1893](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1856-L1893)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7470,7 +7470,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:704–704](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L704-L704) | ExecuteConfiguredHomeSpeedFunction | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:704–704](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L704-L704) | ExecuteConfiguredHomeSpeedFunction | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7595,7 +7595,7 @@ flowchart TD
 
 ### MethodDeclaration `ConfiguredHomeSpeedAxis` · L1895–1895
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1895–1895](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1895-L1895)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1895–1895](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1895-L1895)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7630,7 +7630,7 @@ flowchart TD
 
 ### MethodDeclaration `ValidateConfiguredHomeSpeedAxis` · L1896–1904
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1896–1904](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1896-L1904)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1896–1904](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1896-L1904)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7649,7 +7649,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1876–1876](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1876-L1876) | ValidateConfiguredHomeSpeedAxis | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1876–1876](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1876-L1876) | ValidateConfiguredHomeSpeedAxis | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7697,7 +7697,7 @@ flowchart TD
 
 ### MethodDeclaration `IsMofReadinessReadRequest` · L1908–1914
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1908–1914](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1908-L1914)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1908–1914](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1908-L1914)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7716,7 +7716,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:385–385](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L385-L385) | IsMofReadinessReadRequest | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:385–385](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L385-L385) | IsMofReadinessReadRequest | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7756,7 +7756,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteVariableFunction` · L1916–1932
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1916–1932](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1916-L1932)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1916–1932](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1916-L1932)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7776,7 +7776,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:706–706](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L706-L706) | ExecuteVariableFunction | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:706–706](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L706-L706) | ExecuteVariableFunction | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7838,7 +7838,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteMofReadinessFunction` · L1934–1947
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1934–1947](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1934-L1947)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1934–1947](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1934-L1947)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

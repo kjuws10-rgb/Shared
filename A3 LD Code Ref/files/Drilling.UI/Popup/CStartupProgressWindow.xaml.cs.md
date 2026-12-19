@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
+| 원본 Commit | f5126ea4caf51660a4c20e40aceaacddb32e705d |
 | 원본 SHA256 | bfc3b705b01d47f2521c5c108aaa80b4f05e89e22f75c34ea3b2a508f8c10e67 |
 | 파일 분류 | code |
 | 원본 크기/행 | 2,987 bytes / 74 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CStartupProgressWindow.xaml.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Popup/CStartupProgressWindow.xaml.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -43,7 +43,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `Running` · L13–13
 
-[Drilling.UI/Popup/CStartupProgressWindow.xaml.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CStartupProgressWindow.xaml.cs#L13-L13)
+[Drilling.UI/Popup/CStartupProgressWindow.xaml.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Popup/CStartupProgressWindow.xaml.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -58,7 +58,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `Status` · L14–15
 
-[Drilling.UI/Popup/CStartupProgressWindow.xaml.cs:14–15](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CStartupProgressWindow.xaml.cs#L14-L15)
+[Drilling.UI/Popup/CStartupProgressWindow.xaml.cs:14–15](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Popup/CStartupProgressWindow.xaml.cs#L14-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -82,7 +82,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_stages` · L18–18
 
-[Drilling.UI/Popup/CStartupProgressWindow.xaml.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CStartupProgressWindow.xaml.cs#L18-L18)
+[Drilling.UI/Popup/CStartupProgressWindow.xaml.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Popup/CStartupProgressWindow.xaml.cs#L18-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -97,7 +97,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_elapsed` · L19–19
 
-[Drilling.UI/Popup/CStartupProgressWindow.xaml.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CStartupProgressWindow.xaml.cs#L19-L19)
+[Drilling.UI/Popup/CStartupProgressWindow.xaml.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Popup/CStartupProgressWindow.xaml.cs#L19-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -125,7 +125,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_timer` · L20–20
 
-[Drilling.UI/Popup/CStartupProgressWindow.xaml.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CStartupProgressWindow.xaml.cs#L20-L20)
+[Drilling.UI/Popup/CStartupProgressWindow.xaml.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Popup/CStartupProgressWindow.xaml.cs#L20-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -156,7 +156,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_finished` · L21–21
 
-[Drilling.UI/Popup/CStartupProgressWindow.xaml.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CStartupProgressWindow.xaml.cs#L21-L21)
+[Drilling.UI/Popup/CStartupProgressWindow.xaml.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Popup/CStartupProgressWindow.xaml.cs#L21-L21)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -171,7 +171,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### ConstructorDeclaration `.ctor` · L23–33
 
-[Drilling.UI/Popup/CStartupProgressWindow.xaml.cs:23–33](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CStartupProgressWindow.xaml.cs#L23-L33)
+[Drilling.UI/Popup/CStartupProgressWindow.xaml.cs:23–33](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Popup/CStartupProgressWindow.xaml.cs#L23-L33)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -190,7 +190,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CStartupProgress.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CStartupProgress.cs#L37-L37) | new CStartupProgressWindow | False |
+| [Drilling.UI/CStartupProgress.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CStartupProgress.cs#L37-L37) | new CStartupProgressWindow | False |
 
 호출하는 대상과 해석 범위:
 
@@ -227,7 +227,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `UpdateStage` · L35–54
 
-[Drilling.UI/Popup/CStartupProgressWindow.xaml.cs:35–54](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CStartupProgressWindow.xaml.cs#L35-L54)
+[Drilling.UI/Popup/CStartupProgressWindow.xaml.cs:35–54](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Popup/CStartupProgressWindow.xaml.cs#L35-L54)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -249,10 +249,10 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CStartupProgress.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CStartupProgress.cs#L64-L64) | .UpdateStage | False |
-| [Drilling.UI/CStartupProgress.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CStartupProgress.cs#L71-L71) | .UpdateStage | False |
-| [Drilling.UI/CStartupProgress.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CStartupProgress.cs#L94-L94) | .UpdateStage | False |
-| [Drilling.UI/Popup/CStartupProgressWindow.xaml.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CStartupProgressWindow.xaml.cs#L39-L39) | UpdateStage | False |
+| [Drilling.UI/CStartupProgress.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CStartupProgress.cs#L64-L64) | .UpdateStage | False |
+| [Drilling.UI/CStartupProgress.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CStartupProgress.cs#L71-L71) | .UpdateStage | False |
+| [Drilling.UI/CStartupProgress.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CStartupProgress.cs#L94-L94) | .UpdateStage | False |
+| [Drilling.UI/Popup/CStartupProgressWindow.xaml.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Popup/CStartupProgressWindow.xaml.cs#L39-L39) | UpdateStage | False |
 
 호출하는 대상과 해석 범위:
 
@@ -312,7 +312,7 @@ flowchart TD
 
 ### MethodDeclaration `Finish` · L56–67
 
-[Drilling.UI/Popup/CStartupProgressWindow.xaml.cs:56–67](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CStartupProgressWindow.xaml.cs#L56-L67)
+[Drilling.UI/Popup/CStartupProgressWindow.xaml.cs:56–67](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Popup/CStartupProgressWindow.xaml.cs#L56-L67)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -325,7 +325,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CStartupProgress.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CStartupProgress.cs#L100-L100) | .Finish | False |
+| [Drilling.UI/CStartupProgress.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CStartupProgress.cs#L100-L100) | .Finish | False |
 
 호출하는 대상과 해석 범위:
 
@@ -365,7 +365,7 @@ flowchart TD
 
 ### MethodDeclaration `OnClosing` · L69–73
 
-[Drilling.UI/Popup/CStartupProgressWindow.xaml.cs:69–73](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CStartupProgressWindow.xaml.cs#L69-L73)
+[Drilling.UI/Popup/CStartupProgressWindow.xaml.cs:69–73](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Popup/CStartupProgressWindow.xaml.cs#L69-L73)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

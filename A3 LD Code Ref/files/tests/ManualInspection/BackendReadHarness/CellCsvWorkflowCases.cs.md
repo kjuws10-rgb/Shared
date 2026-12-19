@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
+| 원본 Commit | f5126ea4caf51660a4c20e40aceaacddb32e705d |
 | 원본 SHA256 | 5153999f553cd85698f5cee46f60f9c35b63de351ea6981826fab240c0a9f5f8 |
 | 파일 분류 | code |
 | 원본 크기/행 | 11,245 bytes / 91 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -49,7 +49,7 @@
 
 ### MethodDeclaration `RunCellCsvWorkflowCsvChecks` · L13–77
 
-[tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs:13–77](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs#L13-L77)
+[tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs:13–77](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs#L13-L77)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -79,8 +79,8 @@
 | 29 | Directory.GetFiles | candidate | OverloadResolutionFailure |
 | 30 | new CsvWriterSeam | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 30 | new CellCsvMeasurementSeam | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 30 | new CManualInspectionController | resolved | Drilling.UI.Menu.Menus.CManualInspectionController.CManualInspectionController(Drilling.UI.Menu.Menus.IManualInspectionBackend, System.Action<string>?, System.TimeProvider?, System.Func<Drilling.Common.Review.ST_REVIEW_RESULT_LEVEL_SETTINGS>?) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:134 |
-| 30 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:145 |
+| 30 | new CManualInspectionController | resolved | Drilling.UI.Menu.Menus.CManualInspectionController.CManualInspectionController(Drilling.UI.Menu.Menus.IManualInspectionBackend, System.Action<string>?, System.TimeProvider?, System.Func<Drilling.Common.Review.ST_REVIEW_RESULT_LEVEL_SETTINGS>?) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:136 |
+| 30 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:147 |
 | 31 | Send | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 32 | Send | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 33 | c.Snapshot.Points.Single | resolved | Drilling.UI.Views.CManualInspectionUiPoint System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Single<Drilling.UI.Views.CManualInspectionUiPoint>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, bool>) |
@@ -141,8 +141,8 @@
 | 63 | Row | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 63 | System.IO.File.ReadAllBytes | candidate | OverloadResolutionFailure |
 | 64 | new CsvWriterSeam | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 64 | new CManualInspectionController | resolved | Drilling.UI.Menu.Menus.CManualInspectionController.CManualInspectionController(Drilling.UI.Menu.Menus.IManualInspectionBackend, System.Action<string>?, System.TimeProvider?, System.Func<Drilling.Common.Review.ST_REVIEW_RESULT_LEVEL_SETTINGS>?) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:134 |
-| 64 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:145 |
+| 64 | new CManualInspectionController | resolved | Drilling.UI.Menu.Menus.CManualInspectionController.CManualInspectionController(Drilling.UI.Menu.Menus.IManualInspectionBackend, System.Action<string>?, System.TimeProvider?, System.Func<Drilling.Common.Review.ST_REVIEW_RESULT_LEVEL_SETTINGS>?) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:136 |
+| 64 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:147 |
 | 65 | cell1.Append | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT> System.Collections.Generic.IEnumerable<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>.Append<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>(Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT) |
 | 65 | Send | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 66 | True | candidate | OverloadResolutionFailure |
@@ -434,7 +434,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Send` · L15–17
 
-[tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs:15–17](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs#L15-L17)
+[tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs:15–17](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs#L15-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -459,7 +459,7 @@ flowchart TD
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
 | 17 | new CManualInspectionUiRequest | resolved | Drilling.UI.Views.CManualInspectionUiRequest.CManualInspectionUiRequest() · Drilling.UI/Views/CManualInspectionUiContract.cs:292 |
-| 17 | c.ExecuteAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.ExecuteAsync(Drilling.UI.Views.EN_MANUAL_INSPECTION_UI_ACTION, Drilling.UI.Views.CManualInspectionUiRequest, System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:426 |
+| 17 | c.ExecuteAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.ExecuteAsync(Drilling.UI.Views.EN_MANUAL_INSPECTION_UI_ACTION, Drilling.UI.Views.CManualInspectionUiRequest, System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:466 |
 | 17 | .Invoke | resolved · 동적 구현 선택 가능 | Drilling.UI.Views.CManualInspectionUiRequest System.Func<Drilling.UI.Views.CManualInspectionUiRequest, Drilling.UI.Views.CManualInspectionUiRequest>.Invoke(Drilling.UI.Views.CManualInspectionUiRequest) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
@@ -480,7 +480,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Matrix` · L18–19
 
-[tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs:18–19](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs#L18-L19)
+[tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs:18–19](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs#L18-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -521,7 +521,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Row` · L20–20
 
-[tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs#L20-L20)
+[tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs#L20-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -560,7 +560,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SavedRow` · L21–21
 
-[tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs#L21-L21)
+[tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs#L21-L21)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -597,7 +597,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsSimulation` · L81–81
 
-[tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs#L81-L81)
+[tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs#L81-L81)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -612,7 +612,7 @@ flowchart TD
 
 ### PropertyDeclaration `StateDirectory` · L81–81
 
-[tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs#L81-L81)
+[tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs#L81-L81)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -627,7 +627,7 @@ flowchart TD
 
 ### PropertyDeclaration `LastSavedValues` · L81–81
 
-[tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs#L81-L81)
+[tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs#L81-L81)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -642,7 +642,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadAsync` · L82–82
 
-[tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs#L82-L82)
+[tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs#L82-L82)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -677,7 +677,7 @@ flowchart TD
 
 ### MethodDeclaration `EnsureCurrentAsync` · L83–83
 
-[tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs#L83-L83)
+[tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs#L83-L83)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -711,7 +711,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadSavedOffsetSnapshotAsync` · L84–84
 
-[tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs#L84-L84)
+[tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs#L84-L84)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -745,7 +745,7 @@ flowchart TD
 
 ### MethodDeclaration `GuardOperation` · L85–85
 
-[tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs#L85-L85)
+[tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs#L85-L85)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -772,7 +772,7 @@ flowchart TD
 
 ### MethodDeclaration `Stop` · L85–85
 
-[tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs#L85-L85)
+[tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs#L85-L85)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -787,7 +787,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecutePointAsync` · L86–87
 
-[tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs:86–87](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs#L86-L87)
+[tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs:86–87](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs#L86-L87)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -838,7 +838,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteFlyingAsync` · L88–88
 
-[tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs#L88-L88)
+[tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs#L88-L88)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -876,7 +876,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveAsync` · L89–89
 
-[tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs#L89-L89)
+[tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs#L89-L89)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
+| 원본 Commit | f5126ea4caf51660a4c20e40aceaacddb32e705d |
 | 원본 SHA256 | cd435b8fa6ec6297cdbeebe95f4f9e396926d255b619f79989e963895eb3ab9f |
 | 파일 분류 | code |
 | 원본 크기/행 | 9,161 bytes / 89 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/ControllerHarness/ReplacementWorkflowCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/ControllerHarness/ReplacementWorkflowCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -34,7 +34,7 @@
 
 ### MethodDeclaration `RunReplacementWorkflowChecks` · L8–88
 
-[tests/ManualInspection/ControllerHarness/ReplacementWorkflowCases.cs:8–88](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/ControllerHarness/ReplacementWorkflowCases.cs#L8-L88)
+[tests/ManualInspection/ControllerHarness/ReplacementWorkflowCases.cs:8–88](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/ControllerHarness/ReplacementWorkflowCases.cs#L8-L88)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -149,7 +149,7 @@
 | 64 | True | candidate | OverloadResolutionFailure |
 | 66 | Check | candidate | OverloadResolutionFailure |
 | 68 | CorrectionFixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 68 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:145 |
+| 68 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:147 |
 | 68 | c.Snapshot.Points.Single | resolved | Drilling.UI.Views.CManualInspectionUiPoint System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Single<Drilling.UI.Views.CManualInspectionUiPoint>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, bool>) |
 | 68 | True | candidate | OverloadResolutionFailure |
 | 69 | Throws | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -465,7 +465,7 @@ flowchart TD
 
 ### LocalFunctionStatement `TwoCells` · L10–11
 
-[tests/ManualInspection/ControllerHarness/ReplacementWorkflowCases.cs:10–11](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/ControllerHarness/ReplacementWorkflowCases.cs#L10-L11)
+[tests/ManualInspection/ControllerHarness/ReplacementWorkflowCases.cs:10–11](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/ControllerHarness/ReplacementWorkflowCases.cs#L10-L11)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

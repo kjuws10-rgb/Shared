@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
+| 원본 Commit | f5126ea4caf51660a4c20e40aceaacddb32e705d |
 | 원본 SHA256 | 0379af4c6c01f8c5916090bdc48e4baf7d6fdc088f880ad06d9bdbf4438550ad |
 | 파일 분류 | code |
 | 원본 크기/행 | 19,773 bytes / 338 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -61,7 +61,7 @@
 
 ### FieldDeclaration `Utf8` · L12–12
 
-[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L12-L12)
+[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L12-L12)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -89,7 +89,7 @@
 
 ### FieldDeclaration `DefaultLockTimeout` · L13–13
 
-[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L13-L13)
+[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -117,7 +117,7 @@
 
 ### FieldDeclaration `FormatHeader` · L14–14
 
-[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L14-L14)
+[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L14-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -138,7 +138,7 @@
 
 ### FieldDeclaration `MaxLineLength` · L15–15
 
-[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L15-L15)
+[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L15-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -159,7 +159,7 @@
 
 ### FieldDeclaration `LegacyFormatHeader` · L16–16
 
-[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L16-L16)
+[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -180,7 +180,7 @@
 
 ### MethodDeclaration `GetRunTag` · L19–23
 
-[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:19–23](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L19-L23)
+[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:19–23](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L19-L23)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -205,7 +205,7 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:236–236](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L236-L236) | GetRunTag | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:236–236](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L236-L236) | GetRunTag | False |
 
 호출하는 대상과 해석 범위:
 
@@ -232,7 +232,7 @@
 
 ### MethodDeclaration `GetPath` · L25–31
 
-[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:25–31](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L25-L31)
+[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:25–31](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L25-L31)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -251,7 +251,7 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:48–48](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L48-L48) | GetPath | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:48–48](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L48-L48) | GetPath | False |
 
 호출하는 대상과 해석 범위:
 
@@ -285,7 +285,7 @@
 
 ### MethodDeclaration `Append` · L38–93
 
-[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:38–93](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L38-L93)
+[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:38–93](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L38-L93)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -316,8 +316,8 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/PowerTable/CPowerTableFile.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerTableFile.cs#L40-L40) | CPowerUnifiedLogFile.Append | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L92-L92) | Drilling.File.PowerTable.CPowerUnifiedLogFile.Append | False |
+| [Drilling.File/PowerTable/CPowerTableFile.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerTableFile.cs#L40-L40) | CPowerUnifiedLogFile.Append | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L92-L92) | Drilling.File.PowerTable.CPowerUnifiedLogFile.Append | False |
 
 호출하는 대상과 해석 범위:
 
@@ -492,7 +492,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildBatch` · L95–183
 
-[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:95–183](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L95-L183)
+[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:95–183](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L95-L183)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -511,7 +511,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:49–49](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L49-L49) | BuildBatch | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:49–49](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L49-L49) | BuildBatch | False |
 
 호출하는 대상과 해석 범위:
 
@@ -754,7 +754,7 @@ flowchart TD
 
 ### MethodDeclaration `SuppressedTrace` · L185–187
 
-[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:185–187](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L185-L187)
+[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:185–187](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L185-L187)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -773,13 +773,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:151–151](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L151-L151) | SuppressedTrace | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:151–151](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L151-L151) | SuppressedTrace | False |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
 ### MethodDeclaration `SuppressedLifecycle` · L189–190
 
-[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:189–190](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L189-L190)
+[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:189–190](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L189-L190)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -798,13 +798,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:172–172](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L172-L172) | SuppressedLifecycle | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:172–172](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L172-L172) | SuppressedLifecycle | False |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
 ### MethodDeclaration `DecisionText` · L192–217
 
-[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:192–217](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L192-L217)
+[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:192–217](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L192-L217)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -824,7 +824,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L143-L143) | DecisionText | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L143-L143) | DecisionText | False |
 
 호출하는 대상과 해석 범위:
 
@@ -881,7 +881,7 @@ flowchart TD
 
 ### MethodDeclaration `N` · L219–221
 
-[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:219–221](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L219-L221)
+[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:219–221](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L219-L221)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -901,15 +901,15 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:123–123](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L123-L123) | N | False |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:123–123](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L123-L123) | N | False |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L140-L140) | N | False |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L140-L140) | N | False |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:164–164](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L164-L164) | N | False |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:223–223](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L223-L223) | N | False |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:223–223](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L223-L223) | N | False |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:224–224](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L224-L224) | N | False |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:226–226](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L226-L226) | N | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:123–123](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L123-L123) | N | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:123–123](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L123-L123) | N | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L140-L140) | N | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L140-L140) | N | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:164–164](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L164-L164) | N | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:223–223](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L223-L223) | N | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:223–223](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L223-L223) | N | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:224–224](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L224-L224) | N | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:226–226](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L226-L226) | N | False |
 
 호출하는 대상과 해석 범위:
 
@@ -937,7 +937,7 @@ flowchart TD
 
 ### MethodDeclaration `S` · L222–223
 
-[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:222–223](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L222-L223)
+[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:222–223](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L222-L223)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -957,9 +957,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L140-L140) | S | False |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:164–164](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L164-L164) | S | False |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:215–215](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L215-L215) | S | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L140-L140) | S | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:164–164](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L164-L164) | S | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:215–215](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L215-L215) | S | False |
 
 호출하는 대상과 해석 범위:
 
@@ -982,7 +982,7 @@ flowchart TD
 
 ### MethodDeclaration `A` · L224–225
 
-[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:224–225](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L224-L225)
+[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:224–225](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L224-L225)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1001,21 +1001,21 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:124–124](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L124-L124) | A | False |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:136–136](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L136-L136) | A | False |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:136–136](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L136-L136) | A | False |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:138–138](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L138-L138) | A | False |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:138–138](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L138-L138) | A | False |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:138–138](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L138-L138) | A | False |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:159–159](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L159-L159) | A | False |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:159–159](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L159-L159) | A | False |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:160–160](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L160-L160) | A | False |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:161–161](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L161-L161) | A | False |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:161–161](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L161-L161) | A | False |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:214–214](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L214-L214) | A | False |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:215–215](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L215-L215) | A | False |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:215–215](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L215-L215) | A | False |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:227–227](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L227-L227) | A | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:124–124](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L124-L124) | A | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:136–136](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L136-L136) | A | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:136–136](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L136-L136) | A | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:138–138](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L138-L138) | A | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:138–138](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L138-L138) | A | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:138–138](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L138-L138) | A | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:159–159](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L159-L159) | A | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:159–159](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L159-L159) | A | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:160–160](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L160-L160) | A | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:161–161](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L161-L161) | A | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:161–161](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L161-L161) | A | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:214–214](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L214-L214) | A | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:215–215](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L215-L215) | A | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:215–215](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L215-L215) | A | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:227–227](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L227-L227) | A | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1039,7 +1039,7 @@ flowchart TD
 
 ### MethodDeclaration `SA` · L226–227
 
-[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:226–227](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L226-L227)
+[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:226–227](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L226-L227)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1058,8 +1058,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:204–204](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L204-L204) | SA | False |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:216–216](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L216-L216) | SA | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:204–204](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L204-L204) | SA | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:216–216](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L216-L216) | SA | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1084,7 +1084,7 @@ flowchart TD
 
 ### FieldDeclaration `_text` · L231–231
 
-[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:231–231](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L231-L231)
+[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:231–231](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L231-L231)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1112,7 +1112,7 @@ flowchart TD
 
 ### FieldDeclaration `_actor` · L232–232
 
-[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:232–232](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L232-L232)
+[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:232–232](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L232-L232)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1127,7 +1127,7 @@ flowchart TD
 
 ### FieldDeclaration `_tag` · L233–233
 
-[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:233–233](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L233-L233)
+[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:233–233](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L233-L233)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1142,7 +1142,7 @@ flowchart TD
 
 ### ConstructorDeclaration `.ctor` · L234–239
 
-[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:234–239](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L234-L239)
+[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:234–239](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L234-L239)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1161,7 +1161,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L97-L97) | new CompactLines | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L97-L97) | new CompactLines | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1187,7 +1187,7 @@ flowchart TD
 
 ### MethodDeclaration `Add` · L241–263
 
-[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:241–263](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L241-L263)
+[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:241–263](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L241-L263)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1209,18 +1209,18 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:101–102](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L101-L102) | lines.Add | False |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L103-L103) | lines.Add | False |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L104-L104) | lines.Add | False |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L105-L105) | lines.Add | False |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:122–124](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L122-L124) | lines.Add | False |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:139–140](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L139-L140) | lines.Add | False |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L143-L143) | lines.Add | False |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:148–148](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L148-L148) | lines.Add | False |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:152–152](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L152-L152) | lines.Add | False |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:165–165](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L165-L165) | lines.Add | False |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:167–167](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L167-L167) | lines.Add | False |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:179–180](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L179-L180) | lines.Add | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:101–102](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L101-L102) | lines.Add | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L103-L103) | lines.Add | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L104-L104) | lines.Add | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L105-L105) | lines.Add | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:122–124](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L122-L124) | lines.Add | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:139–140](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L139-L140) | lines.Add | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L143-L143) | lines.Add | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:148–148](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L148-L148) | lines.Add | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:152–152](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L152-L152) | lines.Add | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:165–165](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L165-L165) | lines.Add | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:167–167](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L167-L167) | lines.Add | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:179–180](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L179-L180) | lines.Add | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1296,7 +1296,7 @@ flowchart TD
 
 ### MethodDeclaration `Split` · L265–278
 
-[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:265–278](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L265-L278)
+[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:265–278](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L265-L278)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1316,7 +1316,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:257–257](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L257-L257) | Split | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:257–257](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L257-L257) | Split | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1374,7 +1374,7 @@ flowchart TD
 
 ### MethodDeclaration `EscapeText` · L281–294
 
-[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:281–294](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L281-L294)
+[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:281–294](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L281-L294)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1393,7 +1393,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:246–246](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L246-L246) | EscapeText | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:246–246](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L246-L246) | EscapeText | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1439,7 +1439,7 @@ flowchart TD
 
 ### MethodDeclaration `ToString` · L295–295
 
-[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:295–295](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L295-L295)
+[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:295–295](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L295-L295)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1452,7 +1452,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:182–182](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L182-L182) | lines.ToString | True |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:182–182](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L182-L182) | lines.ToString | True |
 
 호출하는 대상과 해석 범위:
 
@@ -1470,7 +1470,7 @@ flowchart TD
 
 ### MethodDeclaration `OpenForAppend` · L298–310
 
-[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:298–310](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L298-L310)
+[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:298–310](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L298-L310)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1491,7 +1491,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L64-L64) | OpenForAppend | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L64-L64) | OpenForAppend | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1543,7 +1543,7 @@ flowchart TD
 
 ### MethodDeclaration `ValidateExistingFile` · L312–331
 
-[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:312–331](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L312-L331)
+[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:312–331](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L312-L331)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1563,7 +1563,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L66-L66) | ValidateExistingFile | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L66-L66) | ValidateExistingFile | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1639,7 +1639,7 @@ flowchart TD
 
 ### MethodDeclaration `Remaining` · L333–334
 
-[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:333–334](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L333-L334)
+[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:333–334](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L333-L334)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1659,8 +1659,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:60–60](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L60-L60) | Remaining | False |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:305–305](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L305-L305) | Remaining | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:60–60](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L60-L60) | Remaining | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:305–305](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L305-L305) | Remaining | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -1672,7 +1672,7 @@ flowchart TD
 
 ### MethodDeclaration `LockTimeout` · L336–337
 
-[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:336–337](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L336-L337)
+[Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:336–337](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L336-L337)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1692,8 +1692,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L62-L62) | LockTimeout | False |
-| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:306–306](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L306-L306) | LockTimeout | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L62-L62) | LockTimeout | False |
+| [Drilling.File/PowerTable/CPowerUnifiedLogFile.cs:306–306](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/PowerTable/CPowerUnifiedLogFile.cs#L306-L306) | LockTimeout | False |
 
 호출하는 대상과 해석 범위:
 

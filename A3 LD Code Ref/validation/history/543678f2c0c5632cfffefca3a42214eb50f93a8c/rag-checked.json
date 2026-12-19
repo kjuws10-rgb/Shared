@@ -1,0 +1,21 @@
+{
+  "sourceCommit": "543678f2c0c5632cfffefca3a42214eb50f93a8c",
+  "counts": {
+    "sourceSHA": 879,
+    "annotationFiles": 807,
+    "restoredLines": 391903,
+    "shards": 8,
+    "jsonl": 32106,
+    "primary_source": 27371,
+    "jsonlSourceLines": 453618,
+    "optional_reference": 4735,
+    "jsonlDistinctLines": 391903,
+    "jsonlPaths": 807,
+    "mdPaths": 4,
+    "mdRecords": 32106
+  },
+  "issues": {},
+  "examples": [],
+  "passed": true,
+  "scope": "Read-only independent SHA-256 of all tracked files, annotation reconstruction, JSONL source text and interval, record origin, source coverage and exact Markdown digest multiset by route after trimming line endings."
+}

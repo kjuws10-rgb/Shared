@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
+| 원본 Commit | f5126ea4caf51660a4c20e40aceaacddb32e705d |
 | 원본 SHA256 | c50aa1a34144e9bacf020190ff616b2eb51c7fdd00bbb077f9d8910e79840ef8 |
 | 파일 분류 | code |
 | 원본 크기/행 | 15,694 bytes / 135 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/ControllerHarness/OffsetInitCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/ControllerHarness/OffsetInitCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -34,7 +34,7 @@
 
 ### MethodDeclaration `RunOffsetInitChecks` · L8–134
 
-[tests/ManualInspection/ControllerHarness/OffsetInitCases.cs:8–134](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/ControllerHarness/OffsetInitCases.cs#L8-L134)
+[tests/ManualInspection/ControllerHarness/OffsetInitCases.cs:8–134](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/ControllerHarness/OffsetInitCases.cs#L8-L134)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -187,7 +187,7 @@
 | 87 | System.Text.Encoding.UTF8.GetBytes | resolved · 동적 구현 선택 가능 | byte[] System.Text.Encoding.GetBytes(string) |
 | 87 | File.WriteAllBytesAsync | unresolved | None |
 | 88 | new FakeBackend | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 88 | new CManualInspectionController | resolved | Drilling.UI.Menu.Menus.CManualInspectionController.CManualInspectionController(Drilling.UI.Menu.Menus.IManualInspectionBackend, System.Action<string>?, System.TimeProvider?, System.Func<Drilling.Common.Review.ST_REVIEW_RESULT_LEVEL_SETTINGS>?) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:134 |
+| 88 | new CManualInspectionController | resolved | Drilling.UI.Menu.Menus.CManualInspectionController.CManualInspectionController(Drilling.UI.Menu.Menus.IManualInspectionBackend, System.Action<string>?, System.TimeProvider?, System.Func<Drilling.Common.Review.ST_REVIEW_RESULT_LEVEL_SETTINGS>?) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:136 |
 | 88 | Do | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 88 | Do | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 89 | Directory.GetFiles | resolved | string[] System.IO.Directory.GetFiles(string, string) |
@@ -200,7 +200,7 @@
 | 91 | Check | candidate | OverloadResolutionFailure |
 | 93 | Loaded | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 93 | WithRun | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 93 | new CManualInspectionController | resolved | Drilling.UI.Menu.Menus.CManualInspectionController.CManualInspectionController(Drilling.UI.Menu.Menus.IManualInspectionBackend, System.Action<string>?, System.TimeProvider?, System.Func<Drilling.Common.Review.ST_REVIEW_RESULT_LEVEL_SETTINGS>?) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:134 |
+| 93 | new CManualInspectionController | resolved | Drilling.UI.Menu.Menus.CManualInspectionController.CManualInspectionController(Drilling.UI.Menu.Menus.IManualInspectionBackend, System.Action<string>?, System.TimeProvider?, System.Func<Drilling.Common.Review.ST_REVIEW_RESULT_LEVEL_SETTINGS>?) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:136 |
 | 93 | Do | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 93 | Prepared | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 94 | Directory.GetFiles(Path.Combine(f.StateDirectory,"Sessions"),"*.json").Single | candidate | OverloadResolutionFailure |
@@ -225,7 +225,7 @@
 | 100 | Check | candidate | OverloadResolutionFailure |
 | 102 | Loaded | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 102 | WithRun | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 102 | new CManualInspectionController | resolved | Drilling.UI.Menu.Menus.CManualInspectionController.CManualInspectionController(Drilling.UI.Menu.Menus.IManualInspectionBackend, System.Action<string>?, System.TimeProvider?, System.Func<Drilling.Common.Review.ST_REVIEW_RESULT_LEVEL_SETTINGS>?) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:134 |
+| 102 | new CManualInspectionController | resolved | Drilling.UI.Menu.Menus.CManualInspectionController.CManualInspectionController(Drilling.UI.Menu.Menus.IManualInspectionBackend, System.Action<string>?, System.TimeProvider?, System.Func<Drilling.Common.Review.ST_REVIEW_RESULT_LEVEL_SETTINGS>?) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:136 |
 | 102 | Do | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 102 | Throws | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 102 | Do | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -276,7 +276,7 @@
 | 125 | File.ReadAllBytesAsync | unresolved | None |
 | 126 | f.Source.Points.Select(p=>p with{XMm=p.XMm+1,OriginalMeasurement=p.OriginalMeasurement! with{RecipeId="QB",RunId="RUN-QB",CoordinateSignature="COORD-QB"}}).ToArray | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT[] System.Collections.Generic.IEnumerable<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>.ToArray<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>() |
 | 126 | f.Source.Points.Select | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT> System.Collections.Generic.IEnumerable<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>.Select<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>(System.Func<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>) |
-| 127 | new CManualInspectionController | resolved | Drilling.UI.Menu.Menus.CManualInspectionController.CManualInspectionController(Drilling.UI.Menu.Menus.IManualInspectionBackend, System.Action<string>?, System.TimeProvider?, System.Func<Drilling.Common.Review.ST_REVIEW_RESULT_LEVEL_SETTINGS>?) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:134 |
+| 127 | new CManualInspectionController | resolved | Drilling.UI.Menu.Menus.CManualInspectionController.CManualInspectionController(Drilling.UI.Menu.Menus.IManualInspectionBackend, System.Action<string>?, System.TimeProvider?, System.Func<Drilling.Common.Review.ST_REVIEW_RESULT_LEVEL_SETTINGS>?) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:136 |
 | 127 | Do | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 127 | Prepared | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 128 | Path.Combine | resolved | string System.IO.Path.Combine(string, string) |
@@ -803,7 +803,7 @@ flowchart TD
 
 ### LocalFunctionStatement `WithBase` · L10–10
 
-[tests/ManualInspection/ControllerHarness/OffsetInitCases.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/ControllerHarness/OffsetInitCases.cs#L10-L10)
+[tests/ManualInspection/ControllerHarness/OffsetInitCases.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/ControllerHarness/OffsetInitCases.cs#L10-L10)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

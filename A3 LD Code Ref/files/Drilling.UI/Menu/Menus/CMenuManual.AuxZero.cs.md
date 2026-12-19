@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
+| 원본 Commit | f5126ea4caf51660a4c20e40aceaacddb32e705d |
 | 원본 SHA256 | 769968efc80fc2e2e449cdf6d2e1eac5f32fec01a46b31b79d573613a4022d56 |
 | 파일 분류 | code |
 | 원본 크기/행 | 9,808 bytes / 187 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -50,7 +50,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `Label` · L14–14
 
-[Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L14-L14)
+[Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L14-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -65,7 +65,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `Report` · L19–24
 
-[Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:19–24](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L19-L24)
+[Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:19–24](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L19-L24)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -103,7 +103,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_motionAuxZeroCommand` · L27–27
 
-[Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L27-L27)
+[Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L27-L27)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -118,7 +118,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_motionAuxZeroRun` · L28–28
 
-[Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L28-L28)
+[Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L28-L28)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -133,7 +133,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_motionAuxEnabled` · L29–29
 
-[Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L29-L29)
+[Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L29-L29)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -148,7 +148,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `IsMotionAuxZeroBusy` · L30–30
 
-[Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L30-L30)
+[Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L30-L30)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -163,7 +163,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `MotionAuxZeroAllowed` · L31–31
 
-[Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L31-L31)
+[Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L31-L31)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -178,7 +178,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_MotionAuxZeroAllowed` · L31–31
 
-[Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L31-L31)
+[Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L31-L31)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -193,7 +193,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### SetAccessorDeclaration `set_MotionAuxZeroAllowed` · L31–31
 
-[Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L31-L31)
+[Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L31-L31)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -214,7 +214,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `MotionAuxZeroCommand` · L32–35
 
-[Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:32–35](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L32-L35)
+[Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:32–35](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L32-L35)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -247,7 +247,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `MotionEncoderAxis` · L37–38
 
-[Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:37–38](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L37-L38)
+[Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:37–38](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L37-L38)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -267,8 +267,8 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L52-L52) | MotionEncoderAxis | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L88-L88) | MotionEncoderAxis | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L52-L52) | MotionEncoderAxis | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L88-L88) | MotionEncoderAxis | False |
 
 호출하는 대상과 해석 범위:
 
@@ -286,7 +286,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `CanStartMotionAuxZero` · L40–44
 
-[Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:40–44](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L40-L44)
+[Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:40–44](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L40-L44)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -299,9 +299,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L68-L68) | CanStartMotionAuxZero | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:114–114](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L114-L114) | CanStartMotionAuxZero | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:134–134](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L134-L134) | CanStartMotionAuxZero | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L68-L68) | CanStartMotionAuxZero | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:114–114](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L114-L114) | CanStartMotionAuxZero | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:134–134](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L134-L134) | CanStartMotionAuxZero | False |
 
 호출하는 대상과 해석 범위:
 
@@ -321,7 +321,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `RefreshMotionAux` · L46–73
 
-[Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:46–73](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L46-L73)
+[Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:46–73](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L46-L73)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -340,10 +340,10 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:106–106](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L106-L106) | RefreshMotionAux | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:131–131](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L131-L131) | RefreshMotionAux | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:1757–1757](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L1757-L1757) | RefreshMotionAux | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:6260–6260](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L6260-L6260) | RefreshMotionAux | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:106–106](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L106-L106) | RefreshMotionAux | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:131–131](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L131-L131) | RefreshMotionAux | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:1757–1757](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L1757-L1757) | RefreshMotionAux | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:6299–6299](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L6299-L6299) | RefreshMotionAux | False |
 
 호출하는 대상과 해석 범위:
 
@@ -357,7 +357,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | 61 | sample.IsFresh | resolved | bool Drilling.Common.Automation.ST_AUTOMATION_STATUS_SNAPSHOT<Drilling.Common.Automation.ST_AUXILIARY_FEEDBACK>.IsFresh(System.TimeSpan) · Drilling.Common/Automation/CAutomationStatusSnapshotService.cs:399 |
 | 61 | TimeSpan.FromSeconds | resolved | System.TimeSpan System.TimeSpan.FromSeconds(long) |
 | 62 | feedback.Position.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
-| 64 | row.SetMotionAux | resolved | void Drilling.UI.Menu.Menus.ST_MANUAL_CONTROLLER_HEAD.SetMotionAux(string, string) · Drilling.UI/Menu/Menus/CMenuManual.cs:7956 |
+| 64 | row.SetMotionAux | resolved | void Drilling.UI.Menu.Menus.ST_MANUAL_CONTROLLER_HEAD.SetMotionAux(string, string) · Drilling.UI/Menu/Menus/CMenuManual.cs:7995 |
 | 68 | CanStartMotionAuxZero | resolved | bool Drilling.UI.Menu.Menus.CMenuManual.CanStartMotionAuxZero() · Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:40 |
 | 72 | .NotifyCanExecuteChanged | resolved | void Drilling.UI.Menu.CButtonCommand.NotifyCanExecuteChanged() · Drilling.UI/Menu/CButtonCommand.cs:24 |
 
@@ -416,7 +416,7 @@ flowchart TD
 
 ### MethodDeclaration `GetMotionAuxTargets` · L75–98
 
-[Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:75–98](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L75-L98)
+[Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:75–98](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L75-L98)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -436,9 +436,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L118-L118) | GetMotionAuxTargets | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L140-L140) | GetMotionAuxTargets | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:141–141](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L141-L141) | GetMotionAuxTargets | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L118-L118) | GetMotionAuxTargets | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L140-L140) | GetMotionAuxTargets | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:141–141](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L141-L141) | GetMotionAuxTargets | False |
 
 호출하는 대상과 해석 범위:
 
@@ -521,7 +521,7 @@ flowchart TD
 
 ### MethodDeclaration `RefreshMotionAuxCommands` · L100–107
 
-[Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:100–107](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L100-L107)
+[Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:100–107](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L100-L107)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -540,8 +540,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L156-L156) | RefreshMotionAuxCommands | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:171–171](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L171-L171) | RefreshMotionAuxCommands | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L156-L156) | RefreshMotionAuxCommands | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:171–171](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L171-L171) | RefreshMotionAuxCommands | False |
 
 호출하는 대상과 해석 범위:
 
@@ -567,7 +567,7 @@ flowchart TD
 
 ### MethodDeclaration `RunMotionAuxZero` · L109–186
 
-[Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:109–186](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L109-L186)
+[Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:109–186](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L109-L186)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -586,7 +586,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L33-L33) | RunMotionAuxZero | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L33-L33) | RunMotionAuxZero | False |
 
 호출하는 대상과 해석 범위:
 

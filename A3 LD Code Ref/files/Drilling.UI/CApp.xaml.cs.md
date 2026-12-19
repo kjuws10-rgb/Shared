@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
+| 원본 Commit | f5126ea4caf51660a4c20e40aceaacddb32e705d |
 | 원본 SHA256 | 66d102314e20f29d722b18eaf10096cd2f9168146dccf453976279ace44a269f |
 | 파일 분류 | code |
 | 원본 크기/행 | 12,232 bytes / 301 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -69,7 +69,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `MonitorDefaultToNearest` · L13–13
 
-[Drilling.UI/CApp.xaml.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L13-L13)
+[Drilling.UI/CApp.xaml.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -90,7 +90,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_monitorFitTimer` · L14–14
 
-[Drilling.UI/CApp.xaml.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L14-L14)
+[Drilling.UI/CApp.xaml.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L14-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -105,7 +105,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_focusTrackedWindows` · L15–15
 
-[Drilling.UI/CApp.xaml.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L15-L15)
+[Drilling.UI/CApp.xaml.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L15-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -126,7 +126,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_lastActiveWindow` · L16–16
 
-[Drilling.UI/CApp.xaml.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L16-L16)
+[Drilling.UI/CApp.xaml.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -141,7 +141,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_isFittingMainWindow` · L17–17
 
-[Drilling.UI/CApp.xaml.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L17-L17)
+[Drilling.UI/CApp.xaml.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -156,7 +156,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_rootView` · L18–18
 
-[Drilling.UI/CApp.xaml.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L18-L18)
+[Drilling.UI/CApp.xaml.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L18-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -171,7 +171,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_startup` · L19–19
 
-[Drilling.UI/CApp.xaml.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L19-L19)
+[Drilling.UI/CApp.xaml.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L19-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -186,7 +186,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### ConstructorDeclaration `.ctor` · L20–26
 
-[Drilling.UI/CApp.xaml.cs:20–26](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L20-L26)
+[Drilling.UI/CApp.xaml.cs:20–26](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L20-L26)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -217,7 +217,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `OnStartup` · L28–95
 
-[Drilling.UI/CApp.xaml.cs:28–95](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L28-L95)
+[Drilling.UI/CApp.xaml.cs:28–95](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L28-L95)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -383,7 +383,7 @@ flowchart TD
 
 ### LocalFunctionStatement `OnRendered` · L52–52
 
-[Drilling.UI/CApp.xaml.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L52-L52)
+[Drilling.UI/CApp.xaml.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L52-L52)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -417,7 +417,7 @@ flowchart TD
 
 ### MethodDeclaration `OnExit` · L97–102
 
-[Drilling.UI/CApp.xaml.cs:97–102](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L97-L102)
+[Drilling.UI/CApp.xaml.cs:97–102](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L97-L102)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -454,7 +454,7 @@ flowchart TD
 
 ### MethodDeclaration `RegisterPopupFocusRestore` · L104–109
 
-[Drilling.UI/CApp.xaml.cs:104–109](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L104-L109)
+[Drilling.UI/CApp.xaml.cs:104–109](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L104-L109)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -467,7 +467,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CApp.xaml.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L31-L31) | RegisterPopupFocusRestore | False |
+| [Drilling.UI/CApp.xaml.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L31-L31) | RegisterPopupFocusRestore | False |
 
 호출하는 대상과 해석 범위:
 
@@ -501,7 +501,7 @@ flowchart TD
 
 ### MethodDeclaration `TrackWindowFocus` · L111–141
 
-[Drilling.UI/CApp.xaml.cs:111–141](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L111-L141)
+[Drilling.UI/CApp.xaml.cs:111–141](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L111-L141)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -520,7 +520,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CApp.xaml.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L108-L108) | TrackWindowFocus | False |
+| [Drilling.UI/CApp.xaml.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L108-L108) | TrackWindowFocus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -583,7 +583,7 @@ flowchart TD
 
 ### LocalFunctionStatement `RememberActivation` · L118–123
 
-[Drilling.UI/CApp.xaml.cs:118–123](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L118-L123)
+[Drilling.UI/CApp.xaml.cs:118–123](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L118-L123)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -630,7 +630,7 @@ flowchart TD
 
 ### MethodDeclaration `RestorePopupFocus` · L143–148
 
-[Drilling.UI/CApp.xaml.cs:143–148](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L143-L148)
+[Drilling.UI/CApp.xaml.cs:143–148](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L143-L148)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -650,7 +650,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CApp.xaml.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L139-L139) | RestorePopupFocus | False |
+| [Drilling.UI/CApp.xaml.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L139-L139) | RestorePopupFocus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -681,7 +681,7 @@ flowchart TD
 
 ### MethodDeclaration `GetPopupFocusTarget` · L150–159
 
-[Drilling.UI/CApp.xaml.cs:150–159](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L150-L159)
+[Drilling.UI/CApp.xaml.cs:150–159](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L150-L159)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -702,8 +702,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CApp.xaml.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L62-L62) | GetPopupFocusTarget | False |
-| [Drilling.UI/CApp.xaml.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L67-L67) | GetPopupFocusTarget | False |
+| [Drilling.UI/CApp.xaml.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L62-L62) | GetPopupFocusTarget | False |
+| [Drilling.UI/CApp.xaml.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L67-L67) | GetPopupFocusTarget | False |
 
 호출하는 대상과 해석 범위:
 
@@ -756,7 +756,7 @@ flowchart TD
 
 ### MethodDeclaration `CanReceivePopupFocus` · L161–168
 
-[Drilling.UI/CApp.xaml.cs:161–168](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L161-L168)
+[Drilling.UI/CApp.xaml.cs:161–168](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L161-L168)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -775,8 +775,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CApp.xaml.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L156-L156) | CanReceivePopupFocus | False |
-| [Drilling.UI/CApp.xaml.cs:157–157](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L157-L157) | CanReceivePopupFocus | False |
+| [Drilling.UI/CApp.xaml.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L156-L156) | CanReceivePopupFocus | False |
+| [Drilling.UI/CApp.xaml.cs:157–157](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L157-L157) | CanReceivePopupFocus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -810,7 +810,7 @@ flowchart TD
 
 ### MethodDeclaration `RegisterExceptionHandlers` · L170–189
 
-[Drilling.UI/CApp.xaml.cs:170–189](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L170-L189)
+[Drilling.UI/CApp.xaml.cs:170–189](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L170-L189)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -823,7 +823,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CApp.xaml.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L30-L30) | RegisterExceptionHandlers | False |
+| [Drilling.UI/CApp.xaml.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L30-L30) | RegisterExceptionHandlers | False |
 
 호출하는 대상과 해석 범위:
 
@@ -844,7 +844,7 @@ flowchart TD
 
 ### LocalFunctionStatement `HandleUnhandledException` · L176–180
 
-[Drilling.UI/CApp.xaml.cs:176–180](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L176-L180)
+[Drilling.UI/CApp.xaml.cs:176–180](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L176-L180)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -884,7 +884,7 @@ flowchart TD
 
 ### LocalFunctionStatement `HandleUnobservedTaskException` · L183–186
 
-[Drilling.UI/CApp.xaml.cs:183–186](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L183-L186)
+[Drilling.UI/CApp.xaml.cs:183–186](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L183-L186)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -918,7 +918,7 @@ flowchart TD
 
 ### MethodDeclaration `ConfigureMainWindowBounds` · L191–210
 
-[Drilling.UI/CApp.xaml.cs:191–210](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L191-L210)
+[Drilling.UI/CApp.xaml.cs:191–210](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L191-L210)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -937,7 +937,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CApp.xaml.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L42-L42) | ConfigureMainWindowBounds | False |
+| [Drilling.UI/CApp.xaml.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L42-L42) | ConfigureMainWindowBounds | False |
 
 호출하는 대상과 해석 범위:
 
@@ -983,7 +983,7 @@ flowchart TD
 
 ### MethodDeclaration `ScheduleMainWindowFit` · L212–221
 
-[Drilling.UI/CApp.xaml.cs:212–221](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L212-L221)
+[Drilling.UI/CApp.xaml.cs:212–221](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L212-L221)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1002,9 +1002,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CApp.xaml.cs:201–201](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L201-L201) | ScheduleMainWindowFit | False |
-| [Drilling.UI/CApp.xaml.cs:208–208](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L208-L208) | ScheduleMainWindowFit | False |
-| [Drilling.UI/CApp.xaml.cs:209–209](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L209-L209) | ScheduleMainWindowFit | False |
+| [Drilling.UI/CApp.xaml.cs:201–201](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L201-L201) | ScheduleMainWindowFit | False |
+| [Drilling.UI/CApp.xaml.cs:208–208](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L208-L208) | ScheduleMainWindowFit | False |
+| [Drilling.UI/CApp.xaml.cs:209–209](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L209-L209) | ScheduleMainWindowFit | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1035,7 +1035,7 @@ flowchart TD
 
 ### MethodDeclaration `FitMainWindowToCurrentMonitor` · L223–274
 
-[Drilling.UI/CApp.xaml.cs:223–274](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L223-L274)
+[Drilling.UI/CApp.xaml.cs:223–274](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L223-L274)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1054,8 +1054,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CApp.xaml.cs:205–205](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L205-L205) | FitMainWindowToCurrentMonitor | False |
-| [Drilling.UI/CApp.xaml.cs:207–207](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L207-L207) | FitMainWindowToCurrentMonitor | False |
+| [Drilling.UI/CApp.xaml.cs:205–205](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L205-L205) | FitMainWindowToCurrentMonitor | False |
+| [Drilling.UI/CApp.xaml.cs:207–207](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L207-L207) | FitMainWindowToCurrentMonitor | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1151,7 +1151,7 @@ flowchart TD
 
 ### MethodDeclaration `GetForegroundWindow` · L276–277
 
-[Drilling.UI/CApp.xaml.cs:276–277](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L276-L277)
+[Drilling.UI/CApp.xaml.cs:276–277](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L276-L277)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1164,13 +1164,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CApp.xaml.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L68-L68) | GetForegroundWindow | False |
+| [Drilling.UI/CApp.xaml.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L68-L68) | GetForegroundWindow | False |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
 ### MethodDeclaration `MonitorFromWindow` · L278–279
 
-[Drilling.UI/CApp.xaml.cs:278–279](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L278-L279)
+[Drilling.UI/CApp.xaml.cs:278–279](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L278-L279)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1192,7 +1192,7 @@ flowchart TD
 
 ### MethodDeclaration `GetMonitorInfo` · L280–281
 
-[Drilling.UI/CApp.xaml.cs:280–281](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L280-L281)
+[Drilling.UI/CApp.xaml.cs:280–281](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L280-L281)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1212,13 +1212,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CApp.xaml.cs:246–246](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L246-L246) | GetMonitorInfo | False |
+| [Drilling.UI/CApp.xaml.cs:246–246](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L246-L246) | GetMonitorInfo | False |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
 ### MethodDeclaration `IsWindowEnabled` · L282–283
 
-[Drilling.UI/CApp.xaml.cs:282–283](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L282-L283)
+[Drilling.UI/CApp.xaml.cs:282–283](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L282-L283)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1239,7 +1239,7 @@ flowchart TD
 
 ### FieldDeclaration `cbSize` · L287–287
 
-[Drilling.UI/CApp.xaml.cs:287–287](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L287-L287)
+[Drilling.UI/CApp.xaml.cs:287–287](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L287-L287)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1254,7 +1254,7 @@ flowchart TD
 
 ### FieldDeclaration `rcMonitor` · L288–288
 
-[Drilling.UI/CApp.xaml.cs:288–288](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L288-L288)
+[Drilling.UI/CApp.xaml.cs:288–288](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L288-L288)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1269,7 +1269,7 @@ flowchart TD
 
 ### FieldDeclaration `rcWork` · L289–289
 
-[Drilling.UI/CApp.xaml.cs:289–289](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L289-L289)
+[Drilling.UI/CApp.xaml.cs:289–289](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L289-L289)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1284,7 +1284,7 @@ flowchart TD
 
 ### FieldDeclaration `dwFlags` · L290–290
 
-[Drilling.UI/CApp.xaml.cs:290–290](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L290-L290)
+[Drilling.UI/CApp.xaml.cs:290–290](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L290-L290)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1299,7 +1299,7 @@ flowchart TD
 
 ### FieldDeclaration `Left` · L296–296
 
-[Drilling.UI/CApp.xaml.cs:296–296](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L296-L296)
+[Drilling.UI/CApp.xaml.cs:296–296](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L296-L296)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1314,7 +1314,7 @@ flowchart TD
 
 ### FieldDeclaration `Top` · L297–297
 
-[Drilling.UI/CApp.xaml.cs:297–297](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L297-L297)
+[Drilling.UI/CApp.xaml.cs:297–297](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L297-L297)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1329,7 +1329,7 @@ flowchart TD
 
 ### FieldDeclaration `Right` · L298–298
 
-[Drilling.UI/CApp.xaml.cs:298–298](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L298-L298)
+[Drilling.UI/CApp.xaml.cs:298–298](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L298-L298)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1344,7 +1344,7 @@ flowchart TD
 
 ### FieldDeclaration `Bottom` · L299–299
 
-[Drilling.UI/CApp.xaml.cs:299–299](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L299-L299)
+[Drilling.UI/CApp.xaml.cs:299–299](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L299-L299)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

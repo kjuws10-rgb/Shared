@@ -1,32 +1,27 @@
 {
-  "sourceCommit": "543678f2c0c5632cfffefca3a42214eb50f93a8c",
+  "sourceCommit": "f5126ea4caf51660a4c20e40aceaacddb32e705d",
   "counts": {
     "tracked": 879,
     "text": 807,
     "markdown_generated": 889,
-    "html": 905,
-    "local_links_generated": 7409,
-    "local_images_generated": 1817,
-    "svg_generated": 906,
-    "source_occurrences_generated": 88951,
-    "anchored": 88033,
-    "fences": 31770,
-    "markdown_manual": 25,
-    "source_occurrences_manual": 1719,
-    "local_links_manual": 236,
-    "local_images_manual": 29,
+    "html": 907,
+    "local_links_generated": 7565,
+    "local_images_generated": 1821,
+    "svg_generated": 908,
+    "source_occurrences_generated": 89171,
+    "anchored": 88345,
+    "fences": 31805,
+    "markdown_manual": 27,
+    "source_occurrences_manual": 1811,
+    "local_links_manual": 265,
+    "local_images_manual": 31,
     "linked_source_labels": 644,
-    "svg_manual": 26,
-    "unique_source_citations": 36696,
-    "distinct_svg_targets": 932
+    "svg_manual": 28,
+    "unique_source_citations": 36776,
+    "distinct_svg_targets": 936
   },
   "errors": [],
   "flags": [
-    [
-      "check text version",
-      "manual/architecture/07-change-impact-and-offline-reference.md",
-      5
-    ],
     [
       "check text version",
       "manual/architecture/07-change-impact-and-offline-reference.md",
@@ -35,17 +30,32 @@
     [
       "check text version",
       "manual/architecture/07-change-impact-and-offline-reference.md",
-      40
-    ],
-    [
-      "check text version",
-      "manual/architecture/README.md",
       17
     ],
     [
       "check text version",
+      "manual/architecture/07-change-impact-and-offline-reference.md",
+      46
+    ],
+    [
+      "no visible SHA",
+      "manual/architecture/12-18-devices.svg",
+      1
+    ],
+    [
+      "no visible SHA",
+      "manual/architecture/12-18-monitor.svg",
+      1
+    ],
+    [
+      "check text version",
       "manual/architecture/README.md",
-      28
+      23
+    ],
+    [
+      "check text version",
+      "manual/architecture/README.md",
+      34
     ],
     [
       "no visible SHA",

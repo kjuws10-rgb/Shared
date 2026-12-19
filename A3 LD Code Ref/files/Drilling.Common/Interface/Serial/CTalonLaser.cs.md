@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
-| 원본 SHA256 | 73f3a2de798fff48de0f67ee34d85c2d2e068b13c8b9d797ce3d2b75ebce48db |
+| 원본 Commit | f5126ea4caf51660a4c20e40aceaacddb32e705d |
+| 원본 SHA256 | 05d3f479cf502c26b2a27ea2ad58d2b626e210e84e2f98a700757062d1ef40a4 |
 | 파일 분류 | code |
-| 원본 크기/행 | 14,445 bytes / 390 physical lines |
+| 원본 크기/행 | 16,838 bytes / 428 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -21,11 +21,11 @@
 
 | 타입 | 구분 | 원본 범위 | 선언/상속 |
 | --- | --- | --- | --- |
-| CTalonLaser | ClassDeclaration | 11–324 | CTalonLaser: CSerialComm(data, option) |
-| EN_TALON_COMMAND | EnumDeclaration | 326–356 | EN_TALON_COMMAND |
-| EN_TALON_ERROR | EnumDeclaration | 358–365 | EN_TALON_ERROR |
-| ST_LASER_STATUS | RecordDeclaration | 367–367 | ST_LASER_STATUS |
-| ST_TALON_STATUS | RecordDeclaration | 368–390 | ST_TALON_STATUS |
+| CTalonLaser | ClassDeclaration | 11–359 | CTalonLaser: CSerialComm(data, option) |
+| EN_TALON_COMMAND | EnumDeclaration | 361–391 | EN_TALON_COMMAND |
+| EN_TALON_ERROR | EnumDeclaration | 393–400 | EN_TALON_ERROR |
+| ST_LASER_STATUS | RecordDeclaration | 402–405 | ST_LASER_STATUS |
+| ST_TALON_STATUS | RecordDeclaration | 406–428 | ST_TALON_STATUS |
 
 ## 멤버 빠른 목록
 
@@ -34,59 +34,61 @@
 | CommandNewLine | PropertyDeclaration | L15–21 | string Drilling.Common.Interface.CTalonLaser.CommandNewLine |
 | get_CommandNewLine | GetAccessorDeclaration | L17–20 | string Drilling.Common.Interface.CTalonLaser.CommandNewLine.get |
 | FormatCommand | MethodDeclaration | L23–26 | string Drilling.Common.Interface.CTalonLaser.FormatCommand(string) |
-| Execute | MethodDeclaration | L28–88 | System.Threading.Tasks.Task<string> Drilling.Common.Interface.CTalonLaser.Execute(string, System.Threading.CancellationToken) |
-| ExpectsResponse | MethodDeclaration | L90–93 | bool Drilling.Common.Interface.CTalonLaser.ExpectsResponse(Drilling.Common.Interface.EN_TALON_COMMAND) |
-| Build | MethodDeclaration | L95–129 | string Drilling.Common.Interface.CTalonLaser.Build(Drilling.Common.Interface.EN_TALON_COMMAND, double) |
-| IsValidResponse | MethodDeclaration | L131–134 | bool Drilling.Common.Interface.CTalonLaser.IsValidResponse(string) |
-| Apply | MethodDeclaration | L136–263 | Drilling.Common.Interface.ST_TALON_STATUS Drilling.Common.Interface.CTalonLaser.Apply(Drilling.Common.Interface.EN_TALON_COMMAND, double, string, Drilling.Common.Interface.ST_TALON_STATUS, bool) |
-| CreateSimulationResponse | MethodDeclaration | L265–289 | string Drilling.Common.Interface.CTalonLaser.CreateSimulationResponse(Drilling.Common.Interface.EN_TALON_COMMAND, double, Drilling.Common.Interface.ST_TALON_STATUS) |
-| ReadDouble | MethodDeclaration | L291–295 | double Drilling.Common.Interface.CTalonLaser.ReadDouble(string) |
-| ReadInt | MethodDeclaration | L297–300 | int Drilling.Common.Interface.CTalonLaser.ReadInt(string) |
-| ReadBool | MethodDeclaration | L302–306 | bool Drilling.Common.Interface.CTalonLaser.ReadBool(string) |
-| ReadLaserEmission | MethodDeclaration | L308–312 | bool Drilling.Common.Interface.CTalonLaser.ReadLaserEmission(string) |
-| ReadLeadingNumber | MethodDeclaration | L314–323 | string Drilling.Common.Interface.CTalonLaser.ReadLeadingNumber(string) |
-| MatchesChar | LocalFunctionStatement | L316–319 | bool MatchesChar(char) |
-| SetDiodeCurrent | EnumMemberDeclaration | L328–328 | Drilling.Common.Interface.EN_TALON_COMMAND.SetDiodeCurrent |
-| SetQsw | EnumMemberDeclaration | L329–329 | Drilling.Common.Interface.EN_TALON_COMMAND.SetQsw |
-| SetEprf | EnumMemberDeclaration | L330–330 | Drilling.Common.Interface.EN_TALON_COMMAND.SetEprf |
-| SetLaserOnOff | EnumMemberDeclaration | L331–331 | Drilling.Common.Interface.EN_TALON_COMMAND.SetLaserOnOff |
-| SetShutterOpenClose | EnumMemberDeclaration | L332–332 | Drilling.Common.Interface.EN_TALON_COMMAND.SetShutterOpenClose |
-| SetGateOpenClose | EnumMemberDeclaration | L333–333 | Drilling.Common.Interface.EN_TALON_COMMAND.SetGateOpenClose |
-| SetExtGateEnableDisable | EnumMemberDeclaration | L334–334 | Drilling.Common.Interface.EN_TALON_COMMAND.SetExtGateEnableDisable |
-| SetShg | EnumMemberDeclaration | L335–335 | Drilling.Common.Interface.EN_TALON_COMMAND.SetShg |
-| SetShgAutotune | EnumMemberDeclaration | L336–336 | Drilling.Common.Interface.EN_TALON_COMMAND.SetShgAutotune |
-| SetQMode | EnumMemberDeclaration | L337–337 | Drilling.Common.Interface.EN_TALON_COMMAND.SetQMode |
-| GetDiodeCurrent | EnumMemberDeclaration | L338–338 | Drilling.Common.Interface.EN_TALON_COMMAND.GetDiodeCurrent |
-| GetQsw | EnumMemberDeclaration | L339–339 | Drilling.Common.Interface.EN_TALON_COMMAND.GetQsw |
-| GetEprf | EnumMemberDeclaration | L340–340 | Drilling.Common.Interface.EN_TALON_COMMAND.GetEprf |
-| GetShutterOpenClose | EnumMemberDeclaration | L341–341 | Drilling.Common.Interface.EN_TALON_COMMAND.GetShutterOpenClose |
-| GetGateOpenClose | EnumMemberDeclaration | L342–342 | Drilling.Common.Interface.EN_TALON_COMMAND.GetGateOpenClose |
-| GetExtGateEnableDisable | EnumMemberDeclaration | L343–343 | Drilling.Common.Interface.EN_TALON_COMMAND.GetExtGateEnableDisable |
-| GetOutputPower | EnumMemberDeclaration | L344–344 | Drilling.Common.Interface.EN_TALON_COMMAND.GetOutputPower |
-| GetShg | EnumMemberDeclaration | L345–345 | Drilling.Common.Interface.EN_TALON_COMMAND.GetShg |
-| GetShgAutotune | EnumMemberDeclaration | L346–346 | Drilling.Common.Interface.EN_TALON_COMMAND.GetShgAutotune |
-| GetThgSpot | EnumMemberDeclaration | L347–347 | Drilling.Common.Interface.EN_TALON_COMMAND.GetThgSpot |
-| GetThgHour | EnumMemberDeclaration | L348–348 | Drilling.Common.Interface.EN_TALON_COMMAND.GetThgHour |
-| GetQMode | EnumMemberDeclaration | L349–349 | Drilling.Common.Interface.EN_TALON_COMMAND.GetQMode |
-| GetDiodeTemp | EnumMemberDeclaration | L350–350 | Drilling.Common.Interface.EN_TALON_COMMAND.GetDiodeTemp |
-| GetTowerTemp | EnumMemberDeclaration | L351–351 | Drilling.Common.Interface.EN_TALON_COMMAND.GetTowerTemp |
-| GetLaserOnOff | EnumMemberDeclaration | L352–352 | Drilling.Common.Interface.EN_TALON_COMMAND.GetLaserOnOff |
-| RequestStatusString | EnumMemberDeclaration | L353–353 | Drilling.Common.Interface.EN_TALON_COMMAND.RequestStatusString |
-| RequestStatusCode | EnumMemberDeclaration | L354–354 | Drilling.Common.Interface.EN_TALON_COMMAND.RequestStatusCode |
-| RequestSave | EnumMemberDeclaration | L355–355 | Drilling.Common.Interface.EN_TALON_COMMAND.RequestSave |
-| Ok | EnumMemberDeclaration | L360–360 | Drilling.Common.Interface.EN_TALON_ERROR.Ok |
-| Warning | EnumMemberDeclaration | L361–361 | Drilling.Common.Interface.EN_TALON_ERROR.Warning |
-| Error | EnumMemberDeclaration | L362–362 | Drilling.Common.Interface.EN_TALON_ERROR.Error |
-| Timeout | EnumMemberDeclaration | L363–363 | Drilling.Common.Interface.EN_TALON_ERROR.Timeout |
-| InvalidResponse | EnumMemberDeclaration | L364–364 | Drilling.Common.Interface.EN_TALON_ERROR.InvalidResponse |
-| Empty | PropertyDeclaration | L389–389 | Drilling.Common.Interface.ST_TALON_STATUS Drilling.Common.Interface.ST_TALON_STATUS.Empty |
-| get_Empty | GetAccessorDeclaration | L389–389 | Drilling.Common.Interface.ST_TALON_STATUS Drilling.Common.Interface.ST_TALON_STATUS.Empty.get |
+| Execute | MethodDeclaration | L28–77 | System.Threading.Tasks.Task<string> Drilling.Common.Interface.CTalonLaser.Execute(string, System.Threading.CancellationToken) |
+| ReadReply | MethodDeclaration | L81–124 | string Drilling.Common.Interface.CTalonLaser.ReadReply(System.Func<int>, System.Action<int>, int, System.Threading.CancellationToken) |
+| RemainingMs | LocalFunctionStatement | L85–91 | int RemainingMs() |
+| ExpectsResponse | MethodDeclaration | L126–129 | bool Drilling.Common.Interface.CTalonLaser.ExpectsResponse(Drilling.Common.Interface.EN_TALON_COMMAND) |
+| Build | MethodDeclaration | L131–165 | string Drilling.Common.Interface.CTalonLaser.Build(Drilling.Common.Interface.EN_TALON_COMMAND, double) |
+| Apply | MethodDeclaration | L167–296 | Drilling.Common.Interface.ST_TALON_STATUS Drilling.Common.Interface.CTalonLaser.Apply(Drilling.Common.Interface.EN_TALON_COMMAND, double, string, Drilling.Common.Interface.ST_TALON_STATUS, bool) |
+| CreateSimulationResponse | MethodDeclaration | L298–322 | string Drilling.Common.Interface.CTalonLaser.CreateSimulationResponse(Drilling.Common.Interface.EN_TALON_COMMAND, double, Drilling.Common.Interface.ST_TALON_STATUS) |
+| IsValidReply | MethodDeclaration | L324–354 | bool Drilling.Common.Interface.CTalonLaser.IsValidReply(Drilling.Common.Interface.EN_TALON_COMMAND, string) |
+| ReadDouble | MethodDeclaration | L356–356 | double Drilling.Common.Interface.CTalonLaser.ReadDouble(string) |
+| ReadInt | MethodDeclaration | L357–357 | int Drilling.Common.Interface.CTalonLaser.ReadInt(string) |
+| ReadBool | MethodDeclaration | L358–358 | bool Drilling.Common.Interface.CTalonLaser.ReadBool(string) |
+| SetDiodeCurrent | EnumMemberDeclaration | L363–363 | Drilling.Common.Interface.EN_TALON_COMMAND.SetDiodeCurrent |
+| SetQsw | EnumMemberDeclaration | L364–364 | Drilling.Common.Interface.EN_TALON_COMMAND.SetQsw |
+| SetEprf | EnumMemberDeclaration | L365–365 | Drilling.Common.Interface.EN_TALON_COMMAND.SetEprf |
+| SetLaserOnOff | EnumMemberDeclaration | L366–366 | Drilling.Common.Interface.EN_TALON_COMMAND.SetLaserOnOff |
+| SetShutterOpenClose | EnumMemberDeclaration | L367–367 | Drilling.Common.Interface.EN_TALON_COMMAND.SetShutterOpenClose |
+| SetGateOpenClose | EnumMemberDeclaration | L368–368 | Drilling.Common.Interface.EN_TALON_COMMAND.SetGateOpenClose |
+| SetExtGateEnableDisable | EnumMemberDeclaration | L369–369 | Drilling.Common.Interface.EN_TALON_COMMAND.SetExtGateEnableDisable |
+| SetShg | EnumMemberDeclaration | L370–370 | Drilling.Common.Interface.EN_TALON_COMMAND.SetShg |
+| SetShgAutotune | EnumMemberDeclaration | L371–371 | Drilling.Common.Interface.EN_TALON_COMMAND.SetShgAutotune |
+| SetQMode | EnumMemberDeclaration | L372–372 | Drilling.Common.Interface.EN_TALON_COMMAND.SetQMode |
+| GetDiodeCurrent | EnumMemberDeclaration | L373–373 | Drilling.Common.Interface.EN_TALON_COMMAND.GetDiodeCurrent |
+| GetQsw | EnumMemberDeclaration | L374–374 | Drilling.Common.Interface.EN_TALON_COMMAND.GetQsw |
+| GetEprf | EnumMemberDeclaration | L375–375 | Drilling.Common.Interface.EN_TALON_COMMAND.GetEprf |
+| GetShutterOpenClose | EnumMemberDeclaration | L376–376 | Drilling.Common.Interface.EN_TALON_COMMAND.GetShutterOpenClose |
+| GetGateOpenClose | EnumMemberDeclaration | L377–377 | Drilling.Common.Interface.EN_TALON_COMMAND.GetGateOpenClose |
+| GetExtGateEnableDisable | EnumMemberDeclaration | L378–378 | Drilling.Common.Interface.EN_TALON_COMMAND.GetExtGateEnableDisable |
+| GetOutputPower | EnumMemberDeclaration | L379–379 | Drilling.Common.Interface.EN_TALON_COMMAND.GetOutputPower |
+| GetShg | EnumMemberDeclaration | L380–380 | Drilling.Common.Interface.EN_TALON_COMMAND.GetShg |
+| GetShgAutotune | EnumMemberDeclaration | L381–381 | Drilling.Common.Interface.EN_TALON_COMMAND.GetShgAutotune |
+| GetThgSpot | EnumMemberDeclaration | L382–382 | Drilling.Common.Interface.EN_TALON_COMMAND.GetThgSpot |
+| GetThgHour | EnumMemberDeclaration | L383–383 | Drilling.Common.Interface.EN_TALON_COMMAND.GetThgHour |
+| GetQMode | EnumMemberDeclaration | L384–384 | Drilling.Common.Interface.EN_TALON_COMMAND.GetQMode |
+| GetDiodeTemp | EnumMemberDeclaration | L385–385 | Drilling.Common.Interface.EN_TALON_COMMAND.GetDiodeTemp |
+| GetTowerTemp | EnumMemberDeclaration | L386–386 | Drilling.Common.Interface.EN_TALON_COMMAND.GetTowerTemp |
+| GetLaserOnOff | EnumMemberDeclaration | L387–387 | Drilling.Common.Interface.EN_TALON_COMMAND.GetLaserOnOff |
+| RequestStatusString | EnumMemberDeclaration | L388–388 | Drilling.Common.Interface.EN_TALON_COMMAND.RequestStatusString |
+| RequestStatusCode | EnumMemberDeclaration | L389–389 | Drilling.Common.Interface.EN_TALON_COMMAND.RequestStatusCode |
+| RequestSave | EnumMemberDeclaration | L390–390 | Drilling.Common.Interface.EN_TALON_COMMAND.RequestSave |
+| Ok | EnumMemberDeclaration | L395–395 | Drilling.Common.Interface.EN_TALON_ERROR.Ok |
+| Warning | EnumMemberDeclaration | L396–396 | Drilling.Common.Interface.EN_TALON_ERROR.Warning |
+| Error | EnumMemberDeclaration | L397–397 | Drilling.Common.Interface.EN_TALON_ERROR.Error |
+| Timeout | EnumMemberDeclaration | L398–398 | Drilling.Common.Interface.EN_TALON_ERROR.Timeout |
+| InvalidResponse | EnumMemberDeclaration | L399–399 | Drilling.Common.Interface.EN_TALON_ERROR.InvalidResponse |
+| Talon | PropertyDeclaration | L404–404 | Drilling.Common.Interface.ST_TALON_STATUS? Drilling.Common.Interface.ST_LASER_STATUS.Talon |
+| get_Talon | GetAccessorDeclaration | L404–404 | Drilling.Common.Interface.ST_TALON_STATUS? Drilling.Common.Interface.ST_LASER_STATUS.Talon.get |
+| set_Talon | InitAccessorDeclaration | L404–404 | void Drilling.Common.Interface.ST_LASER_STATUS.Talon.init |
+| Empty | PropertyDeclaration | L427–427 | Drilling.Common.Interface.ST_TALON_STATUS Drilling.Common.Interface.ST_TALON_STATUS.Empty |
+| get_Empty | GetAccessorDeclaration | L427–427 | Drilling.Common.Interface.ST_TALON_STATUS Drilling.Common.Interface.ST_TALON_STATUS.Empty.get |
 
 ## 멤버별 상세 계약·호출·처리 해설
 
 ### PropertyDeclaration `CommandNewLine` · L15–21
 
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:15–21](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L15-L21)
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:15–21](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L15-L21)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -101,7 +103,7 @@
 
 ### GetAccessorDeclaration `get_CommandNewLine` · L17–20
 
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:17–20](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L17-L20)
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:17–20](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L17-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -122,7 +124,7 @@
 
 ### MethodDeclaration `FormatCommand` · L23–26
 
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:23–26](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L23-L26)
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:23–26](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L23-L26)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -141,7 +143,7 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Serial/CTalonLaser.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L43-L43) | FormatCommand | True |
+| [Drilling.Common/Interface/Serial/CTalonLaser.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L42-L42) | FormatCommand | True |
 
 호출하는 대상과 해석 범위:
 
@@ -158,9 +160,9 @@
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `Execute` · L28–88
+### MethodDeclaration `Execute` · L28–77
 
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:28–88](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L28-L88)
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:28–77](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L28-L77)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -184,26 +186,19 @@
 | --- | --- | --- | --- |
 | 30 | SerialLock.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.SemaphoreSlim.WaitAsync(System.Threading.CancellationToken) |
 | 35 | Connect | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task Drilling.Common.Interface.CSerialComm.Connect(System.Threading.CancellationToken) · Drilling.Common/Interface/Serial/CSerialComm.cs:32 |
-| 43 | FormatCommand | resolved · 동적 구현 선택 가능 | string Drilling.Common.Interface.CTalonLaser.FormatCommand(string) · Drilling.Common/Interface/Serial/CTalonLaser.cs:23 |
-| 44 | LastSent.StartsWith | resolved | bool string.StartsWith(string, System.StringComparison) |
-| 47 | cancellationToken.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
-| 48 | Task.Run | candidate | OverloadResolutionFailure |
-| 51 | SerialPort.Write | unresolved | None |
-| 57 | SerialPort.ReadLine().TrimEnd('\r', '\n').Trim | unresolved | None |
-| 57 | SerialPort.ReadLine().TrimEnd | unresolved | None |
-| 57 | SerialPort.ReadLine | unresolved | None |
-| 59 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
-| 60 | SetState | resolved | void Drilling.Common.Interface.CCommBase.SetState(Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CComm.cs:114 |
-| 65 | SerialPort.ReadExisting().TrimEnd('\r', '\n').Trim | unresolved | None |
-| 65 | SerialPort.ReadExisting().TrimEnd | unresolved | None |
-| 65 | SerialPort.ReadExisting | unresolved | None |
-| 66 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
+| 42 | FormatCommand | resolved · 동적 구현 선택 가능 | string Drilling.Common.Interface.CTalonLaser.FormatCommand(string) · Drilling.Common/Interface/Serial/CTalonLaser.cs:23 |
+| 43 | LastSent.StartsWith | resolved | bool string.StartsWith(string, System.StringComparison) |
+| 46 | Task.Run(() => { cancellationToken.ThrowIfCancellationRequested(); if (expectsResponse) port.DiscardInBuffer(); port.Write(LastSent + "\r"); // Non-query commands have no device reply. OK means the port accepted the write. return expectsResponse ? ReadReply(port.ReadByte, ms => port.ReadTimeout = ms, port.ReadTimeout, cancellationToken) : "OK"; }, … | unresolved | None |
+| 46 | Task.Run | candidate | OverloadResolutionFailure |
+| 48 | cancellationToken.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
+| 49 | port.DiscardInBuffer | unresolved | None |
+| 50 | port.Write | unresolved | None |
+| 53 | ReadReply | candidate | OverloadResolutionFailure |
+| 58 | SetState | resolved | void Drilling.Common.Interface.CCommBase.SetState(Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CComm.cs:114 |
+| 63 | SetCommandError | resolved | void Drilling.Common.Interface.CCommBase.SetCommandError(string) · Drilling.Common/Interface/CComm.cs:132 |
 | 68 | CloseSerialPort | resolved | void Drilling.Common.Interface.CSerialComm.CloseSerialPort() · Drilling.Common/Interface/Serial/CSerialComm.cs:363 |
-| 69 | SetError | resolved | void Drilling.Common.Interface.CSerialComm.SetError(string) · Drilling.Common/Interface/Serial/CSerialComm.cs:199 |
-| 74 | SetState | resolved | void Drilling.Common.Interface.CCommBase.SetState(Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CComm.cs:114 |
-| 79 | CloseSerialPort | resolved | void Drilling.Common.Interface.CSerialComm.CloseSerialPort() · Drilling.Common/Interface/Serial/CSerialComm.cs:363 |
-| 80 | SetError | resolved | void Drilling.Common.Interface.CSerialComm.SetError(System.Exception) · Drilling.Common/Interface/Serial/CSerialComm.cs:192 |
-| 86 | SerialLock.Release | resolved | int System.Threading.SemaphoreSlim.Release() |
+| 69 | SetError | resolved | void Drilling.Common.Interface.CSerialComm.SetError(System.Exception) · Drilling.Common/Interface/Serial/CSerialComm.cs:192 |
+| 75 | SerialLock.Release | resolved | int System.Threading.SemaphoreSlim.Release() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -215,50 +210,45 @@
 | 33 | if | 조건에 따라 분기합니다: if (SerialPort is null &#124;&#124; !SerialPort.IsOpen) |
 | 35 | await | 비동기 완료를 기다립니다: await Connect(cancellationToken) |
 | 35 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Connect(cancellationToken) |
-| 38 | if | 조건에 따라 분기합니다: if (SerialPort is null &#124;&#124; !SerialPort.IsOpen) |
+| 38 | local-declaration | 지역 변수를 선언합니다: var port = SerialPort; |
+| 38 | variable-initializer | 변수의 초기값을 지정합니다: port = SerialPort |
+| 39 | if | 조건에 따라 분기합니다: if (port is null &#124;&#124; !port.IsOpen) |
 | 40 | return | 호출자에게 값 또는 제어를 반환합니다: return ""; |
-| 43 | assignment | 값을 대상에 대입합니다: LastSent = FormatCommand(function) |
-| 43 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: FormatCommand(function) |
-| 44 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: LastSent.StartsWith("?", StringComparison.Ordinal) |
-| 44 | local-declaration | 지역 변수를 선언합니다: var expectsResponse = LastSent.StartsWith("?", StringComparison.Ordinal); |
-| 44 | variable-initializer | 변수의 초기값을 지정합니다: expectsResponse = LastSent.StartsWith("?", StringComparison.Ordinal) |
-| 45 | try | 예외 처리 범위입니다: try |
-| 47 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cancellationToken.ThrowIfCancellationRequested() |
-| 48 | assignment | 값을 대상에 대입합니다: LastReceived = await Task.Run(() => { SerialPort.NewLine = "\n"; SerialPort.Write(LastSent + "\r"); if (!expectsResponse) { return ""; } return SerialPort.ReadLine().TrimEnd('\r', '\n').Trim(); }, cancellationToken) |
-| 48 | await | 비동기 완료를 기다립니다: await Task.Run(() => { SerialPort.NewLine = "\n"; SerialPort.Write(LastSent + "\r"); if (!expectsResponse) { return ""; } return SerialPort.ReadLine().TrimEnd('\r', '\n').Trim(); }, cancellationToken) |
-| 48 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(() => { SerialPort.NewLine = "\n"; SerialPort.Write(LastSent + "\r"); if (!expectsResponse) { return ""; } return SerialPort.ReadLine().TrimEnd('\r', '\n').Trim(); }, cancellationToken) |
-| 50 | assignment | 값을 대상에 대입합니다: SerialPort.NewLine = "\n" |
-| 51 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SerialPort.Write(LastSent + "\r") |
-| 52 | if | 조건에 따라 분기합니다: if (!expectsResponse) |
-| 54 | return | 호출자에게 값 또는 제어를 반환합니다: return ""; |
-| 57 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SerialPort.ReadLine().TrimEnd('\r', '\n').Trim() |
-| 57 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SerialPort.ReadLine().TrimEnd('\r', '\n') |
-| 57 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SerialPort.ReadLine() |
-| 57 | return | 호출자에게 값 또는 제어를 반환합니다: return SerialPort.ReadLine().TrimEnd('\r', '\n').Trim(); |
-| 59 | assignment | 값을 대상에 대입합니다: LastError = expectsResponse && string.IsNullOrWhiteSpace(LastReceived) ? "Talon response timeout." : "" |
-| 59 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(LastReceived) |
-| 59 | conditional-expression | 조건에 따라 결과식을 선택합니다: expectsResponse && string.IsNullOrWhiteSpace(LastReceived) ? "Talon response timeout." : "" |
-| 60 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetState(EN_COMM_STATE.Online) |
-| 61 | return | 호출자에게 값 또는 제어를 반환합니다: return LastReceived; |
-| 63 | catch | 지정 예외를 처리합니다: catch (TimeoutException) |
-| 65 | assignment | 값을 대상에 대입합니다: LastReceived = SerialPort.ReadExisting().TrimEnd('\r', '\n').Trim() |
-| 65 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SerialPort.ReadExisting().TrimEnd('\r', '\n').Trim() |
-| 65 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SerialPort.ReadExisting().TrimEnd('\r', '\n') |
-| 65 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SerialPort.ReadExisting() |
-| 66 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(LastReceived) |
-| 66 | if | 조건에 따라 분기합니다: if (string.IsNullOrWhiteSpace(LastReceived)) |
+| 42 | assignment | 값을 대상에 대입합니다: LastSent = FormatCommand(function) |
+| 42 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: FormatCommand(function) |
+| 43 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: LastSent.StartsWith("?", StringComparison.Ordinal) |
+| 43 | local-declaration | 지역 변수를 선언합니다: var expectsResponse = LastSent.StartsWith("?", StringComparison.Ordinal); |
+| 43 | variable-initializer | 변수의 초기값을 지정합니다: expectsResponse = LastSent.StartsWith("?", StringComparison.Ordinal) |
+| 44 | try | 예외 처리 범위입니다: try |
+| 46 | await | 비동기 완료를 기다립니다: await Task.Run(() => { cancellationToken.ThrowIfCancellationRequested(); if (expectsResponse) port.DiscardInBuffer(); port.Write(LastSent + "\r"); // Non-query commands have no device reply. OK means the port accepted the write. r |
+| 46 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(() => { cancellationToken.ThrowIfCancellationRequested(); if (expectsResponse) port.DiscardInBuffer(); port.Write(LastSent + "\r"); // Non-query commands have no device reply. OK means the port accepted the writ… |
+| 46 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(() => { cancellationToken.ThrowIfCancellationRequested(); if (expectsResponse) port.DiscardInBuffer(); port.Write(LastSent + "\r"); // Non-query commands have no device reply. OK means the port accepted the writ… |
+| 46 | local-declaration | 지역 변수를 선언합니다: var response = await Task.Run(() => { cancellationToken.ThrowIfCancellationRequested(); if (expectsResponse) port.DiscardInBuffer(); port.Write(LastSent + "\r"); // Non-query commands have no device reply. OK means the port accept |
+| 46 | variable-initializer | 변수의 초기값을 지정합니다: response = await Task.Run(() => { cancellationToken.ThrowIfCancellationRequested(); if (expectsResponse) port.DiscardInBuffer(); port.Write(LastSent + "\r"); // Non-query commands have no device reply. OK means the port accepted t |
+| 48 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cancellationToken.ThrowIfCancellationRequested() |
+| 49 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: port.DiscardInBuffer() |
+| 49 | if | 조건에 따라 분기합니다: if (expectsResponse) |
+| 50 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: port.Write(LastSent + "\r") |
+| 52 | conditional-expression | 조건에 따라 결과식을 선택합니다: expectsResponse ? ReadReply(port.ReadByte, ms => port.ReadTimeout = ms, port.ReadTimeout, cancellationToken) : "OK" |
+| 52 | return | 호출자에게 값 또는 제어를 반환합니다: return expectsResponse ? ReadReply(port.ReadByte, ms => port.ReadTimeout = ms, port.ReadTimeout, cancellationToken) : "OK"; |
+| 53 | assignment | 값을 대상에 대입합니다: port.ReadTimeout = ms |
+| 53 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadReply(port.ReadByte, ms => port.ReadTimeout = ms, port.ReadTimeout, cancellationToken) |
+| 56 | assignment | 값을 대상에 대입합니다: LastReceived = expectsResponse ? response : "" |
+| 56 | conditional-expression | 조건에 따라 결과식을 선택합니다: expectsResponse ? response : "" |
+| 57 | assignment | 값을 대상에 대입합니다: LastError = "" |
+| 58 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetState(EN_COMM_STATE.Online) |
+| 59 | return | 호출자에게 값 또는 제어를 반환합니다: return response; |
+| 61 | catch | 지정 예외를 처리합니다: catch (Exception ex) when (expectsResponse && (ex is TimeoutException or InvalidDataException)) |
+| 63 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetCommandError($"Talon {LastSent}: {ex.Message}") |
+| 64 | assignment | 값을 대상에 대입합니다: LastReceived = "" |
+| 64 | return | 호출자에게 값 또는 제어를 반환합니다: return LastReceived = ""; |
+| 66 | catch | 지정 예외를 처리합니다: catch (Exception ex) when (ex is IOException or TimeoutException or UnauthorizedAccessException or InvalidOperationException) |
 | 68 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CloseSerialPort() |
-| 69 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetError("Talon response timeout.") |
-| 70 | return | 호출자에게 값 또는 제어를 반환합니다: return ""; |
-| 73 | assignment | 값을 대상에 대입합니다: LastError = "" |
-| 74 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetState(EN_COMM_STATE.Online) |
-| 75 | return | 호출자에게 값 또는 제어를 반환합니다: return LastReceived; |
-| 77 | catch | 지정 예외를 처리합니다: catch (Exception ex) when (ex is IOException or UnauthorizedAccessException or InvalidOperationException or ObjectDisposedException or OperationCanceledException) |
-| 79 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CloseSerialPort() |
-| 80 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetError(ex) |
-| 81 | return | 호출자에게 값 또는 제어를 반환합니다: return ""; |
-| 84 | finally | 종료 정리 구간입니다: finally |
-| 86 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SerialLock.Release() |
+| 69 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetError(ex) |
+| 70 | assignment | 값을 대상에 대입합니다: LastReceived = "" |
+| 70 | return | 호출자에게 값 또는 제어를 반환합니다: return LastReceived = ""; |
+| 73 | finally | 종료 정리 구간입니다: finally |
+| 75 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SerialLock.Release() |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
@@ -269,27 +259,185 @@ flowchart TD
  M -->|포함| N0
  N1["L33 if"]
  N0 -->|포함| N1
- N2["L38 if"]
+ N2["L39 if"]
  N0 -->|포함| N2
- N3["L45 try"]
+ N3["L44 try"]
  N0 -->|포함| N3
- N4["L52 if"]
+ N4["L49 if"]
  N3 -->|포함| N4
- N5["L63 catch"]
+ N5["L61 catch"]
  N3 -->|포함| N5
- N6["L66 if"]
- N5 -->|포함| N6
- N7["L77 catch"]
- N3 -->|포함| N7
- N8["L84 finally"]
- N0 -->|포함| N8
+ N6["L66 catch"]
+ N3 -->|포함| N6
+ N7["L73 finally"]
+ N0 -->|포함| N7
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ExpectsResponse` · L90–93
+### MethodDeclaration `ReadReply` · L81–124
 
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:90–93](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L90-L93)
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:81–124](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L81-L124)
+
+| 항목 | 실제 추출 값 |
+| --- | --- |
+| 서명 | string Drilling.Common.Interface.CTalonLaser.ReadReply(System.Func<int>, System.Action<int>, int, System.Threading.CancellationToken) |
+| 접근/수식자 | Internal / internal, static |
+| 반환/값 타입 | string |
+| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:281:ClassDeclaration |
+
+입력 계약:
+
+| 이름 | 타입 | 전달 | 선택/기본값 |
+| --- | --- | --- | --- |
+| readByte | System.Func<int> | None | False /  |
+| setReadTimeout | System.Action<int> | None | False /  |
+| timeoutMs | int | None | False /  |
+| token | System.Threading.CancellationToken | None | False /  |
+
+현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
+
+호출하는 대상과 해석 범위:
+
+| 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
+| --- | --- | --- | --- |
+| 84 | System.Diagnostics.Stopwatch.StartNew | resolved | System.Diagnostics.Stopwatch System.Diagnostics.Stopwatch.StartNew() |
+| 93 | new System.Text.StringBuilder | resolved | System.Text.StringBuilder.StringBuilder() |
+| 99 | Math.Min | resolved | int System.Math.Min(int, int) |
+| 99 | RemainingMs | resolved | int RemainingMs() · Drilling.Common/Interface/Serial/CTalonLaser.cs:85 |
+| 102 | setReadTimeout | resolved · 동적 구현 선택 가능 | void System.Action<int>.Invoke(int) |
+| 107 | readByte | resolved · 동적 구현 선택 가능 | int System.Func<int>.Invoke() |
+| 109 | RemainingMs | resolved | int RemainingMs() · Drilling.Common/Interface/Serial/CTalonLaser.cs:85 |
+| 113 | frame.ToString().Trim | resolved | string string.Trim() |
+| 113 | frame.ToString | resolved · 동적 구현 선택 가능 | string System.Text.StringBuilder.ToString() |
+| 116 | new InvalidDataException | resolved | System.IO.InvalidDataException.InvalidDataException(string?) |
+| 117 | frame.Append | resolved | System.Text.StringBuilder System.Text.StringBuilder.Append(char) |
+| 122 | setReadTimeout | resolved · 동적 구현 선택 가능 | void System.Action<int>.Invoke(int) |
+
+본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
+
+| 원본 행 | 종류 | 주석 해설 |
+| --- | --- | --- |
+| 83 | local-declaration | 지역 변수를 선언합니다: const int cancellationPollMs = 50; |
+| 83 | variable-initializer | 변수의 초기값을 지정합니다: cancellationPollMs = 50 |
+| 84 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: System.Diagnostics.Stopwatch.StartNew() |
+| 84 | local-declaration | 지역 변수를 선언합니다: var timer = System.Diagnostics.Stopwatch.StartNew(); |
+| 84 | variable-initializer | 변수의 초기값을 지정합니다: timer = System.Diagnostics.Stopwatch.StartNew() |
+| 93 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new System.Text.StringBuilder() |
+| 93 | local-declaration | 지역 변수를 선언합니다: var frame = new System.Text.StringBuilder(); |
+| 93 | variable-initializer | 변수의 초기값을 지정합니다: frame = new System.Text.StringBuilder() |
+| 94 | local-declaration | 지역 변수를 선언합니다: int activeTimeout = timeoutMs; |
+| 94 | variable-initializer | 변수의 초기값을 지정합니다: activeTimeout = timeoutMs |
+| 95 | try | 예외 처리 범위입니다: try |
+| 97 | while | 조건을 먼저 확인하며 반복합니다: while (true) |
+| 99 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Min(cancellationPollMs, RemainingMs()) |
+| 99 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: RemainingMs() |
+| 99 | local-declaration | 지역 변수를 선언합니다: int slice = Math.Min(cancellationPollMs, RemainingMs()); |
+| 99 | variable-initializer | 변수의 초기값을 지정합니다: slice = Math.Min(cancellationPollMs, RemainingMs()) |
+| 100 | if | 조건에 따라 분기합니다: if (slice != activeTimeout) |
+| 102 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: setReadTimeout(slice) |
+| 103 | assignment | 값을 대상에 대입합니다: activeTimeout = slice |
+| 106 | local-declaration | 지역 변수를 선언합니다: int b; |
+| 107 | assignment | 값을 대상에 대입합니다: b = readByte() |
+| 107 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: readByte() |
+| 107 | try | 예외 처리 범위입니다: try |
+| 108 | catch | 지정 예외를 처리합니다: catch (TimeoutException) |
+| 108 | continue | 다음 반복으로 진행합니다: continue; |
+| 109 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: RemainingMs() |
+| 110 | if | 조건에 따라 분기합니다: if (b is '\r' or '\n') |
+| 112 | continue | 다음 반복으로 진행합니다: continue; |
+| 112 | if | 조건에 따라 분기합니다: if (frame.Length == 0) |
+| 113 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: frame.ToString().Trim() |
+| 113 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: frame.ToString() |
+| 113 | return | 호출자에게 값 또는 제어를 반환합니다: return frame.ToString().Trim(); |
+| 115 | if | 조건에 따라 분기합니다: if (b < 0x20 &#124;&#124; b > 0x7e &#124;&#124; frame.Length >= 256) |
+| 116 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("Invalid Talon reply.") |
+| 116 | throw | 예외를 발생/전달합니다: throw new InvalidDataException("Invalid Talon reply."); |
+| 117 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: frame.Append((char)b) |
+| 120 | finally | 종료 정리 구간입니다: finally |
+| 122 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: setReadTimeout(timeoutMs) |
+| 122 | if | 조건에 따라 분기합니다: if (activeTimeout != timeoutMs) |
+
+제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
+
+```mermaid
+flowchart TD
+ M["ReadReply"]
+ N0["L95 try"]
+ M -->|포함| N0
+ N1["L97 while"]
+ N0 -->|포함| N1
+ N2["L100 if"]
+ N1 -->|포함| N2
+ N3["L107 try"]
+ N1 -->|포함| N3
+ N4["L108 catch"]
+ N3 -->|포함| N4
+ N5["L110 if"]
+ N1 -->|포함| N5
+ N6["L112 if"]
+ N5 -->|포함| N6
+ N7["L115 if"]
+ N1 -->|포함| N7
+ N8["L120 finally"]
+ N0 -->|포함| N8
+ N9["L122 if"]
+ N8 -->|포함| N9
+```
+
+변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
+
+### LocalFunctionStatement `RemainingMs` · L85–91
+
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:85–91](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L85-L91)
+
+| 항목 | 실제 추출 값 |
+| --- | --- |
+| 서명 | int RemainingMs() |
+| 접근/수식자 | Private /  |
+| 반환/값 타입 | int |
+| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:281:ClassDeclaration |
+
+정적 호출자로 확인된 위치:
+
+| 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
+| --- | --- | --- |
+| [Drilling.Common/Interface/Serial/CTalonLaser.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L99-L99) | RemainingMs | False |
+| [Drilling.Common/Interface/Serial/CTalonLaser.cs:109–109](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L109-L109) | RemainingMs | False |
+
+호출하는 대상과 해석 범위:
+
+| 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
+| --- | --- | --- | --- |
+| 87 | token.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
+| 89 | new TimeoutException | resolved | System.TimeoutException.TimeoutException(string?) |
+
+본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
+
+| 원본 행 | 종류 | 주석 해설 |
+| --- | --- | --- |
+| 87 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested() |
+| 88 | local-declaration | 지역 변수를 선언합니다: var remaining = timeoutMs - timer.ElapsedMilliseconds; |
+| 88 | variable-initializer | 변수의 초기값을 지정합니다: remaining = timeoutMs - timer.ElapsedMilliseconds |
+| 89 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new TimeoutException("Incomplete Talon reply.") |
+| 89 | if | 조건에 따라 분기합니다: if (remaining <= 0) |
+| 89 | throw | 예외를 발생/전달합니다: throw new TimeoutException("Incomplete Talon reply."); |
+| 90 | return | 호출자에게 값 또는 제어를 반환합니다: return (int)remaining; |
+
+제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
+
+```mermaid
+flowchart TD
+ M["RemainingMs"]
+ N0["L89 if"]
+ M -->|포함| N0
+```
+
+변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
+
+### MethodDeclaration `ExpectsResponse` · L126–129
+
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:126–129](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L126-L129)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -308,20 +456,21 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1018–1018](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1018-L1018) | CTalonLaser.ExpectsResponse | False |
-| [Drilling.Common/Interface/Serial/CTalonLaser.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L139-L139) | ExpectsResponse | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:998–998](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CInterfaceManager.cs#L998-L998) | CTalonLaser.ExpectsResponse | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1038–1038](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CInterfaceManager.cs#L1038-L1038) | CTalonLaser.ExpectsResponse | False |
+| [Drilling.Common/Interface/Serial/CTalonLaser.cs:169–169](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L169-L169) | ExpectsResponse | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 92 | return | 호출자에게 값 또는 제어를 반환합니다: return command >= EN_TALON_COMMAND.GetDiodeCurrent && command <= EN_TALON_COMMAND.RequestStatusCode; |
+| 128 | return | 호출자에게 값 또는 제어를 반환합니다: return command >= EN_TALON_COMMAND.GetDiodeCurrent && command <= EN_TALON_COMMAND.RequestStatusCode; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `Build` · L95–129
+### MethodDeclaration `Build` · L131–165
 
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:95–129](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L95-L129)
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:131–165](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L131-L165)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -341,80 +490,38 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:977–977](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L977-L977) | CTalonLaser.Build | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:974–974](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CInterfaceManager.cs#L974-L974) | CTalonLaser.Build | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1100–1100](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CInterfaceManager.cs#L1100-L1100) | CTalonLaser.Build | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 99 | parameter.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
+| 135 | parameter.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 97 | return | 호출자에게 값 또는 제어를 반환합니다: return command switch { EN_TALON_COMMAND.SetDiodeCurrent => $"C1:{parameter.ToString("F2", CultureInfo.InvariantCulture)}", EN_TALON_COMMAND.SetQsw => $"Q:{(int)parameter}", EN_TALON_COMMAND.SetEprf => $"EPRF:{(int)parameter}", EN |
-| 97 | switch-expression | 값별 결과식을 선택합니다: command switch { EN_TALON_COMMAND.SetDiodeCurrent => $"C1:{parameter.ToString("F2", CultureInfo.InvariantCulture)}", EN_TALON_COMMAND.SetQsw => $"Q:{(int)parameter}", EN_TALON_COMMAND.SetEprf => $"EPRF:{(int)parameter}", EN_TALON_ |
-| 99 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: parameter.ToString("F2", CultureInfo.InvariantCulture) |
-| 102 | conditional-expression | 조건에 따라 결과식을 선택합니다: parameter > 0 ? "ON" : "OFF" |
+| 133 | return | 호출자에게 값 또는 제어를 반환합니다: return command switch { EN_TALON_COMMAND.SetDiodeCurrent => $"C1:{parameter.ToString("F2", CultureInfo.InvariantCulture)}", EN_TALON_COMMAND.SetQsw => $"Q:{(int)parameter}", EN_TALON_COMMAND.SetEprf => $"EPRF:{(int)parameter}", EN |
+| 133 | switch-expression | 값별 결과식을 선택합니다: command switch { EN_TALON_COMMAND.SetDiodeCurrent => $"C1:{parameter.ToString("F2", CultureInfo.InvariantCulture)}", EN_TALON_COMMAND.SetQsw => $"Q:{(int)parameter}", EN_TALON_COMMAND.SetEprf => $"EPRF:{(int)parameter}", EN_TALON_ |
+| 135 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: parameter.ToString("F2", CultureInfo.InvariantCulture) |
+| 138 | conditional-expression | 조건에 따라 결과식을 선택합니다: parameter > 0 ? "ON" : "OFF" |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["Build"]
- N0["L97 switch-expression"]
+ N0["L133 switch-expression"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `IsValidResponse` · L131–134
+### MethodDeclaration `Apply` · L167–296
 
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:131–134](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L131-L134)
-
-| 항목 | 실제 추출 값 |
-| --- | --- |
-| 서명 | bool Drilling.Common.Interface.CTalonLaser.IsValidResponse(string) |
-| 접근/수식자 | Public / public, static |
-| 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:281:ClassDeclaration |
-
-입력 계약:
-
-| 이름 | 타입 | 전달 | 선택/기본값 |
-| --- | --- | --- | --- |
-| response | string | None | False /  |
-
-정적 호출자로 확인된 위치:
-
-| 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
-| --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1020–1020](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1020-L1020) | CTalonLaser.IsValidResponse | False |
-| [Drilling.Common/Interface/Serial/CTalonLaser.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L139-L139) | IsValidResponse | False |
-
-호출하는 대상과 해석 범위:
-
-| 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
-| --- | --- | --- | --- |
-| 133 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
-| 133 | response.Trim().Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 133 | response.Trim | resolved | string string.Trim() |
-
-본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
-
-| 원본 행 | 종류 | 주석 해설 |
-| --- | --- | --- |
-| 133 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(response) |
-| 133 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: response.Trim().Equals("ERR", StringComparison.OrdinalIgnoreCase) |
-| 133 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: response.Trim() |
-| 133 | return | 호출자에게 값 또는 제어를 반환합니다: return !string.IsNullOrWhiteSpace(response) && !response.Trim().Equals("ERR", StringComparison.OrdinalIgnoreCase); |
-
-변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
-
-### MethodDeclaration `Apply` · L136–263
-
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:136–263](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L136-L263)
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:167–296](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L167-L296)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -437,118 +544,124 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:956–956](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L956-L956) | CTalonLaser.Apply | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:991–991](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L991-L991) | CTalonLaser.Apply | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1031–1031](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CInterfaceManager.cs#L1031-L1031) | CTalonLaser.Apply | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:953–953](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CInterfaceManager.cs#L953-L953) | CTalonLaser.Apply | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:988–988](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CInterfaceManager.cs#L988-L988) | CTalonLaser.Apply | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1045–1045](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CInterfaceManager.cs#L1045-L1045) | CTalonLaser.Apply | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 138 | CreateSimulationResponse | resolved | string Drilling.Common.Interface.CTalonLaser.CreateSimulationResponse(Drilling.Common.Interface.EN_TALON_COMMAND, double, Drilling.Common.Interface.ST_TALON_STATUS) · Drilling.Common/Interface/Serial/CTalonLaser.cs:265 |
-| 138 | response.Trim | resolved | string string.Trim() |
-| 139 | ExpectsResponse | resolved | bool Drilling.Common.Interface.CTalonLaser.ExpectsResponse(Drilling.Common.Interface.EN_TALON_COMMAND) · Drilling.Common/Interface/Serial/CTalonLaser.cs:90 |
-| 139 | IsValidResponse | resolved | bool Drilling.Common.Interface.CTalonLaser.IsValidResponse(string) · Drilling.Common/Interface/Serial/CTalonLaser.cs:131 |
-| 183 | Math.Max | resolved | double System.Math.Max(double, double) |
-| 195 | ReadDouble | resolved | double Drilling.Common.Interface.CTalonLaser.ReadDouble(string) · Drilling.Common/Interface/Serial/CTalonLaser.cs:291 |
-| 199 | ReadInt | resolved | int Drilling.Common.Interface.CTalonLaser.ReadInt(string) · Drilling.Common/Interface/Serial/CTalonLaser.cs:297 |
-| 203 | ReadInt | resolved | int Drilling.Common.Interface.CTalonLaser.ReadInt(string) · Drilling.Common/Interface/Serial/CTalonLaser.cs:297 |
-| 207 | ReadDouble | resolved | double Drilling.Common.Interface.CTalonLaser.ReadDouble(string) · Drilling.Common/Interface/Serial/CTalonLaser.cs:291 |
-| 211 | ReadDouble | resolved | double Drilling.Common.Interface.CTalonLaser.ReadDouble(string) · Drilling.Common/Interface/Serial/CTalonLaser.cs:291 |
-| 215 | ReadDouble | resolved | double Drilling.Common.Interface.CTalonLaser.ReadDouble(string) · Drilling.Common/Interface/Serial/CTalonLaser.cs:291 |
-| 219 | ReadDouble | resolved | double Drilling.Common.Interface.CTalonLaser.ReadDouble(string) · Drilling.Common/Interface/Serial/CTalonLaser.cs:291 |
-| 223 | ReadBool | resolved | bool Drilling.Common.Interface.CTalonLaser.ReadBool(string) · Drilling.Common/Interface/Serial/CTalonLaser.cs:302 |
-| 227 | ReadBool | resolved | bool Drilling.Common.Interface.CTalonLaser.ReadBool(string) · Drilling.Common/Interface/Serial/CTalonLaser.cs:302 |
-| 231 | Math.Max | resolved | int System.Math.Max(int, int) |
-| 231 | ReadInt | resolved | int Drilling.Common.Interface.CTalonLaser.ReadInt(string) · Drilling.Common/Interface/Serial/CTalonLaser.cs:297 |
-| 235 | ReadDouble | resolved | double Drilling.Common.Interface.CTalonLaser.ReadDouble(string) · Drilling.Common/Interface/Serial/CTalonLaser.cs:291 |
-| 239 | ReadInt | resolved | int Drilling.Common.Interface.CTalonLaser.ReadInt(string) · Drilling.Common/Interface/Serial/CTalonLaser.cs:297 |
-| 243 | ReadDouble | resolved | double Drilling.Common.Interface.CTalonLaser.ReadDouble(string) · Drilling.Common/Interface/Serial/CTalonLaser.cs:291 |
-| 247 | ReadInt | resolved | int Drilling.Common.Interface.CTalonLaser.ReadInt(string) · Drilling.Common/Interface/Serial/CTalonLaser.cs:297 |
-| 251 | ReadLaserEmission | resolved | bool Drilling.Common.Interface.CTalonLaser.ReadLaserEmission(string) · Drilling.Common/Interface/Serial/CTalonLaser.cs:308 |
-| 259 | ReadInt | resolved | int Drilling.Common.Interface.CTalonLaser.ReadInt(string) · Drilling.Common/Interface/Serial/CTalonLaser.cs:297 |
+| 169 | ExpectsResponse | resolved | bool Drilling.Common.Interface.CTalonLaser.ExpectsResponse(Drilling.Common.Interface.EN_TALON_COMMAND) · Drilling.Common/Interface/Serial/CTalonLaser.cs:126 |
+| 176 | CreateSimulationResponse | resolved | string Drilling.Common.Interface.CTalonLaser.CreateSimulationResponse(Drilling.Common.Interface.EN_TALON_COMMAND, double, Drilling.Common.Interface.ST_TALON_STATUS) · Drilling.Common/Interface/Serial/CTalonLaser.cs:298 |
+| 176 | response.Trim | resolved | string string.Trim() |
+| 177 | IsValidReply | resolved | bool Drilling.Common.Interface.CTalonLaser.IsValidReply(Drilling.Common.Interface.EN_TALON_COMMAND, string) · Drilling.Common/Interface/Serial/CTalonLaser.cs:324 |
+| 216 | Math.Max | resolved | double System.Math.Max(double, double) |
+| 228 | ReadDouble | resolved | double Drilling.Common.Interface.CTalonLaser.ReadDouble(string) · Drilling.Common/Interface/Serial/CTalonLaser.cs:356 |
+| 232 | ReadInt | resolved | int Drilling.Common.Interface.CTalonLaser.ReadInt(string) · Drilling.Common/Interface/Serial/CTalonLaser.cs:357 |
+| 236 | ReadDouble | resolved | double Drilling.Common.Interface.CTalonLaser.ReadDouble(string) · Drilling.Common/Interface/Serial/CTalonLaser.cs:356 |
+| 240 | ReadDouble | resolved | double Drilling.Common.Interface.CTalonLaser.ReadDouble(string) · Drilling.Common/Interface/Serial/CTalonLaser.cs:356 |
+| 244 | ReadDouble | resolved | double Drilling.Common.Interface.CTalonLaser.ReadDouble(string) · Drilling.Common/Interface/Serial/CTalonLaser.cs:356 |
+| 248 | ReadDouble | resolved | double Drilling.Common.Interface.CTalonLaser.ReadDouble(string) · Drilling.Common/Interface/Serial/CTalonLaser.cs:356 |
+| 252 | ReadDouble | resolved | double Drilling.Common.Interface.CTalonLaser.ReadDouble(string) · Drilling.Common/Interface/Serial/CTalonLaser.cs:356 |
+| 256 | ReadBool | resolved | bool Drilling.Common.Interface.CTalonLaser.ReadBool(string) · Drilling.Common/Interface/Serial/CTalonLaser.cs:358 |
+| 260 | ReadBool | resolved | bool Drilling.Common.Interface.CTalonLaser.ReadBool(string) · Drilling.Common/Interface/Serial/CTalonLaser.cs:358 |
+| 264 | Math.Max | resolved | int System.Math.Max(int, int) |
+| 264 | ReadInt | resolved | int Drilling.Common.Interface.CTalonLaser.ReadInt(string) · Drilling.Common/Interface/Serial/CTalonLaser.cs:357 |
+| 268 | ReadDouble | resolved | double Drilling.Common.Interface.CTalonLaser.ReadDouble(string) · Drilling.Common/Interface/Serial/CTalonLaser.cs:356 |
+| 272 | ReadInt | resolved | int Drilling.Common.Interface.CTalonLaser.ReadInt(string) · Drilling.Common/Interface/Serial/CTalonLaser.cs:357 |
+| 276 | ReadDouble | resolved | double Drilling.Common.Interface.CTalonLaser.ReadDouble(string) · Drilling.Common/Interface/Serial/CTalonLaser.cs:356 |
+| 280 | ReadInt | resolved | int Drilling.Common.Interface.CTalonLaser.ReadInt(string) · Drilling.Common/Interface/Serial/CTalonLaser.cs:357 |
+| 292 | ReadInt | resolved | int Drilling.Common.Interface.CTalonLaser.ReadInt(string) · Drilling.Common/Interface/Serial/CTalonLaser.cs:357 |
+| 292 | value.Split | resolved | string[] string.Split(params System.ReadOnlySpan<char>) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 138 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateSimulationResponse(command, parameter, current) |
-| 138 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: response.Trim() |
-| 138 | conditional-expression | 조건에 따라 결과식을 선택합니다: simulation ? CreateSimulationResponse(command, parameter, current) : response.Trim() |
-| 138 | local-declaration | 지역 변수를 선언합니다: var value = simulation ? CreateSimulationResponse(command, parameter, current) : response.Trim(); |
-| 138 | variable-initializer | 변수의 초기값을 지정합니다: value = simulation ? CreateSimulationResponse(command, parameter, current) : response.Trim() |
-| 139 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExpectsResponse(command) |
-| 139 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsValidResponse(value) |
-| 139 | if | 조건에 따라 분기합니다: if (!simulation && ExpectsResponse(command) && !IsValidResponse(value)) |
-| 141 | return | 호출자에게 값 또는 제어를 반환합니다: return current with { LastError = EN_TALON_ERROR.InvalidResponse }; |
-| 143 | assignment | 값을 대상에 대입합니다: LastError = EN_TALON_ERROR.InvalidResponse |
-| 147 | local-declaration | 지역 변수를 선언합니다: var ok = current with { LastError = EN_TALON_ERROR.Ok }; |
-| 147 | variable-initializer | 변수의 초기값을 지정합니다: ok = current with { LastError = EN_TALON_ERROR.Ok } |
-| 149 | assignment | 값을 대상에 대입합니다: LastError = EN_TALON_ERROR.Ok |
-| 151 | return | 호출자에게 값 또는 제어를 반환합니다: return command switch { EN_TALON_COMMAND.SetDiodeCurrent => ok with { DiodeCurrent = parameter }, EN_TALON_COMMAND.SetQsw => ok with { Qsw = (int)parameter }, EN_TALON_COMMAND.SetEprf => ok with { Eprf = (int)parameter }, EN_TALON |
-| 151 | switch-expression | 값별 결과식을 선택합니다: command switch { EN_TALON_COMMAND.SetDiodeCurrent => ok with { DiodeCurrent = parameter }, EN_TALON_COMMAND.SetQsw => ok with { Qsw = (int)parameter }, EN_TALON_COMMAND.SetEprf => ok with { Eprf = (int)parameter }, EN_TALON_COMMAN |
-| 155 | assignment | 값을 대상에 대입합니다: DiodeCurrent = parameter |
-| 159 | assignment | 값을 대상에 대입합니다: Qsw = (int)parameter |
-| 163 | assignment | 값을 대상에 대입합니다: Eprf = (int)parameter |
-| 167 | assignment | 값을 대상에 대입합니다: LaserOn = parameter > 0 |
-| 171 | assignment | 값을 대상에 대입합니다: ShutterOpen = parameter > 0 |
-| 175 | assignment | 값을 대상에 대입합니다: GateOpen = parameter > 0 |
-| 179 | assignment | 값을 대상에 대입합니다: ExtGateEnable = parameter > 0 |
-| 183 | assignment | 값을 대상에 대입합니다: ShgReadBackCount = (uint)Math.Max(0, parameter) |
-| 183 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(0, parameter) |
-| 187 | assignment | 값을 대상에 대입합니다: ShgAutoTuneActive = parameter > 0 |
-| 191 | assignment | 값을 대상에 대입합니다: QMode = (int)parameter |
-| 195 | assignment | 값을 대상에 대입합니다: DiodeCurrent = ReadDouble(value) |
-| 195 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(value) |
-| 199 | assignment | 값을 대상에 대입합니다: Qsw = ReadInt(value) |
-| 199 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(value) |
-| 203 | assignment | 값을 대상에 대입합니다: Eprf = ReadInt(value) |
-| 203 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(value) |
-| 207 | assignment | 값을 대상에 대입합니다: DiodeTemp = ReadDouble(value) |
-| 207 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(value) |
-| 211 | assignment | 값을 대상에 대입합니다: TowerTemp = ReadDouble(value) |
-| 211 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(value) |
-| 215 | assignment | 값을 대상에 대입합니다: OutputPower = ReadDouble(value) |
-| 215 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(value) |
-| 219 | assignment | 값을 대상에 대입합니다: ShutterOpen = ReadDouble(value) > 0.5 |
-| 219 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(value) |
-| 223 | assignment | 값을 대상에 대입합니다: GateOpen = ReadBool(value) |
-| 223 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadBool(value) |
-| 227 | assignment | 값을 대상에 대입합니다: ExtGateEnable = ReadBool(value) |
-| 227 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadBool(value) |
-| 231 | assignment | 값을 대상에 대입합니다: ShgReadBackCount = (uint)Math.Max(0, ReadInt(value)) |
-| 231 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(0, ReadInt(value)) |
-| 231 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(value) |
-| 235 | assignment | 값을 대상에 대입합니다: ShgAutoTuneActive = ReadDouble(value) > 0.5 |
-| 235 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(value) |
-| 239 | assignment | 값을 대상에 대입합니다: ThgSpot = ReadInt(value) |
-| 239 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(value) |
-| 243 | assignment | 값을 대상에 대입합니다: ThgHour = ReadDouble(value) |
-| 243 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(value) |
-| 247 | assignment | 값을 대상에 대입합니다: QMode = ReadInt(value) |
-| 247 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(value) |
-| 251 | assignment | 값을 대상에 대입합니다: LaserOn = ReadLaserEmission(value) |
-| 251 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadLaserEmission(value) |
-| 255 | assignment | 값을 대상에 대입합니다: StatusMessage = value |
-| 259 | assignment | 값을 대상에 대입합니다: StatusCode = ReadInt(value) |
-| 259 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(value) |
+| 169 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExpectsResponse(command) |
+| 169 | if | 조건에 따라 분기합니다: if (!simulation && !ExpectsResponse(command)) |
+| 173 | assignment | 값을 대상에 대입합니다: LastError = EN_TALON_ERROR.InvalidResponse |
+| 173 | conditional-expression | 조건에 따라 결과식을 선택합니다: response == "OK" ? current : current with { LastError = EN_TALON_ERROR.InvalidResponse } |
+| 173 | return | 호출자에게 값 또는 제어를 반환합니다: return response == "OK" ? current : current with { LastError = EN_TALON_ERROR.InvalidResponse }; |
+| 176 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateSimulationResponse(command, parameter, current) |
+| 176 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: response.Trim() |
+| 176 | conditional-expression | 조건에 따라 결과식을 선택합니다: simulation ? CreateSimulationResponse(command, parameter, current) : response.Trim() |
+| 176 | local-declaration | 지역 변수를 선언합니다: var value = simulation ? CreateSimulationResponse(command, parameter, current) : response.Trim(); |
+| 176 | variable-initializer | 변수의 초기값을 지정합니다: value = simulation ? CreateSimulationResponse(command, parameter, current) : response.Trim() |
+| 177 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsValidReply(command, value) |
+| 177 | if | 조건에 따라 분기합니다: if (!simulation && !IsValidReply(command, value)) |
+| 178 | assignment | 값을 대상에 대입합니다: LastError = EN_TALON_ERROR.InvalidResponse |
+| 178 | return | 호출자에게 값 또는 제어를 반환합니다: return current with { LastError = EN_TALON_ERROR.InvalidResponse }; |
+| 180 | local-declaration | 지역 변수를 선언합니다: var ok = current with { LastError = EN_TALON_ERROR.Ok }; |
+| 180 | variable-initializer | 변수의 초기값을 지정합니다: ok = current with { LastError = EN_TALON_ERROR.Ok } |
+| 182 | assignment | 값을 대상에 대입합니다: LastError = EN_TALON_ERROR.Ok |
+| 184 | return | 호출자에게 값 또는 제어를 반환합니다: return command switch { EN_TALON_COMMAND.SetDiodeCurrent => ok with { DiodeCurrent = parameter }, EN_TALON_COMMAND.SetQsw => ok with { Qsw = (int)parameter }, EN_TALON_COMMAND.SetEprf => ok with { Eprf = (int)parameter }, EN_TALON |
+| 184 | switch-expression | 값별 결과식을 선택합니다: command switch { EN_TALON_COMMAND.SetDiodeCurrent => ok with { DiodeCurrent = parameter }, EN_TALON_COMMAND.SetQsw => ok with { Qsw = (int)parameter }, EN_TALON_COMMAND.SetEprf => ok with { Eprf = (int)parameter }, EN_TALON_COMMAN |
+| 188 | assignment | 값을 대상에 대입합니다: DiodeCurrent = parameter |
+| 192 | assignment | 값을 대상에 대입합니다: Qsw = (int)parameter |
+| 196 | assignment | 값을 대상에 대입합니다: Eprf = (int)parameter |
+| 200 | assignment | 값을 대상에 대입합니다: LaserOn = parameter > 0 |
+| 204 | assignment | 값을 대상에 대입합니다: ShutterOpen = parameter > 0 |
+| 208 | assignment | 값을 대상에 대입합니다: GateOpen = parameter > 0 |
+| 212 | assignment | 값을 대상에 대입합니다: ExtGateEnable = parameter > 0 |
+| 216 | assignment | 값을 대상에 대입합니다: ShgReadBackCount = (uint)Math.Max(0, parameter) |
+| 216 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(0, parameter) |
+| 220 | assignment | 값을 대상에 대입합니다: ShgAutoTuneActive = parameter > 0 |
+| 224 | assignment | 값을 대상에 대입합니다: QMode = (int)parameter |
+| 228 | assignment | 값을 대상에 대입합니다: DiodeCurrent = ReadDouble(value) |
+| 228 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(value) |
+| 232 | assignment | 값을 대상에 대입합니다: Qsw = ReadInt(value) |
+| 232 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(value) |
+| 236 | assignment | 값을 대상에 대입합니다: Eprf = ReadDouble(value) |
+| 236 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(value) |
+| 240 | assignment | 값을 대상에 대입합니다: DiodeTemp = ReadDouble(value) |
+| 240 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(value) |
+| 244 | assignment | 값을 대상에 대입합니다: TowerTemp = ReadDouble(value) |
+| 244 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(value) |
+| 248 | assignment | 값을 대상에 대입합니다: OutputPower = ReadDouble(value) |
+| 248 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(value) |
+| 252 | assignment | 값을 대상에 대입합니다: ShutterOpen = ReadDouble(value) > 0.5 |
+| 252 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(value) |
+| 256 | assignment | 값을 대상에 대입합니다: GateOpen = ReadBool(value) |
+| 256 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadBool(value) |
+| 260 | assignment | 값을 대상에 대입합니다: ExtGateEnable = ReadBool(value) |
+| 260 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadBool(value) |
+| 264 | assignment | 값을 대상에 대입합니다: ShgReadBackCount = (uint)Math.Max(0, ReadInt(value)) |
+| 264 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(0, ReadInt(value)) |
+| 264 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(value) |
+| 268 | assignment | 값을 대상에 대입합니다: ShgAutoTuneActive = ReadDouble(value) > 0.5 |
+| 268 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(value) |
+| 272 | assignment | 값을 대상에 대입합니다: ThgSpot = ReadInt(value) |
+| 272 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(value) |
+| 276 | assignment | 값을 대상에 대입합니다: ThgHour = ReadDouble(value) |
+| 276 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(value) |
+| 280 | assignment | 값을 대상에 대입합니다: QMode = ReadInt(value) |
+| 280 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(value) |
+| 284 | assignment | 값을 대상에 대입합니다: LaserOn = value == "1" |
+| 288 | assignment | 값을 대상에 대입합니다: StatusMessage = value |
+| 292 | assignment | 값을 대상에 대입합니다: StatusCode = ReadInt(value.Split(';', ',')[0]) |
+| 292 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(value.Split(';', ',')[0]) |
+| 292 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Split(';', ',') |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["Apply"]
- N0["L139 if"]
+ N0["L169 if"]
  M -->|포함| N0
- N1["L151 switch-expression"]
+ N1["L177 if"]
  M -->|포함| N1
+ N2["L184 switch-expression"]
+ M -->|포함| N2
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `CreateSimulationResponse` · L265–289
+### MethodDeclaration `CreateSimulationResponse` · L298–322
 
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:265–289](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L265-L289)
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:298–322](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L298-L322)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -569,65 +682,155 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Serial/CTalonLaser.cs:138–138](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L138-L138) | CreateSimulationResponse | False |
+| [Drilling.Common/Interface/Serial/CTalonLaser.cs:176–176](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L176-L176) | CreateSimulationResponse | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 269 | current.DiodeCurrent.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
-| 270 | current.Qsw.ToString | resolved | string int.ToString(System.IFormatProvider?) |
-| 271 | current.Eprf.ToString | resolved | string int.ToString(System.IFormatProvider?) |
-| 272 | (current.DiodeTemp <= 0 ? 24.6 : current.DiodeTemp).ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
-| 273 | (current.TowerTemp <= 0 ? 24.2 : current.TowerTemp).ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
-| 274 | current.OutputPower.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
-| 278 | current.ShgReadBackCount.ToString | resolved | string uint.ToString(System.IFormatProvider?) |
-| 280 | current.ThgSpot.ToString | resolved | string int.ToString(System.IFormatProvider?) |
-| 281 | current.ThgHour.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
-| 282 | current.QMode.ToString | resolved | string int.ToString(System.IFormatProvider?) |
-| 285 | current.StatusCode.ToString | resolved | string int.ToString(System.IFormatProvider?) |
+| 302 | current.DiodeCurrent.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
+| 303 | current.Qsw.ToString | resolved | string int.ToString(System.IFormatProvider?) |
+| 304 | current.Eprf.ToString | resolved | string double.ToString(System.IFormatProvider?) |
+| 305 | (current.DiodeTemp <= 0 ? 24.6 : current.DiodeTemp).ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
+| 306 | (current.TowerTemp <= 0 ? 24.2 : current.TowerTemp).ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
+| 307 | current.OutputPower.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
+| 311 | current.ShgReadBackCount.ToString | resolved | string uint.ToString(System.IFormatProvider?) |
+| 313 | current.ThgSpot.ToString | resolved | string int.ToString(System.IFormatProvider?) |
+| 314 | current.ThgHour.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
+| 315 | current.QMode.ToString | resolved | string int.ToString(System.IFormatProvider?) |
+| 318 | current.StatusCode.ToString | resolved | string int.ToString(System.IFormatProvider?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 267 | return | 호출자에게 값 또는 제어를 반환합니다: return command switch { EN_TALON_COMMAND.GetDiodeCurrent => current.DiodeCurrent.ToString("F2", CultureInfo.InvariantCulture), EN_TALON_COMMAND.GetQsw => current.Qsw.ToString(CultureInfo.InvariantCulture), EN_TALON_COMMAND.GetEprf |
-| 267 | switch-expression | 값별 결과식을 선택합니다: command switch { EN_TALON_COMMAND.GetDiodeCurrent => current.DiodeCurrent.ToString("F2", CultureInfo.InvariantCulture), EN_TALON_COMMAND.GetQsw => current.Qsw.ToString(CultureInfo.InvariantCulture), EN_TALON_COMMAND.GetEprf => cur |
-| 269 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: current.DiodeCurrent.ToString("F2", CultureInfo.InvariantCulture) |
-| 270 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: current.Qsw.ToString(CultureInfo.InvariantCulture) |
-| 271 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: current.Eprf.ToString(CultureInfo.InvariantCulture) |
-| 272 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: (current.DiodeTemp <= 0 ? 24.6 : current.DiodeTemp).ToString("F1", CultureInfo.InvariantCulture) |
-| 272 | conditional-expression | 조건에 따라 결과식을 선택합니다: current.DiodeTemp <= 0 ? 24.6 : current.DiodeTemp |
-| 273 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: (current.TowerTemp <= 0 ? 24.2 : current.TowerTemp).ToString("F1", CultureInfo.InvariantCulture) |
-| 273 | conditional-expression | 조건에 따라 결과식을 선택합니다: current.TowerTemp <= 0 ? 24.2 : current.TowerTemp |
-| 274 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: current.OutputPower.ToString("F3", CultureInfo.InvariantCulture) |
-| 275 | conditional-expression | 조건에 따라 결과식을 선택합니다: current.ShutterOpen ? "1" : "0" |
-| 276 | conditional-expression | 조건에 따라 결과식을 선택합니다: current.GateOpen ? "1" : "0" |
-| 277 | conditional-expression | 조건에 따라 결과식을 선택합니다: current.ExtGateEnable ? "1" : "0" |
-| 278 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: current.ShgReadBackCount.ToString(CultureInfo.InvariantCulture) |
-| 279 | conditional-expression | 조건에 따라 결과식을 선택합니다: current.ShgAutoTuneActive ? "1" : "0" |
-| 280 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: current.ThgSpot.ToString(CultureInfo.InvariantCulture) |
-| 281 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: current.ThgHour.ToString("F1", CultureInfo.InvariantCulture) |
-| 282 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: current.QMode.ToString(CultureInfo.InvariantCulture) |
-| 283 | conditional-expression | 조건에 따라 결과식을 선택합니다: current.LaserOn ? "1" : "0" |
-| 284 | conditional-expression | 조건에 따라 결과식을 선택합니다: current.LaserOn ? "Emission" : "Standby" |
-| 285 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: current.StatusCode.ToString(CultureInfo.InvariantCulture) |
-| 286 | conditional-expression | 조건에 따라 결과식을 선택합니다: parameter > 0 ? "Emission" : "Standby" |
+| 300 | return | 호출자에게 값 또는 제어를 반환합니다: return command switch { EN_TALON_COMMAND.GetDiodeCurrent => current.DiodeCurrent.ToString("F2", CultureInfo.InvariantCulture), EN_TALON_COMMAND.GetQsw => current.Qsw.ToString(CultureInfo.InvariantCulture), EN_TALON_COMMAND.GetEprf |
+| 300 | switch-expression | 값별 결과식을 선택합니다: command switch { EN_TALON_COMMAND.GetDiodeCurrent => current.DiodeCurrent.ToString("F2", CultureInfo.InvariantCulture), EN_TALON_COMMAND.GetQsw => current.Qsw.ToString(CultureInfo.InvariantCulture), EN_TALON_COMMAND.GetEprf => cur |
+| 302 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: current.DiodeCurrent.ToString("F2", CultureInfo.InvariantCulture) |
+| 303 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: current.Qsw.ToString(CultureInfo.InvariantCulture) |
+| 304 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: current.Eprf.ToString(CultureInfo.InvariantCulture) |
+| 305 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: (current.DiodeTemp <= 0 ? 24.6 : current.DiodeTemp).ToString("F1", CultureInfo.InvariantCulture) |
+| 305 | conditional-expression | 조건에 따라 결과식을 선택합니다: current.DiodeTemp <= 0 ? 24.6 : current.DiodeTemp |
+| 306 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: (current.TowerTemp <= 0 ? 24.2 : current.TowerTemp).ToString("F1", CultureInfo.InvariantCulture) |
+| 306 | conditional-expression | 조건에 따라 결과식을 선택합니다: current.TowerTemp <= 0 ? 24.2 : current.TowerTemp |
+| 307 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: current.OutputPower.ToString("F3", CultureInfo.InvariantCulture) |
+| 308 | conditional-expression | 조건에 따라 결과식을 선택합니다: current.ShutterOpen ? "1" : "0" |
+| 309 | conditional-expression | 조건에 따라 결과식을 선택합니다: current.GateOpen ? "1" : "0" |
+| 310 | conditional-expression | 조건에 따라 결과식을 선택합니다: current.ExtGateEnable ? "1" : "0" |
+| 311 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: current.ShgReadBackCount.ToString(CultureInfo.InvariantCulture) |
+| 312 | conditional-expression | 조건에 따라 결과식을 선택합니다: current.ShgAutoTuneActive ? "1" : "0" |
+| 313 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: current.ThgSpot.ToString(CultureInfo.InvariantCulture) |
+| 314 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: current.ThgHour.ToString("F1", CultureInfo.InvariantCulture) |
+| 315 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: current.QMode.ToString(CultureInfo.InvariantCulture) |
+| 316 | conditional-expression | 조건에 따라 결과식을 선택합니다: current.LaserOn ? "1" : "0" |
+| 317 | conditional-expression | 조건에 따라 결과식을 선택합니다: current.LaserOn ? "Emission" : "Standby" |
+| 318 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: current.StatusCode.ToString(CultureInfo.InvariantCulture) |
+| 319 | conditional-expression | 조건에 따라 결과식을 선택합니다: parameter > 0 ? "Emission" : "Standby" |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["CreateSimulationResponse"]
- N0["L267 switch-expression"]
+ N0["L300 switch-expression"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ReadDouble` · L291–295
+### MethodDeclaration `IsValidReply` · L324–354
 
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:291–295](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L291-L295)
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:324–354](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L324-L354)
+
+| 항목 | 실제 추출 값 |
+| --- | --- |
+| 서명 | bool Drilling.Common.Interface.CTalonLaser.IsValidReply(Drilling.Common.Interface.EN_TALON_COMMAND, string) |
+| 접근/수식자 | Private / private, static |
+| 반환/값 타입 | bool |
+| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:281:ClassDeclaration |
+
+입력 계약:
+
+| 이름 | 타입 | 전달 | 선택/기본값 |
+| --- | --- | --- | --- |
+| command | Drilling.Common.Interface.EN_TALON_COMMAND | None | False /  |
+| value | string | None | False /  |
+
+정적 호출자로 확인된 위치:
+
+| 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
+| --- | --- | --- |
+| [Drilling.Common/Interface/Serial/CTalonLaser.cs:177–177](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L177-L177) | IsValidReply | False |
+
+호출하는 대상과 해석 범위:
+
+| 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
+| --- | --- | --- | --- |
+| 326 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
+| 326 | value.StartsWith | resolved | bool string.StartsWith(string, System.StringComparison) |
+| 332 | char.IsAsciiLetter | resolved | bool char.IsAsciiLetter(char) |
+| 332 | value.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 334 | int.TryParse | resolved | bool int.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out int) |
+| 334 | value.Split | resolved | string[] string.Split(params System.ReadOnlySpan<char>) |
+| 336 | value.ToUpperInvariant | resolved | string string.ToUpperInvariant() |
+| 343 | double.TryParse | resolved | bool double.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out double) |
+| 344 | double.IsFinite | resolved | bool double.IsFinite(double) |
+| 350 | Math.Truncate | resolved | double System.Math.Truncate(double) |
+
+본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
+
+| 원본 행 | 종류 | 주석 해설 |
+| --- | --- | --- |
+| 326 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(value) |
+| 326 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.StartsWith("ERR", StringComparison.OrdinalIgnoreCase) |
+| 326 | if | 조건에 따라 분기합니다: if (string.IsNullOrWhiteSpace(value) &#124;&#124; value.StartsWith("ERR", StringComparison.OrdinalIgnoreCase)) |
+| 327 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
+| 329 | switch | 값에 따라 분기합니다: switch (command) |
+| 331 | case | 분기값/패턴의 구간입니다: case EN_TALON_COMMAND.RequestStatusString: |
+| 332 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: char.IsAsciiLetter(value[0]) |
+| 332 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Equals("OK", StringComparison.OrdinalIgnoreCase) |
+| 332 | return | 호출자에게 값 또는 제어를 반환합니다: return char.IsAsciiLetter(value[0]) && !value.Equals("OK", StringComparison.OrdinalIgnoreCase); |
+| 333 | case | 분기값/패턴의 구간입니다: case EN_TALON_COMMAND.RequestStatusCode: |
+| 334 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: int.TryParse(value.Split(';', ',')[0], NumberStyles.None, CultureInfo.InvariantCulture, out _) |
+| 334 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Split(';', ',') |
+| 334 | return | 호출자에게 값 또는 제어를 반환합니다: return int.TryParse(value.Split(';', ',')[0], NumberStyles.None, CultureInfo.InvariantCulture, out _); |
+| 335 | case | 분기값/패턴의 구간입니다: case EN_TALON_COMMAND.GetGateOpenClose: |
+| 336 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.ToUpperInvariant() |
+| 336 | return | 호출자에게 값 또는 제어를 반환합니다: return value.ToUpperInvariant() is "OPEN" or "CLOSED" or "CLOSE" or "1" or "0"; |
+| 337 | case | 분기값/패턴의 구간입니다: case EN_TALON_COMMAND.GetLaserOnOff: |
+| 338 | case | 분기값/패턴의 구간입니다: case EN_TALON_COMMAND.GetShutterOpenClose: |
+| 339 | case | 분기값/패턴의 구간입니다: case EN_TALON_COMMAND.GetExtGateEnableDisable: |
+| 340 | case | 분기값/패턴의 구간입니다: case EN_TALON_COMMAND.GetShgAutotune: |
+| 341 | return | 호출자에게 값 또는 제어를 반환합니다: return value is "0" or "1"; |
+| 342 | case | 분기값/패턴의 구간입니다: default: |
+| 343 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(value, NumberStyles.Float, CultureInfo.InvariantCulture, out var number) |
+| 343 | if | 조건에 따라 분기합니다: if (!double.TryParse(value, NumberStyles.Float, CultureInfo.InvariantCulture, out var number) &#124;&#124; !double.IsFinite(number)) |
+| 344 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(number) |
+| 344 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
+| 345 | return | 호출자에게 값 또는 제어를 반환합니다: return command switch { EN_TALON_COMMAND.GetQMode => number is 0 or 1 or 2, EN_TALON_COMMAND.GetEprf => number is >= 0 and <= 500_000, EN_TALON_COMMAND.GetQsw or EN_TALON_COMMAND.GetThgSpot or EN_TALON_COMMAND.GetShg => number >=  |
+| 345 | switch-expression | 값별 결과식을 선택합니다: command switch { EN_TALON_COMMAND.GetQMode => number is 0 or 1 or 2, EN_TALON_COMMAND.GetEprf => number is >= 0 and <= 500_000, EN_TALON_COMMAND.GetQsw or EN_TALON_COMMAND.GetThgSpot or EN_TALON_COMMAND.GetShg => number >= 0 && nu |
+| 350 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Truncate(number) |
+
+제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
+
+```mermaid
+flowchart TD
+ M["IsValidReply"]
+ N0["L326 if"]
+ M -->|포함| N0
+ N1["L329 switch"]
+ M -->|포함| N1
+ N2["L343 if"]
+ N1 -->|포함| N2
+ N3["L345 switch-expression"]
+ N1 -->|포함| N3
+```
+
+변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
+
+### MethodDeclaration `ReadDouble` · L356–356
+
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:356–356](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L356-L356)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -646,38 +849,33 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Serial/CTalonLaser.cs:195–195](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L195-L195) | ReadDouble | False |
-| [Drilling.Common/Interface/Serial/CTalonLaser.cs:207–207](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L207-L207) | ReadDouble | False |
-| [Drilling.Common/Interface/Serial/CTalonLaser.cs:211–211](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L211-L211) | ReadDouble | False |
-| [Drilling.Common/Interface/Serial/CTalonLaser.cs:215–215](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L215-L215) | ReadDouble | False |
-| [Drilling.Common/Interface/Serial/CTalonLaser.cs:219–219](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L219-L219) | ReadDouble | False |
-| [Drilling.Common/Interface/Serial/CTalonLaser.cs:235–235](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L235-L235) | ReadDouble | False |
-| [Drilling.Common/Interface/Serial/CTalonLaser.cs:243–243](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L243-L243) | ReadDouble | False |
-| [Drilling.Common/Interface/Serial/CTalonLaser.cs:299–299](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L299-L299) | ReadDouble | False |
+| [Drilling.Common/Interface/Serial/CTalonLaser.cs:228–228](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L228-L228) | ReadDouble | False |
+| [Drilling.Common/Interface/Serial/CTalonLaser.cs:236–236](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L236-L236) | ReadDouble | False |
+| [Drilling.Common/Interface/Serial/CTalonLaser.cs:240–240](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L240-L240) | ReadDouble | False |
+| [Drilling.Common/Interface/Serial/CTalonLaser.cs:244–244](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L244-L244) | ReadDouble | False |
+| [Drilling.Common/Interface/Serial/CTalonLaser.cs:248–248](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L248-L248) | ReadDouble | False |
+| [Drilling.Common/Interface/Serial/CTalonLaser.cs:252–252](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L252-L252) | ReadDouble | False |
+| [Drilling.Common/Interface/Serial/CTalonLaser.cs:268–268](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L268-L268) | ReadDouble | False |
+| [Drilling.Common/Interface/Serial/CTalonLaser.cs:276–276](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L276-L276) | ReadDouble | False |
+| [Drilling.Common/Interface/Serial/CTalonLaser.cs:357–357](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L357-L357) | ReadDouble | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 293 | ReadLeadingNumber | resolved | string Drilling.Common.Interface.CTalonLaser.ReadLeadingNumber(string) · Drilling.Common/Interface/Serial/CTalonLaser.cs:314 |
-| 294 | double.TryParse | resolved | bool double.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out double) |
+| 356 | double.Parse | resolved | double double.Parse(string, System.Globalization.NumberStyles, System.IFormatProvider?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 293 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadLeadingNumber(value) |
-| 293 | local-declaration | 지역 변수를 선언합니다: var normalized = ReadLeadingNumber(value); |
-| 293 | variable-initializer | 변수의 초기값을 지정합니다: normalized = ReadLeadingNumber(value) |
-| 294 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(normalized, NumberStyles.Float, CultureInfo.InvariantCulture, out var result) |
-| 294 | conditional-expression | 조건에 따라 결과식을 선택합니다: double.TryParse(normalized, NumberStyles.Float, CultureInfo.InvariantCulture, out var result) ? result : 0.0 |
-| 294 | return | 호출자에게 값 또는 제어를 반환합니다: return double.TryParse(normalized, NumberStyles.Float, CultureInfo.InvariantCulture, out var result) ? result : 0.0; |
+| 356 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.Parse(value, NumberStyles.Float, CultureInfo.InvariantCulture) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ReadInt` · L297–300
+### MethodDeclaration `ReadInt` · L357–357
 
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:297–300](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L297-L300)
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:357–357](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L357-L357)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -696,33 +894,29 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Serial/CTalonLaser.cs:199–199](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L199-L199) | ReadInt | False |
-| [Drilling.Common/Interface/Serial/CTalonLaser.cs:203–203](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L203-L203) | ReadInt | False |
-| [Drilling.Common/Interface/Serial/CTalonLaser.cs:231–231](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L231-L231) | ReadInt | False |
-| [Drilling.Common/Interface/Serial/CTalonLaser.cs:239–239](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L239-L239) | ReadInt | False |
-| [Drilling.Common/Interface/Serial/CTalonLaser.cs:247–247](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L247-L247) | ReadInt | False |
-| [Drilling.Common/Interface/Serial/CTalonLaser.cs:259–259](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L259-L259) | ReadInt | False |
+| [Drilling.Common/Interface/Serial/CTalonLaser.cs:232–232](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L232-L232) | ReadInt | False |
+| [Drilling.Common/Interface/Serial/CTalonLaser.cs:264–264](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L264-L264) | ReadInt | False |
+| [Drilling.Common/Interface/Serial/CTalonLaser.cs:272–272](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L272-L272) | ReadInt | False |
+| [Drilling.Common/Interface/Serial/CTalonLaser.cs:280–280](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L280-L280) | ReadInt | False |
+| [Drilling.Common/Interface/Serial/CTalonLaser.cs:292–292](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L292-L292) | ReadInt | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 299 | Math.Round | resolved | double System.Math.Round(double) |
-| 299 | ReadDouble | resolved | double Drilling.Common.Interface.CTalonLaser.ReadDouble(string) · Drilling.Common/Interface/Serial/CTalonLaser.cs:291 |
+| 357 | ReadDouble | resolved | double Drilling.Common.Interface.CTalonLaser.ReadDouble(string) · Drilling.Common/Interface/Serial/CTalonLaser.cs:356 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 299 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Round(ReadDouble(value)) |
-| 299 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(value) |
-| 299 | return | 호출자에게 값 또는 제어를 반환합니다: return (int)Math.Round(ReadDouble(value)); |
+| 357 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(value) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ReadBool` · L302–306
+### MethodDeclaration `ReadBool` · L358–358
 
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:302–306](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L302-L306)
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:358–358](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L358-L358)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -741,666 +935,579 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Serial/CTalonLaser.cs:223–223](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L223-L223) | ReadBool | False |
-| [Drilling.Common/Interface/Serial/CTalonLaser.cs:227–227](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L227-L227) | ReadBool | False |
+| [Drilling.Common/Interface/Serial/CTalonLaser.cs:256–256](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L256-L256) | ReadBool | False |
+| [Drilling.Common/Interface/Serial/CTalonLaser.cs:260–260](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L260-L260) | ReadBool | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 304 | value.Trim | resolved | string string.Trim() |
-| 305 | normalized.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 305 | normalized.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 305 | normalized.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 305 | normalized.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 358 | value.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 304 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim() |
-| 304 | local-declaration | 지역 변수를 선언합니다: var normalized = value.Trim(); |
-| 304 | variable-initializer | 변수의 초기값을 지정합니다: normalized = value.Trim() |
-| 305 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: normalized.Equals("1", StringComparison.OrdinalIgnoreCase) |
-| 305 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: normalized.Equals("ON", StringComparison.OrdinalIgnoreCase) |
-| 305 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: normalized.Equals("OPEN", StringComparison.OrdinalIgnoreCase) |
-| 305 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: normalized.Equals("TRUE", StringComparison.OrdinalIgnoreCase) |
-| 305 | return | 호출자에게 값 또는 제어를 반환합니다: return normalized.Equals("1", StringComparison.OrdinalIgnoreCase) &#124;&#124; normalized.Equals("ON", StringComparison.OrdinalIgnoreCase) &#124;&#124; normalized.Equals("OPEN", StringComparison.OrdinalIgnoreCase) &#124;&#124; normalized.Equals("TRUE", StringC |
+| 358 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Equals("OPEN", StringComparison.OrdinalIgnoreCase) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ReadLaserEmission` · L308–312
+### EnumMemberDeclaration `SetDiodeCurrent` · L363–363
 
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:308–312](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L308-L312)
-
-| 항목 | 실제 추출 값 |
-| --- | --- |
-| 서명 | bool Drilling.Common.Interface.CTalonLaser.ReadLaserEmission(string) |
-| 접근/수식자 | Private / private, static |
-| 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:281:ClassDeclaration |
-
-입력 계약:
-
-| 이름 | 타입 | 전달 | 선택/기본값 |
-| --- | --- | --- | --- |
-| value | string | None | False /  |
-
-정적 호출자로 확인된 위치:
-
-| 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
-| --- | --- | --- |
-| [Drilling.Common/Interface/Serial/CTalonLaser.cs:251–251](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L251-L251) | ReadLaserEmission | False |
-
-호출하는 대상과 해석 범위:
-
-| 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
-| --- | --- | --- | --- |
-| 310 | value.Trim | resolved | string string.Trim() |
-| 311 | normalized.Contains | resolved | bool string.Contains(string, System.StringComparison) |
-| 311 | normalized.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 311 | normalized.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-
-본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
-
-| 원본 행 | 종류 | 주석 해설 |
-| --- | --- | --- |
-| 310 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim() |
-| 310 | local-declaration | 지역 변수를 선언합니다: var normalized = value.Trim(); |
-| 310 | variable-initializer | 변수의 초기값을 지정합니다: normalized = value.Trim() |
-| 311 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: normalized.Contains("emission", StringComparison.OrdinalIgnoreCase) |
-| 311 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: normalized.Equals("1", StringComparison.OrdinalIgnoreCase) |
-| 311 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: normalized.Equals("ON", StringComparison.OrdinalIgnoreCase) |
-| 311 | return | 호출자에게 값 또는 제어를 반환합니다: return normalized.Contains("emission", StringComparison.OrdinalIgnoreCase) &#124;&#124; normalized.Equals("1", StringComparison.OrdinalIgnoreCase) &#124;&#124; normalized.Equals("ON", StringComparison.OrdinalIgnoreCase); |
-
-변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
-
-### MethodDeclaration `ReadLeadingNumber` · L314–323
-
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:314–323](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L314-L323)
-
-| 항목 | 실제 추출 값 |
-| --- | --- |
-| 서명 | string Drilling.Common.Interface.CTalonLaser.ReadLeadingNumber(string) |
-| 접근/수식자 | Private / private, static |
-| 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:281:ClassDeclaration |
-
-입력 계약:
-
-| 이름 | 타입 | 전달 | 선택/기본값 |
-| --- | --- | --- | --- |
-| value | string | None | False /  |
-
-정적 호출자로 확인된 위치:
-
-| 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
-| --- | --- | --- |
-| [Drilling.Common/Interface/Serial/CTalonLaser.cs:293–293](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L293-L293) | ReadLeadingNumber | False |
-
-호출하는 대상과 해석 범위:
-
-| 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
-| --- | --- | --- | --- |
-| 321 | value.Trim().TakeWhile(MatchesChar).ToArray | resolved | char[] System.Collections.Generic.IEnumerable<char>.ToArray<char>() |
-| 321 | value.Trim().TakeWhile | resolved | System.Collections.Generic.IEnumerable<char> System.Collections.Generic.IEnumerable<char>.TakeWhile<char>(System.Func<char, bool>) |
-| 321 | value.Trim | resolved | string string.Trim() |
-| 322 | new string | resolved | string.String(char[]?) |
-
-본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
-
-| 원본 행 | 종류 | 주석 해설 |
-| --- | --- | --- |
-| 321 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim().TakeWhile(MatchesChar).ToArray() |
-| 321 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim().TakeWhile(MatchesChar) |
-| 321 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim() |
-| 321 | local-declaration | 지역 변수를 선언합니다: var chars = value.Trim().TakeWhile(MatchesChar).ToArray(); |
-| 321 | variable-initializer | 변수의 초기값을 지정합니다: chars = value.Trim().TakeWhile(MatchesChar).ToArray() |
-| 322 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new string (chars) |
-| 322 | conditional-expression | 조건에 따라 결과식을 선택합니다: chars.Length == 0 ? "0" : new string (chars) |
-| 322 | return | 호출자에게 값 또는 제어를 반환합니다: return chars.Length == 0 ? "0" : new string (chars); |
-
-변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
-
-### LocalFunctionStatement `MatchesChar` · L316–319
-
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:316–319](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L316-L319)
-
-| 항목 | 실제 추출 값 |
-| --- | --- |
-| 서명 | bool MatchesChar(char) |
-| 접근/수식자 | Private /  |
-| 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:281:ClassDeclaration |
-
-입력 계약:
-
-| 이름 | 타입 | 전달 | 선택/기본값 |
-| --- | --- | --- | --- |
-| character | char | None | False /  |
-
-현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
-
-호출하는 대상과 해석 범위:
-
-| 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
-| --- | --- | --- | --- |
-| 318 | char.IsDigit | resolved | bool char.IsDigit(char) |
-
-본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
-
-| 원본 행 | 종류 | 주석 해설 |
-| --- | --- | --- |
-| 318 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: char.IsDigit(character) |
-| 318 | return | 호출자에게 값 또는 제어를 반환합니다: return char.IsDigit(character) &#124;&#124; character == '-' &#124;&#124; character == '+' &#124;&#124; character == '.'; |
-
-변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
-
-### EnumMemberDeclaration `SetDiodeCurrent` · L328–328
-
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:328–328](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L328-L328)
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:363–363](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L363-L363)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_TALON_COMMAND.SetDiodeCurrent |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_TALON_COMMAND |
-| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:12992:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:15328:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `SetQsw` · L329–329
+### EnumMemberDeclaration `SetQsw` · L364–364
 
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:329–329](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L329-L329)
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:364–364](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L364-L364)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_TALON_COMMAND.SetQsw |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_TALON_COMMAND |
-| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:12992:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:15328:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `SetEprf` · L330–330
+### EnumMemberDeclaration `SetEprf` · L365–365
 
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:330–330](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L330-L330)
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:365–365](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L365-L365)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_TALON_COMMAND.SetEprf |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_TALON_COMMAND |
-| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:12992:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:15328:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `SetLaserOnOff` · L331–331
+### EnumMemberDeclaration `SetLaserOnOff` · L366–366
 
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:331–331](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L331-L331)
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:366–366](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L366-L366)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_TALON_COMMAND.SetLaserOnOff |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_TALON_COMMAND |
-| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:12992:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:15328:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `SetShutterOpenClose` · L332–332
+### EnumMemberDeclaration `SetShutterOpenClose` · L367–367
 
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:332–332](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L332-L332)
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:367–367](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L367-L367)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_TALON_COMMAND.SetShutterOpenClose |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_TALON_COMMAND |
-| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:12992:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:15328:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `SetGateOpenClose` · L333–333
+### EnumMemberDeclaration `SetGateOpenClose` · L368–368
 
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:333–333](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L333-L333)
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:368–368](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L368-L368)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_TALON_COMMAND.SetGateOpenClose |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_TALON_COMMAND |
-| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:12992:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:15328:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `SetExtGateEnableDisable` · L334–334
+### EnumMemberDeclaration `SetExtGateEnableDisable` · L369–369
 
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:334–334](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L334-L334)
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:369–369](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L369-L369)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_TALON_COMMAND.SetExtGateEnableDisable |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_TALON_COMMAND |
-| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:12992:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:15328:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `SetShg` · L335–335
+### EnumMemberDeclaration `SetShg` · L370–370
 
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:335–335](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L335-L335)
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:370–370](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L370-L370)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_TALON_COMMAND.SetShg |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_TALON_COMMAND |
-| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:12992:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:15328:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `SetShgAutotune` · L336–336
+### EnumMemberDeclaration `SetShgAutotune` · L371–371
 
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:336–336](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L336-L336)
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:371–371](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L371-L371)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_TALON_COMMAND.SetShgAutotune |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_TALON_COMMAND |
-| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:12992:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:15328:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `SetQMode` · L337–337
+### EnumMemberDeclaration `SetQMode` · L372–372
 
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:337–337](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L337-L337)
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:372–372](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L372-L372)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_TALON_COMMAND.SetQMode |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_TALON_COMMAND |
-| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:12992:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:15328:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `GetDiodeCurrent` · L338–338
+### EnumMemberDeclaration `GetDiodeCurrent` · L373–373
 
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:338–338](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L338-L338)
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:373–373](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L373-L373)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_TALON_COMMAND.GetDiodeCurrent |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_TALON_COMMAND |
-| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:12992:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:15328:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `GetQsw` · L339–339
+### EnumMemberDeclaration `GetQsw` · L374–374
 
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:339–339](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L339-L339)
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:374–374](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L374-L374)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_TALON_COMMAND.GetQsw |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_TALON_COMMAND |
-| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:12992:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:15328:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `GetEprf` · L340–340
+### EnumMemberDeclaration `GetEprf` · L375–375
 
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:340–340](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L340-L340)
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:375–375](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L375-L375)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_TALON_COMMAND.GetEprf |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_TALON_COMMAND |
-| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:12992:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:15328:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `GetShutterOpenClose` · L341–341
+### EnumMemberDeclaration `GetShutterOpenClose` · L376–376
 
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:341–341](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L341-L341)
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:376–376](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L376-L376)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_TALON_COMMAND.GetShutterOpenClose |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_TALON_COMMAND |
-| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:12992:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:15328:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `GetGateOpenClose` · L342–342
+### EnumMemberDeclaration `GetGateOpenClose` · L377–377
 
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:342–342](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L342-L342)
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:377–377](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L377-L377)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_TALON_COMMAND.GetGateOpenClose |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_TALON_COMMAND |
-| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:12992:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:15328:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `GetExtGateEnableDisable` · L343–343
+### EnumMemberDeclaration `GetExtGateEnableDisable` · L378–378
 
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:343–343](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L343-L343)
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:378–378](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L378-L378)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_TALON_COMMAND.GetExtGateEnableDisable |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_TALON_COMMAND |
-| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:12992:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:15328:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `GetOutputPower` · L344–344
+### EnumMemberDeclaration `GetOutputPower` · L379–379
 
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:344–344](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L344-L344)
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:379–379](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L379-L379)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_TALON_COMMAND.GetOutputPower |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_TALON_COMMAND |
-| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:12992:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:15328:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `GetShg` · L345–345
+### EnumMemberDeclaration `GetShg` · L380–380
 
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:345–345](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L345-L345)
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:380–380](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L380-L380)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_TALON_COMMAND.GetShg |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_TALON_COMMAND |
-| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:12992:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:15328:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `GetShgAutotune` · L346–346
+### EnumMemberDeclaration `GetShgAutotune` · L381–381
 
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:346–346](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L346-L346)
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:381–381](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L381-L381)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_TALON_COMMAND.GetShgAutotune |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_TALON_COMMAND |
-| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:12992:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:15328:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `GetThgSpot` · L347–347
+### EnumMemberDeclaration `GetThgSpot` · L382–382
 
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:347–347](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L347-L347)
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:382–382](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L382-L382)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_TALON_COMMAND.GetThgSpot |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_TALON_COMMAND |
-| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:12992:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:15328:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `GetThgHour` · L348–348
+### EnumMemberDeclaration `GetThgHour` · L383–383
 
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:348–348](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L348-L348)
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:383–383](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L383-L383)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_TALON_COMMAND.GetThgHour |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_TALON_COMMAND |
-| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:12992:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:15328:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `GetQMode` · L349–349
+### EnumMemberDeclaration `GetQMode` · L384–384
 
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:349–349](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L349-L349)
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:384–384](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L384-L384)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_TALON_COMMAND.GetQMode |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_TALON_COMMAND |
-| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:12992:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:15328:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `GetDiodeTemp` · L350–350
+### EnumMemberDeclaration `GetDiodeTemp` · L385–385
 
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:350–350](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L350-L350)
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:385–385](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L385-L385)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_TALON_COMMAND.GetDiodeTemp |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_TALON_COMMAND |
-| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:12992:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:15328:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `GetTowerTemp` · L351–351
+### EnumMemberDeclaration `GetTowerTemp` · L386–386
 
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:351–351](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L351-L351)
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:386–386](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L386-L386)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_TALON_COMMAND.GetTowerTemp |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_TALON_COMMAND |
-| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:12992:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:15328:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `GetLaserOnOff` · L352–352
+### EnumMemberDeclaration `GetLaserOnOff` · L387–387
 
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:352–352](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L352-L352)
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:387–387](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L387-L387)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_TALON_COMMAND.GetLaserOnOff |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_TALON_COMMAND |
-| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:12992:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:15328:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `RequestStatusString` · L353–353
+### EnumMemberDeclaration `RequestStatusString` · L388–388
 
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:353–353](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L353-L353)
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:388–388](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L388-L388)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_TALON_COMMAND.RequestStatusString |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_TALON_COMMAND |
-| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:12992:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:15328:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `RequestStatusCode` · L354–354
+### EnumMemberDeclaration `RequestStatusCode` · L389–389
 
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:354–354](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L354-L354)
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:389–389](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L389-L389)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_TALON_COMMAND.RequestStatusCode |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_TALON_COMMAND |
-| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:12992:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:15328:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `RequestSave` · L355–355
+### EnumMemberDeclaration `RequestSave` · L390–390
 
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:355–355](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L355-L355)
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:390–390](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L390-L390)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_TALON_COMMAND.RequestSave |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_TALON_COMMAND |
-| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:12992:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:15328:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `Ok` · L360–360
+### EnumMemberDeclaration `Ok` · L395–395
 
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:360–360](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L360-L360)
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:395–395](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L395-L395)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_TALON_ERROR.Ok |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_TALON_ERROR |
-| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:13584:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:15920:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `Warning` · L361–361
+### EnumMemberDeclaration `Warning` · L396–396
 
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:361–361](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L361-L361)
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:396–396](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L396-L396)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_TALON_ERROR.Warning |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_TALON_ERROR |
-| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:13584:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:15920:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `Error` · L362–362
+### EnumMemberDeclaration `Error` · L397–397
 
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:362–362](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L362-L362)
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:397–397](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L397-L397)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_TALON_ERROR.Error |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_TALON_ERROR |
-| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:13584:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:15920:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `Timeout` · L363–363
+### EnumMemberDeclaration `Timeout` · L398–398
 
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:363–363](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L363-L363)
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:398–398](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L398-L398)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_TALON_ERROR.Timeout |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_TALON_ERROR |
-| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:13584:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:15920:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `InvalidResponse` · L364–364
+### EnumMemberDeclaration `InvalidResponse` · L399–399
 
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:364–364](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L364-L364)
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:399–399](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L399-L399)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_TALON_ERROR.InvalidResponse |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_TALON_ERROR |
-| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:13584:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:15920:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `Empty` · L389–389
+### PropertyDeclaration `Talon` · L404–404
 
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:389–389](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L389-L389)
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:404–404](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L404-L404)
+
+| 항목 | 실제 추출 값 |
+| --- | --- |
+| 서명 | Drilling.Common.Interface.ST_TALON_STATUS? Drilling.Common.Interface.ST_LASER_STATUS.Talon |
+| 접근/수식자 | Public / public |
+| 반환/값 타입 | Drilling.Common.Interface.ST_TALON_STATUS? |
+| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:16048:RecordDeclaration |
+
+현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
+
+변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
+
+### GetAccessorDeclaration `get_Talon` · L404–404
+
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:404–404](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L404-L404)
+
+| 항목 | 실제 추출 값 |
+| --- | --- |
+| 서명 | Drilling.Common.Interface.ST_TALON_STATUS? Drilling.Common.Interface.ST_LASER_STATUS.Talon.get |
+| 접근/수식자 | Public / get |
+| 반환/값 타입 | Drilling.Common.Interface.ST_TALON_STATUS? |
+| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:16048:RecordDeclaration |
+
+현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
+
+변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
+
+### InitAccessorDeclaration `set_Talon` · L404–404
+
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:404–404](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L404-L404)
+
+| 항목 | 실제 추출 값 |
+| --- | --- |
+| 서명 | void Drilling.Common.Interface.ST_LASER_STATUS.Talon.init |
+| 접근/수식자 | Public / init |
+| 반환/값 타입 | void |
+| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:16048:RecordDeclaration |
+
+입력 계약:
+
+| 이름 | 타입 | 전달 | 선택/기본값 |
+| --- | --- | --- | --- |
+| value | Drilling.Common.Interface.ST_TALON_STATUS? | None | False /  |
+
+현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
+
+변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
+
+### PropertyDeclaration `Empty` · L427–427
+
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:427–427](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L427-L427)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.ST_TALON_STATUS Drilling.Common.Interface.ST_TALON_STATUS.Empty |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | Drilling.Common.Interface.ST_TALON_STATUS |
-| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:13816:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:16207:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1408,26 +1515,26 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 389 | new | resolved | Drilling.Common.Interface.ST_TALON_STATUS.ST_TALON_STATUS(double, int, int, double, double, double, bool, bool, bool, bool, bool, int, double, int, uint, string, int, Drilling.Common.Interface.EN_TALON_ERROR) · Drilling.Common/Interface/Serial/CTalonLaser.cs:368 |
+| 427 | new | resolved | Drilling.Common.Interface.ST_TALON_STATUS.ST_TALON_STATUS(double, int, double, double, double, double, bool, bool, bool, bool, bool, int, double, int, uint, string, int, Drilling.Common.Interface.EN_TALON_ERROR) · Drilling.Common/Interface/Serial/CTalonLaser.cs:406 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 389 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new(0.0, 0, 0, 0.0, 0.0, 0.0, false, false, false, false, false, 0, 0.0, 0, 0, "", 0, EN_TALON_ERROR.Ok) |
+| 427 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new(0.0, 0, 0, 0.0, 0.0, 0.0, false, false, false, false, false, 0, 0.0, 0, 0, "", 0, EN_TALON_ERROR.Ok) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_Empty` · L389–389
+### GetAccessorDeclaration `get_Empty` · L427–427
 
-[Drilling.Common/Interface/Serial/CTalonLaser.cs:389–389](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/Serial/CTalonLaser.cs#L389-L389)
+[Drilling.Common/Interface/Serial/CTalonLaser.cs:427–427](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/Serial/CTalonLaser.cs#L427-L427)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.ST_TALON_STATUS Drilling.Common.Interface.ST_TALON_STATUS.Empty.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Drilling.Common.Interface.ST_TALON_STATUS |
-| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:13816:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/Serial/CTalonLaser.cs:16207:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 

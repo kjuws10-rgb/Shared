@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
+| 원본 Commit | f5126ea4caf51660a4c20e40aceaacddb32e705d |
 | 원본 SHA256 | 04ce4b97bdae71dd5bffa1781e7121522caef4b8986431b62851b05e640c38f1 |
 | 파일 분류 | code |
 | 원본 크기/행 | 1,484 bytes / 46 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CMotionAuxZeroProgressDialog.xaml.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Popup/CMotionAuxZeroProgressDialog.xaml.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -37,7 +37,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_running` · L9–9
 
-[Drilling.UI/Popup/CMotionAuxZeroProgressDialog.xaml.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CMotionAuxZeroProgressDialog.xaml.cs#L9-L9)
+[Drilling.UI/Popup/CMotionAuxZeroProgressDialog.xaml.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Popup/CMotionAuxZeroProgressDialog.xaml.cs#L9-L9)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -58,7 +58,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### ConstructorDeclaration `.ctor` · L11–16
 
-[Drilling.UI/Popup/CMotionAuxZeroProgressDialog.xaml.cs:11–16](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CMotionAuxZeroProgressDialog.xaml.cs#L11-L16)
+[Drilling.UI/Popup/CMotionAuxZeroProgressDialog.xaml.cs:11–16](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Popup/CMotionAuxZeroProgressDialog.xaml.cs#L11-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -78,7 +78,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:147–150](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L147-L150) | new CMotionAuxZeroProgressDialog | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:147–150](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L147-L150) | new CMotionAuxZeroProgressDialog | False |
 
 호출하는 대상과 해석 범위:
 
@@ -98,7 +98,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `UpdateProgress` · L18–33
 
-[Drilling.UI/Popup/CMotionAuxZeroProgressDialog.xaml.cs:18–33](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CMotionAuxZeroProgressDialog.xaml.cs#L18-L33)
+[Drilling.UI/Popup/CMotionAuxZeroProgressDialog.xaml.cs:18–33](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Popup/CMotionAuxZeroProgressDialog.xaml.cs#L18-L33)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -118,7 +118,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L23-L23) | dialog.UpdateProgress | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L23-L23) | dialog.UpdateProgress | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -149,7 +149,7 @@ flowchart TD
 
 ### MethodDeclaration `Finish` · L35–39
 
-[Drilling.UI/Popup/CMotionAuxZeroProgressDialog.xaml.cs:35–39](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CMotionAuxZeroProgressDialog.xaml.cs#L35-L39)
+[Drilling.UI/Popup/CMotionAuxZeroProgressDialog.xaml.cs:35–39](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Popup/CMotionAuxZeroProgressDialog.xaml.cs#L35-L39)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -162,7 +162,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:170–170](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L170-L170) | dialog.Finish | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:170–170](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L170-L170) | dialog.Finish | False |
 
 호출하는 대상과 해석 범위:
 
@@ -181,7 +181,7 @@ flowchart TD
 
 ### MethodDeclaration `OnClosing` · L41–45
 
-[Drilling.UI/Popup/CMotionAuxZeroProgressDialog.xaml.cs:41–45](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CMotionAuxZeroProgressDialog.xaml.cs#L41-L45)
+[Drilling.UI/Popup/CMotionAuxZeroProgressDialog.xaml.cs:41–45](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Popup/CMotionAuxZeroProgressDialog.xaml.cs#L41-L45)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

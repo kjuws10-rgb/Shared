@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
+| 원본 Commit | f5126ea4caf51660a4c20e40aceaacddb32e705d |
 | 원본 SHA256 | 973c837fe9fa3cc3b209e09522b760012ec8382b04a71f7cd158aa566e86bb30 |
 | 파일 분류 | code |
 | 원본 크기/행 | 9,527 bytes / 238 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -60,7 +60,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_snapshotLock` · L9–9
 
-[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L9-L9)
+[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L9-L9)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -88,7 +88,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_snapshot` · L10–10
 
-[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L10-L10)
+[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L10-L10)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -109,7 +109,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_axisDefinitions` · L11–11
 
-[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L11-L11)
+[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L11-L11)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -130,7 +130,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_selectedHeadNo` · L12–12
 
-[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L12-L12)
+[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L12-L12)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -151,7 +151,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `SelectHead` · L13–27
 
-[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:13–27](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L13-L27)
+[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:13–27](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L13-L27)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -170,9 +170,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuMain.cs:961–961](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMain.cs#L961-L961) | _scannerStatusSnapshotReader.SelectHead | False |
-| [Drilling.UI/Menu/Menus/CMenuMain.cs:1006–1006](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMain.cs#L1006-L1006) | _scannerStatusSnapshotReader.SelectHead | False |
-| [Drilling.UI/Menu/Menus/CMenuMain.cs:1018–1018](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMain.cs#L1018-L1018) | _scannerStatusSnapshotReader.SelectHead | False |
+| [Drilling.UI/Menu/Menus/CMenuMain.cs:961–961](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMain.cs#L961-L961) | _scannerStatusSnapshotReader.SelectHead | False |
+| [Drilling.UI/Menu/Menus/CMenuMain.cs:1006–1006](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMain.cs#L1006-L1006) | _scannerStatusSnapshotReader.SelectHead | False |
+| [Drilling.UI/Menu/Menus/CMenuMain.cs:1018–1018](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMain.cs#L1018-L1018) | _scannerStatusSnapshotReader.SelectHead | False |
 
 호출하는 대상과 해석 범위:
 
@@ -209,7 +209,7 @@ flowchart TD
 
 ### MethodDeclaration `SelectHead` · L29–44
 
-[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:29–44](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L29-L44)
+[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:29–44](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L29-L44)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -229,8 +229,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuMain.cs:714–714](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMain.cs#L714-L714) | _scannerStatusSnapshotReader.SelectHead | False |
-| [Drilling.UI/Menu/Menus/CMenuMain.cs:836–836](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMain.cs#L836-L836) | _scannerStatusSnapshotReader.SelectHead | False |
+| [Drilling.UI/Menu/Menus/CMenuMain.cs:714–714](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMain.cs#L714-L714) | _scannerStatusSnapshotReader.SelectHead | False |
+| [Drilling.UI/Menu/Menus/CMenuMain.cs:836–836](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMain.cs#L836-L836) | _scannerStatusSnapshotReader.SelectHead | False |
 
 호출하는 대상과 해석 범위:
 
@@ -273,7 +273,7 @@ flowchart TD
 
 ### MethodDeclaration `GetSnapshot` · L46–50
 
-[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:46–50](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L46-L50)
+[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:46–50](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L46-L50)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -286,8 +286,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuMain.cs:717–717](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMain.cs#L717-L717) | _scannerStatusSnapshotReader.GetSnapshot | False |
-| [Drilling.UI/Menu/Menus/CMenuMain.cs:837–837](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMain.cs#L837-L837) | _scannerStatusSnapshotReader.GetSnapshot | False |
+| [Drilling.UI/Menu/Menus/CMenuMain.cs:717–717](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMain.cs#L717-L717) | _scannerStatusSnapshotReader.GetSnapshot | False |
+| [Drilling.UI/Menu/Menus/CMenuMain.cs:837–837](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMain.cs#L837-L837) | _scannerStatusSnapshotReader.GetSnapshot | False |
 
 호출하는 대상과 해석 범위:
 
@@ -316,7 +316,7 @@ flowchart TD
 
 ### MethodDeclaration `RefreshSnapshot` · L52–70
 
-[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:52–70](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L52-L70)
+[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:52–70](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L52-L70)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -335,7 +335,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:48–48](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L48-L48) | RefreshSnapshot | False |
+| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:48–48](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L48-L48) | RefreshSnapshot | False |
 
 호출하는 대상과 해석 범위:
 
@@ -387,7 +387,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildScannerAxisStatusItem` · L72–118
 
-[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:72–118](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L72-L118)
+[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:72–118](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L72-L118)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -407,7 +407,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:61–61](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L61-L61) | BuildScannerAxisStatusItem | False |
+| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:61–61](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L61-L61) | BuildScannerAxisStatusItem | False |
 
 호출하는 대상과 해석 범위:
 
@@ -505,7 +505,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildAxisDefinitions` · L120–121
 
-[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:120–121](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L120-L121)
+[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:120–121](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L120-L121)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -525,22 +525,21 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:1819–1819](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L1819-L1819) | CScannerStatusSnapshotReader.BuildAxisDefinitions | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:1900–1900](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L1900-L1900) | CScannerStatusSnapshotReader.BuildAxisDefinitions | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:1911–1911](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L1911-L1911) | CScannerStatusSnapshotReader.BuildAxisDefinitions | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:1945–1945](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L1945-L1945) | CScannerStatusSnapshotReader.BuildAxisDefinitions | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:1966–1966](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L1966-L1966) | CScannerStatusSnapshotReader.BuildAxisDefinitions | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:2530–2530](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L2530-L2530) | CScannerStatusSnapshotReader.BuildAxisDefinitions | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:3124–3124](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L3124-L3124) | CScannerStatusSnapshotReader.BuildAxisDefinitions | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:3274–3274](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L3274-L3274) | CScannerStatusSnapshotReader.BuildAxisDefinitions | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:3514–3514](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L3514-L3514) | CScannerStatusSnapshotReader.BuildAxisDefinitions | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:3656–3656](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L3656-L3656) | CScannerStatusSnapshotReader.BuildAxisDefinitions | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:4271–4271](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L4271-L4271) | CScannerStatusSnapshotReader.BuildAxisDefinitions | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:4492–4492](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L4492-L4492) | CScannerStatusSnapshotReader.BuildAxisDefinitions | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:5419–5419](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L5419-L5419) | CScannerStatusSnapshotReader.BuildAxisDefinitions | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:6833–6833](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L6833-L6833) | CScannerStatusSnapshotReader.BuildAxisDefinitions | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:7685–7685](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L7685-L7685) | CScannerStatusSnapshotReader.BuildAxisDefinitions | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:7714–7714](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L7714-L7714) | CScannerStatusSnapshotReader.BuildAxisDefinitions | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:1819–1819](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L1819-L1819) | CScannerStatusSnapshotReader.BuildAxisDefinitions | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:1900–1900](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L1900-L1900) | CScannerStatusSnapshotReader.BuildAxisDefinitions | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:1911–1911](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L1911-L1911) | CScannerStatusSnapshotReader.BuildAxisDefinitions | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:1945–1945](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L1945-L1945) | CScannerStatusSnapshotReader.BuildAxisDefinitions | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:1966–1966](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L1966-L1966) | CScannerStatusSnapshotReader.BuildAxisDefinitions | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:2530–2530](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L2530-L2530) | CScannerStatusSnapshotReader.BuildAxisDefinitions | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:3124–3124](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L3124-L3124) | CScannerStatusSnapshotReader.BuildAxisDefinitions | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:3274–3274](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L3274-L3274) | CScannerStatusSnapshotReader.BuildAxisDefinitions | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:3514–3514](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L3514-L3514) | CScannerStatusSnapshotReader.BuildAxisDefinitions | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:3656–3656](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L3656-L3656) | CScannerStatusSnapshotReader.BuildAxisDefinitions | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:4531–4531](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L4531-L4531) | CScannerStatusSnapshotReader.BuildAxisDefinitions | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:5458–5458](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L5458-L5458) | CScannerStatusSnapshotReader.BuildAxisDefinitions | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:6872–6872](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L6872-L6872) | CScannerStatusSnapshotReader.BuildAxisDefinitions | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:7724–7724](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L7724-L7724) | CScannerStatusSnapshotReader.BuildAxisDefinitions | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:7753–7753](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L7753-L7753) | CScannerStatusSnapshotReader.BuildAxisDefinitions | False |
 
 호출하는 대상과 해석 범위:
 
@@ -558,7 +557,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildAxisDefinitions` · L123–124
 
-[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:123–124](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L123-L124)
+[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:123–124](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L123-L124)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -578,7 +577,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L32-L32) | BuildAxisDefinitions | False |
+| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L32-L32) | BuildAxisDefinitions | False |
 
 호출하는 대상과 해석 범위:
 
@@ -596,7 +595,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildEnabledHeadNumbers` · L126–127
 
-[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:126–127](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L126-L127)
+[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:126–127](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L126-L127)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -616,20 +615,20 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:727–727](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L727-L727) | CScannerStatusSnapshotReader.BuildEnabledHeadNumbers | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L84-L84) | CScannerStatusSnapshotReader.BuildEnabledHeadNumbers | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:1474–1474](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L1474-L1474) | CScannerStatusSnapshotReader.BuildEnabledHeadNumbers | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:1774–1774](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L1774-L1774) | CScannerStatusSnapshotReader.BuildEnabledHeadNumbers | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:1945–1945](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L1945-L1945) | CScannerStatusSnapshotReader.BuildEnabledHeadNumbers | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:1964–1964](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L1964-L1964) | CScannerStatusSnapshotReader.BuildEnabledHeadNumbers | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:2564–2564](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L2564-L2564) | CScannerStatusSnapshotReader.BuildEnabledHeadNumbers | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:3512–3512](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L3512-L3512) | CScannerStatusSnapshotReader.BuildEnabledHeadNumbers | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:3655–3655](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L3655-L3655) | CScannerStatusSnapshotReader.BuildEnabledHeadNumbers | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:4480–4480](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L4480-L4480) | CScannerStatusSnapshotReader.BuildEnabledHeadNumbers | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:4896–4896](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L4896-L4896) | CScannerStatusSnapshotReader.BuildEnabledHeadNumbers | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:6790–6790](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L6790-L6790) | CScannerStatusSnapshotReader.BuildEnabledHeadNumbers | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:6803–6803](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L6803-L6803) | CScannerStatusSnapshotReader.BuildEnabledHeadNumbers | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:2570–2570](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L2570-L2570) | CScannerStatusSnapshotReader.BuildEnabledHeadNumbers | False |
+| [Drilling.UI/CRootView.cs:727–727](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L727-L727) | CScannerStatusSnapshotReader.BuildEnabledHeadNumbers | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L84-L84) | CScannerStatusSnapshotReader.BuildEnabledHeadNumbers | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:1474–1474](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L1474-L1474) | CScannerStatusSnapshotReader.BuildEnabledHeadNumbers | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:1774–1774](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L1774-L1774) | CScannerStatusSnapshotReader.BuildEnabledHeadNumbers | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:1945–1945](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L1945-L1945) | CScannerStatusSnapshotReader.BuildEnabledHeadNumbers | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:1964–1964](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L1964-L1964) | CScannerStatusSnapshotReader.BuildEnabledHeadNumbers | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:2564–2564](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L2564-L2564) | CScannerStatusSnapshotReader.BuildEnabledHeadNumbers | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:3512–3512](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L3512-L3512) | CScannerStatusSnapshotReader.BuildEnabledHeadNumbers | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:3655–3655](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L3655-L3655) | CScannerStatusSnapshotReader.BuildEnabledHeadNumbers | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:4519–4519](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L4519-L4519) | CScannerStatusSnapshotReader.BuildEnabledHeadNumbers | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:4935–4935](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L4935-L4935) | CScannerStatusSnapshotReader.BuildEnabledHeadNumbers | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:6829–6829](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L6829-L6829) | CScannerStatusSnapshotReader.BuildEnabledHeadNumbers | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:6842–6842](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L6842-L6842) | CScannerStatusSnapshotReader.BuildEnabledHeadNumbers | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:2594–2594](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L2594-L2594) | CScannerStatusSnapshotReader.BuildEnabledHeadNumbers | False |
 
 호출하는 대상과 해석 범위:
 
@@ -647,7 +646,7 @@ flowchart TD
 
 ### MethodDeclaration `IsHeadEnabled` · L129–130
 
-[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:129–130](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L129-L130)
+[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:129–130](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L129-L130)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -667,7 +666,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:2428–2428](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2428-L2428) | CScannerStatusSnapshotReader.IsHeadEnabled | False |
+| [Drilling.UI/CRootView.cs:2428–2428](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2428-L2428) | CScannerStatusSnapshotReader.IsHeadEnabled | False |
 
 호출하는 대상과 해석 범위:
 
@@ -685,7 +684,7 @@ flowchart TD
 
 ### MethodDeclaration `IsHeadEnabled` · L132–133
 
-[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:132–133](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L132-L133)
+[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:132–133](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L132-L133)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -719,7 +718,7 @@ flowchart TD
 
 ### MethodDeclaration `CreatePollingErrorSnapshot` · L135–138
 
-[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:135–138](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L135-L138)
+[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:135–138](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L135-L138)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -738,7 +737,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L68-L68) | CreatePollingErrorSnapshot | False |
+| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L68-L68) | CreatePollingErrorSnapshot | False |
 
 호출하는 대상과 해석 범위:
 
@@ -760,7 +759,7 @@ flowchart TD
 
 ### MethodDeclaration `SetSnapshot` · L140–146
 
-[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:140–146](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L140-L146)
+[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:140–146](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L140-L146)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -797,7 +796,7 @@ flowchart TD
 
 ### MethodDeclaration `SetSnapshot` · L148–159
 
-[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:148–159](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L148-L159)
+[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:148–159](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L148-L159)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -817,8 +816,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L64-L64) | SetSnapshot | False |
-| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L68-L68) | SetSnapshot | False |
+| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L64-L64) | SetSnapshot | False |
+| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L68-L68) | SetSnapshot | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -844,7 +843,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadPollingContext` · L161–167
 
-[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:161–167](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L161-L167)
+[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:161–167](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L161-L167)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -857,7 +856,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:54–54](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L54-L54) | ReadPollingContext | False |
+| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:54–54](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L54-L54) | ReadPollingContext | False |
 
 호출하는 대상과 해석 범위:
 
@@ -886,7 +885,7 @@ flowchart TD
 
 ### MethodDeclaration `IsSameAxisDefinitions` · L169–185
 
-[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:169–185](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L169-L185)
+[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:169–185](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L169-L185)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -906,7 +905,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L35-L35) | IsSameAxisDefinitions | False |
+| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L35-L35) | IsSameAxisDefinitions | False |
 
 호출하는 대상과 해석 범위:
 
@@ -944,7 +943,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeHeadNo` · L187–190
 
-[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:187–190](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L187-L190)
+[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:187–190](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L187-L190)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -963,8 +962,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L15-L15) | NormalizeHeadNo | False |
-| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L31-L31) | NormalizeHeadNo | False |
+| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L15-L15) | NormalizeHeadNo | False |
+| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L31-L31) | NormalizeHeadNo | False |
 
 호출하는 대상과 해석 범위:
 
@@ -983,7 +982,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatScannerPosition` · L192–200
 
-[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:192–200](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L192-L200)
+[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:192–200](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L192-L200)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1002,8 +1001,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L103-L103) | FormatScannerPosition | False |
-| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:204–204](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L204-L204) | FormatScannerPosition | False |
+| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L103-L103) | FormatScannerPosition | False |
+| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:204–204](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L204-L204) | FormatScannerPosition | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1035,7 +1034,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatExtendedScannerPosition` · L202–205
 
-[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:202–205](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L202-L205)
+[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:202–205](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L202-L205)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1055,7 +1054,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L104-L104) | FormatExtendedScannerPosition | False |
+| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L104-L104) | FormatExtendedScannerPosition | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1075,7 +1074,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatScannerValue` · L207–215
 
-[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:207–215](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L207-L215)
+[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:207–215](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L207-L215)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1094,7 +1093,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:219–219](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L219-L219) | FormatScannerValue | False |
+| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:219–219](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L219-L219) | FormatScannerValue | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1126,7 +1125,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatExtendedScannerValue` · L217–220
 
-[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:217–220](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L217-L220)
+[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:217–220](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L217-L220)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1146,8 +1145,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L105-L105) | FormatExtendedScannerValue | False |
-| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:106–106](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L106-L106) | FormatExtendedScannerValue | False |
+| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L105-L105) | FormatExtendedScannerValue | False |
+| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:106–106](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L106-L106) | FormatExtendedScannerValue | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1167,7 +1166,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatScannerTemperature` · L222–225
 
-[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:222–225](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L222-L225)
+[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:222–225](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L222-L225)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1186,7 +1185,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:229–229](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L229-L229) | FormatScannerTemperature | False |
+| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:229–229](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L229-L229) | FormatScannerTemperature | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1205,7 +1204,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatExtendedScannerTemperature` · L227–230
 
-[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:227–230](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L227-L230)
+[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:227–230](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L227-L230)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1225,7 +1224,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:107–107](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L107-L107) | FormatExtendedScannerTemperature | False |
+| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:107–107](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L107-L107) | FormatExtendedScannerTemperature | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1245,7 +1244,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatFault` · L232–235
 
-[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:232–235](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L232-L235)
+[Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:232–235](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L232-L235)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1264,7 +1263,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:109–109](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L109-L109) | FormatFault | False |
+| [Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs:109–109](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs#L109-L109) | FormatFault | False |
 
 호출하는 대상과 해석 범위:
 

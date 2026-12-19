@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
+| 원본 Commit | f5126ea4caf51660a4c20e40aceaacddb32e705d |
 | 원본 SHA256 | e4c462555620f38aee98b06eb3c7408c92397f27a4df6d2f8799c3f046ba8466 |
 | 파일 분류 | code |
 | 원본 크기/행 | 5,961 bytes / 53 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -35,7 +35,7 @@
 
 ### MethodDeclaration `RunInitMeasureMonitorChecks` · L9–52
 
-[tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs:9–52](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs#L9-L52)
+[tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs:9–52](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs#L9-L52)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -68,8 +68,8 @@
 | 24 | old.Rows.Single | unresolved | None |
 | 25 | new CsvWriterSeam | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 25 | new ReplacementCsvSeam | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 26 | new CManualInspectionController | resolved | Drilling.UI.Menu.Menus.CManualInspectionController.CManualInspectionController(Drilling.UI.Menu.Menus.IManualInspectionBackend, System.Action<string>?, System.TimeProvider?, System.Func<Drilling.Common.Review.ST_REVIEW_RESULT_LEVEL_SETTINGS>?) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:134 |
-| 26 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:145 |
+| 26 | new CManualInspectionController | resolved | Drilling.UI.Menu.Menus.CManualInspectionController.CManualInspectionController(Drilling.UI.Menu.Menus.IManualInspectionBackend, System.Action<string>?, System.TimeProvider?, System.Func<Drilling.Common.Review.ST_REVIEW_RESULT_LEVEL_SETTINGS>?) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:136 |
+| 26 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:147 |
 | 27 | ShotDetailMonitor | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 27 | f.Recipe.Parameters.ToDictionary | resolved | System.Collections.Generic.Dictionary<string, string> System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_RECIPE_PARAMETER>.ToDictionary<Drilling.Common.Managers.ST_RECIPE_PARAMETER, string, string>(System.Func<Drilling.Common.Managers.ST_RECIPE_PARAMETER, string>, System.Func<Drilling.Common.Managers.ST_RECIPE_PARAMETER, string>, System.Collections.Generic.IEqualityComparer<string>?) |
 | 29 | CShotCoordinatePlanBuilder.BuildDesignShots(parameters).Single | resolved | Drilling.Common.Recipe.ST_DESIGN_SHOT_POINT System.Collections.Generic.IEnumerable<Drilling.Common.Recipe.ST_DESIGN_SHOT_POINT>.Single<Drilling.Common.Recipe.ST_DESIGN_SHOT_POINT>(System.Func<Drilling.Common.Recipe.ST_DESIGN_SHOT_POINT, bool>) |
@@ -88,7 +88,7 @@
 | 36 | True | candidate | OverloadResolutionFailure |
 | 36 | initialized.Rows.Where(row=>row.CellId==1).All | unresolved | None |
 | 36 | initialized.Rows.Where | unresolved | None |
-| 37 | monitor.RefreshLiveData | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:945 |
+| 37 | monitor.RefreshLiveData | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:947 |
 | 37 | True | candidate | OverloadResolutionFailure |
 | 37 | monitor.CoordinateCalculationRows.Single | resolved | Drilling.UI.Menu.Menus.ST_MONITOR_COORDINATE_CALCULATION_ROW System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_MONITOR_COORDINATE_CALCULATION_ROW>.Single<Drilling.UI.Menu.Menus.ST_MONITOR_COORDINATE_CALCULATION_ROW>(System.Func<Drilling.UI.Menu.Menus.ST_MONITOR_COORDINATE_CALCULATION_ROW, bool>) |
 | 38 | monitor.CoordinateReviewSavedInfoToolTip.Contains | candidate | OverloadResolutionFailure |
@@ -109,7 +109,7 @@
 | 44 | True | candidate | OverloadResolutionFailure |
 | 45 | True | candidate | OverloadResolutionFailure |
 | 45 | new CManualInspectionUiOffset | resolved | Drilling.UI.Views.CManualInspectionUiOffset.CManualInspectionUiOffset(double, double) · Drilling.UI/Views/CManualInspectionUiContract.cs:30 |
-| 46 | monitor.RefreshLiveData | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:945 |
+| 46 | monitor.RefreshLiveData | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:947 |
 | 46 | monitor.CoordinateCalculationRows.Single | resolved | Drilling.UI.Menu.Menus.ST_MONITOR_COORDINATE_CALCULATION_ROW System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_MONITOR_COORDINATE_CALCULATION_ROW>.Single<Drilling.UI.Menu.Menus.ST_MONITOR_COORDINATE_CALCULATION_ROW>(System.Func<Drilling.UI.Menu.Menus.ST_MONITOR_COORDINATE_CALCULATION_ROW, bool>) |
 | 46 | NearReview | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 47 | True | candidate | OverloadResolutionFailure |
@@ -285,7 +285,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Matrix` · L21–22
 
-[tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs:21–22](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs#L21-L22)
+[tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs:21–22](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs#L21-L22)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -325,7 +325,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Send` · L34–34
 
-[tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs#L34-L34)
+[tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs#L34-L34)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -347,7 +347,7 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 34 | c.ExecuteAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.ExecuteAsync(Drilling.UI.Views.EN_MANUAL_INSPECTION_UI_ACTION, Drilling.UI.Views.CManualInspectionUiRequest, System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:426 |
+| 34 | c.ExecuteAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.ExecuteAsync(Drilling.UI.Views.EN_MANUAL_INSPECTION_UI_ACTION, Drilling.UI.Views.CManualInspectionUiRequest, System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:466 |
 | 34 | new | resolved | Drilling.UI.Views.CManualInspectionUiRequest.CManualInspectionUiRequest() · Drilling.UI/Views/CManualInspectionUiContract.cs:292 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):

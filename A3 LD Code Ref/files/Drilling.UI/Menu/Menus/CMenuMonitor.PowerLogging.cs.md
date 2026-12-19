@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
+| 원본 Commit | f5126ea4caf51660a4c20e40aceaacddb32e705d |
 | 원본 SHA256 | ef6003f74a82be9b665afb275fdf777d40b7e9eec1bdfbc172d983e9d4b8f0de |
 | 파일 분류 | code |
 | 원본 크기/행 | 7,357 bytes / 115 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -46,7 +46,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_runId` · L10–10
 
-[Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L10-L10)
+[Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L10-L10)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -76,7 +76,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_started` · L11–11
 
-[Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L11-L11)
+[Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L11-L11)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -97,7 +97,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_clock` · L12–12
 
-[Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L12-L12)
+[Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L12-L12)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -125,7 +125,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_trace` · L13–13
 
-[Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L13-L13)
+[Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -146,7 +146,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_samples` · L14–14
 
-[Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L14-L14)
+[Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L14-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -167,7 +167,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_lastActual` · L15–15
 
-[Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L15-L15)
+[Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L15-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -182,7 +182,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_target` · L16–18
 
-[Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:16–18](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L16-L18)
+[Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:16–18](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L16-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -215,7 +215,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `Add` · L20–30
 
-[Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:20–30](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L20-L30)
+[Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:20–30](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L20-L30)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -240,13 +240,13 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L37-L37) | Add | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L68-L68) | Add | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:83–85](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L83-L85) | Add | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:105–106](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L105-L106) | Add | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:6035–6035](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L6035-L6035) | powerLog.Add | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:6048–6048](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L6048-L6048) | powerLog.Add | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:6058–6058](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L6058-L6058) | powerLog.Add | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L37-L37) | Add | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L68-L68) | Add | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:83–85](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L83-L85) | Add | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:105–106](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L105-L106) | Add | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:6130–6130](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L6130-L6130) | powerLog.Add | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:6143–6143](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L6143-L6143) | powerLog.Add | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:6153–6153](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L6153-L6153) | powerLog.Add | False |
 
 호출하는 대상과 해석 범위:
 
@@ -273,7 +273,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `Decision` · L32–69
 
-[Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:32–69](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L32-L69)
+[Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:32–69](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L32-L69)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -295,20 +295,20 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:6045–6045](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L6045-L6045) | powerLog.Decision | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:6140–6140](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L6140-L6140) | powerLog.Decision | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
 | 37 | Add | resolved | void Drilling.UI.Menu.Menus.CMenuMonitor.PowerTuneLog.Add(string, int, string, double?, double?, Drilling.Common.Interface.ST_POWER_MEASURE_SAMPLE?, Drilling.Common.Interface.ST_POWER_CORRECTION_DECISION?) · Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:20 |
-| 43 | TryFindPowerMeterTuneBracket | resolved | bool Drilling.UI.Menu.Menus.CMenuMonitor.TryFindPowerMeterTuneBracket(System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_POWER_METER_TUNE_SAMPLE>, out Drilling.UI.Menu.Menus.ST_POWER_METER_TUNE_SAMPLE?, out Drilling.UI.Menu.Menus.ST_POWER_METER_TUNE_SAMPLE?) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:6310 |
+| 43 | TryFindPowerMeterTuneBracket | resolved | bool Drilling.UI.Menu.Menus.CMenuMonitor.TryFindPowerMeterTuneBracket(System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_POWER_METER_TUNE_SAMPLE>, out Drilling.UI.Menu.Menus.ST_POWER_METER_TUNE_SAMPLE?, out Drilling.UI.Menu.Menus.ST_POWER_METER_TUNE_SAMPLE?) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:6405 |
 | 45 | Reference | resolved | Drilling.Common.Interface.ST_POWER_MEASURE_REFERENCE Reference(Drilling.UI.Menu.Menus.ST_POWER_METER_TUNE_SAMPLE) · Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:40 |
 | 45 | Reference | resolved | Drilling.Common.Interface.ST_POWER_MEASURE_REFERENCE Reference(Drilling.UI.Menu.Menus.ST_POWER_METER_TUNE_SAMPLE) · Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:40 |
-| 46 | CalculatePowerMeterBracketCandidate | resolved | double Drilling.UI.Menu.Menus.CMenuMonitor.CalculatePowerMeterBracketCandidate(Drilling.UI.Menu.Menus.ST_POWER_METER_TUNE_SAMPLE, Drilling.UI.Menu.Menus.ST_POWER_METER_TUNE_SAMPLE) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:6341 |
+| 46 | CalculatePowerMeterBracketCandidate | resolved | double Drilling.UI.Menu.Menus.CMenuMonitor.CalculatePowerMeterBracketCandidate(Drilling.UI.Menu.Menus.ST_POWER_METER_TUNE_SAMPLE, Drilling.UI.Menu.Menus.ST_POWER_METER_TUNE_SAMPLE) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:6436 |
 | 47 | new | resolved | Drilling.Common.Interface.ST_POWER_CORRECTION_DECISION.ST_POWER_CORRECTION_DECISION(string, Drilling.Common.Interface.ST_POWER_MEASURE_REFERENCE, Drilling.Common.Interface.ST_POWER_MEASURE_REFERENCE?, double?, double, double, double, double?, string) · Drilling.Common/Interface/CPowerMeasureEvidence.cs:10 |
 | 47 | CPowerMeasureEvidence.Slope | resolved | double? Drilling.Common.Interface.CPowerMeasureEvidence.Slope(Drilling.Common.Interface.ST_POWER_MEASURE_REFERENCE, Drilling.Common.Interface.ST_POWER_MEASURE_REFERENCE?) · Drilling.Common/Interface/CPowerMeasureEvidence.cs:47 |
-| 54 | FindBestPowerMeterTuneSample | resolved | Drilling.UI.Menu.Menus.ST_POWER_METER_TUNE_SAMPLE Drilling.UI.Menu.Menus.CMenuMonitor.FindBestPowerMeterTuneSample(System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_POWER_METER_TUNE_SAMPLE>) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:6366 |
+| 54 | FindBestPowerMeterTuneSample | resolved | Drilling.UI.Menu.Menus.ST_POWER_METER_TUNE_SAMPLE Drilling.UI.Menu.Menus.CMenuMonitor.FindBestPowerMeterTuneSample(System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_POWER_METER_TUNE_SAMPLE>) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:6461 |
 | 55 | samples.Where(sample => sample.Attempt != best.Attempt && Math.Abs(sample.AttPosition - best.AttPosition) >= .0001) .OrderBy(sample => Math.Abs(sample.AttPosition - best.AttPosition)).FirstOrDefault | resolved | Drilling.UI.Menu.Menus.ST_POWER_METER_TUNE_SAMPLE? System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_POWER_METER_TUNE_SAMPLE>.FirstOrDefault<Drilling.UI.Menu.Menus.ST_POWER_METER_TUNE_SAMPLE>() |
 | 55 | samples.Where(sample => sample.Attempt != best.Attempt && Math.Abs(sample.AttPosition - best.AttPosition) >= .0001) .OrderBy | resolved | System.Linq.IOrderedEnumerable<Drilling.UI.Menu.Menus.ST_POWER_METER_TUNE_SAMPLE> System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_POWER_METER_TUNE_SAMPLE>.OrderBy<Drilling.UI.Menu.Menus.ST_POWER_METER_TUNE_SAMPLE, double>(System.Func<Drilling.UI.Menu.Menus.ST_POWER_METER_TUNE_SAMPLE, double>) |
 | 55 | samples.Where | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_POWER_METER_TUNE_SAMPLE> System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_POWER_METER_TUNE_SAMPLE>.Where<Drilling.UI.Menu.Menus.ST_POWER_METER_TUNE_SAMPLE>(System.Func<Drilling.UI.Menu.Menus.ST_POWER_METER_TUNE_SAMPLE, bool>) |
@@ -316,7 +316,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | 56 | Math.Abs | resolved | double System.Math.Abs(double) |
 | 57 | Reference | resolved | Drilling.Common.Interface.ST_POWER_MEASURE_REFERENCE Reference(Drilling.UI.Menu.Menus.ST_POWER_METER_TUNE_SAMPLE) · Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:40 |
 | 57 | Reference | resolved | Drilling.Common.Interface.ST_POWER_MEASURE_REFERENCE Reference(Drilling.UI.Menu.Menus.ST_POWER_METER_TUNE_SAMPLE) · Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:40 |
-| 58 | SelectPowerMeterTuneDirection | resolved | int Drilling.UI.Menu.Menus.CMenuMonitor.SelectPowerMeterTuneDirection(Drilling.UI.Menu.Menus.CMenuMonitor.ST_POWER_METER_TUNE_SETTINGS, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_POWER_METER_TUNE_SAMPLE>, Drilling.UI.Menu.Menus.ST_POWER_METER_TUNE_SAMPLE) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:6385 |
+| 58 | SelectPowerMeterTuneDirection | resolved | int Drilling.UI.Menu.Menus.CMenuMonitor.SelectPowerMeterTuneDirection(Drilling.UI.Menu.Menus.CMenuMonitor.ST_POWER_METER_TUNE_SETTINGS, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_POWER_METER_TUNE_SAMPLE>, Drilling.UI.Menu.Menus.ST_POWER_METER_TUNE_SAMPLE) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:6480 |
 | 60 | CPowerMeasureEvidence.Slope | resolved | double? Drilling.Common.Interface.CPowerMeasureEvidence.Slope(Drilling.Common.Interface.ST_POWER_MEASURE_REFERENCE, Drilling.Common.Interface.ST_POWER_MEASURE_REFERENCE?) · Drilling.Common/Interface/CPowerMeasureEvidence.cs:47 |
 | 62 | Math.Abs | resolved | double System.Math.Abs(double) |
 | 62 | double.IsFinite | resolved | bool double.IsFinite(double) |
@@ -409,7 +409,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Reference` · L40–40
 
-[Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L40-L40)
+[Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L40-L40)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -428,10 +428,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L45-L45) | Reference | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L45-L45) | Reference | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L57-L57) | Reference | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L57-L57) | Reference | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L45-L45) | Reference | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L45-L45) | Reference | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L57-L57) | Reference | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L57-L57) | Reference | False |
 
 호출하는 대상과 해석 범위:
 
@@ -449,7 +449,7 @@ flowchart TD
 
 ### MethodDeclaration `Measured` · L71–86
 
-[Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:71–86](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L71-L86)
+[Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:71–86](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L71-L86)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -472,13 +472,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:6072–6072](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L6072-L6072) | powerLog.Measured | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:6167–6167](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L6167-L6167) | powerLog.Measured | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 75 | position.IsFresh | resolved | bool Drilling.Common.Interface.ST_ATTENUATOR_STATUS_SNAPSHOT.IsFresh(System.TimeSpan) · Drilling.Common/Interface/CInterfaceManager.cs:2572 |
+| 75 | position.IsFresh | resolved | bool Drilling.Common.Interface.ST_ATTENUATOR_STATUS_SNAPSHOT.IsFresh(System.TimeSpan) · Drilling.Common/Interface/CInterfaceManager.cs:2606 |
 | 75 | TimeSpan.FromSeconds | resolved | System.TimeSpan System.TimeSpan.FromSeconds(long) |
 | 77 | new ST_POWER_MEASURE_SAMPLE | resolved | Drilling.Common.Interface.ST_POWER_MEASURE_SAMPLE.ST_POWER_MEASURE_SAMPLE(int, double, double, double, string) · Drilling.Common/Interface/CPowerMeasureService.cs:358 |
 | 82 | _samples.Add | resolved | void System.Collections.Generic.List<Drilling.Common.Interface.ST_POWER_MEASURE_SAMPLE>.Add(Drilling.Common.Interface.ST_POWER_MEASURE_SAMPLE) |
@@ -508,7 +508,7 @@ flowchart TD
 
 ### MethodDeclaration `TrySaveAsync` · L88–100
 
-[Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:88–100](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L88-L100)
+[Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:88–100](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L88-L100)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -529,7 +529,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:6107–6107](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L6107-L6107) | powerLog.TrySaveAsync | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:6202–6202](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L6202-L6202) | powerLog.TrySaveAsync | False |
 
 호출하는 대상과 해석 범위:
 
@@ -569,7 +569,7 @@ flowchart TD
 
 ### MethodDeclaration `Report` · L102–113
 
-[Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:102–113](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L102-L113)
+[Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:102–113](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L102-L113)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -589,7 +589,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L92-L92) | Report | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.PowerLogging.cs#L92-L92) | Report | False |
 
 호출하는 대상과 해석 범위:
 

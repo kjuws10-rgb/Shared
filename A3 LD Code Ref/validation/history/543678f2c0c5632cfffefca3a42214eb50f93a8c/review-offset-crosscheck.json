@@ -1,0 +1,3381 @@
+{
+  "schema": "a3-review-crosscheck-v3",
+  "documentVersion": "12.08.0",
+  "sourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9",
+  "baselineCommit": "1ae1e0ec14397888be6f3d084c575f7c210c34af",
+  "programVersion": "12.7.0",
+  "commitCount": 1,
+  "status": "passed_manual_frozen",
+  "freeze": "frozen_for_root_generation",
+  "scope": {
+    "ownedWrites": [
+      "manual/review/**",
+      "verification/**",
+      "R/review-*.json"
+    ],
+    "sourceOnlyMath": true,
+    "equipmentBuild": "not_run",
+    "wpfExecution": "not_run",
+    "vendorLoad": "not_run",
+    "communications": "not_run",
+    "aeroScript": "not_run",
+    "operatingRecordsUsed": false,
+    "oldTestPassAddedToCurrent": 0,
+    "pluginAssessment": "GitHub tools available metadata checked; this local immutable-source subtask did not need remote connector/auth call. No connector-use success claimed."
+  },
+  "changes": [
+    {
+      "id": "C1",
+      "title": "일반Fine mask-free행·요청줄수부족거부",
+      "evidence": [
+        {
+          "path": "Drilling.Common/Review/CReviewRulePlanBuilder.cs",
+          "startLine": 343,
+          "endLine": 443,
+          "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L343-L443"
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "ZeroLineFollowUp종전선택분리·AUTO제외원인전달",
+      "evidence": [
+        {
+          "path": "Drilling.Common/Review/CAutoFineReviewCoordinator.cs",
+          "startLine": 230,
+          "endLine": 262,
+          "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L230-L262"
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "title": "MatrixColumn논리열·globalY양끝clamp",
+      "evidence": [
+        {
+          "path": "Drilling.Common/Review/CReviewManager.cs",
+          "startLine": 3643,
+          "endLine": 3657,
+          "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewManager.cs#L3643-L3657"
+        },
+        {
+          "path": "Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs",
+          "startLine": 60,
+          "endLine": 89,
+          "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs#L60-L89"
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "title": "Sample검증메시지preview/START/재검증전파",
+      "evidence": [
+        {
+          "path": "Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs",
+          "startLine": 326,
+          "endLine": 354,
+          "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L326-L354"
+        },
+        {
+          "path": "Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs",
+          "startLine": 231,
+          "endLine": 244,
+          "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L231-L244"
+        },
+        {
+          "path": "Drilling.UI/Views/CManualInspectionSampleView.xaml.cs",
+          "startLine": 1275,
+          "endLine": 1290,
+          "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1275-L1290"
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "title": "외부Config/Data계약·MOF/로그경로·보호윈도우Offline보류",
+      "evidence": [
+        {
+          "path": "Drilling.UI/CAppStartup.cs",
+          "startLine": 122,
+          "endLine": 154,
+          "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CAppStartup.cs#L122-L154"
+        },
+        {
+          "path": "Drilling.Common/Station/CStationProcess.cs",
+          "startLine": 4635,
+          "endLine": 4788,
+          "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4635-L4788"
+        }
+      ]
+    }
+  ],
+  "dataflows": [
+    {
+      "id": "fine",
+      "producer": "cell rotated Design coordinates + rule MASKING/CHESS reasons",
+      "transform": "mask-free logical row selection → points/OK error → MatrixColumn or Xfallback → globalY Lagrange/interior+edgeclamp",
+      "consumer": "Sample/Auto/ManualFine/ReviewData deltas → Replace/Accumulate F → common CSV writer → next DoReady",
+      "units": "Manager mm; Sample DESIGN µm /1000; Workspace DESIGN µm; helper preserves caller unit",
+      "limits": "실제Sample와별도Workspace열키·보호·입력생명주기차이유지"
+    }
+  ],
+  "findings": [
+    {
+      "id": "RV1208-N1",
+      "severity": "medium",
+      "status": "math_limitation_reproduced_full_ui_not_run",
+      "title": "논리열 도입 후에도90° global DesignY 중복은 거부될 수 있음",
+      "detail": "Manager는논리열을주입하지만보간축은회전후globalY다. 실제Cell계산기90°합성입력에서같은logicalcolumn의Y가round6중복되어현재helper가예외를냈다. 실기결함/회전전체불합격으로확대하지않는다.",
+      "evidence": [
+        {
+          "path": "Drilling.Common/Recipe/CCellPatternCalculator.cs",
+          "startLine": 224,
+          "endLine": 247,
+          "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Recipe/CCellPatternCalculator.cs#L224-L247"
+        },
+        {
+          "path": "Drilling.Common/Review/CReviewManager.cs",
+          "startLine": 3643,
+          "endLine": 3657,
+          "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewManager.cs#L3643-L3657"
+        },
+        {
+          "path": "Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs",
+          "startLine": 31,
+          "endLine": 42,
+          "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs#L31-L42"
+        }
+      ],
+      "testPlan": "허용회전각0/45/90/180과Fine1/3/5/7줄을실제Plan에서대조·localrow축요구합의",
+      "runtimeReproduced": false,
+      "isolatedMathReproduced": true
+    },
+    {
+      "id": "RV1208-N2",
+      "severity": "medium",
+      "status": "caller_difference_static",
+      "title": "별도 Manual Workspace는 MatrixColumn 미지정 X fallback 유지",
+      "detail": "활성Sample/Auto/기존Fine/File의Manager경로와별도Workspace직접재계산이같은helper라도동일열키를쓰지않는다. helper단독nullfallback/논리열X흔들림검사는현재회귀에포함하되전체Workspace실행시험은아니다.",
+      "evidence": [
+        {
+          "path": "Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs",
+          "startLine": 555,
+          "endLine": 575,
+          "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs#L555-L575"
+        },
+        {
+          "path": "Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs",
+          "startLine": 60,
+          "endLine": 68,
+          "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs#L60-L68"
+        }
+      ],
+      "testPlan": "동일가상회전Cell의Sample대비별도파일Fine재계산에서대상키/값/빠진열비교",
+      "runtimeReproduced": false
+    },
+    {
+      "id": "RV1208-L1",
+      "severity": "high",
+      "status": "retained_unchanged_call_path_static",
+      "title": "활성 Sample 저장에 별도 Backend의 수치·Field 한계 연결은 미확인",
+      "detail": "이번Math개선이Sample30/200µm·Field검증공백을고친것은아니다. Sample공통writer와별도Controller/Backend보호를분리한다.",
+      "evidence": [
+        {
+          "path": "Drilling.UI/Menu/Menus/CMenuReview.SampleOffsetApply.cs",
+          "startLine": 34,
+          "endLine": 83,
+          "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleOffsetApply.cs#L34-L83"
+        },
+        {
+          "path": "Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs",
+          "startLine": 45,
+          "endLine": 62,
+          "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L45-L62"
+        }
+      ],
+      "testPlan": "활성SampleΔ31µm/F210µm/Field밖후보의허용정책과실제검증연결확인",
+      "runtimeReproduced": false
+    },
+    {
+      "id": "RV1208-L2",
+      "severity": "medium",
+      "status": "retained_postcommit_boundary_static",
+      "title": "Sample Init 저장 후 준비무효화 실패의 부분성공 경계 유지",
+      "detail": "진입blocker와파일기준CAS는Station운전상태의원자적예약이아니다. 이번수학/Sampling변경으로해결됐다고보지않는다.",
+      "evidence": [
+        {
+          "path": "Drilling.UI/Menu/Menus/CMenuReview.SampleOffsetApply.cs",
+          "startLine": 86,
+          "endLine": 91,
+          "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleOffsetApply.cs#L86-L91"
+        },
+        {
+          "path": "Drilling.UI/Menu/Menus/CMenuCorrection.SampleOffsetHistory.cs",
+          "startLine": 8,
+          "endLine": 43,
+          "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.SampleOffsetHistory.cs#L8-L43"
+        }
+      ],
+      "testPlan": "확인창뒤다른진입점상태변경·파일commit/Invalidate/UI안내구분",
+      "runtimeReproduced": false
+    },
+    {
+      "id": "RV1208-L3",
+      "severity": "medium",
+      "status": "retained_internal_polynomial_risk",
+      "title": "범위 밖 외삽은 끝값으로 대체됐으나 내부 Lagrange overshoot는 별도",
+      "detail": "3개이상anchor의내부는전체다항식이고구간선형으로바뀐것이아니다. anchor0인열은기존값을보존하고Head는그룹키에없다.",
+      "evidence": [
+        {
+          "path": "Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs",
+          "startLine": 31,
+          "endLine": 89,
+          "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs#L31-L89"
+        }
+      ],
+      "testPlan": "비균등anchor·3/5/7줄·혼합Head/열별anchor부족·독립재가공잔차검증",
+      "runtimeReproduced": false
+    },
+    {
+      "id": "RV1208-D1",
+      "severity": "high",
+      "status": "deployment_contract_not_runtime_tested",
+      "title": "Config/Data 미추적 이후 외부 정의·Recipe·보정·이력 배포가 필요",
+      "detail": "현재Git에실CSV/JSON이없어코드schema계약만확인했다. JHMI정의는필수이며Recipe없음/OffsetEmpty/MOFnullfallback을실데이터복구로설명하지않는다.",
+      "evidence": [
+        {
+          "path": "Drilling.UI/CAppStartup.cs",
+          "startLine": 122,
+          "endLine": 154,
+          "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CAppStartup.cs#L122-L154"
+        },
+        {
+          "path": "Drilling.File/Parser/CCsvParser.cs",
+          "startLine": 280,
+          "endLine": 291,
+          "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/Parser/CCsvParser.cs#L280-L291"
+        },
+        {
+          "path": "Drilling.File/ReviewOffset/CReviewOffsetFile.cs",
+          "startLine": 127,
+          "endLine": 151,
+          "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L127-L151"
+        }
+      ],
+      "testPlan": "외부환경루트·필수정의/선택Recipe/최종Offset/결과/이력의승인된배포·초기상태대조",
+      "runtimeReproduced": false
+    }
+  ],
+  "risks": [
+    {
+      "id": "RV1208-N1",
+      "severity": "medium",
+      "status": "math_limitation_reproduced_full_ui_not_run",
+      "title": "논리열 도입 후에도90° global DesignY 중복은 거부될 수 있음",
+      "detail": "Manager는논리열을주입하지만보간축은회전후globalY다. 실제Cell계산기90°합성입력에서같은logicalcolumn의Y가round6중복되어현재helper가예외를냈다. 실기결함/회전전체불합격으로확대하지않는다.",
+      "evidence": [
+        {
+          "path": "Drilling.Common/Recipe/CCellPatternCalculator.cs",
+          "startLine": 224,
+          "endLine": 247,
+          "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Recipe/CCellPatternCalculator.cs#L224-L247"
+        },
+        {
+          "path": "Drilling.Common/Review/CReviewManager.cs",
+          "startLine": 3643,
+          "endLine": 3657,
+          "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewManager.cs#L3643-L3657"
+        },
+        {
+          "path": "Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs",
+          "startLine": 31,
+          "endLine": 42,
+          "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs#L31-L42"
+        }
+      ],
+      "testPlan": "허용회전각0/45/90/180과Fine1/3/5/7줄을실제Plan에서대조·localrow축요구합의",
+      "runtimeReproduced": false,
+      "isolatedMathReproduced": true
+    },
+    {
+      "id": "RV1208-N2",
+      "severity": "medium",
+      "status": "caller_difference_static",
+      "title": "별도 Manual Workspace는 MatrixColumn 미지정 X fallback 유지",
+      "detail": "활성Sample/Auto/기존Fine/File의Manager경로와별도Workspace직접재계산이같은helper라도동일열키를쓰지않는다. helper단독nullfallback/논리열X흔들림검사는현재회귀에포함하되전체Workspace실행시험은아니다.",
+      "evidence": [
+        {
+          "path": "Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs",
+          "startLine": 555,
+          "endLine": 575,
+          "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs#L555-L575"
+        },
+        {
+          "path": "Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs",
+          "startLine": 60,
+          "endLine": 68,
+          "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs#L60-L68"
+        }
+      ],
+      "testPlan": "동일가상회전Cell의Sample대비별도파일Fine재계산에서대상키/값/빠진열비교",
+      "runtimeReproduced": false
+    },
+    {
+      "id": "RV1208-L1",
+      "severity": "high",
+      "status": "retained_unchanged_call_path_static",
+      "title": "활성 Sample 저장에 별도 Backend의 수치·Field 한계 연결은 미확인",
+      "detail": "이번Math개선이Sample30/200µm·Field검증공백을고친것은아니다. Sample공통writer와별도Controller/Backend보호를분리한다.",
+      "evidence": [
+        {
+          "path": "Drilling.UI/Menu/Menus/CMenuReview.SampleOffsetApply.cs",
+          "startLine": 34,
+          "endLine": 83,
+          "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleOffsetApply.cs#L34-L83"
+        },
+        {
+          "path": "Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs",
+          "startLine": 45,
+          "endLine": 62,
+          "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L45-L62"
+        }
+      ],
+      "testPlan": "활성SampleΔ31µm/F210µm/Field밖후보의허용정책과실제검증연결확인",
+      "runtimeReproduced": false
+    },
+    {
+      "id": "RV1208-L2",
+      "severity": "medium",
+      "status": "retained_postcommit_boundary_static",
+      "title": "Sample Init 저장 후 준비무효화 실패의 부분성공 경계 유지",
+      "detail": "진입blocker와파일기준CAS는Station운전상태의원자적예약이아니다. 이번수학/Sampling변경으로해결됐다고보지않는다.",
+      "evidence": [
+        {
+          "path": "Drilling.UI/Menu/Menus/CMenuReview.SampleOffsetApply.cs",
+          "startLine": 86,
+          "endLine": 91,
+          "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleOffsetApply.cs#L86-L91"
+        },
+        {
+          "path": "Drilling.UI/Menu/Menus/CMenuCorrection.SampleOffsetHistory.cs",
+          "startLine": 8,
+          "endLine": 43,
+          "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.SampleOffsetHistory.cs#L8-L43"
+        }
+      ],
+      "testPlan": "확인창뒤다른진입점상태변경·파일commit/Invalidate/UI안내구분",
+      "runtimeReproduced": false
+    },
+    {
+      "id": "RV1208-L3",
+      "severity": "medium",
+      "status": "retained_internal_polynomial_risk",
+      "title": "범위 밖 외삽은 끝값으로 대체됐으나 내부 Lagrange overshoot는 별도",
+      "detail": "3개이상anchor의내부는전체다항식이고구간선형으로바뀐것이아니다. anchor0인열은기존값을보존하고Head는그룹키에없다.",
+      "evidence": [
+        {
+          "path": "Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs",
+          "startLine": 31,
+          "endLine": 89,
+          "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs#L31-L89"
+        }
+      ],
+      "testPlan": "비균등anchor·3/5/7줄·혼합Head/열별anchor부족·독립재가공잔차검증",
+      "runtimeReproduced": false
+    },
+    {
+      "id": "RV1208-D1",
+      "severity": "high",
+      "status": "deployment_contract_not_runtime_tested",
+      "title": "Config/Data 미추적 이후 외부 정의·Recipe·보정·이력 배포가 필요",
+      "detail": "현재Git에실CSV/JSON이없어코드schema계약만확인했다. JHMI정의는필수이며Recipe없음/OffsetEmpty/MOFnullfallback을실데이터복구로설명하지않는다.",
+      "evidence": [
+        {
+          "path": "Drilling.UI/CAppStartup.cs",
+          "startLine": 122,
+          "endLine": 154,
+          "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CAppStartup.cs#L122-L154"
+        },
+        {
+          "path": "Drilling.File/Parser/CCsvParser.cs",
+          "startLine": 280,
+          "endLine": 291,
+          "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/Parser/CCsvParser.cs#L280-L291"
+        },
+        {
+          "path": "Drilling.File/ReviewOffset/CReviewOffsetFile.cs",
+          "startLine": 127,
+          "endLine": 151,
+          "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L127-L151"
+        }
+      ],
+      "testPlan": "외부환경루트·필수정의/선택Recipe/최종Offset/결과/이력의승인된배포·초기상태대조",
+      "runtimeReproduced": false
+    }
+  ],
+  "tests": {
+    "currentMath": {
+      "path": "review-math-validation.json",
+      "passed": true,
+      "total": 20
+    },
+    "samplingAndUI": "static_trace_not_run",
+    "ngAndUnitCallerGuard": "static_trace_not_counted_in20",
+    "oldPassTotalsIncluded": 0
+  },
+  "sourceLinks": {
+    "file": "review-source-links.json",
+    "count": 580,
+    "sourceFiles": 58,
+    "invalid": 0,
+    "localErrors": 0,
+    "fencesBalanced": true,
+    "manualAmbiguousLinksReviewed": 22
+  },
+  "sourceReadScope": [
+    {
+      "path": "Drilling.Common/Correction/CAlignInterpolation.cs",
+      "reviewMode": "inherited current cited span/hash checked; not new complete whole-file review",
+      "citedRanges": [
+        {
+          "startLine": 276,
+          "endLine": 293
+        },
+        {
+          "startLine": 294,
+          "endLine": 320
+        },
+        {
+          "startLine": 247,
+          "endLine": 261
+        },
+        {
+          "startLine": 382,
+          "endLine": 393
+        },
+        {
+          "startLine": 426,
+          "endLine": 455
+        },
+        {
+          "startLine": 322,
+          "endLine": 332
+        },
+        {
+          "startLine": 426,
+          "endLine": 436
+        },
+        {
+          "startLine": 385,
+          "endLine": 393
+        },
+        {
+          "startLine": 451,
+          "endLine": 460
+        },
+        {
+          "startLine": 462,
+          "endLine": 493
+        },
+        {
+          "startLine": 268,
+          "endLine": 273
+        },
+        {
+          "startLine": 334,
+          "endLine": 344
+        },
+        {
+          "startLine": 346,
+          "endLine": 377
+        },
+        {
+          "startLine": 9,
+          "endLine": 109
+        },
+        {
+          "startLine": 322,
+          "endLine": 365
+        },
+        {
+          "startLine": 191,
+          "endLine": 215
+        },
+        {
+          "startLine": 276,
+          "endLine": 318
+        }
+      ],
+      "beforeSha256": "52be19d632488f70435f9c08a0b0ae82c36635c914161a731333839df3aaa94b",
+      "afterSha256": "52be19d632488f70435f9c08a0b0ae82c36635c914161a731333839df3aaa94b"
+    },
+    {
+      "path": "Drilling.Common/Correction/CDefaultOffsetCalibration.cs",
+      "reviewMode": "inherited current cited span/hash checked; not new complete whole-file review",
+      "citedRanges": [
+        {
+          "startLine": 29,
+          "endLine": 59
+        },
+        {
+          "startLine": 29,
+          "endLine": 62
+        },
+        {
+          "startLine": 65,
+          "endLine": 120
+        },
+        {
+          "startLine": 64,
+          "endLine": 90
+        },
+        {
+          "startLine": 14,
+          "endLine": 19
+        },
+        {
+          "startLine": 132,
+          "endLine": 143
+        },
+        {
+          "startLine": 299,
+          "endLine": 322
+        },
+        {
+          "startLine": 241,
+          "endLine": 265
+        },
+        {
+          "startLine": 238,
+          "endLine": 254
+        },
+        {
+          "startLine": 29,
+          "endLine": 59
+        },
+        {
+          "startLine": 43,
+          "endLine": 59
+        },
+        {
+          "startLine": 144,
+          "endLine": 208
+        },
+        {
+          "startLine": 43,
+          "endLine": 47
+        },
+        {
+          "startLine": 241,
+          "endLine": 265
+        },
+        {
+          "startLine": 193,
+          "endLine": 207
+        },
+        {
+          "startLine": 208,
+          "endLine": 235
+        },
+        {
+          "startLine": 69,
+          "endLine": 74
+        },
+        {
+          "startLine": 271,
+          "endLine": 294
+        },
+        {
+          "startLine": 93,
+          "endLine": 102
+        },
+        {
+          "startLine": 124,
+          "endLine": 159
+        },
+        {
+          "startLine": 193,
+          "endLine": 235
+        },
+        {
+          "startLine": 65,
+          "endLine": 88
+        },
+        {
+          "startLine": 241,
+          "endLine": 269
+        },
+        {
+          "startLine": 32,
+          "endLine": 50
+        },
+        {
+          "startLine": 198,
+          "endLine": 211
+        },
+        {
+          "startLine": 287,
+          "endLine": 294
+        }
+      ],
+      "beforeSha256": "806ffafa140d6f0baa1d791225aec09a033f799f8a440b1aa07effeb3602a641",
+      "afterSha256": "806ffafa140d6f0baa1d791225aec09a033f799f8a440b1aa07effeb3602a641"
+    },
+    {
+      "path": "Drilling.Common/Interface/Vision/CVisionComm.cs",
+      "reviewMode": "inherited current cited span/hash checked; not new complete whole-file review",
+      "citedRanges": [
+        {
+          "startLine": 93,
+          "endLine": 123
+        },
+        {
+          "startLine": 275,
+          "endLine": 342
+        },
+        {
+          "startLine": 93,
+          "endLine": 123
+        },
+        {
+          "startLine": 581,
+          "endLine": 599
+        },
+        {
+          "startLine": 275,
+          "endLine": 312
+        },
+        {
+          "startLine": 315,
+          "endLine": 342
+        },
+        {
+          "startLine": 563,
+          "endLine": 564
+        },
+        {
+          "startLine": 648,
+          "endLine": 672
+        },
+        {
+          "startLine": 989,
+          "endLine": 990
+        },
+        {
+          "startLine": 333,
+          "endLine": 342
+        },
+        {
+          "startLine": 535,
+          "endLine": 553
+        },
+        {
+          "startLine": 960,
+          "endLine": 980
+        },
+        {
+          "startLine": 581,
+          "endLine": 599
+        },
+        {
+          "startLine": 960,
+          "endLine": 980
+        },
+        {
+          "startLine": 275,
+          "endLine": 312
+        },
+        {
+          "startLine": 548,
+          "endLine": 552
+        },
+        {
+          "startLine": 275,
+          "endLine": 299
+        }
+      ],
+      "beforeSha256": "5534448198c3a9db2dd6342cd0e3f2fdc2c30e0cb86326d4ade8d5ed8e09123f",
+      "afterSha256": "5534448198c3a9db2dd6342cd0e3f2fdc2c30e0cb86326d4ade8d5ed8e09123f"
+    },
+    {
+      "path": "Drilling.Common/Log/CLogManager.cs",
+      "reviewMode": "inherited current cited span/hash checked; not new complete whole-file review",
+      "citedRanges": [
+        {
+          "startLine": 1045,
+          "endLine": 1107
+        },
+        {
+          "startLine": 1251,
+          "endLine": 1267
+        }
+      ],
+      "beforeSha256": "0f2ab3013295ff273541fbf5b8dc3ef8c5904db88c041d952b21e3f17ac7239d",
+      "afterSha256": "0f2ab3013295ff273541fbf5b8dc3ef8c5904db88c041d952b21e3f17ac7239d"
+    },
+    {
+      "path": "Drilling.Common/Managers/CAlignKeyMarginSettings.cs",
+      "reviewMode": "inherited current cited span/hash checked; not new complete whole-file review",
+      "citedRanges": [
+        {
+          "startLine": 6,
+          "endLine": 51
+        }
+      ],
+      "beforeSha256": "1d5a5568cadfa7d9c22efe92232696811c540a7535f971bc50cdeb845f216f37",
+      "afterSha256": "1d5a5568cadfa7d9c22efe92232696811c540a7535f971bc50cdeb845f216f37"
+    },
+    {
+      "path": "Drilling.Common/Managers/CManager.cs",
+      "reviewMode": "current diff and targeted full function/caller ranges read",
+      "citedRanges": [
+        {
+          "startLine": 124,
+          "endLine": 136
+        },
+        {
+          "startLine": 142,
+          "endLine": 147
+        }
+      ],
+      "beforeSha256": "991753e6d40114ec8bcde0c53e457f0a6c14fbea0e4744cbf2634bc1f14d8c76",
+      "afterSha256": "991753e6d40114ec8bcde0c53e457f0a6c14fbea0e4744cbf2634bc1f14d8c76"
+    },
+    {
+      "path": "Drilling.Common/Managers/CRecipeManager.cs",
+      "reviewMode": "inherited current cited span/hash checked; not new complete whole-file review",
+      "citedRanges": [
+        {
+          "startLine": 428,
+          "endLine": 452
+        }
+      ],
+      "beforeSha256": "b8d208d8945081e6a6d500f40d51e3f4fca414124329325c36c7fffedb86c9b9",
+      "afterSha256": "b8d208d8945081e6a6d500f40d51e3f4fca414124329325c36c7fffedb86c9b9"
+    },
+    {
+      "path": "Drilling.Common/Product/CProductManager.cs",
+      "reviewMode": "inherited current cited span/hash checked; not new complete whole-file review",
+      "citedRanges": [
+        {
+          "startLine": 445,
+          "endLine": 507
+        },
+        {
+          "startLine": 445,
+          "endLine": 507
+        },
+        {
+          "startLine": 25,
+          "endLine": 121
+        },
+        {
+          "startLine": 790,
+          "endLine": 820
+        },
+        {
+          "startLine": 823,
+          "endLine": 878
+        },
+        {
+          "startLine": 1050,
+          "endLine": 1058
+        }
+      ],
+      "beforeSha256": "2bf74d7b1467df2ed769d1c20caa241b871981c39407b1e261f9c7009bff4869",
+      "afterSha256": "2bf74d7b1467df2ed769d1c20caa241b871981c39407b1e261f9c7009bff4869"
+    },
+    {
+      "path": "Drilling.Common/Recipe/CCellPatternCalculator.cs",
+      "reviewMode": "current diff and targeted full function/caller ranges read",
+      "citedRanges": [
+        {
+          "startLine": 224,
+          "endLine": 247
+        },
+        {
+          "startLine": 224,
+          "endLine": 247
+        },
+        {
+          "startLine": 224,
+          "endLine": 247
+        }
+      ],
+      "beforeSha256": "2d09557b69d8cf7e03b380e9adf01f5938a8d0b9f7bdf79dff397778013431fd",
+      "afterSha256": "2d09557b69d8cf7e03b380e9adf01f5938a8d0b9f7bdf79dff397778013431fd"
+    },
+    {
+      "path": "Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs",
+      "reviewMode": "inherited current cited span/hash checked; not new complete whole-file review",
+      "citedRanges": [
+        {
+          "startLine": 141,
+          "endLine": 156
+        },
+        {
+          "startLine": 1228,
+          "endLine": 1239
+        },
+        {
+          "startLine": 1193,
+          "endLine": 1225
+        },
+        {
+          "startLine": 1306,
+          "endLine": 1327
+        },
+        {
+          "startLine": 876,
+          "endLine": 933
+        },
+        {
+          "startLine": 811,
+          "endLine": 873
+        },
+        {
+          "startLine": 876,
+          "endLine": 933
+        },
+        {
+          "startLine": 836,
+          "endLine": 873
+        },
+        {
+          "startLine": 904,
+          "endLine": 970
+        },
+        {
+          "startLine": 790,
+          "endLine": 808
+        },
+        {
+          "startLine": 951,
+          "endLine": 997
+        },
+        {
+          "startLine": 951,
+          "endLine": 970
+        },
+        {
+          "startLine": 663,
+          "endLine": 674
+        },
+        {
+          "startLine": 141,
+          "endLine": 156
+        },
+        {
+          "startLine": 1164,
+          "endLine": 1239
+        },
+        {
+          "startLine": 1137,
+          "endLine": 1162
+        },
+        {
+          "startLine": 1193,
+          "endLine": 1239
+        },
+        {
+          "startLine": 141,
+          "endLine": 156
+        },
+        {
+          "startLine": 33,
+          "endLine": 37
+        },
+        {
+          "startLine": 141,
+          "endLine": 156
+        },
+        {
+          "startLine": 204,
+          "endLine": 210
+        },
+        {
+          "startLine": 141,
+          "endLine": 156
+        },
+        {
+          "startLine": 61,
+          "endLine": 67
+        },
+        {
+          "startLine": 141,
+          "endLine": 156
+        },
+        {
+          "startLine": 141,
+          "endLine": 156
+        },
+        {
+          "startLine": 141,
+          "endLine": 156
+        },
+        {
+          "startLine": 717,
+          "endLine": 733
+        },
+        {
+          "startLine": 141,
+          "endLine": 156
+        },
+        {
+          "startLine": 275,
+          "endLine": 281
+        },
+        {
+          "startLine": 1238,
+          "endLine": 1239
+        },
+        {
+          "startLine": 663,
+          "endLine": 669
+        },
+        {
+          "startLine": 1164,
+          "endLine": 1183
+        }
+      ],
+      "beforeSha256": "142fd432b5de1af2fc70c6e1ecccd3b4d42b85253ecda3e3c0342ae6fec6fa5a",
+      "afterSha256": "142fd432b5de1af2fc70c6e1ecccd3b4d42b85253ecda3e3c0342ae6fec6fa5a"
+    },
+    {
+      "path": "Drilling.Common/Review/CAutoFineReviewCoordinator.cs",
+      "reviewMode": "current diff and targeted full function/caller ranges read",
+      "citedRanges": [
+        {
+          "startLine": 230,
+          "endLine": 262
+        },
+        {
+          "startLine": 204,
+          "endLine": 291
+        },
+        {
+          "startLine": 272,
+          "endLine": 281
+        },
+        {
+          "startLine": 212,
+          "endLine": 230
+        },
+        {
+          "startLine": 230,
+          "endLine": 285
+        },
+        {
+          "startLine": 173,
+          "endLine": 200
+        },
+        {
+          "startLine": 43,
+          "endLine": 76
+        },
+        {
+          "startLine": 204,
+          "endLine": 291
+        },
+        {
+          "startLine": 252,
+          "endLine": 285
+        },
+        {
+          "startLine": 230,
+          "endLine": 285
+        },
+        {
+          "startLine": 173,
+          "endLine": 200
+        },
+        {
+          "startLine": 95,
+          "endLine": 153
+        },
+        {
+          "startLine": 43,
+          "endLine": 77
+        },
+        {
+          "startLine": 95,
+          "endLine": 122
+        },
+        {
+          "startLine": 123,
+          "endLine": 153
+        },
+        {
+          "startLine": 123,
+          "endLine": 153
+        },
+        {
+          "startLine": 29,
+          "endLine": 76
+        },
+        {
+          "startLine": 167,
+          "endLine": 170
+        },
+        {
+          "startLine": 79,
+          "endLine": 122
+        },
+        {
+          "startLine": 103,
+          "endLine": 121
+        },
+        {
+          "startLine": 123,
+          "endLine": 153
+        },
+        {
+          "startLine": 123,
+          "endLine": 153
+        },
+        {
+          "startLine": 123,
+          "endLine": 170
+        },
+        {
+          "startLine": 43,
+          "endLine": 76
+        },
+        {
+          "startLine": 173,
+          "endLine": 200
+        },
+        {
+          "startLine": 205,
+          "endLine": 218
+        },
+        {
+          "startLine": 252,
+          "endLine": 264
+        },
+        {
+          "startLine": 204,
+          "endLine": 291
+        },
+        {
+          "startLine": 123,
+          "endLine": 153
+        }
+      ],
+      "beforeSha256": "daee09cfe08d2d6b220aa76c59dfe0b96296ba63f8502e8c53abb525b1bbb605",
+      "afterSha256": "daee09cfe08d2d6b220aa76c59dfe0b96296ba63f8502e8c53abb525b1bbb605"
+    },
+    {
+      "path": "Drilling.Common/Review/CManualInspectionCoordinateBridge.cs",
+      "reviewMode": "inherited current cited span/hash checked; not new complete whole-file review",
+      "citedRanges": [
+        {
+          "startLine": 14,
+          "endLine": 44
+        },
+        {
+          "startLine": 54,
+          "endLine": 83
+        },
+        {
+          "startLine": 14,
+          "endLine": 49
+        },
+        {
+          "startLine": 73,
+          "endLine": 81
+        },
+        {
+          "startLine": 58,
+          "endLine": 83
+        }
+      ],
+      "beforeSha256": "4d1753b71ff3fb62b022b362e94f95c9832452841d3c81f21b38ee3b1c21640c",
+      "afterSha256": "4d1753b71ff3fb62b022b362e94f95c9832452841d3c81f21b38ee3b1c21640c"
+    },
+    {
+      "path": "Drilling.Common/Review/CManualInspectionResultProjection.cs",
+      "reviewMode": "inherited current cited span/hash checked; not new complete whole-file review",
+      "citedRanges": [
+        {
+          "startLine": 5,
+          "endLine": 25
+        },
+        {
+          "startLine": 10,
+          "endLine": 17
+        },
+        {
+          "startLine": 33,
+          "endLine": 76
+        },
+        {
+          "startLine": 58,
+          "endLine": 83
+        },
+        {
+          "startLine": 33,
+          "endLine": 76
+        }
+      ],
+      "beforeSha256": "da154b91bd124476ac7e3d06d2fa35ae4275249b1e814f0a55d61239822cb8de",
+      "afterSha256": "da154b91bd124476ac7e3d06d2fa35ae4275249b1e814f0a55d61239822cb8de"
+    },
+    {
+      "path": "Drilling.Common/Review/CReviewManager.cs",
+      "reviewMode": "current diff and targeted full function/caller ranges read",
+      "citedRanges": [
+        {
+          "startLine": 3630,
+          "endLine": 3657
+        },
+        {
+          "startLine": 154,
+          "endLine": 195
+        },
+        {
+          "startLine": 1002,
+          "endLine": 1014
+        },
+        {
+          "startLine": 154,
+          "endLine": 197
+        },
+        {
+          "startLine": 2135,
+          "endLine": 2165
+        },
+        {
+          "startLine": 502,
+          "endLine": 556
+        },
+        {
+          "startLine": 681,
+          "endLine": 778
+        },
+        {
+          "startLine": 154,
+          "endLine": 197
+        },
+        {
+          "startLine": 1002,
+          "endLine": 1022
+        },
+        {
+          "startLine": 178,
+          "endLine": 197
+        },
+        {
+          "startLine": 743,
+          "endLine": 778
+        },
+        {
+          "startLine": 154,
+          "endLine": 188
+        },
+        {
+          "startLine": 183,
+          "endLine": 197
+        },
+        {
+          "startLine": 1002,
+          "endLine": 1022
+        },
+        {
+          "startLine": 1012,
+          "endLine": 1022
+        },
+        {
+          "startLine": 3661,
+          "endLine": 3689
+        },
+        {
+          "startLine": 502,
+          "endLine": 574
+        },
+        {
+          "startLine": 743,
+          "endLine": 778
+        },
+        {
+          "startLine": 154,
+          "endLine": 197
+        },
+        {
+          "startLine": 2727,
+          "endLine": 2776
+        },
+        {
+          "startLine": 1382,
+          "endLine": 1427
+        },
+        {
+          "startLine": 1393,
+          "endLine": 1423
+        },
+        {
+          "startLine": 153,
+          "endLine": 197
+        },
+        {
+          "startLine": 507,
+          "endLine": 546
+        },
+        {
+          "startLine": 577,
+          "endLine": 599
+        },
+        {
+          "startLine": 2858,
+          "endLine": 2909
+        },
+        {
+          "startLine": 2912,
+          "endLine": 2943
+        },
+        {
+          "startLine": 28,
+          "endLine": 34
+        },
+        {
+          "startLine": 215,
+          "endLine": 250
+        },
+        {
+          "startLine": 2212,
+          "endLine": 2230
+        },
+        {
+          "startLine": 1978,
+          "endLine": 2000
+        },
+        {
+          "startLine": 3643,
+          "endLine": 3657
+        },
+        {
+          "startLine": 3630,
+          "endLine": 3642
+        },
+        {
+          "startLine": 2613,
+          "endLine": 2616
+        },
+        {
+          "startLine": 2135,
+          "endLine": 2165
+        },
+        {
+          "startLine": 2370,
+          "endLine": 2397
+        },
+        {
+          "startLine": 2158,
+          "endLine": 2165
+        },
+        {
+          "startLine": 2858,
+          "endLine": 2909
+        },
+        {
+          "startLine": 2912,
+          "endLine": 2943
+        },
+        {
+          "startLine": 2370,
+          "endLine": 2383
+        },
+        {
+          "startLine": 2386,
+          "endLine": 2397
+        },
+        {
+          "startLine": 2386,
+          "endLine": 2397
+        },
+        {
+          "startLine": 2323,
+          "endLine": 2355
+        },
+        {
+          "startLine": 3661,
+          "endLine": 3681
+        },
+        {
+          "startLine": 2323,
+          "endLine": 2356
+        },
+        {
+          "startLine": 2370,
+          "endLine": 2397
+        },
+        {
+          "startLine": 1130,
+          "endLine": 1170
+        },
+        {
+          "startLine": 4067,
+          "endLine": 4104
+        },
+        {
+          "startLine": 2332,
+          "endLine": 2398
+        },
+        {
+          "startLine": 3661,
+          "endLine": 3682
+        },
+        {
+          "startLine": 2387,
+          "endLine": 2402
+        },
+        {
+          "startLine": 3630,
+          "endLine": 3657
+        },
+        {
+          "startLine": 4404,
+          "endLine": 4412
+        },
+        {
+          "startLine": 3630,
+          "endLine": 3657
+        },
+        {
+          "startLine": 3630,
+          "endLine": 3657
+        },
+        {
+          "startLine": 3630,
+          "endLine": 3657
+        },
+        {
+          "startLine": 2386,
+          "endLine": 2397
+        },
+        {
+          "startLine": 3661,
+          "endLine": 3689
+        },
+        {
+          "startLine": 3630,
+          "endLine": 3657
+        },
+        {
+          "startLine": 795,
+          "endLine": 908
+        },
+        {
+          "startLine": 2745,
+          "endLine": 2788
+        },
+        {
+          "startLine": 1619,
+          "endLine": 1637
+        },
+        {
+          "startLine": 1650,
+          "endLine": 1672
+        },
+        {
+          "startLine": 1676,
+          "endLine": 1692
+        },
+        {
+          "startLine": 1776,
+          "endLine": 1799
+        },
+        {
+          "startLine": 1576,
+          "endLine": 1598
+        },
+        {
+          "startLine": 1030,
+          "endLine": 1046
+        },
+        {
+          "startLine": 2754,
+          "endLine": 2763
+        },
+        {
+          "startLine": 1393,
+          "endLine": 1423
+        },
+        {
+          "startLine": 3213,
+          "endLine": 3233
+        },
+        {
+          "startLine": 3172,
+          "endLine": 3199
+        },
+        {
+          "startLine": 3643,
+          "endLine": 3657
+        }
+      ],
+      "beforeSha256": "5b28c5c46abed98cb2537439809a4f41b88cabed0c7eaddb668784da5746e1e0",
+      "afterSha256": "5b28c5c46abed98cb2537439809a4f41b88cabed0c7eaddb668784da5746e1e0"
+    },
+    {
+      "path": "Drilling.Common/Review/CReviewMeasurementOffset.cs",
+      "reviewMode": "inherited current cited span/hash checked; not new complete whole-file review",
+      "citedRanges": [
+        {
+          "startLine": 5,
+          "endLine": 18
+        },
+        {
+          "startLine": 12,
+          "endLine": 18
+        },
+        {
+          "startLine": 5,
+          "endLine": 18
+        },
+        {
+          "startLine": 12,
+          "endLine": 18
+        }
+      ],
+      "beforeSha256": "24233f0c7c233a1bbc70ff0306056e5582d509abe10756786fbd7c03bd29de61",
+      "afterSha256": "24233f0c7c233a1bbc70ff0306056e5582d509abe10756786fbd7c03bd29de61"
+    },
+    {
+      "path": "Drilling.Common/Review/CReviewResultLevelSettings.cs",
+      "reviewMode": "inherited current cited span/hash checked; not new complete whole-file review",
+      "citedRanges": [
+        {
+          "startLine": 23,
+          "endLine": 54
+        },
+        {
+          "startLine": 60,
+          "endLine": 87
+        },
+        {
+          "startLine": 114,
+          "endLine": 165
+        }
+      ],
+      "beforeSha256": "2e2d5efacbed39982d3eb49b8137ee70d1a18546f11dae358822584ee0e95c39",
+      "afterSha256": "2e2d5efacbed39982d3eb49b8137ee70d1a18546f11dae358822584ee0e95c39"
+    },
+    {
+      "path": "Drilling.Common/Review/CReviewRulePlanBuilder.cs",
+      "reviewMode": "current diff and targeted full function/caller ranges read",
+      "citedRanges": [
+        {
+          "startLine": 4,
+          "endLine": 18
+        },
+        {
+          "startLine": 343,
+          "endLine": 443
+        },
+        {
+          "startLine": 269,
+          "endLine": 281
+        },
+        {
+          "startLine": 343,
+          "endLine": 443
+        },
+        {
+          "startLine": 343,
+          "endLine": 443
+        },
+        {
+          "startLine": 353,
+          "endLine": 378
+        },
+        {
+          "startLine": 4,
+          "endLine": 18
+        },
+        {
+          "startLine": 4,
+          "endLine": 18
+        },
+        {
+          "startLine": 269,
+          "endLine": 281
+        }
+      ],
+      "beforeSha256": "d4c481c952d7c4c873497d61445fcb6d577aed14fa9a83277a5e0b4d1e3e62e0",
+      "afterSha256": "d4c481c952d7c4c873497d61445fcb6d577aed14fa9a83277a5e0b4d1e3e62e0"
+    },
+    {
+      "path": "Drilling.Common/Review/CZeroDefenceRecipePlan.cs",
+      "reviewMode": "inherited current cited span/hash checked; not new complete whole-file review",
+      "citedRanges": [
+        {
+          "startLine": 18,
+          "endLine": 43
+        },
+        {
+          "startLine": 64,
+          "endLine": 81
+        }
+      ],
+      "beforeSha256": "2e2845eaeefb78debf2e3eae3e71ae7a8dab3a2001a77c93678fa69dc5662008",
+      "afterSha256": "2e2845eaeefb78debf2e3eae3e71ae7a8dab3a2001a77c93678fa69dc5662008"
+    },
+    {
+      "path": "Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs",
+      "reviewMode": "current diff and targeted full function/caller ranges read",
+      "citedRanges": [
+        {
+          "startLine": 18,
+          "endLine": 89
+        },
+        {
+          "startLine": 18,
+          "endLine": 89
+        },
+        {
+          "startLine": 31,
+          "endLine": 42
+        },
+        {
+          "startLine": 18,
+          "endLine": 89
+        },
+        {
+          "startLine": 18,
+          "endLine": 89
+        },
+        {
+          "startLine": 31,
+          "endLine": 68
+        }
+      ],
+      "beforeSha256": "ec4e9d5bd7ad1129c23e2f1c83b1351ff81095c321d6224d40eb3e362c10792c",
+      "afterSha256": "ec4e9d5bd7ad1129c23e2f1c83b1351ff81095c321d6224d40eb3e362c10792c"
+    },
+    {
+      "path": "Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs",
+      "reviewMode": "current diff and targeted full function/caller ranges read",
+      "citedRanges": [
+        {
+          "startLine": 547,
+          "endLine": 580
+        },
+        {
+          "startLine": 555,
+          "endLine": 580
+        },
+        {
+          "startLine": 547,
+          "endLine": 580
+        },
+        {
+          "startLine": 490,
+          "endLine": 506
+        },
+        {
+          "startLine": 775,
+          "endLine": 803
+        },
+        {
+          "startLine": 847,
+          "endLine": 852
+        },
+        {
+          "startLine": 397,
+          "endLine": 438
+        },
+        {
+          "startLine": 1092,
+          "endLine": 1152
+        },
+        {
+          "startLine": 651,
+          "endLine": 669
+        },
+        {
+          "startLine": 1184,
+          "endLine": 1201
+        },
+        {
+          "startLine": 1048,
+          "endLine": 1082
+        },
+        {
+          "startLine": 1230,
+          "endLine": 1310
+        },
+        {
+          "startLine": 818,
+          "endLine": 842
+        },
+        {
+          "startLine": 1112,
+          "endLine": 1136
+        },
+        {
+          "startLine": 555,
+          "endLine": 580
+        },
+        {
+          "startLine": 490,
+          "endLine": 506
+        },
+        {
+          "startLine": 769,
+          "endLine": 803
+        },
+        {
+          "startLine": 847,
+          "endLine": 852
+        },
+        {
+          "startLine": 748,
+          "endLine": 757
+        },
+        {
+          "startLine": 397,
+          "endLine": 438
+        },
+        {
+          "startLine": 1063,
+          "endLine": 1082
+        },
+        {
+          "startLine": 818,
+          "endLine": 842
+        },
+        {
+          "startLine": 1724,
+          "endLine": 1728
+        },
+        {
+          "startLine": 547,
+          "endLine": 593
+        },
+        {
+          "startLine": 651,
+          "endLine": 669
+        },
+        {
+          "startLine": 1184,
+          "endLine": 1201
+        },
+        {
+          "startLine": 1230,
+          "endLine": 1310
+        },
+        {
+          "startLine": 954,
+          "endLine": 1088
+        },
+        {
+          "startLine": 1093,
+          "endLine": 1152
+        },
+        {
+          "startLine": 555,
+          "endLine": 575
+        }
+      ],
+      "beforeSha256": "94f40eb616176d45736459d2cd00970e06db13b4757ba29a4b377b64e9175f2b",
+      "afterSha256": "94f40eb616176d45736459d2cd00970e06db13b4757ba29a4b377b64e9175f2b"
+    },
+    {
+      "path": "Drilling.Common/Station/CStageReviewSequences.cs",
+      "reviewMode": "inherited current cited span/hash checked; not new complete whole-file review",
+      "citedRanges": [
+        {
+          "startLine": 655,
+          "endLine": 689
+        },
+        {
+          "startLine": 752,
+          "endLine": 812
+        },
+        {
+          "startLine": 752,
+          "endLine": 770
+        },
+        {
+          "startLine": 763,
+          "endLine": 812
+        },
+        {
+          "startLine": 752,
+          "endLine": 776
+        }
+      ],
+      "beforeSha256": "49e1a43341978bc8ae28013cebce4827cb99e933b04df32aab4ad74d5a9402a7",
+      "afterSha256": "49e1a43341978bc8ae28013cebce4827cb99e933b04df32aab4ad74d5a9402a7"
+    },
+    {
+      "path": "Drilling.Common/Station/CStationManager.cs",
+      "reviewMode": "current diff and targeted full function/caller ranges read",
+      "citedRanges": [
+        {
+          "startLine": 117,
+          "endLine": 121
+        }
+      ],
+      "beforeSha256": "28f6fe6332cb39901bd4138e5ffe596fb997392305555fdc3898678925c6c160",
+      "afterSha256": "28f6fe6332cb39901bd4138e5ffe596fb997392305555fdc3898678925c6c160"
+    },
+    {
+      "path": "Drilling.Common/Station/CStationProcess.cs",
+      "reviewMode": "current diff and targeted full function/caller ranges read",
+      "citedRanges": [
+        {
+          "startLine": 1549,
+          "endLine": 1600
+        },
+        {
+          "startLine": 4037,
+          "endLine": 4048
+        },
+        {
+          "startLine": 1549,
+          "endLine": 1600
+        },
+        {
+          "startLine": 1545,
+          "endLine": 1564
+        },
+        {
+          "startLine": 3728,
+          "endLine": 3743
+        },
+        {
+          "startLine": 2611,
+          "endLine": 2626
+        },
+        {
+          "startLine": 3169,
+          "endLine": 3184
+        },
+        {
+          "startLine": 1549,
+          "endLine": 1600
+        },
+        {
+          "startLine": 1549,
+          "endLine": 1564
+        },
+        {
+          "startLine": 4635,
+          "endLine": 4672
+        },
+        {
+          "startLine": 4713,
+          "endLine": 4788
+        },
+        {
+          "startLine": 5798,
+          "endLine": 5815
+        },
+        {
+          "startLine": 5813,
+          "endLine": 5833
+        },
+        {
+          "startLine": 3768,
+          "endLine": 3789
+        },
+        {
+          "startLine": 4386,
+          "endLine": 4459
+        },
+        {
+          "startLine": 4386,
+          "endLine": 4417
+        },
+        {
+          "startLine": 4635,
+          "endLine": 4788
+        },
+        {
+          "startLine": 4720,
+          "endLine": 4768
+        },
+        {
+          "startLine": 4669,
+          "endLine": 4683
+        },
+        {
+          "startLine": 4734,
+          "endLine": 4768
+        },
+        {
+          "startLine": 4752,
+          "endLine": 4768
+        },
+        {
+          "startLine": 4810,
+          "endLine": 4819
+        },
+        {
+          "startLine": 4400,
+          "endLine": 4410
+        },
+        {
+          "startLine": 4441,
+          "endLine": 4459
+        },
+        {
+          "startLine": 4697,
+          "endLine": 4708
+        },
+        {
+          "startLine": 4037,
+          "endLine": 4048
+        },
+        {
+          "startLine": 4310,
+          "endLine": 4318
+        },
+        {
+          "startLine": 5874,
+          "endLine": 5898
+        },
+        {
+          "startLine": 1567,
+          "endLine": 1575
+        },
+        {
+          "startLine": 272,
+          "endLine": 308
+        },
+        {
+          "startLine": 564,
+          "endLine": 570
+        },
+        {
+          "startLine": 1579,
+          "endLine": 1600
+        }
+      ],
+      "beforeSha256": "9d6bf6b68757cdd90dd7620de3075b78e47096f647ce80ebc2fc8963c47f0ca1",
+      "afterSha256": "9d6bf6b68757cdd90dd7620de3075b78e47096f647ce80ebc2fc8963c47f0ca1"
+    },
+    {
+      "path": "Drilling.File/Correction/CAlignOffsetLogFile.cs",
+      "reviewMode": "inherited current cited span/hash checked; not new complete whole-file review",
+      "citedRanges": [
+        {
+          "startLine": 20,
+          "endLine": 34
+        }
+      ],
+      "beforeSha256": "d54f0d5549ef3e6e1e267335827bed9c80245464d87c9d23091f7bb76b39330d",
+      "afterSha256": "d54f0d5549ef3e6e1e267335827bed9c80245464d87c9d23091f7bb76b39330d"
+    },
+    {
+      "path": "Drilling.File/JHMI/CJhmiRecipeFile.cs",
+      "reviewMode": "current diff and targeted full function/caller ranges read",
+      "citedRanges": [
+        {
+          "startLine": 62,
+          "endLine": 75
+        },
+        {
+          "startLine": 848,
+          "endLine": 858
+        }
+      ],
+      "beforeSha256": "83965473a623f54f27fccf5d963e476d696721927341629e26b0a525581bada4",
+      "afterSha256": "83965473a623f54f27fccf5d963e476d696721927341629e26b0a525581bada4"
+    },
+    {
+      "path": "Drilling.File/JHMI/CSettingFile.cs",
+      "reviewMode": "current diff and targeted full function/caller ranges read",
+      "citedRanges": [
+        {
+          "startLine": 238,
+          "endLine": 274
+        },
+        {
+          "startLine": 142,
+          "endLine": 153
+        },
+        {
+          "startLine": 142,
+          "endLine": 153
+        }
+      ],
+      "beforeSha256": "c049c9c77518b5df70fe76f234c4c5d952c9ef880aed3cd8cdd8845be89c0ab4",
+      "afterSha256": "c049c9c77518b5df70fe76f234c4c5d952c9ef880aed3cd8cdd8845be89c0ab4"
+    },
+    {
+      "path": "Drilling.File/Parser/CCsvParser.cs",
+      "reviewMode": "current diff and targeted full function/caller ranges read",
+      "citedRanges": [
+        {
+          "startLine": 280,
+          "endLine": 291
+        }
+      ],
+      "beforeSha256": "8d9850f57f3552310d7aec82c11c7a08ab13b30c9a0e6daf8ee9e649077fb644",
+      "afterSha256": "8d9850f57f3552310d7aec82c11c7a08ab13b30c9a0e6daf8ee9e649077fb644"
+    },
+    {
+      "path": "Drilling.File/Product/CProductFile.cs",
+      "reviewMode": "inherited current cited span/hash checked; not new complete whole-file review",
+      "citedRanges": [
+        {
+          "startLine": 157,
+          "endLine": 164
+        },
+        {
+          "startLine": 298,
+          "endLine": 309
+        }
+      ],
+      "beforeSha256": "450b06158f48549c563ec41a8ef58a22614382b29effa8361879af0bcf1d2900",
+      "afterSha256": "450b06158f48549c563ec41a8ef58a22614382b29effa8361879af0bcf1d2900"
+    },
+    {
+      "path": "Drilling.File/ReviewOffset/CReviewOffsetFile.cs",
+      "reviewMode": "current diff and targeted full function/caller ranges read",
+      "citedRanges": [
+        {
+          "startLine": 127,
+          "endLine": 151
+        },
+        {
+          "startLine": 14,
+          "endLine": 23
+        },
+        {
+          "startLine": 50,
+          "endLine": 108
+        },
+        {
+          "startLine": 942,
+          "endLine": 981
+        },
+        {
+          "startLine": 78,
+          "endLine": 108
+        },
+        {
+          "startLine": 391,
+          "endLine": 450
+        },
+        {
+          "startLine": 111,
+          "endLine": 151
+        },
+        {
+          "startLine": 364,
+          "endLine": 388
+        },
+        {
+          "startLine": 127,
+          "endLine": 151
+        },
+        {
+          "startLine": 391,
+          "endLine": 450
+        },
+        {
+          "startLine": 595,
+          "endLine": 599
+        },
+        {
+          "startLine": 986,
+          "endLine": 989
+        },
+        {
+          "startLine": 942,
+          "endLine": 981
+        },
+        {
+          "startLine": 991,
+          "endLine": 1045
+        },
+        {
+          "startLine": 313,
+          "endLine": 359
+        },
+        {
+          "startLine": 339,
+          "endLine": 356
+        },
+        {
+          "startLine": 453,
+          "endLine": 518
+        },
+        {
+          "startLine": 292,
+          "endLine": 308
+        },
+        {
+          "startLine": 931,
+          "endLine": 1046
+        },
+        {
+          "startLine": 391,
+          "endLine": 450
+        },
+        {
+          "startLine": 204,
+          "endLine": 288
+        },
+        {
+          "startLine": 860,
+          "endLine": 904
+        },
+        {
+          "startLine": 453,
+          "endLine": 552
+        },
+        {
+          "startLine": 502,
+          "endLine": 580
+        },
+        {
+          "startLine": 860,
+          "endLine": 904
+        },
+        {
+          "startLine": 184,
+          "endLine": 269
+        },
+        {
+          "startLine": 599,
+          "endLine": 705
+        },
+        {
+          "startLine": 489,
+          "endLine": 575
+        },
+        {
+          "startLine": 602,
+          "endLine": 638
+        },
+        {
+          "startLine": 127,
+          "endLine": 151
+        },
+        {
+          "startLine": 78,
+          "endLine": 151
+        },
+        {
+          "startLine": 204,
+          "endLine": 288
+        },
+        {
+          "startLine": 127,
+          "endLine": 151
+        },
+        {
+          "startLine": 986,
+          "endLine": 1045
+        },
+        {
+          "startLine": 503,
+          "endLine": 517
+        },
+        {
+          "startLine": 313,
+          "endLine": 388
+        },
+        {
+          "startLine": 602,
+          "endLine": 638
+        },
+        {
+          "startLine": 339,
+          "endLine": 356
+        },
+        {
+          "startLine": 218,
+          "endLine": 245
+        },
+        {
+          "startLine": 364,
+          "endLine": 408
+        }
+      ],
+      "beforeSha256": "1c5b66dc144caf6d0f5fca8cf7d8610c8cd3a5ca9a51ba3e2612eb8a19dd67c2",
+      "afterSha256": "1c5b66dc144caf6d0f5fca8cf7d8610c8cd3a5ca9a51ba3e2612eb8a19dd67c2"
+    },
+    {
+      "path": "Drilling.File/ReviewResult/CReviewResultFile.Catalog.cs",
+      "reviewMode": "inherited current cited span/hash checked; not new complete whole-file review",
+      "citedRanges": [
+        {
+          "startLine": 13,
+          "endLine": 29
+        }
+      ],
+      "beforeSha256": "083032f929985a38f3c5b0fdfb6bf1c92d7566eefc52e7902c49180d3572f94b",
+      "afterSha256": "083032f929985a38f3c5b0fdfb6bf1c92d7566eefc52e7902c49180d3572f94b"
+    },
+    {
+      "path": "Drilling.File/ReviewResult/CReviewResultFile.cs",
+      "reviewMode": "inherited current cited span/hash checked; not new complete whole-file review",
+      "citedRanges": [
+        {
+          "startLine": 399,
+          "endLine": 470
+        },
+        {
+          "startLine": 599,
+          "endLine": 642
+        },
+        {
+          "startLine": 1110,
+          "endLine": 1161
+        },
+        {
+          "startLine": 798,
+          "endLine": 801
+        },
+        {
+          "startLine": 1407,
+          "endLine": 1407
+        },
+        {
+          "startLine": 245,
+          "endLine": 264
+        },
+        {
+          "startLine": 171,
+          "endLine": 197
+        },
+        {
+          "startLine": 456,
+          "endLine": 470
+        },
+        {
+          "startLine": 1110,
+          "endLine": 1119
+        },
+        {
+          "startLine": 274,
+          "endLine": 315
+        },
+        {
+          "startLine": 1267,
+          "endLine": 1285
+        },
+        {
+          "startLine": 156,
+          "endLine": 304
+        },
+        {
+          "startLine": 156,
+          "endLine": 272
+        },
+        {
+          "startLine": 274,
+          "endLine": 304
+        },
+        {
+          "startLine": 299,
+          "endLine": 315
+        },
+        {
+          "startLine": 399,
+          "endLine": 433
+        },
+        {
+          "startLine": 418,
+          "endLine": 422
+        },
+        {
+          "startLine": 274,
+          "endLine": 296
+        },
+        {
+          "startLine": 428,
+          "endLine": 433
+        },
+        {
+          "startLine": 171,
+          "endLine": 315
+        },
+        {
+          "startLine": 274,
+          "endLine": 315
+        },
+        {
+          "startLine": 435,
+          "endLine": 496
+        },
+        {
+          "startLine": 573,
+          "endLine": 593
+        },
+        {
+          "startLine": 573,
+          "endLine": 593
+        },
+        {
+          "startLine": 434,
+          "endLine": 471
+        }
+      ],
+      "beforeSha256": "b2bc317ae39709f9ed8d8f1367555569d6f5ac1ee1d7b37efda89449353f25c4",
+      "afterSha256": "b2bc317ae39709f9ed8d8f1367555569d6f5ac1ee1d7b37efda89449353f25c4"
+    },
+    {
+      "path": "Drilling.UI/CAppStartup.cs",
+      "reviewMode": "current diff and targeted full function/caller ranges read",
+      "citedRanges": [
+        {
+          "startLine": 122,
+          "endLine": 154
+        }
+      ],
+      "beforeSha256": "02172ecb456cba4324855551e35a47299667f971fed2890ed2c84382a1e90fd3",
+      "afterSha256": "02172ecb456cba4324855551e35a47299667f971fed2890ed2c84382a1e90fd3"
+    },
+    {
+      "path": "Drilling.UI/CRootView.cs",
+      "reviewMode": "inherited current cited span/hash checked; not new complete whole-file review",
+      "citedRanges": [
+        {
+          "startLine": 2690,
+          "endLine": 2695
+        },
+        {
+          "startLine": 1339,
+          "endLine": 1388
+        }
+      ],
+      "beforeSha256": "b66807296ef14991ea459e1278d68b9d0d1b3a5237e8527d52a872022d64efec",
+      "afterSha256": "b66807296ef14991ea459e1278d68b9d0d1b3a5237e8527d52a872022d64efec"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CManualInspectionBackend.cs",
+      "reviewMode": "current diff and targeted full function/caller ranges read",
+      "citedRanges": [
+        {
+          "startLine": 635,
+          "endLine": 638
+        },
+        {
+          "startLine": 1032,
+          "endLine": 1069
+        },
+        {
+          "startLine": 1073,
+          "endLine": 1089
+        },
+        {
+          "startLine": 227,
+          "endLine": 232
+        },
+        {
+          "startLine": 990,
+          "endLine": 1030
+        },
+        {
+          "startLine": 644,
+          "endLine": 708
+        },
+        {
+          "startLine": 210,
+          "endLine": 235
+        },
+        {
+          "startLine": 1073,
+          "endLine": 1089
+        },
+        {
+          "startLine": 990,
+          "endLine": 1069
+        },
+        {
+          "startLine": 1013,
+          "endLine": 1029
+        },
+        {
+          "startLine": 400,
+          "endLine": 403
+        }
+      ],
+      "beforeSha256": "875c6e3d86fe2e86d2311efdc82aab829c76fb95406ee2c4b376795adf9f0cd5",
+      "afterSha256": "875c6e3d86fe2e86d2311efdc82aab829c76fb95406ee2c4b376795adf9f0cd5"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CManualInspectionController.cs",
+      "reviewMode": "inherited current cited span/hash checked; not new complete whole-file review",
+      "citedRanges": [
+        {
+          "startLine": 1215,
+          "endLine": 1247
+        },
+        {
+          "startLine": 1329,
+          "endLine": 1347
+        },
+        {
+          "startLine": 1215,
+          "endLine": 1247
+        },
+        {
+          "startLine": 1215,
+          "endLine": 1247
+        },
+        {
+          "startLine": 1250,
+          "endLine": 1294
+        }
+      ],
+      "beforeSha256": "88ed7cc137b5a82067211fa10479f5ec33aea74b6f8717f84e47901d8944b5da",
+      "afterSha256": "88ed7cc137b5a82067211fa10479f5ec33aea74b6f8717f84e47901d8944b5da"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs",
+      "reviewMode": "inherited current cited span/hash checked; not new complete whole-file review",
+      "citedRanges": [
+        {
+          "startLine": 274,
+          "endLine": 300
+        },
+        {
+          "startLine": 315,
+          "endLine": 332
+        },
+        {
+          "startLine": 789,
+          "endLine": 814
+        },
+        {
+          "startLine": 1178,
+          "endLine": 1195
+        },
+        {
+          "startLine": 713,
+          "endLine": 746
+        },
+        {
+          "startLine": 693,
+          "endLine": 855
+        },
+        {
+          "startLine": 284,
+          "endLine": 300
+        },
+        {
+          "startLine": 1481,
+          "endLine": 1507
+        },
+        {
+          "startLine": 177,
+          "endLine": 190
+        },
+        {
+          "startLine": 274,
+          "endLine": 300
+        }
+      ],
+      "beforeSha256": "d8d2bcf72b26adb6ef00ec04f3dc0b1e4cae885c706852e0f9cc98eaf219f6a5",
+      "afterSha256": "d8d2bcf72b26adb6ef00ec04f3dc0b1e4cae885c706852e0f9cc98eaf219f6a5"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs",
+      "reviewMode": "inherited current cited span/hash checked; not new complete whole-file review",
+      "citedRanges": [
+        {
+          "startLine": 665,
+          "endLine": 666
+        },
+        {
+          "startLine": 304,
+          "endLine": 345
+        },
+        {
+          "startLine": 371,
+          "endLine": 416
+        },
+        {
+          "startLine": 565,
+          "endLine": 584
+        },
+        {
+          "startLine": 246,
+          "endLine": 279
+        },
+        {
+          "startLine": 418,
+          "endLine": 469
+        },
+        {
+          "startLine": 640,
+          "endLine": 720
+        },
+        {
+          "startLine": 236,
+          "endLine": 240
+        },
+        {
+          "startLine": 304,
+          "endLine": 416
+        },
+        {
+          "startLine": 160,
+          "endLine": 216
+        },
+        {
+          "startLine": 418,
+          "endLine": 530
+        },
+        {
+          "startLine": 439,
+          "endLine": 467
+        },
+        {
+          "startLine": 665,
+          "endLine": 667
+        },
+        {
+          "startLine": 371,
+          "endLine": 419
+        },
+        {
+          "startLine": 422,
+          "endLine": 459
+        },
+        {
+          "startLine": 665,
+          "endLine": 666
+        }
+      ],
+      "beforeSha256": "2b07373e13aa12a83477f7ef7708a6a5c790b19e45ec55a0938b8701526be6b3",
+      "afterSha256": "2b07373e13aa12a83477f7ef7708a6a5c790b19e45ec55a0938b8701526be6b3"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs",
+      "reviewMode": "inherited current cited span/hash checked; not new complete whole-file review",
+      "citedRanges": [
+        {
+          "startLine": 277,
+          "endLine": 282
+        },
+        {
+          "startLine": 288,
+          "endLine": 297
+        },
+        {
+          "startLine": 536,
+          "endLine": 543
+        },
+        {
+          "startLine": 288,
+          "endLine": 297
+        },
+        {
+          "startLine": 288,
+          "endLine": 297
+        },
+        {
+          "startLine": 523,
+          "endLine": 539
+        },
+        {
+          "startLine": 325,
+          "endLine": 337
+        },
+        {
+          "startLine": 264,
+          "endLine": 355
+        },
+        {
+          "startLine": 451,
+          "endLine": 476
+        },
+        {
+          "startLine": 84,
+          "endLine": 124
+        },
+        {
+          "startLine": 393,
+          "endLine": 423
+        },
+        {
+          "startLine": 451,
+          "endLine": 488
+        },
+        {
+          "startLine": 298,
+          "endLine": 301
+        },
+        {
+          "startLine": 451,
+          "endLine": 488
+        },
+        {
+          "startLine": 451,
+          "endLine": 488
+        },
+        {
+          "startLine": 426,
+          "endLine": 474
+        },
+        {
+          "startLine": 451,
+          "endLine": 488
+        },
+        {
+          "startLine": 268,
+          "endLine": 306
+        },
+        {
+          "startLine": 523,
+          "endLine": 538
+        },
+        {
+          "startLine": 451,
+          "endLine": 476
+        },
+        {
+          "startLine": 479,
+          "endLine": 488
+        },
+        {
+          "startLine": 313,
+          "endLine": 348
+        },
+        {
+          "startLine": 451,
+          "endLine": 488
+        }
+      ],
+      "beforeSha256": "eb683b9e1ea227978741c88708c5820444b468ac0576876746c447f64743b46e",
+      "afterSha256": "eb683b9e1ea227978741c88708c5820444b468ac0576876746c447f64743b46e"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs",
+      "reviewMode": "inherited current cited span/hash checked; not new complete whole-file review",
+      "citedRanges": [
+        {
+          "startLine": 339,
+          "endLine": 395
+        },
+        {
+          "startLine": 385,
+          "endLine": 411
+        },
+        {
+          "startLine": 346,
+          "endLine": 398
+        },
+        {
+          "startLine": 39,
+          "endLine": 49
+        }
+      ],
+      "beforeSha256": "f5ba162be1fb07f05954469f04a5cb959a3f47734f6ec0babd36e170762b91ff",
+      "afterSha256": "f5ba162be1fb07f05954469f04a5cb959a3f47734f6ec0babd36e170762b91ff"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.cs",
+      "reviewMode": "inherited current cited span/hash checked; not new complete whole-file review",
+      "citedRanges": [
+        {
+          "startLine": 90,
+          "endLine": 98
+        },
+        {
+          "startLine": 93,
+          "endLine": 104
+        },
+        {
+          "startLine": 238,
+          "endLine": 260
+        },
+        {
+          "startLine": 278,
+          "endLine": 311
+        },
+        {
+          "startLine": 420,
+          "endLine": 521
+        }
+      ],
+      "beforeSha256": "59ee3b9fb88cfc694ca28819427f46a93c97f7391a4088f7d2d98c7fe9d7e292",
+      "afterSha256": "59ee3b9fb88cfc694ca28819427f46a93c97f7391a4088f7d2d98c7fe9d7e292"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.SampleOffsetHistory.cs",
+      "reviewMode": "inherited current cited span/hash checked; not new complete whole-file review",
+      "citedRanges": [
+        {
+          "startLine": 8,
+          "endLine": 43
+        },
+        {
+          "startLine": 8,
+          "endLine": 43
+        },
+        {
+          "startLine": 8,
+          "endLine": 43
+        },
+        {
+          "startLine": 8,
+          "endLine": 43
+        },
+        {
+          "startLine": 8,
+          "endLine": 43
+        }
+      ],
+      "beforeSha256": "a782dc8bf8302a9b44f3b7bfeda2878dc3e9f3972945864ca3e774f4790e7861",
+      "afterSha256": "a782dc8bf8302a9b44f3b7bfeda2878dc3e9f3972945864ca3e774f4790e7861"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.cs",
+      "reviewMode": "current diff and targeted full function/caller ranges read",
+      "citedRanges": [
+        {
+          "startLine": 2486,
+          "endLine": 2527
+        },
+        {
+          "startLine": 615,
+          "endLine": 654
+        },
+        {
+          "startLine": 569,
+          "endLine": 579
+        },
+        {
+          "startLine": 6474,
+          "endLine": 6489
+        },
+        {
+          "startLine": 2486,
+          "endLine": 2527
+        },
+        {
+          "startLine": 3267,
+          "endLine": 3314
+        },
+        {
+          "startLine": 6925,
+          "endLine": 6934
+        },
+        {
+          "startLine": 2487,
+          "endLine": 2524
+        },
+        {
+          "startLine": 2486,
+          "endLine": 2527
+        },
+        {
+          "startLine": 569,
+          "endLine": 586
+        },
+        {
+          "startLine": 3385,
+          "endLine": 3410
+        },
+        {
+          "startLine": 3561,
+          "endLine": 3575
+        },
+        {
+          "startLine": 3397,
+          "endLine": 3405
+        },
+        {
+          "startLine": 3999,
+          "endLine": 4022
+        },
+        {
+          "startLine": 3999,
+          "endLine": 4022
+        },
+        {
+          "startLine": 3990,
+          "endLine": 4021
+        },
+        {
+          "startLine": 3424,
+          "endLine": 3449
+        },
+        {
+          "startLine": 3476,
+          "endLine": 3536
+        },
+        {
+          "startLine": 4023,
+          "endLine": 4044
+        },
+        {
+          "startLine": 3561,
+          "endLine": 3575
+        },
+        {
+          "startLine": 3596,
+          "endLine": 3655
+        },
+        {
+          "startLine": 3658,
+          "endLine": 3676
+        },
+        {
+          "startLine": 3810,
+          "endLine": 3824
+        },
+        {
+          "startLine": 3804,
+          "endLine": 3808
+        },
+        {
+          "startLine": 3965,
+          "endLine": 3989
+        },
+        {
+          "startLine": 6230,
+          "endLine": 6241
+        },
+        {
+          "startLine": 6371,
+          "endLine": 6379
+        },
+        {
+          "startLine": 7565,
+          "endLine": 7584
+        },
+        {
+          "startLine": 7638,
+          "endLine": 7647
+        },
+        {
+          "startLine": 2486,
+          "endLine": 2527
+        },
+        {
+          "startLine": 2474,
+          "endLine": 2527
+        }
+      ],
+      "beforeSha256": "f64c83c4b890be8bb565948bff0f5ae7d1a8b26c3d94ea99173218ff2cd3cb59",
+      "afterSha256": "f64c83c4b890be8bb565948bff0f5ae7d1a8b26c3d94ea99173218ff2cd3cb59"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuMonitor.cs",
+      "reviewMode": "inherited current cited span/hash checked; not new complete whole-file review",
+      "citedRanges": [
+        {
+          "startLine": 3247,
+          "endLine": 3287
+        },
+        {
+          "startLine": 1093,
+          "endLine": 1113
+        },
+        {
+          "startLine": 3247,
+          "endLine": 3287
+        },
+        {
+          "startLine": 3253,
+          "endLine": 3287
+        },
+        {
+          "startLine": 1093,
+          "endLine": 1126
+        }
+      ],
+      "beforeSha256": "5054f6d11831c7e41a94c8798c234625f693954b79e53a8e71ce569e7b73a6f5",
+      "afterSha256": "5054f6d11831c7e41a94c8798c234625f693954b79e53a8e71ce569e7b73a6f5"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuRecipe.cs",
+      "reviewMode": "inherited current cited span/hash checked; not new complete whole-file review",
+      "citedRanges": [
+        {
+          "startLine": 605,
+          "endLine": 615
+        },
+        {
+          "startLine": 726,
+          "endLine": 758
+        },
+        {
+          "startLine": 738,
+          "endLine": 763
+        }
+      ],
+      "beforeSha256": "85d09f507f801c4332fb2b03058715ff9c0348b9df44fd779482ff10cadc38bb",
+      "afterSha256": "85d09f507f801c4332fb2b03058715ff9c0348b9df44fd779482ff10cadc38bb"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs",
+      "reviewMode": "current diff and targeted full function/caller ranges read",
+      "citedRanges": [
+        {
+          "startLine": 25,
+          "endLine": 35
+        },
+        {
+          "startLine": 231,
+          "endLine": 244
+        },
+        {
+          "startLine": 231,
+          "endLine": 244
+        }
+      ],
+      "beforeSha256": "e369a722820ebc7eebc9a29f0ecc7485e09082739599d9e5c1555f5229892010",
+      "afterSha256": "e369a722820ebc7eebc9a29f0ecc7485e09082739599d9e5c1555f5229892010"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs",
+      "reviewMode": "current diff and targeted full function/caller ranges read",
+      "citedRanges": [
+        {
+          "startLine": 326,
+          "endLine": 354
+        },
+        {
+          "startLine": 326,
+          "endLine": 354
+        }
+      ],
+      "beforeSha256": "6ec563944cc364acacfb482f10f008c0e4464fa4a72568582166367070f35c06",
+      "afterSha256": "6ec563944cc364acacfb482f10f008c0e4464fa4a72568582166367070f35c06"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuReview.SampleOffsetApply.cs",
+      "reviewMode": "current diff and targeted full function/caller ranges read",
+      "citedRanges": [
+        {
+          "startLine": 20,
+          "endLine": 83
+        },
+        {
+          "startLine": 86,
+          "endLine": 91
+        },
+        {
+          "startLine": 20,
+          "endLine": 83
+        },
+        {
+          "startLine": 30,
+          "endLine": 53
+        },
+        {
+          "startLine": 20,
+          "endLine": 83
+        },
+        {
+          "startLine": 86,
+          "endLine": 91
+        },
+        {
+          "startLine": 30,
+          "endLine": 53
+        },
+        {
+          "startLine": 20,
+          "endLine": 83
+        },
+        {
+          "startLine": 86,
+          "endLine": 91
+        },
+        {
+          "startLine": 34,
+          "endLine": 83
+        },
+        {
+          "startLine": 30,
+          "endLine": 53
+        },
+        {
+          "startLine": 20,
+          "endLine": 83
+        },
+        {
+          "startLine": 86,
+          "endLine": 91
+        },
+        {
+          "startLine": 20,
+          "endLine": 83
+        },
+        {
+          "startLine": 86,
+          "endLine": 91
+        }
+      ],
+      "beforeSha256": "a1ec3bd1ad5ec3a0cfe25e54c0e5b7f81497450d50594487ed06b22988cb99c6",
+      "afterSha256": "a1ec3bd1ad5ec3a0cfe25e54c0e5b7f81497450d50594487ed06b22988cb99c6"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs",
+      "reviewMode": "current diff and targeted full function/caller ranges read",
+      "citedRanges": [
+        {
+          "startLine": 45,
+          "endLine": 62
+        },
+        {
+          "startLine": 45,
+          "endLine": 62
+        },
+        {
+          "startLine": 304,
+          "endLine": 342
+        },
+        {
+          "startLine": 34,
+          "endLine": 82
+        }
+      ],
+      "beforeSha256": "40ff0fb85e2fb81d27a98b4980bf7ff243100c1a3430dc7e3f675d3aaa688623",
+      "afterSha256": "40ff0fb85e2fb81d27a98b4980bf7ff243100c1a3430dc7e3f675d3aaa688623"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuReview.cs",
+      "reviewMode": "current diff and targeted full function/caller ranges read",
+      "citedRanges": [
+        {
+          "startLine": 2618,
+          "endLine": 2689
+        },
+        {
+          "startLine": 3174,
+          "endLine": 3205
+        },
+        {
+          "startLine": 3357,
+          "endLine": 3377
+        },
+        {
+          "startLine": 3074,
+          "endLine": 3091
+        },
+        {
+          "startLine": 5217,
+          "endLine": 5293
+        },
+        {
+          "startLine": 2744,
+          "endLine": 2834
+        },
+        {
+          "startLine": 1437,
+          "endLine": 1471
+        },
+        {
+          "startLine": 4992,
+          "endLine": 5036
+        },
+        {
+          "startLine": 2618,
+          "endLine": 2741
+        },
+        {
+          "startLine": 2744,
+          "endLine": 2868
+        },
+        {
+          "startLine": 2762,
+          "endLine": 2834
+        },
+        {
+          "startLine": 4999,
+          "endLine": 5029
+        },
+        {
+          "startLine": 2514,
+          "endLine": 2534
+        },
+        {
+          "startLine": 3915,
+          "endLine": 3925
+        },
+        {
+          "startLine": 2695,
+          "endLine": 2742
+        },
+        {
+          "startLine": 2744,
+          "endLine": 2852
+        }
+      ],
+      "beforeSha256": "9128ad790d56ebf24319dd08cffc82930f3df4bfc5ffbb007a6677e60369a422",
+      "afterSha256": "9128ad790d56ebf24319dd08cffc82930f3df4bfc5ffbb007a6677e60369a422"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs",
+      "reviewMode": "inherited current cited span/hash checked; not new complete whole-file review",
+      "citedRanges": [
+        {
+          "startLine": 26,
+          "endLine": 50
+        }
+      ],
+      "beforeSha256": "7ddb55f332e36f7ce3b3b597f9ba3bba5415cd19e538b2dc958e9a6fe1f27b83",
+      "afterSha256": "7ddb55f332e36f7ce3b3b597f9ba3bba5415cd19e538b2dc958e9a6fe1f27b83"
+    },
+    {
+      "path": "Drilling.UI/Views/CCorrectionView.xaml",
+      "reviewMode": "inherited current cited span/hash checked; not new complete whole-file review",
+      "citedRanges": [
+        {
+          "startLine": 254,
+          "endLine": 264
+        },
+        {
+          "startLine": 254,
+          "endLine": 264
+        },
+        {
+          "startLine": 223,
+          "endLine": 265
+        },
+        {
+          "startLine": 254,
+          "endLine": 264
+        },
+        {
+          "startLine": 254,
+          "endLine": 264
+        },
+        {
+          "startLine": 254,
+          "endLine": 264
+        }
+      ],
+      "beforeSha256": "54c490a602711dce21828e7e19d67701dbcc6b8c30091eceefe40273f5e67466",
+      "afterSha256": "54c490a602711dce21828e7e19d67701dbcc6b8c30091eceefe40273f5e67466"
+    },
+    {
+      "path": "Drilling.UI/Views/CCorrectionView.xaml.cs",
+      "reviewMode": "inherited current cited span/hash checked; not new complete whole-file review",
+      "citedRanges": [
+        {
+          "startLine": 18,
+          "endLine": 53
+        }
+      ],
+      "beforeSha256": "387f4a562f7f2456c33b6ec2c2fcdf0f1b47cca453aebbaf67f986d473d85f1c",
+      "afterSha256": "387f4a562f7f2456c33b6ec2c2fcdf0f1b47cca453aebbaf67f986d473d85f1c"
+    },
+    {
+      "path": "Drilling.UI/Views/CDefaultOffsetView.xaml.cs",
+      "reviewMode": "inherited current cited span/hash checked; not new complete whole-file review",
+      "citedRanges": [
+        {
+          "startLine": 78,
+          "endLine": 112
+        },
+        {
+          "startLine": 176,
+          "endLine": 192
+        },
+        {
+          "startLine": 78,
+          "endLine": 147
+        },
+        {
+          "startLine": 176,
+          "endLine": 194
+        }
+      ],
+      "beforeSha256": "c9bbf573db3ad2daf7010f437df04fd305f212a3b0960e8ffad05d986239f2a7",
+      "afterSha256": "c9bbf573db3ad2daf7010f437df04fd305f212a3b0960e8ffad05d986239f2a7"
+    },
+    {
+      "path": "Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs",
+      "reviewMode": "current diff and targeted full function/caller ranges read",
+      "citedRanges": [
+        {
+          "startLine": 72,
+          "endLine": 80
+        }
+      ],
+      "beforeSha256": "385a1329ff6eacacc96ed81527d73b4cd25c20eff0c454b6611ce5f6320b9c44",
+      "afterSha256": "385a1329ff6eacacc96ed81527d73b4cd25c20eff0c454b6611ce5f6320b9c44"
+    },
+    {
+      "path": "Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs",
+      "reviewMode": "inherited current cited span/hash checked; not new complete whole-file review",
+      "citedRanges": [
+        {
+          "startLine": 43,
+          "endLine": 50
+        },
+        {
+          "startLine": 108,
+          "endLine": 164
+        },
+        {
+          "startLine": 43,
+          "endLine": 50
+        },
+        {
+          "startLine": 108,
+          "endLine": 164
+        },
+        {
+          "startLine": 43,
+          "endLine": 50
+        },
+        {
+          "startLine": 108,
+          "endLine": 164
+        },
+        {
+          "startLine": 43,
+          "endLine": 50
+        },
+        {
+          "startLine": 108,
+          "endLine": 164
+        }
+      ],
+      "beforeSha256": "9be342a4cabded390f606296f3d04efbd0c733e9e8e951af115c9ff43f647e33",
+      "afterSha256": "9be342a4cabded390f606296f3d04efbd0c733e9e8e951af115c9ff43f647e33"
+    },
+    {
+      "path": "Drilling.UI/Views/CManualInspectionSampleView.xaml.cs",
+      "reviewMode": "current diff and targeted full function/caller ranges read",
+      "citedRanges": [
+        {
+          "startLine": 1275,
+          "endLine": 1290
+        },
+        {
+          "startLine": 123,
+          "endLine": 135
+        },
+        {
+          "startLine": 222,
+          "endLine": 235
+        },
+        {
+          "startLine": 527,
+          "endLine": 533
+        },
+        {
+          "startLine": 697,
+          "endLine": 722
+        },
+        {
+          "startLine": 1216,
+          "endLine": 1263
+        }
+      ],
+      "beforeSha256": "5619eea2e9a9dcbdec98ed95efa516e3a32857408dc22fe81251b1ab7ccc05b0",
+      "afterSha256": "5619eea2e9a9dcbdec98ed95efa516e3a32857408dc22fe81251b1ab7ccc05b0"
+    },
+    {
+      "path": "Drilling.UI/Views/CReviewDataView.xaml.cs",
+      "reviewMode": "inherited current cited span/hash checked; not new complete whole-file review",
+      "citedRanges": [
+        {
+          "startLine": 174,
+          "endLine": 236
+        }
+      ],
+      "beforeSha256": "cda913ec08362b88f72e77af2cf827694ff81e3c0de244ab4ef70b87e457653a",
+      "afterSha256": "cda913ec08362b88f72e77af2cf827694ff81e3c0de244ab4ef70b87e457653a"
+    },
+    {
+      "path": "Drilling.UI/Views/CReviewShotMapControl.cs",
+      "reviewMode": "inherited current cited span/hash checked; not new complete whole-file review",
+      "citedRanges": [
+        {
+          "startLine": 119,
+          "endLine": 187
+        },
+        {
+          "startLine": 319,
+          "endLine": 332
+        },
+        {
+          "startLine": 127,
+          "endLine": 139
+        },
+        {
+          "startLine": 238,
+          "endLine": 250
+        },
+        {
+          "startLine": 262,
+          "endLine": 302
+        },
+        {
+          "startLine": 282,
+          "endLine": 299
+        }
+      ],
+      "beforeSha256": "4b948d74cec87fc29244a8bbec94452a92aa3b70e04a1f1ea6b59876d3bd1223",
+      "afterSha256": "4b948d74cec87fc29244a8bbec94452a92aa3b70e04a1f1ea6b59876d3bd1223"
+    }
+  ],
+  "sourceImmutable": {
+    "checkedFiles": 58,
+    "mismatches": [],
+    "gitHead": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9",
+    "gitStatus": ""
+  },
+  "manualArtifacts": [
+    {
+      "path": "manual/review/01_Review_계획과_좌표계.md",
+      "bytes": 40692,
+      "sha256": "5ae921607801cbca0d988bf157a448a265ef9c6e41429f2883678a302e83baa5"
+    },
+    {
+      "path": "manual/review/02_Masking_Sampling_IOF.md",
+      "bytes": 25517,
+      "sha256": "9d0d1c86d5169ef0a8cad5f75c6a02f859f9b731ed32e8e433b7ffc79ef87c1c"
+    },
+    {
+      "path": "manual/review/03_Vision_패킷과_단위.md",
+      "bytes": 29024,
+      "sha256": "f9f3b0016b77952ebb03244690ecf4cfd97996bca7c15ede671a2dee809fc98f"
+    },
+    {
+      "path": "manual/review/04_ReviewOffset_적용과_롤백.md",
+      "bytes": 61191,
+      "sha256": "409c5baee7f3cb5fdfdb680365d98a7aab4475e7efeb89be337b8424a139dc4a"
+    },
+    {
+      "path": "manual/review/05_결과_Revision_Product_연결.md",
+      "bytes": 60608,
+      "sha256": "7f38a126707e49d25f54cab3a46780e97df1bdf24c828b62bb29e781dd959936"
+    },
+    {
+      "path": "manual/review/06_DefaultOffset_ZeroOrder_FirstBeam.md",
+      "bytes": 30524,
+      "sha256": "ca9a41063d81744b7fb05931d542c70d4b0bf6f39ef74e9f660f2a074e47a764"
+    },
+    {
+      "path": "manual/review/07_Align_Distortion_윈도우_복구.md",
+      "bytes": 29155,
+      "sha256": "04e64cde824c1670c80c2ed4c43871d7c758af3fae5b95b57d6be82460211823"
+    },
+    {
+      "path": "manual/review/08_ManualInspection_최종보정_연결.md",
+      "bytes": 41349,
+      "sha256": "fea55f2af8bc27e0928bdd8d0cb9b6cfaad07a47d7cff6423202250c84bdbe54"
+    },
+    {
+      "path": "manual/review/diagram-spec.json",
+      "bytes": 32049,
+      "sha256": "cc57a681637103a6fd1ed553c9d5ee9cf248a4d00835f2ec64ee1d9dd3318fc0"
+    },
+    {
+      "path": "manual/review/diagrams/review-01.svg",
+      "bytes": 5377,
+      "sha256": "2440ec43dcb120e78070ce8541a12916ff1e7d6e4275da47a0c97fed850edc9c"
+    },
+    {
+      "path": "manual/review/diagrams/review-02.svg",
+      "bytes": 5736,
+      "sha256": "0f463cef419dd45346bba04f2c0347179ed24afd6ff2d3c9732bc512b9b62835"
+    },
+    {
+      "path": "manual/review/diagrams/review-03.svg",
+      "bytes": 5410,
+      "sha256": "a62d648e5f2f366276ccddb58fd19b5ac74ebf9774f04ee83c86895084dc811c"
+    },
+    {
+      "path": "manual/review/diagrams/review-04.svg",
+      "bytes": 5418,
+      "sha256": "30eca5599342e7266b61f8f8df5b03b9bc622b7c9e5ca12cd6a9b8d9a00380f1"
+    },
+    {
+      "path": "manual/review/diagrams/review-05.svg",
+      "bytes": 5390,
+      "sha256": "e2c720750978d09322d94576e506006787c95c0e329f18b1ef8db8cc57dd2850"
+    },
+    {
+      "path": "manual/review/diagrams/review-06.svg",
+      "bytes": 5510,
+      "sha256": "9d68fb2a7f0891c0d45a0b7062b5fdbd738a55fe69e81a4bb610b2390a60245d"
+    },
+    {
+      "path": "manual/review/diagrams/review-07.svg",
+      "bytes": 5496,
+      "sha256": "18297d9a9207521ab315349d5976956d48f4540943828d803642fb18901cd8fc"
+    },
+    {
+      "path": "manual/review/diagrams/review-08.svg",
+      "bytes": 5433,
+      "sha256": "5661b20510fa5c144409106891de57c4836b02eb0a28fe898197e06643eef64e"
+    },
+    {
+      "path": "manual/review/diagrams/review-09.svg",
+      "bytes": 5444,
+      "sha256": "8e492020b0818c640c810c3a8b6e610fe97270aefd383a3d24e946a9c8cbce06"
+    },
+    {
+      "path": "manual/review/diagrams/review-10.svg",
+      "bytes": 5613,
+      "sha256": "ab14ef070084847b57b806d3e5e0fdee9d4f515a5657eb34328adf1e707e9b71"
+    }
+  ],
+  "artifactCount": 19,
+  "svg": {
+    "count": 10,
+    "xmlParsed": true,
+    "browserVisualQa": "root_final_stage"
+  },
+  "limitations": [
+    "newfullsourcewholereadnotclaimed; currentchangedfunctions/callersandcurrentcitedspansreadseparated",
+    "Config/Dataoperationalbodyrecordsnotread/copied;deletedpathsandcodecontractsused",
+    "samegroupRoothandlesknowledgeworkspaceMD/refresh/validate/publication; nooutsideownedmanualwrites"
+  ],
+  "independentArchitectureCrosscheck": {
+    "status": "no_mandatory_contradiction",
+    "documents": [
+      "manual/architecture/01-startup-and-composition.md",
+      "manual/architecture/02-recipe-settings-and-csv.md",
+      "manual/architecture/03-coordinate-script-and-mof.md",
+      "manual/architecture/06-threading-snapshots-and-logs.md",
+      "manual/architecture/07-change-impact-and-offline-reference.md",
+      "manual/architecture/11-manual-inspection-ui-and-offset-flow.md"
+    ],
+    "scope": "12/08 current sections and related current source boundaries; no whole-source semantic reread claim",
+    "results": [
+      "mandatory external JHMI settings before startup vs code fallback verified",
+      "Sample active path and separate Workspace MatrixColumn fallback consistent",
+      "clean-row shortage/ValidationMessage/ZeroLine exception consistent",
+      "globalDesignY clamp/90degree duplicate limit/internalLagrange consistent",
+      "Monitor polling separate from removed duplicate Manager layer",
+      "current20math and historicalPASS totals/formalbuild separate"
+    ],
+    "minorRecommendation": {
+      "document": "architecture/03-coordinate-script-and-mof.md",
+      "detail": "Review03 link label points to Review02; sent owner cosmetic correction",
+      "blocking": false,
+      "status": "resolved_by_architecture_owner"
+    }
+  },
+  "frozenArtifactSetSha256": "60faf122b546d791b144890910a2b71f0046298377d28f7901e6bd8d25f32c68",
+  "peerReviewOfThisManual": {
+    "reviewer": "/root/a3_baseline_check_1117",
+    "status": "passed_no_mandatory_contradiction",
+    "documents": [
+      "Review02",
+      "Review04",
+      "Review05",
+      "Review08"
+    ],
+    "readSourceRanges": [
+      "CReviewRulePlanBuilder343–442",
+      "CFineOffsetInterpolator31–87",
+      "CReviewManager3643–3657",
+      "CManualInspectionWorkspace555–575",
+      "SamplePreview326–350",
+      "SampleExecution231–242"
+    ],
+    "note": "Peer independently reread current sections/source. Peer did not execute the20case math harness; actual execution attributed to this reviewer."
+  }
+}

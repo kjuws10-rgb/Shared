@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
+| 원본 Commit | f5126ea4caf51660a4c20e40aceaacddb32e705d |
 | 원본 SHA256 | 1d5a5568cadfa7d9c22efe92232696811c540a7535f971bc50cdeb845f216f37 |
 | 파일 분류 | code |
 | 원본 크기/행 | 2,098 bytes / 53 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CAlignKeyMarginSettings.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CAlignKeyMarginSettings.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -42,7 +42,7 @@
 
 ### FieldDeclaration `MarginXKey` · L10–10
 
-[Drilling.Common/Managers/CAlignKeyMarginSettings.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CAlignKeyMarginSettings.cs#L10-L10)
+[Drilling.Common/Managers/CAlignKeyMarginSettings.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CAlignKeyMarginSettings.cs#L10-L10)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -63,7 +63,7 @@
 
 ### FieldDeclaration `MarginYKey` · L11–11
 
-[Drilling.Common/Managers/CAlignKeyMarginSettings.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CAlignKeyMarginSettings.cs#L11-L11)
+[Drilling.Common/Managers/CAlignKeyMarginSettings.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CAlignKeyMarginSettings.cs#L11-L11)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -84,7 +84,7 @@
 
 ### FieldDeclaration `DefaultMarginX` · L12–12
 
-[Drilling.Common/Managers/CAlignKeyMarginSettings.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CAlignKeyMarginSettings.cs#L12-L12)
+[Drilling.Common/Managers/CAlignKeyMarginSettings.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CAlignKeyMarginSettings.cs#L12-L12)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -105,7 +105,7 @@
 
 ### FieldDeclaration `DefaultMarginY` · L13–13
 
-[Drilling.Common/Managers/CAlignKeyMarginSettings.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CAlignKeyMarginSettings.cs#L13-L13)
+[Drilling.Common/Managers/CAlignKeyMarginSettings.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CAlignKeyMarginSettings.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -126,7 +126,7 @@
 
 ### MethodDeclaration `Read` · L15–19
 
-[Drilling.Common/Managers/CAlignKeyMarginSettings.cs:15–19](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CAlignKeyMarginSettings.cs#L15-L19)
+[Drilling.Common/Managers/CAlignKeyMarginSettings.cs:15–19](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CAlignKeyMarginSettings.cs#L15-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -145,13 +145,13 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:284–284](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Correction/CAlignInterpolation.cs#L284-L284) | CAlignKeyMarginSettings.Read | False |
-| [Drilling.Common/Managers/CSettingManager.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CSettingManager.cs#L111-L111) | CAlignKeyMarginSettings.Read | False |
-| [Drilling.Common/Managers/CSettingManager.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CSettingManager.cs#L145-L145) | CAlignKeyMarginSettings.Read | False |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L33-L33) | CAlignKeyMarginSettings.Read | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6383–6383](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6383-L6383) | CAlignKeyMarginSettings.Read | False |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:594–594](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L594-L594) | CAlignKeyMarginSettings.Read | False |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L93-L93) | CAlignKeyMarginSettings.Read | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:284–284](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Correction/CAlignInterpolation.cs#L284-L284) | CAlignKeyMarginSettings.Read | False |
+| [Drilling.Common/Managers/CSettingManager.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CSettingManager.cs#L111-L111) | CAlignKeyMarginSettings.Read | False |
+| [Drilling.Common/Managers/CSettingManager.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CSettingManager.cs#L145-L145) | CAlignKeyMarginSettings.Read | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L33-L33) | CAlignKeyMarginSettings.Read | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6383–6383](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6383-L6383) | CAlignKeyMarginSettings.Read | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:594–594](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L594-L594) | CAlignKeyMarginSettings.Read | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L93-L93) | CAlignKeyMarginSettings.Read | False |
 
 호출하는 대상과 해석 범위:
 
@@ -176,7 +176,7 @@
 
 ### MethodDeclaration `Read` · L21–25
 
-[Drilling.Common/Managers/CAlignKeyMarginSettings.cs:21–25](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CAlignKeyMarginSettings.cs#L21-L25)
+[Drilling.Common/Managers/CAlignKeyMarginSettings.cs:21–25](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CAlignKeyMarginSettings.cs#L21-L25)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -195,15 +195,15 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L30-L30) | CAlignKeyMarginSettings.Read | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:293–293](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L293-L293) | CAlignKeyMarginSettings.Read | False |
-| [Drilling.Common/Review/CAutoFineReviewCoordinator.cs:228–228](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L228-L228) | CAlignKeyMarginSettings.Read | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:462–462](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L462-L462) | CAlignKeyMarginSettings.Read | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:398–398](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L398-L398) | CAlignKeyMarginSettings.Read | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:1047–1047](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L1047-L1047) | CAlignKeyMarginSettings.Read | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:1206–1206](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L1206-L1206) | CAlignKeyMarginSettings.Read | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7684–7684](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7684-L7684) | CAlignKeyMarginSettings.Read | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:6057–6057](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L6057-L6057) | CAlignKeyMarginSettings.Read | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L30-L30) | CAlignKeyMarginSettings.Read | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:293–293](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L293-L293) | CAlignKeyMarginSettings.Read | False |
+| [Drilling.Common/Review/CAutoFineReviewCoordinator.cs:228–228](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L228-L228) | CAlignKeyMarginSettings.Read | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:462–462](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L462-L462) | CAlignKeyMarginSettings.Read | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:398–398](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L398-L398) | CAlignKeyMarginSettings.Read | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:1047–1047](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L1047-L1047) | CAlignKeyMarginSettings.Read | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:1206–1206](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L1206-L1206) | CAlignKeyMarginSettings.Read | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7684–7684](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7684-L7684) | CAlignKeyMarginSettings.Read | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:6057–6057](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L6057-L6057) | CAlignKeyMarginSettings.Read | False |
 
 호출하는 대상과 해석 범위:
 
@@ -228,7 +228,7 @@
 
 ### MethodDeclaration `Read` · L27–33
 
-[Drilling.Common/Managers/CAlignKeyMarginSettings.cs:27–33](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CAlignKeyMarginSettings.cs#L27-L33)
+[Drilling.Common/Managers/CAlignKeyMarginSettings.cs:27–33](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CAlignKeyMarginSettings.cs#L27-L33)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -248,8 +248,8 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CAlignKeyMarginSettings.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CAlignKeyMarginSettings.cs#L18-L18) | Read | False |
-| [Drilling.Common/Managers/CAlignKeyMarginSettings.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CAlignKeyMarginSettings.cs#L18-L18) | Read | False |
+| [Drilling.Common/Managers/CAlignKeyMarginSettings.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CAlignKeyMarginSettings.cs#L18-L18) | Read | False |
+| [Drilling.Common/Managers/CAlignKeyMarginSettings.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CAlignKeyMarginSettings.cs#L18-L18) | Read | False |
 
 호출하는 대상과 해석 범위:
 
@@ -276,7 +276,7 @@
 
 ### MethodDeclaration `Read` · L35–39
 
-[Drilling.Common/Managers/CAlignKeyMarginSettings.cs:35–39](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CAlignKeyMarginSettings.cs#L35-L39)
+[Drilling.Common/Managers/CAlignKeyMarginSettings.cs:35–39](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CAlignKeyMarginSettings.cs#L35-L39)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -296,8 +296,8 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CAlignKeyMarginSettings.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CAlignKeyMarginSettings.cs#L24-L24) | Read | False |
-| [Drilling.Common/Managers/CAlignKeyMarginSettings.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CAlignKeyMarginSettings.cs#L24-L24) | Read | False |
+| [Drilling.Common/Managers/CAlignKeyMarginSettings.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CAlignKeyMarginSettings.cs#L24-L24) | Read | False |
+| [Drilling.Common/Managers/CAlignKeyMarginSettings.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CAlignKeyMarginSettings.cs#L24-L24) | Read | False |
 
 호출하는 대상과 해석 범위:
 
@@ -322,7 +322,7 @@
 
 ### MethodDeclaration `Parse` · L41–51
 
-[Drilling.Common/Managers/CAlignKeyMarginSettings.cs:41–51](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CAlignKeyMarginSettings.cs#L41-L51)
+[Drilling.Common/Managers/CAlignKeyMarginSettings.cs:41–51](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CAlignKeyMarginSettings.cs#L41-L51)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -342,8 +342,8 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CAlignKeyMarginSettings.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CAlignKeyMarginSettings.cs#L32-L32) | Parse | False |
-| [Drilling.Common/Managers/CAlignKeyMarginSettings.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CAlignKeyMarginSettings.cs#L38-L38) | Parse | False |
+| [Drilling.Common/Managers/CAlignKeyMarginSettings.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CAlignKeyMarginSettings.cs#L32-L32) | Parse | False |
+| [Drilling.Common/Managers/CAlignKeyMarginSettings.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CAlignKeyMarginSettings.cs#L38-L38) | Parse | False |
 
 호출하는 대상과 해석 범위:
 

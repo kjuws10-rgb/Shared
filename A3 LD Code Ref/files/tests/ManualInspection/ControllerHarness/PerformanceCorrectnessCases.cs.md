@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
+| 원본 Commit | f5126ea4caf51660a4c20e40aceaacddb32e705d |
 | 원본 SHA256 | a9d6ca1c5b127093f0836a579edf26175f1c668163c5b64988a0c83d385c3418 |
 | 파일 분류 | code |
 | 원본 크기/행 | 4,855 bytes / 58 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/ControllerHarness/PerformanceCorrectnessCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/ControllerHarness/PerformanceCorrectnessCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -33,7 +33,7 @@
 
 ### MethodDeclaration `RunPerformanceCorrectnessChecks` · L8–57
 
-[tests/ManualInspection/ControllerHarness/PerformanceCorrectnessCases.cs:8–57](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/ControllerHarness/PerformanceCorrectnessCases.cs#L8-L57)
+[tests/ManualInspection/ControllerHarness/PerformanceCorrectnessCases.cs:8–57](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/ControllerHarness/PerformanceCorrectnessCases.cs#L8-L57)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -50,7 +50,7 @@
 | --- | --- | --- | --- |
 | 10 | Check | candidate | OverloadResolutionFailure |
 | 12 | Loaded | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 12 | c.RequestStop | resolved | void Drilling.UI.Menu.Menus.CManualInspectionController.RequestStop() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:1435 |
+| 12 | c.RequestStop | resolved | void Drilling.UI.Menu.Menus.CManualInspectionController.RequestStop() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:1479 |
 | 12 | True | candidate | OverloadResolutionFailure |
 | 13 | new List<string> | resolved | System.Collections.Generic.List<string>.List() |
 | 13 | stages.Add | resolved | void System.Collections.Generic.List<string>.Add(string) |
@@ -61,7 +61,7 @@
 | 15 | stages.Contains | resolved | bool System.Collections.Generic.List<string>.Contains(string) |
 | 15 | stages.Contains | resolved | bool System.Collections.Generic.List<string>.Contains(string) |
 | 15 | stages.Contains | resolved | bool System.Collections.Generic.List<string>.Contains(string) |
-| 16 | c.RequestStop | resolved | void Drilling.UI.Menu.Menus.CManualInspectionController.RequestStop() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:1435 |
+| 16 | c.RequestStop | resolved | void Drilling.UI.Menu.Menus.CManualInspectionController.RequestStop() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:1479 |
 | 16 | f.CancelObserved.Task.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.WaitAsync(System.TimeSpan) |
 | 16 | TimeSpan.FromSeconds | resolved | System.TimeSpan System.TimeSpan.FromSeconds(long) |
 | 16 | f.Release.TrySetResult | resolved | bool System.Threading.Tasks.TaskCompletionSource.TrySetResult() |
@@ -117,7 +117,7 @@
 | 51 | TimeSpan.FromSeconds | resolved | System.TimeSpan System.TimeSpan.FromSeconds(long) |
 | 52 | True | candidate | OverloadResolutionFailure |
 | 52 | f.Executed.SequenceEqual | resolved | bool System.Collections.Generic.IEnumerable<string>.SequenceEqual<string>(System.Collections.Generic.IEnumerable<string>) |
-| 52 | c.StopAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.StopAsync() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:1451 |
+| 52 | c.StopAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.StopAsync() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:1495 |
 | 52 | Task.Yield | resolved | System.Runtime.CompilerServices.YieldAwaitable System.Threading.Tasks.Task.Yield() |
 | 53 | True | candidate | OverloadResolutionFailure |
 | 53 | f.Executed.SequenceEqual | resolved | bool System.Collections.Generic.IEnumerable<string>.SequenceEqual<string>(System.Collections.Generic.IEnumerable<string>) |

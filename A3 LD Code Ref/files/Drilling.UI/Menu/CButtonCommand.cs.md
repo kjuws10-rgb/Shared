@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
+| 원본 Commit | f5126ea4caf51660a4c20e40aceaacddb32e705d |
 | 원본 SHA256 | 0670811aea72aaf0eec286af14a298c5308ded85f4c7677e4953c85f46ecc856 |
 | 파일 분류 | code |
 | 원본 크기/행 | 8,209 bytes / 231 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/CButtonCommand.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/CButtonCommand.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -57,7 +57,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `NoOp` · L11–11
 
-[Drilling.UI/Menu/CButtonCommand.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/CButtonCommand.cs#L11-L11)
+[Drilling.UI/Menu/CButtonCommand.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/CButtonCommand.cs#L11-L11)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -84,7 +84,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_NoOp` · L11–11
 
-[Drilling.UI/Menu/CButtonCommand.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/CButtonCommand.cs#L11-L11)
+[Drilling.UI/Menu/CButtonCommand.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/CButtonCommand.cs#L11-L11)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -99,7 +99,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### EventFieldDeclaration `CanExecuteChanged` · L13–13
 
-[Drilling.UI/Menu/CButtonCommand.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/CButtonCommand.cs#L13-L13)
+[Drilling.UI/Menu/CButtonCommand.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/CButtonCommand.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -114,7 +114,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `CanExecute` · L14–17
 
-[Drilling.UI/Menu/CButtonCommand.cs:14–17](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/CButtonCommand.cs#L14-L17)
+[Drilling.UI/Menu/CButtonCommand.cs:14–17](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/CButtonCommand.cs#L14-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -133,23 +133,23 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/CButtonCommand.cs:176–176](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/CButtonCommand.cs#L176-L176) | command.CanExecute | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:5242–5242](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L5242-L5242) | BaseActionCommand.CanExecute | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6584–6584](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6584-L6584) | ActionCommand.CanExecute | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:8311–8311](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L8311-L8311) | OffsetActionCommand.CanExecute | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:217–217](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L217-L217) | selectHeadCommand.CanExecute | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:218–218](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L218-L218) | selectHeadCommand.CanExecute | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:6286–6286](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L6286-L6286) | _selectFocusedHeadCommand.CanExecute | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:6288–6288](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L6288-L6288) | _selectFocusedHeadCommand.CanExecute | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:6304–6304](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L6304-L6304) | _selectFocusedHeadCommand.CanExecute | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:2501–2501](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L2501-L2501) | OpenCorrectionReviewCommand.CanExecute | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:2504–2504](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L2504-L2504) | OpenCorrectionReviewCommand.CanExecute | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:2535–2535](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L2535-L2535) | StartCommand.CanExecute | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:2572–2572](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L2572-L2572) | StopCommand.CanExecute | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:3844–3844](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L3844-L3844) | OneShotActionCommand.CanExecute | False |
-| [Drilling.UI/Views/CReviewShotMapControl.cs:160–160](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CReviewShotMapControl.cs#L160-L160) | shot.SelectCommand.CanExecute | False |
-| [Drilling.UI/Views/CReviewShotMapControl.cs:172–172](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CReviewShotMapControl.cs#L172-L172) | command.CanExecute | False |
-| [Drilling.UI/Views/CSimpleCorrectionView.xaml.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CSimpleCorrectionView.xaml.cs#L16-L16) | panel.SelectCorrectionShotCommand.CanExecute | False |
+| [Drilling.UI/Menu/CButtonCommand.cs:176–176](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/CButtonCommand.cs#L176-L176) | command.CanExecute | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:5242–5242](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L5242-L5242) | BaseActionCommand.CanExecute | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6584–6584](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6584-L6584) | ActionCommand.CanExecute | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:8311–8311](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L8311-L8311) | OffsetActionCommand.CanExecute | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:217–217](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L217-L217) | selectHeadCommand.CanExecute | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:218–218](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L218-L218) | selectHeadCommand.CanExecute | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:6325–6325](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L6325-L6325) | _selectFocusedHeadCommand.CanExecute | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:6327–6327](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L6327-L6327) | _selectFocusedHeadCommand.CanExecute | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:6343–6343](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L6343-L6343) | _selectFocusedHeadCommand.CanExecute | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:2501–2501](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L2501-L2501) | OpenCorrectionReviewCommand.CanExecute | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:2504–2504](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L2504-L2504) | OpenCorrectionReviewCommand.CanExecute | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:2535–2535](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L2535-L2535) | StartCommand.CanExecute | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:2572–2572](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L2572-L2572) | StopCommand.CanExecute | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:3844–3844](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L3844-L3844) | OneShotActionCommand.CanExecute | False |
+| [Drilling.UI/Views/CReviewShotMapControl.cs:160–160](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Views/CReviewShotMapControl.cs#L160-L160) | shot.SelectCommand.CanExecute | False |
+| [Drilling.UI/Views/CReviewShotMapControl.cs:172–172](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Views/CReviewShotMapControl.cs#L172-L172) | command.CanExecute | False |
+| [Drilling.UI/Views/CSimpleCorrectionView.xaml.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Views/CSimpleCorrectionView.xaml.cs#L16-L16) | panel.SelectCorrectionShotCommand.CanExecute | False |
 
 호출하는 대상과 해석 범위:
 
@@ -168,7 +168,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `Execute` · L19–22
 
-[Drilling.UI/Menu/CButtonCommand.cs:19–22](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/CButtonCommand.cs#L19-L22)
+[Drilling.UI/Menu/CButtonCommand.cs:19–22](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/CButtonCommand.cs#L19-L22)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -187,16 +187,16 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:2712–2712](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2712-L2712) | correctionMenu.SelectTabCommand.Execute | False |
-| [Drilling.UI/Menu/CButtonCommand.cs:178–178](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/CButtonCommand.cs#L178-L178) | command.Execute | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4170–4170](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4170-L4170) | Rough.BackToGlassCommand.Execute | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:6297–6297](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L6297-L6297) | _selectFocusedHeadCommand.Execute | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:6314–6314](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L6314-L6314) | _selectFocusedHeadCommand.Execute | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:6316–6316](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L6316-L6316) | _selectFocusedHeadCommand.Execute | False |
-| [Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs:151–151](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs#L151-L151) | monitor.PicoJogStopCommand.Execute | False |
-| [Drilling.UI/Views/CReviewShotMapControl.cs:163–163](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CReviewShotMapControl.cs#L163-L163) | shot.SelectCommand.Execute | False |
-| [Drilling.UI/Views/CReviewShotMapControl.cs:175–175](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CReviewShotMapControl.cs#L175-L175) | command.Execute | False |
-| [Drilling.UI/Views/CSimpleCorrectionView.xaml.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Views/CSimpleCorrectionView.xaml.cs#L17-L17) | panel.SelectCorrectionShotCommand.Execute | False |
+| [Drilling.UI/CRootView.cs:2712–2712](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2712-L2712) | correctionMenu.SelectTabCommand.Execute | False |
+| [Drilling.UI/Menu/CButtonCommand.cs:178–178](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/CButtonCommand.cs#L178-L178) | command.Execute | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4170–4170](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4170-L4170) | Rough.BackToGlassCommand.Execute | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:6336–6336](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L6336-L6336) | _selectFocusedHeadCommand.Execute | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:6353–6353](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L6353-L6353) | _selectFocusedHeadCommand.Execute | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:6355–6355](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L6355-L6355) | _selectFocusedHeadCommand.Execute | False |
+| [Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs:151–151](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs#L151-L151) | monitor.PicoJogStopCommand.Execute | False |
+| [Drilling.UI/Views/CReviewShotMapControl.cs:163–163](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Views/CReviewShotMapControl.cs#L163-L163) | shot.SelectCommand.Execute | False |
+| [Drilling.UI/Views/CReviewShotMapControl.cs:175–175](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Views/CReviewShotMapControl.cs#L175-L175) | command.Execute | False |
+| [Drilling.UI/Views/CSimpleCorrectionView.xaml.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Views/CSimpleCorrectionView.xaml.cs#L17-L17) | panel.SelectCorrectionShotCommand.Execute | False |
 
 호출하는 대상과 해석 범위:
 
@@ -214,7 +214,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `NotifyCanExecuteChanged` · L24–27
 
-[Drilling.UI/Menu/CButtonCommand.cs:24–27](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/CButtonCommand.cs#L24-L27)
+[Drilling.UI/Menu/CButtonCommand.cs:24–27](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/CButtonCommand.cs#L24-L27)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -227,237 +227,237 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:393–393](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L393-L393) | StartCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/CRootView.cs:394–394](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L394-L394) | StopCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/CRootView.cs:395–395](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L395-L395) | SelectHeadCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/CRootView.cs:558–558](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L558-L558) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/CRootView.cs:801–801](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L801-L801) | StopCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/CRootView.cs:964–964](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L964-L964) | StartCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/CRootView.cs:965–965](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L965-L965) | ToggleOperationModeCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/CRootView.cs:966–966](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L966-L966) | InitializeAutoSequenceCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/CRootView.cs:967–967](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L967-L967) | OpenMelsecStageSimulationCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/CRootView.cs:1962–1962](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1962-L1962) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/CRootView.cs:2221–2221](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2221-L2221) | StopCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/CRootView.cs:2372–2372](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2372-L2372) | StartCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/CRootView.cs:2373–2373](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2373-L2373) | StopCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/CRootView.cs:2374–2374](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2374-L2374) | ToggleOperationModeCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/CRootView.cs:2375–2375](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2375-L2375) | InitializeAutoSequenceCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/CRootView.cs:2452–2452](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2452-L2452) | StopCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/CRootView.cs:3245–3245](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3245-L3245) | StopCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CAlarmCauseAnalysis.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CAlarmCauseAnalysis.cs#L86-L86) | LoadCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CManualPowerMeasurePanel.cs:214–214](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerMeasurePanel.cs#L214-L214) | StartCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CManualPowerMeasurePanel.cs:214–214](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerMeasurePanel.cs#L214-L214) | StopCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:373–373](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L373-L373) | axis.AbsoluteCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:373–373](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L373-L373) | axis.RelativeCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:374–374](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L374-L374) | StopCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuAlarm.cs:301–301](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuAlarm.cs#L301-L301) | CauseAnalysisCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuAlarm.cs:408–408](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuAlarm.cs#L408-L408) | SearchCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuAlarm.cs:409–409](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuAlarm.cs#L409-L409) | Last24HoursCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuAlarm.cs:457–457](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuAlarm.cs#L457-L457) | SearchCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuAlarm.cs:458–458](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuAlarm.cs#L458-L458) | Last24HoursCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuAlarm.cs:459–459](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuAlarm.cs#L459-L459) | CauseAnalysisCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:1391–1391](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L1391-L1391) | LoadDataCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:1392–1392](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L1392-L1392) | OffsetApplyCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:1393–1393](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L1393-L1393) | OffsetRollbackCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:1394–1394](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L1394-L1394) | OffsetInitCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:1395–1395](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L1395-L1395) | OffsetViewCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:1426–1426](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L1426-L1426) | ToggleResultEditModeCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs:614–614](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs#L614-L614) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs:615–615](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs#L615-L615) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs:616–616](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs#L616-L616) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs:617–617](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs#L617-L617) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs:618–618](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs#L618-L618) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs:619–619](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs#L619-L619) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs:620–620](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs#L620-L620) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs:621–621](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs#L621-L621) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs:622–622](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs#L622-L622) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs:623–623](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs#L623-L623) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs:624–624](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs#L624-L624) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs:625–625](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs#L625-L625) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs:626–626](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs#L626-L626) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs:627–627](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs#L627-L627) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs:716–716](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs#L716-L716) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs:717–717](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs#L717-L717) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs:718–718](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs#L718-L718) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs:719–719](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs#L719-L719) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs:720–720](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs#L720-L720) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs:721–721](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs#L721-L721) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs:722–722](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs#L722-L722) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs:723–723](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs#L723-L723) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs:724–724](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs#L724-L724) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs:725–725](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs#L725-L725) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs:726–726](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs#L726-L726) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs:727–727](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs#L727-L727) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.cs#L119-L119) | RefreshCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.cs:282–282](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.cs#L282-L282) | ToggleResultEditModeCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.SampleOffsetHistory.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.SampleOffsetHistory.cs#L12-L12) | ExecuteCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.SampleOffsetHistory.cs:49–49](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.SampleOffsetHistory.cs#L49-L49) | ExecuteCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:1656–1656](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L1656-L1656) | ExecuteCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:1712–1712](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L1712-L1712) | ExecuteCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:1897–1897](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L1897-L1897) | ExecuteCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:1947–1947](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L1947-L1947) | ExecuteCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:2895–2895](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L2895-L2895) | AlignDistortion.BaseActionCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3150–3150](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3150-L3150) | ExecuteCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3232–3232](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3232-L3232) | ExecuteCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3275–3275](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3275-L3275) | ExecuteCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3359–3359](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3359-L3359) | ExecuteCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3561–3561](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3561-L3561) | ExecuteCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4134–4134](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4134-L4134) | ExecuteCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4277–4277](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4277-L4277) | ExecuteCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4306–4306](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4306-L4306) | ExecuteCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4369–4369](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4369-L4369) | ExecuteCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4399–4399](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4399-L4399) | ExecuteCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4466–4466](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4466-L4466) | ExecuteCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4617–4617](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4617-L4617) | ActionCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4688–4688](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4688-L4688) | ActionCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4756–4756](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4756-L4756) | ActionCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4797–4797](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4797-L4797) | SelectHeadCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4797–4797](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4797-L4797) | ActionCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4837–4837](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4837-L4837) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:5245–5245](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L5245-L5245) | BaseActionCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:5253–5253](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L5253-L5253) | BaseActionCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:5391–5391](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L5391-L5391) | BaseActionCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:5533–5533](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L5533-L5533) | BaseActionCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6865–6865](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6865-L6865) | SelectLineCountCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6866–6866](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6866-L6866) | SelectMethodCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6867–6867](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6867-L6867) | ActionCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7835–7835](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7835-L7835) | owner.OffsetActionCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:8346–8346](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L8346-L8346) | SelectCellCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:8347–8347](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L8347-L8347) | SelectHeadCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:8348–8348](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L8348-L8348) | SelectScopeCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:8349–8349](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L8349-L8349) | SelectCorrectionShotCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:8350–8350](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L8350-L8350) | OffsetActionCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:8457–8457](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L8457-L8457) | OffsetActionCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:8462–8462](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L8462-L8462) | OffsetActionCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:8636–8636](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L8636-L8636) | OffsetActionCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuMain.cs:3031–3031](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMain.cs#L3031-L3031) | command.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L72-L72) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L102-L102) | SelectHeadCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L103-L103) | SelectManualHeadsCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L104-L104) | SelectManualControlTabCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L105-L105) | SelectManualWorkspaceCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:219–219](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L219-L219) | SelectManualHeadsCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:1025–1025](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L1025-L1025) | VisionProtocolSendCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:1810–1810](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L1810-L1810) | ScannerAxisClearFaultCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:1848–1848](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L1848-L1848) | ScannerAxisClearFaultCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:1879–1879](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L1879-L1879) | OpenHomeSpeedSettingsCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:1887–1887](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L1887-L1887) | OpenHomeSpeedSettingsCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:1893–1893](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L1893-L1893) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:3377–3377](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L3377-L3377) | SelectHeadCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:3378–3378](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L3378-L3378) | SelectManualHeadsCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:3433–3433](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L3433-L3433) | SelectHeadCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:3434–3434](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L3434-L3434) | SelectManualHeadsCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:5034–5034](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L5034-L5034) | PreviousSettingPageCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:5035–5035](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L5035-L5035) | NextSettingPageCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:6375–6375](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L6375-L6375) | SelectHeadCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:6376–6376](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L6376-L6376) | SelectManualHeadsCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:6576–6576](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L6576-L6576) | VisionProtocolAddMarkCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:6577–6577](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L6577-L6577) | VisionProtocolRemoveMarkCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:6952–6952](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L6952-L6952) | RequestCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:7052–7052](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L7052-L7052) | RequestCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:7053–7053](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L7053-L7053) | CancelRequestCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:7290–7290](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L7290-L7290) | RunCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:7291–7291](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L7291-L7291) | StopCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:7463–7463](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L7463-L7463) | MoveCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:7464–7464](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L7464-L7464) | StopCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:8037–8037](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L8037-L8037) | ReadDioCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:8038–8038](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L8038-L8038) | DioOnCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:8039–8039](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L8039-L8039) | DioOffCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:8096–8096](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L8096-L8096) | RefreshCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:8107–8107](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L8107-L8107) | RefreshCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:8158–8158](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L8158-L8158) | RefreshCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:8176–8176](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L8176-L8176) | RefreshCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:8277–8277](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L8277-L8277) | SetCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:8800–8800](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L8800-L8800) | CenterCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:8801–8801](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L8801-L8801) | RecipeCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:8851–8851](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L8851-L8851) | AbsoluteCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:8852–8852](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L8852-L8852) | RelativeCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:328–328](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L328-L328) | NavigateShotGroupCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:645–645](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L645-L645) | PreviousCellCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:646–646](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L646-L646) | NextCellCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:823–823](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L823-L823) | PreviousRecipePageCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:824–824](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L824-L824) | NextRecipePageCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:920–920](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L920-L920) | PreviousCellCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:921–921](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L921-L921) | NextCellCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:1391–1391](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L1391-L1391) | SelectCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:1392–1392](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L1392-L1392) | SaveCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:1393–1393](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L1393-L1393) | ModifyCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:1394–1394](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L1394-L1394) | DeleteCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4847–4847](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4847-L4847) | command.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:505–505](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L505-L505) | StartCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:516–516](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L516-L516) | StartCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:787–787](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L787-L787) | SelectWorkspaceCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:899–899](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L899-L899) | SelectRunCellCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:1115–1115](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L1115-L1115) | TogglePointCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:1116–1116](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L1116-L1116) | SetSampleShotSelectionCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:1367–1367](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L1367-L1367) | StartCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:1463–1463](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L1463-L1463) | StartCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:2909–2909](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L2909-L2909) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:2910–2910](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L2910-L2910) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:2911–2911](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L2911-L2911) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:2912–2912](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L2912-L2912) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:2913–2913](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L2913-L2913) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:2914–2914](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L2914-L2914) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:2915–2915](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L2915-L2915) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:2916–2916](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L2916-L2916) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:3015–3015](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L3015-L3015) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:3016–3016](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L3016-L3016) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:3017–3017](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L3017-L3017) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:3018–3018](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L3018-L3018) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:3019–3019](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L3019-L3019) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:3020–3020](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L3020-L3020) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:3021–3021](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L3021-L3021) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:3022–3022](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L3022-L3022) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:3023–3023](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L3023-L3023) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:3024–3024](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L3024-L3024) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:3025–3025](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L3025-L3025) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:3026–3026](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L3026-L3026) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:3161–3161](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L3161-L3161) | StartCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:3162–3162](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L3162-L3162) | SelectAllInspectionBeamsCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:3163–3163](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L3163-L3163) | ClearInspectionBeamsCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:3164–3164](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L3164-L3164) | AddInspectionShotCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:3165–3165](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L3165-L3165) | DeleteInspectionShotCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:3754–3754](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L3754-L3754) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:4406–4406](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L4406-L4406) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:4407–4407](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L4407-L4407) | StartCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:4408–4408](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L4408-L4408) | StopCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:4409–4409](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L4409-L4409) | RetryCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:4410–4410](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L4410-L4410) | SelectTabCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:4411–4411](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L4411-L4411) | SelectWorkspaceCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:4412–4412](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L4412-L4412) | SelectModeCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:4413–4413](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L4413-L4413) | OpenCorrectionReviewCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:4414–4414](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L4414-L4414) | SelectRunBeamCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:4415–4415](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L4415-L4415) | SelectAllInspectionBeamsCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:4416–4416](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L4416-L4416) | ClearInspectionBeamsCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:4417–4417](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L4417-L4417) | AddInspectionShotCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:4418–4418](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L4418-L4418) | DeleteInspectionShotCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:4419–4419](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L4419-L4419) | ShowSelectedInspectionShotsCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:4420–4420](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L4420-L4420) | ClearInspectionShotsCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:4421–4421](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L4421-L4421) | ShowShotBeamPositionsCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:4422–4422](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L4422-L4422) | SelectRunShotCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:4423–4423](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L4423-L4423) | SelectRunCellCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:4424–4424](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L4424-L4424) | PreviousInspectionShotCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:4425–4425](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L4425-L4425) | NextInspectionShotCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:4426–4426](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L4426-L4426) | LoadLastRunReviewResultCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:4427–4427](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L4427-L4427) | ClearLoadedRunReviewResultCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:4443–4443](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L4443-L4443) | SelectInspectionMethodCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:4445–4445](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L4445-L4445) | TogglePointCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:4446–4446](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L4446-L4446) | SetSampleShotSelectionCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:4571–4571](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L4571-L4571) | StartCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:696–696](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L696-L696) | ConnectInterfaceCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:697–697](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L697-L697) | DisconnectInterfaceCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMonitorLogViewerPanel.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMonitorLogViewerPanel.cs#L101-L101) | RefreshTreeCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Menu/Menus/CMonitorLogViewerPanel.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMonitorLogViewerPanel.cs#L110-L110) | RefreshTreeCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Popup/CAlarmPopupDialog.xaml.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CAlarmPopupDialog.xaml.cs#L64-L64) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Popup/CAlarmPopupDialog.xaml.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CAlarmPopupDialog.xaml.cs#L78-L78) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Popup/CAlarmPopupDialog.xaml.cs:107–107](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CAlarmPopupDialog.xaml.cs#L107-L107) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L65-L65) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L86-L86) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:155–155](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L155-L155) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:205–205](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L205-L205) | .NotifyCanExecuteChanged | False |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:384–384](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L384-L384) | SetOnCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:385–385](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L385-L385) | SetOffCommand.NotifyCanExecuteChanged | False |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:386–386](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L386-L386) | SetValueCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/CRootView.cs:393–393](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L393-L393) | StartCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/CRootView.cs:394–394](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L394-L394) | StopCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/CRootView.cs:395–395](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L395-L395) | SelectHeadCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/CRootView.cs:558–558](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L558-L558) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/CRootView.cs:801–801](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L801-L801) | StopCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/CRootView.cs:964–964](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L964-L964) | StartCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/CRootView.cs:965–965](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L965-L965) | ToggleOperationModeCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/CRootView.cs:966–966](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L966-L966) | InitializeAutoSequenceCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/CRootView.cs:967–967](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L967-L967) | OpenMelsecStageSimulationCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/CRootView.cs:1962–1962](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1962-L1962) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/CRootView.cs:2221–2221](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2221-L2221) | StopCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/CRootView.cs:2372–2372](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2372-L2372) | StartCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/CRootView.cs:2373–2373](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2373-L2373) | StopCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/CRootView.cs:2374–2374](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2374-L2374) | ToggleOperationModeCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/CRootView.cs:2375–2375](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2375-L2375) | InitializeAutoSequenceCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/CRootView.cs:2452–2452](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2452-L2452) | StopCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/CRootView.cs:3245–3245](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3245-L3245) | StopCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CAlarmCauseAnalysis.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CAlarmCauseAnalysis.cs#L86-L86) | LoadCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CManualPowerMeasurePanel.cs:214–214](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CManualPowerMeasurePanel.cs#L214-L214) | StartCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CManualPowerMeasurePanel.cs:214–214](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CManualPowerMeasurePanel.cs#L214-L214) | StopCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:373–373](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L373-L373) | axis.AbsoluteCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:373–373](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L373-L373) | axis.RelativeCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:374–374](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L374-L374) | StopCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuAlarm.cs:301–301](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuAlarm.cs#L301-L301) | CauseAnalysisCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuAlarm.cs:408–408](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuAlarm.cs#L408-L408) | SearchCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuAlarm.cs:409–409](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuAlarm.cs#L409-L409) | Last24HoursCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuAlarm.cs:457–457](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuAlarm.cs#L457-L457) | SearchCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuAlarm.cs:458–458](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuAlarm.cs#L458-L458) | Last24HoursCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuAlarm.cs:459–459](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuAlarm.cs#L459-L459) | CauseAnalysisCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:1391–1391](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L1391-L1391) | LoadDataCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:1392–1392](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L1392-L1392) | OffsetApplyCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:1393–1393](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L1393-L1393) | OffsetRollbackCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:1394–1394](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L1394-L1394) | OffsetInitCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:1395–1395](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L1395-L1395) | OffsetViewCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:1426–1426](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L1426-L1426) | ToggleResultEditModeCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs:614–614](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs#L614-L614) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs:615–615](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs#L615-L615) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs:616–616](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs#L616-L616) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs:617–617](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs#L617-L617) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs:618–618](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs#L618-L618) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs:619–619](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs#L619-L619) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs:620–620](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs#L620-L620) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs:621–621](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs#L621-L621) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs:622–622](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs#L622-L622) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs:623–623](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs#L623-L623) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs:624–624](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs#L624-L624) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs:625–625](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs#L625-L625) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs:626–626](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs#L626-L626) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs:627–627](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs#L627-L627) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs:716–716](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs#L716-L716) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs:717–717](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs#L717-L717) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs:718–718](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs#L718-L718) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs:719–719](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs#L719-L719) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs:720–720](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs#L720-L720) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs:721–721](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs#L721-L721) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs:722–722](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs#L722-L722) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs:723–723](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs#L723-L723) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs:724–724](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs#L724-L724) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs:725–725](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs#L725-L725) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs:726–726](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs#L726-L726) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs:727–727](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs#L727-L727) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.cs#L119-L119) | RefreshCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.cs:282–282](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.cs#L282-L282) | ToggleResultEditModeCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.SampleOffsetHistory.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.SampleOffsetHistory.cs#L12-L12) | ExecuteCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.SampleOffsetHistory.cs:49–49](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.SampleOffsetHistory.cs#L49-L49) | ExecuteCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:1656–1656](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L1656-L1656) | ExecuteCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:1712–1712](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L1712-L1712) | ExecuteCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:1897–1897](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L1897-L1897) | ExecuteCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:1947–1947](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L1947-L1947) | ExecuteCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:2895–2895](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L2895-L2895) | AlignDistortion.BaseActionCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3150–3150](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3150-L3150) | ExecuteCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3232–3232](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3232-L3232) | ExecuteCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3275–3275](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3275-L3275) | ExecuteCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3359–3359](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3359-L3359) | ExecuteCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3561–3561](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3561-L3561) | ExecuteCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4134–4134](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4134-L4134) | ExecuteCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4277–4277](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4277-L4277) | ExecuteCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4306–4306](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4306-L4306) | ExecuteCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4369–4369](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4369-L4369) | ExecuteCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4399–4399](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4399-L4399) | ExecuteCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4466–4466](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4466-L4466) | ExecuteCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4617–4617](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4617-L4617) | ActionCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4688–4688](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4688-L4688) | ActionCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4756–4756](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4756-L4756) | ActionCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4797–4797](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4797-L4797) | SelectHeadCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4797–4797](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4797-L4797) | ActionCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4837–4837](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4837-L4837) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:5245–5245](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L5245-L5245) | BaseActionCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:5253–5253](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L5253-L5253) | BaseActionCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:5391–5391](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L5391-L5391) | BaseActionCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:5533–5533](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L5533-L5533) | BaseActionCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6865–6865](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6865-L6865) | SelectLineCountCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6866–6866](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6866-L6866) | SelectMethodCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6867–6867](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6867-L6867) | ActionCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7835–7835](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7835-L7835) | owner.OffsetActionCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:8346–8346](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L8346-L8346) | SelectCellCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:8347–8347](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L8347-L8347) | SelectHeadCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:8348–8348](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L8348-L8348) | SelectScopeCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:8349–8349](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L8349-L8349) | SelectCorrectionShotCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:8350–8350](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L8350-L8350) | OffsetActionCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:8457–8457](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L8457-L8457) | OffsetActionCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:8462–8462](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L8462-L8462) | OffsetActionCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:8636–8636](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L8636-L8636) | OffsetActionCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuMain.cs:3031–3031](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMain.cs#L3031-L3031) | command.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L72-L72) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L102-L102) | SelectHeadCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L103-L103) | SelectManualHeadsCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L104-L104) | SelectManualControlTabCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.AuxZero.cs#L105-L105) | SelectManualWorkspaceCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:219–219](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L219-L219) | SelectManualHeadsCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:1025–1025](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L1025-L1025) | VisionProtocolSendCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:1810–1810](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L1810-L1810) | ScannerAxisClearFaultCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:1848–1848](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L1848-L1848) | ScannerAxisClearFaultCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:1879–1879](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L1879-L1879) | OpenHomeSpeedSettingsCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:1887–1887](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L1887-L1887) | OpenHomeSpeedSettingsCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:1893–1893](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L1893-L1893) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:3377–3377](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L3377-L3377) | SelectHeadCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:3378–3378](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L3378-L3378) | SelectManualHeadsCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:3433–3433](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L3433-L3433) | SelectHeadCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:3434–3434](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L3434-L3434) | SelectManualHeadsCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:5073–5073](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L5073-L5073) | PreviousSettingPageCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:5074–5074](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L5074-L5074) | NextSettingPageCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:6414–6414](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L6414-L6414) | SelectHeadCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:6415–6415](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L6415-L6415) | SelectManualHeadsCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:6615–6615](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L6615-L6615) | VisionProtocolAddMarkCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:6616–6616](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L6616-L6616) | VisionProtocolRemoveMarkCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:6991–6991](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L6991-L6991) | RequestCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:7091–7091](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L7091-L7091) | RequestCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:7092–7092](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L7092-L7092) | CancelRequestCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:7329–7329](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L7329-L7329) | RunCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:7330–7330](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L7330-L7330) | StopCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:7502–7502](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L7502-L7502) | MoveCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:7503–7503](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L7503-L7503) | StopCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:8076–8076](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L8076-L8076) | ReadDioCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:8077–8077](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L8077-L8077) | DioOnCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:8078–8078](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L8078-L8078) | DioOffCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:8135–8135](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L8135-L8135) | RefreshCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:8146–8146](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L8146-L8146) | RefreshCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:8197–8197](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L8197-L8197) | RefreshCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:8215–8215](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L8215-L8215) | RefreshCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:8316–8316](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L8316-L8316) | SetCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:8839–8839](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L8839-L8839) | CenterCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:8840–8840](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L8840-L8840) | RecipeCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:8890–8890](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L8890-L8890) | AbsoluteCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:8891–8891](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L8891-L8891) | RelativeCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:328–328](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L328-L328) | NavigateShotGroupCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:645–645](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L645-L645) | PreviousCellCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:646–646](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L646-L646) | NextCellCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:823–823](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L823-L823) | PreviousRecipePageCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:824–824](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L824-L824) | NextRecipePageCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:920–920](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L920-L920) | PreviousCellCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:921–921](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L921-L921) | NextCellCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:1391–1391](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L1391-L1391) | SelectCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:1392–1392](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L1392-L1392) | SaveCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:1393–1393](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L1393-L1393) | ModifyCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:1394–1394](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L1394-L1394) | DeleteCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4847–4847](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4847-L4847) | command.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:505–505](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L505-L505) | StartCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:516–516](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L516-L516) | StartCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:787–787](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L787-L787) | SelectWorkspaceCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:899–899](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L899-L899) | SelectRunCellCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:1115–1115](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L1115-L1115) | TogglePointCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:1116–1116](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L1116-L1116) | SetSampleShotSelectionCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:1367–1367](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L1367-L1367) | StartCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:1463–1463](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L1463-L1463) | StartCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:2909–2909](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L2909-L2909) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:2910–2910](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L2910-L2910) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:2911–2911](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L2911-L2911) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:2912–2912](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L2912-L2912) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:2913–2913](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L2913-L2913) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:2914–2914](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L2914-L2914) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:2915–2915](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L2915-L2915) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:2916–2916](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L2916-L2916) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:3015–3015](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L3015-L3015) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:3016–3016](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L3016-L3016) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:3017–3017](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L3017-L3017) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:3018–3018](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L3018-L3018) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:3019–3019](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L3019-L3019) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:3020–3020](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L3020-L3020) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:3021–3021](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L3021-L3021) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:3022–3022](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L3022-L3022) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:3023–3023](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L3023-L3023) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:3024–3024](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L3024-L3024) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:3025–3025](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L3025-L3025) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:3026–3026](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L3026-L3026) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:3161–3161](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L3161-L3161) | StartCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:3162–3162](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L3162-L3162) | SelectAllInspectionBeamsCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:3163–3163](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L3163-L3163) | ClearInspectionBeamsCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:3164–3164](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L3164-L3164) | AddInspectionShotCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:3165–3165](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L3165-L3165) | DeleteInspectionShotCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:3754–3754](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L3754-L3754) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:4406–4406](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L4406-L4406) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:4407–4407](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L4407-L4407) | StartCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:4408–4408](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L4408-L4408) | StopCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:4409–4409](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L4409-L4409) | RetryCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:4410–4410](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L4410-L4410) | SelectTabCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:4411–4411](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L4411-L4411) | SelectWorkspaceCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:4412–4412](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L4412-L4412) | SelectModeCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:4413–4413](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L4413-L4413) | OpenCorrectionReviewCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:4414–4414](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L4414-L4414) | SelectRunBeamCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:4415–4415](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L4415-L4415) | SelectAllInspectionBeamsCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:4416–4416](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L4416-L4416) | ClearInspectionBeamsCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:4417–4417](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L4417-L4417) | AddInspectionShotCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:4418–4418](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L4418-L4418) | DeleteInspectionShotCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:4419–4419](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L4419-L4419) | ShowSelectedInspectionShotsCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:4420–4420](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L4420-L4420) | ClearInspectionShotsCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:4421–4421](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L4421-L4421) | ShowShotBeamPositionsCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:4422–4422](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L4422-L4422) | SelectRunShotCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:4423–4423](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L4423-L4423) | SelectRunCellCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:4424–4424](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L4424-L4424) | PreviousInspectionShotCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:4425–4425](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L4425-L4425) | NextInspectionShotCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:4426–4426](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L4426-L4426) | LoadLastRunReviewResultCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:4427–4427](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L4427-L4427) | ClearLoadedRunReviewResultCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:4443–4443](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L4443-L4443) | SelectInspectionMethodCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:4445–4445](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L4445-L4445) | TogglePointCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:4446–4446](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L4446-L4446) | SetSampleShotSelectionCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:4571–4571](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L4571-L4571) | StartCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:696–696](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L696-L696) | ConnectInterfaceCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:697–697](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L697-L697) | DisconnectInterfaceCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMonitorLogViewerPanel.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMonitorLogViewerPanel.cs#L101-L101) | RefreshTreeCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Menu/Menus/CMonitorLogViewerPanel.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMonitorLogViewerPanel.cs#L110-L110) | RefreshTreeCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Popup/CAlarmPopupDialog.xaml.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Popup/CAlarmPopupDialog.xaml.cs#L64-L64) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Popup/CAlarmPopupDialog.xaml.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Popup/CAlarmPopupDialog.xaml.cs#L78-L78) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Popup/CAlarmPopupDialog.xaml.cs:107–107](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Popup/CAlarmPopupDialog.xaml.cs#L107-L107) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L65-L65) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L86-L86) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:155–155](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L155-L155) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:205–205](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L205-L205) | .NotifyCanExecuteChanged | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:384–384](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L384-L384) | SetOnCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:385–385](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L385-L385) | SetOffCommand.NotifyCanExecuteChanged | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:386–386](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L386-L386) | SetValueCommand.NotifyCanExecuteChanged | False |
 
 호출하는 대상과 해석 범위:
 
@@ -475,7 +475,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `DoNothing` · L29–31
 
-[Drilling.UI/Menu/CButtonCommand.cs:29–31](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/CButtonCommand.cs#L29-L31)
+[Drilling.UI/Menu/CButtonCommand.cs:29–31](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/CButtonCommand.cs#L29-L31)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -496,7 +496,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `RegisteredTargets` · L36–36
 
-[Drilling.UI/Menu/CButtonCommand.cs:36–36](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/CButtonCommand.cs#L36-L36)
+[Drilling.UI/Menu/CButtonCommand.cs:36–36](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/CButtonCommand.cs#L36-L36)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -517,7 +517,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `CommandParameterDescriptor` · L37–37
 
-[Drilling.UI/Menu/CButtonCommand.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/CButtonCommand.cs#L37-L37)
+[Drilling.UI/Menu/CButtonCommand.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/CButtonCommand.cs#L37-L37)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -545,7 +545,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `CommandProperty` · L38–38
 
-[Drilling.UI/Menu/CButtonCommand.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/CButtonCommand.cs#L38-L38)
+[Drilling.UI/Menu/CButtonCommand.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/CButtonCommand.cs#L38-L38)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -575,7 +575,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `GetCommand` · L39–42
 
-[Drilling.UI/Menu/CButtonCommand.cs:39–42](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/CButtonCommand.cs#L39-L42)
+[Drilling.UI/Menu/CButtonCommand.cs:39–42](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/CButtonCommand.cs#L39-L42)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -609,7 +609,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `SetCommand` · L44–47
 
-[Drilling.UI/Menu/CButtonCommand.cs:44–47](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/CButtonCommand.cs#L44-L47)
+[Drilling.UI/Menu/CButtonCommand.cs:44–47](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/CButtonCommand.cs#L44-L47)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -643,7 +643,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `OnCommandChanged` · L49–73
 
-[Drilling.UI/Menu/CButtonCommand.cs:49–73](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/CButtonCommand.cs#L49-L73)
+[Drilling.UI/Menu/CButtonCommand.cs:49–73](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/CButtonCommand.cs#L49-L73)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -704,7 +704,7 @@ flowchart TD
 
 ### MethodDeclaration `Element_Loaded` · L75–88
 
-[Drilling.UI/Menu/CButtonCommand.cs:75–88](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/CButtonCommand.cs#L75-L88)
+[Drilling.UI/Menu/CButtonCommand.cs:75–88](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/CButtonCommand.cs#L75-L88)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -758,7 +758,7 @@ flowchart TD
 
 ### MethodDeclaration `Element_Unloaded` · L90–96
 
-[Drilling.UI/Menu/CButtonCommand.cs:90–96](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/CButtonCommand.cs#L90-L96)
+[Drilling.UI/Menu/CButtonCommand.cs:90–96](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/CButtonCommand.cs#L90-L96)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -804,7 +804,7 @@ flowchart TD
 
 ### MethodDeclaration `AttachElement` · L98–113
 
-[Drilling.UI/Menu/CButtonCommand.cs:98–113](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/CButtonCommand.cs#L98-L113)
+[Drilling.UI/Menu/CButtonCommand.cs:98–113](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/CButtonCommand.cs#L98-L113)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -859,7 +859,7 @@ flowchart TD
 
 ### MethodDeclaration `DetachElement` · L115–131
 
-[Drilling.UI/Menu/CButtonCommand.cs:115–131](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/CButtonCommand.cs#L115-L131)
+[Drilling.UI/Menu/CButtonCommand.cs:115–131](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/CButtonCommand.cs#L115-L131)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -913,7 +913,7 @@ flowchart TD
 
 ### MethodDeclaration `RegisterTarget` · L133–143
 
-[Drilling.UI/Menu/CButtonCommand.cs:133–143](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/CButtonCommand.cs#L133-L143)
+[Drilling.UI/Menu/CButtonCommand.cs:133–143](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/CButtonCommand.cs#L133-L143)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -933,7 +933,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/CButtonCommand.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/CButtonCommand.cs#L100-L100) | RegisterTarget | False |
+| [Drilling.UI/Menu/CButtonCommand.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/CButtonCommand.cs#L100-L100) | RegisterTarget | False |
 
 호출하는 대상과 해석 범위:
 
@@ -967,7 +967,7 @@ flowchart TD
 
 ### MethodDeclaration `UnregisterTarget` · L145–158
 
-[Drilling.UI/Menu/CButtonCommand.cs:145–158](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/CButtonCommand.cs#L145-L158)
+[Drilling.UI/Menu/CButtonCommand.cs:145–158](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/CButtonCommand.cs#L145-L158)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -987,7 +987,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/CButtonCommand.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/CButtonCommand.cs#L129-L129) | UnregisterTarget | False |
+| [Drilling.UI/Menu/CButtonCommand.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/CButtonCommand.cs#L129-L129) | UnregisterTarget | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1024,7 +1024,7 @@ flowchart TD
 
 ### MethodDeclaration `Element_MouseLeftButtonDown` · L160–180
 
-[Drilling.UI/Menu/CButtonCommand.cs:160–180](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/CButtonCommand.cs#L160-L180)
+[Drilling.UI/Menu/CButtonCommand.cs:160–180](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/CButtonCommand.cs#L160-L180)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1091,7 +1091,7 @@ flowchart TD
 
 ### MethodDeclaration `Button_Click` · L182–195
 
-[Drilling.UI/Menu/CButtonCommand.cs:182–195](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/CButtonCommand.cs#L182-L195)
+[Drilling.UI/Menu/CButtonCommand.cs:182–195](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/CButtonCommand.cs#L182-L195)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1147,7 +1147,7 @@ flowchart TD
 
 ### MethodDeclaration `Command_CanExecuteChanged` · L197–208
 
-[Drilling.UI/Menu/CButtonCommand.cs:197–208](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/CButtonCommand.cs#L197-L208)
+[Drilling.UI/Menu/CButtonCommand.cs:197–208](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/CButtonCommand.cs#L197-L208)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1197,7 +1197,7 @@ flowchart TD
 
 ### MethodDeclaration `ButtonCommandParameterChanged` · L210–222
 
-[Drilling.UI/Menu/CButtonCommand.cs:210–222](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/CButtonCommand.cs#L210-L222)
+[Drilling.UI/Menu/CButtonCommand.cs:210–222](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/CButtonCommand.cs#L210-L222)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1249,7 +1249,7 @@ flowchart TD
 
 ### MethodDeclaration `UpdateTargetState` · L224–229
 
-[Drilling.UI/Menu/CButtonCommand.cs:224–229](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/CButtonCommand.cs#L224-L229)
+[Drilling.UI/Menu/CButtonCommand.cs:224–229](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/CButtonCommand.cs#L224-L229)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1269,7 +1269,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/CButtonCommand.cs:206–206](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/CButtonCommand.cs#L206-L206) | UpdateTargetState | False |
+| [Drilling.UI/Menu/CButtonCommand.cs:206–206](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/CButtonCommand.cs#L206-L206) | UpdateTargetState | False |
 
 호출하는 대상과 해석 범위:
 

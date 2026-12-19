@@ -1,0 +1,64 @@
+{
+  "sourceCommit": "543678f2c0c5632cfffefca3a42214eb50f93a8c",
+  "counts": {
+    "tracked": 879,
+    "text": 807,
+    "markdown_generated": 889,
+    "html": 905,
+    "local_links_generated": 7409,
+    "local_images_generated": 1817,
+    "svg_generated": 906,
+    "source_occurrences_generated": 88951,
+    "anchored": 88033,
+    "fences": 31770,
+    "markdown_manual": 25,
+    "source_occurrences_manual": 1719,
+    "local_links_manual": 236,
+    "local_images_manual": 29,
+    "linked_source_labels": 644,
+    "svg_manual": 26,
+    "unique_source_citations": 36696,
+    "distinct_svg_targets": 932
+  },
+  "errors": [],
+  "flags": [
+    [
+      "check text version",
+      "manual/architecture/07-change-impact-and-offline-reference.md",
+      5
+    ],
+    [
+      "check text version",
+      "manual/architecture/07-change-impact-and-offline-reference.md",
+      11
+    ],
+    [
+      "check text version",
+      "manual/architecture/07-change-impact-and-offline-reference.md",
+      40
+    ],
+    [
+      "check text version",
+      "manual/architecture/README.md",
+      17
+    ],
+    [
+      "check text version",
+      "manual/architecture/README.md",
+      28
+    ],
+    [
+      "no visible SHA",
+      "manual/review/12-16-review.svg",
+      1
+    ],
+    [
+      "stale SVG text",
+      "manual/architecture/diagrams/07-change.svg",
+      1
+    ]
+  ],
+  "passed": true,
+  "mode": "generated",
+  "scope": "Static active source citations, local navigation and SVG XML. Literal citations in source code fences counted separately. Warnings are for manual inspection."
+}

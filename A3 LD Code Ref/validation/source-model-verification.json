@@ -1,12 +1,12 @@
 {
-  "sourceCommit": "543678f2c0c5632cfffefca3a42214eb50f93a8c",
+  "sourceCommit": "f5126ea4caf51660a4c20e40aceaacddb32e705d",
   "originalTrackedStatusPreserved": true,
   "originalHeadPreserved": true,
   "allCSharpByteHashesPreserved": true,
   "sourcePushUrl": "DISABLED",
   "validation": {
     "allFileHashesRecorded": true,
-    "sourceRangesChecked": 258367,
+    "sourceRangesChecked": 258722,
     "everyRangeWithinPhysicalFile": true,
     "allTypeAndCallNodesCovered": true,
     "allExplicitMemberNodesCovered": true,
@@ -14,10 +14,10 @@
     "allTypeDeclarationIdsUnique": true,
     "callerTargetCandidateAndContainerIdsConsistent": true,
     "memberScope": "Explicit source declarations, including accessors, enum values and local functions. Compiler-synthesized primary-constructor/record members and WPF-generated XAML fields are not counted as source declarations.",
-    "localFunctionCount": 1246,
+    "localFunctionCount": 1244,
     "localFunctionSourceIdsUnique": true,
     "parsedCSharpFiles": 290
   },
-  "outputBytes": 144151075,
-  "outputSha256": "78997655fae79ad6e0cbf143b00ed6835a5a1ef8e0a89d508f1cccee028af2d4"
+  "outputBytes": 144299096,
+  "outputSha256": "331ef0dd4518fb670c9e85aee239c919224d020d2d13c9e6368e3efe192ad727"
 }

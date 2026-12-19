@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
+| 원본 Commit | f5126ea4caf51660a4c20e40aceaacddb32e705d |
 | 원본 SHA256 | 81caa671767a7f4dd5e8b3737b730a0d88175f4953e8061001a7c17b5c921744 |
 | 파일 분류 | code |
 | 원본 크기/행 | 34,004 bytes / 520 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -100,7 +100,7 @@
 
 ### FieldDeclaration `_session` · L14–14
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L14-L14)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L14-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -128,7 +128,7 @@
 
 ### FieldDeclaration `_started` · L15–15
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L15-L15)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L15-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -149,7 +149,7 @@
 
 ### FieldDeclaration `_runId` · L16–16
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L16-L16)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -179,7 +179,7 @@
 
 ### FieldDeclaration `_gate` · L17–17
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L17-L17)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -207,7 +207,7 @@
 
 ### FieldDeclaration `_prepared` · L18–18
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L18-L18)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L18-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -222,7 +222,7 @@
 
 ### FieldDeclaration `_measured` · L18–18
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L18-L18)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L18-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -237,7 +237,7 @@
 
 ### FieldDeclaration `_saved` · L18–18
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L18-L18)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L18-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -252,7 +252,7 @@
 
 ### FieldDeclaration `_reported` · L18–18
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L18-L18)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L18-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -267,7 +267,7 @@
 
 ### FieldDeclaration `_released` · L18–18
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L18-L18)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L18-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -282,7 +282,7 @@
 
 ### FieldDeclaration `_result` · L19–19
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L19-L19)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L19-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -297,7 +297,7 @@
 
 ### FieldDeclaration `_lifecycle` · L20–20
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L20-L20)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L20-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -318,7 +318,7 @@
 
 ### FieldDeclaration `_logErrors` · L21–21
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L21-L21)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L21-L21)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -339,7 +339,7 @@
 
 ### FieldDeclaration `_measurementFinished` · L22–22
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L22-L22)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L22-L22)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -354,7 +354,7 @@
 
 ### FieldDeclaration `_summaryAttempted` · L23–23
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L23-L23)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L23-L23)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -369,7 +369,7 @@
 
 ### PropertyDeclaration `ExecutionMode` · L24–24
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L24-L24)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L24-L24)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -390,7 +390,7 @@
 
 ### PropertyDeclaration `Trigger` · L25–25
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L25-L25)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L25-L25)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -411,7 +411,7 @@
 
 ### FieldDeclaration `_evidenceWriter` · L26–26
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L26-L26)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L26-L26)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -426,7 +426,7 @@
 
 ### PropertyDeclaration `EvidenceWriter` · L27–27
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L27-L27)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L27-L27)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -454,7 +454,7 @@
 
 ### PropertyDeclaration `LiveEvidenceDropped` · L28–28
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L28-L28)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L28-L28)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -469,7 +469,7 @@
 
 ### PropertyDeclaration `LiveEvidenceSinkFailures` · L29–29
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L29-L29)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L29-L29)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -484,7 +484,7 @@
 
 ### PropertyDeclaration `LiveEvidenceDrainTimedOut` · L30–30
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L30-L30)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L30-L30)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -499,7 +499,7 @@
 
 ### MethodDeclaration `AutoTargets` · L31–46
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:31–46](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L31-L46)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:31–46](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L31-L46)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -518,7 +518,7 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:3296–3296](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3296-L3296) | CPowerMeasureRun.AutoTargets | False |
+| [Drilling.UI/CRootView.cs:3296–3296](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3296-L3296) | CPowerMeasureRun.AutoTargets | False |
 
 호출하는 대상과 해석 범위:
 
@@ -584,7 +584,7 @@
 
 ### MethodDeclaration `Number` · L47–52
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:47–52](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L47-L52)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:47–52](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L47-L52)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -605,11 +605,11 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L37-L37) | Number | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L37-L37) | Number | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L40-L40) | Number | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L55-L55) | Number | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:263–263](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L263-L263) | CPowerMeasureRun.Number | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L37-L37) | Number | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L37-L37) | Number | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L40-L40) | Number | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L55-L55) | Number | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:263–263](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L263-L263) | CPowerMeasureRun.Number | False |
 
 호출하는 대상과 해석 범위:
 
@@ -640,7 +640,7 @@
 
 ### MethodDeclaration `Integer` · L53–57
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:53–57](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L53-L57)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:53–57](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L53-L57)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -661,13 +661,13 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L39-L39) | Integer | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L39-L39) | Integer | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L41-L41) | Integer | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L41-L41) | Integer | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L41-L41) | Integer | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L44-L44) | Integer | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:264–264](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L264-L264) | CPowerMeasureRun.Integer | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L39-L39) | Integer | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L39-L39) | Integer | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L41-L41) | Integer | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L41-L41) | Integer | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L41-L41) | Integer | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L44-L44) | Integer | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:264–264](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L264-L264) | CPowerMeasureRun.Integer | False |
 
 호출하는 대상과 해석 범위:
 
@@ -694,7 +694,7 @@
 
 ### MethodDeclaration `Prepare` · L58–72
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:58–72](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L58-L72)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:58–72](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L58-L72)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -713,8 +713,8 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:152–152](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L152-L152) | Prepare | False |
-| [Drilling.UI/CRootView.cs:3298–3298](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3298-L3298) | run.Prepare | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:152–152](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L152-L152) | Prepare | False |
+| [Drilling.UI/CRootView.cs:3298–3298](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3298-L3298) | run.Prepare | False |
 
 호출하는 대상과 해석 범위:
 
@@ -779,7 +779,7 @@ flowchart TD
 
 ### MethodDeclaration `Measure` · L73–129
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:73–129](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L73-L129)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:73–129](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L73-L129)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -798,8 +798,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:152–152](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L152-L152) | Measure | False |
-| [Drilling.UI/CRootView.cs:3299–3299](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3299-L3299) | (run ?? throw new InvalidOperationException("TPM 준비가 필요합니다.")).Measure | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:152–152](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L152-L152) | Measure | False |
+| [Drilling.UI/CRootView.cs:3299–3299](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3299-L3299) | (run ?? throw new InvalidOperationException("TPM 준비가 필요합니다.")).Measure | False |
 
 호출하는 대상과 해석 범위:
 
@@ -982,7 +982,7 @@ flowchart TD
 
 ### MethodDeclaration `Save` · L130–148
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:130–148](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L130-L148)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:130–148](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L130-L148)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1001,8 +1001,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:152–152](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L152-L152) | Save | False |
-| [Drilling.UI/CRootView.cs:3300–3300](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3300-L3300) | (run ?? throw new InvalidOperationException("TPM 측정이 필요합니다.")).Save | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:152–152](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L152-L152) | Save | False |
+| [Drilling.UI/CRootView.cs:3300–3300](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3300-L3300) | (run ?? throw new InvalidOperationException("TPM 측정이 필요합니다.")).Save | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1077,7 +1077,7 @@ flowchart TD
 
 ### MethodDeclaration `Execute` · L149–160
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:149–160](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L149-L160)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:149–160](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L149-L160)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1096,7 +1096,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:6360–6360](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L6360-L6360) | CPowerTableFile.CreateRun(_manager, recipe, targets, automatic: false, onLogWarning: CRecipeConfirmDialog.PostPowerLogWarning).Execute | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:6399–6399](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L6399-L6399) | CPowerTableFile.CreateRun(_manager, recipe, targets, automatic: false, onLogWarning: CRecipeConfirmDialog.PostPowerLogWarning).Execute | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1161,7 +1161,7 @@ flowchart TD
 
 ### MethodDeclaration `DisposeAsync` · L161–203
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:161–203](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L161-L203)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:161–203](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L161-L203)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1174,9 +1174,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L156-L156) | DisposeAsync | False |
-| [Drilling.UI/CRootView.cs:3294–3294](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3294-L3294) | run.DisposeAsync | False |
-| [Drilling.UI/CRootView.cs:3301–3301](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3301-L3301) | run.DisposeAsync | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L156-L156) | DisposeAsync | False |
+| [Drilling.UI/CRootView.cs:3294–3294](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3294-L3294) | run.DisposeAsync | False |
+| [Drilling.UI/CRootView.cs:3301–3301](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3301-L3301) | run.DisposeAsync | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1289,7 +1289,7 @@ flowchart TD
 
 ### MethodDeclaration `ReportCsv` · L205–221
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:205–221](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L205-L221)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:205–221](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L205-L221)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1302,7 +1302,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:116–116](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L116-L116) | ReportCsv | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:116–116](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L116-L116) | ReportCsv | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1347,7 +1347,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateReport` · L223–233
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:223–233](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L223-L233)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:223–233](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L223-L233)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1360,8 +1360,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:185–185](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L185-L185) | CreateReport | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:213–213](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L213-L213) | CreateReport | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:185–185](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L185-L185) | CreateReport | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:213–213](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L213-L213) | CreateReport | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1401,7 +1401,7 @@ flowchart TD
 
 ### MethodDeclaration `Log` · L235–240
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:235–240](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L235-L240)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:235–240](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L235-L240)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1421,20 +1421,20 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L64-L64) | Log | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L68-L68) | Log | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L70-L70) | Log | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L125-L125) | Log | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L127-L127) | Log | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:137–137](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L137-L137) | Log | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:142–142](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L142-L142) | Log | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:144–144](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L144-L144) | Log | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L145-L145) | Log | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:169–169](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L169-L169) | Log | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:174–174](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L174-L174) | Log | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:176–176](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L176-L176) | Log | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:214–214](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L214-L214) | Log | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:219–219](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L219-L219) | Log | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L64-L64) | Log | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L68-L68) | Log | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L70-L70) | Log | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L125-L125) | Log | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L127-L127) | Log | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:137–137](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L137-L137) | Log | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:142–142](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L142-L142) | Log | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:144–144](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L144-L144) | Log | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L145-L145) | Log | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:169–169](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L169-L169) | Log | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:174–174](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L174-L174) | Log | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:176–176](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L176-L176) | Log | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:214–214](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L214-L214) | Log | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:219–219](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L219-L219) | Log | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1474,7 +1474,7 @@ flowchart TD
 
 ### MethodDeclaration `WriteState` · L242–242
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:242–242](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L242-L242)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:242–242](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L242-L242)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1510,7 +1510,7 @@ flowchart TD
 
 ### MethodDeclaration `LogEvidence` · L243–248
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:243–248](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L243-L248)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:243–248](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L243-L248)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1549,7 +1549,7 @@ flowchart TD
 
 ### MethodDeclaration `FindStart` · L249–249
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:249–249](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L249-L249)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:249–249](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L249-L249)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1588,7 +1588,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveMeasurement` · L250–250
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:250–250](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L250-L250)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:250–250](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L250-L250)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1628,7 +1628,7 @@ flowchart TD
 
 ### FieldDeclaration `_routes` · L256–256
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:256–256](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L256-L256)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:256–256](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L256-L256)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1649,7 +1649,7 @@ flowchart TD
 
 ### FieldDeclaration `_attenuators` · L257–257
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:257–257](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L257-L257)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:257–257](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L257-L257)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1670,7 +1670,7 @@ flowchart TD
 
 ### FieldDeclaration `_emissionGate` · L258–258
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:258–258](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L258-L258)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:258–258](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L258-L258)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1698,7 +1698,7 @@ flowchart TD
 
 ### FieldDeclaration `_emitting` · L259–259
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:259–259](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L259-L259)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:259–259](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L259-L259)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1726,7 +1726,7 @@ flowchart TD
 
 ### FieldDeclaration `_flagMayBeOn` · L260–260
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:260–260](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L260-L260)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:260–260](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L260-L260)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1741,7 +1741,7 @@ flowchart TD
 
 ### FieldDeclaration `_stage` · L261–261
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:261–261](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L261-L261)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:261–261](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L261-L261)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1756,7 +1756,7 @@ flowchart TD
 
 ### FieldDeclaration `_stageDevice` · L262–262
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:262–262](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L262-L262)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:262–262](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L262-L262)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1771,7 +1771,7 @@ flowchart TD
 
 ### PropertyDeclaration `StageTolerance` · L263–263
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:263–263](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L263-L263)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:263–263](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L263-L263)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1800,7 +1800,7 @@ flowchart TD
 
 ### PropertyDeclaration `TimeoutMs` · L264–264
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:264–264](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L264-L264)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:264–264](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L264-L264)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1831,7 +1831,7 @@ flowchart TD
 
 ### PropertyDeclaration `Interfaces` · L265–265
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:265–265](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L265-L265)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:265–265](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L265-L265)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1858,7 +1858,7 @@ flowchart TD
 
 ### PropertyDeclaration `Automation` · L266–266
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:266–266](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L266-L266)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:266–266](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L266-L266)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1885,7 +1885,7 @@ flowchart TD
 
 ### FieldDeclaration `StageFeedbackIds` · L267–267
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:267–267](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L267-L267)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:267–267](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L267-L267)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1906,7 +1906,7 @@ flowchart TD
 
 ### MethodDeclaration `Sim` · L268–268
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:268–268](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L268-L268)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:268–268](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L268-L268)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1926,16 +1926,16 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:269–269](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L269-L269) | Sim | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:269–269](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L269-L269) | Sim | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:496–496](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L496-L496) | Sim | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:269–269](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L269-L269) | Sim | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:269–269](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L269-L269) | Sim | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:496–496](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L496-L496) | Sim | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
 | 268 | Interfaces.GetInterfaceCommunicationList(module).Any | resolved | bool System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS>.Any<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS>(System.Func<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS, bool>) |
-| 268 | Interfaces.GetInterfaceCommunicationList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> Drilling.Common.Interface.CInterfaceManager.GetInterfaceCommunicationList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:537 |
+| 268 | Interfaces.GetInterfaceCommunicationList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> Drilling.Common.Interface.CInterfaceManager.GetInterfaceCommunicationList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:526 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -1948,7 +1948,7 @@ flowchart TD
 
 ### MethodDeclaration `IsSimulation` · L269–269
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:269–269](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L269-L269)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:269–269](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L269-L269)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1967,10 +1967,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:227–227](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L227-L227) | _session.IsSimulation | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:247–247](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L247-L247) | _session.IsSimulation | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:249–249](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L249-L249) | _session.IsSimulation | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:250–250](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L250-L250) | _session.IsSimulation | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:227–227](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L227-L227) | _session.IsSimulation | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:247–247](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L247-L247) | _session.IsSimulation | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:249–249](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L249-L249) | _session.IsSimulation | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:250–250](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L250-L250) | _session.IsSimulation | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1992,7 +1992,7 @@ flowchart TD
 
 ### MethodDeclaration `Connected` · L270–274
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:270–274](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L270-L274)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:270–274](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L270-L274)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2012,20 +2012,20 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:285–285](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L285-L285) | Connected | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:362–362](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L362-L362) | Connected | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:362–362](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L362-L362) | Connected | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:415–415](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L415-L415) | Connected | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:437–437](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L437-L437) | Connected | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:455–455](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L455-L455) | Connected | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:493–493](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L493-L493) | Connected | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:285–285](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L285-L285) | Connected | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:362–362](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L362-L362) | Connected | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:362–362](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L362-L362) | Connected | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:415–415](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L415-L415) | Connected | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:437–437](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L437-L437) | Connected | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:455–455](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L455-L455) | Connected | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:493–493](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L493-L493) | Connected | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
 | 272 | Interfaces.GetInterfaceCommunicationList(module).FirstOrDefault | resolved | Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS? System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS>.FirstOrDefault<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS>(System.Func<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS, bool>) |
-| 272 | Interfaces.GetInterfaceCommunicationList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> Drilling.Common.Interface.CInterfaceManager.GetInterfaceCommunicationList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:537 |
+| 272 | Interfaces.GetInterfaceCommunicationList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> Drilling.Common.Interface.CInterfaceManager.GetInterfaceCommunicationList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:526 |
 | 273 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
@@ -2053,7 +2053,7 @@ flowchart TD
 
 ### MethodDeclaration `StageSnapshot` · L275–290
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:275–290](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L275-L290)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:275–290](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L275-L290)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2066,8 +2066,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:310–310](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L310-L310) | StageSnapshot | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:323–323](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L323-L323) | StageSnapshot | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:310–310](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L310-L310) | StageSnapshot | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:323–323](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L323-L323) | StageSnapshot | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2139,7 +2139,7 @@ flowchart TD
 
 ### MethodDeclaration `StageEvidence` · L291–306
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:291–306](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L291-L306)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:291–306](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L291-L306)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2159,11 +2159,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:314–314](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L314-L314) | StageEvidence | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:317–317](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L317-L317) | StageEvidence | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:326–326](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L326-L326) | StageEvidence | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:336–336](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L336-L336) | StageEvidence | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:338–338](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L338-L338) | StageEvidence | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:314–314](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L314-L314) | StageEvidence | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:317–317](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L317-L317) | StageEvidence | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:326–326](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L326-L326) | StageEvidence | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:336–336](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L336-L336) | StageEvidence | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:338–338](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L338-L338) | StageEvidence | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2218,7 +2218,7 @@ flowchart TD
 
 ### MethodDeclaration `EnsureStageReady` · L308–319
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:308–319](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L308-L319)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:308–319](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L308-L319)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2231,10 +2231,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L84-L84) | _session.EnsureStageReady | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:333–333](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L333-L333) | EnsureStageReady | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:463–463](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L463-L463) | EnsureStageReady | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:493–493](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L493-L493) | EnsureStageReady | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L84-L84) | _session.EnsureStageReady | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:333–333](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L333-L333) | EnsureStageReady | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:463–463](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L463-L463) | EnsureStageReady | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:493–493](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L493-L493) | EnsureStageReady | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2294,7 +2294,7 @@ flowchart TD
 
 ### MethodDeclaration `CheckStageReady` · L320–339
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:320–339](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L320-L339)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:320–339](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L320-L339)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2313,12 +2313,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L79-L79) | _session.CheckStageReady | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:344–344](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L344-L344) | CheckStageReady | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:350–350](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L350-L350) | CheckStageReady | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:428–428](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L428-L428) | CheckStageReady | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:448–448](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L448-L448) | CheckStageReady | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:455–455](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L455-L455) | CheckStageReady | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L79-L79) | _session.CheckStageReady | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:344–344](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L344-L344) | CheckStageReady | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:350–350](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L350-L350) | CheckStageReady | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:428–428](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L428-L428) | CheckStageReady | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:448–448](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L448-L448) | CheckStageReady | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:455–455](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L455-L455) | CheckStageReady | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2397,7 +2397,7 @@ flowchart TD
 
 ### MethodDeclaration `MaintainStageFeedback` · L340–347
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:340–347](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L340-L347)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:340–347](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L340-L347)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2416,7 +2416,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L92-L92) | _session.MaintainStageFeedback | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L92-L92) | _session.MaintainStageFeedback | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2452,7 +2452,7 @@ flowchart TD
 
 ### MethodDeclaration `PrepareAll` · L348–410
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:348–410](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L348-L410)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:348–410](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L348-L410)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2471,7 +2471,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L66-L66) | _session.PrepareAll | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L66-L66) | _session.PrepareAll | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2518,8 +2518,8 @@ flowchart TD
 | 374 | _routes.Add | resolved | void System.Collections.Generic.Dictionary<int, Drilling.Common.Interface.CPowerMeasureDeviceSession.Route>.Add(int, Drilling.Common.Interface.CPowerMeasureDeviceSession.Route) |
 | 374 | new | resolved | Drilling.Common.Interface.CPowerMeasureDeviceSession.Route.Route(Drilling.Common.Automation.ST_SCANNER_AXIS_SETTING, Drilling.Common.Automation.ST_SCANNER_AXIS_SETTING, int, double, double) · Drilling.Common/Interface/CPowerMeasureRun.cs:255 |
 | 374 | _attenuators.Add | resolved | void System.Collections.Generic.Dictionary<int, Drilling.Common.Interface.CAttenuatorPositioningService>.Add(int, Drilling.Common.Interface.CAttenuatorPositioningService) |
-| 374 | new | resolved | Drilling.Common.Interface.CAttenuatorPositioningService.CAttenuatorPositioningService(Drilling.Common.Interface.CInterfaceManager) · Drilling.Common/Interface/CInterfaceManager.cs:2280 |
-| 375 | Interfaces.SetPowerMeterSimulationAttenuator | resolved | void Drilling.Common.Interface.CInterfaceManager.SetPowerMeterSimulationAttenuator(int, int) · Drilling.Common/Interface/CInterfaceManager.cs:1480 |
+| 374 | new | resolved | Drilling.Common.Interface.CAttenuatorPositioningService.CAttenuatorPositioningService(Drilling.Common.Interface.CInterfaceManager) · Drilling.Common/Interface/CInterfaceManager.cs:2314 |
+| 375 | Interfaces.SetPowerMeterSimulationAttenuator | resolved | void Drilling.Common.Interface.CInterfaceManager.SetPowerMeterSimulationAttenuator(int, int) · Drilling.Common/Interface/CInterfaceManager.cs:1514 |
 | 377 | _routes.Values.GroupBy(r => (r.X.AutomationNo, r.Task)).Any | resolved | bool System.Collections.Generic.IEnumerable<System.Linq.IGrouping<(int AutomationNo, int Task), Drilling.Common.Interface.CPowerMeasureDeviceSession.Route>>.Any<System.Linq.IGrouping<(int AutomationNo, int Task), Drilling.Common.Interface.CPowerMeasureDeviceSession.Route>>(System.Func<System.Linq.IGrouping<(int AutomationNo, int Task), Drilling.Common.Interface.CPowerMeasureDeviceSession.Route>, bool>) |
 | 377 | _routes.Values.GroupBy | resolved | System.Collections.Generic.IEnumerable<System.Linq.IGrouping<(int AutomationNo, int Task), Drilling.Common.Interface.CPowerMeasureDeviceSession.Route>> System.Collections.Generic.IEnumerable<Drilling.Common.Interface.CPowerMeasureDeviceSession.Route>.GroupBy<Drilling.Common.Interface.CPowerMeasureDeviceSession.Route, (int AutomationNo, int Task)>(System.Func<Drilling.Common.Interface.CPowerMeasureDeviceSession.Route, (int AutomationNo, int Task)>) |
 | 377 | g.Count | resolved | int System.Collections.Generic.IEnumerable<Drilling.Common.Interface.CPowerMeasureDeviceSession.Route>.Count<Drilling.Common.Interface.CPowerMeasureDeviceSession.Route>() |
@@ -2753,7 +2753,7 @@ flowchart TD
 
 ### MethodDeclaration `WaitLaserReady` · L411–427
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:411–427](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L411-L427)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:411–427](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L411-L427)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2773,19 +2773,19 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:400–400](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L400-L400) | WaitLaserReady | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:457–457](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L457-L457) | WaitLaserReady | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:400–400](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L400-L400) | WaitLaserReady | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:457–457](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L457-L457) | WaitLaserReady | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 413 | Interfaces.GetInterfaceList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA> Drilling.Common.Interface.CInterfaceManager.GetInterfaceList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:507 |
+| 413 | Interfaces.GetInterfaceList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA> Drilling.Common.Interface.CInterfaceManager.GetInterfaceList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:496 |
 | 414 | lasers.FirstOrDefault | resolved | Drilling.Common.Interface.ST_INTERFACE_DATA? System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_INTERFACE_DATA>.FirstOrDefault<Drilling.Common.Interface.ST_INTERFACE_DATA>(System.Func<Drilling.Common.Interface.ST_INTERFACE_DATA, bool>) |
 | 414 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 | 415 | Connected | resolved | void Drilling.Common.Interface.CPowerMeasureDeviceSession.Connected(Drilling.Common.Interface.EN_EQP_MODULE, int) · Drilling.Common/Interface/CPowerMeasureRun.cs:270 |
 | 418 | token.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
-| 419 | Interfaces.OpticSnapshots.GetLaser | resolved | Drilling.Common.Interface.ST_SHARED_DEVICE_SNAPSHOT<Drilling.Common.Interface.ST_LASER_STATUS> Drilling.Common.Interface.COpticStatusSnapshotService.GetLaser(int) · Drilling.Common/Interface/CInterfaceManager.cs:3483 |
+| 419 | Interfaces.OpticSnapshots.GetLaser | resolved | Drilling.Common.Interface.ST_SHARED_DEVICE_SNAPSHOT<Drilling.Common.Interface.ST_LASER_STATUS> Drilling.Common.Interface.COpticStatusSnapshotService.GetLaser(int) · Drilling.Common/Interface/CInterfaceManager.cs:3517 |
 | 420 | TimeSpan.FromSeconds | resolved | System.TimeSpan System.TimeSpan.FromSeconds(long) |
 | 422 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 | 425 | Task.Delay(50, token).ConfigureAwait | resolved | System.Runtime.CompilerServices.ConfiguredTaskAwaitable System.Threading.Tasks.Task.ConfigureAwait(bool) |
@@ -2837,7 +2837,7 @@ flowchart TD
 
 ### MethodDeclaration `Prepare` · L428–428
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:428–428](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L428-L428)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:428–428](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L428-L428)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2871,7 +2871,7 @@ flowchart TD
 
 ### MethodDeclaration `GetAttenuatorPosition` · L429–444
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:429–444](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L429-L444)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:429–444](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L429-L444)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2891,7 +2891,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:399–399](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L399-L399) | GetAttenuatorPosition | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:399–399](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L399-L399) | GetAttenuatorPosition | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2901,8 +2901,8 @@ flowchart TD
 | 432 | limit.CancelAfter | resolved | void System.Threading.CancellationTokenSource.CancelAfter(int) |
 | 437 | limit.Token.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
 | 437 | Connected | resolved | void Drilling.Common.Interface.CPowerMeasureDeviceSession.Connected(Drilling.Common.Interface.EN_EQP_MODULE, int) · Drilling.Common/Interface/CPowerMeasureRun.cs:270 |
-| 438 | Interfaces.AttenuatorSnapshots.GetSnapshot | resolved | Drilling.Common.Interface.ST_ATTENUATOR_STATUS_SNAPSHOT Drilling.Common.Interface.CAttenuatorStatusSnapshotService.GetSnapshot(int) · Drilling.Common/Interface/CInterfaceManager.cs:2628 |
-| 439 | snapshot.IsFresh | resolved | bool Drilling.Common.Interface.ST_ATTENUATOR_STATUS_SNAPSHOT.IsFresh(System.TimeSpan) · Drilling.Common/Interface/CInterfaceManager.cs:2572 |
+| 438 | Interfaces.AttenuatorSnapshots.GetSnapshot | resolved | Drilling.Common.Interface.ST_ATTENUATOR_STATUS_SNAPSHOT Drilling.Common.Interface.CAttenuatorStatusSnapshotService.GetSnapshot(int) · Drilling.Common/Interface/CInterfaceManager.cs:2662 |
+| 439 | snapshot.IsFresh | resolved | bool Drilling.Common.Interface.ST_ATTENUATOR_STATUS_SNAPSHOT.IsFresh(System.TimeSpan) · Drilling.Common/Interface/CInterfaceManager.cs:2606 |
 | 439 | TimeSpan.FromSeconds | resolved | System.TimeSpan System.TimeSpan.FromSeconds(long) |
 | 439 | double.IsFinite | resolved | bool double.IsFinite(double) |
 | 440 | Task.Delay(50, limit.Token).ConfigureAwait | resolved | System.Runtime.CompilerServices.ConfiguredTaskAwaitable System.Threading.Tasks.Task.ConfigureAwait(bool) |
@@ -2955,7 +2955,7 @@ flowchart TD
 
 ### MethodDeclaration `MoveAttenuator` · L445–452
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:445–452](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L445-L452)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:445–452](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L445-L452)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2985,8 +2985,8 @@ flowchart TD
 | 449 | CancellationTokenSource.CreateLinkedTokenSource | resolved | System.Threading.CancellationTokenSource System.Threading.CancellationTokenSource.CreateLinkedTokenSource(System.Threading.CancellationToken) |
 | 449 | limit.CancelAfter | resolved | void System.Threading.CancellationTokenSource.CancelAfter(int) |
 | 450 | _attenuators[target.HeadNo].MoveAndWaitAsync([new(target.HeadNo, angle)], limit.Token).ConfigureAwait | resolved | System.Runtime.CompilerServices.ConfiguredTaskAwaitable System.Threading.Tasks.Task.ConfigureAwait(bool) |
-| 450 | _attenuators[target.HeadNo].MoveAndWaitAsync | resolved | System.Threading.Tasks.Task Drilling.Common.Interface.CAttenuatorPositioningService.MoveAndWaitAsync(System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_ATTENUATOR_MOVE_TARGET>, System.Threading.CancellationToken) · Drilling.Common/Interface/CInterfaceManager.cs:2321 |
-| 450 | new | resolved | Drilling.Common.Interface.ST_ATTENUATOR_MOVE_TARGET.ST_ATTENUATOR_MOVE_TARGET(int, double) · Drilling.Common/Interface/CInterfaceManager.cs:2265 |
+| 450 | _attenuators[target.HeadNo].MoveAndWaitAsync | resolved | System.Threading.Tasks.Task Drilling.Common.Interface.CAttenuatorPositioningService.MoveAndWaitAsync(System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_ATTENUATOR_MOVE_TARGET>, System.Threading.CancellationToken) · Drilling.Common/Interface/CInterfaceManager.cs:2355 |
+| 450 | new | resolved | Drilling.Common.Interface.ST_ATTENUATOR_MOVE_TARGET.ST_ATTENUATOR_MOVE_TARGET(int, double) · Drilling.Common/Interface/CInterfaceManager.cs:2299 |
 | 451 | new TimeoutException | resolved | System.TimeoutException.TimeoutException(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
@@ -3027,7 +3027,7 @@ flowchart TD
 
 ### MethodDeclaration `BeginMeasurement` · L453–471
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:453–471](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L453-L471)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:453–471](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L453-L471)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3116,7 +3116,7 @@ flowchart TD
 
 ### MethodDeclaration `EndMeasurement` · L472–490
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:472–490](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L472-L490)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:472–490](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L472-L490)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3135,8 +3135,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:447–447](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L447-L447) | EndMeasurement | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:505–505](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L505-L505) | EndMeasurement | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:447–447](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L447-L447) | EndMeasurement | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:505–505](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L505-L505) | EndMeasurement | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3207,7 +3207,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadPower` · L491–501
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:491–501](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L491-L501)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:491–501](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L491-L501)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3232,12 +3232,12 @@ flowchart TD
 | 493 | EnsureStageReady | resolved | void Drilling.Common.Interface.CPowerMeasureDeviceSession.EnsureStageReady() · Drilling.Common/Interface/CPowerMeasureRun.cs:308 |
 | 493 | Connected | resolved | void Drilling.Common.Interface.CPowerMeasureDeviceSession.Connected(Drilling.Common.Interface.EN_EQP_MODULE, int) · Drilling.Common/Interface/CPowerMeasureRun.cs:270 |
 | 494 | Interfaces.ExecutePowerMeterCommand(target.PowerMeterNo, EN_POWER_METER_COMMAND.ReadPower, 0, token).ConfigureAwait | resolved | System.Runtime.CompilerServices.ConfiguredTaskAwaitable<Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT> System.Threading.Tasks.Task<Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT>.ConfigureAwait(bool) |
-| 494 | Interfaces.ExecutePowerMeterCommand | resolved | System.Threading.Tasks.Task<Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT> Drilling.Common.Interface.CInterfaceManager.ExecutePowerMeterCommand(int, Drilling.Common.Interface.EN_POWER_METER_COMMAND, double, System.Threading.CancellationToken) · Drilling.Common/Interface/CInterfaceManager.cs:1496 |
+| 494 | Interfaces.ExecutePowerMeterCommand | resolved | System.Threading.Tasks.Task<Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT> Drilling.Common.Interface.CInterfaceManager.ExecutePowerMeterCommand(int, Drilling.Common.Interface.EN_POWER_METER_COMMAND, double, System.Threading.CancellationToken) · Drilling.Common/Interface/CInterfaceManager.cs:1530 |
 | 495 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 | 496 | Sim | resolved | bool Drilling.Common.Interface.CPowerMeasureDeviceSession.Sim(Drilling.Common.Interface.EN_EQP_MODULE, int) · Drilling.Common/Interface/CPowerMeasureRun.cs:268 |
 | 497 | CPowerMeter.TryReadPower | resolved | bool Drilling.Common.Interface.CPowerMeter.TryReadPower(string, out double) · Drilling.Common/Interface/Serial/CPowerMeter.cs:399 |
 | 497 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 498 | Interfaces.GetPowerMeterStatus | resolved | Drilling.Common.Managers.ST_POWER_METER_STATUS Drilling.Common.Interface.CInterfaceManager.GetPowerMeterStatus(int, System.Threading.CancellationToken) · Drilling.Common/Interface/CInterfaceManager.cs:1475 |
+| 498 | Interfaces.GetPowerMeterStatus | resolved | Drilling.Common.Managers.ST_POWER_METER_STATUS Drilling.Common.Interface.CInterfaceManager.GetPowerMeterStatus(int, System.Threading.CancellationToken) · Drilling.Common/Interface/CInterfaceManager.cs:1509 |
 | 499 | double.IsFinite | resolved | bool double.IsFinite(double) |
 | 499 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 
@@ -3288,7 +3288,7 @@ flowchart TD
 
 ### MethodDeclaration `Finish` · L502–513
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:502–513](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L502-L513)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:502–513](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L502-L513)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3315,7 +3315,7 @@ flowchart TD
 | 509 | new CancellationTokenSource | resolved | System.Threading.CancellationTokenSource.CancellationTokenSource(System.TimeSpan) |
 | 509 | TimeSpan.FromSeconds | resolved | System.TimeSpan System.TimeSpan.FromSeconds(long) |
 | 509 | mover.StopPendingAsync(cleanup.Token).ConfigureAwait | resolved | System.Runtime.CompilerServices.ConfiguredTaskAwaitable System.Threading.Tasks.Task.ConfigureAwait(bool) |
-| 509 | mover.StopPendingAsync | resolved | System.Threading.Tasks.Task Drilling.Common.Interface.CAttenuatorPositioningService.StopPendingAsync(System.Threading.CancellationToken) · Drilling.Common/Interface/CInterfaceManager.cs:2371 |
+| 509 | mover.StopPendingAsync | resolved | System.Threading.Tasks.Task Drilling.Common.Interface.CAttenuatorPositioningService.StopPendingAsync(System.Threading.CancellationToken) · Drilling.Common/Interface/CInterfaceManager.cs:2405 |
 | 510 | new AggregateException | resolved | System.AggregateException.AggregateException(params System.Exception[]) |
 | 512 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?, System.Exception?) |
 
@@ -3372,7 +3372,7 @@ flowchart TD
 
 ### MethodDeclaration `DisposeAsync` · L514–519
 
-[Drilling.Common/Interface/CPowerMeasureRun.cs:514–519](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L514-L519)
+[Drilling.Common/Interface/CPowerMeasureRun.cs:514–519](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L514-L519)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3385,7 +3385,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:172–172](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Interface/CPowerMeasureRun.cs#L172-L172) | _session.DisposeAsync | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:172–172](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Interface/CPowerMeasureRun.cs#L172-L172) | _session.DisposeAsync | False |
 
 호출하는 대상과 해석 범위:
 

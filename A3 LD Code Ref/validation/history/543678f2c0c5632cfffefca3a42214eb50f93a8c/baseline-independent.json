@@ -1,0 +1,108 @@
+{
+  "passed": true,
+  "sharedCommit": "2134d7cc70da48b4e8d472b5fea8ced95e51686c",
+  "scanned": [
+    {
+      "time": "20261217_090323",
+      "file": "20261217_090323_SW아키텍쳐분석/README.md",
+      "source": true,
+      "commit": "c685e8bb1d4a6561222c2760cabffde8882a1e21"
+    },
+    {
+      "time": "20261211_090005",
+      "file": "20261211_090005_SW아키텍쳐분석/README.md",
+      "source": true,
+      "commit": "9864b096b93ac57652014d5b64393d6f3bd50097"
+    },
+    {
+      "time": "20261208_090017",
+      "file": "20261208_090017_SW아키텍쳐분석/README.md",
+      "source": true,
+      "commit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9"
+    },
+    {
+      "time": "20261204_085619",
+      "file": "20261204_085619_SW아키텍쳐분석/README.md",
+      "source": true,
+      "commit": "1ae1e0ec14397888be6f3d084c575f7c210c34af"
+    },
+    {
+      "time": "20261202_085622",
+      "file": "20261202_085622_SW아키텍쳐분석/README.md",
+      "source": true,
+      "commit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f"
+    },
+    {
+      "time": "20261125_093610",
+      "file": "20261125_093610_SW아키텍쳐분석/README.md",
+      "source": true,
+      "commit": "0219666f9053b907d96d7e0aa7d0c6c1be3a73d4"
+    },
+    {
+      "time": "20261121_085657",
+      "file": "20261121_085657_SW아키텍쳐분석/README.md",
+      "source": true,
+      "commit": "334b3599651b2e8e0181fd4459bafaf3cddafff3"
+    },
+    {
+      "time": "20261120_090030",
+      "file": "20261120_090030_SW아키텍쳐분석/README.md",
+      "source": true,
+      "commit": "28764c91d521777b8ee068dd7aaf2d3902ce9fe2"
+    },
+    {
+      "time": "20261118_090014",
+      "file": "20261118_090014_SW아키텍쳐분석/README.md",
+      "source": true,
+      "commit": "96e22cd027c84bf302b23f2949b98985d7f301bb"
+    },
+    {
+      "time": "20261116_145750",
+      "file": "20261116_145750_SW아키텍쳐분석/README.md",
+      "source": true,
+      "commit": "dfa5920e6301d9ec4b0eab1452ae59521aafc986"
+    },
+    {
+      "time": "20261112_085708",
+      "file": "20261112_085708_SW아키텍쳐분석/README.md",
+      "source": true,
+      "commit": "5aee8e58439c9b455cae7c9593c9be986c3e682e"
+    },
+    {
+      "time": "20261111_090553",
+      "file": "20261111_090553_SW아키텍쳐분석/README.md",
+      "source": true,
+      "commit": "a1162209220fd31caa68cbf82b5a98db9588af39"
+    },
+    {
+      "time": "20261108_090646",
+      "file": "20261108_090646_SW아키텍쳐분석/README.md",
+      "source": true,
+      "commit": "3a6b021af7dad60578e7fb85e3191b43b3b3c183"
+    },
+    {
+      "time": "20261105_213021",
+      "file": "20261105_213021_SW아키텍쳐분석/README.md",
+      "source": false,
+      "commit": "a966ebf527f9ff0f52b1d84a891fda6fc6fc3e6f"
+    },
+    {
+      "time": "20261102_143906",
+      "file": "20261102_143906_SW아키텍쳐분석/README.md",
+      "source": false,
+      "commit": "8872e4ed5176b5d8a39f1711af9501f6fac94deb"
+    }
+  ],
+  "architecture": {
+    "time": "20261217_090323",
+    "file": "20261217_090323_SW아키텍쳐분석/README.md",
+    "source": true,
+    "commit": "c685e8bb1d4a6561222c2760cabffde8882a1e21"
+  },
+  "reference": {
+    "sourceRepository": "https://github.com/kjuws10-rgb/A3Drilling.git",
+    "sourceBranch": "master",
+    "sourceCommit": "c685e8bb1d4a6561222c2760cabffde8882a1e21"
+  },
+  "referenceStatus": "passed"
+}

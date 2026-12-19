@@ -1,7 +1,13 @@
 {
   "passed": true,
-  "sharedCommit": "2134d7cc70da48b4e8d472b5fea8ced95e51686c",
+  "sharedCommit": "042aeb732b07c4b899c7e4b5d6a24be756bea226",
   "scanned": [
+    {
+      "time": "20261218_085535",
+      "file": "20261218_085535_SW아키텍쳐분석/README.md",
+      "source": true,
+      "commit": "543678f2c0c5632cfffefca3a42214eb50f93a8c"
+    },
     {
       "time": "20261217_090323",
       "file": "20261217_090323_SW아키텍쳐분석/README.md",
@@ -94,15 +100,15 @@
     }
   ],
   "architecture": {
-    "time": "20261217_090323",
-    "file": "20261217_090323_SW아키텍쳐분석/README.md",
+    "time": "20261218_085535",
+    "file": "20261218_085535_SW아키텍쳐분석/README.md",
     "source": true,
-    "commit": "c685e8bb1d4a6561222c2760cabffde8882a1e21"
+    "commit": "543678f2c0c5632cfffefca3a42214eb50f93a8c"
   },
   "reference": {
     "sourceRepository": "https://github.com/kjuws10-rgb/A3Drilling.git",
     "sourceBranch": "master",
-    "sourceCommit": "c685e8bb1d4a6561222c2760cabffde8882a1e21"
+    "sourceCommit": "543678f2c0c5632cfffefca3a42214eb50f93a8c"
   },
   "referenceStatus": "passed"
 }

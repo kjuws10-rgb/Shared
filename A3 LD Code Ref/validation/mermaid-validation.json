@@ -1,6 +1,6 @@
 {
   "passed": true,
-  "sourceCommit": "543678f2c0c5632cfffefca3a42214eb50f93a8c",
+  "sourceCommit": "f5126ea4caf51660a4c20e40aceaacddb32e705d",
   "checks": [
     {
       "path": "manual\\architecture\\01-startup-and-composition.md",
@@ -194,6 +194,11 @@
     },
     {
       "path": "manual\\architecture\\12-17-monitor.md",
+      "block": 1,
+      "passed": true
+    },
+    {
+      "path": "manual\\architecture\\12-18-monitor.md",
       "block": 1,
       "passed": true
     },
@@ -2078,6 +2083,16 @@
       "passed": true
     },
     {
+      "path": "staging\\A3Ref\\files\\Drilling.Common\\Interface\\CInterfaceManager.cs.md",
+      "block": 117,
+      "passed": true
+    },
+    {
+      "path": "staging\\A3Ref\\files\\Drilling.Common\\Interface\\CInterfaceManager.cs.md",
+      "block": 118,
+      "passed": true
+    },
+    {
       "path": "staging\\A3Ref\\files\\Drilling.Common\\Interface\\CPowerMeasureEvidence.cs.md",
       "block": 1,
       "passed": true
@@ -3415,6 +3430,21 @@
     {
       "path": "staging\\A3Ref\\files\\Drilling.Common\\Interface\\Serial\\CTalonLaser.cs.md",
       "block": 4,
+      "passed": true
+    },
+    {
+      "path": "staging\\A3Ref\\files\\Drilling.Common\\Interface\\Serial\\CTalonLaser.cs.md",
+      "block": 5,
+      "passed": true
+    },
+    {
+      "path": "staging\\A3Ref\\files\\Drilling.Common\\Interface\\Serial\\CTalonLaser.cs.md",
+      "block": 6,
+      "passed": true
+    },
+    {
+      "path": "staging\\A3Ref\\files\\Drilling.Common\\Interface\\Serial\\CTalonLaser.cs.md",
+      "block": 7,
       "passed": true
     },
     {
@@ -10898,6 +10928,11 @@
       "passed": true
     },
     {
+      "path": "staging\\A3Ref\\files\\Drilling.UI\\Menu\\Menus\\CManualInspectionController.cs.md",
+      "block": 62,
+      "passed": true
+    },
+    {
       "path": "staging\\A3Ref\\files\\Drilling.UI\\Menu\\Menus\\CManualInspectionReplayBackend.cs.md",
       "block": 1,
       "passed": true
@@ -14708,6 +14743,11 @@
       "passed": true
     },
     {
+      "path": "staging\\A3Ref\\files\\Drilling.UI\\Menu\\Menus\\CMenuManual.cs.md",
+      "block": 258,
+      "passed": true
+    },
+    {
       "path": "staging\\A3Ref\\files\\Drilling.UI\\Menu\\Menus\\CMenuMonitor.cs.md",
       "block": 1,
       "passed": true
@@ -15775,6 +15815,21 @@
     {
       "path": "staging\\A3Ref\\files\\Drilling.UI\\Menu\\Menus\\CMenuMonitor.cs.md",
       "block": 214,
+      "passed": true
+    },
+    {
+      "path": "staging\\A3Ref\\files\\Drilling.UI\\Menu\\Menus\\CMenuMonitor.cs.md",
+      "block": 215,
+      "passed": true
+    },
+    {
+      "path": "staging\\A3Ref\\files\\Drilling.UI\\Menu\\Menus\\CMenuMonitor.cs.md",
+      "block": 216,
+      "passed": true
+    },
+    {
+      "path": "staging\\A3Ref\\files\\Drilling.UI\\Menu\\Menus\\CMenuMonitor.cs.md",
+      "block": 217,
       "passed": true
     },
     {

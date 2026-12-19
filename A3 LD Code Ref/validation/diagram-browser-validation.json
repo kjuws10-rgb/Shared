@@ -3,29 +3,57 @@
   "scope": "Headless Chromium text bounds, text pairs and smallest surrounding rectangular boxes. Tolerance ≤1px for boxes and pairs.",
   "rows": [
     {
-      "file": "staging\\A3Ref\\manual\\architecture\\diagrams\\07-change.svg",
-      "sha256": "2887517d5262f0382b230b72e6fb3d63ea2800cd0eac507f37adf05dd62e4cbd",
+      "file": "staging\\A3Ref\\manual\\architecture\\diagrams\\05-device.svg",
+      "sha256": "516b0d59aea6fc95b7cff8aa2ab8ce23899736b918fbbe87fb178ed75269baab",
       "texts": 20,
       "boxes": 7,
       "issues": []
     },
     {
-      "file": "staging\\A3Ref\\manual\\architecture\\12-17-aux-zero.svg",
-      "sha256": "0cc275a430b636ae75a2f925bac56db8ab34d9ad045b0b6966ee7928421ed9ef",
-      "texts": 18,
+      "file": "staging\\A3Ref\\manual\\architecture\\diagrams\\06-thread.svg",
+      "sha256": "be58012b36d3b7db85dc57a7ce1ba5156d061ca1639f51dbb00b45d2e7a34bf8",
+      "texts": 19,
       "boxes": 7,
       "issues": []
     },
     {
-      "file": "staging\\A3Ref\\manual\\architecture\\12-17-monitor.svg",
-      "sha256": "0a1296c326051ad6c4471aa0929db75c3c22967b5cfec597842da3e7d2b932ef",
-      "texts": 28,
-      "boxes": 8,
+      "file": "staging\\A3Ref\\manual\\architecture\\diagrams\\07-change.svg",
+      "sha256": "45efbfdef58d80f676846338377c79ca5855684ef21d2edfc6b9953e2d6f2bdc",
+      "texts": 20,
+      "boxes": 7,
+      "issues": []
+    },
+    {
+      "file": "staging\\A3Ref\\manual\\architecture\\diagrams\\11-manual-inspection.svg",
+      "sha256": "3b2ca80a5bb14d50e1a58d292b8e03eded79f99cf785e1a1de1a092063f28fb1",
+      "texts": 21,
+      "boxes": 7,
+      "issues": []
+    },
+    {
+      "file": "staging\\A3Ref\\manual\\review\\diagrams\\review-08.svg",
+      "sha256": "e2bef4ae4d0406bd72b4de951e3447868b6c2cea8bfcd35cd49e94b4d7f4ee95",
+      "texts": 21,
+      "boxes": 7,
+      "issues": []
+    },
+    {
+      "file": "staging\\A3Ref\\manual\\architecture\\12-18-devices.svg",
+      "sha256": "4c495b7bdc9bf04de8ce817a1e001ddc480b36d96ec494e2635d560ce98fa76b",
+      "texts": 26,
+      "boxes": 9,
+      "issues": []
+    },
+    {
+      "file": "staging\\A3Ref\\manual\\architecture\\12-18-monitor.svg",
+      "sha256": "c30d739b52c38b0718f0c0e71f30cf99545845a3707ac4723750c73a3f23a6b0",
+      "texts": 37,
+      "boxes": 17,
       "issues": []
     },
     {
       "file": "report\\diagrams\\integrated-flow.svg",
-      "sha256": "3389ac3b431a763056c64a691bdd614faa244dbe1a599b5a41e35e4140c5e867",
+      "sha256": "3acb0d8e0c6d1fc01b76307c2952b5b9b73d20149cfd62b84f05f35ef74fd70b",
       "texts": 43,
       "boxes": 17,
       "issues": []

@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
+| 원본 Commit | f5126ea4caf51660a4c20e40aceaacddb32e705d |
 | 원본 SHA256 | 311f67d17de6905765a932d78a5ad8289023c4f4afd718155223bb99240335ac |
 | 파일 분류 | code |
 | 원본 크기/행 | 26,190 bytes / 361 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/ControllerHarness/SyncCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/ControllerHarness/SyncCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -37,7 +37,7 @@
 
 ### MethodDeclaration `RunSynchronizationChecks` · L8–330
 
-[tests/ManualInspection/ControllerHarness/SyncCases.cs:8–330](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/ControllerHarness/SyncCases.cs#L8-L330)
+[tests/ManualInspection/ControllerHarness/SyncCases.cs:8–330](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/ControllerHarness/SyncCases.cs#L8-L330)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -92,7 +92,7 @@
 | 45 | Loaded | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 46 | SetIncoming | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 46 | DateTimeOffset.UtcNow.AddMinutes | resolved | System.DateTimeOffset System.DateTimeOffset.AddMinutes(double) |
-| 47 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:351 |
+| 47 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:389 |
 | 48 | c.Snapshot.Points.Single | resolved | Drilling.UI.Views.CManualInspectionUiPoint System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Single<Drilling.UI.Views.CManualInspectionUiPoint>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, bool>) |
 | 49 | Near | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 50 | True | candidate | OverloadResolutionFailure |
@@ -106,8 +106,8 @@
 | 57 | DateTimeOffset.UtcNow.AddMinutes | resolved | System.DateTimeOffset System.DateTimeOffset.AddMinutes(double) |
 | 62 | SetIncoming | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 62 | DateTimeOffset.UtcNow.AddMinutes | resolved | System.DateTimeOffset System.DateTimeOffset.AddMinutes(double) |
-| 63 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:351 |
-| 65 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:351 |
+| 63 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:389 |
+| 65 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:389 |
 | 66 | Until | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 66 | c.Snapshot.Points.Single | resolved | Drilling.UI.Views.CManualInspectionUiPoint System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Single<Drilling.UI.Views.CManualInspectionUiPoint>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, bool>) |
 | 67 | True | candidate | OverloadResolutionFailure |
@@ -119,7 +119,7 @@
 | 74 | Do | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 76 | SetIncoming | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 76 | DateTimeOffset.UtcNow.AddMinutes | resolved | System.DateTimeOffset System.DateTimeOffset.AddMinutes(double) |
-| 77 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:351 |
+| 77 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:389 |
 | 78 | True | candidate | OverloadResolutionFailure |
 | 80 | Check | candidate | OverloadResolutionFailure |
 | 82 | Loaded | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -129,17 +129,17 @@
 | 85 | cancel.Cancel | resolved | void System.Threading.CancellationTokenSource.Cancel() |
 | 85 | token.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
 | 86 | Throws | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 86 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:351 |
+| 86 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:389 |
 | 87 | True | candidate | OverloadResolutionFailure |
 | 88 | Do | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 90 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:351 |
+| 90 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:389 |
 | 91 | True | candidate | OverloadResolutionFailure |
 | 93 | Check | candidate | OverloadResolutionFailure |
 | 95 | Loaded | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 96 | c.Snapshot.Points.Single | resolved | Drilling.UI.Views.CManualInspectionUiPoint System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Single<Drilling.UI.Views.CManualInspectionUiPoint>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, bool>) |
 | 97 | SetIncoming | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 97 | DateTimeOffset.UtcNow.AddYears | resolved | System.DateTimeOffset System.DateTimeOffset.AddYears(int) |
-| 98 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:351 |
+| 98 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:389 |
 | 99 | c.Snapshot.Points.Single | resolved | Drilling.UI.Views.CManualInspectionUiPoint System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Single<Drilling.UI.Views.CManualInspectionUiPoint>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, bool>) |
 | 100 | True | candidate | OverloadResolutionFailure |
 | 102 | Check | candidate | OverloadResolutionFailure |
@@ -148,7 +148,7 @@
 | 105 | c.Snapshot.CandidateRows.Single | resolved | Drilling.UI.Views.CManualInspectionUiCandidateRow System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiCandidateRow>.Single<Drilling.UI.Views.CManualInspectionUiCandidateRow>() |
 | 106 | SetIncoming | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 106 | DateTimeOffset.UtcNow.AddMinutes | resolved | System.DateTimeOffset System.DateTimeOffset.AddMinutes(double) |
-| 108 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:351 |
+| 108 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:389 |
 | 109 | True | candidate | OverloadResolutionFailure |
 | 110 | Near | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 111 | True | candidate | OverloadResolutionFailure |
@@ -159,7 +159,7 @@
 | 119 | new | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET.ST_MANUAL_OFFSET(double, double) · Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:6 |
 | 119 | new | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET.ST_MANUAL_OFFSET(double, double) · Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:6 |
 | 120 | new HashSet<string> | resolved | System.Collections.Generic.HashSet<string>.HashSet(System.Collections.Generic.IEnumerable<string>, System.Collections.Generic.IEqualityComparer<string>?) |
-| 123 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:351 |
+| 123 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:389 |
 | 124 | True | candidate | OverloadResolutionFailure |
 | 125 | True | candidate | OverloadResolutionFailure |
 | 125 | c.Snapshot.Points.Select(p => p.AppliedLevel).SequenceEqual | resolved | bool System.Collections.Generic.IEnumerable<int?>.SequenceEqual<int?>(System.Collections.Generic.IEnumerable<int?>) |
@@ -171,7 +171,7 @@
 | 131 | Do | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 133 | SetIncoming | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 133 | DateTimeOffset.UtcNow.AddMinutes | resolved | System.DateTimeOffset System.DateTimeOffset.AddMinutes(double) |
-| 134 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:351 |
+| 134 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:389 |
 | 135 | True | candidate | OverloadResolutionFailure |
 | 136 | True | candidate | OverloadResolutionFailure |
 | 138 | Check | candidate | OverloadResolutionFailure |
@@ -181,9 +181,9 @@
 | 142 | TimeSpan.FromSeconds | resolved | System.TimeSpan System.TimeSpan.FromSeconds(long) |
 | 144 | SetIncoming | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 144 | DateTimeOffset.UtcNow.AddMinutes | resolved | System.DateTimeOffset System.DateTimeOffset.AddMinutes(double) |
-| 145 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:351 |
+| 145 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:389 |
 | 146 | True | candidate | OverloadResolutionFailure |
-| 147 | c.RequestStop | resolved | void Drilling.UI.Menu.Menus.CManualInspectionController.RequestStop() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:1435 |
+| 147 | c.RequestStop | resolved | void Drilling.UI.Menu.Menus.CManualInspectionController.RequestStop() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:1479 |
 | 147 | f.CancelObserved.Task.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.WaitAsync(System.TimeSpan) |
 | 147 | TimeSpan.FromSeconds | resolved | System.TimeSpan System.TimeSpan.FromSeconds(long) |
 | 148 | f.Release.TrySetResult | resolved | bool System.Threading.Tasks.TaskCompletionSource.TrySetResult() |
@@ -191,7 +191,7 @@
 | 151 | Check | candidate | OverloadResolutionFailure |
 | 153 | Loaded | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 153 | Prepared | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 156 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:351 |
+| 156 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:389 |
 | 157 | True | candidate | OverloadResolutionFailure |
 | 158 | Throws | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 158 | Do | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -202,7 +202,7 @@
 | 163 | Do | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 164 | SetIncoming | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 164 | DateTimeOffset.UtcNow.AddMinutes | resolved | System.DateTimeOffset System.DateTimeOffset.AddMinutes(double) |
-| 165 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:351 |
+| 165 | c.SynchronizeExternalAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.SynchronizeExternalAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:389 |
 | 166 | True | candidate | OverloadResolutionFailure |
 | 166 | c.Snapshot.Points.Single | resolved | Drilling.UI.Views.CManualInspectionUiPoint System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Single<Drilling.UI.Views.CManualInspectionUiPoint>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, bool>) |
 | 167 | True | candidate | OverloadResolutionFailure |
@@ -1037,7 +1037,7 @@ flowchart TD
 
 ### MethodDeclaration `SetIncoming` · L332–343
 
-[tests/ManualInspection/ControllerHarness/SyncCases.cs:332–343](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/ControllerHarness/SyncCases.cs#L332-L343)
+[tests/ManualInspection/ControllerHarness/SyncCases.cs:332–343](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/ControllerHarness/SyncCases.cs#L332-L343)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1101,7 +1101,7 @@ flowchart TD
 
 ### MethodDeclaration `EngineFixture` · L345–351
 
-[tests/ManualInspection/ControllerHarness/SyncCases.cs:345–351](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/ControllerHarness/SyncCases.cs#L345-L351)
+[tests/ManualInspection/ControllerHarness/SyncCases.cs:345–351](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/ControllerHarness/SyncCases.cs#L345-L351)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1145,7 +1145,7 @@ flowchart TD
 
 ### MethodDeclaration `Import` · L353–354
 
-[tests/ManualInspection/ControllerHarness/SyncCases.cs:353–354](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/ControllerHarness/SyncCases.cs#L353-L354)
+[tests/ManualInspection/ControllerHarness/SyncCases.cs:353–354](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/ControllerHarness/SyncCases.cs#L353-L354)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1179,7 +1179,7 @@ flowchart TD
 
 ### MethodDeclaration `Until` · L356–360
 
-[tests/ManualInspection/ControllerHarness/SyncCases.cs:356–360](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/ControllerHarness/SyncCases.cs#L356-L360)
+[tests/ManualInspection/ControllerHarness/SyncCases.cs:356–360](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/ControllerHarness/SyncCases.cs#L356-L360)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

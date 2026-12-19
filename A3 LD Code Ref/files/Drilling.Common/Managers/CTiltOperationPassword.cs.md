@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
+| 원본 Commit | f5126ea4caf51660a4c20e40aceaacddb32e705d |
 | 원본 SHA256 | 79948dd773cbf3809e1201048ae1ff084d7ce9ba97551e51004676caa45f6ba2 |
 | 파일 분류 | code |
 | 원본 크기/행 | 386 bytes / 10 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CTiltOperationPassword.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CTiltOperationPassword.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -35,7 +35,7 @@
 
 ### FieldDeclaration `XpsKey` · L5–5
 
-[Drilling.Common/Managers/CTiltOperationPassword.cs:5–5](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CTiltOperationPassword.cs#L5-L5)
+[Drilling.Common/Managers/CTiltOperationPassword.cs:5–5](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CTiltOperationPassword.cs#L5-L5)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -56,7 +56,7 @@
 
 ### FieldDeclaration `DoeKey` · L6–6
 
-[Drilling.Common/Managers/CTiltOperationPassword.cs:6–6](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CTiltOperationPassword.cs#L6-L6)
+[Drilling.Common/Managers/CTiltOperationPassword.cs:6–6](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CTiltOperationPassword.cs#L6-L6)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -77,7 +77,7 @@
 
 ### MethodDeclaration `IsPasswordKey` · L8–9
 
-[Drilling.Common/Managers/CTiltOperationPassword.cs:8–9](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CTiltOperationPassword.cs#L8-L9)
+[Drilling.Common/Managers/CTiltOperationPassword.cs:8–9](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CTiltOperationPassword.cs#L8-L9)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -96,7 +96,7 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L129-L129) | CTiltOperationPassword.IsPasswordKey | False |
+| [Drilling.File/JHMI/CSettingFile.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/JHMI/CSettingFile.cs#L129-L129) | CTiltOperationPassword.IsPasswordKey | False |
 
 호출하는 대상과 해석 범위:
 

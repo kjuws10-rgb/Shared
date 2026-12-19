@@ -1,21 +1,21 @@
 {
-  "sourceCommit": "543678f2c0c5632cfffefca3a42214eb50f93a8c",
+  "sourceCommit": "f5126ea4caf51660a4c20e40aceaacddb32e705d",
   "scope": "Metadata-only document extraction. Not the separate product compilation.",
   "trackedFiles": 879,
   "csharpFiles": 290,
-  "sourceLines": 158823,
-  "types": 1266,
-  "members": 21014,
-  "calls": 74900,
-  "operations": 161187,
+  "sourceLines": 159110,
+  "types": 1267,
+  "members": 21031,
+  "calls": 74952,
+  "operations": 161472,
   "callResolution": {
-    "resolved": 53764,
-    "unresolved": 6545,
-    "candidate": 14591
+    "resolved": 53813,
+    "unresolved": 6542,
+    "candidate": 14597
   },
   "compilationDiagnostics": {
-    "Error": 12112,
-    "Hidden": 713,
+    "Error": 12113,
+    "Hidden": 712,
     "Warning": 30,
     "Info": 5
   },
@@ -34,7 +34,7 @@
     },
     {
       "code": "CS1061",
-      "count": 1438
+      "count": 1439
     },
     {
       "code": "CS8019",

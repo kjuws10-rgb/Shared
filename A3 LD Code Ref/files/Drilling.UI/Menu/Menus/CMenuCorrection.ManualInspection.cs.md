@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
+| 원본 Commit | f5126ea4caf51660a4c20e40aceaacddb32e705d |
 | 원본 SHA256 | 571676161c227100d4665736f53a4cc94102bc6d6b4e4a4a29a19d9242f75012 |
 | 파일 분류 | code |
 | 원본 크기/행 | 3,099 bytes / 56 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -42,7 +42,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `ManualInspection` · L9–9
 
-[Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs#L9-L9)
+[Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs#L9-L9)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -63,7 +63,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_ManualInspection` · L9–9
 
-[Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs#L9-L9)
+[Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs#L9-L9)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -78,7 +78,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### SetAccessorDeclaration `set_ManualInspection` · L9–9
 
-[Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs#L9-L9)
+[Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs#L9-L9)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -99,7 +99,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_inspectionRecipeId` · L10–10
 
-[Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs#L10-L10)
+[Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs#L10-L10)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -114,7 +114,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `ManualInspectionBlockReason` · L11–11
 
-[Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs#L11-L11)
+[Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs#L11-L11)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -129,7 +129,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_ManualInspectionBlockReason` · L11–11
 
-[Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs#L11-L11)
+[Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs#L11-L11)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -144,7 +144,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### SetAccessorDeclaration `set_ManualInspectionBlockReason` · L11–11
 
-[Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs#L11-L11)
+[Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs#L11-L11)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -165,7 +165,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `CreateManualInspectionController` · L13–21
 
-[Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs:13–21](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs#L13-L21)
+[Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs:13–21](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs#L13-L21)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -178,18 +178,18 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs#L39-L39) | CreateManualInspectionController | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L145-L145) | CreateManualInspectionController | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs#L39-L39) | CreateManualInspectionController | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L145-L145) | CreateManualInspectionController | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 15 | new CManualInspectionController | resolved | Drilling.UI.Menu.Menus.CManualInspectionController.CManualInspectionController(Drilling.UI.Menu.Menus.IManualInspectionBackend, System.Action<string>?, System.TimeProvider?, System.Func<Drilling.Common.Review.ST_REVIEW_RESULT_LEVEL_SETTINGS>?) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:134 |
+| 15 | new CManualInspectionController | resolved | Drilling.UI.Menu.Menus.CManualInspectionController.CManualInspectionController(Drilling.UI.Menu.Menus.IManualInspectionBackend, System.Action<string>?, System.TimeProvider?, System.Func<Drilling.Common.Review.ST_REVIEW_RESULT_LEVEL_SETTINGS>?) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:136 |
 | 15 | new CManualInspectionBackend | candidate | NotCreatable |
 | 18 | CReviewResultLevelSettings.Read | resolved | Drilling.Common.Review.ST_REVIEW_RESULT_LEVEL_SETTINGS Drilling.Common.Review.CReviewResultLevelSettings.Read(System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>) · Drilling.Common/Review/CReviewResultLevelSettings.cs:94 |
 | 18 | _settingManager.LoadSection | candidate | OverloadResolutionFailure |
-| 19 | controller.EnableAutomaticUpdates | resolved | void Drilling.UI.Menu.Menus.CManualInspectionController.EnableAutomaticUpdates() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:192 |
+| 19 | controller.EnableAutomaticUpdates | resolved | void Drilling.UI.Menu.Menus.CManualInspectionController.EnableAutomaticUpdates() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:197 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -208,7 +208,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `OnAppliedRecipeChanged` · L23–41
 
-[Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs:23–41](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs#L23-L41)
+[Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs:23–41](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs#L23-L41)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -221,8 +221,8 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:2841–2841](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2841-L2841) | menu.OnAppliedRecipeChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:584–584](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L584-L584) | OnAppliedRecipeChanged | False |
+| [Drilling.UI/CRootView.cs:2841–2841](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2841-L2841) | menu.OnAppliedRecipeChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:584–584](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L584-L584) | OnAppliedRecipeChanged | False |
 
 호출하는 대상과 해석 범위:
 
@@ -230,7 +230,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | --- | --- | --- | --- |
 | 25 | _selectedRecipeIdProvider | resolved · 동적 구현 선택 가능 | string System.Func<string>.Invoke() |
 | 26 | string.Equals | resolved | bool string.Equals(string?, string?, System.StringComparison) |
-| 31 | ManualInspection.Retire | resolved | void Drilling.UI.Menu.Menus.CManualInspectionController.Retire() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:206 |
+| 31 | ManualInspection.Retire | resolved | void Drilling.UI.Menu.Menus.CManualInspectionController.Retire() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:238 |
 | 36 | ReviewData.ResetForAppliedRecipeChange | resolved | void Drilling.UI.Menu.Menus.CMenuCorrection.CReviewDataPanel.ResetForAppliedRecipeChange() · Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.cs:129 |
 | 37 | InspectionReviewData.ResetForAppliedRecipeChange | resolved | void Drilling.UI.Menu.Menus.CMenuCorrection.CReviewDataPanel.ResetForAppliedRecipeChange() · Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.cs:129 |
 | 38 | .ResetSampleInspectionForRecipeChange | resolved | void Drilling.UI.Menu.Menus.CMenuReview.ResetSampleInspectionForRecipeChange() · Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:19 |
@@ -274,7 +274,7 @@ flowchart TD
 
 ### MethodDeclaration `GuardManualInspection` · L43–55
 
-[Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs:43–55](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs#L43-L55)
+[Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs:43–55](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs#L43-L55)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

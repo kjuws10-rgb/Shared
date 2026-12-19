@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
+| 원본 Commit | f5126ea4caf51660a4c20e40aceaacddb32e705d |
 | 원본 SHA256 | 09c6817a92690c12d560eaf0d0495c6841ca8afd74f4452aaf81c1ea9d0453c2 |
 | 파일 분류 | code |
 | 원본 크기/행 | 25,135 bytes / 536 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -65,7 +65,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `MinimumPreviewCellAreaWidth` · L11–11
 
-[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L11-L11)
+[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L11-L11)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -86,7 +86,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `MinimumPreviewCellAreaHeight` · L12–12
 
-[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L12-L12)
+[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L12-L12)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -107,7 +107,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `BuildEnabledHeadNumbers` · L13–26
 
-[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:13–26](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L13-L26)
+[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:13–26](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L13-L26)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -127,11 +127,11 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L126-L126) | BuildEnabledHeadNumbers | False |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:374–374](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L374-L374) | BuildEnabledHeadNumbers | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6407–6407](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6407-L6407) | CHeadAssignmentPreviewBuilder.BuildEnabledHeadNumbers | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:8147–8147](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L8147-L8147) | CHeadAssignmentPreviewBuilder.BuildEnabledHeadNumbers | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:7101–7101](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L7101-L7101) | CHeadAssignmentPreviewBuilder.BuildEnabledHeadNumbers | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L126-L126) | BuildEnabledHeadNumbers | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:374–374](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L374-L374) | BuildEnabledHeadNumbers | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6407–6407](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6407-L6407) | CHeadAssignmentPreviewBuilder.BuildEnabledHeadNumbers | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:8147–8147](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L8147-L8147) | CHeadAssignmentPreviewBuilder.BuildEnabledHeadNumbers | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:7140–7140](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L7140-L7140) | CHeadAssignmentPreviewBuilder.BuildEnabledHeadNumbers | False |
 
 호출하는 대상과 해석 범위:
 
@@ -174,7 +174,7 @@ flowchart TD
 
 ### MethodDeclaration `IsHeadEnabled` · L28–31
 
-[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:28–31](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L28-L31)
+[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:28–31](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L28-L31)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -194,7 +194,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L19-L19) | IsHeadEnabled | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L19-L19) | IsHeadEnabled | False |
 
 호출하는 대상과 해석 범위:
 
@@ -216,7 +216,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadBoolOption` · L33–46
 
-[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:33–46](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L33-L46)
+[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:33–46](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L33-L46)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -236,7 +236,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L30-L30) | ReadBoolOption | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L30-L30) | ReadBoolOption | False |
 
 호출하는 대상과 해석 범위:
 
@@ -273,7 +273,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadIntAny` · L48–59
 
-[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:48–59](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L48-L59)
+[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:48–59](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L48-L59)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -294,8 +294,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L75-L75) | ReadIntAny | False |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:120–120](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L120-L120) | ReadIntAny | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L75-L75) | ReadIntAny | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:120–120](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L120-L120) | ReadIntAny | False |
 
 호출하는 대상과 해석 범위:
 
@@ -330,7 +330,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadDoubleAny` · L61–72
 
-[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:61–72](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L61-L72)
+[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:61–72](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L61-L72)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -351,22 +351,22 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L78-L78) | ReadDoubleAny | False |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L79-L79) | ReadDoubleAny | False |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L93-L93) | ReadDoubleAny | False |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L94-L94) | ReadDoubleAny | False |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:95–95](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L95-L95) | ReadDoubleAny | False |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L96-L96) | ReadDoubleAny | False |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L119-L119) | ReadDoubleAny | False |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:161–161](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L161-L161) | ReadDoubleAny | False |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:162–162](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L162-L162) | ReadDoubleAny | False |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:163–163](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L163-L163) | ReadDoubleAny | False |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:372–372](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L372-L372) | ReadDoubleAny | False |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:373–373](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L373-L373) | ReadDoubleAny | False |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:472–472](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L472-L472) | ReadDoubleAny | False |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:473–473](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L473-L473) | ReadDoubleAny | False |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:494–494](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L494-L494) | ReadDoubleAny | False |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:495–495](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L495-L495) | ReadDoubleAny | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L78-L78) | ReadDoubleAny | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L79-L79) | ReadDoubleAny | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L93-L93) | ReadDoubleAny | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L94-L94) | ReadDoubleAny | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:95–95](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L95-L95) | ReadDoubleAny | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L96-L96) | ReadDoubleAny | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L119-L119) | ReadDoubleAny | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:161–161](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L161-L161) | ReadDoubleAny | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:162–162](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L162-L162) | ReadDoubleAny | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:163–163](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L163-L163) | ReadDoubleAny | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:372–372](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L372-L372) | ReadDoubleAny | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:373–373](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L373-L373) | ReadDoubleAny | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:472–472](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L472-L472) | ReadDoubleAny | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:473–473](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L473-L473) | ReadDoubleAny | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:494–494](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L494-L494) | ReadDoubleAny | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:495–495](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L495-L495) | ReadDoubleAny | False |
 
 호출하는 대상과 해석 범위:
 
@@ -401,7 +401,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadManualHeadCount` · L74–75
 
-[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:74–75](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L74-L75)
+[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:74–75](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L74-L75)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -420,9 +420,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L125-L125) | ReadManualHeadCount | False |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:369–369](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L369-L369) | ReadManualHeadCount | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:7101–7101](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L7101-L7101) | CHeadAssignmentPreviewBuilder.ReadManualHeadCount | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L125-L125) | ReadManualHeadCount | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:369–369](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L369-L369) | ReadManualHeadCount | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:7140–7140](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L7140-L7140) | CHeadAssignmentPreviewBuilder.ReadManualHeadCount | False |
 
 호출하는 대상과 해석 범위:
 
@@ -442,7 +442,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadScannerReferenceOffsetX` · L77–79
 
-[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:77–79](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L77-L79)
+[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:77–79](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L77-L79)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -461,8 +461,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:122–122](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L122-L122) | ReadScannerReferenceOffsetX | False |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:370–370](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L370-L370) | ReadScannerReferenceOffsetX | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:122–122](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L122-L122) | ReadScannerReferenceOffsetX | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:370–370](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L370-L370) | ReadScannerReferenceOffsetX | False |
 
 호출하는 대상과 해석 범위:
 
@@ -482,7 +482,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildRecipePreview` · L81–231
 
-[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:81–231](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L81-L231)
+[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:81–231](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L81-L231)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -506,12 +506,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6439–6439](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6439-L6439) | CHeadAssignmentPreviewBuilder.BuildRecipePreview | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6930–6930](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6930-L6930) | CHeadAssignmentPreviewBuilder.BuildRecipePreview | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:8562–8562](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L8562-L8562) | CHeadAssignmentPreviewBuilder.BuildRecipePreview | False |
-| [Drilling.UI/Menu/Menus/CMenuMain.cs:725–725](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMain.cs#L725-L725) | CHeadAssignmentPreviewBuilder.BuildRecipePreview | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:7127–7127](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L7127-L7127) | CHeadAssignmentPreviewBuilder.BuildRecipePreview | False |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4767–4767](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4767-L4767) | CHeadAssignmentPreviewBuilder.BuildRecipePreview | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6439–6439](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6439-L6439) | CHeadAssignmentPreviewBuilder.BuildRecipePreview | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6930–6930](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6930-L6930) | CHeadAssignmentPreviewBuilder.BuildRecipePreview | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:8562–8562](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L8562-L8562) | CHeadAssignmentPreviewBuilder.BuildRecipePreview | False |
+| [Drilling.UI/Menu/Menus/CMenuMain.cs:725–725](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMain.cs#L725-L725) | CHeadAssignmentPreviewBuilder.BuildRecipePreview | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:7166–7166](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L7166-L7166) | CHeadAssignmentPreviewBuilder.BuildRecipePreview | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4767–4767](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4767-L4767) | CHeadAssignmentPreviewBuilder.BuildRecipePreview | False |
 
 호출하는 대상과 해석 범위:
 
@@ -855,7 +855,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectValue` · L113–116
 
-[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:113–116](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L113-L116)
+[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:113–116](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L113-L116)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -889,7 +889,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectHeadNo` · L139–142
 
-[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:139–142](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L139-L142)
+[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:139–142](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L139-L142)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -916,7 +916,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectLong` · L144–147
 
-[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:144–147](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L144-L147)
+[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:144–147](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L144-L147)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -943,7 +943,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateRecipePreviewError` · L233–236
 
-[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:233–236](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L233-L236)
+[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:233–236](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L233-L236)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -963,13 +963,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L99-L99) | CreateRecipePreviewError | False |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L104-L104) | CreateRecipePreviewError | False |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L110-L110) | CreateRecipePreviewError | False |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:134–134](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L134-L134) | CreateRecipePreviewError | False |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:170–170](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L170-L170) | CreateRecipePreviewError | False |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:174–174](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L174-L174) | CreateRecipePreviewError | False |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:186–186](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L186-L186) | CreateRecipePreviewError | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L99-L99) | CreateRecipePreviewError | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L104-L104) | CreateRecipePreviewError | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L110-L110) | CreateRecipePreviewError | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:134–134](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L134-L134) | CreateRecipePreviewError | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:170–170](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L170-L170) | CreateRecipePreviewError | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:174–174](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L174-L174) | CreateRecipePreviewError | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:186–186](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L186-L186) | CreateRecipePreviewError | False |
 
 호출하는 대상과 해석 범위:
 
@@ -990,7 +990,7 @@ flowchart TD
 
 ### MethodDeclaration `ResolveCellPreviewHead` · L238–260
 
-[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:238–260](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L238-L260)
+[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:238–260](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L238-L260)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1011,7 +1011,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:192–192](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L192-L192) | ResolveCellPreviewHead | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:192–192](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L192-L192) | ResolveCellPreviewHead | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1057,7 +1057,7 @@ flowchart TD
 
 ### MethodDeclaration `ShouldUseExpandedPreviewBounds` · L262–265
 
-[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:262–265](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L262-L265)
+[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:262–265](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L262-L265)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1094,7 +1094,7 @@ flowchart TD
 
 ### MethodDeclaration `ExpandPreviewBounds` · L267–276
 
-[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:267–276](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L267-L276)
+[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:267–276](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L267-L276)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1159,7 +1159,7 @@ flowchart TD
 
 ### MethodDeclaration `ClampPreviewCoordinate` · L278–282
 
-[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:278–282](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L278-L282)
+[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:278–282](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L278-L282)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1199,7 +1199,7 @@ flowchart TD
 
 ### MethodDeclaration `GetPreviewHeadRange` · L284–290
 
-[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:284–290](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L284-L290)
+[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:284–290](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L284-L290)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1220,8 +1220,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:128–128](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L128-L128) | GetPreviewHeadRange | False |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:389–389](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L389-L389) | GetPreviewHeadRange | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:128–128](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L128-L128) | GetPreviewHeadRange | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:389–389](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L389-L389) | GetPreviewHeadRange | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1246,7 +1246,7 @@ flowchart TD
 
 ### MethodDeclaration `TryProjectRecipePreviewPixel` · L292–313
 
-[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:292–313](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L292-L313)
+[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:292–313](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L292-L313)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1328,7 +1328,7 @@ flowchart TD
 
 ### MethodDeclaration `TryBuildRecipeCellBoundary` · L315–365
 
-[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:315–365](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L315-L365)
+[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:315–365](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L315-L365)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1357,7 +1357,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:184–184](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L184-L184) | TryBuildRecipeCellBoundary | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:184–184](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L184-L184) | TryBuildRecipeCellBoundary | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1448,7 +1448,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildHeadAssignmentMap` · L367–427
 
-[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:367–427](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L367-L427)
+[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:367–427](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L367-L427)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1470,7 +1470,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:7131–7131](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L7131-L7131) | CHeadAssignmentPreviewBuilder.BuildHeadAssignmentMap | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:7170–7170](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L7170-L7170) | CHeadAssignmentPreviewBuilder.BuildHeadAssignmentMap | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1558,7 +1558,7 @@ flowchart TD
 
 ### LocalFunctionStatement `GetHeadRect` · L376–399
 
-[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:376–399](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L376-L399)
+[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:376–399](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L376-L399)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1577,7 +1577,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:407–407](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L407-L407) | GetHeadRect | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:407–407](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L407-L407) | GetHeadRect | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1643,7 +1643,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadHeadPositionX` · L429–436
 
-[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:429–436](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L429-L436)
+[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:429–436](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L429-L436)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1663,7 +1663,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:527–527](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L527-L527) | ReadHeadPositionX | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:527–527](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L527-L527) | ReadHeadPositionX | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1692,7 +1692,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadSettingDouble` · L438–459
 
-[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:438–459](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L438-L459)
+[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:438–459](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L438-L459)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1713,9 +1713,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:433–433](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L433-L433) | ReadSettingDouble | False |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:434–434](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L434-L434) | ReadSettingDouble | False |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:529–529](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L529-L529) | ReadSettingDouble | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:433–433](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L433-L433) | ReadSettingDouble | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:434–434](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L434-L434) | ReadSettingDouble | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:529–529](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L529-L529) | ReadSettingDouble | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1754,7 +1754,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesItem` · L442–445
 
-[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:442–445](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L442-L445)
+[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:442–445](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L442-L445)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1790,7 +1790,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadNullableDoubleAny` · L461–464
 
-[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:461–464](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L461-L464)
+[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:461–464](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L461-L464)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1810,7 +1810,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:115–115](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L115-L115) | ReadNullableDoubleAny | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:115–115](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L115-L115) | ReadNullableDoubleAny | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1832,7 +1832,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateGlassFrame` · L466–490
 
-[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:466–490](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L466-L490)
+[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:466–490](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L466-L490)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1851,8 +1851,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L92-L92) | CreateGlassFrame | False |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:371–371](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L371-L371) | CreateGlassFrame | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L92-L92) | CreateGlassFrame | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:371–371](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L371-L371) | CreateGlassFrame | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1932,7 +1932,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatGlassSizeText` · L492–497
 
-[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:492–497](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L492-L497)
+[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:492–497](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L492-L497)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1951,7 +1951,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:7133–7133](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L7133-L7133) | CHeadAssignmentPreviewBuilder.FormatGlassSizeText | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:7172–7172](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L7172-L7172) | CHeadAssignmentPreviewBuilder.FormatGlassSizeText | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1981,7 +1981,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateHeadBrush` · L499–514
 
-[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:499–514](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L499-L514)
+[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:499–514](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L499-L514)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2001,11 +2001,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:196–196](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L196-L196) | CreateHeadBrush | False |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:199–199](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L199-L199) | CreateHeadBrush | False |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:419–419](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L419-L419) | CreateHeadBrush | False |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:420–420](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L420-L420) | CreateHeadBrush | False |
-| [Drilling.UI/Menu/Menus/CMenuMain.cs:2250–2250](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMain.cs#L2250-L2250) | CHeadAssignmentPreviewBuilder.CreateHeadBrush | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:196–196](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L196-L196) | CreateHeadBrush | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:199–199](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L199-L199) | CreateHeadBrush | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:419–419](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L419-L419) | CreateHeadBrush | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:420–420](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L420-L420) | CreateHeadBrush | False |
+| [Drilling.UI/Menu/Menus/CMenuMain.cs:2250–2250](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMain.cs#L2250-L2250) | CHeadAssignmentPreviewBuilder.CreateHeadBrush | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2046,7 +2046,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateBrush` · L516–521
 
-[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:516–521](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L516-L521)
+[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:516–521](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L516-L521)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2068,8 +2068,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:195–195](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L195-L195) | CreateBrush | False |
-| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:198–198](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L198-L198) | CreateBrush | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:195–195](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L195-L195) | CreateBrush | False |
+| [Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:198–198](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L198-L198) | CreateBrush | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2094,7 +2094,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildHeadLayout` · L523–535
 
-[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:523–535](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L523-L535)
+[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:523–535](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L523-L535)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2113,13 +2113,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6439–6439](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6439-L6439) | CHeadAssignmentPreviewBuilder.BuildHeadLayout | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6930–6930](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6930-L6930) | CHeadAssignmentPreviewBuilder.BuildHeadLayout | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:8025–8025](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L8025-L8025) | CHeadAssignmentPreviewBuilder.BuildHeadLayout | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:8224–8224](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L8224-L8224) | CHeadAssignmentPreviewBuilder.BuildHeadLayout | False |
-| [Drilling.UI/Menu/Menus/CMenuMain.cs:2215–2215](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMain.cs#L2215-L2215) | CHeadAssignmentPreviewBuilder.BuildHeadLayout | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:7095–7095](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L7095-L7095) | CHeadAssignmentPreviewBuilder.BuildHeadLayout | False |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4767–4767](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4767-L4767) | CHeadAssignmentPreviewBuilder.BuildHeadLayout | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6439–6439](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6439-L6439) | CHeadAssignmentPreviewBuilder.BuildHeadLayout | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6930–6930](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6930-L6930) | CHeadAssignmentPreviewBuilder.BuildHeadLayout | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:8025–8025](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L8025-L8025) | CHeadAssignmentPreviewBuilder.BuildHeadLayout | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:8224–8224](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L8224-L8224) | CHeadAssignmentPreviewBuilder.BuildHeadLayout | False |
+| [Drilling.UI/Menu/Menus/CMenuMain.cs:2215–2215](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMain.cs#L2215-L2215) | CHeadAssignmentPreviewBuilder.BuildHeadLayout | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:7134–7134](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L7134-L7134) | CHeadAssignmentPreviewBuilder.BuildHeadLayout | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4767–4767](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4767-L4767) | CHeadAssignmentPreviewBuilder.BuildHeadLayout | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2146,7 +2146,7 @@ flowchart TD
 
 ### LocalFunctionStatement `BuildPreview` · L525–531
 
-[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:525–531](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L525-L531)
+[Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs:525–531](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs#L525-L531)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

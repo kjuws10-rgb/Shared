@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" role="img" aria-labelledby="title desc">
 <title id="title">수동 Shift와 자동 가공 좌표의 출처</title>
-<desc id="desc">수동은 가공 완료를 확인해 합계를 갱신한다. 자동은 새 계획과 기존 파일 재사용을 구분한다. JSON과 Product는 각각 따로 기록한다. 543678f2c0c5632cfffefca3a42214eb50f93a8c</desc>
+<desc id="desc">수동은 가공 완료를 확인해 합계를 갱신한다. 자동은 새 계획과 기존 파일 재사용을 구분한다. JSON과 Product는 각각 따로 기록한다. f5126ea4caf51660a4c20e40aceaacddb32e705d</desc>
 <defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#607E91"/></marker></defs>
 <rect width="1200" height="760" fill="#F4F8FC"/>
 <g font-family="Malgun Gothic, Noto Sans KR, sans-serif" fill="#15334B">

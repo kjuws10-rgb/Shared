@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
+| 원본 Commit | f5126ea4caf51660a4c20e40aceaacddb32e705d |
 | 원본 SHA256 | fdd33a6490dc69a2a7af612fc4b946e763e5d6abbe31de9b6514fec162d9bd56 |
 | 파일 분류 | code |
 | 원본 크기/행 | 3,838 bytes / 71 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CManualMofShiftOffset.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CManualMofShiftOffset.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -41,7 +41,7 @@
 
 ### FieldDeclaration `DefaultRange` · L8–8
 
-[Drilling.Common/Managers/CManualMofShiftOffset.cs:8–8](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CManualMofShiftOffset.cs#L8-L8)
+[Drilling.Common/Managers/CManualMofShiftOffset.cs:8–8](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CManualMofShiftOffset.cs#L8-L8)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -62,7 +62,7 @@
 
 ### FieldDeclaration `RangeUseKey` · L10–10
 
-[Drilling.Common/Managers/CManualMofShiftOffset.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CManualMofShiftOffset.cs#L10-L10)
+[Drilling.Common/Managers/CManualMofShiftOffset.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CManualMofShiftOffset.cs#L10-L10)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -83,7 +83,7 @@
 
 ### FieldDeclaration `RangeName` · L11–11
 
-[Drilling.Common/Managers/CManualMofShiftOffset.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CManualMofShiftOffset.cs#L11-L11)
+[Drilling.Common/Managers/CManualMofShiftOffset.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CManualMofShiftOffset.cs#L11-L11)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -104,7 +104,7 @@
 
 ### FieldDeclaration `InvalidRangeMessage` · L12–12
 
-[Drilling.Common/Managers/CManualMofShiftOffset.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CManualMofShiftOffset.cs#L12-L12)
+[Drilling.Common/Managers/CManualMofShiftOffset.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CManualMofShiftOffset.cs#L12-L12)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -125,7 +125,7 @@
 
 ### MethodDeclaration `TryParseRange` · L14–15
 
-[Drilling.Common/Managers/CManualMofShiftOffset.cs:14–15](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CManualMofShiftOffset.cs#L14-L15)
+[Drilling.Common/Managers/CManualMofShiftOffset.cs:14–15](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CManualMofShiftOffset.cs#L14-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -145,9 +145,9 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CManualMofShiftOffset.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CManualMofShiftOffset.cs#L23-L23) | TryParseRange | False |
-| [Drilling.Common/Managers/CSettingManager.cs:134–134](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CSettingManager.cs#L134-L134) | CManualMofShiftOffset.TryParseRange | False |
-| [Drilling.File/JHMI/CSettingFile.cs:529–529](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CSettingFile.cs#L529-L529) | CManualMofShiftOffset.TryParseRange | False |
+| [Drilling.Common/Managers/CManualMofShiftOffset.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CManualMofShiftOffset.cs#L23-L23) | TryParseRange | False |
+| [Drilling.Common/Managers/CSettingManager.cs:134–134](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CSettingManager.cs#L134-L134) | CManualMofShiftOffset.TryParseRange | False |
+| [Drilling.File/JHMI/CSettingFile.cs:529–529](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/JHMI/CSettingFile.cs#L529-L529) | CManualMofShiftOffset.TryParseRange | False |
 
 호출하는 대상과 해석 범위:
 
@@ -167,7 +167,7 @@
 
 ### MethodDeclaration `ReadRange` · L17–24
 
-[Drilling.Common/Managers/CManualMofShiftOffset.cs:17–24](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CManualMofShiftOffset.cs#L17-L24)
+[Drilling.Common/Managers/CManualMofShiftOffset.cs:17–24](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CManualMofShiftOffset.cs#L17-L24)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -186,10 +186,10 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CManualMofShiftOffset.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CManualMofShiftOffset.cs#L35-L35) | ReadRange | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:60–60](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L60-L60) | CManualMofShiftOffset.ReadRange | False |
-| [Drilling.UI/CRootView.cs:1934–1934](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1934-L1934) | CManualMofShiftOffset.ReadRange | False |
-| [Drilling.UI/CRootView.cs:2038–2038](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2038-L2038) | CManualMofShiftOffset.ReadRange | False |
+| [Drilling.Common/Managers/CManualMofShiftOffset.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CManualMofShiftOffset.cs#L35-L35) | ReadRange | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:60–60](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L60-L60) | CManualMofShiftOffset.ReadRange | False |
+| [Drilling.UI/CRootView.cs:1934–1934](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1934-L1934) | CManualMofShiftOffset.ReadRange | False |
+| [Drilling.UI/CRootView.cs:2038–2038](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2038-L2038) | CManualMofShiftOffset.ReadRange | False |
 
 호출하는 대상과 해석 범위:
 
@@ -231,7 +231,7 @@ flowchart TD
 
 ### MethodDeclaration `ValidateRequest` · L26–40
 
-[Drilling.Common/Managers/CManualMofShiftOffset.cs:26–40](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CManualMofShiftOffset.cs#L26-L40)
+[Drilling.Common/Managers/CManualMofShiftOffset.cs:26–40](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CManualMofShiftOffset.cs#L26-L40)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -251,8 +251,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:1870–1870](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1870-L1870) | CManualMofShiftOffset.ValidateRequest | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:3404–3404](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L3404-L3404) | CManualMofShiftOffset.ValidateRequest | False |
+| [Drilling.UI/CRootView.cs:1870–1870](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1870-L1870) | CManualMofShiftOffset.ValidateRequest | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:3404–3404](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L3404-L3404) | CManualMofShiftOffset.ValidateRequest | False |
 
 호출하는 대상과 해석 범위:
 
@@ -310,7 +310,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadAxis` · L42–49
 
-[Drilling.Common/Managers/CManualMofShiftOffset.cs:42–49](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CManualMofShiftOffset.cs#L42-L49)
+[Drilling.Common/Managers/CManualMofShiftOffset.cs:42–49](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CManualMofShiftOffset.cs#L42-L49)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -330,12 +330,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L55-L55) | CManualMofShiftOffset.ReadAxis | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:56–56](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L56-L56) | CManualMofShiftOffset.ReadAxis | False |
-| [Drilling.Common/Station/CStationProcess.cs:3453–3453](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStationProcess.cs#L3453-L3453) | CManualMofShiftOffset.ReadAxis | False |
-| [Drilling.Common/Station/CStationProcess.cs:3454–3454](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStationProcess.cs#L3454-L3454) | CManualMofShiftOffset.ReadAxis | False |
-| [Drilling.Common/Station/CStationProcess.cs:3747–3747](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStationProcess.cs#L3747-L3747) | CManualMofShiftOffset.ReadAxis | False |
-| [Drilling.Common/Station/CStationProcess.cs:3748–3748](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStationProcess.cs#L3748-L3748) | CManualMofShiftOffset.ReadAxis | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L55-L55) | CManualMofShiftOffset.ReadAxis | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:56–56](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L56-L56) | CManualMofShiftOffset.ReadAxis | False |
+| [Drilling.Common/Station/CStationProcess.cs:3453–3453](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Station/CStationProcess.cs#L3453-L3453) | CManualMofShiftOffset.ReadAxis | False |
+| [Drilling.Common/Station/CStationProcess.cs:3454–3454](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Station/CStationProcess.cs#L3454-L3454) | CManualMofShiftOffset.ReadAxis | False |
+| [Drilling.Common/Station/CStationProcess.cs:3747–3747](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Station/CStationProcess.cs#L3747-L3747) | CManualMofShiftOffset.ReadAxis | False |
+| [Drilling.Common/Station/CStationProcess.cs:3748–3748](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Station/CStationProcess.cs#L3748-L3748) | CManualMofShiftOffset.ReadAxis | False |
 
 호출하는 대상과 해석 범위:
 
@@ -375,7 +375,7 @@ flowchart TD
 
 ### MethodDeclaration `RangeError` · L52–70
 
-[Drilling.Common/Managers/CManualMofShiftOffset.cs:52–70](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CManualMofShiftOffset.cs#L52-L70)
+[Drilling.Common/Managers/CManualMofShiftOffset.cs:52–70](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CManualMofShiftOffset.cs#L52-L70)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -396,13 +396,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CManualMofShiftOffset.cs:36–36](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CManualMofShiftOffset.cs#L36-L36) | RangeError | False |
-| [Drilling.Common/Managers/CManualMofShiftOffset.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CManualMofShiftOffset.cs#L38-L38) | RangeError | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:61–61](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L61-L61) | CManualMofShiftOffset.RangeError | False |
-| [Drilling.UI/CRootView.cs:2039–2039](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2039-L2039) | CManualMofShiftOffset.RangeError | False |
-| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:204–204](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L204-L204) | CManualMofShiftOffset.RangeError | False |
-| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:258–258](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L258-L258) | CManualMofShiftOffset.RangeError | False |
-| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:259–259](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L259-L259) | CManualMofShiftOffset.RangeError | False |
+| [Drilling.Common/Managers/CManualMofShiftOffset.cs:36–36](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CManualMofShiftOffset.cs#L36-L36) | RangeError | False |
+| [Drilling.Common/Managers/CManualMofShiftOffset.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CManualMofShiftOffset.cs#L38-L38) | RangeError | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:61–61](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L61-L61) | CManualMofShiftOffset.RangeError | False |
+| [Drilling.UI/CRootView.cs:2039–2039](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2039-L2039) | CManualMofShiftOffset.RangeError | False |
+| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:204–204](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L204-L204) | CManualMofShiftOffset.RangeError | False |
+| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:258–258](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L258-L258) | CManualMofShiftOffset.RangeError | False |
+| [Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs:259–259](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs#L259-L259) | CManualMofShiftOffset.RangeError | False |
 
 호출하는 대상과 해석 범위:
 

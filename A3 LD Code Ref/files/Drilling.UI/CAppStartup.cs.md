@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
+| 원본 Commit | f5126ea4caf51660a4c20e40aceaacddb32e705d |
 | 원본 SHA256 | 83d81b8c83fb2cd11d58811131ed2f82d4985501db00ae6ab5266d200d9d26e7 |
 | 파일 분류 | code |
 | 원본 크기/행 | 9,823 bytes / 214 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CAppStartup.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CAppStartup.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -44,7 +44,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `EnvironmentRootVariable` · L16–16
 
-[Drilling.UI/CAppStartup.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CAppStartup.cs#L16-L16)
+[Drilling.UI/CAppStartup.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CAppStartup.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -65,7 +65,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `CreateMainViewModel` · L18–19
 
-[Drilling.UI/CAppStartup.cs:18–19](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CAppStartup.cs#L18-L19)
+[Drilling.UI/CAppStartup.cs:18–19](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CAppStartup.cs#L18-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -98,7 +98,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `CreateRoot` · L21–111
 
-[Drilling.UI/CAppStartup.cs:21–111](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CAppStartup.cs#L21-L111)
+[Drilling.UI/CAppStartup.cs:21–111](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CAppStartup.cs#L21-L111)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -118,8 +118,8 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CApp.xaml.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L45-L45) | CAppStartup.CreateRoot | False |
-| [Drilling.UI/CAppStartup.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CAppStartup.cs#L19-L19) | CreateRoot | False |
+| [Drilling.UI/CApp.xaml.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L45-L45) | CAppStartup.CreateRoot | False |
+| [Drilling.UI/CAppStartup.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CAppStartup.cs#L19-L19) | CreateRoot | False |
 
 호출하는 대상과 해석 범위:
 
@@ -271,7 +271,7 @@ flowchart TD
 
 ### LocalFunctionStatement `StartupIssues` · L57–59
 
-[Drilling.UI/CAppStartup.cs:57–59](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CAppStartup.cs#L57-L59)
+[Drilling.UI/CAppStartup.cs:57–59](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CAppStartup.cs#L57-L59)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -290,8 +290,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CAppStartup.cs:60–60](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CAppStartup.cs#L60-L60) | StartupIssues | False |
-| [Drilling.UI/CAppStartup.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CAppStartup.cs#L70-L70) | StartupIssues | False |
+| [Drilling.UI/CAppStartup.cs:60–60](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CAppStartup.cs#L60-L60) | StartupIssues | False |
+| [Drilling.UI/CAppStartup.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CAppStartup.cs#L70-L70) | StartupIssues | False |
 
 호출하는 대상과 해석 범위:
 
@@ -315,7 +315,7 @@ flowchart TD
 
 ### LocalFunctionStatement `InitializeDevices` · L63–88
 
-[Drilling.UI/CAppStartup.cs:63–88](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CAppStartup.cs#L63-L88)
+[Drilling.UI/CAppStartup.cs:63–88](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CAppStartup.cs#L63-L88)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -335,7 +335,7 @@ flowchart TD
 | 70 | StartupIssues | resolved | string StartupIssues(int) · Drilling.UI/CAppStartup.cs:57 |
 | 72 | manager.Interface().GetInterfaceCommunicationList() .Where(x => x.AutoConnection && !x.IsSimulation && x.ConnectionState == EN_COMM_STATE.Offline) .ToArray | resolved | Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS[] System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS>.ToArray<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS>() |
 | 72 | manager.Interface().GetInterfaceCommunicationList() .Where | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS>.Where<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS>(System.Func<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS, bool>) |
-| 72 | manager.Interface().GetInterfaceCommunicationList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> Drilling.Common.Interface.CInterfaceManager.GetInterfaceCommunicationList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:537 |
+| 72 | manager.Interface().GetInterfaceCommunicationList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> Drilling.Common.Interface.CInterfaceManager.GetInterfaceCommunicationList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:526 |
 | 72 | manager.Interface | resolved | Drilling.Common.Interface.CInterfaceManager Drilling.Common.Managers.CManager.Interface() · Drilling.Common/Managers/CManager.cs:351 |
 | 76 | CProgramOpenLog.Write | resolved | void Drilling.Common.Log.CProgramOpenLog.Write(string, string) · Drilling.Common/Log/CLogManager.cs:1536 |
 | 81 | CProgramOpenLog.Write | resolved | void Drilling.Common.Log.CProgramOpenLog.Write(string, System.Exception) · Drilling.Common/Log/CLogManager.cs:1531 |
@@ -393,7 +393,7 @@ flowchart TD
 
 ### MethodDeclaration `WriteManagerStartupStatus` · L113–161
 
-[Drilling.UI/CAppStartup.cs:113–161](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CAppStartup.cs#L113-L161)
+[Drilling.UI/CAppStartup.cs:113–161](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CAppStartup.cs#L113-L161)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -414,8 +414,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CAppStartup.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CAppStartup.cs#L45-L45) | WriteManagerStartupStatus | False |
-| [Drilling.UI/CAppStartup.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CAppStartup.cs#L86-L86) | WriteManagerStartupStatus | False |
+| [Drilling.UI/CAppStartup.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CAppStartup.cs#L45-L45) | WriteManagerStartupStatus | False |
+| [Drilling.UI/CAppStartup.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CAppStartup.cs#L86-L86) | WriteManagerStartupStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -497,7 +497,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L116–119
 
-[Drilling.UI/CAppStartup.cs:116–119](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CAppStartup.cs#L116-L119)
+[Drilling.UI/CAppStartup.cs:116–119](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CAppStartup.cs#L116-L119)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -524,7 +524,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectOrder` · L121–124
 
-[Drilling.UI/CAppStartup.cs:121–124](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CAppStartup.cs#L121-L124)
+[Drilling.UI/CAppStartup.cs:121–124](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CAppStartup.cs#L121-L124)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -551,7 +551,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectOrder2` · L155–158
 
-[Drilling.UI/CAppStartup.cs:155–158](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CAppStartup.cs#L155-L158)
+[Drilling.UI/CAppStartup.cs:155–158](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CAppStartup.cs#L155-L158)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -578,7 +578,7 @@ flowchart TD
 
 ### MethodDeclaration `GetConfigRoot` · L163–196
 
-[Drilling.UI/CAppStartup.cs:163–196](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CAppStartup.cs#L163-L196)
+[Drilling.UI/CAppStartup.cs:163–196](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CAppStartup.cs#L163-L196)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -591,7 +591,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CApp.xaml.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L38-L38) | CAppStartup.GetConfigRoot | False |
+| [Drilling.UI/CApp.xaml.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L38-L38) | CAppStartup.GetConfigRoot | False |
 
 호출하는 대상과 해석 범위:
 
@@ -675,7 +675,7 @@ flowchart TD
 
 ### MethodDeclaration `GetScriptDirectory` · L198–213
 
-[Drilling.UI/CAppStartup.cs:198–213](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CAppStartup.cs#L198-L213)
+[Drilling.UI/CAppStartup.cs:198–213](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CAppStartup.cs#L198-L213)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -695,7 +695,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CAppStartup.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CAppStartup.cs#L26-L26) | GetScriptDirectory | False |
+| [Drilling.UI/CAppStartup.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CAppStartup.cs#L26-L26) | GetScriptDirectory | False |
 
 호출하는 대상과 해석 범위:
 
@@ -746,7 +746,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesItem` · L201–204
 
-[Drilling.UI/CAppStartup.cs:201–204](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CAppStartup.cs#L201-L204)
+[Drilling.UI/CAppStartup.cs:201–204](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CAppStartup.cs#L201-L204)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
+| 원본 Commit | f5126ea4caf51660a4c20e40aceaacddb32e705d |
 | 원본 SHA256 | 28a840c2766f389d63b8e9813372e4d203707ac81013c37362e57e8a63d42e9b |
 | 파일 분류 | code |
 | 원본 크기/행 | 20,539 bytes / 218 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -60,7 +60,7 @@
 
 ### MethodDeclaration `RunFinalOffsetSyncChecks` · L8–174
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:8–174](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L8-L174)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:8–174](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L8-L174)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -78,7 +78,7 @@
 | 10 | Check | candidate | OverloadResolutionFailure |
 | 12 | LoadedFinal | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 13 | Saved | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 14 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:227 |
+| 14 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:262 |
 | 15 | True | candidate | OverloadResolutionFailure |
 | 16 | Near | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 16 | True | candidate | OverloadResolutionFailure |
@@ -88,7 +88,7 @@
 | 20 | c.Snapshot.CandidateRows.ToArray | resolved | Drilling.UI.Views.CManualInspectionUiCandidateRow[] System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiCandidateRow>.ToArray<Drilling.UI.Views.CManualInspectionUiCandidateRow>() |
 | 20 | c.Snapshot.Points.ToArray | resolved | Drilling.UI.Views.CManualInspectionUiPoint[] System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.ToArray<Drilling.UI.Views.CManualInspectionUiPoint>() |
 | 21 | Saved | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 21 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:227 |
+| 21 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:262 |
 | 22 | True | candidate | OverloadResolutionFailure |
 | 22 | c.Snapshot.CandidateRows.SequenceEqual | resolved | bool System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiCandidateRow>.SequenceEqual<Drilling.UI.Views.CManualInspectionUiCandidateRow>(System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiCandidateRow>) |
 | 22 | c.Snapshot.Points.SequenceEqual | resolved | bool System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.SequenceEqual<Drilling.UI.Views.CManualInspectionUiPoint>(System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>) |
@@ -99,7 +99,7 @@
 | 27 | StageLegacyInitDraft | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 27 | c.Snapshot.CandidateRows.ToArray | resolved | Drilling.UI.Views.CManualInspectionUiCandidateRow[] System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiCandidateRow>.ToArray<Drilling.UI.Views.CManualInspectionUiCandidateRow>() |
 | 28 | Saved | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 28 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:227 |
+| 28 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:262 |
 | 29 | True | candidate | OverloadResolutionFailure |
 | 29 | c.Snapshot.CandidateRows.SequenceEqual | resolved | bool System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiCandidateRow>.SequenceEqual<Drilling.UI.Views.CManualInspectionUiCandidateRow>(System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiCandidateRow>) |
 | 30 | Near | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -111,7 +111,7 @@
 | 36 | c.Snapshot.CandidateRows.ToArray | resolved | Drilling.UI.Views.CManualInspectionUiCandidateRow[] System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiCandidateRow>.ToArray<Drilling.UI.Views.CManualInspectionUiCandidateRow>() |
 | 36 | c.Snapshot.Points.ToArray | resolved | Drilling.UI.Views.CManualInspectionUiPoint[] System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.ToArray<Drilling.UI.Views.CManualInspectionUiPoint>() |
 | 37 | Saved | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 37 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:227 |
+| 37 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:262 |
 | 38 | True | candidate | OverloadResolutionFailure |
 | 39 | True | candidate | OverloadResolutionFailure |
 | 39 | c.Snapshot.CandidateRows.SequenceEqual | resolved | bool System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiCandidateRow>.SequenceEqual<Drilling.UI.Views.CManualInspectionUiCandidateRow>(System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiCandidateRow>) |
@@ -123,7 +123,7 @@
 | 44 | Throws | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 44 | Do | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 45 | Saved | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 45 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:227 |
+| 45 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:262 |
 | 46 | True | candidate | OverloadResolutionFailure |
 | 47 | Near | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 47 | True | candidate | OverloadResolutionFailure |
@@ -133,15 +133,15 @@
 | 52 | f.Entered.Task.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.WaitAsync(System.TimeSpan) |
 | 52 | TimeSpan.FromSeconds | resolved | System.TimeSpan System.TimeSpan.FromSeconds(long) |
 | 52 | Saved | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 53 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:227 |
+| 53 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:262 |
 | 53 | True | candidate | OverloadResolutionFailure |
 | 53 | Near | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 54 | c.RequestStop | resolved | void Drilling.UI.Menu.Menus.CManualInspectionController.RequestStop() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:1435 |
+| 54 | c.RequestStop | resolved | void Drilling.UI.Menu.Menus.CManualInspectionController.RequestStop() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:1479 |
 | 54 | f.CancelObserved.Task.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.WaitAsync(System.TimeSpan) |
 | 54 | TimeSpan.FromSeconds | resolved | System.TimeSpan System.TimeSpan.FromSeconds(long) |
 | 54 | f.Release.TrySetResult | resolved | bool System.Threading.Tasks.TaskCompletionSource.TrySetResult() |
 | 55 | True | candidate | OverloadResolutionFailure |
-| 56 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:227 |
+| 56 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:262 |
 | 56 | Near | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 56 | True | candidate | OverloadResolutionFailure |
 | 58 | Check | candidate | OverloadResolutionFailure |
@@ -149,7 +149,7 @@
 | 60 | Saved | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 61 | new HashSet<string> | resolved | System.Collections.Generic.HashSet<string>.HashSet(System.Collections.Generic.IEnumerable<string>) |
 | 61 | new HashSet<string> | resolved | System.Collections.Generic.HashSet<string>.HashSet(System.Collections.Generic.IEnumerable<string>) |
-| 62 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:227 |
+| 62 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:262 |
 | 62 | True | candidate | OverloadResolutionFailure |
 | 62 | c.Snapshot.FinalOffsetPoints.Values.All | resolved | bool System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiOffset>.All<Drilling.UI.Views.CManualInspectionUiOffset>(System.Func<Drilling.UI.Views.CManualInspectionUiOffset, bool>) |
 | 63 | True | candidate | OverloadResolutionFailure |
@@ -160,7 +160,7 @@
 | 68 | LoadedFinal | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 68 | True | candidate | OverloadResolutionFailure |
 | 69 | Saved | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 69 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:227 |
+| 69 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:262 |
 | 70 | True | candidate | OverloadResolutionFailure |
 | 71 | c.Snapshot.FinalOffsetStatusText.Contains | resolved | bool string.Contains(string) |
 | 73 | Check | candidate | OverloadResolutionFailure |
@@ -168,13 +168,13 @@
 | 75 | Saved | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 75 | new Dictionary<string,ST_MANUAL_OFFSET> | resolved | System.Collections.Generic.Dictionary<string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET>.Dictionary() |
 | 75 | new | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET.ST_MANUAL_OFFSET(double, double) · Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:6 |
-| 76 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:227 |
+| 76 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:262 |
 | 76 | True | candidate | OverloadResolutionFailure |
 | 78 | Check | candidate | OverloadResolutionFailure |
 | 80 | LoadedFinal | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 81 | f.Source.Points.ToDictionary | resolved | System.Collections.Generic.Dictionary<string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET> System.Collections.Generic.IEnumerable<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>.ToDictionary<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET>(System.Func<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, string>, System.Func<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET>) |
 | 81 | new ST_MANUAL_OFFSET | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET.ST_MANUAL_OFFSET(double, double) · Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:6 |
-| 82 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:227 |
+| 82 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:262 |
 | 82 | True | candidate | OverloadResolutionFailure |
 | 83 | Near | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 85 | Check | candidate | OverloadResolutionFailure |
@@ -205,7 +205,7 @@
 | 102 | LoadedFinal | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 102 | Prepared | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 102 | c.Snapshot.CandidateRows.ToArray | resolved | Drilling.UI.Views.CManualInspectionUiCandidateRow[] System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiCandidateRow>.ToArray<Drilling.UI.Views.CManualInspectionUiCandidateRow>() |
-| 103 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:227 |
+| 103 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:262 |
 | 103 | True | candidate | OverloadResolutionFailure |
 | 103 | c.Snapshot.CandidateRows.SequenceEqual | resolved | bool System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiCandidateRow>.SequenceEqual<Drilling.UI.Views.CManualInspectionUiCandidateRow>(System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiCandidateRow>) |
 | 105 | Check | candidate | OverloadResolutionFailure |
@@ -214,10 +214,10 @@
 | 107 | new TaskCompletionSource | resolved | System.Threading.Tasks.TaskCompletionSource.TaskCompletionSource(System.Threading.Tasks.TaskCreationOptions) |
 | 108 | entered.TrySetResult | resolved | bool System.Threading.Tasks.TaskCompletionSource.TrySetResult() |
 | 108 | release.Task.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.WaitAsync(System.Threading.CancellationToken) |
-| 109 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:227 |
+| 109 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:262 |
 | 109 | entered.Task.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.WaitAsync(System.TimeSpan) |
 | 109 | TimeSpan.FromSeconds | resolved | System.TimeSpan System.TimeSpan.FromSeconds(long) |
-| 110 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:227 |
+| 110 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:262 |
 | 110 | Task.Delay | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.Delay(int) |
 | 110 | True | candidate | OverloadResolutionFailure |
 | 111 | release.TrySetResult | resolved | bool System.Threading.Tasks.TaskCompletionSource.TrySetResult() |
@@ -229,7 +229,7 @@
 | 116 | new HashSet<string> | resolved | System.Collections.Generic.HashSet<string>.HashSet() |
 | 116 | f.Source.Points.Select(point=>point.OffsetKey).ToHashSet | resolved | System.Collections.Generic.HashSet<string> System.Collections.Generic.IEnumerable<string>.ToHashSet<string>() |
 | 116 | f.Source.Points.Select | resolved | System.Collections.Generic.IEnumerable<string> System.Collections.Generic.IEnumerable<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>.Select<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, string>(System.Func<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, string>) |
-| 117 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:227 |
+| 117 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:262 |
 | 117 | True | candidate | OverloadResolutionFailure |
 | 118 | c.Snapshot.FinalOffsetStatusText.Contains | resolved | bool string.Contains(string) |
 | 120 | Check | candidate | OverloadResolutionFailure |
@@ -239,7 +239,7 @@
 | 123 | new TaskCompletionSource | resolved | System.Threading.Tasks.TaskCompletionSource.TaskCompletionSource(System.Threading.Tasks.TaskCreationOptions) |
 | 124 | entered.TrySetResult | resolved | bool System.Threading.Tasks.TaskCompletionSource.TrySetResult() |
 | 124 | release.Task.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.WaitAsync(System.Threading.CancellationToken) |
-| 125 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:227 |
+| 125 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:262 |
 | 125 | entered.Task.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.WaitAsync(System.TimeSpan) |
 | 125 | TimeSpan.FromSeconds | resolved | System.TimeSpan System.TimeSpan.FromSeconds(long) |
 | 126 | Do | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -255,10 +255,10 @@
 | 132 | new TaskCompletionSource | resolved | System.Threading.Tasks.TaskCompletionSource.TaskCompletionSource(System.Threading.Tasks.TaskCreationOptions) |
 | 133 | entered.TrySetResult | resolved | bool System.Threading.Tasks.TaskCompletionSource.TrySetResult() |
 | 133 | release.Task.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.WaitAsync(System.Threading.CancellationToken) |
-| 134 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:227 |
+| 134 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:262 |
 | 134 | entered.Task.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.WaitAsync(System.TimeSpan) |
 | 134 | TimeSpan.FromSeconds | resolved | System.TimeSpan System.TimeSpan.FromSeconds(long) |
-| 135 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:227 |
+| 135 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:262 |
 | 136 | f.Source.Points.ToDictionary | resolved | System.Collections.Generic.Dictionary<string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET> System.Collections.Generic.IEnumerable<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>.ToDictionary<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET>(System.Func<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, string>, System.Func<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET>) |
 | 136 | new ST_MANUAL_OFFSET | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET.ST_MANUAL_OFFSET(double, double) · Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:6 |
 | 137 | Do | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -271,7 +271,7 @@
 | 142 | f.Source.Points.ToDictionary | resolved | System.Collections.Generic.Dictionary<string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET> System.Collections.Generic.IEnumerable<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>.ToDictionary<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET>(System.Func<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, string>, System.Func<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET>) |
 | 142 | new ST_MANUAL_OFFSET | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET.ST_MANUAL_OFFSET(double, double) · Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:6 |
 | 143 | Saved | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 143 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:227 |
+| 143 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:262 |
 | 143 | new | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET.ST_MANUAL_OFFSET(double, double) · Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:6 |
 | 144 | Near | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 144 | True | candidate | OverloadResolutionFailure |
@@ -285,19 +285,19 @@
 | 152 | entered.TrySetResult | resolved | bool System.Threading.Tasks.TaskCompletionSource.TrySetResult() |
 | 152 | release.Task.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.WaitAsync(System.Threading.CancellationToken) |
 | 152 | new IOException | resolved | System.IO.IOException.IOException(string?) |
-| 153 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:227 |
+| 153 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:262 |
 | 153 | entered.Task.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.WaitAsync(System.TimeSpan) |
 | 153 | TimeSpan.FromSeconds | resolved | System.TimeSpan System.TimeSpan.FromSeconds(long) |
 | 154 | Saved | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 154 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:227 |
+| 154 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:262 |
 | 154 | release.TrySetResult | resolved | bool System.Threading.Tasks.TaskCompletionSource.TrySetResult() |
 | 155 | True | candidate | OverloadResolutionFailure |
 | 156 | c.Snapshot.CandidateRows.SequenceEqual | resolved | bool System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiCandidateRow>.SequenceEqual<Drilling.UI.Views.CManualInspectionUiCandidateRow>(System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiCandidateRow>) |
 | 158 | Check | candidate | OverloadResolutionFailure |
 | 160 | LoadedFinal | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 160 | Do | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 161 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:227 |
-| 162 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:227 |
+| 161 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:262 |
+| 162 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:262 |
 | 162 | True | candidate | OverloadResolutionFailure |
 | 163 | Until | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 163 | True | candidate | OverloadResolutionFailure |
@@ -308,15 +308,15 @@
 | 168 | new TaskCompletionSource | resolved | System.Threading.Tasks.TaskCompletionSource.TaskCompletionSource(System.Threading.Tasks.TaskCreationOptions) |
 | 169 | entered.TrySetResult | resolved | bool System.Threading.Tasks.TaskCompletionSource.TrySetResult() |
 | 169 | Task.Delay | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.Delay(int, System.Threading.CancellationToken) |
-| 170 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:227 |
+| 170 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:262 |
 | 170 | entered.Task.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.WaitAsync(System.TimeSpan) |
 | 170 | TimeSpan.FromSeconds | resolved | System.TimeSpan System.TimeSpan.FromSeconds(long) |
-| 170 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:227 |
+| 170 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:262 |
 | 171 | cancel.Cancel | resolved | void System.Threading.CancellationTokenSource.Cancel() |
 | 171 | Throws | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 171 | Task.Delay | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.Delay(int) |
 | 171 | True | candidate | OverloadResolutionFailure |
-| 172 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:227 |
+| 172 | c.NotifyExternalReviewChangedAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.NotifyExternalReviewChangedAsync(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:262 |
 | 172 | True | candidate | OverloadResolutionFailure |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
@@ -860,7 +860,7 @@ flowchart TD
 
 ### MethodDeclaration `Saved` · L176–179
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:176–179](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L176-L179)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:176–179](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L176-L179)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -905,7 +905,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadedFinal` · L181–185
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:181–185](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L181-L185)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:181–185](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L181-L185)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -923,7 +923,7 @@ flowchart TD
 | 183 | Fixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 183 | new FinalBackend | candidate | OverloadResolutionFailure |
 | 183 | Saved | candidate | OverloadResolutionFailure |
-| 183 | new CManualInspectionController | resolved | Drilling.UI.Menu.Menus.CManualInspectionController.CManualInspectionController(Drilling.UI.Menu.Menus.IManualInspectionBackend, System.Action<string>?, System.TimeProvider?, System.Func<Drilling.Common.Review.ST_REVIEW_RESULT_LEVEL_SETTINGS>?) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:134 |
+| 183 | new CManualInspectionController | resolved | Drilling.UI.Menu.Menus.CManualInspectionController.CManualInspectionController(Drilling.UI.Menu.Menus.IManualInspectionBackend, System.Action<string>?, System.TimeProvider?, System.Func<Drilling.Common.Review.ST_REVIEW_RESULT_LEVEL_SETTINGS>?) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:136 |
 | 184 | Do | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
@@ -948,7 +948,7 @@ flowchart TD
 
 ### PropertyDeclaration `WatchRoots` · L189–189
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:189–189](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L189-L189)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:189–189](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L189-L189)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -963,7 +963,7 @@ flowchart TD
 
 ### FieldDeclaration `Saved` · L190–190
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:190–190](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L190-L190)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:190–190](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L190-L190)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -978,7 +978,7 @@ flowchart TD
 
 ### FieldDeclaration `Exported` · L190–190
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:190–190](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L190-L190)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:190–190](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L190-L190)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -993,7 +993,7 @@ flowchart TD
 
 ### FieldDeclaration `FailRead` · L191–191
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L191-L191)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L191-L191)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1008,7 +1008,7 @@ flowchart TD
 
 ### FieldDeclaration `UseCurrent` · L191–191
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L191-L191)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L191-L191)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1023,7 +1023,7 @@ flowchart TD
 
 ### FieldDeclaration `CaptureBeforeRead` · L191–191
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L191-L191)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L191-L191)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1038,7 +1038,7 @@ flowchart TD
 
 ### FieldDeclaration `Reads` · L191–191
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L191-L191)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L191-L191)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1053,7 +1053,7 @@ flowchart TD
 
 ### FieldDeclaration `Exports` · L191–191
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L191-L191)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L191-L191)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1068,7 +1068,7 @@ flowchart TD
 
 ### FieldDeclaration `ExportedPath` · L191–191
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L191-L191)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L191-L191)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1083,7 +1083,7 @@ flowchart TD
 
 ### FieldDeclaration `ReadHook` · L192–192
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:192–192](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L192-L192)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:192–192](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L192-L192)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1098,7 +1098,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsSimulation` · L193–193
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:193–193](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L193-L193)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:193–193](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L193-L193)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1113,7 +1113,7 @@ flowchart TD
 
 ### PropertyDeclaration `StateDirectory` · L193–193
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:193–193](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L193-L193)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:193–193](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L193-L193)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1128,7 +1128,7 @@ flowchart TD
 
 ### PropertyDeclaration `ConsumedMeasurements` · L194–194
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:194–194](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L194-L194)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:194–194](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L194-L194)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1143,7 +1143,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadAsync` · L195–195
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:195–195](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L195-L195)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:195–195](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L195-L195)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1178,7 +1178,7 @@ flowchart TD
 
 ### MethodDeclaration `EnsureCurrentAsync` · L196–196
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:196–196](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L196-L196)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:196–196](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L196-L196)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1212,7 +1212,7 @@ flowchart TD
 
 ### MethodDeclaration `GuardOperation` · L197–197
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:197–197](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L197-L197)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:197–197](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L197-L197)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1239,7 +1239,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecutePointAsync` · L198–199
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:198–199](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L198-L199)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:198–199](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L198-L199)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1276,7 +1276,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteFlyingAsync` · L200–201
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:200–201](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L200-L201)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:200–201](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L200-L201)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1313,7 +1313,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveAsync` · L202–203
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:202–203](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L202-L203)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:202–203](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L202-L203)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1351,7 +1351,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveCumulativeAsync` · L204–205
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:204–205](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L204-L205)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:204–205](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L204-L205)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1390,7 +1390,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadSavedOffsetSnapshotAsync` · L206–213
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:206–213](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L206-L213)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:206–213](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L206-L213)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1452,7 +1452,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Current` · L208–209
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:208–209](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L208-L209)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:208–209](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L208-L209)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1484,7 +1484,7 @@ flowchart TD
 
 ### MethodDeclaration `ExportFinalOffsetBundleAsync` · L214–215
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:214–215](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L214-L215)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:214–215](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L214-L215)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1538,7 +1538,7 @@ flowchart TD
 
 ### MethodDeclaration `Stop` · L216–216
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:216–216](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L216-L216)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:216–216](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L216-L216)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

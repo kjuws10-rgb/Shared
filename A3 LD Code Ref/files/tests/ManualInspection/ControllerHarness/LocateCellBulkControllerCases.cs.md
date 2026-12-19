@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
+| 원본 Commit | f5126ea4caf51660a4c20e40aceaacddb32e705d |
 | 원본 SHA256 | f05728e61dcb91efd2c4ac862a01dc99c2282449a0c003db478486af858e618e |
 | 파일 분류 | code |
 | 원본 크기/행 | 11,654 bytes / 122 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -34,7 +34,7 @@
 
 ### MethodDeclaration `RunLocateAndMultiCellChecks` · L8–113
 
-[tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs:8–113](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs#L8-L113)
+[tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs:8–113](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs#L8-L113)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -115,7 +115,7 @@
 | 52 | Task.Delay | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.Delay(int, System.Threading.CancellationToken) |
 | 52 | cancelled.TrySetResult | resolved | bool System.Threading.Tasks.TaskCompletionSource.TrySetResult() |
 | 53 | Do | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 53 | c.StopAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.StopAsync() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:1451 |
+| 53 | c.StopAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.StopAsync() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:1495 |
 | 54 | True | candidate | OverloadResolutionFailure |
 | 54 | cleanup.TrySetResult | resolved | bool System.Threading.Tasks.TaskCompletionSource.TrySetResult() |
 | 55 | True | candidate | OverloadResolutionFailure |
@@ -133,7 +133,7 @@
 | 62 | double.IsNaN | resolved | bool double.IsNaN(double) |
 | 64 | Check | candidate | OverloadResolutionFailure |
 | 66 | MultiCellControllerFixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 66 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:145 |
+| 66 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:147 |
 | 66 | c.Snapshot.Points.Single | resolved | Drilling.UI.Views.CManualInspectionUiPoint System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Single<Drilling.UI.Views.CManualInspectionUiPoint>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, bool>) |
 | 67 | Do | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 68 | True | candidate | OverloadResolutionFailure |
@@ -153,12 +153,12 @@
 | 72 | True | candidate | OverloadResolutionFailure |
 | 74 | Check | candidate | OverloadResolutionFailure |
 | 78 | MultiCellControllerFixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 78 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:145 |
+| 78 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:147 |
 | 78 | Throws | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 78 | Do | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 79 | True | candidate | OverloadResolutionFailure |
 | 81 | MultiCellControllerFixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 81 | d.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:145 |
+| 81 | d.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:147 |
 | 81 | Throws | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 81 | Do | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 81 | True | candidate | OverloadResolutionFailure |
@@ -167,7 +167,7 @@
 | 82 | True | candidate | OverloadResolutionFailure |
 | 84 | Check | candidate | OverloadResolutionFailure |
 | 86 | MultiCellControllerFixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 86 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:145 |
+| 86 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:147 |
 | 86 | Do | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 87 | True | candidate | OverloadResolutionFailure |
 | 87 | new ST_MANUAL_OFFSET | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET.ST_MANUAL_OFFSET(double, double) · Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:6 |
@@ -175,7 +175,7 @@
 | 91 | MultiCellControllerFixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 91 | f.Source.Points.Select(p=>p.Key=="P2"?p with{Judge="NG",OriginalMeasurement=p.OriginalMeasurement! with{Judge="NG"}}:p).ToArray | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT[] System.Collections.Generic.IEnumerable<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>.ToArray<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>() |
 | 91 | f.Source.Points.Select | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT> System.Collections.Generic.IEnumerable<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>.Select<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>(System.Func<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>) |
-| 92 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:145 |
+| 92 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:147 |
 | 92 | c.Snapshot.Points.Single | resolved | Drilling.UI.Views.CManualInspectionUiPoint System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Single<Drilling.UI.Views.CManualInspectionUiPoint>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, bool>) |
 | 92 | Do | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 93 | c.Snapshot.Points.Single | resolved | Drilling.UI.Views.CManualInspectionUiPoint System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Single<Drilling.UI.Views.CManualInspectionUiPoint>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, bool>) |
@@ -183,7 +183,7 @@
 | 95 | Check | candidate | OverloadResolutionFailure |
 | 99 | MultiCellControllerFixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 99 | new | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_FIELD_RESULT.ST_MANUAL_FIELD_RESULT(bool, string) · Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:257 |
-| 100 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:145 |
+| 100 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:147 |
 | 100 | Throws | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 100 | Do | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 101 | True | candidate | OverloadResolutionFailure |
@@ -192,7 +192,7 @@
 | 102 | True | candidate | OverloadResolutionFailure |
 | 105 | Check | candidate | OverloadResolutionFailure |
 | 107 | MultiCellControllerFixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 107 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:145 |
+| 107 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:147 |
 | 107 | f.Source.Points.ToDictionary | resolved | System.Collections.Generic.Dictionary<string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET> System.Collections.Generic.IEnumerable<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT>.ToDictionary<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET>(System.Func<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, string>, System.Func<Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET>) |
 | 107 | new ST_MANUAL_OFFSET | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET.ST_MANUAL_OFFSET(double, double) · Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:6 |
 | 108 | Do | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -570,7 +570,7 @@ flowchart TD
 
 ### MethodDeclaration `MultiCellControllerFixture` · L114–121
 
-[tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs:114–121](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs#L114-L121)
+[tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs:114–121](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs#L114-L121)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

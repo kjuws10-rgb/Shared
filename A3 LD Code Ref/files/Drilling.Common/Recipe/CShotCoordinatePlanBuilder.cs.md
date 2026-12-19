@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
+| 원본 Commit | f5126ea4caf51660a4c20e40aceaacddb32e705d |
 | 원본 SHA256 | 06e7b2ec5d73c11f9b210f91a4c8f2398fbbfa8cc1a2afa43537f5ebe6649eb6 |
 | 파일 분류 | code |
 | 원본 크기/행 | 79,591 bytes / 1,528 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -191,7 +191,7 @@
 
 ### MethodDeclaration `Build` · L11–12
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:11–12](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L11-L12)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:11–12](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L11-L12)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -210,23 +210,23 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CAutoFineReviewCoordinator.cs:231–231](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L231-L231) | CShotCoordinatePlanBuilder.Build | False |
-| [Drilling.Common/Review/CReviewManager.cs:526–526](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Review/CReviewManager.cs#L526-L526) | CShotCoordinatePlanBuilder.Build | False |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L29-L29) | CShotCoordinatePlanBuilder.Build | False |
-| [Drilling.Common/Station/CStationProcess.cs:1627–1627](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStationProcess.cs#L1627-L1627) | CShotCoordinatePlanBuilder.Build | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:302–302](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L302-L302) | CShotCoordinatePlanBuilder.Build | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:808–808](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L808-L808) | CShotCoordinatePlanBuilder.Build | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1070–1070](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1070-L1070) | CShotCoordinatePlanBuilder.Build | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1225–1225](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1225-L1225) | CShotCoordinatePlanBuilder.Build | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:344–344](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L344-L344) | CShotCoordinatePlanBuilder.Build | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:859–859](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L859-L859) | CShotCoordinatePlanBuilder.Build | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6399–6399](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6399-L6399) | CShotCoordinatePlanBuilder.Build | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:3429–3429](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3429-L3429) | CShotCoordinatePlanBuilder.Build | False |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:2850–2850](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L2850-L2850) | CShotCoordinatePlanBuilder.Build | False |
-| [tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L23-L23) | CShotCoordinatePlanBuilder.Build | False |
-| [tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs#L37-L37) | CShotCoordinatePlanBuilder.Build | False |
-| [tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:164–164](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L164-L164) | CShotCoordinatePlanBuilder.Build | False |
-| [tests/ManualInspection/BridgeWriterHarness/Program.cs:109–109](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BridgeWriterHarness/Program.cs#L109-L109) | CShotCoordinatePlanBuilder.Build | False |
+| [Drilling.Common/Review/CAutoFineReviewCoordinator.cs:231–231](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L231-L231) | CShotCoordinatePlanBuilder.Build | False |
+| [Drilling.Common/Review/CReviewManager.cs:526–526](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Review/CReviewManager.cs#L526-L526) | CShotCoordinatePlanBuilder.Build | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L29-L29) | CShotCoordinatePlanBuilder.Build | False |
+| [Drilling.Common/Station/CStationProcess.cs:1627–1627](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Station/CStationProcess.cs#L1627-L1627) | CShotCoordinatePlanBuilder.Build | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:302–302](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L302-L302) | CShotCoordinatePlanBuilder.Build | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:808–808](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L808-L808) | CShotCoordinatePlanBuilder.Build | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1070–1070](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1070-L1070) | CShotCoordinatePlanBuilder.Build | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1225–1225](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1225-L1225) | CShotCoordinatePlanBuilder.Build | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:344–344](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L344-L344) | CShotCoordinatePlanBuilder.Build | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:859–859](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L859-L859) | CShotCoordinatePlanBuilder.Build | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6399–6399](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6399-L6399) | CShotCoordinatePlanBuilder.Build | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:3457–3457](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3457-L3457) | CShotCoordinatePlanBuilder.Build | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:2850–2850](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L2850-L2850) | CShotCoordinatePlanBuilder.Build | False |
+| [tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L23-L23) | CShotCoordinatePlanBuilder.Build | False |
+| [tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs#L37-L37) | CShotCoordinatePlanBuilder.Build | False |
+| [tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:164–164](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L164-L164) | CShotCoordinatePlanBuilder.Build | False |
+| [tests/ManualInspection/BridgeWriterHarness/Program.cs:109–109](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BridgeWriterHarness/Program.cs#L109-L109) | CShotCoordinatePlanBuilder.Build | False |
 
 호출하는 대상과 해석 범위:
 
@@ -244,7 +244,7 @@
 
 ### MethodDeclaration `BuildManualMof` · L14–15
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:14–15](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L14-L15)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:14–15](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L14-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -264,8 +264,8 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1626–1626](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStationProcess.cs#L1626-L1626) | CShotCoordinatePlanBuilder.BuildManualMof | False |
-| [Drilling.UI/CRootView.cs:2043–2043](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2043-L2043) | CShotCoordinatePlanBuilder.BuildManualMof | False |
+| [Drilling.Common/Station/CStationProcess.cs:1626–1626](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Station/CStationProcess.cs#L1626-L1626) | CShotCoordinatePlanBuilder.BuildManualMof | False |
+| [Drilling.UI/CRootView.cs:2043–2043](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2043-L2043) | CShotCoordinatePlanBuilder.BuildManualMof | False |
 
 호출하는 대상과 해석 범위:
 
@@ -283,7 +283,7 @@
 
 ### MethodDeclaration `BuildForDisplay` · L17–23
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:17–23](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L17-L23)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:17–23](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L17-L23)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -302,8 +302,8 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:5919–5919](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L5919-L5919) | CShotCoordinatePlanBuilder.BuildForDisplay | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:8162–8162](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L8162-L8162) | CShotCoordinatePlanBuilder.BuildForDisplay | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:5919–5919](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L5919-L5919) | CShotCoordinatePlanBuilder.BuildForDisplay | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:8162–8162](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L8162-L8162) | CShotCoordinatePlanBuilder.BuildForDisplay | False |
 
 호출하는 대상과 해석 범위:
 
@@ -327,7 +327,7 @@
 
 ### MethodDeclaration `BuildCore` · L25–270
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:25–270](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L25-L270)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:25–270](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L25-L270)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -349,9 +349,9 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L12-L12) | BuildCore | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L15-L15) | BuildCore | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L21-L21) | BuildCore | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L12-L12) | BuildCore | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L15-L15) | BuildCore | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L21-L21) | BuildCore | False |
 
 호출하는 대상과 해석 범위:
 
@@ -799,7 +799,7 @@ flowchart TD
 
 ### LocalFunctionStatement `IsProcessingHead` · L46–46
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L46-L46)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L46-L46)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -818,8 +818,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L104-L104) | IsProcessingHead | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L104-L104) | IsProcessingHead | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L104-L104) | IsProcessingHead | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L104-L104) | IsProcessingHead | False |
 
 호출하는 대상과 해석 범위:
 
@@ -839,7 +839,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectItem` · L260–266
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:260–266](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L260-L266)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:260–266](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L260-L266)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -868,7 +868,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadOffsetScale` · L272–279
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:272–279](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L272-L279)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:272–279](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L272-L279)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -888,8 +888,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L66-L66) | ReadOffsetScale | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L67-L67) | ReadOffsetScale | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L66-L66) | ReadOffsetScale | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L67-L67) | ReadOffsetScale | False |
 
 호출하는 대상과 해석 범위:
 
@@ -927,7 +927,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildDesignShots` · L283–289
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:283–289](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L283-L289)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:283–289](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L283-L289)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -946,12 +946,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:733–733](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L733-L733) | CShotCoordinatePlanBuilder.BuildDesignShots | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:757–757](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L757-L757) | CShotCoordinatePlanBuilder.BuildDesignShots | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:340–340](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L340-L340) | CShotCoordinatePlanBuilder.BuildDesignShots | False |
-| [tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs#L29-L29) | CShotCoordinatePlanBuilder.BuildDesignShots | False |
-| [tests/ManualInspection/BackendReadHarness/MonitorShotDetailCases.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/MonitorShotDetailCases.cs#L119-L119) | CShotCoordinatePlanBuilder.BuildDesignShots | False |
-| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:36–36](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L36-L36) | CShotCoordinatePlanBuilder.BuildDesignShots | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:733–733](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L733-L733) | CShotCoordinatePlanBuilder.BuildDesignShots | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:757–757](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L757-L757) | CShotCoordinatePlanBuilder.BuildDesignShots | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:340–340](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L340-L340) | CShotCoordinatePlanBuilder.BuildDesignShots | False |
+| [tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs#L29-L29) | CShotCoordinatePlanBuilder.BuildDesignShots | False |
+| [tests/ManualInspection/BackendReadHarness/MonitorShotDetailCases.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/MonitorShotDetailCases.cs#L119-L119) | CShotCoordinatePlanBuilder.BuildDesignShots | False |
+| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:36–36](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L36-L36) | CShotCoordinatePlanBuilder.BuildDesignShots | False |
 
 호출하는 대상과 해석 범위:
 
@@ -987,7 +987,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildDesignShots` · L291–362
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:291–362](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L291-L362)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:291–362](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L291-L362)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1007,8 +1007,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L68-L68) | BuildDesignShots | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:288–288](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L288-L288) | BuildDesignShots | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L68-L68) | BuildDesignShots | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:288–288](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L288-L288) | BuildDesignShots | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1154,7 +1154,7 @@ flowchart TD
 
 ### LocalFunctionStatement `HasOffsets` · L300–300
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:300–300](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L300-L300)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:300–300](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L300-L300)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1173,9 +1173,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:301–301](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L301-L301) | HasOffsets | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:302–302](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L302-L302) | HasOffsets | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:303–303](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L303-L303) | HasOffsets | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:301–301](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L301-L301) | HasOffsets | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:302–302](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L302-L302) | HasOffsets | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:303–303](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L303-L303) | HasOffsets | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1195,7 +1195,7 @@ flowchart TD
 
 ### MethodDeclaration `OrderShots` · L364–427
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:364–427](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L364-L427)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:364–427](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L364-L427)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1215,7 +1215,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:268–268](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L268-L268) | OrderShots | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:268–268](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L268-L268) | OrderShots | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1293,7 +1293,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectGroupKey` · L366–369
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:366–369](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L366-L369)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:366–369](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L366-L369)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1327,7 +1327,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectDescendingRowKey` · L372–375
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:372–375](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L372-L375)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:372–375](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L372-L375)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1354,7 +1354,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectAscendingRowKey` · L377–380
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:377–380](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L377-L380)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:377–380](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L377-L380)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1381,7 +1381,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectHeadNo` · L384–387
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:384–387](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L384-L387)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:384–387](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L384-L387)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1408,7 +1408,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectHeadGroupKey` · L389–392
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:389–392](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L389-L392)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:389–392](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L389-L392)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1435,7 +1435,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectScannerGx` · L394–397
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:394–397](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L394-L397)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:394–397](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L394-L397)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1462,7 +1462,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectScannerGy` · L399–402
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:399–402](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L399-L402)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:399–402](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L399-L402)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1489,7 +1489,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectCellNo` · L404–407
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:404–407](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L404-L407)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:404–407](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L404-L407)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1516,7 +1516,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectCellShotNo` · L409–412
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:409–412](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L409-L412)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:409–412](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L409-L412)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1543,7 +1543,7 @@ flowchart TD
 
 ### MethodDeclaration `UseScannerGyForMachiningSort` · L429–450
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:429–450](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L429-L450)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:429–450](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L429-L450)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1562,7 +1562,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:421–421](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L421-L421) | UseScannerGyForMachiningSort | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:421–421](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L421-L421) | UseScannerGyForMachiningSort | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1616,7 +1616,7 @@ flowchart TD
 
 ### MethodDeclaration `AssignHeadNo` · L456–472
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:456–472](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L456-L472)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:456–472](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L456-L472)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1637,8 +1637,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L92-L92) | AssignHeadNo | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L98-L98) | AssignHeadNo | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L92-L92) | AssignHeadNo | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L98-L98) | AssignHeadNo | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1682,7 +1682,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildActiveHeadNumbers` · L474–491
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:474–491](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L474-L491)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:474–491](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L474-L491)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1702,7 +1702,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L38-L38) | BuildActiveHeadNumbers | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L38-L38) | BuildActiveHeadNumbers | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1747,7 +1747,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadHeadUse` · L493–496
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:493–496](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L493-L496)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:493–496](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L493-L496)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1767,7 +1767,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:479–479](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L479-L479) | ReadHeadUse | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:479–479](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L479-L479) | ReadHeadUse | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1786,7 +1786,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadHeadCenterX` · L498–505
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:498–505](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L498-L505)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:498–505](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L498-L505)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1807,7 +1807,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L73-L73) | ReadHeadCenterX | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L73-L73) | ReadHeadCenterX | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1836,7 +1836,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadHeadCenterY` · L507–518
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:507–518](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L507-L518)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:507–518](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L507-L518)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1856,7 +1856,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L125-L125) | ReadHeadCenterY | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L125-L125) | ReadHeadCenterY | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1897,7 +1897,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadHeadDefaultOffset` · L520–523
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:520–523](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L520-L523)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:520–523](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L520-L523)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1918,8 +1918,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L126-L126) | ReadHeadDefaultOffset | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L126-L126) | ReadHeadDefaultOffset | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L126-L126) | ReadHeadDefaultOffset | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L126-L126) | ReadHeadDefaultOffset | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1938,7 +1938,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadFirstBeamOffset` · L525–528
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:525–528](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L525-L528)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:525–528](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L525-L528)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1959,8 +1959,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L127-L127) | ReadFirstBeamOffset | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L127-L127) | ReadFirstBeamOffset | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L127-L127) | ReadFirstBeamOffset | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L127-L127) | ReadFirstBeamOffset | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1979,7 +1979,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadHeadEncoderScale` · L530–533
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:530–533](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L530-L533)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:530–533](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L530-L533)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2000,7 +2000,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:128–128](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L128-L128) | ReadHeadEncoderScale | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:128–128](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L128-L128) | ReadHeadEncoderScale | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2019,7 +2019,7 @@ flowchart TD
 
 ### MethodDeclaration `ConvertRecipeYToStageY` · L535–538
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:535–538](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L535-L538)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:535–538](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L535-L538)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2038,9 +2038,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:131–131](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L131-L131) | ConvertRecipeYToStageY | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:206–206](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L206-L206) | ConvertRecipeYToStageY | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:207–207](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L207-L207) | ConvertRecipeYToStageY | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:131–131](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L131-L131) | ConvertRecipeYToStageY | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:206–206](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L206-L206) | ConvertRecipeYToStageY | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:207–207](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L207-L207) | ConvertRecipeYToStageY | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -2052,7 +2052,7 @@ flowchart TD
 
 ### MethodDeclaration `ApplyScannerAxis` · L540–543
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:540–543](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L540-L543)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:540–543](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L540-L543)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2073,7 +2073,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:200–200](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L200-L200) | ApplyScannerAxis | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:200–200](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L200-L200) | ApplyScannerAxis | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -2085,7 +2085,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadScannerReferenceOffsetX` · L545–550
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:545–550](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L545-L550)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:545–550](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L545-L550)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2104,7 +2104,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:54–54](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L54-L54) | ReadScannerReferenceOffsetX | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:54–54](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L54-L54) | ReadScannerReferenceOffsetX | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2129,7 +2129,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadDirection` · L552–586
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:552–586](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L552-L586)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:552–586](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L552-L586)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2150,11 +2150,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:51–51](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L51-L51) | ReadDirection | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1354–1354](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1354-L1354) | CShotCoordinatePlanBuilder.ReadDirection | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1383–1383](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1383-L1383) | CShotCoordinatePlanBuilder.ReadDirection | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1402–1402](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1402-L1402) | CShotCoordinatePlanBuilder.ReadDirection | False |
-| [Drilling.Common/Review/CReviewManager.cs:551–551](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Review/CReviewManager.cs#L551-L551) | CShotCoordinatePlanBuilder.ReadDirection | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:51–51](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L51-L51) | ReadDirection | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1354–1354](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1354-L1354) | CShotCoordinatePlanBuilder.ReadDirection | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1383–1383](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1383-L1383) | CShotCoordinatePlanBuilder.ReadDirection | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1402–1402](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1402-L1402) | CShotCoordinatePlanBuilder.ReadDirection | False |
+| [Drilling.Common/Review/CReviewManager.cs:551–551](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Review/CReviewManager.cs#L551-L551) | CShotCoordinatePlanBuilder.ReadDirection | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2218,7 +2218,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L554–557
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:554–557](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L554-L557)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:554–557](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L554-L557)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2252,7 +2252,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeDirection` · L588–596
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:588–596](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L588-L596)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:588–596](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L588-L596)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2272,8 +2272,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:569–569](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L569-L569) | NormalizeDirection | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:585–585](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L585-L585) | NormalizeDirection | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:569–569](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L569-L569) | NormalizeDirection | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:585–585](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L585-L585) | NormalizeDirection | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2305,7 +2305,7 @@ flowchart TD
 
 ### MethodDeclaration `ToShotKey` · L598–601
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:598–601](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L598-L601)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:598–601](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L598-L601)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2325,7 +2325,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:341–341](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L341-L341) | ToShotKey | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:341–341](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L341-L341) | ToShotKey | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2346,7 +2346,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadDouble` · L603–619
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:603–619](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L603-L619)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:603–619](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L603-L619)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2367,29 +2367,29 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:48–48](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L48-L48) | ReadDouble | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:49–49](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L49-L49) | ReadDouble | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:50–50](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L50-L50) | ReadDouble | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L52-L52) | ReadDouble | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L55-L55) | ReadDouble | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:56–56](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L56-L56) | ReadDouble | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:294–294](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L294-L294) | ReadDouble | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:310–310](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L310-L310) | ReadDouble | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:311–311](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L311-L311) | ReadDouble | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:312–312](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L312-L312) | ReadDouble | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:350–350](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L350-L350) | ReadDouble | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:351–351](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L351-L351) | ReadDouble | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:352–352](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L352-L352) | ReadDouble | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:353–353](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L353-L353) | ReadDouble | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:502–502](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L502-L502) | ReadDouble | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:503–503](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L503-L503) | ReadDouble | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:515–515](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L515-L515) | ReadDouble | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:516–516](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L516-L516) | ReadDouble | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:522–522](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L522-L522) | ReadDouble | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:527–527](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L527-L527) | ReadDouble | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:532–532](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L532-L532) | ReadDouble | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:547–547](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L547-L547) | ReadDouble | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:548–548](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L548-L548) | ReadDouble | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:48–48](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L48-L48) | ReadDouble | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:49–49](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L49-L49) | ReadDouble | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:50–50](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L50-L50) | ReadDouble | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L52-L52) | ReadDouble | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L55-L55) | ReadDouble | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:56–56](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L56-L56) | ReadDouble | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:294–294](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L294-L294) | ReadDouble | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:310–310](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L310-L310) | ReadDouble | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:311–311](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L311-L311) | ReadDouble | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:312–312](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L312-L312) | ReadDouble | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:350–350](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L350-L350) | ReadDouble | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:351–351](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L351-L351) | ReadDouble | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:352–352](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L352-L352) | ReadDouble | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:353–353](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L353-L353) | ReadDouble | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:502–502](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L502-L502) | ReadDouble | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:503–503](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L503-L503) | ReadDouble | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:515–515](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L515-L515) | ReadDouble | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:516–516](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L516-L516) | ReadDouble | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:522–522](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L522-L522) | ReadDouble | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:527–527](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L527-L527) | ReadDouble | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:532–532](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L532-L532) | ReadDouble | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:547–547](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L547-L547) | ReadDouble | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:548–548](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L548-L548) | ReadDouble | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2426,7 +2426,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L605–608
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:605–608](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L605-L608)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:605–608](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L605-L608)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2460,7 +2460,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadNullableDouble` · L621–637
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:621–637](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L621-L637)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:621–637](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L621-L637)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2480,8 +2480,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L74-L74) | ReadNullableDouble | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:509–509](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L509-L509) | ReadNullableDouble | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L74-L74) | ReadNullableDouble | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:509–509](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L509-L509) | ReadNullableDouble | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2518,7 +2518,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L623–626
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:623–626](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L623-L626)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:623–626](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L623-L626)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2552,7 +2552,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadInt` · L639–665
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:639–665](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L639-L665)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:639–665](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L639-L665)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2573,10 +2573,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L31-L31) | ReadInt | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L32-L32) | ReadInt | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:285–285](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L285-L285) | ReadInt | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:295–295](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L295-L295) | ReadInt | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L31-L31) | ReadInt | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L32-L32) | ReadInt | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:285–285](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L285-L285) | ReadInt | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:295–295](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L295-L295) | ReadInt | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2625,7 +2625,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L641–644
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:641–644](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L641-L644)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:641–644](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L641-L644)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2659,7 +2659,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadBool` · L667–696
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:667–696](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L667-L696)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:667–696](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L667-L696)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2680,7 +2680,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:495–495](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L495-L495) | ReadBool | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:495–495](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L495-L495) | ReadBool | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2732,7 +2732,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L669–672
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:669–672](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L669-L672)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:669–672](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L669-L672)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2766,7 +2766,7 @@ flowchart TD
 
 ### FieldDeclaration `MaximumAbsoluteOffset` · L702–702
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:702–702](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L702-L702)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:702–702](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L702-L702)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2787,7 +2787,7 @@ flowchart TD
 
 ### FieldDeclaration `ParameterPattern` · L703–703
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:703–703](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L703-L703)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:703–703](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L703-L703)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2815,7 +2815,7 @@ flowchart TD
 
 ### MethodDeclaration `IsParameterKey` · L704–704
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:704–704](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L704-L704)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:704–704](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L704-L704)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2834,11 +2834,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:367–367](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Correction/CAlignInterpolation.cs#L367-L367) | CAlignShotOffsetData.IsParameterKey | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:766–766](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L766-L766) | IsParameterKey | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:791–791](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L791-L791) | IsParameterKey | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:825–825](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L825-L825) | IsParameterKey | False |
-| [Drilling.File/JHMI/CJhmiRecipeFile.cs:773–773](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/JHMI/CJhmiRecipeFile.cs#L773-L773) | CAlignShotOffsetData.IsParameterKey | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:367–367](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Correction/CAlignInterpolation.cs#L367-L367) | CAlignShotOffsetData.IsParameterKey | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:766–766](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L766-L766) | IsParameterKey | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:791–791](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L791-L791) | IsParameterKey | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:825–825](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L825-L825) | IsParameterKey | False |
+| [Drilling.File/JHMI/CJhmiRecipeFile.cs:773–773](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/JHMI/CJhmiRecipeFile.cs#L773-L773) | CAlignShotOffsetData.IsParameterKey | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2856,7 +2856,7 @@ flowchart TD
 
 ### MethodDeclaration `ParameterKey` · L705–705
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:705–705](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L705-L705)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:705–705](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L705-L705)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2877,15 +2877,15 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:790–790](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L790-L790) | ParameterKey | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3052–3052](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3052-L3052) | CAlignShotOffsetData.ParameterKey | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3052–3052](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3052-L3052) | CAlignShotOffsetData.ParameterKey | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:790–790](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L790-L790) | ParameterKey | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3052–3052](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3052-L3052) | CAlignShotOffsetData.ParameterKey | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3052–3052](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3052-L3052) | CAlignShotOffsetData.ParameterKey | False |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
 ### MethodDeclaration `RoundValue` · L706–713
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:706–713](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L706-L713)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:706–713](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L706-L713)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2904,29 +2904,29 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:171–171](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Correction/CAlignInterpolation.cs#L171-L171) | CAlignShotOffsetData.RoundValue | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:715–715](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L715-L715) | RoundValue | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:722–722](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L722-L722) | RoundValue | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:745–745](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L745-L745) | RoundValue | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:745–745](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L745-L745) | RoundValue | False |
-| [Drilling.Common/Review/CAutoFineReviewCoordinator.cs:138–138](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L138-L138) | CAlignShotOffsetData.RoundValue | False |
-| [Drilling.Common/Review/CAutoFineReviewCoordinator.cs:138–138](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L138-L138) | CAlignShotOffsetData.RoundValue | False |
-| [Drilling.Common/Review/CManualInspectionCoordinateBridge.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Review/CManualInspectionCoordinateBridge.cs#L76-L76) | CAlignShotOffsetData.RoundValue | False |
-| [Drilling.Common/Review/CManualInspectionCoordinateBridge.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Review/CManualInspectionCoordinateBridge.cs#L77-L77) | CAlignShotOffsetData.RoundValue | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs:332–332](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs#L332-L332) | CAlignShotOffsetData.RoundValue | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs:333–333](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs#L333-L333) | CAlignShotOffsetData.RoundValue | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3046–3046](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3046-L3046) | CAlignShotOffsetData.RoundValue | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3046–3046](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3046-L3046) | CAlignShotOffsetData.RoundValue | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3312–3312](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3312-L3312) | CAlignShotOffsetData.RoundValue | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3312–3312](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3312-L3312) | CAlignShotOffsetData.RoundValue | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6031–6031](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6031-L6031) | CAlignShotOffsetData.RoundValue | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6032–6032](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6032-L6032) | CAlignShotOffsetData.RoundValue | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6244–6244](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6244-L6244) | CAlignShotOffsetData.RoundValue | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7593–7593](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7593-L7593) | CAlignShotOffsetData.RoundValue | False |
-| [tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs#L53-L53) | CAlignShotOffsetData.RoundValue | False |
-| [tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs#L53-L53) | CAlignShotOffsetData.RoundValue | False |
-| [tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs#L79-L79) | CAlignShotOffsetData.RoundValue | False |
-| [tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs#L79-L79) | CAlignShotOffsetData.RoundValue | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:171–171](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Correction/CAlignInterpolation.cs#L171-L171) | CAlignShotOffsetData.RoundValue | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:715–715](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L715-L715) | RoundValue | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:722–722](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L722-L722) | RoundValue | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:745–745](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L745-L745) | RoundValue | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:745–745](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L745-L745) | RoundValue | False |
+| [Drilling.Common/Review/CAutoFineReviewCoordinator.cs:138–138](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L138-L138) | CAlignShotOffsetData.RoundValue | False |
+| [Drilling.Common/Review/CAutoFineReviewCoordinator.cs:138–138](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L138-L138) | CAlignShotOffsetData.RoundValue | False |
+| [Drilling.Common/Review/CManualInspectionCoordinateBridge.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Review/CManualInspectionCoordinateBridge.cs#L76-L76) | CAlignShotOffsetData.RoundValue | False |
+| [Drilling.Common/Review/CManualInspectionCoordinateBridge.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Review/CManualInspectionCoordinateBridge.cs#L77-L77) | CAlignShotOffsetData.RoundValue | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs:332–332](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs#L332-L332) | CAlignShotOffsetData.RoundValue | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs:333–333](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs#L333-L333) | CAlignShotOffsetData.RoundValue | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3046–3046](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3046-L3046) | CAlignShotOffsetData.RoundValue | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3046–3046](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3046-L3046) | CAlignShotOffsetData.RoundValue | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3312–3312](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3312-L3312) | CAlignShotOffsetData.RoundValue | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3312–3312](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3312-L3312) | CAlignShotOffsetData.RoundValue | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6031–6031](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6031-L6031) | CAlignShotOffsetData.RoundValue | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6032–6032](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6032-L6032) | CAlignShotOffsetData.RoundValue | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6244–6244](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6244-L6244) | CAlignShotOffsetData.RoundValue | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7593–7593](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7593-L7593) | CAlignShotOffsetData.RoundValue | False |
+| [tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs#L53-L53) | CAlignShotOffsetData.RoundValue | False |
+| [tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs#L53-L53) | CAlignShotOffsetData.RoundValue | False |
+| [tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs#L79-L79) | CAlignShotOffsetData.RoundValue | False |
+| [tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs#L79-L79) | CAlignShotOffsetData.RoundValue | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2965,7 +2965,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatValue` · L715–715
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:715–715](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L715-L715)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:715–715](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L715-L715)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2984,10 +2984,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:793–793](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L793-L793) | FormatValue | False |
-| [Drilling.File/Correction/CAlignOffsetLogFile.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Correction/CAlignOffsetLogFile.cs#L191-L191) | CAlignShotOffsetData.FormatValue | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:365–365](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L365-L365) | CAlignShotOffsetData.FormatValue | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:367–367](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L367-L367) | CAlignShotOffsetData.FormatValue | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:793–793](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L793-L793) | FormatValue | False |
+| [Drilling.File/Correction/CAlignOffsetLogFile.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/Correction/CAlignOffsetLogFile.cs#L191-L191) | CAlignShotOffsetData.FormatValue | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:365–365](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/Script/CAutomation1ScriptFile.cs#L365-L365) | CAlignShotOffsetData.FormatValue | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:367–367](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/Script/CAutomation1ScriptFile.cs#L367-L367) | CAlignShotOffsetData.FormatValue | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3007,7 +3007,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadValue` · L716–723
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:716–723](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L716-L723)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:716–723](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L716-L723)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3027,10 +3027,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:354–354](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L354-L354) | CAlignShotOffsetData.ReadValue | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:355–355](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L355-L355) | CAlignShotOffsetData.ReadValue | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3052–3052](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3052-L3052) | CAlignShotOffsetData.ReadValue | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3052–3052](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3052-L3052) | CAlignShotOffsetData.ReadValue | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:354–354](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L354-L354) | CAlignShotOffsetData.ReadValue | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:355–355](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L355-L355) | CAlignShotOffsetData.ReadValue | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3052–3052](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3052-L3052) | CAlignShotOffsetData.ReadValue | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3052–3052](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3052-L3052) | CAlignShotOffsetData.ReadValue | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3074,7 +3074,7 @@ flowchart TD
 
 ### MethodDeclaration `Calculate` · L725–749
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:725–749](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L725-L749)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:725–749](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L725-L749)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3095,8 +3095,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:339–339](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Correction/CAlignInterpolation.cs#L339-L339) | CAlignShotOffsetData.Calculate | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3012–3012](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3012-L3012) | CAlignShotOffsetData.Calculate | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:339–339](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Correction/CAlignInterpolation.cs#L339-L339) | CAlignShotOffsetData.Calculate | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3012–3012](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3012-L3012) | CAlignShotOffsetData.Calculate | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3177,7 +3177,7 @@ flowchart TD
 
 ### MethodDeclaration `ZeroValues` · L751–758
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:751–758](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L751-L758)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:751–758](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L751-L758)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3197,7 +3197,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3013–3013](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3013-L3013) | CAlignShotOffsetData.ZeroValues | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3013–3013](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3013-L3013) | CAlignShotOffsetData.ZeroValues | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3228,7 +3228,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildDesignParameters` · L760–771
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:760–771](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L760-L771)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:760–771](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L760-L771)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3248,8 +3248,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:732–732](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L732-L732) | BuildDesignParameters | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:756–756](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L756-L756) | BuildDesignParameters | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:732–732](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L732-L732) | BuildDesignParameters | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:756–756](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L756-L756) | BuildDesignParameters | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3280,7 +3280,7 @@ flowchart TD
 
 ### MethodDeclaration `Apply` · L773–816
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:773–816](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L773-L816)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:773–816](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L773-L816)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3300,8 +3300,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CRecipeManager.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CRecipeManager.cs#L103-L103) | CAlignShotOffsetData.Apply | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3059–3059](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3059-L3059) | CAlignShotOffsetData.Apply | False |
+| [Drilling.Common/Managers/CRecipeManager.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CRecipeManager.cs#L103-L103) | CAlignShotOffsetData.Apply | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3059–3059](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3059-L3059) | CAlignShotOffsetData.Apply | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3339,7 +3339,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Add` · L786–815
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:786–815](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L786-L815)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:786–815](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L786-L815)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3360,8 +3360,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:778–778](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L778-L778) | Add | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:779–779](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L779-L779) | Add | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:778–778](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L778-L778) | Add | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:779–779](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L779-L779) | Add | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3417,7 +3417,7 @@ flowchart TD
 
 ### MethodDeclaration `RetainUneditedOffsets` · L820–830
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:820–830](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L820-L830)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:820–830](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L820-L830)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3437,7 +3437,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CRecipeManager.cs:153–153](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CRecipeManager.cs#L153-L153) | global::Drilling.Common.Recipe.CAlignShotOffsetData.RetainUneditedOffsets | False |
+| [Drilling.Common/Managers/CRecipeManager.cs:153–153](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CRecipeManager.cs#L153-L153) | global::Drilling.Common.Recipe.CAlignShotOffsetData.RetainUneditedOffsets | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3487,7 +3487,7 @@ flowchart TD
 
 ### PropertyDeclaration `Empty` · L835–835
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:835–835](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L835-L835)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:835–835](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L835-L835)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3514,7 +3514,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Empty` · L835–835
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:835–835](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L835-L835)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:835–835](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L835-L835)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3529,7 +3529,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsMasked` · L837–843
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:837–843](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L837-L843)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:837–843](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L837-L843)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3544,7 +3544,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsMasked` · L839–842
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:839–842](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L839-L842)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:839–842](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L839-L842)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3565,7 +3565,7 @@ flowchart TD
 
 ### PropertyDeclaration `ShouldSkipLaser` · L845–851
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:845–851](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L845-L851)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:845–851](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L845-L851)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3580,7 +3580,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ShouldSkipLaser` · L847–850
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:847–850](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L847-L850)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:847–850](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L847-L850)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3601,7 +3601,7 @@ flowchart TD
 
 ### FieldDeclaration `MaximumCellModelTypeCount` · L856–856
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:856–856](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L856-L856)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:856–856](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L856-L856)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3622,7 +3622,7 @@ flowchart TD
 
 ### FieldDeclaration `MaximumMaskingHoleCount` · L857–857
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:857–857](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L857-L857)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:857–857](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L857-L857)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3643,7 +3643,7 @@ flowchart TD
 
 ### FieldDeclaration `Epsilon` · L858–858
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:858–858](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L858-L858)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:858–858](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L858-L858)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3664,7 +3664,7 @@ flowchart TD
 
 ### FieldDeclaration `_models` · L859–859
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:859–859](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L859-L859)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:859–859](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L859-L859)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3679,7 +3679,7 @@ flowchart TD
 
 ### FieldDeclaration `_modelPatterns` · L860–860
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:860–860](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L860-L860)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:860–860](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L860-L860)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3694,7 +3694,7 @@ flowchart TD
 
 ### FieldDeclaration `_cellModelTypes` · L861–861
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:861–861](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L861-L861)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:861–861](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L861-L861)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3709,7 +3709,7 @@ flowchart TD
 
 ### FieldDeclaration `_modelTypeCount` · L862–862
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:862–862](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L862-L862)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:862–862](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L862-L862)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3724,7 +3724,7 @@ flowchart TD
 
 ### FieldDeclaration `_splitBeamCount` · L863–863
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:863–863](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L863-L863)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:863–863](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L863-L863)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3739,7 +3739,7 @@ flowchart TD
 
 ### ConstructorDeclaration `.ctor` · L864–877
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:864–877](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L864-L877)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:864–877](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L864-L877)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3762,7 +3762,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:916–916](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L916-L916) | new CRecipeShotMaskingPlan | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:916–916](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L916-L916) | new CRecipeShotMaskingPlan | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -3778,7 +3778,7 @@ flowchart TD
 
 ### MethodDeclaration `Build` · L879–917
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:879–917](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L879-L917)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:879–917](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L879-L917)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3797,21 +3797,21 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:106–106](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L106-L106) | CRecipeShotMaskingPlan.Build | False |
-| [Drilling.Common/Review/CAutoFineReviewCoordinator.cs:230–230](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L230-L230) | CRecipeShotMaskingPlan.Build | False |
-| [Drilling.Common/Review/CReviewManager.cs:602–602](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Review/CReviewManager.cs#L602-L602) | CRecipeShotMaskingPlan.Build | False |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L31-L31) | CRecipeShotMaskingPlan.Build | False |
-| [Drilling.Common/Station/CStationProcess.cs:1633–1633](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStationProcess.cs#L1633-L1633) | CRecipeShotMaskingPlan.Build | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:60–60](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L60-L60) | CRecipeShotMaskingPlan.Build | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:238–238](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L238-L238) | CRecipeShotMaskingPlan.Build | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:583–583](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L583-L583) | CRecipeShotMaskingPlan.Build | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:347–347](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L347-L347) | CRecipeShotMaskingPlan.Build | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:881–881](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L881-L881) | CRecipeShotMaskingPlan.Build | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:5922–5922](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L5922-L5922) | CRecipeShotMaskingPlan.Build | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6406–6406](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6406-L6406) | CRecipeShotMaskingPlan.Build | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:8163–8163](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L8163-L8163) | CRecipeShotMaskingPlan.Build | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:3967–3967](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3967-L3967) | CRecipeShotMaskingPlan.Build | False |
-| [tests/ManualInspection/BridgeWriterHarness/Program.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BridgeWriterHarness/Program.cs#L110-L110) | CRecipeShotMaskingPlan.Build | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:106–106](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L106-L106) | CRecipeShotMaskingPlan.Build | False |
+| [Drilling.Common/Review/CAutoFineReviewCoordinator.cs:230–230](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L230-L230) | CRecipeShotMaskingPlan.Build | False |
+| [Drilling.Common/Review/CReviewManager.cs:602–602](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Review/CReviewManager.cs#L602-L602) | CRecipeShotMaskingPlan.Build | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L31-L31) | CRecipeShotMaskingPlan.Build | False |
+| [Drilling.Common/Station/CStationProcess.cs:1633–1633](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Station/CStationProcess.cs#L1633-L1633) | CRecipeShotMaskingPlan.Build | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:60–60](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/Script/CAutomation1ScriptFile.cs#L60-L60) | CRecipeShotMaskingPlan.Build | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:238–238](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/Script/CAutomation1ScriptFile.cs#L238-L238) | CRecipeShotMaskingPlan.Build | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:583–583](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/Script/CAutomation1ScriptFile.cs#L583-L583) | CRecipeShotMaskingPlan.Build | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:347–347](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L347-L347) | CRecipeShotMaskingPlan.Build | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:881–881](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L881-L881) | CRecipeShotMaskingPlan.Build | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:5922–5922](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L5922-L5922) | CRecipeShotMaskingPlan.Build | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6406–6406](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6406-L6406) | CRecipeShotMaskingPlan.Build | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:8163–8163](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L8163-L8163) | CRecipeShotMaskingPlan.Build | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:3995–3995](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3995-L3995) | CRecipeShotMaskingPlan.Build | False |
+| [tests/ManualInspection/BridgeWriterHarness/Program.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BridgeWriterHarness/Program.cs#L110-L110) | CRecipeShotMaskingPlan.Build | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3910,7 +3910,7 @@ flowchart TD
 
 ### MethodDeclaration `EvaluateShot` · L919–920
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:919–920](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L919-L920)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:919–920](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L919-L920)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3929,21 +3929,21 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CAutoFineReviewCoordinator.cs:234–234](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L234-L234) | masking.EvaluateShot | False |
-| [Drilling.Common/Review/CReviewManager.cs:606–606](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Review/CReviewManager.cs#L606-L606) | maskingPlan.EvaluateShot | False |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L72-L72) | _mask.EvaluateShot | False |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L73-L73) | _mask.EvaluateShot | False |
-| [Drilling.Common/Station/CStationProcess.cs:1634–1634](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStationProcess.cs#L1634-L1634) | shotMaskingPlan.EvaluateShot | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L69-L69) | shotMaskingPlan.EvaluateShot | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:377–377](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L377-L377) | maskingPlan.EvaluateShot | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:614–614](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L614-L614) | maskingPlan.EvaluateShot | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:361–361](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L361-L361) | maskingPlan.EvaluateShot | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:884–884](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L884-L884) | maskingPlan.EvaluateShot | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:5962–5962](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L5962-L5962) | _maskingPlan.EvaluateShot | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6416–6416](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6416-L6416) | masking.EvaluateShot | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:8168–8168](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L8168-L8168) | masking.EvaluateShot | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:3970–3970](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3970-L3970) | shotMaskingPlan.EvaluateShot | False |
-| [tests/ManualInspection/BridgeWriterHarness/Program.cs:130–130](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BridgeWriterHarness/Program.cs#L130-L130) | masking.EvaluateShot | False |
+| [Drilling.Common/Review/CAutoFineReviewCoordinator.cs:234–234](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L234-L234) | masking.EvaluateShot | False |
+| [Drilling.Common/Review/CReviewManager.cs:606–606](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Review/CReviewManager.cs#L606-L606) | maskingPlan.EvaluateShot | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L72-L72) | _mask.EvaluateShot | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L73-L73) | _mask.EvaluateShot | False |
+| [Drilling.Common/Station/CStationProcess.cs:1634–1634](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Station/CStationProcess.cs#L1634-L1634) | shotMaskingPlan.EvaluateShot | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/Script/CAutomation1ScriptFile.cs#L69-L69) | shotMaskingPlan.EvaluateShot | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:377–377](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/Script/CAutomation1ScriptFile.cs#L377-L377) | maskingPlan.EvaluateShot | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:614–614](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/Script/CAutomation1ScriptFile.cs#L614-L614) | maskingPlan.EvaluateShot | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:361–361](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L361-L361) | maskingPlan.EvaluateShot | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:884–884](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L884-L884) | maskingPlan.EvaluateShot | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:5962–5962](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L5962-L5962) | _maskingPlan.EvaluateShot | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6416–6416](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6416-L6416) | masking.EvaluateShot | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:8168–8168](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L8168-L8168) | masking.EvaluateShot | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:3998–3998](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3998-L3998) | shotMaskingPlan.EvaluateShot | False |
+| [tests/ManualInspection/BridgeWriterHarness/Program.cs:130–130](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BridgeWriterHarness/Program.cs#L130-L130) | masking.EvaluateShot | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3961,7 +3961,7 @@ flowchart TD
 
 ### MethodDeclaration `EvaluateDesignShot` · L922–923
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:922–923](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L922-L923)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:922–923](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L922-L923)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3980,7 +3980,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:106–106](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L106-L106) | (masking ??= CRecipeShotMaskingPlan.Build(parameters)).EvaluateDesignShot | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:106–106](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L106-L106) | (masking ??= CRecipeShotMaskingPlan.Build(parameters)).EvaluateDesignShot | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3998,7 +3998,7 @@ flowchart TD
 
 ### MethodDeclaration `Evaluate` · L925–982
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:925–982](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L925-L982)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:925–982](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L925-L982)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4019,8 +4019,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:920–920](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L920-L920) | Evaluate | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:923–923](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L923-L923) | Evaluate | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:920–920](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L920-L920) | Evaluate | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:923–923](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L923-L923) | Evaluate | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4144,7 +4144,7 @@ flowchart TD
 
 ### MethodDeclaration `GetModelType` · L984–987
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:984–987](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L984-L987)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:984–987](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L984-L987)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4163,7 +4163,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:927–927](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L927-L927) | GetModelType | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:927–927](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L927-L927) | GetModelType | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4185,7 +4185,7 @@ flowchart TD
 
 ### MethodDeclaration `IsChessSkipped` · L989–998
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:989–998](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L989-L998)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:989–998](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L989-L998)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4206,7 +4206,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:929–929](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L929-L929) | IsChessSkipped | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:929–929](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L929-L929) | IsChessSkipped | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4241,7 +4241,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildModel` · L1000–1020
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1000–1020](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1000-L1020)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1000–1020](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1000-L1020)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4261,7 +4261,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:902–902](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L902-L902) | BuildModel | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:902–902](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L902-L902) | BuildModel | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4339,7 +4339,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildEdge` · L1022–1046
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1022–1046](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1022-L1046)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1022–1046](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1022-L1046)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4359,7 +4359,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1019–1019](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1019-L1019) | BuildEdge | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1019–1019](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1019-L1019) | BuildEdge | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4434,7 +4434,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadInt` · L1048–1069
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1048–1069](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1048-L1069)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1048–1069](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1048-L1069)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4455,11 +4455,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:882–882](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L882-L882) | ReadInt | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:884–884](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L884-L884) | ReadInt | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:909–909](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L909-L909) | ReadInt | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:913–913](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L913-L913) | ReadInt | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1003–1003](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1003-L1003) | ReadInt | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:882–882](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L882-L882) | ReadInt | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:884–884](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L884-L884) | ReadInt | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:909–909](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L909-L909) | ReadInt | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:913–913](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L913-L913) | ReadInt | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1003–1003](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1003-L1003) | ReadInt | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4506,7 +4506,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadDouble` · L1071–1082
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1071–1082](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1071-L1082)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1071–1082](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1071-L1082)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4527,19 +4527,19 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:883–883](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L883-L883) | ReadDouble | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1007–1007](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1007-L1007) | ReadDouble | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1008–1008](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1008-L1008) | ReadDouble | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1009–1009](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1009-L1009) | ReadDouble | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1010–1010](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1010-L1010) | ReadDouble | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1025–1025](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1025-L1025) | ReadDouble | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1025–1025](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1025-L1025) | ReadDouble | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1026–1026](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1026-L1026) | ReadDouble | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1026–1026](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1026-L1026) | ReadDouble | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1027–1027](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1027-L1027) | ReadDouble | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1027–1027](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1027-L1027) | ReadDouble | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1028–1028](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1028-L1028) | ReadDouble | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1028–1028](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1028-L1028) | ReadDouble | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:883–883](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L883-L883) | ReadDouble | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1007–1007](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1007-L1007) | ReadDouble | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1008–1008](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1008-L1008) | ReadDouble | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1009–1009](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1009-L1009) | ReadDouble | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1010–1010](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1010-L1010) | ReadDouble | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1025–1025](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1025-L1025) | ReadDouble | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1025–1025](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1025-L1025) | ReadDouble | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1026–1026](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1026-L1026) | ReadDouble | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1026–1026](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1026-L1026) | ReadDouble | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1027–1027](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1027-L1027) | ReadDouble | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1027–1027](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1027-L1027) | ReadDouble | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1028–1028](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1028-L1028) | ReadDouble | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1028–1028](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1028-L1028) | ReadDouble | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4574,7 +4574,7 @@ flowchart TD
 
 ### MethodDeclaration `PositiveModulo` · L1084–1087
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1084–1087](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1084-L1087)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1084–1087](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1084-L1087)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4594,9 +4594,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:997–997](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L997-L997) | PositiveModulo | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:997–997](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L997-L997) | PositiveModulo | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:997–997](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L997-L997) | PositiveModulo | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:997–997](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L997-L997) | PositiveModulo | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:997–997](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L997-L997) | PositiveModulo | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:997–997](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L997-L997) | PositiveModulo | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -4608,7 +4608,7 @@ flowchart TD
 
 ### MethodDeclaration `FromPositiveOffset` · L1091–1094
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1091–1094](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1091-L1094)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1091–1094](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1091-L1094)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4628,10 +4628,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1025–1025](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1025-L1025) | ST_MASKING_POINT.FromPositiveOffset | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1026–1026](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1026-L1026) | ST_MASKING_POINT.FromPositiveOffset | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1027–1027](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1027-L1027) | ST_MASKING_POINT.FromPositiveOffset | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1028–1028](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1028-L1028) | ST_MASKING_POINT.FromPositiveOffset | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1025–1025](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1025-L1025) | ST_MASKING_POINT.FromPositiveOffset | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1026–1026](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1026-L1026) | ST_MASKING_POINT.FromPositiveOffset | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1027–1027](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1027-L1027) | ST_MASKING_POINT.FromPositiveOffset | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1028–1028](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1028-L1028) | ST_MASKING_POINT.FromPositiveOffset | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4654,7 +4654,7 @@ flowchart TD
 
 ### MethodDeclaration `Touches` · L1099–1102
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1099–1102](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1099-L1102)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1099–1102](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1099-L1102)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4673,7 +4673,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:970–970](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L970-L970) | edgeArea.Touches | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:970–970](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L970-L970) | edgeArea.Touches | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4694,7 +4694,7 @@ flowchart TD
 
 ### PropertyDeclaration `HasMasking` · L1117–1123
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1117–1123](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1117-L1123)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1117–1123](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1117-L1123)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4709,7 +4709,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_HasMasking` · L1119–1122
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1119–1122](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1119-L1122)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1119–1122](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1119-L1122)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4730,7 +4730,7 @@ flowchart TD
 
 ### MethodDeclaration `FromCenter` · L1128–1131
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1128–1131](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1128-L1131)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1128–1131](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1128-L1131)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4751,7 +4751,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:956–956](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L956-L956) | ST_MASKING_RECT.FromCenter | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:956–956](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L956-L956) | ST_MASKING_RECT.FromCenter | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4770,7 +4770,7 @@ flowchart TD
 
 ### MethodDeclaration `FromCorners` · L1133–1136
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1133–1136](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1133-L1136)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1133–1136](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1133-L1136)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4792,7 +4792,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1180–1180](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1180-L1180) | ST_MASKING_RECT.FromCorners | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1180–1180](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1180-L1180) | ST_MASKING_RECT.FromCorners | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4819,7 +4819,7 @@ flowchart TD
 
 ### MethodDeclaration `Intersects` · L1138–1141
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1138–1141](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1138-L1141)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1138–1141](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1138-L1141)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4838,8 +4838,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1101–1101](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1101-L1101) | area.Intersects | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1148–1148](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1148-L1148) | new ST_MASKING_RECT(X, X + SizeX, Y, Y + SizeY).Intersects | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1101–1101](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1101-L1101) | area.Intersects | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1148–1148](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1148-L1148) | new ST_MASKING_RECT(X, X + SizeX, Y, Y + SizeY).Intersects | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -4851,7 +4851,7 @@ flowchart TD
 
 ### MethodDeclaration `Intersects` · L1146–1149
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1146–1149](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1146-L1149)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1146–1149](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1146-L1149)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4870,7 +4870,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:960–960](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L960-L960) | hole.Intersects | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:960–960](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L960-L960) | hole.Intersects | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4891,7 +4891,7 @@ flowchart TD
 
 ### MethodDeclaration `Create` · L1154–1171
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1154–1171](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1154-L1171)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1154–1171](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1154-L1171)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4913,7 +4913,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:940–940](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L940-L940) | .Create | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:940–940](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L940-L940) | .Create | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4972,7 +4972,7 @@ flowchart TD
 
 ### MethodDeclaration `AddCorner` · L1173–1181
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1173–1181](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1173-L1181)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1173–1181](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1173-L1181)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4995,10 +4995,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1166–1166](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1166-L1166) | AddCorner | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1167–1167](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1167-L1167) | AddCorner | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1168–1168](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1168-L1168) | AddCorner | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1169–1169](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1169-L1169) | AddCorner | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1166–1166](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1166-L1166) | AddCorner | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1167–1167](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1167-L1167) | AddCorner | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1168–1168](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1168-L1168) | AddCorner | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1169–1169](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1169-L1169) | AddCorner | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5041,7 +5041,7 @@ flowchart TD
 
 ### MethodDeclaration `IsParameterKey` · L1188–1205
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1188–1205](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1188-L1205)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1188–1205](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1188-L1205)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5060,10 +5060,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1451–1451](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1451-L1451) | CReviewOffsetData.IsParameterKey | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7958–7958](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7958-L7958) | CReviewOffsetData.IsParameterKey | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:8370–8370](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L8370-L8370) | CReviewOffsetData.IsParameterKey | False |
-| [tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L23-L23) | CReviewOffsetData.IsParameterKey | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1451–1451](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1451-L1451) | CReviewOffsetData.IsParameterKey | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7958–7958](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7958-L7958) | CReviewOffsetData.IsParameterKey | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:8370–8370](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L8370-L8370) | CReviewOffsetData.IsParameterKey | False |
+| [tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L23-L23) | CReviewOffsetData.IsParameterKey | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5135,7 +5135,7 @@ flowchart TD
 
 ### MethodDeclaration `RemoveFromParameters` · L1207–1211
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1207–1211](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1207-L1211)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1207–1211](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1207-L1211)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5154,20 +5154,20 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CReviewOffsetIndex.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L30-L30) | CReviewOffsetData.RemoveFromParameters | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1273–1273](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1273-L1273) | RemoveFromParameters | False |
-| [Drilling.Common/Station/CStationProcess.cs:1560–1560](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStationProcess.cs#L1560-L1560) | CReviewOffsetData.RemoveFromParameters | False |
-| [Drilling.UI/CRootView.cs:1997–1997](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1997-L1997) | CReviewOffsetData.RemoveFromParameters | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:232–232](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L232-L232) | CReviewOffsetData.RemoveFromParameters | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:792–792](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L792-L792) | CReviewOffsetData.RemoveFromParameters | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1069–1069](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1069-L1069) | CReviewOffsetData.RemoveFromParameters | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1224–1224](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1224-L1224) | CReviewOffsetData.RemoveFromParameters | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs:236–236](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs#L236-L236) | CReviewOffsetData.RemoveFromParameters | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:812–812](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L812-L812) | CReviewOffsetData.RemoveFromParameters | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4411–4411](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4411-L4411) | CReviewOffsetData.RemoveFromParameters | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4487–4487](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4487-L4487) | CReviewOffsetData.RemoveFromParameters | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:8129–8129](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L8129-L8129) | CReviewOffsetData.RemoveFromParameters | False |
-| [tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs#L24-L24) | CReviewOffsetData.RemoveFromParameters | False |
+| [Drilling.Common/Recipe/CReviewOffsetIndex.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CReviewOffsetIndex.cs#L30-L30) | CReviewOffsetData.RemoveFromParameters | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1273–1273](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1273-L1273) | RemoveFromParameters | False |
+| [Drilling.Common/Station/CStationProcess.cs:1560–1560](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Station/CStationProcess.cs#L1560-L1560) | CReviewOffsetData.RemoveFromParameters | False |
+| [Drilling.UI/CRootView.cs:1997–1997](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1997-L1997) | CReviewOffsetData.RemoveFromParameters | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:232–232](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L232-L232) | CReviewOffsetData.RemoveFromParameters | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:792–792](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L792-L792) | CReviewOffsetData.RemoveFromParameters | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1069–1069](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1069-L1069) | CReviewOffsetData.RemoveFromParameters | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1224–1224](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1224-L1224) | CReviewOffsetData.RemoveFromParameters | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs:236–236](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs#L236-L236) | CReviewOffsetData.RemoveFromParameters | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:812–812](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L812-L812) | CReviewOffsetData.RemoveFromParameters | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4411–4411](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4411-L4411) | CReviewOffsetData.RemoveFromParameters | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4487–4487](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4487-L4487) | CReviewOffsetData.RemoveFromParameters | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:8129–8129](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L8129-L8129) | CReviewOffsetData.RemoveFromParameters | False |
+| [tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs#L24-L24) | CReviewOffsetData.RemoveFromParameters | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5199,7 +5199,7 @@ flowchart TD
 
 ### MethodDeclaration `ValidateRows` · L1213–1216
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1213–1216](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1213-L1216)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1213–1216](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1213-L1216)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5221,8 +5221,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1271–1271](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1271-L1271) | ValidateRows | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:406–407](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L406-L407) | CReviewOffsetData.ValidateRows | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1271–1271](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1271-L1271) | ValidateRows | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:406–407](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L406-L407) | CReviewOffsetData.ValidateRows | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5241,7 +5241,7 @@ flowchart TD
 
 ### MethodDeclaration `FreezeRows` · L1218–1225
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1218–1225](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1218-L1225)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1218–1225](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1218-L1225)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5263,9 +5263,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1234–1234](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1234-L1234) | FreezeRows | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:983–983](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L983-L983) | CReviewOffsetData.FreezeRows | False |
-| [Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs#L41-L41) | CReviewOffsetData.FreezeRows | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1234–1234](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1234-L1234) | FreezeRows | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:983–983](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L983-L983) | CReviewOffsetData.FreezeRows | False |
+| [Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs#L41-L41) | CReviewOffsetData.FreezeRows | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5301,7 +5301,7 @@ flowchart TD
 
 ### MethodDeclaration `Snapshot` · L1228–1230
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1228–1230](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1228-L1230)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1228–1230](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1228-L1230)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5320,8 +5320,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:236–236](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L236-L236) | CReviewOffsetData.Snapshot | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:461–461](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L461-L461) | CReviewOffsetData.Snapshot | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:236–236](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/Script/CAutomation1ScriptFile.cs#L236-L236) | CReviewOffsetData.Snapshot | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:461–461](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/Script/CAutomation1ScriptFile.cs#L461-L461) | CReviewOffsetData.Snapshot | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5340,7 +5340,7 @@ flowchart TD
 
 ### MethodDeclaration `WithOffsets` · L1232–1236
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1232–1236](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1232-L1236)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1232–1236](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1232-L1236)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5360,17 +5360,17 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1568–1568](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStationProcess.cs#L1568-L1568) | CReviewOffsetData.WithOffsets | False |
-| [Drilling.UI/CRootView.cs:2042–2042](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2042-L2042) | CReviewOffsetData.WithOffsets | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:302–302](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L302-L302) | CReviewOffsetData.WithOffsets | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:805–805](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L805-L805) | CReviewOffsetData.WithOffsets | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1070–1070](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1070-L1070) | CReviewOffsetData.WithOffsets | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1225–1225](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1225-L1225) | CReviewOffsetData.WithOffsets | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:814–814](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L814-L814) | CReviewOffsetData.WithOffsets | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:5918–5918](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L5918-L5918) | CReviewOffsetData.WithOffsets | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:8130–8130](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L8130-L8130) | CReviewOffsetData.WithOffsets | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:8161–8161](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L8161-L8161) | CReviewOffsetData.WithOffsets | False |
-| [Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs#L46-L46) | CReviewOffsetData.WithOffsets | False |
+| [Drilling.Common/Station/CStationProcess.cs:1568–1568](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Station/CStationProcess.cs#L1568-L1568) | CReviewOffsetData.WithOffsets | False |
+| [Drilling.UI/CRootView.cs:2042–2042](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2042-L2042) | CReviewOffsetData.WithOffsets | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:302–302](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L302-L302) | CReviewOffsetData.WithOffsets | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:805–805](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L805-L805) | CReviewOffsetData.WithOffsets | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1070–1070](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1070-L1070) | CReviewOffsetData.WithOffsets | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1225–1225](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1225-L1225) | CReviewOffsetData.WithOffsets | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:814–814](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L814-L814) | CReviewOffsetData.WithOffsets | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:5918–5918](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L5918-L5918) | CReviewOffsetData.WithOffsets | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:8130–8130](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L8130-L8130) | CReviewOffsetData.WithOffsets | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:8161–8161](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L8161-L8161) | CReviewOffsetData.WithOffsets | False |
+| [Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs#L46-L46) | CReviewOffsetData.WithOffsets | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5396,7 +5396,7 @@ flowchart TD
 
 ### MethodDeclaration `ValidateCore` · L1238–1266
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1238–1266](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1238-L1266)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1238–1266](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1238-L1266)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5419,8 +5419,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1215–1215](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1215-L1215) | ValidateCore | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1223–1223](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1223-L1223) | ValidateCore | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1215–1215](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1215-L1215) | ValidateCore | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1223–1223](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1223-L1223) | ValidateCore | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5508,7 +5508,7 @@ flowchart TD
 
 ### MethodDeclaration `ApplyToParameters` · L1268–1284
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1268–1284](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1268-L1284)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1268–1284](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1268-L1284)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5528,11 +5528,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:1190–1190](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L1190-L1190) | CReviewOffsetData.ApplyToParameters | False |
-| [Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs#L52-L52) | CReviewOffsetData.ApplyToParameters | False |
-| [tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs#L20-L20) | CReviewOffsetData.ApplyToParameters | False |
-| [tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs#L22-L22) | CReviewOffsetData.ApplyToParameters | False |
-| [tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs#L23-L23) | CReviewOffsetData.ApplyToParameters | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:1190–1190](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L1190-L1190) | CReviewOffsetData.ApplyToParameters | False |
+| [Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs#L52-L52) | CReviewOffsetData.ApplyToParameters | False |
+| [tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs#L20-L20) | CReviewOffsetData.ApplyToParameters | False |
+| [tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs#L22-L22) | CReviewOffsetData.ApplyToParameters | False |
+| [tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs#L23-L23) | CReviewOffsetData.ApplyToParameters | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5579,7 +5579,7 @@ flowchart TD
 
 ### MethodDeclaration `HasMeasurementValue` · L1288–1301
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1288–1301](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1288-L1301)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1288–1301](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1288-L1301)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5606,20 +5606,20 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6043–6044](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6043-L6044) | CReviewOffsetData.HasMeasurementValue | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7536–7537](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7536-L7537) | CReviewOffsetData.HasMeasurementValue | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7920–7921](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7920-L7921) | CReviewOffsetData.HasMeasurementValue | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:8453–8454](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L8453-L8454) | CReviewOffsetData.HasMeasurementValue | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:3884–3884](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3884-L3884) | CReviewOffsetData.HasMeasurementValue | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:4524–4524](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L4524-L4524) | CReviewOffsetData.HasMeasurementValue | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:4545–4545](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L4545-L4545) | CReviewOffsetData.HasMeasurementValue | False |
-| [tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs#L20-L20) | CReviewOffsetData.HasMeasurementValue | False |
-| [tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs#L22-L22) | CReviewOffsetData.HasMeasurementValue | False |
-| [tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs#L23-L23) | CReviewOffsetData.HasMeasurementValue | False |
-| [tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs#L28-L28) | CReviewOffsetData.HasMeasurementValue | False |
-| [tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs#L29-L29) | CReviewOffsetData.HasMeasurementValue | False |
-| [tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs#L29-L29) | CReviewOffsetData.HasMeasurementValue | False |
-| [tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs#L30-L30) | CReviewOffsetData.HasMeasurementValue | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6043–6044](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6043-L6044) | CReviewOffsetData.HasMeasurementValue | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7536–7537](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7536-L7537) | CReviewOffsetData.HasMeasurementValue | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7920–7921](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7920-L7921) | CReviewOffsetData.HasMeasurementValue | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:8453–8454](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L8453-L8454) | CReviewOffsetData.HasMeasurementValue | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:3912–3912](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3912-L3912) | CReviewOffsetData.HasMeasurementValue | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:4552–4552](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L4552-L4552) | CReviewOffsetData.HasMeasurementValue | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:4573–4573](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L4573-L4573) | CReviewOffsetData.HasMeasurementValue | False |
+| [tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs#L20-L20) | CReviewOffsetData.HasMeasurementValue | False |
+| [tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs#L22-L22) | CReviewOffsetData.HasMeasurementValue | False |
+| [tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs#L23-L23) | CReviewOffsetData.HasMeasurementValue | False |
+| [tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs#L28-L28) | CReviewOffsetData.HasMeasurementValue | False |
+| [tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs#L29-L29) | CReviewOffsetData.HasMeasurementValue | False |
+| [tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs#L29-L29) | CReviewOffsetData.HasMeasurementValue | False |
+| [tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs#L30-L30) | CReviewOffsetData.HasMeasurementValue | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5665,7 +5665,7 @@ flowchart TD
 
 ### MethodDeclaration `IsDesignCoordinate` · L1303–1311
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1303–1311](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1303-L1311)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1303–1311](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1303-L1311)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5685,12 +5685,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:357–357](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L357-L357) | CReviewOffsetData.IsDesignCoordinate | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7944–7944](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7944-L7944) | CReviewOffsetData.IsDesignCoordinate | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:8452–8452](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L8452-L8452) | CReviewOffsetData.IsDesignCoordinate | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:4528–4528](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L4528-L4528) | CReviewOffsetData.IsDesignCoordinate | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:4547–4547](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L4547-L4547) | CReviewOffsetData.IsDesignCoordinate | False |
-| [tests/ManualInspection/BridgeWriterHarness/Program.cs:116–116](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BridgeWriterHarness/Program.cs#L116-L116) | CReviewOffsetData.IsDesignCoordinate | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:357–357](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L357-L357) | CReviewOffsetData.IsDesignCoordinate | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7944–7944](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7944-L7944) | CReviewOffsetData.IsDesignCoordinate | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:8452–8452](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L8452-L8452) | CReviewOffsetData.IsDesignCoordinate | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:4556–4556](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L4556-L4556) | CReviewOffsetData.IsDesignCoordinate | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:4575–4575](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L4575-L4575) | CReviewOffsetData.IsDesignCoordinate | False |
+| [tests/ManualInspection/BridgeWriterHarness/Program.cs:116–116](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BridgeWriterHarness/Program.cs#L116-L116) | CReviewOffsetData.IsDesignCoordinate | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5728,7 +5728,7 @@ flowchart TD
 
 ### MethodDeclaration `ToScanner` · L1313–1313
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1313–1313](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1313-L1313)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1313–1313](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1313-L1313)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5751,8 +5751,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6024–6024](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6024-L6024) | CReviewOffsetData.ToScanner | False |
-| [tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs#L31-L31) | CReviewOffsetData.ToScanner | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6024–6024](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6024-L6024) | CReviewOffsetData.ToScanner | False |
+| [tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs#L31-L31) | CReviewOffsetData.ToScanner | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5771,7 +5771,7 @@ flowchart TD
 
 ### MethodDeclaration `ToDesign` · L1314–1314
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1314–1314](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1314-L1314)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1314–1314](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1314-L1314)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5794,10 +5794,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7944–7944](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7944-L7944) | CReviewOffsetData.ToDesign | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:8452–8452](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L8452-L8452) | CReviewOffsetData.ToDesign | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:4529–4529](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L4529-L4529) | CReviewOffsetData.ToDesign | False |
-| [tests/ManualInspection/BridgeWriterHarness/Program.cs:116–116](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BridgeWriterHarness/Program.cs#L116-L116) | CReviewOffsetData.ToDesign | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7944–7944](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7944-L7944) | CReviewOffsetData.ToDesign | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:8452–8452](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L8452-L8452) | CReviewOffsetData.ToDesign | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:4557–4557](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L4557-L4557) | CReviewOffsetData.ToDesign | False |
+| [tests/ManualInspection/BridgeWriterHarness/Program.cs:116–116](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BridgeWriterHarness/Program.cs#L116-L116) | CReviewOffsetData.ToDesign | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5816,7 +5816,7 @@ flowchart TD
 
 ### PropertyDeclaration `FilePath` · L1319–1319
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1319–1319](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1319-L1319)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1319–1319](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1319-L1319)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5831,7 +5831,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_FilePath` · L1319–1319
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1319–1319](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1319-L1319)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1319–1319](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1319-L1319)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5846,7 +5846,7 @@ flowchart TD
 
 ### PropertyDeclaration `RowNumber` · L1320–1320
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1320–1320](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1320-L1320)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1320–1320](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1320-L1320)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5861,7 +5861,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_RowNumber` · L1320–1320
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1320–1320](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1320-L1320)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1320–1320](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1320-L1320)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5876,7 +5876,7 @@ flowchart TD
 
 ### ConstructorDeclaration `.ctor` · L1322–1326
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1322–1326](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1322-L1326)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1322–1326](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1322-L1326)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5897,13 +5897,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1249–1249](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1249-L1249) | new CReviewOffsetValidationException | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1252–1252](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1252-L1252) | new CReviewOffsetValidationException | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1254–1254](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1254-L1254) | new CReviewOffsetValidationException | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1256–1256](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1256-L1256) | new CReviewOffsetValidationException | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1258–1258](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1258-L1258) | new CReviewOffsetValidationException | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:979–979](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L979-L979) | new CReviewOffsetValidationException | False |
-| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:993–993](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L993-L993) | new CReviewOffsetValidationException | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1249–1249](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1249-L1249) | new CReviewOffsetValidationException | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1252–1252](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1252-L1252) | new CReviewOffsetValidationException | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1254–1254](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1254-L1254) | new CReviewOffsetValidationException | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1256–1256](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1256-L1256) | new CReviewOffsetValidationException | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1258–1258](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1258-L1258) | new CReviewOffsetValidationException | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:979–979](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L979-L979) | new CReviewOffsetValidationException | False |
+| [Drilling.File/ReviewOffset/CReviewOffsetFile.cs:993–993](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L993-L993) | new CReviewOffsetValidationException | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -5917,7 +5917,7 @@ flowchart TD
 
 ### MethodDeclaration `Apply` · L1331–1349
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1331–1349](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1331-L1349)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1331–1349](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1331-L1349)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5937,26 +5937,26 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L156-L156) | transform.Apply | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:204–204](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L204-L204) | preparedShot.ScannerTransform.Apply | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:205–205](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L205-L205) | preparedShot.ScannerTransform.Apply | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:206–206](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L206-L206) | preparedShot.ScannerTransform.Apply | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:207–207](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L207-L207) | preparedShot.ScannerTransform.Apply | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:210–210](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L210-L210) | preparedShot.ScannerTransform.Apply | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:212–212](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L212-L212) | preparedShot.ScannerTransform.Apply | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:217–217](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L217-L217) | preparedShot.ScannerTransform.Apply | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1385–1385](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1385-L1385) | Read(parameters, headNo).Apply | False |
-| [Drilling.Common/Review/CManualInspectionCoordinateBridge.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Review/CManualInspectionCoordinateBridge.cs#L32-L32) | CScannerAxisTransform.Read(parameters, headNo).Apply | False |
-| [Drilling.Common/Review/CReviewManager.cs:3730–3730](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Review/CReviewManager.cs#L3730-L3730) | scannerAxisTransform.Apply | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:939–939](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L939-L939) | CScannerAxisTransform.Read(common, head.HeadNo).Apply | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:1007–1007](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L1007-L1007) | transform.Apply | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1445–1445](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1445-L1445) | CScannerAxisTransform.Read(_parameters, Math.Max(1, head)).Apply | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7523–7523](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7523-L7523) | CScannerAxisTransform.Read(_parameters, shot.HeadNo).Apply | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7527–7527](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7527-L7527) | CScannerAxisTransform.Read(_parameters, shot.HeadNo).Apply | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:3777–3777](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3777-L3777) | scannerTransform.Apply | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:3778–3778](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3778-L3778) | scannerTransform.Apply | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:4195–4195](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L4195-L4195) | transform.Apply | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:4196–4196](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L4196-L4196) | transform.Apply | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L156-L156) | transform.Apply | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:204–204](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L204-L204) | preparedShot.ScannerTransform.Apply | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:205–205](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L205-L205) | preparedShot.ScannerTransform.Apply | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:206–206](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L206-L206) | preparedShot.ScannerTransform.Apply | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:207–207](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L207-L207) | preparedShot.ScannerTransform.Apply | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:210–210](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L210-L210) | preparedShot.ScannerTransform.Apply | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:212–212](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L212-L212) | preparedShot.ScannerTransform.Apply | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:217–217](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L217-L217) | preparedShot.ScannerTransform.Apply | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1385–1385](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1385-L1385) | Read(parameters, headNo).Apply | False |
+| [Drilling.Common/Review/CManualInspectionCoordinateBridge.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Review/CManualInspectionCoordinateBridge.cs#L32-L32) | CScannerAxisTransform.Read(parameters, headNo).Apply | False |
+| [Drilling.Common/Review/CReviewManager.cs:3730–3730](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Review/CReviewManager.cs#L3730-L3730) | scannerAxisTransform.Apply | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:939–939](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/Script/CAutomation1ScriptFile.cs#L939-L939) | CScannerAxisTransform.Read(common, head.HeadNo).Apply | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:1007–1007](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/Script/CAutomation1ScriptFile.cs#L1007-L1007) | transform.Apply | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1445–1445](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1445-L1445) | CScannerAxisTransform.Read(_parameters, Math.Max(1, head)).Apply | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7523–7523](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7523-L7523) | CScannerAxisTransform.Read(_parameters, shot.HeadNo).Apply | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7527–7527](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7527-L7527) | CScannerAxisTransform.Read(_parameters, shot.HeadNo).Apply | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:3805–3805](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3805-L3805) | scannerTransform.Apply | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:3806–3806](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3806-L3806) | scannerTransform.Apply | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:4223–4223](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L4223-L4223) | transform.Apply | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:4224–4224](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L4224-L4224) | transform.Apply | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -5987,7 +5987,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadStageDirection` · L1354–1354
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1354–1354](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1354-L1354)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1354–1354](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1354-L1354)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6006,17 +6006,17 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L110-L110) | CScannerAxisTransform.ReadStageDirection | False |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:251–251](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L251-L251) | CScannerAxisTransform.ReadStageDirection | False |
-| [Drilling.Common/Review/CAutoFineReviewCoordinator.cs:229–229](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L229-L229) | CScannerAxisTransform.ReadStageDirection | False |
-| [Drilling.Common/Review/CReviewMeasurementOffset.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Review/CReviewMeasurementOffset.cs#L18-L18) | CScannerAxisTransform.ReadStageDirection | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3993–3993](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3993-L3993) | CScannerAxisTransform.ReadStageDirection | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6426–6426](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6426-L6426) | CScannerAxisTransform.ReadStageDirection | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6522–6522](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6522-L6522) | CScannerAxisTransform.ReadStageDirection | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7737–7737](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7737-L7737) | CScannerAxisTransform.ReadStageDirection | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7773–7773](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7773-L7773) | CScannerAxisTransform.ReadStageDirection | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L96-L96) | CScannerAxisTransform.ReadStageDirection | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:6066–6066](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuReview.cs#L6066-L6066) | CScannerAxisTransform.ReadStageDirection | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L110-L110) | CScannerAxisTransform.ReadStageDirection | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:251–251](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L251-L251) | CScannerAxisTransform.ReadStageDirection | False |
+| [Drilling.Common/Review/CAutoFineReviewCoordinator.cs:229–229](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L229-L229) | CScannerAxisTransform.ReadStageDirection | False |
+| [Drilling.Common/Review/CReviewMeasurementOffset.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Review/CReviewMeasurementOffset.cs#L18-L18) | CScannerAxisTransform.ReadStageDirection | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3993–3993](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3993-L3993) | CScannerAxisTransform.ReadStageDirection | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6426–6426](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6426-L6426) | CScannerAxisTransform.ReadStageDirection | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6522–6522](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6522-L6522) | CScannerAxisTransform.ReadStageDirection | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7737–7737](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7737-L7737) | CScannerAxisTransform.ReadStageDirection | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7773–7773](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7773-L7773) | CScannerAxisTransform.ReadStageDirection | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L96-L96) | CScannerAxisTransform.ReadStageDirection | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:6066–6066](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuReview.cs#L6066-L6066) | CScannerAxisTransform.ReadStageDirection | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6034,7 +6034,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateDefault` · L1355–1358
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1355–1358](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1355-L1358)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1355–1358](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1355-L1358)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6053,8 +6053,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1363–1363](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1363-L1363) | CreateDefault | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1370–1370](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1370-L1370) | CreateDefault | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1363–1363](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1363-L1363) | CreateDefault | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1370–1370](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1370-L1370) | CreateDefault | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6073,7 +6073,7 @@ flowchart TD
 
 ### MethodDeclaration `Read` · L1360–1365
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1360–1365](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1360-L1365)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1360–1365](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1360-L1365)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6093,21 +6093,21 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:152–152](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L152-L152) | CScannerAxisTransform.Read | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L125-L125) | CScannerAxisTransform.Read | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1385–1385](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1385-L1385) | Read | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1395–1395](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1395-L1395) | Read | False |
-| [Drilling.Common/Review/CManualInspectionCoordinateBridge.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Review/CManualInspectionCoordinateBridge.cs#L32-L32) | CScannerAxisTransform.Read | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:939–939](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L939-L939) | CScannerAxisTransform.Read | False |
-| [Drilling.File/Script/CAutomation1ScriptFile.cs:982–982](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.File/Script/CAutomation1ScriptFile.cs#L982-L982) | CScannerAxisTransform.Read | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1445–1445](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1445-L1445) | CScannerAxisTransform.Read | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6033–6033](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6033-L6033) | CScannerAxisTransform.Read | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7504–7504](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7504-L7504) | CScannerAxisTransform.Read | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7523–7523](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7523-L7523) | CScannerAxisTransform.Read | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7527–7527](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7527-L7527) | CScannerAxisTransform.Read | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:3775–3775](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3775-L3775) | CScannerAxisTransform.Read | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:4158–4158](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L4158-L4158) | CScannerAxisTransform.Read | False |
-| [tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs#L32-L32) | CScannerAxisTransform.Read | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:152–152](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L152-L152) | CScannerAxisTransform.Read | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L125-L125) | CScannerAxisTransform.Read | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1385–1385](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1385-L1385) | Read | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1395–1395](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1395-L1395) | Read | False |
+| [Drilling.Common/Review/CManualInspectionCoordinateBridge.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Review/CManualInspectionCoordinateBridge.cs#L32-L32) | CScannerAxisTransform.Read | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:939–939](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/Script/CAutomation1ScriptFile.cs#L939-L939) | CScannerAxisTransform.Read | False |
+| [Drilling.File/Script/CAutomation1ScriptFile.cs:982–982](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.File/Script/CAutomation1ScriptFile.cs#L982-L982) | CScannerAxisTransform.Read | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1445–1445](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1445-L1445) | CScannerAxisTransform.Read | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6033–6033](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6033-L6033) | CScannerAxisTransform.Read | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7504–7504](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7504-L7504) | CScannerAxisTransform.Read | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7523–7523](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7523-L7523) | CScannerAxisTransform.Read | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7527–7527](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7527-L7527) | CScannerAxisTransform.Read | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:3803–3803](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3803-L3803) | CScannerAxisTransform.Read | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:4186–4186](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L4186-L4186) | CScannerAxisTransform.Read | False |
+| [tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs#L32-L32) | CScannerAxisTransform.Read | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6138,7 +6138,7 @@ flowchart TD
 
 ### MethodDeclaration `Read` · L1367–1372
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1367–1372](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1367-L1372)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1367–1372](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1367-L1372)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6158,8 +6158,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewManager.cs:479–479](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Review/CReviewManager.cs#L479-L479) | CScannerAxisTransform.Read | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:2431–2431](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L2431-L2431) | CScannerAxisTransform.Read | False |
+| [Drilling.Common/Review/CReviewManager.cs:479–479](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Review/CReviewManager.cs#L479-L479) | CScannerAxisTransform.Read | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:2431–2431](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L2431-L2431) | CScannerAxisTransform.Read | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6190,7 +6190,7 @@ flowchart TD
 
 ### MethodDeclaration `DesignOffsetToScanner` · L1374–1379
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1374–1379](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1374-L1379)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1374–1379](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1374-L1379)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6212,7 +6212,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:4295–4295](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L4295-L4295) | CScannerAxisTransform.DesignOffsetToScanner | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:4334–4334](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L4334-L4334) | CScannerAxisTransform.DesignOffsetToScanner | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6244,7 +6244,7 @@ flowchart TD
 
 ### MethodDeclaration `DesignOffsetToScanner` · L1381–1386
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1381–1386](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1381-L1386)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1381–1386](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1381-L1386)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6266,12 +6266,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1313–1313](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1313-L1313) | CScannerAxisTransform.DesignOffsetToScanner | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1378–1378](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1378-L1378) | DesignOffsetToScanner | False |
-| [Drilling.Common/Review/CManualInspectionCoordinateBridge.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Review/CManualInspectionCoordinateBridge.cs#L69-L69) | CScannerAxisTransform.DesignOffsetToScanner | False |
-| [Drilling.Common/Review/CManualInspectionCoordinateBridge.cs:75–77](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Review/CManualInspectionCoordinateBridge.cs#L75-L77) | CScannerAxisTransform.DesignOffsetToScanner | False |
-| [Drilling.UI/CRootView.cs:2009–2009](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2009-L2009) | CScannerAxisTransform.DesignOffsetToScanner | False |
-| [tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs#L44-L44) | CScannerAxisTransform.DesignOffsetToScanner | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1313–1313](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1313-L1313) | CScannerAxisTransform.DesignOffsetToScanner | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1378–1378](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1378-L1378) | DesignOffsetToScanner | False |
+| [Drilling.Common/Review/CManualInspectionCoordinateBridge.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Review/CManualInspectionCoordinateBridge.cs#L69-L69) | CScannerAxisTransform.DesignOffsetToScanner | False |
+| [Drilling.Common/Review/CManualInspectionCoordinateBridge.cs:75–77](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Review/CManualInspectionCoordinateBridge.cs#L75-L77) | CScannerAxisTransform.DesignOffsetToScanner | False |
+| [Drilling.UI/CRootView.cs:2009–2009](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2009-L2009) | CScannerAxisTransform.DesignOffsetToScanner | False |
+| [tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs#L44-L44) | CScannerAxisTransform.DesignOffsetToScanner | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6296,7 +6296,7 @@ flowchart TD
 
 ### MethodDeclaration `Format` · L1388–1391
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1388–1391](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1388-L1391)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1388–1391](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1388-L1391)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6315,9 +6315,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:2387–2387](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L2387-L2387) | CScannerAxisTransform.Format | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6033–6033](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6033-L6033) | CScannerAxisTransform.Format | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7504–7504](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7504-L7504) | CScannerAxisTransform.Format | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:2387–2387](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L2387-L2387) | CScannerAxisTransform.Format | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6033–6033](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6033-L6033) | CScannerAxisTransform.Format | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7504–7504](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7504-L7504) | CScannerAxisTransform.Format | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6340,7 +6340,7 @@ flowchart TD
 
 ### MethodDeclaration `ScannerOffsetToDesign` · L1393–1403
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1393–1403](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1393-L1403)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1393–1403](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1393-L1403)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6362,21 +6362,21 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1314–1314](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1314-L1314) | CScannerAxisTransform.ScannerOffsetToDesign | False |
-| [Drilling.Common/Review/CManualInspectionCoordinateBridge.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Review/CManualInspectionCoordinateBridge.cs#L33-L33) | CScannerAxisTransform.ScannerOffsetToDesign | False |
-| [Drilling.Common/Review/CManualInspectionCoordinateBridge.cs:67–68](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Review/CManualInspectionCoordinateBridge.cs#L67-L68) | CScannerAxisTransform.ScannerOffsetToDesign | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:2606–2606](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L2606-L2606) | CScannerAxisTransform.ScannerOffsetToDesign | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6021–6021](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6021-L6021) | CScannerAxisTransform.ScannerOffsetToDesign | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7510–7510](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7510-L7510) | CScannerAxisTransform.ScannerOffsetToDesign | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7514–7514](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7514-L7514) | CScannerAxisTransform.ScannerOffsetToDesign | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7531–7531](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7531-L7531) | CScannerAxisTransform.ScannerOffsetToDesign | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:3779–3783](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3779-L3783) | CScannerAxisTransform.ScannerOffsetToDesign | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:3784–3788](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3784-L3788) | CScannerAxisTransform.ScannerOffsetToDesign | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:3826–3830](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3826-L3830) | CScannerAxisTransform.ScannerOffsetToDesign | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:3831–3835](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3831-L3835) | CScannerAxisTransform.ScannerOffsetToDesign | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:4506–4506](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L4506-L4506) | CScannerAxisTransform.ScannerOffsetToDesign | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:4507–4507](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L4507-L4507) | CScannerAxisTransform.ScannerOffsetToDesign | False |
-| [tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L24-L24) | CScannerAxisTransform.ScannerOffsetToDesign | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1314–1314](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1314-L1314) | CScannerAxisTransform.ScannerOffsetToDesign | False |
+| [Drilling.Common/Review/CManualInspectionCoordinateBridge.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Review/CManualInspectionCoordinateBridge.cs#L33-L33) | CScannerAxisTransform.ScannerOffsetToDesign | False |
+| [Drilling.Common/Review/CManualInspectionCoordinateBridge.cs:67–68](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Review/CManualInspectionCoordinateBridge.cs#L67-L68) | CScannerAxisTransform.ScannerOffsetToDesign | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:2606–2606](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L2606-L2606) | CScannerAxisTransform.ScannerOffsetToDesign | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6021–6021](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6021-L6021) | CScannerAxisTransform.ScannerOffsetToDesign | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7510–7510](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7510-L7510) | CScannerAxisTransform.ScannerOffsetToDesign | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7514–7514](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7514-L7514) | CScannerAxisTransform.ScannerOffsetToDesign | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7531–7531](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7531-L7531) | CScannerAxisTransform.ScannerOffsetToDesign | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:3807–3811](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3807-L3811) | CScannerAxisTransform.ScannerOffsetToDesign | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:3812–3816](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3812-L3816) | CScannerAxisTransform.ScannerOffsetToDesign | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:3854–3858](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3854-L3858) | CScannerAxisTransform.ScannerOffsetToDesign | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:3859–3863](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3859-L3863) | CScannerAxisTransform.ScannerOffsetToDesign | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:4534–4534](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L4534-L4534) | CScannerAxisTransform.ScannerOffsetToDesign | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:4535–4535](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L4535-L4535) | CScannerAxisTransform.ScannerOffsetToDesign | False |
+| [tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L24-L24) | CScannerAxisTransform.ScannerOffsetToDesign | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6418,7 +6418,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadOnOff` · L1405–1408
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1405–1408](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1405-L1408)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1405–1408](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1405-L1408)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6439,9 +6439,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1364–1364](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1364-L1364) | ReadOnOff | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1364–1364](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1364-L1364) | ReadOnOff | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1364–1364](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1364-L1364) | ReadOnOff | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1364–1364](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1364-L1364) | ReadOnOff | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1364–1364](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1364-L1364) | ReadOnOff | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1364–1364](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1364-L1364) | ReadOnOff | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6463,7 +6463,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadOnOff` · L1410–1421
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1410–1421](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1410-L1421)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1410–1421](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1410-L1421)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6484,9 +6484,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1371–1371](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1371-L1371) | ReadOnOff | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1371–1371](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1371-L1371) | ReadOnOff | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1371–1371](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1371-L1371) | ReadOnOff | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1371–1371](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1371-L1371) | ReadOnOff | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1371–1371](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1371-L1371) | ReadOnOff | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1371–1371](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1371-L1371) | ReadOnOff | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6523,7 +6523,7 @@ flowchart TD
 
 ### MethodDeclaration `ParseOnOff` · L1423–1442
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1423–1442](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1423-L1442)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1423–1442](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1423-L1442)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6544,8 +6544,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1407–1407](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1407-L1407) | ParseOnOff | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1416–1416](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1416-L1416) | ParseOnOff | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1407–1407](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1407-L1407) | ParseOnOff | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1416–1416](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1416-L1416) | ParseOnOff | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6591,7 +6591,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatOnOff` · L1444–1447
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1444–1447](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1444-L1447)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1444–1447](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1444-L1447)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6610,9 +6610,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1390–1390](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1390-L1390) | FormatOnOff | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1390–1390](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1390-L1390) | FormatOnOff | False |
-| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1390–1390](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1390-L1390) | FormatOnOff | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1390–1390](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1390-L1390) | FormatOnOff | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1390–1390](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1390-L1390) | FormatOnOff | False |
+| [Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1390–1390](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1390-L1390) | FormatOnOff | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -6625,7 +6625,7 @@ flowchart TD
 
 ### PropertyDeclaration `AlignOffsetX` · L1483–1483
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1483–1483](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1483-L1483)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1483–1483](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1483-L1483)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6640,7 +6640,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_AlignOffsetX` · L1483–1483
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1483–1483](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1483-L1483)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1483–1483](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1483-L1483)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6655,7 +6655,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_AlignOffsetX` · L1483–1483
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1483–1483](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1483-L1483)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1483–1483](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1483-L1483)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6676,7 +6676,7 @@ flowchart TD
 
 ### PropertyDeclaration `AlignOffsetY` · L1484–1484
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1484–1484](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1484-L1484)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1484–1484](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1484-L1484)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6691,7 +6691,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_AlignOffsetY` · L1484–1484
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1484–1484](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1484-L1484)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1484–1484](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1484-L1484)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6706,7 +6706,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_AlignOffsetY` · L1484–1484
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1484–1484](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1484-L1484)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1484–1484](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1484-L1484)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6727,7 +6727,7 @@ flowchart TD
 
 ### PropertyDeclaration `AlignScannerOffsetX` · L1485–1485
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1485–1485](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1485-L1485)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1485–1485](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1485-L1485)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6742,7 +6742,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_AlignScannerOffsetX` · L1485–1485
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1485–1485](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1485-L1485)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1485–1485](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1485-L1485)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6757,7 +6757,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_AlignScannerOffsetX` · L1485–1485
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1485–1485](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1485-L1485)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1485–1485](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1485-L1485)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6778,7 +6778,7 @@ flowchart TD
 
 ### PropertyDeclaration `AlignScannerOffsetY` · L1486–1486
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1486–1486](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1486-L1486)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1486–1486](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1486-L1486)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6793,7 +6793,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_AlignScannerOffsetY` · L1486–1486
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1486–1486](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1486-L1486)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1486–1486](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1486-L1486)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6808,7 +6808,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_AlignScannerOffsetY` · L1486–1486
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1486–1486](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1486-L1486)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1486–1486](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1486-L1486)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6829,7 +6829,7 @@ flowchart TD
 
 ### PropertyDeclaration `ReviewOffsetIsDesign` · L1508–1508
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1508–1508](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1508-L1508)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1508–1508](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1508-L1508)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6844,7 +6844,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ReviewOffsetIsDesign` · L1508–1508
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1508–1508](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1508-L1508)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1508–1508](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1508-L1508)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6859,7 +6859,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_ReviewOffsetIsDesign` · L1508–1508
 
-[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1508–1508](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1508-L1508)
+[Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1508–1508](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1508-L1508)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

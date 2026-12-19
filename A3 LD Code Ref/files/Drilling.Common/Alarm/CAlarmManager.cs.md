@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
+| 원본 Commit | f5126ea4caf51660a4c20e40aceaacddb32e705d |
 | 원본 SHA256 | 40f73bbfd27b9793e35e66a18b6496228fd54fb49df82b3680dbd98cf0e0e520 |
 | 파일 분류 | code |
 | 원본 크기/행 | 37,499 bytes / 730 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -147,7 +147,7 @@
 
 ### FieldDeclaration `AxisPositionRangeCode` · L15–15
 
-[Drilling.Common/Alarm/CAlarmManager.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L15-L15)
+[Drilling.Common/Alarm/CAlarmManager.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L15-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -168,7 +168,7 @@
 
 ### FieldDeclaration `InterLockAlarmRules` · L16–25
 
-[Drilling.Common/Alarm/CAlarmManager.cs:16–25](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L16-L25)
+[Drilling.Common/Alarm/CAlarmManager.cs:16–25](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L16-L25)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -214,7 +214,7 @@
 
 ### FieldDeclaration `_definitionLock` · L26–26
 
-[Drilling.Common/Alarm/CAlarmManager.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L26-L26)
+[Drilling.Common/Alarm/CAlarmManager.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L26-L26)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -242,7 +242,7 @@
 
 ### FieldDeclaration `_definitionsInitialized` · L27–27
 
-[Drilling.Common/Alarm/CAlarmManager.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L27-L27)
+[Drilling.Common/Alarm/CAlarmManager.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L27-L27)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -257,7 +257,7 @@
 
 ### FieldDeclaration `_definitionInitializationRequested` · L28–28
 
-[Drilling.Common/Alarm/CAlarmManager.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L28-L28)
+[Drilling.Common/Alarm/CAlarmManager.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L28-L28)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -272,7 +272,7 @@
 
 ### FieldDeclaration `_definitionRetryTask` · L29–29
 
-[Drilling.Common/Alarm/CAlarmManager.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L29-L29)
+[Drilling.Common/Alarm/CAlarmManager.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L29-L29)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -287,7 +287,7 @@
 
 ### FieldDeclaration `_definitionFile` · L30–30
 
-[Drilling.Common/Alarm/CAlarmManager.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L30-L30)
+[Drilling.Common/Alarm/CAlarmManager.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L30-L30)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -302,7 +302,7 @@
 
 ### FieldDeclaration `_definitionRetriesRemaining` · L31–31
 
-[Drilling.Common/Alarm/CAlarmManager.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L31-L31)
+[Drilling.Common/Alarm/CAlarmManager.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L31-L31)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -317,7 +317,7 @@
 
 ### FieldDeclaration `_nextDefinitionRetryAt` · L32–32
 
-[Drilling.Common/Alarm/CAlarmManager.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L32-L32)
+[Drilling.Common/Alarm/CAlarmManager.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L32-L32)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -332,7 +332,7 @@
 
 ### FieldDeclaration `_definitions` · L33–33
 
-[Drilling.Common/Alarm/CAlarmManager.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L33-L33)
+[Drilling.Common/Alarm/CAlarmManager.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L33-L33)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -360,7 +360,7 @@
 
 ### FieldDeclaration `_currentLock` · L34–34
 
-[Drilling.Common/Alarm/CAlarmManager.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L34-L34)
+[Drilling.Common/Alarm/CAlarmManager.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L34-L34)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -388,7 +388,7 @@
 
 ### FieldDeclaration `_curAlarm` · L35–35
 
-[Drilling.Common/Alarm/CAlarmManager.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L35-L35)
+[Drilling.Common/Alarm/CAlarmManager.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L35-L35)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -409,7 +409,7 @@
 
 ### FieldDeclaration `_history` · L36–36
 
-[Drilling.Common/Alarm/CAlarmManager.cs:36–36](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L36-L36)
+[Drilling.Common/Alarm/CAlarmManager.cs:36–36](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L36-L36)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -424,7 +424,7 @@
 
 ### FieldDeclaration `_now` · L37–37
 
-[Drilling.Common/Alarm/CAlarmManager.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L37-L37)
+[Drilling.Common/Alarm/CAlarmManager.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L37-L37)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -439,7 +439,7 @@
 
 ### FieldDeclaration `_current` · L38–38
 
-[Drilling.Common/Alarm/CAlarmManager.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L38-L38)
+[Drilling.Common/Alarm/CAlarmManager.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L38-L38)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -467,7 +467,7 @@
 
 ### FieldDeclaration `_notificationError` · L39–39
 
-[Drilling.Common/Alarm/CAlarmManager.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L39-L39)
+[Drilling.Common/Alarm/CAlarmManager.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L39-L39)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -488,7 +488,7 @@
 
 ### EventFieldDeclaration `CurrentChanged` · L48–48
 
-[Drilling.Common/Alarm/CAlarmManager.cs:48–48](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L48-L48)
+[Drilling.Common/Alarm/CAlarmManager.cs:48–48](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L48-L48)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -516,7 +516,7 @@
 
 ### FieldDeclaration `HistoryQueueCapacity` · L49–49
 
-[Drilling.Common/Alarm/CAlarmManager.cs:49–49](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L49-L49)
+[Drilling.Common/Alarm/CAlarmManager.cs:49–49](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L49-L49)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -537,7 +537,7 @@
 
 ### FieldDeclaration `_historyQueueLock` · L50–50
 
-[Drilling.Common/Alarm/CAlarmManager.cs:50–50](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L50-L50)
+[Drilling.Common/Alarm/CAlarmManager.cs:50–50](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L50-L50)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -565,7 +565,7 @@
 
 ### FieldDeclaration `_historyQueue` · L51–51
 
-[Drilling.Common/Alarm/CAlarmManager.cs:51–51](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L51-L51)
+[Drilling.Common/Alarm/CAlarmManager.cs:51–51](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L51-L51)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -586,7 +586,7 @@
 
 ### FieldDeclaration `_historyTask` · L52–52
 
-[Drilling.Common/Alarm/CAlarmManager.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L52-L52)
+[Drilling.Common/Alarm/CAlarmManager.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L52-L52)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -601,7 +601,7 @@
 
 ### FieldDeclaration `_historyError` · L53–53
 
-[Drilling.Common/Alarm/CAlarmManager.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L53-L53)
+[Drilling.Common/Alarm/CAlarmManager.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L53-L53)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -622,7 +622,7 @@
 
 ### FieldDeclaration `_historyWriteStartedAt` · L54–54
 
-[Drilling.Common/Alarm/CAlarmManager.cs:54–54](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L54-L54)
+[Drilling.Common/Alarm/CAlarmManager.cs:54–54](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L54-L54)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -637,7 +637,7 @@
 
 ### FieldDeclaration `_monitoringLock` · L55–55
 
-[Drilling.Common/Alarm/CAlarmManager.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L55-L55)
+[Drilling.Common/Alarm/CAlarmManager.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L55-L55)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -665,7 +665,7 @@
 
 ### FieldDeclaration `_monitoringStop` · L56–56
 
-[Drilling.Common/Alarm/CAlarmManager.cs:56–56](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L56-L56)
+[Drilling.Common/Alarm/CAlarmManager.cs:56–56](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L56-L56)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -680,7 +680,7 @@
 
 ### FieldDeclaration `_monitoringTask` · L57–57
 
-[Drilling.Common/Alarm/CAlarmManager.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L57-L57)
+[Drilling.Common/Alarm/CAlarmManager.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L57-L57)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -695,7 +695,7 @@
 
 ### FieldDeclaration `_monitoringError` · L58–58
 
-[Drilling.Common/Alarm/CAlarmManager.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L58-L58)
+[Drilling.Common/Alarm/CAlarmManager.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L58-L58)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -716,7 +716,7 @@
 
 ### ConstructorDeclaration `.ctor` · L61–65
 
-[Drilling.Common/Alarm/CAlarmManager.cs:61–65](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L61-L65)
+[Drilling.Common/Alarm/CAlarmManager.cs:61–65](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L61-L65)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -736,7 +736,7 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CManager.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CManager.cs#L81-L81) | new CAlarmManager | False |
+| [Drilling.Common/Managers/CManager.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CManager.cs#L81-L81) | new CAlarmManager | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -749,7 +749,7 @@
 
 ### MethodDeclaration `Build` · L69–94
 
-[Drilling.Common/Alarm/CAlarmManager.cs:69–94](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L69-L94)
+[Drilling.Common/Alarm/CAlarmManager.cs:69–94](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L69-L94)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -769,8 +769,8 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Alarm/CAlarmManager.cs:460–460](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L460-L460) | Build | False |
-| [Drilling.Common/Alarm/CAlarmManager.cs:463–463](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L463-L463) | Build | False |
+| [Drilling.Common/Alarm/CAlarmManager.cs:460–460](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L460-L460) | Build | False |
+| [Drilling.Common/Alarm/CAlarmManager.cs:463–463](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L463-L463) | Build | False |
 
 호출하는 대상과 해석 범위:
 
@@ -828,7 +828,7 @@ flowchart TD
 
 ### LocalFunctionStatement `IsAlarmOn` · L73–76
 
-[Drilling.Common/Alarm/CAlarmManager.cs:73–76](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L73-L76)
+[Drilling.Common/Alarm/CAlarmManager.cs:73–76](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L73-L76)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -855,7 +855,7 @@ flowchart TD
 
 ### MethodDeclaration `AddInterLockAlarms` · L96–125
 
-[Drilling.Common/Alarm/CAlarmManager.cs:96–125](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L96-L125)
+[Drilling.Common/Alarm/CAlarmManager.cs:96–125](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L96-L125)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -875,7 +875,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Alarm/CAlarmManager.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L72-L72) | AddInterLockAlarms | False |
+| [Drilling.Common/Alarm/CAlarmManager.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L72-L72) | AddInterLockAlarms | False |
 
 호출하는 대상과 해석 범위:
 
@@ -935,7 +935,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L98–101
 
-[Drilling.Common/Alarm/CAlarmManager.cs:98–101](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L98-L101)
+[Drilling.Common/Alarm/CAlarmManager.cs:98–101](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L98-L101)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -962,7 +962,7 @@ flowchart TD
 
 ### MethodDeclaration `GetStationNameFromAxis` · L127–137
 
-[Drilling.Common/Alarm/CAlarmManager.cs:127–137](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L127-L137)
+[Drilling.Common/Alarm/CAlarmManager.cs:127–137](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L127-L137)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -981,7 +981,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Alarm/CAlarmManager.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L80-L80) | GetStationNameFromAxis | False |
+| [Drilling.Common/Alarm/CAlarmManager.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L80-L80) | GetStationNameFromAxis | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1022,7 +1022,7 @@ flowchart TD
 
 ### MethodDeclaration `GetDefinitionsSnapshot` · L141–141
 
-[Drilling.Common/Alarm/CAlarmManager.cs:141–141](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L141-L141)
+[Drilling.Common/Alarm/CAlarmManager.cs:141–141](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L141-L141)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1035,12 +1035,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Alarm/CAlarmManager.cs:194–194](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L194-L194) | GetDefinitionsSnapshot | False |
-| [Drilling.Common/Alarm/CAlarmManager.cs:243–243](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L243-L243) | GetDefinitionsSnapshot | False |
-| [Drilling.Common/Alarm/CAlarmManager.cs:251–251](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L251-L251) | GetDefinitionsSnapshot | False |
-| [Drilling.Common/Alarm/CAlarmManager.cs:257–257](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L257-L257) | GetDefinitionsSnapshot | False |
-| [Drilling.UI/Menu/Menus/CMenuAlarm.cs:166–166](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuAlarm.cs#L166-L166) | alarmManager.GetDefinitionsSnapshot | False |
-| [Drilling.UI/Menu/Menus/CMenuAlarm.cs:534–534](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuAlarm.cs#L534-L534) | _alarms.GetDefinitionsSnapshot | False |
+| [Drilling.Common/Alarm/CAlarmManager.cs:194–194](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L194-L194) | GetDefinitionsSnapshot | False |
+| [Drilling.Common/Alarm/CAlarmManager.cs:243–243](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L243-L243) | GetDefinitionsSnapshot | False |
+| [Drilling.Common/Alarm/CAlarmManager.cs:251–251](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L251-L251) | GetDefinitionsSnapshot | False |
+| [Drilling.Common/Alarm/CAlarmManager.cs:257–257](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L257-L257) | GetDefinitionsSnapshot | False |
+| [Drilling.UI/Menu/Menus/CMenuAlarm.cs:166–166](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuAlarm.cs#L166-L166) | alarmManager.GetDefinitionsSnapshot | False |
+| [Drilling.UI/Menu/Menus/CMenuAlarm.cs:534–534](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuAlarm.cs#L534-L534) | _alarms.GetDefinitionsSnapshot | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1058,7 +1058,7 @@ flowchart TD
 
 ### MethodDeclaration `InitializeDefinitions` · L142–155
 
-[Drilling.Common/Alarm/CAlarmManager.cs:142–155](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L142-L155)
+[Drilling.Common/Alarm/CAlarmManager.cs:142–155](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L142-L155)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1077,7 +1077,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CManager.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CManager.cs#L87-L87) | _alarmManager.InitializeDefinitions | False |
+| [Drilling.Common/Managers/CManager.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CManager.cs#L87-L87) | _alarmManager.InitializeDefinitions | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1116,7 +1116,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadDefinitionsLocked` · L157–190
 
-[Drilling.Common/Alarm/CAlarmManager.cs:157–190](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L157-L190)
+[Drilling.Common/Alarm/CAlarmManager.cs:157–190](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L157-L190)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1135,8 +1135,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Alarm/CAlarmManager.cs:152–152](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L152-L152) | LoadDefinitionsLocked | False |
-| [Drilling.Common/Alarm/CAlarmManager.cs:217–217](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L217-L217) | LoadDefinitionsLocked | False |
+| [Drilling.Common/Alarm/CAlarmManager.cs:152–152](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L152-L152) | LoadDefinitionsLocked | False |
+| [Drilling.Common/Alarm/CAlarmManager.cs:217–217](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L217-L217) | LoadDefinitionsLocked | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1232,7 +1232,7 @@ flowchart TD
 
 ### MethodDeclaration `RetryDefinitionInitialization` · L192–228
 
-[Drilling.Common/Alarm/CAlarmManager.cs:192–228](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L192-L228)
+[Drilling.Common/Alarm/CAlarmManager.cs:192–228](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L192-L228)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1245,7 +1245,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Alarm/CAlarmManager.cs:529–529](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L529-L529) | RetryDefinitionInitialization | False |
+| [Drilling.Common/Alarm/CAlarmManager.cs:529–529](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L529-L529) | RetryDefinitionInitialization | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1315,7 +1315,7 @@ flowchart TD
 
 ### MethodDeclaration `EnsureDefinitionsRequested` · L230–234
 
-[Drilling.Common/Alarm/CAlarmManager.cs:230–234](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L230-L234)
+[Drilling.Common/Alarm/CAlarmManager.cs:230–234](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L230-L234)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1328,9 +1328,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Alarm/CAlarmManager.cs:440–440](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L440-L440) | EnsureDefinitionsRequested | False |
-| [Drilling.Common/Alarm/CAlarmManager.cs:481–481](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L481-L481) | EnsureDefinitionsRequested | False |
-| [Drilling.Common/Managers/CManager.cs:269–269](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CManager.cs#L269-L269) | _alarmManager.EnsureDefinitionsRequested | False |
+| [Drilling.Common/Alarm/CAlarmManager.cs:440–440](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L440-L440) | EnsureDefinitionsRequested | False |
+| [Drilling.Common/Alarm/CAlarmManager.cs:481–481](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L481-L481) | EnsureDefinitionsRequested | False |
+| [Drilling.Common/Managers/CManager.cs:269–269](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CManager.cs#L269-L269) | _alarmManager.EnsureDefinitionsRequested | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1361,7 +1361,7 @@ flowchart TD
 
 ### PropertyDeclaration `NotificationError` · L236–236
 
-[Drilling.Common/Alarm/CAlarmManager.cs:236–236](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L236-L236)
+[Drilling.Common/Alarm/CAlarmManager.cs:236–236](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L236-L236)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1388,7 +1388,7 @@ flowchart TD
 
 ### PropertyDeclaration `CurAlarm` · L237–237
 
-[Drilling.Common/Alarm/CAlarmManager.cs:237–237](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L237-L237)
+[Drilling.Common/Alarm/CAlarmManager.cs:237–237](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L237-L237)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1415,7 +1415,7 @@ flowchart TD
 
 ### MethodDeclaration `GetCurrentSnapshot` · L239–239
 
-[Drilling.Common/Alarm/CAlarmManager.cs:239–239](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L239-L239)
+[Drilling.Common/Alarm/CAlarmManager.cs:239–239](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L239-L239)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1428,10 +1428,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Alarm/CAlarmManager.cs:237–237](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L237-L237) | GetCurrentSnapshot | False |
-| [Drilling.UI/CRootView.cs:3256–3256](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3256-L3256) | _alarmManager.GetCurrentSnapshot | False |
-| [Drilling.UI/Menu/Menus/CMenuAlarm.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuAlarm.cs#L39-L39) | alarmManager.GetCurrentSnapshot | False |
-| [Drilling.UI/Popup/CAlarmPopupDialog.xaml.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Popup/CAlarmPopupDialog.xaml.cs#L93-L93) | alarms.GetCurrentSnapshot | False |
+| [Drilling.Common/Alarm/CAlarmManager.cs:237–237](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L237-L237) | GetCurrentSnapshot | False |
+| [Drilling.UI/CRootView.cs:3256–3256](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3256-L3256) | _alarmManager.GetCurrentSnapshot | False |
+| [Drilling.UI/Menu/Menus/CMenuAlarm.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuAlarm.cs#L39-L39) | alarmManager.GetCurrentSnapshot | False |
+| [Drilling.UI/Popup/CAlarmPopupDialog.xaml.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Popup/CAlarmPopupDialog.xaml.cs#L93-L93) | alarms.GetCurrentSnapshot | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1449,7 +1449,7 @@ flowchart TD
 
 ### MethodDeclaration `SetSequenceFailure` · L240–247
 
-[Drilling.Common/Alarm/CAlarmManager.cs:240–247](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L240-L247)
+[Drilling.Common/Alarm/CAlarmManager.cs:240–247](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L240-L247)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1494,7 +1494,7 @@ flowchart TD
 
 ### MethodDeclaration `SetAlarm` · L249–253
 
-[Drilling.Common/Alarm/CAlarmManager.cs:249–253](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L249-L253)
+[Drilling.Common/Alarm/CAlarmManager.cs:249–253](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L249-L253)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1513,7 +1513,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Alarm/CAlarmManager.cs:661–661](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L661-L661) | alarms.SetAlarm | False |
+| [Drilling.Common/Alarm/CAlarmManager.cs:661–661](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L661-L661) | alarms.SetAlarm | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1543,7 +1543,7 @@ flowchart TD
 
 ### MethodDeclaration `SetAlarm` · L255–259
 
-[Drilling.Common/Alarm/CAlarmManager.cs:255–259](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L255-L259)
+[Drilling.Common/Alarm/CAlarmManager.cs:255–259](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L255-L259)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1562,10 +1562,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Alarm/CAlarmManager.cs:246–246](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L246-L246) | SetAlarm | False |
-| [Drilling.Common/Managers/CManager.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CManager.cs#L102-L102) | _alarmManager.SetAlarm | False |
-| [Drilling.Common/Managers/CManager.cs:148–148](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CManager.cs#L148-L148) | _alarmManager.SetAlarm | False |
-| [Drilling.UI/CRootView.cs:3309–3309](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3309-L3309) | _alarmManager.SetAlarm | False |
+| [Drilling.Common/Alarm/CAlarmManager.cs:246–246](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L246-L246) | SetAlarm | False |
+| [Drilling.Common/Managers/CManager.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CManager.cs#L102-L102) | _alarmManager.SetAlarm | False |
+| [Drilling.Common/Managers/CManager.cs:148–148](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CManager.cs#L148-L148) | _alarmManager.SetAlarm | False |
+| [Drilling.UI/CRootView.cs:3309–3309](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3309-L3309) | _alarmManager.SetAlarm | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1597,7 +1597,7 @@ flowchart TD
 
 ### MethodDeclaration `SetAlarm` · L261–261
 
-[Drilling.Common/Alarm/CAlarmManager.cs:261–261](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L261-L261)
+[Drilling.Common/Alarm/CAlarmManager.cs:261–261](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L261-L261)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1616,8 +1616,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Alarm/CAlarmManager.cs:252–252](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L252-L252) | SetAlarm | False |
-| [Drilling.Common/Alarm/CAlarmManager.cs:258–258](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L258-L258) | SetAlarm | False |
+| [Drilling.Common/Alarm/CAlarmManager.cs:252–252](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L252-L252) | SetAlarm | False |
+| [Drilling.Common/Alarm/CAlarmManager.cs:258–258](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L258-L258) | SetAlarm | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1643,7 +1643,7 @@ flowchart TD
 
 ### MethodDeclaration `AddCurrent` · L262–291
 
-[Drilling.Common/Alarm/CAlarmManager.cs:262–291](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L262-L291)
+[Drilling.Common/Alarm/CAlarmManager.cs:262–291](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L262-L291)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1662,8 +1662,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Alarm/CAlarmManager.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L90-L90) | AddCurrent | False |
-| [Drilling.Common/Alarm/CAlarmManager.cs:261–261](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L261-L261) | AddCurrent | False |
+| [Drilling.Common/Alarm/CAlarmManager.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L90-L90) | AddCurrent | False |
+| [Drilling.Common/Alarm/CAlarmManager.cs:261–261](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L261-L261) | AddCurrent | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1723,7 +1723,7 @@ flowchart TD
 
 ### MethodDeclaration `Reset` · L293–304
 
-[Drilling.Common/Alarm/CAlarmManager.cs:293–304](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L293-L304)
+[Drilling.Common/Alarm/CAlarmManager.cs:293–304](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L293-L304)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1736,7 +1736,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuAlarm.cs:133–133](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuAlarm.cs#L133-L133) | alarmManager.Reset | False |
+| [Drilling.UI/Menu/Menus/CMenuAlarm.cs:133–133](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuAlarm.cs#L133-L133) | alarmManager.Reset | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1772,7 +1772,7 @@ flowchart TD
 
 ### MethodDeclaration `NotifyCurrentChanged` · L306–328
 
-[Drilling.Common/Alarm/CAlarmManager.cs:306–328](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L306-L328)
+[Drilling.Common/Alarm/CAlarmManager.cs:306–328](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L306-L328)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1785,9 +1785,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Alarm/CAlarmManager.cs:289–289](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L289-L289) | NotifyCurrentChanged | False |
-| [Drilling.Common/Alarm/CAlarmManager.cs:303–303](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L303-L303) | NotifyCurrentChanged | False |
-| [Drilling.Common/Alarm/CAlarmManager.cs:394–394](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L394-L394) | NotifyCurrentChanged | False |
+| [Drilling.Common/Alarm/CAlarmManager.cs:289–289](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L289-L289) | NotifyCurrentChanged | False |
+| [Drilling.Common/Alarm/CAlarmManager.cs:303–303](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L303-L303) | NotifyCurrentChanged | False |
+| [Drilling.Common/Alarm/CAlarmManager.cs:394–394](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L394-L394) | NotifyCurrentChanged | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1838,7 +1838,7 @@ flowchart TD
 
 ### MethodDeclaration `PublishCurrent` · L330–334
 
-[Drilling.Common/Alarm/CAlarmManager.cs:330–334](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L330-L334)
+[Drilling.Common/Alarm/CAlarmManager.cs:330–334](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L330-L334)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1858,11 +1858,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Alarm/CAlarmManager.cs:269–269](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L269-L269) | PublishCurrent | False |
-| [Drilling.Common/Alarm/CAlarmManager.cs:275–275](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L275-L275) | PublishCurrent | False |
-| [Drilling.Common/Alarm/CAlarmManager.cs:285–285](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L285-L285) | PublishCurrent | False |
-| [Drilling.Common/Alarm/CAlarmManager.cs:300–300](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L300-L300) | PublishCurrent | False |
-| [Drilling.Common/Alarm/CAlarmManager.cs:391–391](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L391-L391) | PublishCurrent | False |
+| [Drilling.Common/Alarm/CAlarmManager.cs:269–269](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L269-L269) | PublishCurrent | False |
+| [Drilling.Common/Alarm/CAlarmManager.cs:275–275](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L275-L275) | PublishCurrent | False |
+| [Drilling.Common/Alarm/CAlarmManager.cs:285–285](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L285-L285) | PublishCurrent | False |
+| [Drilling.Common/Alarm/CAlarmManager.cs:300–300](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L300-L300) | PublishCurrent | False |
+| [Drilling.Common/Alarm/CAlarmManager.cs:391–391](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L391-L391) | PublishCurrent | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1894,7 +1894,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadHistory` · L336–336
 
-[Drilling.Common/Alarm/CAlarmManager.cs:336–336](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L336-L336)
+[Drilling.Common/Alarm/CAlarmManager.cs:336–336](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L336-L336)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1931,7 +1931,7 @@ flowchart TD
 
 ### PropertyDeclaration `HistoryStorageError` · L337–347
 
-[Drilling.Common/Alarm/CAlarmManager.cs:337–347](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L337-L347)
+[Drilling.Common/Alarm/CAlarmManager.cs:337–347](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L337-L347)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1946,7 +1946,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_HistoryStorageError` · L339–346
 
-[Drilling.Common/Alarm/CAlarmManager.cs:339–346](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L339-L346)
+[Drilling.Common/Alarm/CAlarmManager.cs:339–346](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L339-L346)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1994,7 +1994,7 @@ flowchart TD
 
 ### MethodDeclaration `QueueHistory` · L350–363
 
-[Drilling.Common/Alarm/CAlarmManager.cs:350–363](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L350-L363)
+[Drilling.Common/Alarm/CAlarmManager.cs:350–363](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L350-L363)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2013,7 +2013,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Alarm/CAlarmManager.cs:271–271](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L271-L271) | QueueHistory | False |
+| [Drilling.Common/Alarm/CAlarmManager.cs:271–271](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L271-L271) | QueueHistory | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2053,7 +2053,7 @@ flowchart TD
 
 ### MethodDeclaration `WriteQueuedHistory` · L365–402
 
-[Drilling.Common/Alarm/CAlarmManager.cs:365–402](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L365-L402)
+[Drilling.Common/Alarm/CAlarmManager.cs:365–402](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L365-L402)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2125,7 +2125,7 @@ flowchart TD
 
 ### MethodDeclaration `FlushHistoryAsync` · L405–411
 
-[Drilling.Common/Alarm/CAlarmManager.cs:405–411](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L405-L411)
+[Drilling.Common/Alarm/CAlarmManager.cs:405–411](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L405-L411)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2150,7 +2150,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CManager.cs:233–233](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CManager.cs#L233-L233) | _alarmManager.FlushHistoryAsync | False |
+| [Drilling.Common/Managers/CManager.cs:233–233](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CManager.cs#L233-L233) | _alarmManager.FlushHistoryAsync | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2181,7 +2181,7 @@ flowchart TD
 
 ### PropertyDeclaration `MonitoringError` · L415–423
 
-[Drilling.Common/Alarm/CAlarmManager.cs:415–423](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L415-L423)
+[Drilling.Common/Alarm/CAlarmManager.cs:415–423](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L415-L423)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2196,7 +2196,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_MonitoringError` · L417–422
 
-[Drilling.Common/Alarm/CAlarmManager.cs:417–422](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L417-L422)
+[Drilling.Common/Alarm/CAlarmManager.cs:417–422](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L417-L422)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2234,7 +2234,7 @@ flowchart TD
 
 ### MethodDeclaration `StartMonitoring` · L432–466
 
-[Drilling.Common/Alarm/CAlarmManager.cs:432–466](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L432-L466)
+[Drilling.Common/Alarm/CAlarmManager.cs:432–466](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L432-L466)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2269,7 +2269,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CManager.cs:271–271](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CManager.cs#L271-L271) | _alarmManager.StartMonitoring | False |
+| [Drilling.Common/Managers/CManager.cs:271–271](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CManager.cs#L271-L271) | _alarmManager.StartMonitoring | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2337,7 +2337,7 @@ flowchart TD
 
 ### MethodDeclaration `StartMonitoring` · L469–477
 
-[Drilling.Common/Alarm/CAlarmManager.cs:469–477](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L469-L477)
+[Drilling.Common/Alarm/CAlarmManager.cs:469–477](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L469-L477)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2381,7 +2381,7 @@ flowchart TD
 
 ### MethodDeclaration `StartMonitoringChecks` · L479–493
 
-[Drilling.Common/Alarm/CAlarmManager.cs:479–493](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L479-L493)
+[Drilling.Common/Alarm/CAlarmManager.cs:479–493](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L479-L493)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2402,8 +2402,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Alarm/CAlarmManager.cs:443–465](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L443-L465) | StartMonitoringChecks | False |
-| [Drilling.Common/Alarm/CAlarmManager.cs:472–476](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L472-L476) | StartMonitoringChecks | False |
+| [Drilling.Common/Alarm/CAlarmManager.cs:443–465](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L443-L465) | StartMonitoringChecks | False |
+| [Drilling.Common/Alarm/CAlarmManager.cs:472–476](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L472-L476) | StartMonitoringChecks | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2457,7 +2457,7 @@ flowchart TD
 
 ### MethodDeclaration `StopMonitoringAsync` · L495–517
 
-[Drilling.Common/Alarm/CAlarmManager.cs:495–517](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L495-L517)
+[Drilling.Common/Alarm/CAlarmManager.cs:495–517](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L495-L517)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2470,7 +2470,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CManager.cs:279–279](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Managers/CManager.cs#L279-L279) | _alarmManager.StopMonitoringAsync | False |
+| [Drilling.Common/Managers/CManager.cs:279–279](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Managers/CManager.cs#L279-L279) | _alarmManager.StopMonitoringAsync | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2522,7 +2522,7 @@ flowchart TD
 
 ### MethodDeclaration `Monitor` · L519–596
 
-[Drilling.Common/Alarm/CAlarmManager.cs:519–596](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L519-L596)
+[Drilling.Common/Alarm/CAlarmManager.cs:519–596](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L519-L596)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2544,7 +2544,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Alarm/CAlarmManager.cs:491–491](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L491-L491) | Monitor | False |
+| [Drilling.Common/Alarm/CAlarmManager.cs:491–491](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L491-L491) | Monitor | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2678,7 +2678,7 @@ flowchart TD
 
 ### MethodDeclaration `Load` · L603–603
 
-[Drilling.Common/Alarm/CAlarmManager.cs:603–603](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L603-L603)
+[Drilling.Common/Alarm/CAlarmManager.cs:603–603](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L603-L603)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2691,13 +2691,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Alarm/CAlarmManager.cs:163–163](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L163-L163) | file.Load | False |
+| [Drilling.Common/Alarm/CAlarmManager.cs:163–163](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L163-L163) | file.Load | False |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
 ### EnumMemberDeclaration `Info` · L609–609
 
-[Drilling.Common/Alarm/CAlarmManager.cs:609–609](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L609-L609)
+[Drilling.Common/Alarm/CAlarmManager.cs:609–609](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L609-L609)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2712,7 +2712,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Warning` · L610–610
 
-[Drilling.Common/Alarm/CAlarmManager.cs:610–610](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L610-L610)
+[Drilling.Common/Alarm/CAlarmManager.cs:610–610](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L610-L610)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2727,7 +2727,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Critical` · L611–611
 
-[Drilling.Common/Alarm/CAlarmManager.cs:611–611](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L611-L611)
+[Drilling.Common/Alarm/CAlarmManager.cs:611–611](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L611-L611)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2742,7 +2742,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Clear` · L616–616
 
-[Drilling.Common/Alarm/CAlarmManager.cs:616–616](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L616-L616)
+[Drilling.Common/Alarm/CAlarmManager.cs:616–616](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L616-L616)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2757,7 +2757,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Occur` · L617–617
 
-[Drilling.Common/Alarm/CAlarmManager.cs:617–617](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L617-L617)
+[Drilling.Common/Alarm/CAlarmManager.cs:617–617](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L617-L617)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2772,7 +2772,7 @@ flowchart TD
 
 ### PropertyDeclaration `Id` · L622–622
 
-[Drilling.Common/Alarm/CAlarmManager.cs:622–622](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L622-L622)
+[Drilling.Common/Alarm/CAlarmManager.cs:622–622](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L622-L622)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2787,7 +2787,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Id` · L622–622
 
-[Drilling.Common/Alarm/CAlarmManager.cs:622–622](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L622-L622)
+[Drilling.Common/Alarm/CAlarmManager.cs:622–622](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L622-L622)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2802,7 +2802,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_Id` · L622–622
 
-[Drilling.Common/Alarm/CAlarmManager.cs:622–622](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L622-L622)
+[Drilling.Common/Alarm/CAlarmManager.cs:622–622](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L622-L622)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2823,7 +2823,7 @@ flowchart TD
 
 ### PropertyDeclaration `Group` · L623–623
 
-[Drilling.Common/Alarm/CAlarmManager.cs:623–623](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L623-L623)
+[Drilling.Common/Alarm/CAlarmManager.cs:623–623](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L623-L623)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2838,7 +2838,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Group` · L623–623
 
-[Drilling.Common/Alarm/CAlarmManager.cs:623–623](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L623-L623)
+[Drilling.Common/Alarm/CAlarmManager.cs:623–623](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L623-L623)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2853,7 +2853,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_Group` · L623–623
 
-[Drilling.Common/Alarm/CAlarmManager.cs:623–623](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L623-L623)
+[Drilling.Common/Alarm/CAlarmManager.cs:623–623](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L623-L623)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2874,7 +2874,7 @@ flowchart TD
 
 ### PropertyDeclaration `CimAddress` · L624–624
 
-[Drilling.Common/Alarm/CAlarmManager.cs:624–624](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L624-L624)
+[Drilling.Common/Alarm/CAlarmManager.cs:624–624](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L624-L624)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2889,7 +2889,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_CimAddress` · L624–624
 
-[Drilling.Common/Alarm/CAlarmManager.cs:624–624](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L624-L624)
+[Drilling.Common/Alarm/CAlarmManager.cs:624–624](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L624-L624)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2904,7 +2904,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_CimAddress` · L624–624
 
-[Drilling.Common/Alarm/CAlarmManager.cs:624–624](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L624-L624)
+[Drilling.Common/Alarm/CAlarmManager.cs:624–624](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L624-L624)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2925,7 +2925,7 @@ flowchart TD
 
 ### MethodDeclaration `Check` · L631–663
 
-[Drilling.Common/Alarm/CAlarmManager.cs:631–663](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L631-L663)
+[Drilling.Common/Alarm/CAlarmManager.cs:631–663](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L631-L663)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2938,7 +2938,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Alarm/CAlarmManager.cs:446–446](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L446-L446) | temperatures.Check | False |
+| [Drilling.Common/Alarm/CAlarmManager.cs:446–446](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L446-L446) | temperatures.Check | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3032,7 +3032,7 @@ flowchart TD
 
 ### FieldDeclaration `_reported` · L669–669
 
-[Drilling.Common/Alarm/CAlarmManager.cs:669–669](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L669-L669)
+[Drilling.Common/Alarm/CAlarmManager.cs:669–669](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L669-L669)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3047,7 +3047,7 @@ flowchart TD
 
 ### ConstructorDeclaration `.ctor` · L670–672
 
-[Drilling.Common/Alarm/CAlarmManager.cs:670–672](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L670-L672)
+[Drilling.Common/Alarm/CAlarmManager.cs:670–672](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L670-L672)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3069,9 +3069,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Alarm/CAlarmManager.cs:700–700](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L700-L700) | new | False |
-| [Drilling.Common/Alarm/CAlarmManager.cs:702–702](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L702-L702) | new | False |
-| [Drilling.Common/Alarm/CAlarmManager.cs:703–703](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L703-L703) | new | False |
+| [Drilling.Common/Alarm/CAlarmManager.cs:700–700](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L700-L700) | new | False |
+| [Drilling.Common/Alarm/CAlarmManager.cs:702–702](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L702-L702) | new | False |
+| [Drilling.Common/Alarm/CAlarmManager.cs:703–703](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L703-L703) | new | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -3085,7 +3085,7 @@ flowchart TD
 
 ### PropertyDeclaration `Scenario` · L673–673
 
-[Drilling.Common/Alarm/CAlarmManager.cs:673–673](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L673-L673)
+[Drilling.Common/Alarm/CAlarmManager.cs:673–673](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L673-L673)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3100,7 +3100,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Scenario` · L673–673
 
-[Drilling.Common/Alarm/CAlarmManager.cs:673–673](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L673-L673)
+[Drilling.Common/Alarm/CAlarmManager.cs:673–673](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L673-L673)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3115,7 +3115,7 @@ flowchart TD
 
 ### PropertyDeclaration `Subject` · L674–674
 
-[Drilling.Common/Alarm/CAlarmManager.cs:674–674](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L674-L674)
+[Drilling.Common/Alarm/CAlarmManager.cs:674–674](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L674-L674)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3130,7 +3130,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Subject` · L674–674
 
-[Drilling.Common/Alarm/CAlarmManager.cs:674–674](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L674-L674)
+[Drilling.Common/Alarm/CAlarmManager.cs:674–674](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L674-L674)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3145,7 +3145,7 @@ flowchart TD
 
 ### PropertyDeclaration `Kind` · L675–675
 
-[Drilling.Common/Alarm/CAlarmManager.cs:675–675](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L675-L675)
+[Drilling.Common/Alarm/CAlarmManager.cs:675–675](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L675-L675)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3160,7 +3160,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Kind` · L675–675
 
-[Drilling.Common/Alarm/CAlarmManager.cs:675–675](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L675-L675)
+[Drilling.Common/Alarm/CAlarmManager.cs:675–675](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L675-L675)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3175,7 +3175,7 @@ flowchart TD
 
 ### PropertyDeclaration `AlarmId` · L676–676
 
-[Drilling.Common/Alarm/CAlarmManager.cs:676–676](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L676-L676)
+[Drilling.Common/Alarm/CAlarmManager.cs:676–676](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L676-L676)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3196,7 +3196,7 @@ flowchart TD
 
 ### MethodDeclaration `ActionScenario` · L677–683
 
-[Drilling.Common/Alarm/CAlarmManager.cs:677–683](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L677-L683)
+[Drilling.Common/Alarm/CAlarmManager.cs:677–683](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L677-L683)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3215,7 +3215,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Alarm/CAlarmManager.cs:700–700](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L700-L700) | ActionScenario | False |
+| [Drilling.Common/Alarm/CAlarmManager.cs:700–700](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L700-L700) | ActionScenario | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3252,7 +3252,7 @@ flowchart TD
 
 ### MethodDeclaration `SignalScenario` · L684–695
 
-[Drilling.Common/Alarm/CAlarmManager.cs:684–695](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L684-L695)
+[Drilling.Common/Alarm/CAlarmManager.cs:684–695](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L684-L695)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3272,7 +3272,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Alarm/CAlarmManager.cs:702–702](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L702-L702) | SignalScenario | False |
+| [Drilling.Common/Alarm/CAlarmManager.cs:702–702](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L702-L702) | SignalScenario | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3354,7 +3354,7 @@ flowchart TD
 
 ### MethodDeclaration `Existing` · L696–698
 
-[Drilling.Common/Alarm/CAlarmManager.cs:696–698](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L696-L698)
+[Drilling.Common/Alarm/CAlarmManager.cs:696–698](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L696-L698)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3373,10 +3373,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Alarm/CAlarmManager.cs:698–698](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L698-L698) | Existing | False |
-| [Drilling.Common/Alarm/CAlarmManager.cs:699–699](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L699-L699) | Existing | False |
-| [Drilling.Common/Alarm/CAlarmManager.cs:701–701](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L701-L701) | Existing | False |
-| [Drilling.Common/Alarm/CAlarmManager.cs:703–703](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L703-L703) | Existing | False |
+| [Drilling.Common/Alarm/CAlarmManager.cs:698–698](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L698-L698) | Existing | False |
+| [Drilling.Common/Alarm/CAlarmManager.cs:699–699](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L699-L699) | Existing | False |
+| [Drilling.Common/Alarm/CAlarmManager.cs:701–701](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L701-L701) | Existing | False |
+| [Drilling.Common/Alarm/CAlarmManager.cs:703–703](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L703-L703) | Existing | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3401,7 +3401,7 @@ flowchart TD
 
 ### MethodDeclaration `Action` · L699–700
 
-[Drilling.Common/Alarm/CAlarmManager.cs:699–700](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L699-L700)
+[Drilling.Common/Alarm/CAlarmManager.cs:699–700](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L699-L700)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3421,15 +3421,15 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStageReviewSequences.cs:470–470](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStageReviewSequences.cs#L470-L470) | CSequenceFailureException.Action | False |
-| [Drilling.Common/Station/CStageReviewSequences.cs:619–619](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStageReviewSequences.cs#L619-L619) | CSequenceFailureException.Action | False |
-| [Drilling.Common/Station/CStageReviewSequences.cs:725–725](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStageReviewSequences.cs#L725-L725) | CSequenceFailureException.Action | False |
-| [Drilling.Common/Station/CStageReviewSequences.cs:828–828](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStageReviewSequences.cs#L828-L828) | CSequenceFailureException.Action | False |
-| [Drilling.Common/Station/CStationProcess.cs:5442–5442](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStationProcess.cs#L5442-L5442) | CSequenceFailureException.Action | False |
-| [Drilling.Common/Station/CStationProcess.cs:5457–5457](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStationProcess.cs#L5457-L5457) | CSequenceFailureException.Action | False |
-| [Drilling.Common/Station/CStationProcess.cs:5518–5518](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStationProcess.cs#L5518-L5518) | CSequenceFailureException.Action | False |
-| [Drilling.Common/Station/CStationProcess.cs:5600–5600](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStationProcess.cs#L5600-L5600) | CSequenceFailureException.Action | False |
-| [Drilling.Common/Station/CStationProcess.cs:6451–6451](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStationProcess.cs#L6451-L6451) | CSequenceFailureException.Action | False |
+| [Drilling.Common/Station/CStageReviewSequences.cs:470–470](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Station/CStageReviewSequences.cs#L470-L470) | CSequenceFailureException.Action | False |
+| [Drilling.Common/Station/CStageReviewSequences.cs:619–619](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Station/CStageReviewSequences.cs#L619-L619) | CSequenceFailureException.Action | False |
+| [Drilling.Common/Station/CStageReviewSequences.cs:725–725](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Station/CStageReviewSequences.cs#L725-L725) | CSequenceFailureException.Action | False |
+| [Drilling.Common/Station/CStageReviewSequences.cs:828–828](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Station/CStageReviewSequences.cs#L828-L828) | CSequenceFailureException.Action | False |
+| [Drilling.Common/Station/CStationProcess.cs:5442–5442](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Station/CStationProcess.cs#L5442-L5442) | CSequenceFailureException.Action | False |
+| [Drilling.Common/Station/CStationProcess.cs:5457–5457](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Station/CStationProcess.cs#L5457-L5457) | CSequenceFailureException.Action | False |
+| [Drilling.Common/Station/CStationProcess.cs:5518–5518](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Station/CStationProcess.cs#L5518-L5518) | CSequenceFailureException.Action | False |
+| [Drilling.Common/Station/CStationProcess.cs:5600–5600](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Station/CStationProcess.cs#L5600-L5600) | CSequenceFailureException.Action | False |
+| [Drilling.Common/Station/CStationProcess.cs:6451–6451](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Station/CStationProcess.cs#L6451-L6451) | CSequenceFailureException.Action | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3454,7 +3454,7 @@ flowchart TD
 
 ### MethodDeclaration `Signal` · L701–702
 
-[Drilling.Common/Alarm/CAlarmManager.cs:701–702](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L701-L702)
+[Drilling.Common/Alarm/CAlarmManager.cs:701–702](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L701-L702)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3476,16 +3476,16 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Alarm/CAlarmManager.cs:700–700](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L700-L700) | Signal | False |
-| [Drilling.Common/Station/CStageReviewSequences.cs:358–358](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStageReviewSequences.cs#L358-L358) | CSequenceFailureException.Signal | False |
-| [Drilling.Common/Station/CStageReviewSequences.cs:365–365](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStageReviewSequences.cs#L365-L365) | CSequenceFailureException.Signal | False |
-| [Drilling.Common/Station/CStageReviewSequences.cs:453–453](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStageReviewSequences.cs#L453-L453) | CSequenceFailureException.Signal | False |
-| [Drilling.Common/Station/CStationProcess.cs:5477–5477](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStationProcess.cs#L5477-L5477) | CSequenceFailureException.Signal | False |
-| [Drilling.Common/Station/CStationProcess.cs:5507–5507](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStationProcess.cs#L5507-L5507) | CSequenceFailureException.Signal | False |
-| [Drilling.Common/Station/CStationProcess.cs:5539–5539](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStationProcess.cs#L5539-L5539) | CSequenceFailureException.Signal | False |
-| [Drilling.Common/Station/CStationProcess.cs:5592–5592](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStationProcess.cs#L5592-L5592) | CSequenceFailureException.Signal | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:7013–7013](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L7013-L7013) | Drilling.Common.Alarm.CSequenceFailureException.Signal | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:7038–7038](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L7038-L7038) | Drilling.Common.Alarm.CSequenceFailureException.Signal | False |
+| [Drilling.Common/Alarm/CAlarmManager.cs:700–700](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L700-L700) | Signal | False |
+| [Drilling.Common/Station/CStageReviewSequences.cs:358–358](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Station/CStageReviewSequences.cs#L358-L358) | CSequenceFailureException.Signal | False |
+| [Drilling.Common/Station/CStageReviewSequences.cs:365–365](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Station/CStageReviewSequences.cs#L365-L365) | CSequenceFailureException.Signal | False |
+| [Drilling.Common/Station/CStageReviewSequences.cs:453–453](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Station/CStageReviewSequences.cs#L453-L453) | CSequenceFailureException.Signal | False |
+| [Drilling.Common/Station/CStationProcess.cs:5477–5477](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Station/CStationProcess.cs#L5477-L5477) | CSequenceFailureException.Signal | False |
+| [Drilling.Common/Station/CStationProcess.cs:5507–5507](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Station/CStationProcess.cs#L5507-L5507) | CSequenceFailureException.Signal | False |
+| [Drilling.Common/Station/CStationProcess.cs:5539–5539](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Station/CStationProcess.cs#L5539-L5539) | CSequenceFailureException.Signal | False |
+| [Drilling.Common/Station/CStationProcess.cs:5592–5592](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Station/CStationProcess.cs#L5592-L5592) | CSequenceFailureException.Signal | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:7052–7052](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L7052-L7052) | Drilling.Common.Alarm.CSequenceFailureException.Signal | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:7077–7077](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L7077-L7077) | Drilling.Common.Alarm.CSequenceFailureException.Signal | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3508,7 +3508,7 @@ flowchart TD
 
 ### MethodDeclaration `ScenarioFailure` · L703–703
 
-[Drilling.Common/Alarm/CAlarmManager.cs:703–703](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L703-L703)
+[Drilling.Common/Alarm/CAlarmManager.cs:703–703](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L703-L703)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3528,7 +3528,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:5414–5414](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStationProcess.cs#L5414-L5414) | CSequenceFailureException.ScenarioFailure | False |
+| [Drilling.Common/Station/CStationProcess.cs:5414–5414](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Station/CStationProcess.cs#L5414-L5414) | CSequenceFailureException.ScenarioFailure | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3548,7 +3548,7 @@ flowchart TD
 
 ### MethodDeclaration `Publish` · L704–710
 
-[Drilling.Common/Alarm/CAlarmManager.cs:704–710](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L704-L710)
+[Drilling.Common/Alarm/CAlarmManager.cs:704–710](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L704-L710)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3567,10 +3567,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStageReviewSequences.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStageReviewSequences.cs#L23-L23) | failure.Publish | False |
-| [Drilling.Common/Station/CStationProcess.cs:5142–5142](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Station/CStationProcess.cs#L5142-L5142) | failure.Publish | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:7013–7013](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L7013-L7013) | Drilling.Common.Alarm.CSequenceFailureException.Signal("DO_ALIGN", RequestId, exception is TimeoutException or OperationCanceledException, exception).Publish | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:7038–7038](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuManual.cs#L7038-L7038) | Drilling.Common.Alarm.CSequenceFailureException.Signal("DO_ALIGN", RequestId, exception is TimeoutException or OperationCanceledException, exception).Publish | False |
+| [Drilling.Common/Station/CStageReviewSequences.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Station/CStageReviewSequences.cs#L23-L23) | failure.Publish | False |
+| [Drilling.Common/Station/CStationProcess.cs:5142–5142](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Station/CStationProcess.cs#L5142-L5142) | failure.Publish | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:7052–7052](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L7052-L7052) | Drilling.Common.Alarm.CSequenceFailureException.Signal("DO_ALIGN", RequestId, exception is TimeoutException or OperationCanceledException, exception).Publish | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:7077–7077](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuManual.cs#L7077-L7077) | Drilling.Common.Alarm.CSequenceFailureException.Signal("DO_ALIGN", RequestId, exception is TimeoutException or OperationCanceledException, exception).Publish | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3620,7 +3620,7 @@ flowchart TD
 
 ### PropertyDeclaration `Scenario` · L717–717
 
-[Drilling.Common/Alarm/CAlarmManager.cs:717–717](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L717-L717)
+[Drilling.Common/Alarm/CAlarmManager.cs:717–717](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L717-L717)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3635,7 +3635,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Scenario` · L717–717
 
-[Drilling.Common/Alarm/CAlarmManager.cs:717–717](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L717-L717)
+[Drilling.Common/Alarm/CAlarmManager.cs:717–717](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L717-L717)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3650,7 +3650,7 @@ flowchart TD
 
 ### PropertyDeclaration `Signal` · L718–718
 
-[Drilling.Common/Alarm/CAlarmManager.cs:718–718](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L718-L718)
+[Drilling.Common/Alarm/CAlarmManager.cs:718–718](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L718-L718)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3665,7 +3665,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Signal` · L718–718
 
-[Drilling.Common/Alarm/CAlarmManager.cs:718–718](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L718-L718)
+[Drilling.Common/Alarm/CAlarmManager.cs:718–718](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L718-L718)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3680,7 +3680,7 @@ flowchart TD
 
 ### MethodDeclaration `Append` · L727–727
 
-[Drilling.Common/Alarm/CAlarmManager.cs:727–727](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L727-L727)
+[Drilling.Common/Alarm/CAlarmManager.cs:727–727](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L727-L727)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3699,13 +3699,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Alarm/CAlarmManager.cs:382–382](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L382-L382) | _history!.Append | True |
+| [Drilling.Common/Alarm/CAlarmManager.cs:382–382](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L382-L382) | _history!.Append | True |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
 ### MethodDeclaration `Read` · L728–728
 
-[Drilling.Common/Alarm/CAlarmManager.cs:728–728](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L728-L728)
+[Drilling.Common/Alarm/CAlarmManager.cs:728–728](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L728-L728)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3726,7 +3726,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Alarm/CAlarmManager.cs:336–336](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.Common/Alarm/CAlarmManager.cs#L336-L336) | .Read | True |
+| [Drilling.Common/Alarm/CAlarmManager.cs:336–336](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.Common/Alarm/CAlarmManager.cs#L336-L336) | .Read | True |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 

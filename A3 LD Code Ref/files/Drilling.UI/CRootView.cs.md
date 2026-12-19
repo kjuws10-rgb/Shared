@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
+| 원본 Commit | f5126ea4caf51660a4c20e40aceaacddb32e705d |
 | 원본 SHA256 | 7e50589e7c935837ef08080b4380a50057be082635d237fe92413105108f35fb |
 | 파일 분류 | code |
 | 원본 크기/행 | 156,648 bytes / 3,482 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -406,7 +406,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `SoftwareVersion` · L26–26
 
-[Drilling.UI/CRootView.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L26-L26)
+[Drilling.UI/CRootView.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L26-L26)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -433,7 +433,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_alarmDispatcher` · L29–29
 
-[Drilling.UI/CRootView.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L29-L29)
+[Drilling.UI/CRootView.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L29-L29)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -454,7 +454,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_alarmNavigation` · L30–30
 
-[Drilling.UI/CRootView.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L30-L30)
+[Drilling.UI/CRootView.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L30-L30)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -482,7 +482,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_heavyOccurrences` · L31–31
 
-[Drilling.UI/CRootView.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L31-L31)
+[Drilling.UI/CRootView.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L31-L31)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -503,7 +503,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_alarmRefreshQueued` · L32–32
 
-[Drilling.UI/CRootView.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L32-L32)
+[Drilling.UI/CRootView.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L32-L32)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -518,7 +518,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_isAlarmNavigation` · L33–33
 
-[Drilling.UI/CRootView.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L33-L33)
+[Drilling.UI/CRootView.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L33-L33)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -539,7 +539,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_isHeaderAlarmResetRunning` · L34–34
 
-[Drilling.UI/CRootView.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L34-L34)
+[Drilling.UI/CRootView.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L34-L34)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -554,7 +554,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_heavyRecoveryBlocked` · L35–35
 
-[Drilling.UI/CRootView.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L35-L35)
+[Drilling.UI/CRootView.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L35-L35)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -569,7 +569,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_heavyAlarmRecoveryTask` · L36–36
 
-[Drilling.UI/CRootView.cs:36–36](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L36-L36)
+[Drilling.UI/CRootView.cs:36–36](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L36-L36)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -584,7 +584,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_alarmRecoveryStatus` · L37–37
 
-[Drilling.UI/CRootView.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L37-L37)
+[Drilling.UI/CRootView.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L37-L37)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -605,7 +605,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_alarmPopup` · L38–38
 
-[Drilling.UI/CRootView.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L38-L38)
+[Drilling.UI/CRootView.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L38-L38)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -620,7 +620,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_headerAlarmResetCommand` · L39–39
 
-[Drilling.UI/CRootView.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L39-L39)
+[Drilling.UI/CRootView.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L39-L39)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -635,7 +635,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `MainLiveStatusRefreshInterval` · L40–40
 
-[Drilling.UI/CRootView.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L40-L40)
+[Drilling.UI/CRootView.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L40-L40)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -663,7 +663,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `MainLiveStatusTimeout` · L41–41
 
-[Drilling.UI/CRootView.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L41-L41)
+[Drilling.UI/CRootView.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L41-L41)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -691,7 +691,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `MonitorDefaultRefreshInterval` · L42–42
 
-[Drilling.UI/CRootView.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L42-L42)
+[Drilling.UI/CRootView.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L42-L42)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -719,7 +719,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `MonitorShellStatusRefreshInterval` · L43–43
 
-[Drilling.UI/CRootView.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L43-L43)
+[Drilling.UI/CRootView.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L43-L43)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -747,7 +747,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `PmLifeStatusRefreshInterval` · L44–44
 
-[Drilling.UI/CRootView.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L44-L44)
+[Drilling.UI/CRootView.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L44-L44)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -775,7 +775,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `ErrorReportInterval` · L45–45
 
-[Drilling.UI/CRootView.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L45-L45)
+[Drilling.UI/CRootView.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L45-L45)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -803,7 +803,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `SelectRecipeSettingKey` · L46–46
 
-[Drilling.UI/CRootView.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L46-L46)
+[Drilling.UI/CRootView.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L46-L46)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -824,7 +824,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `DefaultRecipeId` · L47–47
 
-[Drilling.UI/CRootView.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L47-L47)
+[Drilling.UI/CRootView.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L47-L47)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -845,7 +845,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `ShiftOffsetXKey` · L48–48
 
-[Drilling.UI/CRootView.cs:48–48](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L48-L48)
+[Drilling.UI/CRootView.cs:48–48](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L48-L48)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -866,7 +866,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `ShiftOffsetYKey` · L49–49
 
-[Drilling.UI/CRootView.cs:49–49](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L49-L49)
+[Drilling.UI/CRootView.cs:49–49](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L49-L49)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -887,7 +887,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `PmUnlockPasswordKey` · L50–50
 
-[Drilling.UI/CRootView.cs:50–50](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L50-L50)
+[Drilling.UI/CRootView.cs:50–50](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L50-L50)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -908,7 +908,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `OperatorMenus` · L51–51
 
-[Drilling.UI/CRootView.cs:51–51](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L51-L51)
+[Drilling.UI/CRootView.cs:51–51](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L51-L51)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -929,7 +929,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `AutoModeMenus` · L52–58
 
-[Drilling.UI/CRootView.cs:52–58](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L52-L58)
+[Drilling.UI/CRootView.cs:52–58](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L52-L58)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -957,7 +957,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `HeaderModules` · L59–69
 
-[Drilling.UI/CRootView.cs:59–69](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L59-L69)
+[Drilling.UI/CRootView.cs:59–69](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L59-L69)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -978,7 +978,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_stationManager` · L70–70
 
-[Drilling.UI/CRootView.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L70-L70)
+[Drilling.UI/CRootView.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L70-L70)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -993,7 +993,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_manager` · L71–71
 
-[Drilling.UI/CRootView.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L71-L71)
+[Drilling.UI/CRootView.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L71-L71)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1008,7 +1008,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_interfaceManager` · L72–72
 
-[Drilling.UI/CRootView.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L72-L72)
+[Drilling.UI/CRootView.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L72-L72)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1023,7 +1023,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_motionManager` · L73–73
 
-[Drilling.UI/CRootView.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L73-L73)
+[Drilling.UI/CRootView.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L73-L73)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1038,7 +1038,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_alarmManager` · L74–74
 
-[Drilling.UI/CRootView.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L74-L74)
+[Drilling.UI/CRootView.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L74-L74)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1053,7 +1053,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_interLockManager` · L75–75
 
-[Drilling.UI/CRootView.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L75-L75)
+[Drilling.UI/CRootView.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L75-L75)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1068,7 +1068,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_recipeManager` · L76–76
 
-[Drilling.UI/CRootView.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L76-L76)
+[Drilling.UI/CRootView.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L76-L76)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1083,7 +1083,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_productManager` · L77–77
 
-[Drilling.UI/CRootView.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L77-L77)
+[Drilling.UI/CRootView.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L77-L77)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1098,7 +1098,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_reviewManager` · L78–78
 
-[Drilling.UI/CRootView.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L78-L78)
+[Drilling.UI/CRootView.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L78-L78)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1113,7 +1113,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_menus` · L79–79
 
-[Drilling.UI/CRootView.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L79-L79)
+[Drilling.UI/CRootView.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L79-L79)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1128,7 +1128,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_screenCache` · L81–81
 
-[Drilling.UI/CRootView.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L81-L81)
+[Drilling.UI/CRootView.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L81-L81)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1156,7 +1156,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_screenBuildSync` · L82–82
 
-[Drilling.UI/CRootView.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L82-L82)
+[Drilling.UI/CRootView.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L82-L82)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1184,7 +1184,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_processPreparationGate` · L83–83
 
-[Drilling.UI/CRootView.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L83-L83)
+[Drilling.UI/CRootView.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L83-L83)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1212,7 +1212,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_initialProcessModelCts` · L84–84
 
-[Drilling.UI/CRootView.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L84-L84)
+[Drilling.UI/CRootView.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L84-L84)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1240,7 +1240,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_initialProcessModelTask` · L85–85
 
-[Drilling.UI/CRootView.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L85-L85)
+[Drilling.UI/CRootView.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L85-L85)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1255,7 +1255,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_selectedMenu` · L86–86
 
-[Drilling.UI/CRootView.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L86-L86)
+[Drilling.UI/CRootView.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L86-L86)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1270,7 +1270,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_navigationSelectedMenu` · L87–87
 
-[Drilling.UI/CRootView.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L87-L87)
+[Drilling.UI/CRootView.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L87-L87)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1285,7 +1285,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_currentScreen` · L88–88
 
-[Drilling.UI/CRootView.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L88-L88)
+[Drilling.UI/CRootView.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L88-L88)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1300,7 +1300,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_systemStatus` · L89–89
 
-[Drilling.UI/CRootView.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L89-L89)
+[Drilling.UI/CRootView.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L89-L89)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1328,7 +1328,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_interfaceCommStatuses` · L90–90
 
-[Drilling.UI/CRootView.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L90-L90)
+[Drilling.UI/CRootView.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L90-L90)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1349,7 +1349,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_statusMessage` · L91–91
 
-[Drilling.UI/CRootView.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L91-L91)
+[Drilling.UI/CRootView.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L91-L91)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1370,7 +1370,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_currentDateText` · L92–92
 
-[Drilling.UI/CRootView.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L92-L92)
+[Drilling.UI/CRootView.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L92-L92)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1398,7 +1398,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_currentTimeText` · L93–93
 
-[Drilling.UI/CRootView.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L93-L93)
+[Drilling.UI/CRootView.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L93-L93)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1426,7 +1426,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_selectedHeadNo` · L94–94
 
-[Drilling.UI/CRootView.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L94-L94)
+[Drilling.UI/CRootView.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L94-L94)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1447,7 +1447,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_selectedManualSettingName` · L95–95
 
-[Drilling.UI/CRootView.cs:95–95](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L95-L95)
+[Drilling.UI/CRootView.cs:95–95](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L95-L95)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1468,7 +1468,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_selectedRecipeId` · L96–96
 
-[Drilling.UI/CRootView.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L96-L96)
+[Drilling.UI/CRootView.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L96-L96)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1489,7 +1489,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_viewRecipeId` · L97–97
 
-[Drilling.UI/CRootView.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L97-L97)
+[Drilling.UI/CRootView.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L97-L97)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1510,7 +1510,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_selectedRecipeCategory` · L98–98
 
-[Drilling.UI/CRootView.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L98-L98)
+[Drilling.UI/CRootView.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L98-L98)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1531,7 +1531,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_selectedSettingTab` · L99–99
 
-[Drilling.UI/CRootView.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L99-L99)
+[Drilling.UI/CRootView.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L99-L99)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1552,7 +1552,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_selectedSettingGroup` · L100–100
 
-[Drilling.UI/CRootView.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L100-L100)
+[Drilling.UI/CRootView.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L100-L100)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1573,7 +1573,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_selectedMonitorTab` · L101–101
 
-[Drilling.UI/CRootView.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L101-L101)
+[Drilling.UI/CRootView.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L101-L101)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1594,7 +1594,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_shiftOffsetX` · L102–102
 
-[Drilling.UI/CRootView.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L102-L102)
+[Drilling.UI/CRootView.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L102-L102)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1615,7 +1615,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_shiftOffsetY` · L103–103
 
-[Drilling.UI/CRootView.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L103-L103)
+[Drilling.UI/CRootView.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L103-L103)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1636,7 +1636,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_isShiftOffsetDialogOpen` · L104–104
 
-[Drilling.UI/CRootView.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L104-L104)
+[Drilling.UI/CRootView.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L104-L104)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1651,7 +1651,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_isShiftOffsetRelative` · L105–105
 
-[Drilling.UI/CRootView.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L105-L105)
+[Drilling.UI/CRootView.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L105-L105)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1666,7 +1666,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_manualShiftOffsets` · L106–106
 
-[Drilling.UI/CRootView.cs:106–106](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L106-L106)
+[Drilling.UI/CRootView.cs:106–106](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L106-L106)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1694,7 +1694,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_operationMode` · L107–107
 
-[Drilling.UI/CRootView.cs:107–107](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L107-L107)
+[Drilling.UI/CRootView.cs:107–107](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L107-L107)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1715,7 +1715,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_autoCycleState` · L108–108
 
-[Drilling.UI/CRootView.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L108-L108)
+[Drilling.UI/CRootView.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L108-L108)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1736,7 +1736,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_isAutoSequenceInitializing` · L109–109
 
-[Drilling.UI/CRootView.cs:109–109](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L109-L109)
+[Drilling.UI/CRootView.cs:109–109](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L109-L109)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1751,7 +1751,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_autoCycleCts` · L110–110
 
-[Drilling.UI/CRootView.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L110-L110)
+[Drilling.UI/CRootView.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L110-L110)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1766,7 +1766,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_autoCycleCompletion` · L111–111
 
-[Drilling.UI/CRootView.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L111-L111)
+[Drilling.UI/CRootView.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L111-L111)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1781,7 +1781,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_currentTheme` · L112–112
 
-[Drilling.UI/CRootView.cs:112–112](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L112-L112)
+[Drilling.UI/CRootView.cs:112–112](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L112-L112)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1802,7 +1802,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_statusRefreshRunning` · L113–113
 
-[Drilling.UI/CRootView.cs:113–113](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L113-L113)
+[Drilling.UI/CRootView.cs:113–113](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L113-L113)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1817,7 +1817,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_screenRefreshRunning` · L114–114
 
-[Drilling.UI/CRootView.cs:114–114](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L114-L114)
+[Drilling.UI/CRootView.cs:114–114](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L114-L114)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1832,7 +1832,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_screenRefreshPending` · L115–115
 
-[Drilling.UI/CRootView.cs:115–115](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L115-L115)
+[Drilling.UI/CRootView.cs:115–115](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L115-L115)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1847,7 +1847,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_screenBuildCts` · L116–116
 
-[Drilling.UI/CRootView.cs:116–116](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L116-L116)
+[Drilling.UI/CRootView.cs:116–116](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L116-L116)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1875,7 +1875,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_monitorLiveRefreshRunning` · L117–117
 
-[Drilling.UI/CRootView.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L117-L117)
+[Drilling.UI/CRootView.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L117-L117)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1890,7 +1890,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_manualScannerStatusRefreshRunning` · L118–118
 
-[Drilling.UI/CRootView.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L118-L118)
+[Drilling.UI/CRootView.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L118-L118)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1905,7 +1905,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_mainLiveRefreshRunning` · L119–119
 
-[Drilling.UI/CRootView.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L119-L119)
+[Drilling.UI/CRootView.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L119-L119)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1920,7 +1920,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_mainLiveStatusErrorActive` · L120–120
 
-[Drilling.UI/CRootView.cs:120–120](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L120-L120)
+[Drilling.UI/CRootView.cs:120–120](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L120-L120)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1935,7 +1935,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_mainLiveStatusRefreshCts` · L121–121
 
-[Drilling.UI/CRootView.cs:121–121](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L121-L121)
+[Drilling.UI/CRootView.cs:121–121](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L121-L121)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1950,7 +1950,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_lastMonitorScreenRefreshTimestamp` · L122–122
 
-[Drilling.UI/CRootView.cs:122–122](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L122-L122)
+[Drilling.UI/CRootView.cs:122–122](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L122-L122)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1965,7 +1965,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_lastRecipeOffsetRefreshTimestamp` · L123–123
 
-[Drilling.UI/CRootView.cs:123–123](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L123-L123)
+[Drilling.UI/CRootView.cs:123–123](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L123-L123)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1980,7 +1980,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_lastMonitorShellStatusRefreshTimestamp` · L124–124
 
-[Drilling.UI/CRootView.cs:124–124](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L124-L124)
+[Drilling.UI/CRootView.cs:124–124](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L124-L124)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1995,7 +1995,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_lastMainLiveStatusRefreshTimestamp` · L125–125
 
-[Drilling.UI/CRootView.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L125-L125)
+[Drilling.UI/CRootView.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L125-L125)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2010,7 +2010,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_lastPmLifeStatusRefreshTimestamp` · L126–126
 
-[Drilling.UI/CRootView.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L126-L126)
+[Drilling.UI/CRootView.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L126-L126)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2025,7 +2025,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_lastMainLiveStatusErrorReportTimestamp` · L127–127
 
-[Drilling.UI/CRootView.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L127-L127)
+[Drilling.UI/CRootView.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L127-L127)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2040,7 +2040,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_lastClockTickErrorReportTimestamp` · L128–128
 
-[Drilling.UI/CRootView.cs:128–128](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L128-L128)
+[Drilling.UI/CRootView.cs:128–128](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L128-L128)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2055,7 +2055,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_lastMainLiveStatusError` · L129–129
 
-[Drilling.UI/CRootView.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L129-L129)
+[Drilling.UI/CRootView.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L129-L129)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2076,7 +2076,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_lastClockTickError` · L130–130
 
-[Drilling.UI/CRootView.cs:130–130](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L130-L130)
+[Drilling.UI/CRootView.cs:130–130](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L130-L130)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2097,7 +2097,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_pmLockStatus` · L131–131
 
-[Drilling.UI/CRootView.cs:131–131](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L131-L131)
+[Drilling.UI/CRootView.cs:131–131](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L131-L131)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2125,7 +2125,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_activePmSession` · L132–132
 
-[Drilling.UI/CRootView.cs:132–132](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L132-L132)
+[Drilling.UI/CRootView.cs:132–132](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L132-L132)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2140,7 +2140,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_isPmUnlocking` · L133–133
 
-[Drilling.UI/CRootView.cs:133–133](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L133-L133)
+[Drilling.UI/CRootView.cs:133–133](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L133-L133)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2155,7 +2155,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_isPmNavigationUnlockPromptOpen` · L134–134
 
-[Drilling.UI/CRootView.cs:134–134](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L134-L134)
+[Drilling.UI/CRootView.cs:134–134](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L134-L134)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2170,7 +2170,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `AutoCycleStopTimeout` · L135–135
 
-[Drilling.UI/CRootView.cs:135–135](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L135-L135)
+[Drilling.UI/CRootView.cs:135–135](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L135-L135)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2198,7 +2198,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_protectWindowNotice` · L136–136
 
-[Drilling.UI/CRootView.cs:136–136](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L136-L136)
+[Drilling.UI/CRootView.cs:136–136](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L136-L136)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2213,7 +2213,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_autoFineReview` · L137–137
 
-[Drilling.UI/CRootView.cs:137–137](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L137-L137)
+[Drilling.UI/CRootView.cs:137–137](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L137-L137)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2228,7 +2228,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_autoDistortion` · L138–138
 
-[Drilling.UI/CRootView.cs:138–138](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L138-L138)
+[Drilling.UI/CRootView.cs:138–138](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L138-L138)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2243,7 +2243,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_stageSimulationDialog` · L139–139
 
-[Drilling.UI/CRootView.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L139-L139)
+[Drilling.UI/CRootView.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L139-L139)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2258,7 +2258,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### EventFieldDeclaration `MelsecSimulatorVisibilityChanged` · L140–140
 
-[Drilling.UI/CRootView.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L140-L140)
+[Drilling.UI/CRootView.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L140-L140)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2273,7 +2273,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_lastSimulatorVisibility` · L141–141
 
-[Drilling.UI/CRootView.cs:141–141](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L141-L141)
+[Drilling.UI/CRootView.cs:141–141](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L141-L141)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2288,7 +2288,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### ConstructorDeclaration `.ctor` · L144–160
 
-[Drilling.UI/CRootView.cs:144–160](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L144-L160)
+[Drilling.UI/CRootView.cs:144–160](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L144-L160)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2320,7 +2320,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### ConstructorDeclaration `.ctor` · L162–278
 
-[Drilling.UI/CRootView.cs:162–278](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L162-L278)
+[Drilling.UI/CRootView.cs:162–278](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L162-L278)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2351,7 +2351,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CAppStartup.cs:94–108](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CAppStartup.cs#L94-L108) | new CRootView | False |
+| [Drilling.UI/CAppStartup.cs:94–108](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CAppStartup.cs#L94-L108) | new CRootView | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2467,7 +2467,7 @@ flowchart TD
 
 ### LocalFunctionStatement `BuildCMenuItem` · L187–190
 
-[Drilling.UI/CRootView.cs:187–190](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L187-L190)
+[Drilling.UI/CRootView.cs:187–190](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L187-L190)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2503,7 +2503,7 @@ flowchart TD
 
 ### LocalFunctionStatement `StartCallback` · L201–204
 
-[Drilling.UI/CRootView.cs:201–204](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L201-L204)
+[Drilling.UI/CRootView.cs:201–204](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L201-L204)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2537,7 +2537,7 @@ flowchart TD
 
 ### LocalFunctionStatement `CanExecuteStartCommand` · L206–209
 
-[Drilling.UI/CRootView.cs:206–209](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L206-L209)
+[Drilling.UI/CRootView.cs:206–209](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L206-L209)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2571,7 +2571,7 @@ flowchart TD
 
 ### LocalFunctionStatement `StopCallback` · L212–215
 
-[Drilling.UI/CRootView.cs:212–215](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L212-L215)
+[Drilling.UI/CRootView.cs:212–215](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L212-L215)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2605,7 +2605,7 @@ flowchart TD
 
 ### LocalFunctionStatement `CanExecuteStopCommand` · L217–220
 
-[Drilling.UI/CRootView.cs:217–220](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L217-L220)
+[Drilling.UI/CRootView.cs:217–220](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L217-L220)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2639,7 +2639,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectHeadCallback` · L223–226
 
-[Drilling.UI/CRootView.cs:223–226](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L223-L226)
+[Drilling.UI/CRootView.cs:223–226](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L223-L226)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2673,7 +2673,7 @@ flowchart TD
 
 ### LocalFunctionStatement `CanExecuteSelectHeadCommand` · L228–231
 
-[Drilling.UI/CRootView.cs:228–231](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L228-L231)
+[Drilling.UI/CRootView.cs:228–231](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L228-L231)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2707,7 +2707,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ToggleThemeCallback` · L234–237
 
-[Drilling.UI/CRootView.cs:234–237](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L234-L237)
+[Drilling.UI/CRootView.cs:234–237](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L234-L237)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2741,7 +2741,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ToggleOperationModeCallback` · L241–244
 
-[Drilling.UI/CRootView.cs:241–244](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L241-L244)
+[Drilling.UI/CRootView.cs:241–244](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L241-L244)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2775,7 +2775,7 @@ flowchart TD
 
 ### LocalFunctionStatement `CanExecuteToggleOperationModeCommand` · L246–249
 
-[Drilling.UI/CRootView.cs:246–249](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L246-L249)
+[Drilling.UI/CRootView.cs:246–249](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L246-L249)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2802,7 +2802,7 @@ flowchart TD
 
 ### LocalFunctionStatement `InitializeAutoSequenceCallback` · L252–255
 
-[Drilling.UI/CRootView.cs:252–255](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L252-L255)
+[Drilling.UI/CRootView.cs:252–255](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L252-L255)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2836,7 +2836,7 @@ flowchart TD
 
 ### LocalFunctionStatement `CanExecuteInitializeAutoSequenceCommand` · L257–262
 
-[Drilling.UI/CRootView.cs:257–262](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L257-L262)
+[Drilling.UI/CRootView.cs:257–262](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L257-L262)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2863,7 +2863,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Ready` · L284–284
 
-[Drilling.UI/CRootView.cs:284–284](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L284-L284)
+[Drilling.UI/CRootView.cs:284–284](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L284-L284)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2878,7 +2878,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Preparing` · L285–285
 
-[Drilling.UI/CRootView.cs:285–285](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L285-L285)
+[Drilling.UI/CRootView.cs:285–285](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L285-L285)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2893,7 +2893,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Running` · L286–286
 
-[Drilling.UI/CRootView.cs:286–286](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L286-L286)
+[Drilling.UI/CRootView.cs:286–286](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L286-L286)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2908,7 +2908,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Stopping` · L287–287
 
-[Drilling.UI/CRootView.cs:287–287](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L287-L287)
+[Drilling.UI/CRootView.cs:287–287](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L287-L287)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2923,7 +2923,7 @@ flowchart TD
 
 ### MethodDeclaration `StopAutomationStatusAcquisition` · L290–303
 
-[Drilling.UI/CRootView.cs:290–303](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L290-L303)
+[Drilling.UI/CRootView.cs:290–303](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L290-L303)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2936,7 +2936,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CApp.xaml.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L100-L100) | .StopAutomationStatusAcquisition | False |
+| [Drilling.UI/CApp.xaml.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L100-L100) | .StopAutomationStatusAcquisition | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2944,7 +2944,7 @@ flowchart TD
 | --- | --- | --- | --- |
 | 294 | _screenBuildCts.Cancel | resolved | void System.Threading.CancellationTokenSource.Cancel() |
 | 296 | _menus.TryGetValue | resolved · 동적 구현 선택 가능 | bool System.Collections.Generic.IReadOnlyDictionary<Drilling.UI.Menu.Menus.EN_MENU, Drilling.UI.Menu.Menus.CMenuBase>.TryGetValue(Drilling.UI.Menu.Menus.EN_MENU, out Drilling.UI.Menu.Menus.CMenuBase) |
-| 297 | monitor.SetPollingActive | resolved | void Drilling.UI.Menu.Menus.CMenuMonitor.SetPollingActive(bool) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:775 |
+| 297 | monitor.SetPollingActive | resolved | void Drilling.UI.Menu.Menus.CMenuMonitor.SetPollingActive(bool) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:776 |
 | 298 | .Dispose | resolved | void Drilling.UI.Popup.CProtectWindowRequestNotice.Dispose() · Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:110 |
 | 299 | .Close | unresolved | None |
 | 300 | .Close | unresolved | None |
@@ -2984,7 +2984,7 @@ flowchart TD
 
 ### PropertyDeclaration `Menus` · L305–305
 
-[Drilling.UI/CRootView.cs:305–305](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L305-L305)
+[Drilling.UI/CRootView.cs:305–305](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L305-L305)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2999,7 +2999,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Menus` · L305–305
 
-[Drilling.UI/CRootView.cs:305–305](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L305-L305)
+[Drilling.UI/CRootView.cs:305–305](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L305-L305)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3014,7 +3014,7 @@ flowchart TD
 
 ### PropertyDeclaration `HeaderStatusItems` · L306–306
 
-[Drilling.UI/CRootView.cs:306–306](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L306-L306)
+[Drilling.UI/CRootView.cs:306–306](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L306-L306)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3029,7 +3029,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_HeaderStatusItems` · L306–306
 
-[Drilling.UI/CRootView.cs:306–306](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L306-L306)
+[Drilling.UI/CRootView.cs:306–306](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L306-L306)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3044,7 +3044,7 @@ flowchart TD
 
 ### PropertyDeclaration `HeaderContextStatusItems` · L307–307
 
-[Drilling.UI/CRootView.cs:307–307](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L307-L307)
+[Drilling.UI/CRootView.cs:307–307](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L307-L307)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3059,7 +3059,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_HeaderContextStatusItems` · L307–307
 
-[Drilling.UI/CRootView.cs:307–307](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L307-L307)
+[Drilling.UI/CRootView.cs:307–307](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L307-L307)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3074,7 +3074,7 @@ flowchart TD
 
 ### PropertyDeclaration `HeaderCommunicationStatusItems` · L308–308
 
-[Drilling.UI/CRootView.cs:308–308](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L308-L308)
+[Drilling.UI/CRootView.cs:308–308](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L308-L308)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3089,7 +3089,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_HeaderCommunicationStatusItems` · L308–308
 
-[Drilling.UI/CRootView.cs:308–308](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L308-L308)
+[Drilling.UI/CRootView.cs:308–308](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L308-L308)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3104,7 +3104,7 @@ flowchart TD
 
 ### PropertyDeclaration `FooterStatusItems` · L309–309
 
-[Drilling.UI/CRootView.cs:309–309](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L309-L309)
+[Drilling.UI/CRootView.cs:309–309](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L309-L309)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3119,7 +3119,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_FooterStatusItems` · L309–309
 
-[Drilling.UI/CRootView.cs:309–309](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L309-L309)
+[Drilling.UI/CRootView.cs:309–309](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L309-L309)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3134,7 +3134,7 @@ flowchart TD
 
 ### PropertyDeclaration `SelectedMenu` · L311–400
 
-[Drilling.UI/CRootView.cs:311–400](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L311-L400)
+[Drilling.UI/CRootView.cs:311–400](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L311-L400)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3149,7 +3149,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_SelectedMenu` · L313–316
 
-[Drilling.UI/CRootView.cs:313–316](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L313-L316)
+[Drilling.UI/CRootView.cs:313–316](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L313-L316)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3170,7 +3170,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_SelectedMenu` · L318–399
 
-[Drilling.UI/CRootView.cs:318–399](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L318-L399)
+[Drilling.UI/CRootView.cs:318–399](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L318-L399)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3217,7 +3217,7 @@ flowchart TD
 | 384 | selectedMenuViewModel.OnActivated | resolved · 동적 구현 선택 가능 | void Drilling.UI.Menu.Menus.CMenuBase.OnActivated() · Drilling.UI/Menu/Menus/CMenuBase.cs:20 |
 | 387 | ResetMenuStateOnOpen | resolved | void Drilling.UI.CRootView.ResetMenuStateOnOpen(Drilling.UI.Menu.Menus.EN_MENU, Drilling.UI.Menu.Menus.EN_MENU) · Drilling.UI/CRootView.cs:709 |
 | 388 | _menus.TryGetValue | resolved · 동적 구현 선택 가능 | bool System.Collections.Generic.IReadOnlyDictionary<Drilling.UI.Menu.Menus.EN_MENU, Drilling.UI.Menu.Menus.CMenuBase>.TryGetValue(Drilling.UI.Menu.Menus.EN_MENU, out Drilling.UI.Menu.Menus.CMenuBase) |
-| 390 | monitor.SetPollingActive | resolved | void Drilling.UI.Menu.Menus.CMenuMonitor.SetPollingActive(bool) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:775 |
+| 390 | monitor.SetPollingActive | resolved | void Drilling.UI.Menu.Menus.CMenuMonitor.SetPollingActive(bool) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:776 |
 | 393 | StartCommand.NotifyCanExecuteChanged | resolved | void Drilling.UI.Menu.CButtonCommand.NotifyCanExecuteChanged() · Drilling.UI/Menu/CButtonCommand.cs:24 |
 | 394 | StopCommand.NotifyCanExecuteChanged | resolved | void Drilling.UI.Menu.CButtonCommand.NotifyCanExecuteChanged() · Drilling.UI/Menu/CButtonCommand.cs:24 |
 | 395 | SelectHeadCommand.NotifyCanExecuteChanged | resolved | void Drilling.UI.Menu.CButtonCommand.NotifyCanExecuteChanged() · Drilling.UI/Menu/CButtonCommand.cs:24 |
@@ -3317,7 +3317,7 @@ flowchart TD
 
 ### PropertyDeclaration `NavigationSelectedMenu` · L402–418
 
-[Drilling.UI/CRootView.cs:402–418](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L402-L418)
+[Drilling.UI/CRootView.cs:402–418](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L402-L418)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3332,7 +3332,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_NavigationSelectedMenu` · L404–407
 
-[Drilling.UI/CRootView.cs:404–407](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L404-L407)
+[Drilling.UI/CRootView.cs:404–407](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L404-L407)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3353,7 +3353,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_NavigationSelectedMenu` · L409–417
 
-[Drilling.UI/CRootView.cs:409–417](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L409-L417)
+[Drilling.UI/CRootView.cs:409–417](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L409-L417)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3405,7 +3405,7 @@ flowchart TD
 
 ### PropertyDeclaration `CurrentScreen` · L420–431
 
-[Drilling.UI/CRootView.cs:420–431](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L420-L431)
+[Drilling.UI/CRootView.cs:420–431](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L420-L431)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3420,7 +3420,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_CurrentScreen` · L422–425
 
-[Drilling.UI/CRootView.cs:422–425](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L422-L425)
+[Drilling.UI/CRootView.cs:422–425](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L422-L425)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3441,7 +3441,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_CurrentScreen` · L427–430
 
-[Drilling.UI/CRootView.cs:427–430](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L427-L430)
+[Drilling.UI/CRootView.cs:427–430](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L427-L430)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3474,7 +3474,7 @@ flowchart TD
 
 ### PropertyDeclaration `StatusMessage` · L433–444
 
-[Drilling.UI/CRootView.cs:433–444](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L433-L444)
+[Drilling.UI/CRootView.cs:433–444](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L433-L444)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3489,7 +3489,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_StatusMessage` · L435–438
 
-[Drilling.UI/CRootView.cs:435–438](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L435-L438)
+[Drilling.UI/CRootView.cs:435–438](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L435-L438)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3510,7 +3510,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_StatusMessage` · L440–443
 
-[Drilling.UI/CRootView.cs:440–443](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L440-L443)
+[Drilling.UI/CRootView.cs:440–443](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L440-L443)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3543,7 +3543,7 @@ flowchart TD
 
 ### PropertyDeclaration `CurrentDateText` · L446–457
 
-[Drilling.UI/CRootView.cs:446–457](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L446-L457)
+[Drilling.UI/CRootView.cs:446–457](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L446-L457)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3558,7 +3558,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_CurrentDateText` · L448–451
 
-[Drilling.UI/CRootView.cs:448–451](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L448-L451)
+[Drilling.UI/CRootView.cs:448–451](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L448-L451)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3579,7 +3579,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_CurrentDateText` · L453–456
 
-[Drilling.UI/CRootView.cs:453–456](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L453-L456)
+[Drilling.UI/CRootView.cs:453–456](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L453-L456)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3612,7 +3612,7 @@ flowchart TD
 
 ### PropertyDeclaration `CurrentTimeText` · L459–470
 
-[Drilling.UI/CRootView.cs:459–470](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L459-L470)
+[Drilling.UI/CRootView.cs:459–470](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L459-L470)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3627,7 +3627,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_CurrentTimeText` · L461–464
 
-[Drilling.UI/CRootView.cs:461–464](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L461-L464)
+[Drilling.UI/CRootView.cs:461–464](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L461-L464)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3648,7 +3648,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_CurrentTimeText` · L466–469
 
-[Drilling.UI/CRootView.cs:466–469](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L466-L469)
+[Drilling.UI/CRootView.cs:466–469](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L466-L469)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3681,7 +3681,7 @@ flowchart TD
 
 ### PropertyDeclaration `CurrentUserText` · L472–478
 
-[Drilling.UI/CRootView.cs:472–478](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L472-L478)
+[Drilling.UI/CRootView.cs:472–478](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L472-L478)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3696,7 +3696,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_CurrentUserText` · L474–477
 
-[Drilling.UI/CRootView.cs:474–477](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L474-L477)
+[Drilling.UI/CRootView.cs:474–477](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L474-L477)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3718,7 +3718,7 @@ flowchart TD
 
 ### PropertyDeclaration `ThemeToggleText` · L480–486
 
-[Drilling.UI/CRootView.cs:480–486](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L480-L486)
+[Drilling.UI/CRootView.cs:480–486](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L480-L486)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3733,7 +3733,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ThemeToggleText` · L482–485
 
-[Drilling.UI/CRootView.cs:482–485](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L482-L485)
+[Drilling.UI/CRootView.cs:482–485](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L482-L485)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3755,7 +3755,7 @@ flowchart TD
 
 ### PropertyDeclaration `ThemeModeText` · L488–494
 
-[Drilling.UI/CRootView.cs:488–494](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L488-L494)
+[Drilling.UI/CRootView.cs:488–494](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L488-L494)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3770,7 +3770,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ThemeModeText` · L490–493
 
-[Drilling.UI/CRootView.cs:490–493](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L490-L493)
+[Drilling.UI/CRootView.cs:490–493](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L490-L493)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3792,7 +3792,7 @@ flowchart TD
 
 ### PropertyDeclaration `StartCommand` · L496–496
 
-[Drilling.UI/CRootView.cs:496–496](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L496-L496)
+[Drilling.UI/CRootView.cs:496–496](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L496-L496)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3807,7 +3807,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_StartCommand` · L496–496
 
-[Drilling.UI/CRootView.cs:496–496](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L496-L496)
+[Drilling.UI/CRootView.cs:496–496](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L496-L496)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3822,7 +3822,7 @@ flowchart TD
 
 ### PropertyDeclaration `StopCommand` · L497–497
 
-[Drilling.UI/CRootView.cs:497–497](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L497-L497)
+[Drilling.UI/CRootView.cs:497–497](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L497-L497)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3837,7 +3837,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_StopCommand` · L497–497
 
-[Drilling.UI/CRootView.cs:497–497](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L497-L497)
+[Drilling.UI/CRootView.cs:497–497](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L497-L497)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3852,7 +3852,7 @@ flowchart TD
 
 ### PropertyDeclaration `SelectHeadCommand` · L498–498
 
-[Drilling.UI/CRootView.cs:498–498](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L498-L498)
+[Drilling.UI/CRootView.cs:498–498](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L498-L498)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3867,7 +3867,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_SelectHeadCommand` · L498–498
 
-[Drilling.UI/CRootView.cs:498–498](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L498-L498)
+[Drilling.UI/CRootView.cs:498–498](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L498-L498)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3882,7 +3882,7 @@ flowchart TD
 
 ### PropertyDeclaration `ToggleThemeCommand` · L499–499
 
-[Drilling.UI/CRootView.cs:499–499](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L499-L499)
+[Drilling.UI/CRootView.cs:499–499](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L499-L499)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3897,7 +3897,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ToggleThemeCommand` · L499–499
 
-[Drilling.UI/CRootView.cs:499–499](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L499-L499)
+[Drilling.UI/CRootView.cs:499–499](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L499-L499)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3912,7 +3912,7 @@ flowchart TD
 
 ### PropertyDeclaration `ToggleOperationModeCommand` · L500–500
 
-[Drilling.UI/CRootView.cs:500–500](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L500-L500)
+[Drilling.UI/CRootView.cs:500–500](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L500-L500)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3927,7 +3927,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ToggleOperationModeCommand` · L500–500
 
-[Drilling.UI/CRootView.cs:500–500](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L500-L500)
+[Drilling.UI/CRootView.cs:500–500](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L500-L500)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3942,7 +3942,7 @@ flowchart TD
 
 ### PropertyDeclaration `InitializeAutoSequenceCommand` · L501–501
 
-[Drilling.UI/CRootView.cs:501–501](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L501-L501)
+[Drilling.UI/CRootView.cs:501–501](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L501-L501)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3957,7 +3957,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_InitializeAutoSequenceCommand` · L501–501
 
-[Drilling.UI/CRootView.cs:501–501](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L501-L501)
+[Drilling.UI/CRootView.cs:501–501](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L501-L501)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3972,7 +3972,7 @@ flowchart TD
 
 ### PropertyDeclaration `ShiftOffsetX` · L503–516
 
-[Drilling.UI/CRootView.cs:503–516](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L503-L516)
+[Drilling.UI/CRootView.cs:503–516](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L503-L516)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3987,7 +3987,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ShiftOffsetX` · L505–508
 
-[Drilling.UI/CRootView.cs:505–508](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L505-L508)
+[Drilling.UI/CRootView.cs:505–508](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L505-L508)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4008,7 +4008,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_ShiftOffsetX` · L510–515
 
-[Drilling.UI/CRootView.cs:510–515](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L510-L515)
+[Drilling.UI/CRootView.cs:510–515](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L510-L515)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4056,7 +4056,7 @@ flowchart TD
 
 ### PropertyDeclaration `ShiftOffsetY` · L518–531
 
-[Drilling.UI/CRootView.cs:518–531](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L518-L531)
+[Drilling.UI/CRootView.cs:518–531](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L518-L531)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4071,7 +4071,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ShiftOffsetY` · L520–523
 
-[Drilling.UI/CRootView.cs:520–523](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L520-L523)
+[Drilling.UI/CRootView.cs:520–523](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L520-L523)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4092,7 +4092,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_ShiftOffsetY` · L525–530
 
-[Drilling.UI/CRootView.cs:525–530](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L525-L530)
+[Drilling.UI/CRootView.cs:525–530](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L525-L530)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4140,7 +4140,7 @@ flowchart TD
 
 ### PropertyDeclaration `ShiftOffsetModeText` · L533–533
 
-[Drilling.UI/CRootView.cs:533–533](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L533-L533)
+[Drilling.UI/CRootView.cs:533–533](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L533-L533)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4161,7 +4161,7 @@ flowchart TD
 
 ### PropertyDeclaration `ShiftOffsetNextText` · L534–546
 
-[Drilling.UI/CRootView.cs:534–546](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L534-L546)
+[Drilling.UI/CRootView.cs:534–546](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L534-L546)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4176,7 +4176,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ShiftOffsetNextText` · L536–545
 
-[Drilling.UI/CRootView.cs:536–545](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L536-L545)
+[Drilling.UI/CRootView.cs:536–545](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L536-L545)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4224,7 +4224,7 @@ flowchart TD
 
 ### PropertyDeclaration `CanEditManualShiftOffset` · L547–548
 
-[Drilling.UI/CRootView.cs:547–548](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L547-L548)
+[Drilling.UI/CRootView.cs:547–548](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L547-L548)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4239,7 +4239,7 @@ flowchart TD
 
 ### MethodDeclaration `NotifyManualShiftOffset` · L550–559
 
-[Drilling.UI/CRootView.cs:550–559](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L550-L559)
+[Drilling.UI/CRootView.cs:550–559](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L550-L559)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4252,14 +4252,14 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:514–514](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L514-L514) | NotifyManualShiftOffset | False |
-| [Drilling.UI/CRootView.cs:529–529](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L529-L529) | NotifyManualShiftOffset | False |
-| [Drilling.UI/CRootView.cs:1859–1859](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1859-L1859) | NotifyManualShiftOffset | False |
-| [Drilling.UI/CRootView.cs:1863–1863](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1863-L1863) | NotifyManualShiftOffset | False |
-| [Drilling.UI/CRootView.cs:1883–1883](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1883-L1883) | NotifyManualShiftOffset | False |
-| [Drilling.UI/CRootView.cs:1952–1952](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1952-L1952) | NotifyManualShiftOffset | False |
-| [Drilling.UI/CRootView.cs:2365–2365](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2365-L2365) | NotifyManualShiftOffset | False |
-| [Drilling.UI/CRootView.cs:2561–2561](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2561-L2561) | NotifyManualShiftOffset | False |
+| [Drilling.UI/CRootView.cs:514–514](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L514-L514) | NotifyManualShiftOffset | False |
+| [Drilling.UI/CRootView.cs:529–529](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L529-L529) | NotifyManualShiftOffset | False |
+| [Drilling.UI/CRootView.cs:1859–1859](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1859-L1859) | NotifyManualShiftOffset | False |
+| [Drilling.UI/CRootView.cs:1863–1863](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1863-L1863) | NotifyManualShiftOffset | False |
+| [Drilling.UI/CRootView.cs:1883–1883](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1883-L1883) | NotifyManualShiftOffset | False |
+| [Drilling.UI/CRootView.cs:1952–1952](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1952-L1952) | NotifyManualShiftOffset | False |
+| [Drilling.UI/CRootView.cs:2365–2365](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2365-L2365) | NotifyManualShiftOffset | False |
+| [Drilling.UI/CRootView.cs:2561–2561](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2561-L2561) | NotifyManualShiftOffset | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4269,7 +4269,7 @@ flowchart TD
 | 552 | nameof | unresolved | None |
 | 553 | OnPropertyChanged | resolved | void Drilling.UI.Menu.CBindingBase.OnPropertyChanged(string?) · Drilling.UI/Menu/CBindingBase.cs:819 |
 | 553 | nameof | unresolved | None |
-| 556 | manual.MofPreview.SetShiftOffset | resolved | void Drilling.UI.Menu.Menus.CManualMofPreviewPanel.SetShiftOffset((double X, double Y)) · Drilling.UI/Menu/Menus/CMenuManual.cs:7105 |
+| 556 | manual.MofPreview.SetShiftOffset | resolved | void Drilling.UI.Menu.Menus.CManualMofPreviewPanel.SetShiftOffset((double X, double Y)) · Drilling.UI/Menu/Menus/CMenuManual.cs:7144 |
 | 556 | ReadShiftOffset | resolved | (double X, double Y) Drilling.UI.CRootView.ReadShiftOffset() · Drilling.UI/CRootView.cs:1842 |
 | 557 | OnPropertyChanged | resolved | void Drilling.UI.Menu.CBindingBase.OnPropertyChanged(string?) · Drilling.UI/Menu/CBindingBase.cs:819 |
 | 557 | nameof | unresolved | None |
@@ -4303,7 +4303,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsManualShiftOffsetVisible` · L561–567
 
-[Drilling.UI/CRootView.cs:561–567](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L561-L567)
+[Drilling.UI/CRootView.cs:561–567](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L561-L567)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4318,7 +4318,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsManualShiftOffsetVisible` · L563–566
 
-[Drilling.UI/CRootView.cs:563–566](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L563-L566)
+[Drilling.UI/CRootView.cs:563–566](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L563-L566)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4339,7 +4339,7 @@ flowchart TD
 
 ### PropertyDeclaration `CanSelectHead` · L569–575
 
-[Drilling.UI/CRootView.cs:569–575](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L569-L575)
+[Drilling.UI/CRootView.cs:569–575](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L569-L575)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4354,7 +4354,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_CanSelectHead` · L571–574
 
-[Drilling.UI/CRootView.cs:571–574](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L571-L574)
+[Drilling.UI/CRootView.cs:571–574](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L571-L574)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4375,7 +4375,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsSimulationEnvironment` · L577–583
 
-[Drilling.UI/CRootView.cs:577–583](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L577-L583)
+[Drilling.UI/CRootView.cs:577–583](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L577-L583)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4390,7 +4390,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsSimulationEnvironment` · L579–582
 
-[Drilling.UI/CRootView.cs:579–582](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L579-L582)
+[Drilling.UI/CRootView.cs:579–582](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L579-L582)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4411,7 +4411,7 @@ flowchart TD
 
 ### MethodDeclaration `CanStartAutoCycle` · L585–588
 
-[Drilling.UI/CRootView.cs:585–588](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L585-L588)
+[Drilling.UI/CRootView.cs:585–588](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L585-L588)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4424,8 +4424,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:208–208](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L208-L208) | CanStartAutoCycle | False |
-| [Drilling.UI/CRootView.cs:2092–2092](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2092-L2092) | CanStartAutoCycle | False |
+| [Drilling.UI/CRootView.cs:208–208](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L208-L208) | CanStartAutoCycle | False |
+| [Drilling.UI/CRootView.cs:2092–2092](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2092-L2092) | CanStartAutoCycle | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4444,7 +4444,7 @@ flowchart TD
 
 ### MethodDeclaration `CanStopAutoCycle` · L590–595
 
-[Drilling.UI/CRootView.cs:590–595](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L590-L595)
+[Drilling.UI/CRootView.cs:590–595](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L590-L595)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4457,8 +4457,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:219–219](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L219-L219) | CanStopAutoCycle | False |
-| [Drilling.UI/CRootView.cs:2226–2226](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2226-L2226) | CanStopAutoCycle | False |
+| [Drilling.UI/CRootView.cs:219–219](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L219-L219) | CanStopAutoCycle | False |
+| [Drilling.UI/CRootView.cs:2226–2226](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2226-L2226) | CanStopAutoCycle | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -4470,7 +4470,7 @@ flowchart TD
 
 ### MethodDeclaration `IsManualStartEligible` · L597–600
 
-[Drilling.UI/CRootView.cs:597–600](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L597-L600)
+[Drilling.UI/CRootView.cs:597–600](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L597-L600)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4483,12 +4483,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:587–587](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L587-L587) | IsManualStartEligible | False |
-| [Drilling.UI/CRootView.cs:1734–1734](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1734-L1734) | IsManualStartEligible | False |
-| [Drilling.UI/CRootView.cs:1753–1753](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1753-L1753) | IsManualStartEligible | False |
-| [Drilling.UI/CRootView.cs:1853–1853](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1853-L1853) | IsManualStartEligible | False |
-| [Drilling.UI/CRootView.cs:2134–2134](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2134-L2134) | IsManualStartEligible | False |
-| [Drilling.UI/CRootView.cs:2150–2150](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2150-L2150) | IsManualStartEligible | False |
+| [Drilling.UI/CRootView.cs:587–587](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L587-L587) | IsManualStartEligible | False |
+| [Drilling.UI/CRootView.cs:1734–1734](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1734-L1734) | IsManualStartEligible | False |
+| [Drilling.UI/CRootView.cs:1753–1753](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1753-L1753) | IsManualStartEligible | False |
+| [Drilling.UI/CRootView.cs:1853–1853](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1853-L1853) | IsManualStartEligible | False |
+| [Drilling.UI/CRootView.cs:2134–2134](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2134-L2134) | IsManualStartEligible | False |
+| [Drilling.UI/CRootView.cs:2150–2150](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2150-L2150) | IsManualStartEligible | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -4500,7 +4500,7 @@ flowchart TD
 
 ### MethodDeclaration `RefreshCurrentScreen` · L602–677
 
-[Drilling.UI/CRootView.cs:602–677](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L602-L677)
+[Drilling.UI/CRootView.cs:602–677](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L602-L677)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4513,21 +4513,21 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:398–398](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L398-L398) | RefreshCurrentScreen | False |
-| [Drilling.UI/CRootView.cs:674–674](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L674-L674) | RefreshCurrentScreen | False |
-| [Drilling.UI/CRootView.cs:747–747](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L747-L747) | RefreshCurrentScreen | False |
-| [Drilling.UI/CRootView.cs:809–809](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L809-L809) | RefreshCurrentScreen | False |
-| [Drilling.UI/CRootView.cs:1553–1553](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1553-L1553) | RefreshCurrentScreen | False |
-| [Drilling.UI/CRootView.cs:1769–1769](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1769-L1769) | RefreshCurrentScreen | False |
-| [Drilling.UI/CRootView.cs:2183–2183](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2183-L2183) | RefreshCurrentScreen | False |
-| [Drilling.UI/CRootView.cs:2222–2222](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2222-L2222) | RefreshCurrentScreen | False |
-| [Drilling.UI/CRootView.cs:2271–2271](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2271-L2271) | RefreshCurrentScreen | False |
-| [Drilling.UI/CRootView.cs:2305–2305](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2305-L2305) | RefreshCurrentScreen | False |
-| [Drilling.UI/CRootView.cs:2396–2396](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2396-L2396) | RefreshCurrentScreen | False |
-| [Drilling.UI/CRootView.cs:2403–2403](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2403-L2403) | RefreshCurrentScreen | False |
-| [Drilling.UI/CRootView.cs:2495–2495](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2495-L2495) | RefreshCurrentScreen | False |
-| [Drilling.UI/CRootView.cs:2676–2676](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2676-L2676) | RefreshCurrentScreen | False |
-| [Drilling.UI/CRootView.cs:3274–3274](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3274-L3274) | RefreshCurrentScreen | False |
+| [Drilling.UI/CRootView.cs:398–398](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L398-L398) | RefreshCurrentScreen | False |
+| [Drilling.UI/CRootView.cs:674–674](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L674-L674) | RefreshCurrentScreen | False |
+| [Drilling.UI/CRootView.cs:747–747](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L747-L747) | RefreshCurrentScreen | False |
+| [Drilling.UI/CRootView.cs:809–809](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L809-L809) | RefreshCurrentScreen | False |
+| [Drilling.UI/CRootView.cs:1553–1553](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1553-L1553) | RefreshCurrentScreen | False |
+| [Drilling.UI/CRootView.cs:1769–1769](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1769-L1769) | RefreshCurrentScreen | False |
+| [Drilling.UI/CRootView.cs:2183–2183](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2183-L2183) | RefreshCurrentScreen | False |
+| [Drilling.UI/CRootView.cs:2222–2222](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2222-L2222) | RefreshCurrentScreen | False |
+| [Drilling.UI/CRootView.cs:2271–2271](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2271-L2271) | RefreshCurrentScreen | False |
+| [Drilling.UI/CRootView.cs:2305–2305](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2305-L2305) | RefreshCurrentScreen | False |
+| [Drilling.UI/CRootView.cs:2396–2396](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2396-L2396) | RefreshCurrentScreen | False |
+| [Drilling.UI/CRootView.cs:2403–2403](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2403-L2403) | RefreshCurrentScreen | False |
+| [Drilling.UI/CRootView.cs:2495–2495](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2495-L2495) | RefreshCurrentScreen | False |
+| [Drilling.UI/CRootView.cs:2676–2676](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2676-L2676) | RefreshCurrentScreen | False |
+| [Drilling.UI/CRootView.cs:3274–3274](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3274-L3274) | RefreshCurrentScreen | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4641,7 +4641,7 @@ flowchart TD
 
 ### MethodDeclaration `ShowCachedScreenOrLoading` · L679–686
 
-[Drilling.UI/CRootView.cs:679–686](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L679-L686)
+[Drilling.UI/CRootView.cs:679–686](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L679-L686)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4660,7 +4660,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:363–363](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L363-L363) | ShowCachedScreenOrLoading | False |
+| [Drilling.UI/CRootView.cs:363–363](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L363-L363) | ShowCachedScreenOrLoading | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4685,7 +4685,7 @@ flowchart TD
 
 ### MethodDeclaration `RestartScreenBuild` · L688–699
 
-[Drilling.UI/CRootView.cs:688–699](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L688-L699)
+[Drilling.UI/CRootView.cs:688–699](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L688-L699)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4698,8 +4698,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:362–362](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L362-L362) | RestartScreenBuild | False |
-| [Drilling.UI/CRootView.cs:2838–2838](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2838-L2838) | RestartScreenBuild | False |
+| [Drilling.UI/CRootView.cs:362–362](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L362-L362) | RestartScreenBuild | False |
+| [Drilling.UI/CRootView.cs:2838–2838](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2838-L2838) | RestartScreenBuild | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4734,7 +4734,7 @@ flowchart TD
 
 ### MethodDeclaration `GetScreenBuildToken` · L701–707
 
-[Drilling.UI/CRootView.cs:701–707](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L701-L707)
+[Drilling.UI/CRootView.cs:701–707](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L701-L707)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4747,8 +4747,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:617–617](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L617-L617) | GetScreenBuildToken | False |
-| [Drilling.UI/CRootView.cs:664–664](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L664-L664) | GetScreenBuildToken | False |
+| [Drilling.UI/CRootView.cs:617–617](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L617-L617) | GetScreenBuildToken | False |
+| [Drilling.UI/CRootView.cs:664–664](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L664-L664) | GetScreenBuildToken | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -4770,7 +4770,7 @@ flowchart TD
 
 ### MethodDeclaration `ResetMenuStateOnOpen` · L709–720
 
-[Drilling.UI/CRootView.cs:709–720](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L709-L720)
+[Drilling.UI/CRootView.cs:709–720](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L709-L720)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4790,7 +4790,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:387–387](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L387-L387) | ResetMenuStateOnOpen | False |
+| [Drilling.UI/CRootView.cs:387–387](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L387-L387) | ResetMenuStateOnOpen | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4825,7 +4825,7 @@ flowchart TD
 
 ### MethodDeclaration `ResetSelectedManualHead` · L722–739
 
-[Drilling.UI/CRootView.cs:722–739](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L722-L739)
+[Drilling.UI/CRootView.cs:722–739](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L722-L739)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4838,7 +4838,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:713–713](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L713-L713) | ResetSelectedManualHead | False |
+| [Drilling.UI/CRootView.cs:713–713](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L713-L713) | ResetSelectedManualHead | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4885,7 +4885,7 @@ flowchart TD
 
 ### MethodDeclaration `ToggleTheme` · L741–749
 
-[Drilling.UI/CRootView.cs:741–749](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L741-L749)
+[Drilling.UI/CRootView.cs:741–749](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L741-L749)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4898,7 +4898,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:236–236](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L236-L236) | ToggleTheme | False |
+| [Drilling.UI/CRootView.cs:236–236](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L236-L236) | ToggleTheme | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4931,7 +4931,7 @@ flowchart TD
 
 ### MethodDeclaration `ToggleOperationMode` · L751–810
 
-[Drilling.UI/CRootView.cs:751–810](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L751-L810)
+[Drilling.UI/CRootView.cs:751–810](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L751-L810)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4951,7 +4951,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:243–243](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L243-L243) | ToggleOperationMode | False |
+| [Drilling.UI/CRootView.cs:243–243](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L243-L243) | ToggleOperationMode | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5080,7 +5080,7 @@ flowchart TD
 
 ### MethodDeclaration `InitializeAutoSequence` · L812–852
 
-[Drilling.UI/CRootView.cs:812–852](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L812-L852)
+[Drilling.UI/CRootView.cs:812–852](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L812-L852)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5093,7 +5093,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:254–254](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L254-L254) | InitializeAutoSequence | False |
+| [Drilling.UI/CRootView.cs:254–254](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L254-L254) | InitializeAutoSequence | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5171,7 +5171,7 @@ flowchart TD
 
 ### MethodDeclaration `CheckAutoModeInterlocks` · L854–880
 
-[Drilling.UI/CRootView.cs:854–880](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L854-L880)
+[Drilling.UI/CRootView.cs:854–880](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L854-L880)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5190,9 +5190,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:763–763](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L763-L763) | CheckAutoModeInterlocks | False |
-| [Drilling.UI/CRootView.cs:772–772](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L772-L772) | CheckAutoModeInterlocks | False |
-| [Drilling.UI/CRootView.cs:781–781](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L781-L781) | CheckAutoModeInterlocks | False |
+| [Drilling.UI/CRootView.cs:763–763](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L763-L763) | CheckAutoModeInterlocks | False |
+| [Drilling.UI/CRootView.cs:772–772](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L772-L772) | CheckAutoModeInterlocks | False |
+| [Drilling.UI/CRootView.cs:781–781](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L781-L781) | CheckAutoModeInterlocks | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5256,7 +5256,7 @@ flowchart TD
 
 ### MethodDeclaration `CheckStageMotionOwnership` · L882–908
 
-[Drilling.UI/CRootView.cs:882–908](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L882-L908)
+[Drilling.UI/CRootView.cs:882–908](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L882-L908)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5276,12 +5276,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:863–863](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L863-L863) | CheckStageMotionOwnership | False |
-| [Drilling.UI/CRootView.cs:870–870](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L870-L870) | CheckStageMotionOwnership | False |
-| [Drilling.UI/CRootView.cs:2094–2094](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2094-L2094) | CheckStageMotionOwnership | False |
-| [Drilling.UI/CRootView.cs:2116–2116](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2116-L2116) | CheckStageMotionOwnership | False |
-| [Drilling.UI/CRootView.cs:2125–2125](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2125-L2125) | CheckStageMotionOwnership | False |
-| [Drilling.UI/CRootView.cs:2155–2155](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2155-L2155) | CheckStageMotionOwnership | False |
+| [Drilling.UI/CRootView.cs:863–863](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L863-L863) | CheckStageMotionOwnership | False |
+| [Drilling.UI/CRootView.cs:870–870](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L870-L870) | CheckStageMotionOwnership | False |
+| [Drilling.UI/CRootView.cs:2094–2094](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2094-L2094) | CheckStageMotionOwnership | False |
+| [Drilling.UI/CRootView.cs:2116–2116](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2116-L2116) | CheckStageMotionOwnership | False |
+| [Drilling.UI/CRootView.cs:2125–2125](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2125-L2125) | CheckStageMotionOwnership | False |
+| [Drilling.UI/CRootView.cs:2155–2155](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2155-L2155) | CheckStageMotionOwnership | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5340,7 +5340,7 @@ flowchart TD
 
 ### MethodDeclaration `CanAccessMenu` · L910–920
 
-[Drilling.UI/CRootView.cs:910–920](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L910-L920)
+[Drilling.UI/CRootView.cs:910–920](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L910-L920)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5359,9 +5359,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:344–344](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L344-L344) | CanAccessMenu | False |
-| [Drilling.UI/CRootView.cs:946–946](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L946-L946) | CanAccessMenu | False |
-| [Drilling.UI/CRootView.cs:957–957](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L957-L957) | CanAccessMenu | False |
+| [Drilling.UI/CRootView.cs:344–344](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L344-L344) | CanAccessMenu | False |
+| [Drilling.UI/CRootView.cs:946–946](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L946-L946) | CanAccessMenu | False |
+| [Drilling.UI/CRootView.cs:957–957](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L957-L957) | CanAccessMenu | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5395,7 +5395,7 @@ flowchart TD
 
 ### MethodDeclaration `IsReviewNavigationLocked` · L922–936
 
-[Drilling.UI/CRootView.cs:922–936](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L922-L936)
+[Drilling.UI/CRootView.cs:922–936](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L922-L936)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5414,7 +5414,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:336–336](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L336-L336) | IsReviewNavigationLocked | False |
+| [Drilling.UI/CRootView.cs:336–336](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L336-L336) | IsReviewNavigationLocked | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5447,7 +5447,7 @@ flowchart TD
 
 ### MethodDeclaration `ApplyMenuAccessForOperationMode` · L938–948
 
-[Drilling.UI/CRootView.cs:938–948](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L938-L948)
+[Drilling.UI/CRootView.cs:938–948](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L938-L948)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5460,9 +5460,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:195–195](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L195-L195) | ApplyMenuAccessForOperationMode | False |
-| [Drilling.UI/CRootView.cs:396–396](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L396-L396) | ApplyMenuAccessForOperationMode | False |
-| [Drilling.UI/CRootView.cs:962–962](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L962-L962) | ApplyMenuAccessForOperationMode | False |
+| [Drilling.UI/CRootView.cs:195–195](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L195-L195) | ApplyMenuAccessForOperationMode | False |
+| [Drilling.UI/CRootView.cs:396–396](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L396-L396) | ApplyMenuAccessForOperationMode | False |
+| [Drilling.UI/CRootView.cs:962–962](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L962-L962) | ApplyMenuAccessForOperationMode | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5492,7 +5492,7 @@ flowchart TD
 
 ### MethodDeclaration `RefreshOperationModeAccess` · L950–968
 
-[Drilling.UI/CRootView.cs:950–968](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L950-L968)
+[Drilling.UI/CRootView.cs:950–968](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L950-L968)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5505,12 +5505,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:800–800](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L800-L800) | RefreshOperationModeAccess | False |
-| [Drilling.UI/CRootView.cs:1303–1303](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1303-L1303) | RefreshOperationModeAccess | False |
-| [Drilling.UI/CRootView.cs:1332–1332](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1332-L1332) | RefreshOperationModeAccess | False |
-| [Drilling.UI/CRootView.cs:1549–1549](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1549-L1549) | RefreshOperationModeAccess | False |
-| [Drilling.UI/CRootView.cs:2366–2366](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2366-L2366) | RefreshOperationModeAccess | False |
-| [Drilling.UI/CRootView.cs:3242–3242](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3242-L3242) | RefreshOperationModeAccess | False |
+| [Drilling.UI/CRootView.cs:800–800](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L800-L800) | RefreshOperationModeAccess | False |
+| [Drilling.UI/CRootView.cs:1303–1303](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1303-L1303) | RefreshOperationModeAccess | False |
+| [Drilling.UI/CRootView.cs:1332–1332](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1332-L1332) | RefreshOperationModeAccess | False |
+| [Drilling.UI/CRootView.cs:1549–1549](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1549-L1549) | RefreshOperationModeAccess | False |
+| [Drilling.UI/CRootView.cs:2366–2366](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2366-L2366) | RefreshOperationModeAccess | False |
+| [Drilling.UI/CRootView.cs:3242–3242](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3242-L3242) | RefreshOperationModeAccess | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5555,7 +5555,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesItem` · L952–955
 
-[Drilling.UI/CRootView.cs:952–955](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L952-L955)
+[Drilling.UI/CRootView.cs:952–955](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L952-L955)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5582,7 +5582,7 @@ flowchart TD
 
 ### MethodDeclaration `RefreshShellStatusItems` · L970–981
 
-[Drilling.UI/CRootView.cs:970–981](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L970-L981)
+[Drilling.UI/CRootView.cs:970–981](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L970-L981)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5595,16 +5595,16 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:270–270](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L270-L270) | RefreshShellStatusItems | False |
-| [Drilling.UI/CRootView.cs:397–397](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L397-L397) | RefreshShellStatusItems | False |
-| [Drilling.UI/CRootView.cs:746–746](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L746-L746) | RefreshShellStatusItems | False |
-| [Drilling.UI/CRootView.cs:807–807](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L807-L807) | RefreshShellStatusItems | False |
-| [Drilling.UI/CRootView.cs:1304–1304](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1304-L1304) | RefreshShellStatusItems | False |
-| [Drilling.UI/CRootView.cs:1335–1335](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1335-L1335) | RefreshShellStatusItems | False |
-| [Drilling.UI/CRootView.cs:2395–2395](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2395-L2395) | RefreshShellStatusItems | False |
-| [Drilling.UI/CRootView.cs:2402–2402](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2402-L2402) | RefreshShellStatusItems | False |
-| [Drilling.UI/CRootView.cs:3244–3244](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3244-L3244) | RefreshShellStatusItems | False |
-| [Drilling.UI/CRootView.cs:3261–3261](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3261-L3261) | RefreshShellStatusItems | False |
+| [Drilling.UI/CRootView.cs:270–270](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L270-L270) | RefreshShellStatusItems | False |
+| [Drilling.UI/CRootView.cs:397–397](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L397-L397) | RefreshShellStatusItems | False |
+| [Drilling.UI/CRootView.cs:746–746](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L746-L746) | RefreshShellStatusItems | False |
+| [Drilling.UI/CRootView.cs:807–807](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L807-L807) | RefreshShellStatusItems | False |
+| [Drilling.UI/CRootView.cs:1304–1304](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1304-L1304) | RefreshShellStatusItems | False |
+| [Drilling.UI/CRootView.cs:1335–1335](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1335-L1335) | RefreshShellStatusItems | False |
+| [Drilling.UI/CRootView.cs:2395–2395](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2395-L2395) | RefreshShellStatusItems | False |
+| [Drilling.UI/CRootView.cs:2402–2402](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2402-L2402) | RefreshShellStatusItems | False |
+| [Drilling.UI/CRootView.cs:3244–3244](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3244-L3244) | RefreshShellStatusItems | False |
+| [Drilling.UI/CRootView.cs:3261–3261](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3261-L3261) | RefreshShellStatusItems | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5658,7 +5658,7 @@ flowchart TD
 
 ### MethodDeclaration `RefreshSystemStatus` · L983–1003
 
-[Drilling.UI/CRootView.cs:983–1003](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L983-L1003)
+[Drilling.UI/CRootView.cs:983–1003](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L983-L1003)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5671,9 +5671,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:2480–2480](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2480-L2480) | RefreshSystemStatus | False |
-| [Drilling.UI/CRootView.cs:2488–2488](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2488-L2488) | RefreshSystemStatus | False |
-| [Drilling.UI/CRootView.cs:2499–2499](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2499-L2499) | RefreshSystemStatus | False |
+| [Drilling.UI/CRootView.cs:2480–2480](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2480-L2480) | RefreshSystemStatus | False |
+| [Drilling.UI/CRootView.cs:2488–2488](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2488-L2488) | RefreshSystemStatus | False |
+| [Drilling.UI/CRootView.cs:2499–2499](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2499-L2499) | RefreshSystemStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5716,7 +5716,7 @@ flowchart TD
 
 ### MethodDeclaration `WaitForInitialProcessModelPreparation` · L1005–1019
 
-[Drilling.UI/CRootView.cs:1005–1019](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1005-L1019)
+[Drilling.UI/CRootView.cs:1005–1019](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1005-L1019)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5735,9 +5735,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:780–780](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L780-L780) | WaitForInitialProcessModelPreparation | False |
-| [Drilling.UI/CRootView.cs:2095–2095](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2095-L2095) | WaitForInitialProcessModelPreparation | False |
-| [Drilling.UI/CRootView.cs:2148–2148](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2148-L2148) | WaitForInitialProcessModelPreparation | False |
+| [Drilling.UI/CRootView.cs:780–780](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L780-L780) | WaitForInitialProcessModelPreparation | False |
+| [Drilling.UI/CRootView.cs:2095–2095](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2095-L2095) | WaitForInitialProcessModelPreparation | False |
+| [Drilling.UI/CRootView.cs:2148–2148](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2148-L2148) | WaitForInitialProcessModelPreparation | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5775,7 +5775,7 @@ flowchart TD
 
 ### MethodDeclaration `RefreshMonitorLiveData` · L1021–1051
 
-[Drilling.UI/CRootView.cs:1021–1051](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1021-L1051)
+[Drilling.UI/CRootView.cs:1021–1051](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1021-L1051)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5788,14 +5788,14 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:2465–2465](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2465-L2465) | RefreshMonitorLiveData | False |
+| [Drilling.UI/CRootView.cs:2465–2465](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2465-L2465) | RefreshMonitorLiveData | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
 | 1031 | _menus.TryGetValue | resolved · 동적 구현 선택 가능 | bool System.Collections.Generic.IReadOnlyDictionary<Drilling.UI.Menu.Menus.EN_MENU, Drilling.UI.Menu.Menus.CMenuBase>.TryGetValue(Drilling.UI.Menu.Menus.EN_MENU, out Drilling.UI.Menu.Menus.CMenuBase) |
-| 1033 | monitor.RefreshLiveData | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:945 |
+| 1033 | monitor.RefreshLiveData | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:947 |
 | 1036 | Stopwatch.GetTimestamp | resolved | long System.Diagnostics.Stopwatch.GetTimestamp() |
 | 1037 | HasElapsed | resolved | bool Drilling.UI.CRootView.HasElapsed(long, long, System.TimeSpan) · Drilling.UI/CRootView.cs:1281 |
 | 1040 | RefreshShellCommunicationStatus | resolved | System.Threading.Tasks.Task Drilling.UI.CRootView.RefreshShellCommunicationStatus(System.Threading.CancellationToken) · Drilling.UI/CRootView.cs:1293 |
@@ -5847,7 +5847,7 @@ flowchart TD
 
 ### MethodDeclaration `RefreshMainLiveStatus` · L1053–1105
 
-[Drilling.UI/CRootView.cs:1053–1105](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1053-L1105)
+[Drilling.UI/CRootView.cs:1053–1105](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1053-L1105)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5860,7 +5860,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:2487–2487](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2487-L2487) | RefreshMainLiveStatus | False |
+| [Drilling.UI/CRootView.cs:2487–2487](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2487-L2487) | RefreshMainLiveStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5947,7 +5947,7 @@ flowchart TD
 
 ### MethodDeclaration `RefreshManualScannerStatus` · L1107–1133
 
-[Drilling.UI/CRootView.cs:1107–1133](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1107-L1133)
+[Drilling.UI/CRootView.cs:1107–1133](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1107-L1133)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5960,7 +5960,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:2479–2479](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2479-L2479) | RefreshManualScannerStatus | False |
+| [Drilling.UI/CRootView.cs:2479–2479](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2479-L2479) | RefreshManualScannerStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6006,7 +6006,7 @@ flowchart TD
 
 ### MethodDeclaration `CancelMainLiveStatusRefresh` · L1135–1145
 
-[Drilling.UI/CRootView.cs:1135–1145](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1135-L1145)
+[Drilling.UI/CRootView.cs:1135–1145](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1135-L1145)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6019,7 +6019,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:368–368](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L368-L368) | CancelMainLiveStatusRefresh | False |
+| [Drilling.UI/CRootView.cs:368–368](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L368-L368) | CancelMainLiveStatusRefresh | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6050,7 +6050,7 @@ flowchart TD
 
 ### MethodDeclaration `StopMainScannerStatusPolling` · L1147–1155
 
-[Drilling.UI/CRootView.cs:1147–1155](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1147-L1155)
+[Drilling.UI/CRootView.cs:1147–1155](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1147-L1155)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6063,7 +6063,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:1163–1163](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1163-L1163) | StopMainScannerStatusPolling | False |
+| [Drilling.UI/CRootView.cs:1163–1163](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1163-L1163) | StopMainScannerStatusPolling | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6094,7 +6094,7 @@ flowchart TD
 
 ### MethodDeclaration `QueueMainScannerStatusPollingStop` · L1157–1172
 
-[Drilling.UI/CRootView.cs:1157–1172](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1157-L1172)
+[Drilling.UI/CRootView.cs:1157–1172](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1157-L1172)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6107,7 +6107,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:369–369](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L369-L369) | QueueMainScannerStatusPollingStop | False |
+| [Drilling.UI/CRootView.cs:369–369](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L369-L369) | QueueMainScannerStatusPollingStop | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6126,7 +6126,7 @@ flowchart TD
 
 ### LocalFunctionStatement `StopPolling` · L1159–1169
 
-[Drilling.UI/CRootView.cs:1159–1169](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1159-L1169)
+[Drilling.UI/CRootView.cs:1159–1169](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1159-L1169)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6168,7 +6168,7 @@ flowchart TD
 
 ### MethodDeclaration `StopManualScannerStatusPolling` · L1174–1182
 
-[Drilling.UI/CRootView.cs:1174–1182](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1174-L1182)
+[Drilling.UI/CRootView.cs:1174–1182](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1174-L1182)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6181,7 +6181,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:1190–1190](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1190-L1190) | StopManualScannerStatusPolling | False |
+| [Drilling.UI/CRootView.cs:1190–1190](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1190-L1190) | StopManualScannerStatusPolling | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6212,7 +6212,7 @@ flowchart TD
 
 ### MethodDeclaration `QueueManualScannerStatusPollingStop` · L1184–1199
 
-[Drilling.UI/CRootView.cs:1184–1199](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1184-L1199)
+[Drilling.UI/CRootView.cs:1184–1199](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1184-L1199)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6225,7 +6225,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:374–374](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L374-L374) | QueueManualScannerStatusPollingStop | False |
+| [Drilling.UI/CRootView.cs:374–374](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L374-L374) | QueueManualScannerStatusPollingStop | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6244,7 +6244,7 @@ flowchart TD
 
 ### LocalFunctionStatement `StopPolling` · L1186–1196
 
-[Drilling.UI/CRootView.cs:1186–1196](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1186-L1196)
+[Drilling.UI/CRootView.cs:1186–1196](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1186-L1196)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6286,7 +6286,7 @@ flowchart TD
 
 ### MethodDeclaration `IsMainLiveStatusTargetCurrent` · L1201–1204
 
-[Drilling.UI/CRootView.cs:1201–1204](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1201-L1204)
+[Drilling.UI/CRootView.cs:1201–1204](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1201-L1204)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6306,9 +6306,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:1074–1074](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1074-L1074) | IsMainLiveStatusTargetCurrent | False |
-| [Drilling.UI/CRootView.cs:1079–1079](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1079-L1079) | IsMainLiveStatusTargetCurrent | False |
-| [Drilling.UI/CRootView.cs:1083–1083](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1083-L1083) | IsMainLiveStatusTargetCurrent | False |
+| [Drilling.UI/CRootView.cs:1074–1074](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1074-L1074) | IsMainLiveStatusTargetCurrent | False |
+| [Drilling.UI/CRootView.cs:1079–1079](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1079-L1079) | IsMainLiveStatusTargetCurrent | False |
+| [Drilling.UI/CRootView.cs:1083–1083](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1083-L1083) | IsMainLiveStatusTargetCurrent | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6329,7 +6329,7 @@ flowchart TD
 
 ### MethodDeclaration `ReportMainLiveStatusError` · L1206–1221
 
-[Drilling.UI/CRootView.cs:1206–1221](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1206-L1221)
+[Drilling.UI/CRootView.cs:1206–1221](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1206-L1221)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6348,7 +6348,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:1085–1085](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1085-L1085) | ReportMainLiveStatusError | False |
+| [Drilling.UI/CRootView.cs:1085–1085](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1085-L1085) | ReportMainLiveStatusError | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6395,7 +6395,7 @@ flowchart TD
 
 ### MethodDeclaration `ReportStaleMainLiveStatusError` · L1223–1232
 
-[Drilling.UI/CRootView.cs:1223–1232](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1223-L1232)
+[Drilling.UI/CRootView.cs:1223–1232](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1223-L1232)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6414,7 +6414,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:1089–1089](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1089-L1089) | ReportStaleMainLiveStatusError | False |
+| [Drilling.UI/CRootView.cs:1089–1089](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1089-L1089) | ReportStaleMainLiveStatusError | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6447,7 +6447,7 @@ flowchart TD
 
 ### MethodDeclaration `ReportMainLiveStatusRestored` · L1234–1245
 
-[Drilling.UI/CRootView.cs:1234–1245](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1234-L1245)
+[Drilling.UI/CRootView.cs:1234–1245](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1234-L1245)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6460,7 +6460,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:1076–1076](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1076-L1076) | ReportMainLiveStatusRestored | False |
+| [Drilling.UI/CRootView.cs:1076–1076](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1076-L1076) | ReportMainLiveStatusRestored | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6492,7 +6492,7 @@ flowchart TD
 
 ### MethodDeclaration `ReportClockTickError` · L1247–1261
 
-[Drilling.UI/CRootView.cs:1247–1261](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1247-L1261)
+[Drilling.UI/CRootView.cs:1247–1261](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1247-L1261)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6511,7 +6511,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:2503–2503](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2503-L2503) | ReportClockTickError | False |
+| [Drilling.UI/CRootView.cs:2503–2503](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2503-L2503) | ReportClockTickError | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6557,7 +6557,7 @@ flowchart TD
 
 ### MethodDeclaration `QueueStationStateLog` · L1263–1279
 
-[Drilling.UI/CRootView.cs:1263–1279](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1263-L1279)
+[Drilling.UI/CRootView.cs:1263–1279](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1263-L1279)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6578,10 +6578,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:1220–1220](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1220-L1220) | QueueStationStateLog | False |
-| [Drilling.UI/CRootView.cs:1231–1231](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1231-L1231) | QueueStationStateLog | False |
-| [Drilling.UI/CRootView.cs:1244–1244](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1244-L1244) | QueueStationStateLog | False |
-| [Drilling.UI/CRootView.cs:1260–1260](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1260-L1260) | QueueStationStateLog | False |
+| [Drilling.UI/CRootView.cs:1220–1220](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1220-L1220) | QueueStationStateLog | False |
+| [Drilling.UI/CRootView.cs:1231–1231](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1231-L1231) | QueueStationStateLog | False |
+| [Drilling.UI/CRootView.cs:1244–1244](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1244-L1244) | QueueStationStateLog | False |
+| [Drilling.UI/CRootView.cs:1260–1260](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1260-L1260) | QueueStationStateLog | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6604,7 +6604,7 @@ flowchart TD
 
 ### LocalFunctionStatement `WriteStationStateLog` · L1266–1276
 
-[Drilling.UI/CRootView.cs:1266–1276](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1266-L1276)
+[Drilling.UI/CRootView.cs:1266–1276](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1266-L1276)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6646,7 +6646,7 @@ flowchart TD
 
 ### MethodDeclaration `HasElapsed` · L1281–1291
 
-[Drilling.UI/CRootView.cs:1281–1291](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1281-L1291)
+[Drilling.UI/CRootView.cs:1281–1291](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1281-L1291)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6667,13 +6667,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:1037–1037](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1037-L1037) | HasElapsed | False |
-| [Drilling.UI/CRootView.cs:1210–1210](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1210-L1210) | HasElapsed | False |
-| [Drilling.UI/CRootView.cs:1251–1251](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1251-L1251) | HasElapsed | False |
-| [Drilling.UI/CRootView.cs:2457–2457](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2457-L2457) | HasElapsed | False |
-| [Drilling.UI/CRootView.cs:2458–2458](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2458-L2458) | HasElapsed | False |
-| [Drilling.UI/CRootView.cs:2460–2460](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2460-L2460) | HasElapsed | False |
-| [Drilling.UI/CRootView.cs:2461–2461](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2461-L2461) | HasElapsed | False |
+| [Drilling.UI/CRootView.cs:1037–1037](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1037-L1037) | HasElapsed | False |
+| [Drilling.UI/CRootView.cs:1210–1210](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1210-L1210) | HasElapsed | False |
+| [Drilling.UI/CRootView.cs:1251–1251](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1251-L1251) | HasElapsed | False |
+| [Drilling.UI/CRootView.cs:2457–2457](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2457-L2457) | HasElapsed | False |
+| [Drilling.UI/CRootView.cs:2458–2458](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2458-L2458) | HasElapsed | False |
+| [Drilling.UI/CRootView.cs:2460–2460](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2460-L2460) | HasElapsed | False |
+| [Drilling.UI/CRootView.cs:2461–2461](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2461-L2461) | HasElapsed | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -6700,7 +6700,7 @@ flowchart TD
 
 ### MethodDeclaration `RefreshShellCommunicationStatus` · L1293–1306
 
-[Drilling.UI/CRootView.cs:1293–1306](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1293-L1306)
+[Drilling.UI/CRootView.cs:1293–1306](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1293-L1306)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6719,14 +6719,14 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:1040–1040](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1040-L1040) | RefreshShellCommunicationStatus | False |
+| [Drilling.UI/CRootView.cs:1040–1040](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1040-L1040) | RefreshShellCommunicationStatus | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1295 | _interfaceManager.GetCommunicationStatus | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_DEVICE_COMM_STATUS> Drilling.Common.Interface.CInterfaceManager.GetCommunicationStatus(System.Threading.CancellationToken) · Drilling.Common/Interface/CInterfaceManager.cs:567 |
-| 1296 | _interfaceManager.GetInterfaceCommunicationList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> Drilling.Common.Interface.CInterfaceManager.GetInterfaceCommunicationList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:537 |
+| 1295 | _interfaceManager.GetCommunicationStatus | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_DEVICE_COMM_STATUS> Drilling.Common.Interface.CInterfaceManager.GetCommunicationStatus(System.Threading.CancellationToken) · Drilling.Common/Interface/CInterfaceManager.cs:556 |
+| 1296 | _interfaceManager.GetInterfaceCommunicationList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> Drilling.Common.Interface.CInterfaceManager.GetInterfaceCommunicationList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:526 |
 | 1299 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
 | 1301 | NormalizeCommunicationStatuses | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_DEVICE_COMM_STATUS> Drilling.UI.CRootView.NormalizeCommunicationStatuses(System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_DEVICE_COMM_STATUS>) · Drilling.UI/CRootView.cs:2935 |
 | 1303 | RefreshOperationModeAccess | resolved | void Drilling.UI.CRootView.RefreshOperationModeAccess() · Drilling.UI/CRootView.cs:950 |
@@ -6756,7 +6756,7 @@ flowchart TD
 
 ### MethodDeclaration `GetSystemStatusSnapshot` · L1308–1324
 
-[Drilling.UI/CRootView.cs:1308–1324](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1308-L1324)
+[Drilling.UI/CRootView.cs:1308–1324](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1308-L1324)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6775,8 +6775,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:653–653](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L653-L653) | GetSystemStatusSnapshot | False |
-| [Drilling.UI/CRootView.cs:993–993](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L993-L993) | GetSystemStatusSnapshot | False |
+| [Drilling.UI/CRootView.cs:653–653](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L653-L653) | GetSystemStatusSnapshot | False |
+| [Drilling.UI/CRootView.cs:993–993](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L993-L993) | GetSystemStatusSnapshot | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6817,7 +6817,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ReadSystemStatusSource` · L1313–1318
 
-[Drilling.UI/CRootView.cs:1313–1318](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1313-L1318)
+[Drilling.UI/CRootView.cs:1313–1318](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1313-L1318)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6832,8 +6832,8 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1315 | _interfaceManager.GetCommunicationStatus | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_DEVICE_COMM_STATUS> Drilling.Common.Interface.CInterfaceManager.GetCommunicationStatus(System.Threading.CancellationToken) · Drilling.Common/Interface/CInterfaceManager.cs:567 |
-| 1316 | _interfaceManager.GetInterfaceCommunicationList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> Drilling.Common.Interface.CInterfaceManager.GetInterfaceCommunicationList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:537 |
+| 1315 | _interfaceManager.GetCommunicationStatus | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_DEVICE_COMM_STATUS> Drilling.Common.Interface.CInterfaceManager.GetCommunicationStatus(System.Threading.CancellationToken) · Drilling.Common/Interface/CInterfaceManager.cs:556 |
+| 1316 | _interfaceManager.GetInterfaceCommunicationList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> Drilling.Common.Interface.CInterfaceManager.GetInterfaceCommunicationList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:526 |
 | 1317 | new ST_SYSTEM_STATUS_SOURCE | resolved | Drilling.UI.ST_SYSTEM_STATUS_SOURCE.ST_SYSTEM_STATUS_SOURCE(string, Drilling.Common.Managers.EN_SYSTEM_MODE, Drilling.Common.Managers.EN_PM_LOCK_STATE, System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_DEVICE_COMM_STATUS>, System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS>) · Drilling.UI/CRootView.cs:3473 |
 | 1317 | NormalizeCommunicationStatuses | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_DEVICE_COMM_STATUS> Drilling.UI.CRootView.NormalizeCommunicationStatuses(System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_DEVICE_COMM_STATUS>) · Drilling.UI/CRootView.cs:2935 |
 
@@ -6855,7 +6855,7 @@ flowchart TD
 
 ### MethodDeclaration `ApplySystemStatusSnapshot` · L1326–1336
 
-[Drilling.UI/CRootView.cs:1326–1336](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1326-L1336)
+[Drilling.UI/CRootView.cs:1326–1336](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1326-L1336)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6875,8 +6875,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:653–653](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L653-L653) | ApplySystemStatusSnapshot | False |
-| [Drilling.UI/CRootView.cs:993–993](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L993-L993) | ApplySystemStatusSnapshot | False |
+| [Drilling.UI/CRootView.cs:653–653](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L653-L653) | ApplySystemStatusSnapshot | False |
+| [Drilling.UI/CRootView.cs:993–993](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L993-L993) | ApplySystemStatusSnapshot | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6908,7 +6908,7 @@ flowchart TD
 
 ### MethodDeclaration `GetPMLockStatus` · L1338–1341
 
-[Drilling.UI/CRootView.cs:1338–1341](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1338-L1341)
+[Drilling.UI/CRootView.cs:1338–1341](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1338-L1341)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6929,7 +6929,7 @@ flowchart TD
 
 ### MethodDeclaration `TryEnterPmLock` · L1343–1393
 
-[Drilling.UI/CRootView.cs:1343–1393](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1343-L1393)
+[Drilling.UI/CRootView.cs:1343–1393](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1343-L1393)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6942,7 +6942,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:330–330](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L330-L330) | TryEnterPmLock | False |
+| [Drilling.UI/CRootView.cs:330–330](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L330-L330) | TryEnterPmLock | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7024,7 +7024,7 @@ flowchart TD
 
 ### MethodDeclaration `TryGetManualOperationBlocker` · L1395–1448
 
-[Drilling.UI/CRootView.cs:1395–1448](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1395-L1448)
+[Drilling.UI/CRootView.cs:1395–1448](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1395-L1448)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7043,10 +7043,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:1352–1352](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1352-L1352) | TryGetManualOperationBlocker | False |
-| [Drilling.UI/CRootView.cs:1371–1371](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1371-L1371) | TryGetManualOperationBlocker | False |
-| [Drilling.UI/CRootView.cs:2810–2810](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2810-L2810) | TryGetManualOperationBlocker | False |
-| [Drilling.UI/CRootView.cs:2822–2822](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2822-L2822) | TryGetManualOperationBlocker | False |
+| [Drilling.UI/CRootView.cs:1352–1352](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1352-L1352) | TryGetManualOperationBlocker | False |
+| [Drilling.UI/CRootView.cs:1371–1371](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1371-L1371) | TryGetManualOperationBlocker | False |
+| [Drilling.UI/CRootView.cs:2810–2810](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2810-L2810) | TryGetManualOperationBlocker | False |
+| [Drilling.UI/CRootView.cs:2822–2822](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2822-L2822) | TryGetManualOperationBlocker | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7124,7 +7124,7 @@ flowchart TD
 
 ### MethodDeclaration `ValidatePmReason` · L1450–1457
 
-[Drilling.UI/CRootView.cs:1450–1457](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1450-L1457)
+[Drilling.UI/CRootView.cs:1450–1457](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1450-L1457)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7176,7 +7176,7 @@ flowchart TD
 
 ### MethodDeclaration `RequestPmUnlockForNavigation` · L1459–1483
 
-[Drilling.UI/CRootView.cs:1459–1483](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1459-L1483)
+[Drilling.UI/CRootView.cs:1459–1483](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1459-L1483)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7195,7 +7195,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:322–322](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L322-L322) | RequestPmUnlockForNavigation | False |
+| [Drilling.UI/CRootView.cs:322–322](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L322-L322) | RequestPmUnlockForNavigation | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7245,7 +7245,7 @@ flowchart TD
 
 ### MethodDeclaration `QueueNavigationMenuSelectionSync` · L1485–1506
 
-[Drilling.UI/CRootView.cs:1485–1506](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1485-L1506)
+[Drilling.UI/CRootView.cs:1485–1506](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1485-L1506)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7258,7 +7258,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:416–416](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L416-L416) | QueueNavigationMenuSelectionSync | False |
+| [Drilling.UI/CRootView.cs:416–416](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L416-L416) | QueueNavigationMenuSelectionSync | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7304,7 +7304,7 @@ flowchart TD
 
 ### MethodDeclaration `SyncNavigationMenuSelection` · L1508–1514
 
-[Drilling.UI/CRootView.cs:1508–1514](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1508-L1514)
+[Drilling.UI/CRootView.cs:1508–1514](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1508-L1514)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7317,8 +7317,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:361–361](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L361-L361) | SyncNavigationMenuSelection | False |
-| [Drilling.UI/CRootView.cs:1490–1490](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1490-L1490) | SyncNavigationMenuSelection | False |
+| [Drilling.UI/CRootView.cs:361–361](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L361-L361) | SyncNavigationMenuSelection | False |
+| [Drilling.UI/CRootView.cs:1490–1490](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1490-L1490) | SyncNavigationMenuSelection | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7338,7 +7338,7 @@ flowchart TD
 
 ### MethodDeclaration `UnlockPm` · L1516–1566
 
-[Drilling.UI/CRootView.cs:1516–1566](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1516-L1566)
+[Drilling.UI/CRootView.cs:1516–1566](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1516-L1566)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7358,7 +7358,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:1477–1477](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1477-L1477) | UnlockPm | False |
+| [Drilling.UI/CRootView.cs:1477–1477](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1477-L1477) | UnlockPm | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7457,7 +7457,7 @@ flowchart TD
 
 ### MethodDeclaration `Replace` · L1568–1581
 
-[Drilling.UI/CRootView.cs:1568–1581](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1568-L1581)
+[Drilling.UI/CRootView.cs:1568–1581](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1568-L1581)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7477,10 +7477,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:976–976](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L976-L976) | Replace | False |
-| [Drilling.UI/CRootView.cs:977–977](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L977-L977) | Replace | False |
-| [Drilling.UI/CRootView.cs:978–978](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L978-L978) | Replace | False |
-| [Drilling.UI/CRootView.cs:979–979](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L979-L979) | Replace | False |
+| [Drilling.UI/CRootView.cs:976–976](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L976-L976) | Replace | False |
+| [Drilling.UI/CRootView.cs:977–977](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L977-L977) | Replace | False |
+| [Drilling.UI/CRootView.cs:978–978](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L978-L978) | Replace | False |
+| [Drilling.UI/CRootView.cs:979–979](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L979-L979) | Replace | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7520,7 +7520,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateHeaderStatusItems` · L1583–1600
 
-[Drilling.UI/CRootView.cs:1583–1600](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1583-L1600)
+[Drilling.UI/CRootView.cs:1583–1600](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1583-L1600)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7533,7 +7533,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:975–975](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L975-L975) | CreateHeaderStatusItems | False |
+| [Drilling.UI/CRootView.cs:975–975](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L975-L975) | CreateHeaderStatusItems | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7579,7 +7579,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectItem` · L1592–1595
 
-[Drilling.UI/CRootView.cs:1592–1595](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1592-L1595)
+[Drilling.UI/CRootView.cs:1592–1595](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1592-L1595)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7613,7 +7613,7 @@ flowchart TD
 
 ### MethodDeclaration `IsHeaderContextStatusItem` · L1602–1605
 
-[Drilling.UI/CRootView.cs:1602–1605](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1602-L1605)
+[Drilling.UI/CRootView.cs:1602–1605](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1602-L1605)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7632,7 +7632,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:978–978](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L978-L978) | IsHeaderContextStatusItem | False |
+| [Drilling.UI/CRootView.cs:978–978](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L978-L978) | IsHeaderContextStatusItem | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7653,7 +7653,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateFooterStatusItems` · L1607–1678
 
-[Drilling.UI/CRootView.cs:1607–1678](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1607-L1678)
+[Drilling.UI/CRootView.cs:1607–1678](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1607-L1678)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7672,7 +7672,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:979–979](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L979-L979) | CreateFooterStatusItems | False |
+| [Drilling.UI/CRootView.cs:979–979](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L979-L979) | CreateFooterStatusItems | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7806,7 +7806,7 @@ flowchart TD
 
 ### LocalFunctionStatement `IsIsEdited` · L1620–1623
 
-[Drilling.UI/CRootView.cs:1620–1623](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1620-L1623)
+[Drilling.UI/CRootView.cs:1620–1623](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1620-L1623)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7833,7 +7833,7 @@ flowchart TD
 
 ### LocalFunctionStatement `IsIsModified` · L1635–1638
 
-[Drilling.UI/CRootView.cs:1635–1638](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1635-L1638)
+[Drilling.UI/CRootView.cs:1635–1638](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1635-L1638)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7860,7 +7860,7 @@ flowchart TD
 
 ### MethodDeclaration `InitializeProcessModel` · L1680–1713
 
-[Drilling.UI/CRootView.cs:1680–1713](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1680-L1713)
+[Drilling.UI/CRootView.cs:1680–1713](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1680-L1713)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7880,7 +7880,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:277–277](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L277-L277) | InitializeProcessModel | False |
+| [Drilling.UI/CRootView.cs:277–277](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L277-L277) | InitializeProcessModel | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7889,7 +7889,7 @@ flowchart TD
 | 1684 | PrepareInitialProcess | resolved | System.Threading.Tasks.Task Drilling.UI.CRootView.PrepareInitialProcess(bool, System.Threading.CancellationToken, Drilling.Common.Recipe.ST_MANUAL_SHIFT_OFFSET_RUN?, Drilling.UI.CStartupProgress?) · Drilling.UI/CRootView.cs:1715 |
 | 1686 | .MainPrepared.TrySetResult | resolved | bool System.Threading.Tasks.TaskCompletionSource.TrySetResult() |
 | 1690 | _menus.TryGetValue | resolved · 동적 구현 선택 가능 | bool System.Collections.Generic.IReadOnlyDictionary<Drilling.UI.Menu.Menus.EN_MENU, Drilling.UI.Menu.Menus.CMenuBase>.TryGetValue(Drilling.UI.Menu.Menus.EN_MENU, out Drilling.UI.Menu.Menus.CMenuBase) |
-| 1692 | menu.ManualInspection.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:145 |
+| 1692 | menu.ManualInspection.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:147 |
 | 1697 | Debug.WriteLine | resolved | void System.Diagnostics.Debug.WriteLine(string?) |
 | 1704 | .MainPrepared.TrySetException | resolved | bool System.Threading.Tasks.TaskCompletionSource.TrySetException(System.Exception) |
 | 1709 | .MainPrepared.TrySetException | resolved | bool System.Threading.Tasks.TaskCompletionSource.TrySetException(System.Exception) |
@@ -7953,7 +7953,7 @@ flowchart TD
 
 ### MethodDeclaration `PrepareInitialProcess` · L1715–1778
 
-[Drilling.UI/CRootView.cs:1715–1778](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1715-L1778)
+[Drilling.UI/CRootView.cs:1715–1778](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1715-L1778)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7975,8 +7975,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:1684–1684](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1684-L1684) | PrepareInitialProcess | False |
-| [Drilling.UI/CRootView.cs:2149–2149](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2149-L2149) | PrepareInitialProcess | False |
+| [Drilling.UI/CRootView.cs:1684–1684](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1684-L1684) | PrepareInitialProcess | False |
+| [Drilling.UI/CRootView.cs:2149–2149](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2149-L2149) | PrepareInitialProcess | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8137,7 +8137,7 @@ flowchart TD
 
 ### MethodDeclaration `FindSelectedRecipe` · L1780–1807
 
-[Drilling.UI/CRootView.cs:1780–1807](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1780-L1807)
+[Drilling.UI/CRootView.cs:1780–1807](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1780-L1807)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8156,9 +8156,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:1723–1723](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1723-L1723) | FindSelectedRecipe | False |
-| [Drilling.UI/CRootView.cs:1906–1906](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1906-L1906) | FindSelectedRecipe | False |
-| [Drilling.UI/CRootView.cs:2096–2096](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2096-L2096) | FindSelectedRecipe | False |
+| [Drilling.UI/CRootView.cs:1723–1723](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1723-L1723) | FindSelectedRecipe | False |
+| [Drilling.UI/CRootView.cs:1906–1906](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1906-L1906) | FindSelectedRecipe | False |
+| [Drilling.UI/CRootView.cs:2096–2096](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2096-L2096) | FindSelectedRecipe | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8201,7 +8201,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesItem` · L1787–1790
 
-[Drilling.UI/CRootView.cs:1787–1790](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1787-L1790)
+[Drilling.UI/CRootView.cs:1787–1790](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1787-L1790)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8235,7 +8235,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesItem2` · L1801–1804
 
-[Drilling.UI/CRootView.cs:1801–1804](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1801-L1804)
+[Drilling.UI/CRootView.cs:1801–1804](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1801-L1804)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8269,7 +8269,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateProcessParameters` · L1809–1840
 
-[Drilling.UI/CRootView.cs:1809–1840](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1809-L1840)
+[Drilling.UI/CRootView.cs:1809–1840](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1809-L1840)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8292,9 +8292,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:1756–1756](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1756-L1756) | CreateProcessParameters | False |
-| [Drilling.UI/CRootView.cs:3402–3402](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3402-L3402) | CreateProcessParameters | False |
-| [Drilling.UI/CRootView.cs:3417–3417](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3417-L3417) | CreateProcessParameters | False |
+| [Drilling.UI/CRootView.cs:1756–1756](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1756-L1756) | CreateProcessParameters | False |
+| [Drilling.UI/CRootView.cs:3402–3402](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3402-L3402) | CreateProcessParameters | False |
+| [Drilling.UI/CRootView.cs:3417–3417](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3417-L3417) | CreateProcessParameters | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8335,7 +8335,7 @@ flowchart TD
 
 ### LocalFunctionStatement `HasRecipeParameterKey` · L1811–1814
 
-[Drilling.UI/CRootView.cs:1811–1814](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1811-L1814)
+[Drilling.UI/CRootView.cs:1811–1814](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1811-L1814)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8369,7 +8369,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectKey` · L1816–1819
 
-[Drilling.UI/CRootView.cs:1816–1819](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1816-L1819)
+[Drilling.UI/CRootView.cs:1816–1819](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1816-L1819)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8396,7 +8396,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectRecipeParameterGroupKey` · L1821–1824
 
-[Drilling.UI/CRootView.cs:1821–1824](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1821-L1824)
+[Drilling.UI/CRootView.cs:1821–1824](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1821-L1824)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8423,7 +8423,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectValue` · L1826–1829
 
-[Drilling.UI/CRootView.cs:1826–1829](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1826-L1829)
+[Drilling.UI/CRootView.cs:1826–1829](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1826-L1829)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8457,7 +8457,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadShiftOffset` · L1842–1846
 
-[Drilling.UI/CRootView.cs:1842–1846](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1842-L1846)
+[Drilling.UI/CRootView.cs:1842–1846](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1842-L1846)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8470,9 +8470,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:556–556](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L556-L556) | ReadShiftOffset | False |
-| [Drilling.UI/CRootView.cs:1754–1754](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1754-L1754) | ReadShiftOffset | False |
-| [Drilling.UI/CRootView.cs:1953–1953](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1953-L1953) | ReadShiftOffset | False |
+| [Drilling.UI/CRootView.cs:556–556](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L556-L556) | ReadShiftOffset | False |
+| [Drilling.UI/CRootView.cs:1754–1754](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1754-L1754) | ReadShiftOffset | False |
+| [Drilling.UI/CRootView.cs:1953–1953](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1953-L1953) | ReadShiftOffset | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8497,7 +8497,7 @@ flowchart TD
 
 ### MethodDeclaration `PreviewManualShiftOffset` · L1848–1849
 
-[Drilling.UI/CRootView.cs:1848–1849](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1848-L1849)
+[Drilling.UI/CRootView.cs:1848–1849](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1848-L1849)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8519,9 +8519,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:540–540](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L540-L540) | PreviewManualShiftOffset | False |
-| [Drilling.UI/CRootView.cs:1844–1844](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1844-L1844) | PreviewManualShiftOffset | False |
-| [Drilling.UI/CRootView.cs:1938–1938](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1938-L1938) | PreviewManualShiftOffset | False |
+| [Drilling.UI/CRootView.cs:540–540](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L540-L540) | PreviewManualShiftOffset | False |
+| [Drilling.UI/CRootView.cs:1844–1844](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1844-L1844) | PreviewManualShiftOffset | False |
+| [Drilling.UI/CRootView.cs:1938–1938](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1938-L1938) | PreviewManualShiftOffset | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8542,7 +8542,7 @@ flowchart TD
 
 ### MethodDeclaration `BeginManualShiftOffset` · L1851–1864
 
-[Drilling.UI/CRootView.cs:1851–1864](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1851-L1864)
+[Drilling.UI/CRootView.cs:1851–1864](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1851-L1864)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8561,7 +8561,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:2098–2098](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2098-L2098) | BeginManualShiftOffset | False |
+| [Drilling.UI/CRootView.cs:2098–2098](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2098-L2098) | BeginManualShiftOffset | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8618,7 +8618,7 @@ flowchart TD
 
 ### MethodDeclaration `ValidateManualShiftRange` · L1866–1871
 
-[Drilling.UI/CRootView.cs:1866–1871](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1866-L1871)
+[Drilling.UI/CRootView.cs:1866–1871](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1866-L1871)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8638,8 +8638,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:1737–1737](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1737-L1737) | ValidateManualShiftRange | False |
-| [Drilling.UI/CRootView.cs:1860–1860](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1860-L1860) | ValidateManualShiftRange | False |
+| [Drilling.UI/CRootView.cs:1737–1737](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1737-L1737) | ValidateManualShiftRange | False |
+| [Drilling.UI/CRootView.cs:1860–1860](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1860-L1860) | ValidateManualShiftRange | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8676,7 +8676,7 @@ flowchart TD
 
 ### MethodDeclaration `FinishManualShiftOffset` · L1873–1884
 
-[Drilling.UI/CRootView.cs:1873–1884](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1873-L1884)
+[Drilling.UI/CRootView.cs:1873–1884](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1873-L1884)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8696,7 +8696,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:2108–2108](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2108-L2108) | FinishManualShiftOffset | False |
+| [Drilling.UI/CRootView.cs:2108–2108](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2108-L2108) | FinishManualShiftOffset | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8735,7 +8735,7 @@ flowchart TD
 
 ### MethodDeclaration `DescribeManualShiftOffset` · L1886–1890
 
-[Drilling.UI/CRootView.cs:1886–1890](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1886-L1890)
+[Drilling.UI/CRootView.cs:1886–1890](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1886-L1890)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8754,7 +8754,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:2119–2119](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2119-L2119) | DescribeManualShiftOffset | False |
+| [Drilling.UI/CRootView.cs:2119–2119](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2119-L2119) | DescribeManualShiftOffset | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -8766,7 +8766,7 @@ flowchart TD
 
 ### MethodDeclaration `OpenShiftOffsetDialog` · L1892–1964
 
-[Drilling.UI/CRootView.cs:1892–1964](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1892-L1964)
+[Drilling.UI/CRootView.cs:1892–1964](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1892-L1964)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8800,7 +8800,7 @@ flowchart TD
 | 1944 | dialog.ShowDialog | unresolved | None |
 | 1944 | IsCurrent | resolved | bool IsCurrent() · Drilling.UI/CRootView.cs:1902 |
 | 1952 | NotifyManualShiftOffset | resolved | void Drilling.UI.CRootView.NotifyManualShiftOffset() · Drilling.UI/CRootView.cs:550 |
-| 1953 | .MofPreview.SetShiftOffset | resolved | void Drilling.UI.Menu.Menus.CManualMofPreviewPanel.SetShiftOffset((double X, double Y)) · Drilling.UI/Menu/Menus/CMenuManual.cs:7105 |
+| 1953 | .MofPreview.SetShiftOffset | resolved | void Drilling.UI.Menu.Menus.CManualMofPreviewPanel.SetShiftOffset((double X, double Y)) · Drilling.UI/Menu/Menus/CMenuManual.cs:7144 |
 | 1953 | ReadShiftOffset | resolved | (double X, double Y) Drilling.UI.CRootView.ReadShiftOffset() · Drilling.UI/CRootView.cs:1842 |
 | 1957 | CRecipeConfirmDialog.ShowWarning | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 1962 | .NotifyCanExecuteChanged | resolved | void Drilling.UI.Menu.CButtonCommand.NotifyCanExecuteChanged() · Drilling.UI/Menu/CButtonCommand.cs:24 |
@@ -8889,7 +8889,7 @@ flowchart TD
 
 ### LocalFunctionStatement `IsCurrent` · L1902–1902
 
-[Drilling.UI/CRootView.cs:1902–1902](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1902-L1902)
+[Drilling.UI/CRootView.cs:1902–1902](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1902-L1902)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8902,15 +8902,15 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:1904–1904](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1904-L1904) | IsCurrent | False |
-| [Drilling.UI/CRootView.cs:1929–1929](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1929-L1929) | IsCurrent | False |
-| [Drilling.UI/CRootView.cs:1944–1944](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1944-L1944) | IsCurrent | False |
+| [Drilling.UI/CRootView.cs:1904–1904](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1904-L1904) | IsCurrent | False |
+| [Drilling.UI/CRootView.cs:1929–1929](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1929-L1929) | IsCurrent | False |
+| [Drilling.UI/CRootView.cs:1944–1944](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1944-L1944) | IsCurrent | False |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
 ### LocalFunctionStatement `LoadOffsets` · L1913–1917
 
-[Drilling.UI/CRootView.cs:1913–1917](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1913-L1917)
+[Drilling.UI/CRootView.cs:1913–1917](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1913-L1917)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8961,7 +8961,7 @@ flowchart TD
 
 ### LocalFunctionStatement `BuildRows` · L1919–1922
 
-[Drilling.UI/CRootView.cs:1919–1922](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1919-L1922)
+[Drilling.UI/CRootView.cs:1919–1922](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1919-L1922)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8996,7 +8996,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ValidateApply` · L1924–1932
 
-[Drilling.UI/CRootView.cs:1924–1932](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1924-L1932)
+[Drilling.UI/CRootView.cs:1924–1932](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1924-L1932)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9058,7 +9058,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateShiftOffsetPreviewParameters` · L1966–2000
 
-[Drilling.UI/CRootView.cs:1966–2000](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1966-L2000)
+[Drilling.UI/CRootView.cs:1966–2000](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1966-L2000)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9077,7 +9077,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:1909–1909](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1909-L1909) | CreateShiftOffsetPreviewParameters | False |
+| [Drilling.UI/CRootView.cs:1909–1909](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1909-L1909) | CreateShiftOffsetPreviewParameters | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9147,7 +9147,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildShiftOffsetHeadRows` · L2002–2018
 
-[Drilling.UI/CRootView.cs:2002–2018](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2002-L2018)
+[Drilling.UI/CRootView.cs:2002–2018](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2002-L2018)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9168,7 +9168,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:1921–1921](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1921-L1921) | BuildShiftOffsetHeadRows | False |
+| [Drilling.UI/CRootView.cs:1921–1921](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1921-L1921) | BuildShiftOffsetHeadRows | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9218,7 +9218,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateShiftOffsetParameters` · L2020–2027
 
-[Drilling.UI/CRootView.cs:2020–2027](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2020-L2027)
+[Drilling.UI/CRootView.cs:2020–2027](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2020-L2027)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9239,7 +9239,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:2041–2041](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2041-L2041) | CreateShiftOffsetParameters | False |
+| [Drilling.UI/CRootView.cs:2041–2041](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2041-L2041) | CreateShiftOffsetParameters | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9264,7 +9264,7 @@ flowchart TD
 
 ### MethodDeclaration `ValidateShiftOffsetApply` · L2029–2031
 
-[Drilling.UI/CRootView.cs:2029–2031](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2029-L2031)
+[Drilling.UI/CRootView.cs:2029–2031](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2029-L2031)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9300,7 +9300,7 @@ flowchart TD
 
 ### MethodDeclaration `ValidateShiftOffsetCore` · L2033–2050
 
-[Drilling.UI/CRootView.cs:2033–2050](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2033-L2050)
+[Drilling.UI/CRootView.cs:2033–2050](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2033-L2050)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9323,8 +9323,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:1927–1927](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1927-L1927) | ValidateShiftOffsetCore | False |
-| [Drilling.UI/CRootView.cs:2031–2031](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2031-L2031) | ValidateShiftOffsetCore | False |
+| [Drilling.UI/CRootView.cs:1927–1927](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1927-L1927) | ValidateShiftOffsetCore | False |
+| [Drilling.UI/CRootView.cs:2031–2031](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2031-L2031) | ValidateShiftOffsetCore | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9377,7 +9377,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadShiftOffsetPreviewInt` · L2052–2063
 
-[Drilling.UI/CRootView.cs:2052–2063](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2052-L2063)
+[Drilling.UI/CRootView.cs:2052–2063](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2052-L2063)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9398,7 +9398,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:2004–2004](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2004-L2004) | ReadShiftOffsetPreviewInt | False |
+| [Drilling.UI/CRootView.cs:2004–2004](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2004-L2004) | ReadShiftOffsetPreviewInt | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9433,7 +9433,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatShiftOffsetPreviewValue` · L2065–2068
 
-[Drilling.UI/CRootView.cs:2065–2068](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2065-L2068)
+[Drilling.UI/CRootView.cs:2065–2068](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2065-L2068)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9452,8 +9452,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:2013–2013](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2013-L2013) | FormatShiftOffsetPreviewValue | False |
-| [Drilling.UI/CRootView.cs:2014–2014](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2014-L2014) | FormatShiftOffsetPreviewValue | False |
+| [Drilling.UI/CRootView.cs:2013–2013](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2013-L2013) | FormatShiftOffsetPreviewValue | False |
+| [Drilling.UI/CRootView.cs:2014–2014](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2014-L2014) | FormatShiftOffsetPreviewValue | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9472,7 +9472,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadShiftOffsetValue` · L2070–2075
 
-[Drilling.UI/CRootView.cs:2070–2075](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2070-L2075)
+[Drilling.UI/CRootView.cs:2070–2075](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2070-L2075)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9491,12 +9491,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:540–540](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L540-L540) | ReadShiftOffsetValue | False |
-| [Drilling.UI/CRootView.cs:540–540](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L540-L540) | ReadShiftOffsetValue | False |
-| [Drilling.UI/CRootView.cs:1844–1844](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1844-L1844) | ReadShiftOffsetValue | False |
-| [Drilling.UI/CRootView.cs:1844–1844](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1844-L1844) | ReadShiftOffsetValue | False |
-| [Drilling.UI/CRootView.cs:1856–1856](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1856-L1856) | ReadShiftOffsetValue | False |
-| [Drilling.UI/CRootView.cs:1856–1856](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1856-L1856) | ReadShiftOffsetValue | False |
+| [Drilling.UI/CRootView.cs:540–540](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L540-L540) | ReadShiftOffsetValue | False |
+| [Drilling.UI/CRootView.cs:540–540](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L540-L540) | ReadShiftOffsetValue | False |
+| [Drilling.UI/CRootView.cs:1844–1844](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1844-L1844) | ReadShiftOffsetValue | False |
+| [Drilling.UI/CRootView.cs:1844–1844](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1844-L1844) | ReadShiftOffsetValue | False |
+| [Drilling.UI/CRootView.cs:1856–1856](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1856-L1856) | ReadShiftOffsetValue | False |
+| [Drilling.UI/CRootView.cs:1856–1856](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1856-L1856) | ReadShiftOffsetValue | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9530,7 +9530,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeShiftOffsetText` · L2077–2085
 
-[Drilling.UI/CRootView.cs:2077–2085](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2077-L2085)
+[Drilling.UI/CRootView.cs:2077–2085](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2077-L2085)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9549,8 +9549,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:513–513](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L513-L513) | NormalizeShiftOffsetText | False |
-| [Drilling.UI/CRootView.cs:528–528](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L528-L528) | NormalizeShiftOffsetText | False |
+| [Drilling.UI/CRootView.cs:513–513](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L513-L513) | NormalizeShiftOffsetText | False |
+| [Drilling.UI/CRootView.cs:528–528](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L528-L528) | NormalizeShiftOffsetText | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9589,7 +9589,7 @@ flowchart TD
 
 ### MethodDeclaration `StartCycle` · L2087–2110
 
-[Drilling.UI/CRootView.cs:2087–2110](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2087-L2110)
+[Drilling.UI/CRootView.cs:2087–2110](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2087-L2110)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9602,7 +9602,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:203–203](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L203-L203) | StartCycle | False |
+| [Drilling.UI/CRootView.cs:203–203](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L203-L203) | StartCycle | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9682,7 +9682,7 @@ flowchart TD
 
 ### MethodDeclaration `RunConfirmedCycle` · L2112–2214
 
-[Drilling.UI/CRootView.cs:2112–2214](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2112-L2214)
+[Drilling.UI/CRootView.cs:2112–2214](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2112-L2214)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9701,7 +9701,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:2099–2099](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2099-L2099) | RunConfirmedCycle | False |
+| [Drilling.UI/CRootView.cs:2099–2099](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2099-L2099) | RunConfirmedCycle | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9898,7 +9898,7 @@ flowchart TD
 
 ### MethodDeclaration `StopCycle` · L2216–2281
 
-[Drilling.UI/CRootView.cs:2216–2281](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2216-L2281)
+[Drilling.UI/CRootView.cs:2216–2281](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2216-L2281)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9911,7 +9911,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:214–214](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L214-L214) | StopCycle | False |
+| [Drilling.UI/CRootView.cs:214–214](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L214-L214) | StopCycle | False |
 
 호출하는 대상과 해석 범위:
 
@@ -10018,7 +10018,7 @@ flowchart TD
 
 ### MethodDeclaration `CompleteStopAfterTimeout` · L2283–2312
 
-[Drilling.UI/CRootView.cs:2283–2312](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2283-L2312)
+[Drilling.UI/CRootView.cs:2283–2312](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2283-L2312)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10037,7 +10037,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:2258–2258](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2258-L2258) | CompleteStopAfterTimeout | False |
+| [Drilling.UI/CRootView.cs:2258–2258](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2258-L2258) | CompleteStopAfterTimeout | False |
 
 호출하는 대상과 해석 범위:
 
@@ -10092,7 +10092,7 @@ flowchart TD
 
 ### MethodDeclaration `WaitForStationCycleFinished` · L2314–2325
 
-[Drilling.UI/CRootView.cs:2314–2325](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2314-L2325)
+[Drilling.UI/CRootView.cs:2314–2325](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2314-L2325)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10111,7 +10111,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:2245–2245](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2245-L2245) | WaitForStationCycleFinished | False |
+| [Drilling.UI/CRootView.cs:2245–2245](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2245-L2245) | WaitForStationCycleFinished | False |
 
 호출하는 대상과 해석 범위:
 
@@ -10151,7 +10151,7 @@ flowchart TD
 
 ### MethodDeclaration `WaitForStationCycleFinished` · L2327–2340
 
-[Drilling.UI/CRootView.cs:2327–2340](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2327-L2340)
+[Drilling.UI/CRootView.cs:2327–2340](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2327-L2340)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10170,9 +10170,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:2162–2162](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2162-L2162) | WaitForStationCycleFinished | False |
-| [Drilling.UI/CRootView.cs:2287–2287](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2287-L2287) | WaitForStationCycleFinished | False |
-| [Drilling.UI/CRootView.cs:2319–2319](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2319-L2319) | WaitForStationCycleFinished | False |
+| [Drilling.UI/CRootView.cs:2162–2162](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2162-L2162) | WaitForStationCycleFinished | False |
+| [Drilling.UI/CRootView.cs:2287–2287](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2287-L2287) | WaitForStationCycleFinished | False |
+| [Drilling.UI/CRootView.cs:2319–2319](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2319-L2319) | WaitForStationCycleFinished | False |
 
 호출하는 대상과 해석 범위:
 
@@ -10215,7 +10215,7 @@ flowchart TD
 
 ### MethodDeclaration `IsStationCycleFinished` · L2342–2355
 
-[Drilling.UI/CRootView.cs:2342–2355](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2342-L2355)
+[Drilling.UI/CRootView.cs:2342–2355](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2342-L2355)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10234,7 +10234,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:2333–2333](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2333-L2333) | IsStationCycleFinished | False |
+| [Drilling.UI/CRootView.cs:2333–2333](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2333-L2333) | IsStationCycleFinished | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -10261,7 +10261,7 @@ flowchart TD
 
 ### MethodDeclaration `SetAutoCycleState` · L2357–2368
 
-[Drilling.UI/CRootView.cs:2357–2368](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2357-L2368)
+[Drilling.UI/CRootView.cs:2357–2368](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2357-L2368)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10280,17 +10280,17 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:2145–2145](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2145-L2145) | SetAutoCycleState | False |
-| [Drilling.UI/CRootView.cs:2160–2160](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2160-L2160) | SetAutoCycleState | False |
-| [Drilling.UI/CRootView.cs:2182–2182](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2182-L2182) | SetAutoCycleState | False |
-| [Drilling.UI/CRootView.cs:2205–2205](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2205-L2205) | SetAutoCycleState | False |
-| [Drilling.UI/CRootView.cs:2231–2231](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2231-L2231) | SetAutoCycleState | False |
-| [Drilling.UI/CRootView.cs:2252–2252](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2252-L2252) | SetAutoCycleState | False |
-| [Drilling.UI/CRootView.cs:2257–2257](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2257-L2257) | SetAutoCycleState | False |
-| [Drilling.UI/CRootView.cs:2262–2262](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2262-L2262) | SetAutoCycleState | False |
-| [Drilling.UI/CRootView.cs:2294–2294](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2294-L2294) | SetAutoCycleState | False |
-| [Drilling.UI/CRootView.cs:2298–2298](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2298-L2298) | SetAutoCycleState | False |
-| [Drilling.UI/CRootView.cs:3241–3241](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3241-L3241) | SetAutoCycleState | False |
+| [Drilling.UI/CRootView.cs:2145–2145](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2145-L2145) | SetAutoCycleState | False |
+| [Drilling.UI/CRootView.cs:2160–2160](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2160-L2160) | SetAutoCycleState | False |
+| [Drilling.UI/CRootView.cs:2182–2182](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2182-L2182) | SetAutoCycleState | False |
+| [Drilling.UI/CRootView.cs:2205–2205](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2205-L2205) | SetAutoCycleState | False |
+| [Drilling.UI/CRootView.cs:2231–2231](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2231-L2231) | SetAutoCycleState | False |
+| [Drilling.UI/CRootView.cs:2252–2252](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2252-L2252) | SetAutoCycleState | False |
+| [Drilling.UI/CRootView.cs:2257–2257](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2257-L2257) | SetAutoCycleState | False |
+| [Drilling.UI/CRootView.cs:2262–2262](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2262-L2262) | SetAutoCycleState | False |
+| [Drilling.UI/CRootView.cs:2294–2294](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2294-L2294) | SetAutoCycleState | False |
+| [Drilling.UI/CRootView.cs:2298–2298](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2298-L2298) | SetAutoCycleState | False |
+| [Drilling.UI/CRootView.cs:3241–3241](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3241-L3241) | SetAutoCycleState | False |
 
 호출하는 대상과 해석 범위:
 
@@ -10324,7 +10324,7 @@ flowchart TD
 
 ### MethodDeclaration `NotifyOperationCommandStates` · L2370–2376
 
-[Drilling.UI/CRootView.cs:2370–2376](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2370-L2376)
+[Drilling.UI/CRootView.cs:2370–2376](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2370-L2376)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10337,9 +10337,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:831–831](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L831-L831) | NotifyOperationCommandStates | False |
-| [Drilling.UI/CRootView.cs:850–850](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L850-L850) | NotifyOperationCommandStates | False |
-| [Drilling.UI/CRootView.cs:2367–2367](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2367-L2367) | NotifyOperationCommandStates | False |
+| [Drilling.UI/CRootView.cs:831–831](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L831-L831) | NotifyOperationCommandStates | False |
+| [Drilling.UI/CRootView.cs:850–850](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L850-L850) | NotifyOperationCommandStates | False |
+| [Drilling.UI/CRootView.cs:2367–2367](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2367-L2367) | NotifyOperationCommandStates | False |
 
 호출하는 대상과 해석 범위:
 
@@ -10363,7 +10363,7 @@ flowchart TD
 
 ### MethodDeclaration `SelectHead` · L2378–2404
 
-[Drilling.UI/CRootView.cs:2378–2404](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2378-L2404)
+[Drilling.UI/CRootView.cs:2378–2404](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2378-L2404)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10382,7 +10382,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:225–225](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L225-L225) | SelectHead | False |
+| [Drilling.UI/CRootView.cs:225–225](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L225-L225) | SelectHead | False |
 
 호출하는 대상과 해석 범위:
 
@@ -10435,7 +10435,7 @@ flowchart TD
 
 ### MethodDeclaration `CanSelectHeadParameter` · L2406–2416
 
-[Drilling.UI/CRootView.cs:2406–2416](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2406-L2416)
+[Drilling.UI/CRootView.cs:2406–2416](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2406-L2416)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10454,7 +10454,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:230–230](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L230-L230) | CanSelectHeadParameter | False |
+| [Drilling.UI/CRootView.cs:230–230](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L230-L230) | CanSelectHeadParameter | False |
 
 호출하는 대상과 해석 범위:
 
@@ -10487,7 +10487,7 @@ flowchart TD
 
 ### MethodDeclaration `IsHeadEnabled` · L2418–2434
 
-[Drilling.UI/CRootView.cs:2418–2434](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2418-L2434)
+[Drilling.UI/CRootView.cs:2418–2434](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2418-L2434)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10506,8 +10506,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:2392–2392](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2392-L2392) | IsHeadEnabled | False |
-| [Drilling.UI/CRootView.cs:2415–2415](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2415-L2415) | IsHeadEnabled | False |
+| [Drilling.UI/CRootView.cs:2392–2392](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2392-L2392) | IsHeadEnabled | False |
+| [Drilling.UI/CRootView.cs:2415–2415](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2415-L2415) | IsHeadEnabled | False |
 
 호출하는 대상과 해석 범위:
 
@@ -10550,7 +10550,7 @@ flowchart TD
 
 ### MethodDeclaration `StartClock` · L2436–2507
 
-[Drilling.UI/CRootView.cs:2436–2507](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2436-L2507)
+[Drilling.UI/CRootView.cs:2436–2507](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2436-L2507)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10563,7 +10563,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:275–275](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L275-L275) | StartClock | False |
+| [Drilling.UI/CRootView.cs:275–275](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L275-L275) | StartClock | False |
 
 호출하는 대상과 해석 범위:
 
@@ -10694,7 +10694,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateMenus` · L2509–2824
 
-[Drilling.UI/CRootView.cs:2509–2824](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2509-L2824)
+[Drilling.UI/CRootView.cs:2509–2824](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2509-L2824)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10723,7 +10723,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:271–271](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L271-L271) | CreateMenus | False |
+| [Drilling.UI/CRootView.cs:271–271](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L271-L271) | CreateMenus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -10746,7 +10746,7 @@ flowchart TD
 | 2762 | new CMenuSetting | resolved | Drilling.UI.Menu.Menus.CMenuSetting.CMenuSetting(Drilling.Common.Managers.CSettingManager, System.Func<string>, System.Action<string>, System.Func<string>, System.Action<string>, System.Func<Drilling.UI.Menu.Menus.CMenuSetting?>, System.Action<string>, System.Action<Drilling.UI.Menu.Menus.EN_MENU, string>, System.Action, System.Func<System.Threading.Tasks.Task>) · Drilling.UI/Menu/Menus/CMenuSetting.cs:33 |
 | 2774 | new CMenuAlarm | resolved | Drilling.UI.Menu.Menus.CMenuAlarm.CMenuAlarm(Drilling.Common.Alarm.CAlarmManager, Drilling.Common.Station.CStationManager, System.Action<string>, System.Action, System.Func<System.Threading.Tasks.Task>, string) · Drilling.UI/Menu/Menus/CMenuAlarm.cs:17 |
 | 2774 | _manager.Log | resolved | Drilling.Common.Log.CLogManager Drilling.Common.Managers.CManager.Log() · Drilling.Common/Managers/CManager.cs:384 |
-| 2775 | new CMenuMonitor | resolved | Drilling.UI.Menu.Menus.CMenuMonitor.CMenuMonitor(Drilling.Common.Interface.CInterfaceManager, Drilling.Common.Motion.CMotionManager, Drilling.Common.InterLock.CInterLockManager, Drilling.Common.Product.CProductManager, Drilling.Common.Managers.CRecipeManager, Drilling.Common.Managers.CSettingManager, Drilling.Common.Review.CReviewOffsetFileBase, System.Func<string>, System.Func<string>, System.Action<string>, System.Action<string>, System.Action, System.Func<System.Threading.Tasks.Task>, System.Func<bool>, string?, string?, System.Action<string>?) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:223 |
+| 2775 | new CMenuMonitor | resolved | Drilling.UI.Menu.Menus.CMenuMonitor.CMenuMonitor(Drilling.Common.Interface.CInterfaceManager, Drilling.Common.Motion.CMotionManager, Drilling.Common.InterLock.CInterLockManager, Drilling.Common.Product.CProductManager, Drilling.Common.Managers.CRecipeManager, Drilling.Common.Managers.CSettingManager, Drilling.Common.Review.CReviewOffsetFileBase, System.Func<string>, System.Func<string>, System.Action<string>, System.Action<string>, System.Action, System.Func<System.Threading.Tasks.Task>, System.Func<bool>, string?, string?, System.Action<string>?) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:224 |
 | 2782 | _manager.ReviewOffsetFile | resolved | Drilling.Common.Review.CReviewOffsetFileBase Drilling.Common.Managers.CManager.ReviewOffsetFile() · Drilling.Common/Managers/CManager.cs:434 |
 | 2790 | _manager.Log | resolved | Drilling.Common.Log.CLogManager Drilling.Common.Managers.CManager.Log() · Drilling.Common/Managers/CManager.cs:384 |
 | 2795 | new CMenuPm | resolved | Drilling.UI.Menu.Menus.CMenuPm.CMenuPm(Drilling.Common.Interface.CInterfaceManager, Drilling.Common.Managers.CRecipeManager, Drilling.Common.Managers.CSettingManager, Drilling.Common.Log.CLogManager, System.Func<string>, System.Func<Drilling.Common.Managers.ST_PM_LOCK_STATUS>) · Drilling.UI/Menu/Menus/CMenuPm.cs:9 |
@@ -10837,7 +10837,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectSelectedRecipeId` · L2523–2526
 
-[Drilling.UI/CRootView.cs:2523–2526](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2523-L2526)
+[Drilling.UI/CRootView.cs:2523–2526](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2523-L2526)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10858,7 +10858,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SetMainStatusMessage` · L2528–2531
 
-[Drilling.UI/CRootView.cs:2528–2531](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2528-L2531)
+[Drilling.UI/CRootView.cs:2528–2531](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2528-L2531)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10885,7 +10885,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectSelectedHeadNo` · L2533–2536
 
-[Drilling.UI/CRootView.cs:2533–2536](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2533-L2536)
+[Drilling.UI/CRootView.cs:2533–2536](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2533-L2536)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10906,7 +10906,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectSelectedManualSettingName` · L2538–2541
 
-[Drilling.UI/CRootView.cs:2538–2541](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2538-L2541)
+[Drilling.UI/CRootView.cs:2538–2541](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2538-L2541)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10927,7 +10927,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SetSelectedManualSettingName` · L2543–2546
 
-[Drilling.UI/CRootView.cs:2543–2546](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2543-L2546)
+[Drilling.UI/CRootView.cs:2543–2546](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2543-L2546)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10954,7 +10954,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SetManualStatusMessage` · L2548–2551
 
-[Drilling.UI/CRootView.cs:2548–2551](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2548-L2551)
+[Drilling.UI/CRootView.cs:2548–2551](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2548-L2551)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10981,7 +10981,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectSelectedRecipeId2` · L2553–2556
 
-[Drilling.UI/CRootView.cs:2553–2556](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2553-L2556)
+[Drilling.UI/CRootView.cs:2553–2556](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2553-L2556)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11002,7 +11002,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SetSelectedRecipeId` · L2558–2562
 
-[Drilling.UI/CRootView.cs:2558–2562](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2558-L2562)
+[Drilling.UI/CRootView.cs:2558–2562](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2558-L2562)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11039,7 +11039,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectViewRecipeId` · L2564–2567
 
-[Drilling.UI/CRootView.cs:2564–2567](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2564-L2567)
+[Drilling.UI/CRootView.cs:2564–2567](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2564-L2567)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11060,7 +11060,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SetViewRecipeId` · L2569–2572
 
-[Drilling.UI/CRootView.cs:2569–2572](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2569-L2572)
+[Drilling.UI/CRootView.cs:2569–2572](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2569-L2572)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11094,7 +11094,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectRecipe` · L2574–2577
 
-[Drilling.UI/CRootView.cs:2574–2577](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2574-L2577)
+[Drilling.UI/CRootView.cs:2574–2577](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2574-L2577)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11115,7 +11115,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectSelectedRecipeCategory` · L2579–2582
 
-[Drilling.UI/CRootView.cs:2579–2582](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2579-L2582)
+[Drilling.UI/CRootView.cs:2579–2582](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2579-L2582)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11136,7 +11136,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SetSelectedRecipeCategory` · L2584–2587
 
-[Drilling.UI/CRootView.cs:2584–2587](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2584-L2587)
+[Drilling.UI/CRootView.cs:2584–2587](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2584-L2587)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11163,7 +11163,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SetRecipeStatusMessage` · L2589–2592
 
-[Drilling.UI/CRootView.cs:2589–2592](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2589-L2592)
+[Drilling.UI/CRootView.cs:2589–2592](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2589-L2592)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11190,7 +11190,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShowRecipeLoadingScreen` · L2594–2597
 
-[Drilling.UI/CRootView.cs:2594–2597](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2594-L2597)
+[Drilling.UI/CRootView.cs:2594–2597](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2594-L2597)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11225,7 +11225,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectSelectedSettingTab` · L2599–2602
 
-[Drilling.UI/CRootView.cs:2599–2602](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2599-L2602)
+[Drilling.UI/CRootView.cs:2599–2602](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2599-L2602)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11246,7 +11246,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SetSelectedSettingTab` · L2604–2607
 
-[Drilling.UI/CRootView.cs:2604–2607](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2604-L2607)
+[Drilling.UI/CRootView.cs:2604–2607](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2604-L2607)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11273,7 +11273,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectSelectedSettingGroup` · L2609–2612
 
-[Drilling.UI/CRootView.cs:2609–2612](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2609-L2612)
+[Drilling.UI/CRootView.cs:2609–2612](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2609-L2612)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11294,7 +11294,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SetSelectedSettingGroup` · L2614–2617
 
-[Drilling.UI/CRootView.cs:2614–2617](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2614-L2617)
+[Drilling.UI/CRootView.cs:2614–2617](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2614-L2617)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11321,7 +11321,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectSetting` · L2619–2622
 
-[Drilling.UI/CRootView.cs:2619–2622](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2619-L2622)
+[Drilling.UI/CRootView.cs:2619–2622](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2619-L2622)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11342,7 +11342,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SetSettingStatusMessage` · L2624–2627
 
-[Drilling.UI/CRootView.cs:2624–2627](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2624-L2627)
+[Drilling.UI/CRootView.cs:2624–2627](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2624-L2627)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11369,7 +11369,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShowSettingLoadingScreen` · L2629–2632
 
-[Drilling.UI/CRootView.cs:2629–2632](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2629-L2632)
+[Drilling.UI/CRootView.cs:2629–2632](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2629-L2632)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11404,7 +11404,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SetAlarmStatusMessage` · L2634–2637
 
-[Drilling.UI/CRootView.cs:2634–2637](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2634-L2637)
+[Drilling.UI/CRootView.cs:2634–2637](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2634-L2637)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11431,7 +11431,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectSelectedRecipeId3` · L2639–2642
 
-[Drilling.UI/CRootView.cs:2639–2642](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2639-L2642)
+[Drilling.UI/CRootView.cs:2639–2642](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2639-L2642)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11452,7 +11452,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectSelectedMonitorTab` · L2644–2647
 
-[Drilling.UI/CRootView.cs:2644–2647](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2644-L2647)
+[Drilling.UI/CRootView.cs:2644–2647](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2644-L2647)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11473,7 +11473,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SetSelectedMonitorTab` · L2649–2652
 
-[Drilling.UI/CRootView.cs:2649–2652](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2649-L2652)
+[Drilling.UI/CRootView.cs:2649–2652](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2649-L2652)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11507,7 +11507,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SetMonitorStatusMessage` · L2654–2657
 
-[Drilling.UI/CRootView.cs:2654–2657](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2654-L2657)
+[Drilling.UI/CRootView.cs:2654–2657](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2654-L2657)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11534,7 +11534,7 @@ flowchart TD
 
 ### LocalFunctionStatement `CanExecuteMonitorWriteCommand` · L2659–2662
 
-[Drilling.UI/CRootView.cs:2659–2662](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2659-L2662)
+[Drilling.UI/CRootView.cs:2659–2662](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2659-L2662)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11555,7 +11555,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectSelectedRecipeId4` · L2664–2667
 
-[Drilling.UI/CRootView.cs:2664–2667](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2664-L2667)
+[Drilling.UI/CRootView.cs:2664–2667](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2664-L2667)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11576,7 +11576,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SetReviewStatusMessage` · L2669–2672
 
-[Drilling.UI/CRootView.cs:2669–2672](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2669-L2672)
+[Drilling.UI/CRootView.cs:2669–2672](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2669-L2672)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11603,7 +11603,7 @@ flowchart TD
 
 ### LocalFunctionStatement `RefreshMenuAccessAfterReview` · L2674–2677
 
-[Drilling.UI/CRootView.cs:2674–2677](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2674-L2677)
+[Drilling.UI/CRootView.cs:2674–2677](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2674-L2677)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11631,7 +11631,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectSelectedRecipeId5` · L2679–2682
 
-[Drilling.UI/CRootView.cs:2679–2682](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2679-L2682)
+[Drilling.UI/CRootView.cs:2679–2682](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2679-L2682)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11652,7 +11652,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SetCorrectionStatusMessage` · L2684–2687
 
-[Drilling.UI/CRootView.cs:2684–2687](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2684-L2687)
+[Drilling.UI/CRootView.cs:2684–2687](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2684-L2687)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11679,7 +11679,7 @@ flowchart TD
 
 ### LocalFunctionStatement `IsCorrectionMenuItem` · L2703–2706
 
-[Drilling.UI/CRootView.cs:2703–2706](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2703-L2706)
+[Drilling.UI/CRootView.cs:2703–2706](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2703-L2706)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11706,7 +11706,7 @@ flowchart TD
 
 ### LocalFunctionStatement `OpenCorrectionReview` · L2708–2713
 
-[Drilling.UI/CRootView.cs:2708–2713](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2708-L2713)
+[Drilling.UI/CRootView.cs:2708–2713](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2708-L2713)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11746,7 +11746,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectMenu` · L2797–2800
 
-[Drilling.UI/CRootView.cs:2797–2800](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2797-L2800)
+[Drilling.UI/CRootView.cs:2797–2800](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2797-L2800)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11773,7 +11773,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateLoadingScreen` · L2826–2829
 
-[Drilling.UI/CRootView.cs:2826–2829](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2826-L2829)
+[Drilling.UI/CRootView.cs:2826–2829](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2826-L2829)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11793,11 +11793,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:200–200](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L200-L200) | CreateLoadingScreen | False |
-| [Drilling.UI/CRootView.cs:622–622](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L622-L622) | CreateLoadingScreen | False |
-| [Drilling.UI/CRootView.cs:685–685](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L685-L685) | CreateLoadingScreen | False |
-| [Drilling.UI/CRootView.cs:2596–2596](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2596-L2596) | CreateLoadingScreen | False |
-| [Drilling.UI/CRootView.cs:2631–2631](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2631-L2631) | CreateLoadingScreen | False |
+| [Drilling.UI/CRootView.cs:200–200](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L200-L200) | CreateLoadingScreen | False |
+| [Drilling.UI/CRootView.cs:622–622](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L622-L622) | CreateLoadingScreen | False |
+| [Drilling.UI/CRootView.cs:685–685](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L685-L685) | CreateLoadingScreen | False |
+| [Drilling.UI/CRootView.cs:2596–2596](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2596-L2596) | CreateLoadingScreen | False |
+| [Drilling.UI/CRootView.cs:2631–2631](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2631-L2631) | CreateLoadingScreen | False |
 
 호출하는 대상과 해석 범위:
 
@@ -11816,7 +11816,7 @@ flowchart TD
 
 ### MethodDeclaration `SetAppliedRecipeId` · L2831–2842
 
-[Drilling.UI/CRootView.cs:2831–2842](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2831-L2842)
+[Drilling.UI/CRootView.cs:2831–2842](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2831-L2842)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11835,8 +11835,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:1739–1739](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1739-L1739) | SetAppliedRecipeId | False |
-| [Drilling.UI/CRootView.cs:2560–2560](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2560-L2560) | SetAppliedRecipeId | False |
+| [Drilling.UI/CRootView.cs:1739–1739](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1739-L1739) | SetAppliedRecipeId | False |
+| [Drilling.UI/CRootView.cs:2560–2560](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2560-L2560) | SetAppliedRecipeId | False |
 
 호출하는 대상과 해석 범위:
 
@@ -11877,7 +11877,7 @@ flowchart TD
 
 ### MethodDeclaration `GetHeaderRecipeId` · L2844–2847
 
-[Drilling.UI/CRootView.cs:2844–2847](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2844-L2847)
+[Drilling.UI/CRootView.cs:2844–2847](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2844-L2847)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11896,7 +11896,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:1590–1590](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1590-L1590) | GetHeaderRecipeId | False |
+| [Drilling.UI/CRootView.cs:1590–1590](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1590-L1590) | GetHeaderRecipeId | False |
 
 호출하는 대상과 해석 범위:
 
@@ -11916,7 +11916,7 @@ flowchart TD
 
 ### MethodDeclaration `SyncSelectedManualSettingFromScreen` · L2849–2856
 
-[Drilling.UI/CRootView.cs:2849–2856](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2849-L2856)
+[Drilling.UI/CRootView.cs:2849–2856](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2849-L2856)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11929,7 +11929,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:645–645](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L645-L645) | SyncSelectedManualSettingFromScreen | False |
+| [Drilling.UI/CRootView.cs:645–645](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L645-L645) | SyncSelectedManualSettingFromScreen | False |
 
 호출하는 대상과 해석 범위:
 
@@ -11962,7 +11962,7 @@ flowchart TD
 
 ### MethodDeclaration `SyncSelectedSettingSelectionFromScreen` · L2858–2867
 
-[Drilling.UI/CRootView.cs:2858–2867](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2858-L2867)
+[Drilling.UI/CRootView.cs:2858–2867](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2858-L2867)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11975,7 +11975,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:650–650](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L650-L650) | SyncSelectedSettingSelectionFromScreen | False |
+| [Drilling.UI/CRootView.cs:650–650](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L650-L650) | SyncSelectedSettingSelectionFromScreen | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -11999,7 +11999,7 @@ flowchart TD
 
 ### MethodDeclaration `GetSelectedRecipeFileText` · L2869–2877
 
-[Drilling.UI/CRootView.cs:2869–2877](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2869-L2877)
+[Drilling.UI/CRootView.cs:2869–2877](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2869-L2877)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12012,8 +12012,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:1630–1630](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1630-L1630) | GetSelectedRecipeFileText | False |
-| [Drilling.UI/CRootView.cs:2118–2118](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2118-L2118) | GetSelectedRecipeFileText | False |
+| [Drilling.UI/CRootView.cs:1630–1630](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1630-L1630) | GetSelectedRecipeFileText | False |
+| [Drilling.UI/CRootView.cs:2118–2118](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2118-L2118) | GetSelectedRecipeFileText | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12044,7 +12044,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeRecipeId` · L2879–2882
 
-[Drilling.UI/CRootView.cs:2879–2882](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2879-L2882)
+[Drilling.UI/CRootView.cs:2879–2882](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2879-L2882)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12063,9 +12063,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:179–179](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L179-L179) | NormalizeRecipeId | False |
-| [Drilling.UI/CRootView.cs:2560–2560](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2560-L2560) | NormalizeRecipeId | False |
-| [Drilling.UI/CRootView.cs:2571–2571](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2571-L2571) | NormalizeRecipeId | False |
+| [Drilling.UI/CRootView.cs:179–179](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L179-L179) | NormalizeRecipeId | False |
+| [Drilling.UI/CRootView.cs:2560–2560](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2560-L2560) | NormalizeRecipeId | False |
+| [Drilling.UI/CRootView.cs:2571–2571](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2571-L2571) | NormalizeRecipeId | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12084,7 +12084,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateMonitorFooterStatusItems` · L2884–2899
 
-[Drilling.UI/CRootView.cs:2884–2899](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2884-L2899)
+[Drilling.UI/CRootView.cs:2884–2899](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2884-L2899)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12097,7 +12097,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:1658–1658](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1658-L1658) | CreateMonitorFooterStatusItems | False |
+| [Drilling.UI/CRootView.cs:1658–1658](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1658-L1658) | CreateMonitorFooterStatusItems | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12184,7 +12184,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeMonitorTab` · L2901–2914
 
-[Drilling.UI/CRootView.cs:2901–2914](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2901-L2914)
+[Drilling.UI/CRootView.cs:2901–2914](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2901-L2914)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12203,7 +12203,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:2651–2651](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2651-L2651) | NormalizeMonitorTab | False |
+| [Drilling.UI/CRootView.cs:2651–2651](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2651-L2651) | NormalizeMonitorTab | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12239,7 +12239,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateFallbackST_SYSTEM_STATUS` · L2916–2933
 
-[Drilling.UI/CRootView.cs:2916–2933](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2916-L2933)
+[Drilling.UI/CRootView.cs:2916–2933](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2916-L2933)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12252,20 +12252,20 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L89-L89) | CreateFallbackST_SYSTEM_STATUS | False |
+| [Drilling.UI/CRootView.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L89-L89) | CreateFallbackST_SYSTEM_STATUS | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
 | 2918 | new ST_SYSTEM_STATUS | resolved | Drilling.Common.Managers.ST_SYSTEM_STATUS.ST_SYSTEM_STATUS(string, Drilling.Common.Managers.EN_SYSTEM_MODE, Drilling.Common.Alarm.EN_ALARM_STATE, Drilling.Common.Managers.EN_PM_LOCK_STATE, System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_DEVICE_COMM_STATUS>) · Drilling.Common/Managers/CManager.cs:742 |
-| 2924 | new | resolved | Drilling.Common.Interface.ST_DEVICE_COMM_STATUS.ST_DEVICE_COMM_STATUS(Drilling.Common.Interface.EN_EQP_MODULE, Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CInterfaceManager.cs:2981 |
-| 2925 | new | resolved | Drilling.Common.Interface.ST_DEVICE_COMM_STATUS.ST_DEVICE_COMM_STATUS(Drilling.Common.Interface.EN_EQP_MODULE, Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CInterfaceManager.cs:2981 |
-| 2926 | new | resolved | Drilling.Common.Interface.ST_DEVICE_COMM_STATUS.ST_DEVICE_COMM_STATUS(Drilling.Common.Interface.EN_EQP_MODULE, Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CInterfaceManager.cs:2981 |
-| 2927 | new | resolved | Drilling.Common.Interface.ST_DEVICE_COMM_STATUS.ST_DEVICE_COMM_STATUS(Drilling.Common.Interface.EN_EQP_MODULE, Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CInterfaceManager.cs:2981 |
-| 2928 | new | resolved | Drilling.Common.Interface.ST_DEVICE_COMM_STATUS.ST_DEVICE_COMM_STATUS(Drilling.Common.Interface.EN_EQP_MODULE, Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CInterfaceManager.cs:2981 |
-| 2929 | new | resolved | Drilling.Common.Interface.ST_DEVICE_COMM_STATUS.ST_DEVICE_COMM_STATUS(Drilling.Common.Interface.EN_EQP_MODULE, Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CInterfaceManager.cs:2981 |
-| 2930 | new | resolved | Drilling.Common.Interface.ST_DEVICE_COMM_STATUS.ST_DEVICE_COMM_STATUS(Drilling.Common.Interface.EN_EQP_MODULE, Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CInterfaceManager.cs:2981 |
+| 2924 | new | resolved | Drilling.Common.Interface.ST_DEVICE_COMM_STATUS.ST_DEVICE_COMM_STATUS(Drilling.Common.Interface.EN_EQP_MODULE, Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CInterfaceManager.cs:3015 |
+| 2925 | new | resolved | Drilling.Common.Interface.ST_DEVICE_COMM_STATUS.ST_DEVICE_COMM_STATUS(Drilling.Common.Interface.EN_EQP_MODULE, Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CInterfaceManager.cs:3015 |
+| 2926 | new | resolved | Drilling.Common.Interface.ST_DEVICE_COMM_STATUS.ST_DEVICE_COMM_STATUS(Drilling.Common.Interface.EN_EQP_MODULE, Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CInterfaceManager.cs:3015 |
+| 2927 | new | resolved | Drilling.Common.Interface.ST_DEVICE_COMM_STATUS.ST_DEVICE_COMM_STATUS(Drilling.Common.Interface.EN_EQP_MODULE, Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CInterfaceManager.cs:3015 |
+| 2928 | new | resolved | Drilling.Common.Interface.ST_DEVICE_COMM_STATUS.ST_DEVICE_COMM_STATUS(Drilling.Common.Interface.EN_EQP_MODULE, Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CInterfaceManager.cs:3015 |
+| 2929 | new | resolved | Drilling.Common.Interface.ST_DEVICE_COMM_STATUS.ST_DEVICE_COMM_STATUS(Drilling.Common.Interface.EN_EQP_MODULE, Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CInterfaceManager.cs:3015 |
+| 2930 | new | resolved | Drilling.Common.Interface.ST_DEVICE_COMM_STATUS.ST_DEVICE_COMM_STATUS(Drilling.Common.Interface.EN_EQP_MODULE, Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CInterfaceManager.cs:3015 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -12285,7 +12285,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeCommunicationStatuses` · L2935–2948
 
-[Drilling.UI/CRootView.cs:2935–2948](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2935-L2948)
+[Drilling.UI/CRootView.cs:2935–2948](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2935-L2948)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12304,8 +12304,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:1301–1301](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1301-L1301) | NormalizeCommunicationStatuses | False |
-| [Drilling.UI/CRootView.cs:1317–1317](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1317-L1317) | NormalizeCommunicationStatuses | False |
+| [Drilling.UI/CRootView.cs:1301–1301](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1301-L1301) | NormalizeCommunicationStatuses | False |
+| [Drilling.UI/CRootView.cs:1317–1317](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1317-L1317) | NormalizeCommunicationStatuses | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12328,7 +12328,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectItem` · L2937–2945
 
-[Drilling.UI/CRootView.cs:2937–2945](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2937-L2945)
+[Drilling.UI/CRootView.cs:2937–2945](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2937-L2945)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12350,7 +12350,7 @@ flowchart TD
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
 | 2944 | modules.FirstOrDefault | resolved | Drilling.Common.Interface.ST_DEVICE_COMM_STATUS? System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_DEVICE_COMM_STATUS>.FirstOrDefault<Drilling.Common.Interface.ST_DEVICE_COMM_STATUS>(System.Func<Drilling.Common.Interface.ST_DEVICE_COMM_STATUS, bool>) |
-| 2944 | new ST_DEVICE_COMM_STATUS | resolved | Drilling.Common.Interface.ST_DEVICE_COMM_STATUS.ST_DEVICE_COMM_STATUS(Drilling.Common.Interface.EN_EQP_MODULE, Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CInterfaceManager.cs:2981 |
+| 2944 | new ST_DEVICE_COMM_STATUS | resolved | Drilling.Common.Interface.ST_DEVICE_COMM_STATUS.ST_DEVICE_COMM_STATUS(Drilling.Common.Interface.EN_EQP_MODULE, Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CInterfaceManager.cs:3015 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -12364,7 +12364,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesItem` · L2939–2942
 
-[Drilling.UI/CRootView.cs:2939–2942](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2939-L2942)
+[Drilling.UI/CRootView.cs:2939–2942](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2939-L2942)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12391,7 +12391,7 @@ flowchart TD
 
 ### MethodDeclaration `ModuleHeader` · L2950–2962
 
-[Drilling.UI/CRootView.cs:2950–2962](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2950-L2962)
+[Drilling.UI/CRootView.cs:2950–2962](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2950-L2962)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12411,7 +12411,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:1594–1594](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1594-L1594) | ModuleHeader | False |
+| [Drilling.UI/CRootView.cs:1594–1594](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1594-L1594) | ModuleHeader | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12463,7 +12463,7 @@ flowchart TD
 
 ### MethodDeclaration `GetModuleCommunicationStatuses` · L2964–2982
 
-[Drilling.UI/CRootView.cs:2964–2982](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2964-L2982)
+[Drilling.UI/CRootView.cs:2964–2982](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2964-L2982)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12482,8 +12482,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:2952–2952](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2952-L2952) | GetModuleCommunicationStatuses | False |
-| [Drilling.UI/CRootView.cs:2986–2986](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2986-L2986) | GetModuleCommunicationStatuses | False |
+| [Drilling.UI/CRootView.cs:2952–2952](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2952-L2952) | GetModuleCommunicationStatuses | False |
+| [Drilling.UI/CRootView.cs:2986–2986](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2986-L2986) | GetModuleCommunicationStatuses | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12508,7 +12508,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L2966–2969
 
-[Drilling.UI/CRootView.cs:2966–2969](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2966-L2969)
+[Drilling.UI/CRootView.cs:2966–2969](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2966-L2969)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12535,7 +12535,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectNumber` · L2971–2974
 
-[Drilling.UI/CRootView.cs:2971–2974](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2971-L2974)
+[Drilling.UI/CRootView.cs:2971–2974](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2971-L2974)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12562,7 +12562,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectNickName` · L2976–2979
 
-[Drilling.UI/CRootView.cs:2976–2979](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2976-L2979)
+[Drilling.UI/CRootView.cs:2976–2979](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2976-L2979)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12589,7 +12589,7 @@ flowchart TD
 
 ### MethodDeclaration `ShowModuleStatusPopup` · L2984–3000
 
-[Drilling.UI/CRootView.cs:2984–3000](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2984-L3000)
+[Drilling.UI/CRootView.cs:2984–3000](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2984-L3000)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12608,7 +12608,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:2961–2961](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2961-L2961) | ShowModuleStatusPopup | False |
+| [Drilling.UI/CRootView.cs:2961–2961](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2961-L2961) | ShowModuleStatusPopup | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12659,7 +12659,7 @@ flowchart TD
 
 ### MethodDeclaration `ModuleDisplayName` · L3002–3017
 
-[Drilling.UI/CRootView.cs:3002–3017](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3002-L3017)
+[Drilling.UI/CRootView.cs:3002–3017](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3002-L3017)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12678,9 +12678,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:2957–2957](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2957-L2957) | ModuleDisplayName | False |
-| [Drilling.UI/CRootView.cs:2960–2960](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2960-L2960) | ModuleDisplayName | False |
-| [Drilling.UI/CRootView.cs:2992–2992](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2992-L2992) | ModuleDisplayName | False |
+| [Drilling.UI/CRootView.cs:2957–2957](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2957-L2957) | ModuleDisplayName | False |
+| [Drilling.UI/CRootView.cs:2960–2960](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2960-L2960) | ModuleDisplayName | False |
+| [Drilling.UI/CRootView.cs:2992–2992](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2992-L2992) | ModuleDisplayName | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12711,7 +12711,7 @@ flowchart TD
 
 ### MethodDeclaration `ConnectionStateValue` · L3019–3027
 
-[Drilling.UI/CRootView.cs:3019–3027](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3019-L3027)
+[Drilling.UI/CRootView.cs:3019–3027](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3019-L3027)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12730,7 +12730,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:2956–2956](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2956-L2956) | ConnectionStateValue | False |
+| [Drilling.UI/CRootView.cs:2956–2956](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2956-L2956) | ConnectionStateValue | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -12752,7 +12752,7 @@ flowchart TD
 
 ### MethodDeclaration `OperationModeValue` · L3029–3037
 
-[Drilling.UI/CRootView.cs:3029–3037](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3029-L3037)
+[Drilling.UI/CRootView.cs:3029–3037](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3029-L3037)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12771,8 +12771,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:765–765](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L765-L765) | OperationModeValue | False |
-| [Drilling.UI/CRootView.cs:3041–3041](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3041-L3041) | OperationModeValue | False |
+| [Drilling.UI/CRootView.cs:765–765](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L765-L765) | OperationModeValue | False |
+| [Drilling.UI/CRootView.cs:3041–3041](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3041-L3041) | OperationModeValue | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -12794,7 +12794,7 @@ flowchart TD
 
 ### MethodDeclaration `OperationModeHeaderValue` · L3039–3043
 
-[Drilling.UI/CRootView.cs:3039–3043](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3039-L3043)
+[Drilling.UI/CRootView.cs:3039–3043](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3039-L3043)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12814,7 +12814,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:1589–1589](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1589-L1589) | OperationModeHeaderValue | False |
+| [Drilling.UI/CRootView.cs:1589–1589](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1589-L1589) | OperationModeHeaderValue | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12836,7 +12836,7 @@ flowchart TD
 
 ### MethodDeclaration `OperationModeState` · L3045–3048
 
-[Drilling.UI/CRootView.cs:3045–3048](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3045-L3048)
+[Drilling.UI/CRootView.cs:3045–3048](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3045-L3048)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12855,7 +12855,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:1589–1589](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1589-L1589) | OperationModeState | False |
+| [Drilling.UI/CRootView.cs:1589–1589](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1589-L1589) | OperationModeState | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -12868,7 +12868,7 @@ flowchart TD
 
 ### MethodDeclaration `AlarmStateValue` · L3050–3053
 
-[Drilling.UI/CRootView.cs:3050–3053](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3050-L3053)
+[Drilling.UI/CRootView.cs:3050–3053](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3050-L3053)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12887,8 +12887,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:1586–1586](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1586-L1586) | AlarmStateValue | False |
-| [Drilling.UI/CRootView.cs:1652–1652](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L1652-L1652) | AlarmStateValue | False |
+| [Drilling.UI/CRootView.cs:1586–1586](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1586-L1586) | AlarmStateValue | False |
+| [Drilling.UI/CRootView.cs:1652–1652](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L1652-L1652) | AlarmStateValue | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -12901,7 +12901,7 @@ flowchart TD
 
 ### MethodDeclaration `GetMenuDisplayName` · L3055–3070
 
-[Drilling.UI/CRootView.cs:3055–3070](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3055-L3070)
+[Drilling.UI/CRootView.cs:3055–3070](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3055-L3070)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12920,7 +12920,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:189–189](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L189-L189) | GetMenuDisplayName | False |
+| [Drilling.UI/CRootView.cs:189–189](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L189-L189) | GetMenuDisplayName | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12949,7 +12949,7 @@ flowchart TD
 
 ### MethodDeclaration `EnsureHeavyAlarmRecovery` · L3074–3074
 
-[Drilling.UI/CRootView.cs:3074–3074](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3074-L3074)
+[Drilling.UI/CRootView.cs:3074–3074](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3074-L3074)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12962,8 +12962,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:3133–3133](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3133-L3133) | EnsureHeavyAlarmRecovery | False |
-| [Drilling.UI/CRootView.cs:3272–3272](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3272-L3272) | EnsureHeavyAlarmRecovery | False |
+| [Drilling.UI/CRootView.cs:3133–3133](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3133-L3133) | EnsureHeavyAlarmRecovery | False |
+| [Drilling.UI/CRootView.cs:3272–3272](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3272-L3272) | EnsureHeavyAlarmRecovery | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12983,7 +12983,7 @@ flowchart TD
 
 ### PropertyDeclaration `HeaderAlarmResetCommand` · L3075–3075
 
-[Drilling.UI/CRootView.cs:3075–3075](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3075-L3075)
+[Drilling.UI/CRootView.cs:3075–3075](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3075-L3075)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13013,7 +13013,7 @@ flowchart TD
 
 ### MethodDeclaration `CheckHeavyAlarmForOperation` · L3077–3090
 
-[Drilling.UI/CRootView.cs:3077–3090](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3077-L3090)
+[Drilling.UI/CRootView.cs:3077–3090](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3077-L3090)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13032,11 +13032,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:861–861](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L861-L861) | CheckHeavyAlarmForOperation | False |
-| [Drilling.UI/CRootView.cs:2093–2093](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2093-L2093) | CheckHeavyAlarmForOperation | False |
-| [Drilling.UI/CRootView.cs:2114–2114](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2114-L2114) | CheckHeavyAlarmForOperation | False |
-| [Drilling.UI/CRootView.cs:2124–2124](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2124-L2124) | CheckHeavyAlarmForOperation | False |
-| [Drilling.UI/CRootView.cs:2159–2159](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2159-L2159) | CheckHeavyAlarmForOperation | False |
+| [Drilling.UI/CRootView.cs:861–861](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L861-L861) | CheckHeavyAlarmForOperation | False |
+| [Drilling.UI/CRootView.cs:2093–2093](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2093-L2093) | CheckHeavyAlarmForOperation | False |
+| [Drilling.UI/CRootView.cs:2114–2114](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2114-L2114) | CheckHeavyAlarmForOperation | False |
+| [Drilling.UI/CRootView.cs:2124–2124](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2124-L2124) | CheckHeavyAlarmForOperation | False |
+| [Drilling.UI/CRootView.cs:2159–2159](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2159-L2159) | CheckHeavyAlarmForOperation | False |
 
 호출하는 대상과 해석 범위:
 
@@ -13076,7 +13076,7 @@ flowchart TD
 
 ### MethodDeclaration `AttachStartupAlarm` · L3092–3098
 
-[Drilling.UI/CRootView.cs:3092–3098](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3092-L3098)
+[Drilling.UI/CRootView.cs:3092–3098](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3092-L3098)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13095,7 +13095,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CApp.xaml.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L70-L70) | _rootView.AttachStartupAlarm | False |
+| [Drilling.UI/CApp.xaml.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L70-L70) | _rootView.AttachStartupAlarm | False |
 
 호출하는 대상과 해석 범위:
 
@@ -13128,7 +13128,7 @@ flowchart TD
 
 ### MethodDeclaration `ShowAlarmPopup` · L3100–3119
 
-[Drilling.UI/CRootView.cs:3100–3119](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3100-L3119)
+[Drilling.UI/CRootView.cs:3100–3119](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3100-L3119)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13141,9 +13141,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:3075–3075](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3075-L3075) | ShowAlarmPopup | False |
-| [Drilling.UI/CRootView.cs:3088–3088](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3088-L3088) | ShowAlarmPopup | False |
-| [Drilling.UI/CRootView.cs:3270–3270](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3270-L3270) | ShowAlarmPopup | False |
+| [Drilling.UI/CRootView.cs:3075–3075](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3075-L3075) | ShowAlarmPopup | False |
+| [Drilling.UI/CRootView.cs:3088–3088](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3088-L3088) | ShowAlarmPopup | False |
+| [Drilling.UI/CRootView.cs:3270–3270](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3270-L3270) | ShowAlarmPopup | False |
 
 호출하는 대상과 해석 범위:
 
@@ -13197,7 +13197,7 @@ flowchart TD
 
 ### MethodDeclaration `ConfirmHeaderAlarmReset` · L3121–3143
 
-[Drilling.UI/CRootView.cs:3121–3143](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3121-L3143)
+[Drilling.UI/CRootView.cs:3121–3143](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3121-L3143)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13266,7 +13266,7 @@ flowchart TD
 
 ### MethodDeclaration `SetAlarmRecoveryStatus` · L3145–3149
 
-[Drilling.UI/CRootView.cs:3145–3149](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3145-L3149)
+[Drilling.UI/CRootView.cs:3145–3149](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3145-L3149)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13285,9 +13285,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:3159–3159](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3159-L3159) | SetAlarmRecoveryStatus | False |
-| [Drilling.UI/CRootView.cs:3220–3220](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3220-L3220) | SetAlarmRecoveryStatus | False |
-| [Drilling.UI/CRootView.cs:3224–3224](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3224-L3224) | SetAlarmRecoveryStatus | False |
+| [Drilling.UI/CRootView.cs:3159–3159](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3159-L3159) | SetAlarmRecoveryStatus | False |
+| [Drilling.UI/CRootView.cs:3220–3220](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3220-L3220) | SetAlarmRecoveryStatus | False |
+| [Drilling.UI/CRootView.cs:3224–3224](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3224-L3224) | SetAlarmRecoveryStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -13306,7 +13306,7 @@ flowchart TD
 
 ### MethodDeclaration `RecoverHeavyAlarm` · L3151–3247
 
-[Drilling.UI/CRootView.cs:3151–3247](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3151-L3247)
+[Drilling.UI/CRootView.cs:3151–3247](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3151-L3247)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13319,7 +13319,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:3074–3074](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3074-L3074) | RecoverHeavyAlarm | False |
+| [Drilling.UI/CRootView.cs:3074–3074](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3074-L3074) | RecoverHeavyAlarm | False |
 
 호출하는 대상과 해석 범위:
 
@@ -13506,7 +13506,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Stop` · L3164–3174
 
-[Drilling.UI/CRootView.cs:3164–3174](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3164-L3174)
+[Drilling.UI/CRootView.cs:3164–3174](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3164-L3174)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13525,11 +13525,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:3178–3182](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3178-L3182) | Stop | False |
-| [Drilling.UI/CRootView.cs:3184–3184](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3184-L3184) | Stop | False |
-| [Drilling.UI/CRootView.cs:3188–3192](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3188-L3192) | Stop | False |
-| [Drilling.UI/CRootView.cs:3193–3193](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3193-L3193) | Stop | False |
-| [Drilling.UI/CRootView.cs:3195–3204](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3195-L3204) | Stop | False |
+| [Drilling.UI/CRootView.cs:3178–3182](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3178-L3182) | Stop | False |
+| [Drilling.UI/CRootView.cs:3184–3184](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3184-L3184) | Stop | False |
+| [Drilling.UI/CRootView.cs:3188–3192](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3188-L3192) | Stop | False |
+| [Drilling.UI/CRootView.cs:3193–3193](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3193-L3193) | Stop | False |
+| [Drilling.UI/CRootView.cs:3195–3204](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3195-L3204) | Stop | False |
 
 호출하는 대상과 해석 범위:
 
@@ -13563,7 +13563,7 @@ flowchart TD
 
 ### MethodDeclaration `OnCurrentAlarmsChanged` · L3249–3276
 
-[Drilling.UI/CRootView.cs:3249–3276](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3249-L3276)
+[Drilling.UI/CRootView.cs:3249–3276](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3249-L3276)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13576,7 +13576,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:274–274](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L274-L274) | OnCurrentAlarmsChanged | False |
+| [Drilling.UI/CRootView.cs:274–274](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L274-L274) | OnCurrentAlarmsChanged | False |
 
 호출하는 대상과 해석 범위:
 
@@ -13662,7 +13662,7 @@ flowchart TD
 
 ### MethodDeclaration `StartProtectWindowRequestNotice` · L3280–3285
 
-[Drilling.UI/CRootView.cs:3280–3285](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3280-L3285)
+[Drilling.UI/CRootView.cs:3280–3285](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3280-L3285)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13681,7 +13681,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CApp.xaml.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CApp.xaml.cs#L71-L71) | _rootView.StartProtectWindowRequestNotice | False |
+| [Drilling.UI/CApp.xaml.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CApp.xaml.cs#L71-L71) | _rootView.StartProtectWindowRequestNotice | False |
 
 호출하는 대상과 해석 범위:
 
@@ -13704,7 +13704,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateAutoPowerActions` · L3289–3302
 
-[Drilling.UI/CRootView.cs:3289–3302](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3289-L3302)
+[Drilling.UI/CRootView.cs:3289–3302](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3289-L3302)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13717,8 +13717,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:783–783](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L783-L783) | CreateAutoPowerActions | False |
-| [Drilling.UI/CRootView.cs:839–839](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L839-L839) | CreateAutoPowerActions | False |
+| [Drilling.UI/CRootView.cs:783–783](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L783-L783) | CreateAutoPowerActions | False |
+| [Drilling.UI/CRootView.cs:839–839](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L839-L839) | CreateAutoPowerActions | False |
 
 호출하는 대상과 해석 범위:
 
@@ -13794,7 +13794,7 @@ flowchart TD
 
 ### FieldDeclaration `_autoReviewZeroLineRunId` · L3304–3304
 
-[Drilling.UI/CRootView.cs:3304–3304](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3304-L3304)
+[Drilling.UI/CRootView.cs:3304–3304](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3304-L3304)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13809,7 +13809,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateAutoReviewActions` · L3305–3346
 
-[Drilling.UI/CRootView.cs:3305–3346](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3305-L3346)
+[Drilling.UI/CRootView.cs:3305–3346](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3305-L3346)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13822,8 +13822,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:783–783](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L783-L783) | CreateAutoReviewActions | False |
-| [Drilling.UI/CRootView.cs:839–839](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L839-L839) | CreateAutoReviewActions | False |
+| [Drilling.UI/CRootView.cs:783–783](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L783-L783) | CreateAutoReviewActions | False |
+| [Drilling.UI/CRootView.cs:839–839](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L839-L839) | CreateAutoReviewActions | False |
 
 호출하는 대상과 해석 범위:
 
@@ -13886,7 +13886,7 @@ flowchart TD
 
 ### LocalFunctionStatement `RaiseDuplicateSourceAlarm` · L3307–3315
 
-[Drilling.UI/CRootView.cs:3307–3315](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3307-L3315)
+[Drilling.UI/CRootView.cs:3307–3315](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3307-L3315)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13923,7 +13923,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateStageReviewInput` · L3348–3384
 
-[Drilling.UI/CRootView.cs:3348–3384](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3348-L3384)
+[Drilling.UI/CRootView.cs:3348–3384](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3348-L3384)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14045,7 +14045,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateAutoDistortionActions` · L3386–3394
 
-[Drilling.UI/CRootView.cs:3386–3394](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3386-L3394)
+[Drilling.UI/CRootView.cs:3386–3394](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3386-L3394)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14058,8 +14058,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:783–783](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L783-L783) | CreateAutoDistortionActions | False |
-| [Drilling.UI/CRootView.cs:839–839](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L839-L839) | CreateAutoDistortionActions | False |
+| [Drilling.UI/CRootView.cs:783–783](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L783-L783) | CreateAutoDistortionActions | False |
+| [Drilling.UI/CRootView.cs:839–839](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L839-L839) | CreateAutoDistortionActions | False |
 
 호출하는 대상과 해석 범위:
 
@@ -14091,7 +14091,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateStageProcessRequest` · L3397–3403
 
-[Drilling.UI/CRootView.cs:3397–3403](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3397-L3403)
+[Drilling.UI/CRootView.cs:3397–3403](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3397-L3403)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14157,7 +14157,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateStageProcessRequestCore` · L3406–3420
 
-[Drilling.UI/CRootView.cs:3406–3420](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3406-L3420)
+[Drilling.UI/CRootView.cs:3406–3420](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3406-L3420)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14176,8 +14176,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:3364–3364](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3364-L3364) | CreateStageProcessRequestCore | False |
-| [Drilling.UI/CRootView.cs:3400–3400](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3400-L3400) | CreateStageProcessRequestCore | False |
+| [Drilling.UI/CRootView.cs:3364–3364](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3364-L3364) | CreateStageProcessRequestCore | False |
+| [Drilling.UI/CRootView.cs:3400–3400](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3400-L3400) | CreateStageProcessRequestCore | False |
 
 호출하는 대상과 해석 범위:
 
@@ -14245,7 +14245,7 @@ flowchart TD
 
 ### PropertyDeclaration `OpenMelsecStageSimulationCommand` · L3424–3424
 
-[Drilling.UI/CRootView.cs:3424–3424](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3424-L3424)
+[Drilling.UI/CRootView.cs:3424–3424](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3424-L3424)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14260,7 +14260,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_OpenMelsecStageSimulationCommand` · L3424–3424
 
-[Drilling.UI/CRootView.cs:3424–3424](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3424-L3424)
+[Drilling.UI/CRootView.cs:3424–3424](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3424-L3424)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14275,7 +14275,7 @@ flowchart TD
 
 ### MethodDeclaration `RefreshMelsecSimulatorVisibility` · L3426–3433
 
-[Drilling.UI/CRootView.cs:3426–3433](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3426-L3433)
+[Drilling.UI/CRootView.cs:3426–3433](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3426-L3433)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14288,7 +14288,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:972–972](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L972-L972) | RefreshMelsecSimulatorVisibility | False |
+| [Drilling.UI/CRootView.cs:972–972](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L972-L972) | RefreshMelsecSimulatorVisibility | False |
 
 호출하는 대상과 해석 범위:
 
@@ -14320,7 +14320,7 @@ flowchart TD
 
 ### PropertyDeclaration `MelsecSimulatorVisibility` · L3435–3435
 
-[Drilling.UI/CRootView.cs:3435–3435](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3435-L3435)
+[Drilling.UI/CRootView.cs:3435–3435](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3435-L3435)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14336,7 +14336,7 @@ flowchart TD
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
 | 3435 | _interfaceManager.GetInterfaceCommunicationList(Drilling.Common.Interface.EN_EQP_MODULE.Melsec).Any | resolved | bool System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS>.Any<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS>(System.Func<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS, bool>) |
-| 3435 | _interfaceManager.GetInterfaceCommunicationList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> Drilling.Common.Interface.CInterfaceManager.GetInterfaceCommunicationList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:537 |
+| 3435 | _interfaceManager.GetInterfaceCommunicationList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> Drilling.Common.Interface.CInterfaceManager.GetInterfaceCommunicationList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:526 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -14350,7 +14350,7 @@ flowchart TD
 
 ### MethodDeclaration `OpenMelsecStageSimulation` · L3437–3456
 
-[Drilling.UI/CRootView.cs:3437–3456](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3437-L3456)
+[Drilling.UI/CRootView.cs:3437–3456](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3437-L3456)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14363,7 +14363,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:240–240](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L240-L240) | OpenMelsecStageSimulation | False |
+| [Drilling.UI/CRootView.cs:240–240](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L240-L240) | OpenMelsecStageSimulation | False |
 
 호출하는 대상과 해석 범위:
 
@@ -14412,7 +14412,7 @@ flowchart TD
 
 ### FieldDeclaration `_handledOccurrence` · L3463–3463
 
-[Drilling.UI/CRootView.cs:3463–3463](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3463-L3463)
+[Drilling.UI/CRootView.cs:3463–3463](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3463-L3463)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14427,7 +14427,7 @@ flowchart TD
 
 ### MethodDeclaration `ShouldNavigate` · L3464–3470
 
-[Drilling.UI/CRootView.cs:3464–3470](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3464-L3470)
+[Drilling.UI/CRootView.cs:3464–3470](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3464-L3470)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14446,7 +14446,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:3269–3269](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L3269-L3269) | _alarmNavigation.ShouldNavigate | False |
+| [Drilling.UI/CRootView.cs:3269–3269](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L3269-L3269) | _alarmNavigation.ShouldNavigate | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 

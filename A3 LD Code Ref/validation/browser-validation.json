@@ -1,6 +1,6 @@
 {
   "schemaVersion": "a3-independent-browser-qa/1",
-  "sourceCommit": "543678f2c0c5632cfffefca3a42214eb50f93a8c",
+  "sourceCommit": "f5126ea4caf51660a4c20e40aceaacddb32e705d",
   "outputPath": "<private-run>\\staging\\A3Ref",
   "offline": true,
   "passed": true,
@@ -22,7 +22,7 @@
       "passed": true
     },
     {
-      "name": "manual_aux_zero_source_is_in_catalog",
+      "name": "monitor_source_is_in_catalog",
       "passed": true
     },
     {
@@ -42,13 +42,13 @@
       "expectedCount": 1
     },
     {
-      "name": "changed_path_search_CMotionAuxZeroProgressDialog.xaml",
+      "name": "changed_path_search_CMonitorView.xaml",
       "passed": true,
       "actualCount": 2,
       "expectedCount": 2
     },
     {
-      "name": "can_find_changed_CMotionAuxZeroProgressDialog.xaml",
+      "name": "can_find_changed_CMonitorView.xaml",
       "passed": true
     },
     {
@@ -62,13 +62,73 @@
       "passed": true
     },
     {
-      "name": "changed_path_search_CMelsec.cs",
+      "name": "changed_path_search_CMenuManual.cs",
       "passed": true,
       "actualCount": 1,
       "expectedCount": 1
     },
     {
-      "name": "can_find_changed_CMelsec.cs",
+      "name": "can_find_changed_CMenuManual.cs",
+      "passed": true
+    },
+    {
+      "name": "changed_path_search_CManualInspectionController.cs",
+      "passed": true,
+      "actualCount": 1,
+      "expectedCount": 1
+    },
+    {
+      "name": "can_find_changed_CManualInspectionController.cs",
+      "passed": true
+    },
+    {
+      "name": "changed_path_search_CXpsComm.cs",
+      "passed": true,
+      "actualCount": 1,
+      "expectedCount": 1
+    },
+    {
+      "name": "can_find_changed_CXpsComm.cs",
+      "passed": true
+    },
+    {
+      "name": "changed_path_search_CTalonLaser.cs",
+      "passed": true,
+      "actualCount": 1,
+      "expectedCount": 1
+    },
+    {
+      "name": "can_find_changed_CTalonLaser.cs",
+      "passed": true
+    },
+    {
+      "name": "changed_path_search_CBeamExpander.cs",
+      "passed": true,
+      "actualCount": 1,
+      "expectedCount": 1
+    },
+    {
+      "name": "can_find_changed_CBeamExpander.cs",
+      "passed": true
+    },
+    {
+      "name": "changed_path_search_CInterfaceManager.cs",
+      "passed": true,
+      "actualCount": 1,
+      "expectedCount": 1
+    },
+    {
+      "name": "can_find_changed_CInterfaceManager.cs",
+      "passed": true
+    },
+    {
+      "name": "changed_path_search_Drilling.UI.csproj",
+      "passed": true,
+      "actualCount": 1,
+      "expectedCount": 1
+    },
+    {
+      "name": "can_find_changed_Drilling.UI.csproj",
       "passed": true
     },
     {
@@ -203,7 +263,7 @@
     {
       "name": "manual_chapters_available",
       "passed": true,
-      "chapterCount": 25
+      "chapterCount": 27
     },
     {
       "name": "all_manual_pages_listed_on_homepage",
@@ -310,15 +370,23 @@
       "passed": true
     },
     {
+      "name": "manual_chapter_readable_heading",
+      "passed": true
+    },
+    {
+      "name": "manual_chapter_readable_heading",
+      "passed": true
+    },
+    {
       "name": "all_manual_pages_open_and_images_render",
       "passed": true,
-      "chapterCount": 25,
+      "chapterCount": 27,
       "brokenImages": 0
     },
     {
       "name": "all_svg_files_render_offline",
       "passed": true,
-      "svgFiles": 932,
+      "svgFiles": 936,
       "brokenSvg": 0
     },
     {

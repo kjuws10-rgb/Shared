@@ -1,6 +1,6 @@
 {
   "passed": true,
-  "commit": "543678f2c0c5632cfffefca3a42214eb50f93a8c",
+  "commit": "f5126ea4caf51660a4c20e40aceaacddb32e705d",
   "comparedTools": [
     "build_reference.py",
     "README.md",
@@ -14,13 +14,13 @@
   ],
   "counts": {
     "reviewableTexts": 807,
-    "changedFiles": 13,
+    "changedFiles": 10,
     "xaml": 66,
-    "codeBehindClasses": 63,
-    "namedElements": 691,
-    "bindings": 3073,
+    "bindings": 3075,
     "events": 440,
-    "changedXaml": 3
+    "namedElements": 691,
+    "codeBehindClasses": 63,
+    "changedXaml": 1
   },
   "errors": [],
   "credentialCandidates": [],

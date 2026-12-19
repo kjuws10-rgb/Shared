@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "a3-source-classification-counts/1",
+  "sourceCommit": "9864b096b93ac57652014d5b64393d6f3bd50097",
+  "trackedFiles": 862,
+  "extensionCounts": {
+    "(none)": 4,
+    ".config": 3,
+    ".cs": 275,
+    ".csproj": 11,
+    ".dll": 12,
+    ".html": 1,
+    ".json": 373,
+    ".md": 44,
+    ".png": 60,
+    ".py": 12,
+    ".sln": 1,
+    ".txt": 1,
+    ".xaml": 64,
+    ".xml": 1
+  },
+  "csvBak": 0,
+  "operationalDataJson": 0,
+  "outsideDataJson": 373,
+  "primaryFiles": 405,
+  "optionalFiles": 457,
+  "scope": "Git tracked path classification only; no operational row values read or emitted."
+}

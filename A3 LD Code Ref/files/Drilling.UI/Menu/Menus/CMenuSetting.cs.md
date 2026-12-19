@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
+| 원본 Commit | f5126ea4caf51660a4c20e40aceaacddb32e705d |
 | 원본 SHA256 | eef5ad92c461d212fae8334354410f3deecd719f7005721c6b54754072c14124 |
 | 파일 분류 | code |
 | 원본 크기/행 | 60,449 bytes / 1,727 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -369,7 +369,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_settingManager` · L18–18
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L18-L18)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L18-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -384,7 +384,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_selectedTabProvider` · L19–19
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L19-L19)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L19-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -399,7 +399,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_selectedTabSetter` · L20–20
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L20-L20)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L20-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -414,7 +414,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_selectedGroupProvider` · L21–21
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L21-L21)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L21-L21)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -429,7 +429,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_selectedGroupSetter` · L22–22
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L22-L22)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L22-L22)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -444,7 +444,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_editScreenProvider` · L23–23
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L23-L23)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L23-L23)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -459,7 +459,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_setStatusMessage` · L24–24
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L24-L24)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L24-L24)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -474,7 +474,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_showLoadingScreen` · L25–25
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L25-L25)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L25-L25)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -489,7 +489,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_refreshShellStatus` · L26–26
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L26-L26)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L26-L26)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -504,7 +504,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_refreshCurrentScreen` · L27–27
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L27-L27)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L27-L27)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -519,7 +519,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_selectedInterfaceRow` · L28–28
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L28-L28)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L28-L28)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -534,7 +534,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_selectedHeadFilter` · L29–29
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L29-L29)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L29-L29)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -555,7 +555,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_sectionHistory` · L30–30
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L30-L30)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L30-L30)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -576,7 +576,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_displaySections` · L31–31
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L31-L31)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L31-L31)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -604,7 +604,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `Sections` · L32–32
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L32-L32)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L32-L32)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -625,7 +625,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### ConstructorDeclaration `.ctor` · L33–115
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:33–115](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L33-L115)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:33–115](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L33-L115)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -653,7 +653,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:2762–2773](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/CRootView.cs#L2762-L2773) | new CMenuSetting | False |
+| [Drilling.UI/CRootView.cs:2762–2773](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/CRootView.cs#L2762-L2773) | new CMenuSetting | False |
 
 호출하는 대상과 해석 범위:
 
@@ -709,7 +709,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### LocalFunctionStatement `SelectTabCallback` · L56–59
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:56–59](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L56-L59)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:56–59](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L56-L59)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -743,7 +743,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### LocalFunctionStatement `SelectGroupCallback` · L62–65
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:62–65](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L62-L65)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:62–65](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L62-L65)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -777,7 +777,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### LocalFunctionStatement `SelectHeadCallback` · L68–71
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:68–71](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L68-L71)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:68–71](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L68-L71)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -811,7 +811,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### LocalFunctionStatement `ConnectInterfaceCallback` · L74–77
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:74–77](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L74-L77)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:74–77](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L74-L77)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -845,7 +845,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### LocalFunctionStatement `IsCanOperateSelectedInterface` · L79–82
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:79–82](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L79-L82)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:79–82](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L79-L82)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -872,7 +872,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### LocalFunctionStatement `DisconnectInterfaceCallback` · L86–89
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:86–89](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L86-L89)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:86–89](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L86-L89)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -906,7 +906,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### LocalFunctionStatement `IsCanOperateSelectedInterface2` · L91–94
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:91–94](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L91-L94)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:91–94](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L91-L94)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -933,7 +933,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### LocalFunctionStatement `SaveCallback` · L97–100
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:97–100](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L97-L100)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:97–100](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L97-L100)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -967,7 +967,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### LocalFunctionStatement `CancelCallback` · L103–106
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:103–106](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L103-L106)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:103–106](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L103-L106)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1001,7 +1001,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### LocalFunctionStatement `ReloadCallback` · L109–112
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:109–112](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L109-L112)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:109–112](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L109-L112)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1035,7 +1035,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `Menu` · L117–123
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:117–123](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L117-L123)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:117–123](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L117-L123)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1050,7 +1050,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_Menu` · L119–122
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:119–122](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L119-L122)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:119–122](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L119-L122)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1071,7 +1071,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `Tabs` · L125–125
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L125-L125)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L125-L125)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1086,7 +1086,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_Tabs` · L125–125
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L125-L125)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L125-L125)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1101,7 +1101,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### SetAccessorDeclaration `set_Tabs` · L125–125
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L125-L125)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L125-L125)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1122,7 +1122,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `History` · L126–126
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L126-L126)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L126-L126)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1137,7 +1137,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_History` · L126–126
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L126-L126)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L126-L126)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1152,7 +1152,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### SetAccessorDeclaration `set_History` · L126–126
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L126-L126)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L126-L126)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1173,7 +1173,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `SelectedTab` · L127–127
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L127-L127)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L127-L127)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1188,7 +1188,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_SelectedTab` · L127–127
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L127-L127)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L127-L127)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1203,7 +1203,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### SetAccessorDeclaration `set_SelectedTab` · L127–127
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L127-L127)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L127-L127)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1224,7 +1224,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `SelectedGroup` · L128–128
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:128–128](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L128-L128)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:128–128](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L128-L128)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1239,7 +1239,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_SelectedGroup` · L128–128
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:128–128](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L128-L128)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:128–128](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L128-L128)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1254,7 +1254,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### SetAccessorDeclaration `set_SelectedGroup` · L128–128
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:128–128](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L128-L128)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:128–128](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L128-L128)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1275,7 +1275,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `SelectedHeadFilter` · L129–129
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L129-L129)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L129-L129)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1290,7 +1290,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_SelectedHeadFilter` · L129–129
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L129-L129)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L129-L129)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1305,7 +1305,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### SetAccessorDeclaration `set_SelectedHeadFilter` · L129–129
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L129-L129)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L129-L129)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1326,7 +1326,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### EventFieldDeclaration `SelectedHeadFilterChanged` · L130–130
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:130–130](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L130-L130)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:130–130](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L130-L130)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1341,7 +1341,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### EventFieldDeclaration `HeadFilterItemsChanged` · L131–131
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:131–131](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L131-L131)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:131–131](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L131-L131)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1356,7 +1356,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### EventFieldDeclaration `IsHeadFilterVisibleChanged` · L132–132
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:132–132](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L132-L132)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:132–132](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L132-L132)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1371,7 +1371,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `TabItems` · L133–133
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:133–133](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L133-L133)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:133–133](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L133-L133)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1386,7 +1386,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_TabItems` · L133–133
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:133–133](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L133-L133)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:133–133](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L133-L133)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1401,7 +1401,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### SetAccessorDeclaration `set_TabItems` · L133–133
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:133–133](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L133-L133)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:133–133](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L133-L133)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1422,7 +1422,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `GroupItems` · L134–134
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:134–134](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L134-L134)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:134–134](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L134-L134)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1437,7 +1437,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_GroupItems` · L134–134
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:134–134](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L134-L134)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:134–134](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L134-L134)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1452,7 +1452,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### SetAccessorDeclaration `set_GroupItems` · L134–134
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:134–134](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L134-L134)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:134–134](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L134-L134)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1473,7 +1473,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `HeadFilterItems` · L135–135
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:135–135](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L135-L135)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:135–135](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L135-L135)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1488,7 +1488,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_HeadFilterItems` · L135–135
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:135–135](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L135-L135)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:135–135](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L135-L135)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1503,7 +1503,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### SetAccessorDeclaration `set_HeadFilterItems` · L135–135
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:135–135](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L135-L135)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:135–135](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L135-L135)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1524,7 +1524,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `AllParameterRows` · L136–136
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:136–136](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L136-L136)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:136–136](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L136-L136)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1539,7 +1539,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_AllParameterRows` · L136–136
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:136–136](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L136-L136)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:136–136](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L136-L136)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1554,7 +1554,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### SetAccessorDeclaration `set_AllParameterRows` · L136–136
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:136–136](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L136-L136)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:136–136](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L136-L136)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1575,7 +1575,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `ParameterRows` · L137–137
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:137–137](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L137-L137)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:137–137](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L137-L137)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1590,7 +1590,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_ParameterRows` · L137–137
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:137–137](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L137-L137)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:137–137](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L137-L137)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1605,7 +1605,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### SetAccessorDeclaration `set_ParameterRows` · L137–137
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:137–137](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L137-L137)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:137–137](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L137-L137)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1626,7 +1626,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `AllInterfaceRows` · L138–138
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:138–138](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L138-L138)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:138–138](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L138-L138)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1641,7 +1641,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_AllInterfaceRows` · L138–138
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:138–138](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L138-L138)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:138–138](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L138-L138)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1656,7 +1656,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### SetAccessorDeclaration `set_AllInterfaceRows` · L138–138
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:138–138](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L138-L138)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:138–138](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L138-L138)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1677,7 +1677,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `InterfaceRows` · L139–139
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L139-L139)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L139-L139)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1692,7 +1692,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_InterfaceRows` · L139–139
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L139-L139)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L139-L139)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1707,7 +1707,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### SetAccessorDeclaration `set_InterfaceRows` · L139–139
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L139-L139)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L139-L139)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1728,7 +1728,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `ChangeHistory` · L140–140
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L140-L140)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L140-L140)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1743,7 +1743,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_ChangeHistory` · L140–140
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L140-L140)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L140-L140)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1758,7 +1758,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### SetAccessorDeclaration `set_ChangeHistory` · L140–140
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L140-L140)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L140-L140)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1779,7 +1779,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `SummaryRows` · L141–141
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:141–141](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L141-L141)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:141–141](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L141-L141)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1794,7 +1794,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_SummaryRows` · L141–141
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:141–141](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L141-L141)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:141–141](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L141-L141)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1809,7 +1809,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### SetAccessorDeclaration `set_SummaryRows` · L141–141
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:141–141](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L141-L141)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:141–141](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L141-L141)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1830,7 +1830,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `SelectTabCommand` · L142–142
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:142–142](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L142-L142)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:142–142](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L142-L142)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1845,7 +1845,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_SelectTabCommand` · L142–142
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:142–142](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L142-L142)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:142–142](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L142-L142)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1860,7 +1860,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `SelectGroupCommand` · L143–143
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L143-L143)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L143-L143)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1875,7 +1875,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_SelectGroupCommand` · L143–143
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L143-L143)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L143-L143)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1890,7 +1890,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `SelectHeadCommand` · L144–144
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:144–144](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L144-L144)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:144–144](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L144-L144)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1905,7 +1905,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_SelectHeadCommand` · L144–144
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:144–144](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L144-L144)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:144–144](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L144-L144)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1920,7 +1920,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `ConnectInterfaceCommand` · L145–145
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L145-L145)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L145-L145)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1935,7 +1935,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_ConnectInterfaceCommand` · L145–145
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L145-L145)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L145-L145)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1950,7 +1950,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `ConnectAllInterfacesCommand` · L146–146
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:146–146](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L146-L146)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:146–146](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L146-L146)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1965,7 +1965,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_ConnectAllInterfacesCommand` · L146–146
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:146–146](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L146-L146)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:146–146](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L146-L146)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1980,7 +1980,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `DisconnectInterfaceCommand` · L147–147
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:147–147](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L147-L147)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:147–147](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L147-L147)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1995,7 +1995,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_DisconnectInterfaceCommand` · L147–147
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:147–147](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L147-L147)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:147–147](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L147-L147)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2010,7 +2010,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `SaveCommand` · L148–148
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:148–148](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L148-L148)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:148–148](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L148-L148)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2025,7 +2025,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_SaveCommand` · L148–148
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:148–148](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L148-L148)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:148–148](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L148-L148)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2040,7 +2040,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `CancelCommand` · L149–149
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:149–149](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L149-L149)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:149–149](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L149-L149)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2055,7 +2055,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_CancelCommand` · L149–149
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:149–149](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L149-L149)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:149–149](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L149-L149)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2070,7 +2070,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `ReloadCommand` · L150–150
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:150–150](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L150-L150)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:150–150](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L150-L150)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2085,7 +2085,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_ReloadCommand` · L150–150
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:150–150](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L150-L150)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:150–150](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L150-L150)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2100,7 +2100,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `IsInterfaceTab` · L152–158
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:152–158](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L152-L158)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:152–158](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L152-L158)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2115,7 +2115,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_IsInterfaceTab` · L154–157
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:154–157](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L154-L157)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:154–157](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L154-L157)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2136,7 +2136,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `IsParameterTab` · L160–166
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:160–166](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L160-L166)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:160–166](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L160-L166)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2151,7 +2151,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_IsParameterTab` · L162–165
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:162–165](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L162-L165)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:162–165](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L162-L165)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2172,7 +2172,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `IsHeadFilterVisible` · L168–174
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:168–174](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L168-L174)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:168–174](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L168-L174)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2187,7 +2187,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_IsHeadFilterVisible` · L170–173
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:170–173](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L170-L173)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:170–173](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L170-L173)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2208,7 +2208,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `SelectedInterfaceRow` · L176–213
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:176–213](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L176-L213)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:176–213](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L176-L213)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2223,7 +2223,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_SelectedInterfaceRow` · L178–181
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:178–181](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L178-L181)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:178–181](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L178-L181)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2244,7 +2244,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### SetAccessorDeclaration `set_SelectedInterfaceRow` · L183–212
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:183–212](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L183-L212)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:183–212](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L183-L212)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2308,7 +2308,7 @@ flowchart TD
 
 ### PropertyDeclaration `CanOperateSelectedInterface` · L215–221
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:215–221](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L215-L221)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:215–221](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L215-L221)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2323,7 +2323,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_CanOperateSelectedInterface` · L217–220
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:217–220](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L217-L220)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:217–220](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L217-L220)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2344,7 +2344,7 @@ flowchart TD
 
 ### MethodDeclaration `Build` · L223–268
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:223–268](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L223-L268)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:223–268](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L223-L268)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2487,7 +2487,7 @@ flowchart TD
 
 ### MethodDeclaration `SelectTab` · L270–284
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:270–284](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L270-L284)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:270–284](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L270-L284)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2506,7 +2506,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L58-L58) | SelectTab | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L58-L58) | SelectTab | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2553,7 +2553,7 @@ flowchart TD
 
 ### MethodDeclaration `SelectGroup` · L286–299
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:286–299](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L286-L299)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:286–299](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L286-L299)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2572,7 +2572,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L64-L64) | SelectGroup | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L64-L64) | SelectGroup | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2617,7 +2617,7 @@ flowchart TD
 
 ### MethodDeclaration `ConnectInterface` · L301–354
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:301–354](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L301-L354)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:301–354](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L301-L354)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2630,7 +2630,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L76-L76) | ConnectInterface | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L76-L76) | ConnectInterface | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2735,7 +2735,7 @@ flowchart TD
 
 ### MethodDeclaration `DisconnectInterface` · L356–396
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:356–396](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L356-L396)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:356–396](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L356-L396)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2748,7 +2748,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L88-L88) | DisconnectInterface | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L88-L88) | DisconnectInterface | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2822,7 +2822,7 @@ flowchart TD
 
 ### MethodDeclaration `ConnectAllInterfaces` · L398–413
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:398–413](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L398-L413)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:398–413](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L398-L413)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2835,7 +2835,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L85-L85) | ConnectAllInterfaces | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L85-L85) | ConnectAllInterfaces | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2886,7 +2886,7 @@ flowchart TD
 
 ### MethodDeclaration `Save` · L415–478
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:415–478](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L415-L478)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:415–478](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L415-L478)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2899,7 +2899,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L99-L99) | Save | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L99-L99) | Save | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3006,7 +3006,7 @@ flowchart TD
 
 ### LocalFunctionStatement `BuildSystem` · L449–452
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:449–452](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L449-L452)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:449–452](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L449-L452)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3042,7 +3042,7 @@ flowchart TD
 
 ### MethodDeclaration `Cancel` · L480–497
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:480–497](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L480-L497)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:480–497](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L480-L497)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3055,7 +3055,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L105-L105) | Cancel | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L105-L105) | Cancel | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3102,7 +3102,7 @@ flowchart TD
 
 ### MethodDeclaration `Reload` · L499–516
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:499–516](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L499-L516)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:499–516](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L499-L516)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3115,7 +3115,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L111-L111) | Reload | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L111-L111) | Reload | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3162,7 +3162,7 @@ flowchart TD
 
 ### MethodDeclaration `TryReloadSelectedTabFromCsv` · L518–541
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:518–541](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L518-L541)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:518–541](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L518-L541)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3175,8 +3175,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:488–488](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L488-L488) | TryReloadSelectedTabFromCsv | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:507–507](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L507-L507) | TryReloadSelectedTabFromCsv | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:488–488](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L488-L488) | TryReloadSelectedTabFromCsv | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:507–507](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L507-L507) | TryReloadSelectedTabFromCsv | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3227,7 +3227,7 @@ flowchart TD
 
 ### MethodDeclaration `SelectHeadFilter` · L543–554
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:543–554](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L543-L554)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:543–554](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L543-L554)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3246,7 +3246,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L70-L70) | SelectHeadFilter | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L70-L70) | SelectHeadFilter | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3287,7 +3287,7 @@ flowchart TD
 
 ### MethodDeclaration `Apply` · L556–588
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:556–588](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L556-L588)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:556–588](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L556-L588)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3319,7 +3319,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:254–259](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L254-L259) | Apply | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:254–259](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L254-L259) | Apply | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3352,7 +3352,7 @@ flowchart TD
 
 ### MethodDeclaration `FilterRows` · L590–603
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:590–603](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L590-L603)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:590–603](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L590-L603)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3373,8 +3373,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:250–250](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L250-L250) | FilterRows | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:612–612](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L612-L612) | FilterRows | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:250–250](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L250-L250) | FilterRows | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:612–612](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L612-L612) | FilterRows | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3440,7 +3440,7 @@ flowchart TD
 
 ### MethodDeclaration `RefreshFilters` · L607–656
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:607–656](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L607-L656)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:607–656](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L607-L656)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3453,9 +3453,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:283–283](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L283-L283) | RefreshFilters | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:298–298](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L298-L298) | RefreshFilters | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:553–553](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L553-L553) | RefreshFilters | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:283–283](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L283-L283) | RefreshFilters | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:298–298](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L298-L298) | RefreshFilters | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:553–553](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L553-L553) | RefreshFilters | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3583,7 +3583,7 @@ flowchart TD
 
 ### MethodDeclaration `GetSelectedInterfaceRow` · L658–681
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:658–681](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L658-L681)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:658–681](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L658-L681)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3603,8 +3603,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:585–585](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L585-L585) | GetSelectedInterfaceRow | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:613–613](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L613-L613) | GetSelectedInterfaceRow | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:585–585](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L585-L585) | GetSelectedInterfaceRow | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:613–613](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L613-L613) | GetSelectedInterfaceRow | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3640,7 +3640,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesItem` · L670–673
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:670–673](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L670-L673)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:670–673](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L670-L673)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3674,7 +3674,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesItem2` · L675–678
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:675–678](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L675-L678)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:675–678](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L675-L678)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3708,7 +3708,7 @@ flowchart TD
 
 ### MethodDeclaration `IsSameInterfaceKey` · L683–686
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:683–686](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L683-L686)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:683–686](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L683-L686)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3728,7 +3728,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:672–672](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L672-L672) | IsSameInterfaceKey | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:672–672](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L672-L672) | IsSameInterfaceKey | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3757,7 +3757,7 @@ flowchart TD
 
 ### MethodDeclaration `OnSelectedInterfaceRowStateChanged` · L688–691
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:688–691](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L688-L691)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:688–691](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L688-L691)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3791,7 +3791,7 @@ flowchart TD
 
 ### MethodDeclaration `RefreshInterfaceCommandState` · L693–698
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:693–698](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L693-L698)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:693–698](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L693-L698)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3804,8 +3804,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:211–211](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L211-L211) | RefreshInterfaceCommandState | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:690–690](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L690-L690) | RefreshInterfaceCommandState | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:211–211](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L211-L211) | RefreshInterfaceCommandState | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:690–690](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L690-L690) | RefreshInterfaceCommandState | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3829,7 +3829,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildTabs` · L700–713
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:700–713](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L700-L713)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:700–713](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L700-L713)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3848,7 +3848,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:256–256](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L256-L256) | BuildTabs | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:256–256](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L256-L256) | BuildTabs | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3871,7 +3871,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectItem` · L702–705
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:702–705](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L702-L705)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:702–705](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L702-L705)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3905,7 +3905,7 @@ flowchart TD
 
 ### LocalFunctionStatement `BuildSetting` · L707–710
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:707–710](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L707-L710)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:707–710](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L707-L710)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3941,7 +3941,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildParameterRows` · L715–741
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:715–741](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L715-L741)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:715–741](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L715-L741)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3960,7 +3960,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:246–246](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L246-L246) | BuildParameterRows | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:246–246](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L246-L246) | BuildParameterRows | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3983,7 +3983,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L717–720
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:717–720](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L717-L720)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:717–720](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L717-L720)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4010,7 +4010,7 @@ flowchart TD
 
 ### LocalFunctionStatement `BuildSystem` · L722–738
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:722–738](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L722-L738)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:722–738](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L722-L738)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4050,7 +4050,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildGroups` · L743–760
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:743–760](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L743-L760)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:743–760](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L743-L760)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4069,7 +4069,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:594–594](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L594-L594) | BuildGroups | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:594–594](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L594-L594) | BuildGroups | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4100,7 +4100,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectGroup` · L745–748
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:745–748](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L745-L748)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:745–748](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L745-L748)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4127,7 +4127,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L750–753
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:750–753](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L750-L753)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:750–753](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L750-L753)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4161,7 +4161,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildHeadFilters` · L762–796
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:762–796](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L762-L796)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:762–796](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L762-L796)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4180,7 +4180,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:597–597](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L597-L597) | BuildHeadFilters | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:597–597](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L597-L597) | BuildHeadFilters | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4230,7 +4230,7 @@ flowchart TD
 
 ### LocalFunctionStatement `HasHead` · L764–767
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:764–767](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L764-L767)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:764–767](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L764-L767)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4257,7 +4257,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ReadHeadNo` · L769–772
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:769–772](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L769-L772)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:769–772](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L769-L772)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4284,7 +4284,7 @@ flowchart TD
 
 ### LocalFunctionStatement `CreateHeadFilter` · L774–777
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:774–777](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L774-L777)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:774–777](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L774-L777)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4318,7 +4318,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SortHeadNo` · L779–782
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:779–782](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L779-L782)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:779–782](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L779-L782)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4345,7 +4345,7 @@ flowchart TD
 
 ### MethodDeclaration `ApplyHeadFilter` · L798–811
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:798–811](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L798-L811)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:798–811](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L798-L811)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4365,7 +4365,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:601–601](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L601-L601) | ApplyHeadFilter | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:601–601](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L601-L601) | ApplyHeadFilter | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4399,7 +4399,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesHead` · L805–808
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:805–808](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L805-L808)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:805–808](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L805-L808)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4433,7 +4433,7 @@ flowchart TD
 
 ### MethodDeclaration `MarkSelectedHeadFilter` · L813–824
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:813–824](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L813-L824)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:813–824](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L813-L824)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4453,7 +4453,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:601–601](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L601-L601) | MarkSelectedHeadFilter | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:601–601](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L601-L601) | MarkSelectedHeadFilter | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4474,7 +4474,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MarkSelected` · L815–821
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:815–821](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L815-L821)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:815–821](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L815-L821)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4509,7 +4509,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeHeadFilter` · L826–842
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:826–842](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L826-L842)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:826–842](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L826-L842)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4529,7 +4529,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:598–598](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L598-L598) | NormalizeHeadFilter | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:598–598](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L598-L598) | NormalizeHeadFilter | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4566,7 +4566,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildInterfaceGroups` · L844–861
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:844–861](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L844-L861)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:844–861](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L844-L861)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4585,7 +4585,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:594–594](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L594-L594) | BuildInterfaceGroups | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:594–594](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L594-L594) | BuildInterfaceGroups | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4616,7 +4616,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectType` · L846–849
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:846–849](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L846-L849)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:846–849](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L846-L849)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4643,7 +4643,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L851–854
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:851–854](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L851-L854)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:851–854](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L851-L854)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4677,7 +4677,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildHistoryItems` · L863–871
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:863–871](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L863-L871)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:863–871](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L863-L871)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4696,7 +4696,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:255–255](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L255-L255) | BuildHistoryItems | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:255–255](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L255-L255) | BuildHistoryItems | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4717,7 +4717,7 @@ flowchart TD
 
 ### LocalFunctionStatement `BuildDisplay` · L865–868
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:865–868](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L865-L868)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:865–868](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L865-L868)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4753,7 +4753,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildHistoryRows` · L873–886
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:873–886](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L873-L886)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:873–886](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L873-L886)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4772,7 +4772,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:257–257](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L257-L257) | BuildHistoryRows | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:257–257](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L257-L257) | BuildHistoryRows | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4795,7 +4795,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L875–878
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:875–878](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L875-L878)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:875–878](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L875-L878)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4829,7 +4829,7 @@ flowchart TD
 
 ### LocalFunctionStatement `BuildSetting` · L880–883
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:880–883](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L880-L883)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:880–883](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L880-L883)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4867,7 +4867,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildSummaryRows` · L888–913
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:888–913](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L888-L913)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:888–913](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L888-L913)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4889,8 +4889,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:258–258](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L258-L258) | BuildSummaryRows | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:649–649](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L649-L649) | BuildSummaryRows | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:258–258](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L258-L258) | BuildSummaryRows | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:649–649](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L649-L649) | BuildSummaryRows | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4927,7 +4927,7 @@ flowchart TD
 
 ### LocalFunctionStatement `IsIsModified` · L895–898
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:895–898](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L895-L898)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:895–898](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L895-L898)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4954,7 +4954,7 @@ flowchart TD
 
 ### LocalFunctionStatement `IsIsModified2` · L900–903
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:900–903](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L900-L903)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:900–903](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L900-L903)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4981,7 +4981,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesItem` · L906–909
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:906–909](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L906-L909)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:906–909](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L906-L909)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5015,7 +5015,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildInterfaceRows` · L915–954
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:915–954](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L915-L954)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:915–954](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L915-L954)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5034,7 +5034,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:249–249](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L249-L249) | BuildInterfaceRows | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:249–249](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L249-L249) | BuildInterfaceRows | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5061,7 +5061,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectDevice` · L917–920
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:917–920](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L917-L920)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:917–920](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L917-L920)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5088,7 +5088,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectNumber` · L922–925
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:922–925](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L922-L925)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:922–925](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L922-L925)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5115,7 +5115,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectNickName` · L927–930
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:927–930](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L927-L930)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:927–930](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L927-L930)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5142,7 +5142,7 @@ flowchart TD
 
 ### LocalFunctionStatement `BuildSetting` · L932–951
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:932–951](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L932-L951)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:932–951](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L932-L951)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5197,7 +5197,7 @@ flowchart TD
 
 ### MethodDeclaration `ToInterfaceData` · L956–974
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:956–974](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L956-L974)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:956–974](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L956-L974)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5216,7 +5216,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:427–427](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L427-L427) | ToInterfaceData | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:427–427](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L427-L427) | ToInterfaceData | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5237,7 +5237,7 @@ flowchart TD
 
 ### LocalFunctionStatement `BuildInterface` · L958–971
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:958–971](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L958-L971)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:958–971](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L958-L971)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5258,7 +5258,7 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 960 | new ST_INTERFACE_DATA | resolved | Drilling.Common.Interface.ST_INTERFACE_DATA.ST_INTERFACE_DATA(Drilling.Common.Interface.EN_INTERFACE_TYPE, Drilling.Common.Interface.EN_EQP_MODULE, int, string, string, bool, bool, System.Collections.Generic.IReadOnlyList<string>, System.Collections.Generic.IReadOnlyDictionary<string, string>?) · Drilling.Common/Interface/CInterfaceManager.cs:3035 |
+| 960 | new ST_INTERFACE_DATA | resolved | Drilling.Common.Interface.ST_INTERFACE_DATA.ST_INTERFACE_DATA(Drilling.Common.Interface.EN_INTERFACE_TYPE, Drilling.Common.Interface.EN_EQP_MODULE, int, string, string, bool, bool, System.Collections.Generic.IReadOnlyList<string>, System.Collections.Generic.IReadOnlyDictionary<string, string>?) · Drilling.Common/Interface/CInterfaceManager.cs:3069 |
 | 961 | ParseInterfaceType | resolved | Drilling.Common.Interface.EN_INTERFACE_TYPE Drilling.UI.Menu.Menus.CMenuSetting.ParseInterfaceType(string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:976 |
 | 962 | ParseDevice | resolved | Drilling.Common.Interface.EN_EQP_MODULE Drilling.UI.Menu.Menus.CMenuSetting.ParseDevice(string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:996 |
 | 963 | ReadInt | resolved | int Drilling.UI.Menu.Menus.CMenuSetting.ReadInt(string, string, string) · Drilling.UI/Menu/Menus/CMenuSetting.cs:1074 |
@@ -5295,7 +5295,7 @@ flowchart TD
 
 ### MethodDeclaration `ParseInterfaceType` · L976–994
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:976–994](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L976-L994)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:976–994](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L976-L994)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5314,7 +5314,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:961–961](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L961-L961) | ParseInterfaceType | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:961–961](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L961-L961) | ParseInterfaceType | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5348,7 +5348,7 @@ flowchart TD
 
 ### MethodDeclaration `ParseDevice` · L996–1011
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:996–1011](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L996-L1011)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:996–1011](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L996-L1011)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5367,9 +5367,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:330–330](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L330-L330) | ParseDevice | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:385–385](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L385-L385) | ParseDevice | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:962–962](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L962-L962) | ParseDevice | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:330–330](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L330-L330) | ParseDevice | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:385–385](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L385-L385) | ParseDevice | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:962–962](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L962-L962) | ParseDevice | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5403,7 +5403,7 @@ flowchart TD
 
 ### MethodDeclaration `InterfaceTypeText` · L1013–1031
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1013–1031](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1013-L1031)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1013–1031](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1013-L1031)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5422,7 +5422,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:937–937](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L937-L937) | InterfaceTypeText | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:937–937](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L937-L937) | InterfaceTypeText | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5453,7 +5453,7 @@ flowchart TD
 
 ### MethodDeclaration `DeviceText` · L1033–1048
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1033–1048](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1033-L1048)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1033–1048](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1033-L1048)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5472,7 +5472,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:938–938](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L938-L938) | DeviceText | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:938–938](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L938-L938) | DeviceText | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5503,7 +5503,7 @@ flowchart TD
 
 ### MethodDeclaration `InterfaceRowLabel` · L1050–1053
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1050–1053](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1050-L1053)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1050–1053](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1050-L1053)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5522,10 +5522,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:312–312](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L312-L312) | InterfaceRowLabel | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:344–344](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L344-L344) | InterfaceRowLabel | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:367–367](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L367-L367) | InterfaceRowLabel | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:387–387](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L387-L387) | InterfaceRowLabel | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:312–312](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L312-L312) | InterfaceRowLabel | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:344–344](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L344-L344) | InterfaceRowLabel | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:367–367](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L367-L367) | InterfaceRowLabel | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:387–387](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L387-L387) | InterfaceRowLabel | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5548,7 +5548,7 @@ flowchart TD
 
 ### MethodDeclaration `RequireText` · L1055–1063
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1055–1063](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1055-L1063)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1055–1063](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1055-L1063)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5568,8 +5568,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:964–964](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L964-L964) | RequireText | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:965–965](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L965-L965) | RequireText | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:964–964](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L964-L964) | RequireText | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:965–965](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L965-L965) | RequireText | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5603,7 +5603,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadBool` · L1065–1072
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1065–1072](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1065-L1072)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1065–1072](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1065-L1072)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5624,8 +5624,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:966–966](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L966-L966) | ReadBool | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:967–967](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L967-L967) | ReadBool | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:966–966](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L966-L966) | ReadBool | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:967–967](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L967-L967) | ReadBool | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5659,7 +5659,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadInt` · L1074–1082
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1074–1082](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1074-L1082)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1074–1082](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1074-L1082)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5680,9 +5680,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:331–331](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L331-L331) | ReadInt | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:386–386](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L386-L386) | ReadInt | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:963–963](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L963-L963) | ReadInt | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:331–331](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L331-L331) | ReadInt | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:386–386](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L386-L386) | ReadInt | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:963–963](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L963-L963) | ReadInt | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5716,7 +5716,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeTab` · L1084–1093
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1084–1093](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1084-L1093)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1084–1093](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1084-L1093)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5735,9 +5735,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:226–226](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L226-L226) | NormalizeTab | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:277–277](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L277-L277) | NormalizeTab | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:609–609](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L609-L609) | NormalizeTab | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:226–226](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L226-L226) | NormalizeTab | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:277–277](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L277-L277) | NormalizeTab | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:609–609](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L609-L609) | NormalizeTab | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5772,7 +5772,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeGroup` · L1095–1104
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1095–1104](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1095-L1104)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1095–1104](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1095-L1104)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5792,7 +5792,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:595–595](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L595-L595) | NormalizeGroup | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:595–595](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L595-L595) | NormalizeGroup | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5816,7 +5816,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesItem` · L1098–1101
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1098–1101](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1098-L1101)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1098–1101](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1098-L1101)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5850,7 +5850,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeSettingText` · L1106–1109
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1106–1109](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1106-L1109)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1106–1109](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1106-L1109)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5870,10 +5870,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:685–685](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L685-L685) | NormalizeSettingText | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:685–685](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L685-L685) | NormalizeSettingText | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:725–725](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L725-L725) | NormalizeSettingText | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1097–1097](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1097-L1097) | NormalizeSettingText | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:685–685](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L685-L685) | NormalizeSettingText | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:685–685](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L685-L685) | NormalizeSettingText | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:725–725](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L725-L725) | NormalizeSettingText | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1097–1097](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1097-L1097) | NormalizeSettingText | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5897,7 +5897,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeUnit` · L1111–1114
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1111–1114](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1111-L1114)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1111–1114](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1111-L1114)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5916,7 +5916,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:728–728](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L728-L728) | NormalizeUnit | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:728–728](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L728-L728) | NormalizeUnit | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5936,7 +5936,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeSettingUnit` · L1116–1119
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1116–1119](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1116-L1119)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1116–1119](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1116-L1119)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5955,7 +5955,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:451–451](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L451-L451) | NormalizeSettingUnit | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:451–451](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L451-L451) | NormalizeSettingUnit | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -5968,7 +5968,7 @@ flowchart TD
 
 ### MethodDeclaration `GetValueState` · L1121–1125
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1121–1125](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1121-L1125)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1121–1125](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1121-L1125)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5987,7 +5987,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:731–731](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L731-L731) | GetValueState | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:731–731](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L731-L731) | GetValueState | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6011,7 +6011,7 @@ flowchart TD
 
 ### MethodDeclaration `ToSection` · L1127–1137
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1127–1137](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1127-L1137)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1127–1137](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1127-L1137)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6030,9 +6030,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:227–227](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L227-L227) | ToSection | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:448–448](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L448-L448) | ToSection | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:525–525](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L525-L525) | ToSection | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:227–227](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L227-L227) | ToSection | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:448–448](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L448-L448) | ToSection | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:525–525](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L525-L525) | ToSection | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6063,7 +6063,7 @@ flowchart TD
 
 ### MethodDeclaration `ToTabText` · L1139–1145
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1139–1145](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1139-L1145)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1139–1145](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1139-L1145)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6082,9 +6082,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:238–238](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L238-L238) | ToTabText | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:704–704](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L704-L704) | ToTabText | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:882–882](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L882-L882) | ToTabText | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:238–238](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L238-L238) | ToTabText | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:704–704](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L704-L704) | ToTabText | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:882–882](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L882-L882) | ToTabText | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6115,7 +6115,7 @@ flowchart TD
 
 ### MethodDeclaration `GetDefaultGroup` · L1147–1150
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1147–1150](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1147-L1150)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1147–1150](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1147-L1150)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6128,7 +6128,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:279–279](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L279-L279) | GetDefaultGroup | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:279–279](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L279-L279) | GetDefaultGroup | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -6140,7 +6140,7 @@ flowchart TD
 
 ### PropertyDeclaration `DisplayName` · L1155–1155
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1155–1155](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1155-L1155)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1155–1155](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1155-L1155)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6161,7 +6161,7 @@ flowchart TD
 
 ### FieldDeclaration `VisionFlipOptions` · L1161–1161
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1161–1161](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1161-L1161)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1161–1161](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1161-L1161)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6182,7 +6182,7 @@ flowchart TD
 
 ### FieldDeclaration `SignOptions` · L1162–1162
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1162–1162](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1162-L1162)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1162–1162](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1162-L1162)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6203,7 +6203,7 @@ flowchart TD
 
 ### FieldDeclaration `NumericBooleanOptions` · L1163–1163
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1163–1163](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1163-L1163)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1163–1163](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1163-L1163)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6224,7 +6224,7 @@ flowchart TD
 
 ### FieldDeclaration `_originalValue` · L1164–1164
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1164–1164](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1164-L1164)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1164–1164](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1164-L1164)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6239,7 +6239,7 @@ flowchart TD
 
 ### FieldDeclaration `_originalValueState` · L1165–1165
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1165–1165](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1165-L1165)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1165–1165](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1165-L1165)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6254,7 +6254,7 @@ flowchart TD
 
 ### FieldDeclaration `_value` · L1166–1166
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1166–1166](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1166-L1166)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1166–1166](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1166-L1166)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6269,7 +6269,7 @@ flowchart TD
 
 ### FieldDeclaration `_valueState` · L1167–1167
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1167–1167](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1167-L1167)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1167–1167](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1167-L1167)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6284,7 +6284,7 @@ flowchart TD
 
 ### ConstructorDeclaration `.ctor` · L1168–1199
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1168–1199](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1168-L1199)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1168–1199](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1168-L1199)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6314,7 +6314,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:724–737](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L724-L737) | new ST_SYSTEM_PARAMETER_ROW | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:724–737](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L724-L737) | new ST_SYSTEM_PARAMETER_ROW | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6354,7 +6354,7 @@ flowchart TD
 
 ### PropertyDeclaration `Group` · L1201–1201
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1201–1201](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1201-L1201)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1201–1201](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1201-L1201)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6369,7 +6369,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Group` · L1201–1201
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1201–1201](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1201-L1201)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1201–1201](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1201-L1201)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6384,7 +6384,7 @@ flowchart TD
 
 ### PropertyDeclaration `Parameter` · L1202–1202
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1202–1202](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1202-L1202)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1202–1202](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1202-L1202)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6399,7 +6399,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Parameter` · L1202–1202
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1202–1202](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1202-L1202)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1202–1202](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1202-L1202)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6414,7 +6414,7 @@ flowchart TD
 
 ### PropertyDeclaration `Value` · L1204–1224
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1204–1224](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1204-L1224)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1204–1224](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1204-L1224)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6429,7 +6429,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Value` · L1206–1209
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1206–1209](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1206-L1209)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1206–1209](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1206-L1209)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6450,7 +6450,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_Value` · L1211–1223
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1211–1223](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1211-L1223)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1211–1223](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1211-L1223)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6512,7 +6512,7 @@ flowchart TD
 
 ### PropertyDeclaration `Unit` · L1226–1226
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1226–1226](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1226-L1226)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1226–1226](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1226-L1226)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6527,7 +6527,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Unit` · L1226–1226
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1226–1226](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1226-L1226)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1226–1226](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1226-L1226)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6542,7 +6542,7 @@ flowchart TD
 
 ### PropertyDeclaration `Description` · L1227–1227
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1227–1227](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1227-L1227)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1227–1227](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1227-L1227)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6557,7 +6557,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Description` · L1227–1227
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1227–1227](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1227-L1227)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1227–1227](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1227-L1227)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6572,7 +6572,7 @@ flowchart TD
 
 ### PropertyDeclaration `Key` · L1228–1228
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1228–1228](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1228-L1228)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1228–1228](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1228-L1228)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6587,7 +6587,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Key` · L1228–1228
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1228–1228](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1228-L1228)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1228–1228](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1228-L1228)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6602,7 +6602,7 @@ flowchart TD
 
 ### PropertyDeclaration `HeadNo` · L1229–1229
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1229–1229](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1229-L1229)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1229–1229](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1229-L1229)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6617,7 +6617,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_HeadNo` · L1229–1229
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1229–1229](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1229-L1229)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1229–1229](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1229-L1229)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6632,7 +6632,7 @@ flowchart TD
 
 ### PropertyDeclaration `HeadFilter` · L1230–1230
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1230–1230](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1230-L1230)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1230–1230](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1230-L1230)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6647,7 +6647,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_HeadFilter` · L1230–1230
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1230–1230](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1230-L1230)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1230–1230](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1230-L1230)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6662,7 +6662,7 @@ flowchart TD
 
 ### PropertyDeclaration `DefaultValue` · L1231–1231
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1231–1231](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1231-L1231)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1231–1231](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1231-L1231)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6677,7 +6677,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_DefaultValue` · L1231–1231
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1231–1231](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1231-L1231)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1231–1231](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1231-L1231)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6692,7 +6692,7 @@ flowchart TD
 
 ### PropertyDeclaration `DataType` · L1232–1232
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1232–1232](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1232-L1232)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1232–1232](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1232-L1232)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6707,7 +6707,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_DataType` · L1232–1232
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1232–1232](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1232-L1232)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1232–1232](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1232-L1232)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6722,7 +6722,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsVisionFlipOption` · L1234–1240
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1234–1240](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1234-L1240)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1234–1240](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1234-L1240)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6737,7 +6737,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsVisionFlipOption` · L1236–1239
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1236–1239](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1236-L1239)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1236–1239](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1236-L1239)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6769,7 +6769,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsBoolean` · L1242–1248
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1242–1248](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1242-L1248)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1242–1248](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1242-L1248)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6784,7 +6784,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsBoolean` · L1244–1247
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1244–1247](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1244-L1247)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1244–1247](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1244-L1247)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6805,7 +6805,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsColorSetting` · L1250–1250
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1250–1250](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1250-L1250)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1250–1250](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1250-L1250)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6832,7 +6832,7 @@ flowchart TD
 
 ### PropertyDeclaration `ColorBrush` · L1252–1273
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1252–1273](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1252-L1273)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1252–1273](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1252-L1273)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6847,7 +6847,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ColorBrush` · L1254–1272
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1254–1272](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1254-L1272)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1254–1272](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1254-L1272)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6903,7 +6903,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsSign` · L1275–1281
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1275–1281](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1275-L1281)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1275–1281](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1275-L1281)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6918,7 +6918,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsSign` · L1277–1280
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1277–1280](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1277-L1280)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1277–1280](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1277-L1280)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6946,7 +6946,7 @@ flowchart TD
 
 ### PropertyDeclaration `UsesSelectionEditor` · L1283–1289
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1283–1289](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1283-L1289)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1283–1289](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1283-L1289)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6961,7 +6961,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_UsesSelectionEditor` · L1285–1288
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1285–1288](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1285-L1288)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1285–1288](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1285-L1288)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6982,7 +6982,7 @@ flowchart TD
 
 ### PropertyDeclaration `ValueOptions` · L1291–1297
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1291–1297](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1291-L1297)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1291–1297](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1291-L1297)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6997,7 +6997,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ValueOptions` · L1293–1296
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1293–1296](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1293-L1296)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1293–1296](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1293-L1296)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7028,7 +7028,7 @@ flowchart TD
 
 ### PropertyDeclaration `Min` · L1299–1299
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1299–1299](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1299-L1299)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1299–1299](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1299-L1299)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7043,7 +7043,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Min` · L1299–1299
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1299–1299](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1299-L1299)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1299–1299](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1299-L1299)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7058,7 +7058,7 @@ flowchart TD
 
 ### PropertyDeclaration `Max` · L1300–1300
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1300–1300](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1300-L1300)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1300–1300](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1300-L1300)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7073,7 +7073,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Max` · L1300–1300
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1300–1300](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1300-L1300)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1300–1300](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1300-L1300)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7088,7 +7088,7 @@ flowchart TD
 
 ### PropertyDeclaration `OriginalValue` · L1302–1308
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1302–1308](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1302-L1308)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1302–1308](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1302-L1308)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7103,7 +7103,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_OriginalValue` · L1304–1307
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1304–1307](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1304-L1307)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1304–1307](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1304-L1307)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7124,7 +7124,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsModified` · L1310–1316
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1310–1316](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1310-L1316)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1310–1316](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1310-L1316)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7139,7 +7139,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsModified` · L1312–1315
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1312–1315](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1312-L1315)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1312–1315](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1312-L1315)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7171,7 +7171,7 @@ flowchart TD
 
 ### PropertyDeclaration `ModifiedText` · L1318–1324
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1318–1324](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1318-L1324)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1318–1324](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1318-L1324)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7186,7 +7186,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ModifiedText` · L1320–1323
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1320–1323](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1320-L1323)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1320–1323](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1320-L1323)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7208,7 +7208,7 @@ flowchart TD
 
 ### PropertyDeclaration `ValueState` · L1326–1340
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1326–1340](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1326-L1340)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1326–1340](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1326-L1340)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7223,7 +7223,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ValueState` · L1328–1331
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1328–1331](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1328-L1331)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1328–1331](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1328-L1331)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7244,7 +7244,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_ValueState` · L1333–1339
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1333–1339](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1333-L1339)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1333–1339](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1333-L1339)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7291,7 +7291,7 @@ flowchart TD
 
 ### PropertyDeclaration `ValueBrush` · L1342–1353
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1342–1353](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1342-L1353)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1342–1353](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1342-L1353)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7306,7 +7306,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ValueBrush` · L1344–1352
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1344–1352](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1344-L1352)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1344–1352](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1344-L1352)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7337,7 +7337,7 @@ flowchart TD
 
 ### PropertyDeclaration `ModifiedBrush` · L1355–1361
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1355–1361](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1355-L1361)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1355–1361](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1355-L1361)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7352,7 +7352,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ModifiedBrush` · L1357–1360
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1357–1360](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1357-L1360)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1357–1360](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1357-L1360)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7374,7 +7374,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeValue` · L1363–1366
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1363–1366](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1363-L1366)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1363–1366](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1363-L1366)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7393,8 +7393,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1314–1314](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1314-L1314) | NormalizeValue | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1314–1314](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1314-L1314) | NormalizeValue | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1314–1314](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1314-L1314) | NormalizeValue | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1314–1314](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1314-L1314) | NormalizeValue | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7413,7 +7413,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeVisionFlipDisplay` · L1368–1371
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1368–1371](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1368-L1371)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1368–1371](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1368-L1371)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7432,7 +7432,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1194–1194](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1194-L1194) | NormalizeVisionFlipDisplay | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1194–1194](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1194-L1194) | NormalizeVisionFlipDisplay | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7454,7 +7454,7 @@ flowchart TD
 
 ### MethodDeclaration `ParseHeadNo` · L1373–1387
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1373–1387](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1373-L1387)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1373–1387](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1373-L1387)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7473,7 +7473,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1188–1188](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1188-L1188) | ParseHeadNo | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1188–1188](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1188-L1188) | ParseHeadNo | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7516,7 +7516,7 @@ flowchart TD
 
 ### PropertyDeclaration `AfterBrush` · L1392–1402
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1392–1402](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1392-L1402)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1392–1402](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1392-L1402)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7531,7 +7531,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_AfterBrush` · L1394–1401
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1394–1401](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1394-L1401)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1394–1401](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1394-L1401)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7562,7 +7562,7 @@ flowchart TD
 
 ### PropertyDeclaration `ValueBrush` · L1407–1419
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1407–1419](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1407-L1419)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1407–1419](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1407-L1419)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7577,7 +7577,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ValueBrush` · L1409–1418
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1409–1418](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1409-L1418)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1409–1418](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1409-L1418)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7608,7 +7608,7 @@ flowchart TD
 
 ### PropertyDeclaration `TypeOptions` · L1424–1424
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1424–1424](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1424-L1424)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1424–1424](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1424-L1424)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7623,7 +7623,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_TypeOptions` · L1424–1424
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1424–1424](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1424-L1424)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1424–1424](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1424-L1424)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7638,7 +7638,7 @@ flowchart TD
 
 ### PropertyDeclaration `DeviceOptions` · L1425–1425
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1425–1425](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1425-L1425)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1425–1425](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1425-L1425)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7653,7 +7653,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_DeviceOptions` · L1425–1425
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1425–1425](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1425-L1425)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1425–1425](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1425-L1425)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7668,7 +7668,7 @@ flowchart TD
 
 ### PropertyDeclaration `AutoConnectionOptions` · L1426–1426
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1426–1426](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1426-L1426)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1426–1426](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1426-L1426)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7683,7 +7683,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_AutoConnectionOptions` · L1426–1426
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1426–1426](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1426-L1426)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1426–1426](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1426-L1426)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7698,7 +7698,7 @@ flowchart TD
 
 ### FieldDeclaration `_originalType` · L1428–1428
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1428–1428](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1428-L1428)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1428–1428](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1428-L1428)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7713,7 +7713,7 @@ flowchart TD
 
 ### FieldDeclaration `_originalDevice` · L1429–1429
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1429–1429](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1429-L1429)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1429–1429](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1429-L1429)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7728,7 +7728,7 @@ flowchart TD
 
 ### FieldDeclaration `_originalNumber` · L1430–1430
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1430–1430](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1430-L1430)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1430–1430](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1430-L1430)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7743,7 +7743,7 @@ flowchart TD
 
 ### FieldDeclaration `_originalNickName` · L1431–1431
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1431–1431](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1431-L1431)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1431–1431](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1431-L1431)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7758,7 +7758,7 @@ flowchart TD
 
 ### FieldDeclaration `_originalSystemSection` · L1432–1432
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1432–1432](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1432-L1432)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1432–1432](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1432-L1432)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7773,7 +7773,7 @@ flowchart TD
 
 ### FieldDeclaration `_originalAutoConnection` · L1433–1433
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1433–1433](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1433-L1433)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1433–1433](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1433-L1433)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7788,7 +7788,7 @@ flowchart TD
 
 ### FieldDeclaration `_originalSimul` · L1434–1434
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1434–1434](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1434-L1434)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1434–1434](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1434-L1434)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7803,7 +7803,7 @@ flowchart TD
 
 ### FieldDeclaration `_originalArg1` · L1435–1435
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1435–1435](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1435-L1435)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1435–1435](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1435-L1435)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7818,7 +7818,7 @@ flowchart TD
 
 ### FieldDeclaration `_originalArg2` · L1436–1436
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1436–1436](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1436-L1436)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1436–1436](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1436-L1436)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7833,7 +7833,7 @@ flowchart TD
 
 ### FieldDeclaration `_originalArg3` · L1437–1437
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1437–1437](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1437-L1437)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1437–1437](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1437-L1437)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7848,7 +7848,7 @@ flowchart TD
 
 ### FieldDeclaration `_originalArg4` · L1438–1438
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1438–1438](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1438-L1438)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1438–1438](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1438-L1438)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7863,7 +7863,7 @@ flowchart TD
 
 ### FieldDeclaration `_originalArg5` · L1439–1439
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1439–1439](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1439-L1439)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1439–1439](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1439-L1439)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7878,7 +7878,7 @@ flowchart TD
 
 ### FieldDeclaration `_type` · L1440–1440
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1440–1440](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1440-L1440)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1440–1440](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1440-L1440)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7893,7 +7893,7 @@ flowchart TD
 
 ### FieldDeclaration `_device` · L1441–1441
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1441–1441](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1441-L1441)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1441–1441](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1441-L1441)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7908,7 +7908,7 @@ flowchart TD
 
 ### FieldDeclaration `_number` · L1442–1442
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1442–1442](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1442-L1442)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1442–1442](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1442-L1442)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7923,7 +7923,7 @@ flowchart TD
 
 ### FieldDeclaration `_nickName` · L1443–1443
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1443–1443](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1443-L1443)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1443–1443](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1443-L1443)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7938,7 +7938,7 @@ flowchart TD
 
 ### FieldDeclaration `_systemSection` · L1444–1444
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1444–1444](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1444-L1444)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1444–1444](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1444-L1444)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7953,7 +7953,7 @@ flowchart TD
 
 ### FieldDeclaration `_autoConnection` · L1445–1445
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1445–1445](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1445-L1445)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1445–1445](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1445-L1445)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7968,7 +7968,7 @@ flowchart TD
 
 ### FieldDeclaration `_simul` · L1446–1446
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1446–1446](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1446-L1446)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1446–1446](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1446-L1446)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7983,7 +7983,7 @@ flowchart TD
 
 ### FieldDeclaration `_arg1` · L1447–1447
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1447–1447](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1447-L1447)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1447–1447](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1447-L1447)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7998,7 +7998,7 @@ flowchart TD
 
 ### FieldDeclaration `_arg2` · L1448–1448
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1448–1448](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1448-L1448)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1448–1448](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1448-L1448)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8013,7 +8013,7 @@ flowchart TD
 
 ### FieldDeclaration `_arg3` · L1449–1449
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1449–1449](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1449-L1449)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1449–1449](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1449-L1449)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8028,7 +8028,7 @@ flowchart TD
 
 ### FieldDeclaration `_arg4` · L1450–1450
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1450–1450](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1450-L1450)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1450–1450](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1450-L1450)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8043,7 +8043,7 @@ flowchart TD
 
 ### FieldDeclaration `_arg5` · L1451–1451
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1451–1451](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1451-L1451)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1451–1451](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1451-L1451)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8058,7 +8058,7 @@ flowchart TD
 
 ### ConstructorDeclaration `.ctor` · L1452–1495
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1452–1495](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1452-L1495)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1452–1495](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1452-L1495)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8090,7 +8090,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:935–950](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L935-L950) | new ST_SETTING_INTERFACE_ROW | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:935–950](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L935-L950) | new ST_SETTING_INTERFACE_ROW | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -8127,7 +8127,7 @@ flowchart TD
 
 ### PropertyDeclaration `No` · L1497–1497
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1497–1497](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1497-L1497)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1497–1497](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1497-L1497)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8142,7 +8142,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_No` · L1497–1497
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1497–1497](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1497-L1497)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1497–1497](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1497-L1497)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8157,7 +8157,7 @@ flowchart TD
 
 ### PropertyDeclaration `Extra` · L1498–1498
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1498–1498](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1498-L1498)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1498–1498](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1498-L1498)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8172,7 +8172,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Extra` · L1498–1498
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1498–1498](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1498-L1498)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1498–1498](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1498-L1498)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8187,7 +8187,7 @@ flowchart TD
 
 ### PropertyDeclaration `Type` · L1500–1511
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1500–1511](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1500-L1511)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1500–1511](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1500-L1511)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8202,7 +8202,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Type` · L1502–1505
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1502–1505](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1502-L1505)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1502–1505](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1502-L1505)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8223,7 +8223,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_Type` · L1507–1510
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1507–1510](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1507-L1510)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1507–1510](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1507-L1510)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8256,7 +8256,7 @@ flowchart TD
 
 ### PropertyDeclaration `Device` · L1513–1524
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1513–1524](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1513-L1524)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1513–1524](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1513-L1524)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8271,7 +8271,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Device` · L1515–1518
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1515–1518](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1515-L1518)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1515–1518](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1515-L1518)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8292,7 +8292,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_Device` · L1520–1523
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1520–1523](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1520-L1523)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1520–1523](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1520-L1523)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8325,7 +8325,7 @@ flowchart TD
 
 ### PropertyDeclaration `Number` · L1526–1537
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1526–1537](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1526-L1537)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1526–1537](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1526-L1537)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8340,7 +8340,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Number` · L1528–1531
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1528–1531](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1528-L1531)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1528–1531](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1528-L1531)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8361,7 +8361,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_Number` · L1533–1536
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1533–1536](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1533-L1536)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1533–1536](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1533-L1536)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8394,7 +8394,7 @@ flowchart TD
 
 ### PropertyDeclaration `NickName` · L1539–1550
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1539–1550](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1539-L1550)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1539–1550](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1539-L1550)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8409,7 +8409,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_NickName` · L1541–1544
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1541–1544](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1541-L1544)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1541–1544](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1541-L1544)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8430,7 +8430,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_NickName` · L1546–1549
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1546–1549](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1546-L1549)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1546–1549](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1546-L1549)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8463,7 +8463,7 @@ flowchart TD
 
 ### PropertyDeclaration `SystemSection` · L1552–1563
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1552–1563](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1552-L1563)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1552–1563](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1552-L1563)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8478,7 +8478,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_SystemSection` · L1554–1557
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1554–1557](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1554-L1557)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1554–1557](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1554-L1557)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8499,7 +8499,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_SystemSection` · L1559–1562
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1559–1562](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1559-L1562)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1559–1562](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1559-L1562)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8532,7 +8532,7 @@ flowchart TD
 
 ### PropertyDeclaration `AutoConnection` · L1565–1576
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1565–1576](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1565-L1576)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1565–1576](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1565-L1576)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8547,7 +8547,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_AutoConnection` · L1567–1570
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1567–1570](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1567-L1570)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1567–1570](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1567-L1570)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8568,7 +8568,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_AutoConnection` · L1572–1575
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1572–1575](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1572-L1575)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1572–1575](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1572-L1575)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8601,7 +8601,7 @@ flowchart TD
 
 ### PropertyDeclaration `Simul` · L1578–1589
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1578–1589](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1578-L1589)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1578–1589](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1578-L1589)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8616,7 +8616,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Simul` · L1580–1583
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1580–1583](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1580-L1583)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1580–1583](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1580-L1583)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8637,7 +8637,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_Simul` · L1585–1588
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1585–1588](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1585-L1588)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1585–1588](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1585-L1588)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8670,7 +8670,7 @@ flowchart TD
 
 ### PropertyDeclaration `Arg1` · L1591–1602
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1591–1602](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1591-L1602)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1591–1602](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1591-L1602)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8685,7 +8685,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Arg1` · L1593–1596
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1593–1596](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1593-L1596)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1593–1596](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1593-L1596)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8706,7 +8706,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_Arg1` · L1598–1601
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1598–1601](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1598-L1601)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1598–1601](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1598-L1601)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8739,7 +8739,7 @@ flowchart TD
 
 ### PropertyDeclaration `Arg2` · L1604–1615
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1604–1615](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1604-L1615)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1604–1615](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1604-L1615)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8754,7 +8754,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Arg2` · L1606–1609
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1606–1609](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1606-L1609)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1606–1609](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1606-L1609)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8775,7 +8775,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_Arg2` · L1611–1614
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1611–1614](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1611-L1614)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1611–1614](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1611-L1614)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8808,7 +8808,7 @@ flowchart TD
 
 ### PropertyDeclaration `Arg3` · L1617–1628
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1617–1628](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1617-L1628)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1617–1628](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1617-L1628)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8823,7 +8823,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Arg3` · L1619–1622
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1619–1622](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1619-L1622)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1619–1622](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1619-L1622)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8844,7 +8844,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_Arg3` · L1624–1627
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1624–1627](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1624-L1627)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1624–1627](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1624-L1627)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8877,7 +8877,7 @@ flowchart TD
 
 ### PropertyDeclaration `Arg4` · L1630–1641
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1630–1641](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1630-L1641)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1630–1641](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1630-L1641)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8892,7 +8892,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Arg4` · L1632–1635
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1632–1635](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1632-L1635)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1632–1635](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1632-L1635)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8913,7 +8913,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_Arg4` · L1637–1640
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1637–1640](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1637-L1640)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1637–1640](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1637-L1640)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8946,7 +8946,7 @@ flowchart TD
 
 ### PropertyDeclaration `Arg5` · L1643–1654
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1643–1654](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1643-L1654)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1643–1654](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1643-L1654)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8961,7 +8961,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Arg5` · L1645–1648
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1645–1648](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1645-L1648)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1645–1648](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1645-L1648)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8982,7 +8982,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_Arg5` · L1650–1653
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1650–1653](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1650-L1653)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1650–1653](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1650-L1653)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9015,7 +9015,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsModified` · L1656–1662
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1656–1662](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1656-L1662)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1656–1662](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1656-L1662)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9030,7 +9030,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsModified` · L1658–1661
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1658–1661](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1658-L1661)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1658–1661](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1658-L1661)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9080,7 +9080,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsSimulation` · L1664–1674
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1664–1674](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1664-L1674)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1664–1674](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1664-L1674)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9095,7 +9095,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsSimulation` · L1666–1673
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1666–1673](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1666-L1673)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1666–1673](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1666-L1673)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9135,7 +9135,7 @@ flowchart TD
 
 ### PropertyDeclaration `ModifiedText` · L1676–1682
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1676–1682](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1676-L1682)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1676–1682](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1676-L1682)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9150,7 +9150,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ModifiedText` · L1678–1681
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1678–1681](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1678-L1681)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1678–1681](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1678-L1681)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9172,7 +9172,7 @@ flowchart TD
 
 ### PropertyDeclaration `ModifiedBrush` · L1684–1690
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1684–1690](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1684-L1690)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1684–1690](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1684-L1690)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9187,7 +9187,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ModifiedBrush` · L1686–1689
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1686–1689](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1686-L1689)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1686–1689](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1686-L1689)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9209,7 +9209,7 @@ flowchart TD
 
 ### PropertyDeclaration `SimulBrush` · L1692–1702
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1692–1702](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1692-L1702)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1692–1702](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1692-L1702)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9224,7 +9224,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_SimulBrush` · L1694–1701
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1694–1701](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1694-L1701)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1694–1701](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1694-L1701)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9264,7 +9264,7 @@ flowchart TD
 
 ### MethodDeclaration `SetEditable` · L1704–1716
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1704–1716](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1704-L1716)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1704–1716](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1704-L1716)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9284,18 +9284,18 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1509–1509](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1509-L1509) | SetEditable | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1522–1522](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1522-L1522) | SetEditable | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1535–1535](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1535-L1535) | SetEditable | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1548–1548](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1548-L1548) | SetEditable | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1561–1561](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1561-L1561) | SetEditable | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1574–1574](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1574-L1574) | SetEditable | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1587–1587](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1587-L1587) | SetEditable | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1600–1600](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1600-L1600) | SetEditable | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1613–1613](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1613-L1613) | SetEditable | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1626–1626](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1626-L1626) | SetEditable | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1639–1639](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1639-L1639) | SetEditable | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1652–1652](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1652-L1652) | SetEditable | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1509–1509](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1509-L1509) | SetEditable | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1522–1522](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1522-L1522) | SetEditable | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1535–1535](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1535-L1535) | SetEditable | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1548–1548](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1548-L1548) | SetEditable | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1561–1561](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1561-L1561) | SetEditable | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1574–1574](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1574-L1574) | SetEditable | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1587–1587](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1587-L1587) | SetEditable | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1600–1600](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1600-L1600) | SetEditable | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1613–1613](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1613-L1613) | SetEditable | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1626–1626](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1626-L1626) | SetEditable | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1639–1639](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1639-L1639) | SetEditable | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1652–1652](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1652-L1652) | SetEditable | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9344,7 +9344,7 @@ flowchart TD
 
 ### MethodDeclaration `IsChanged` · L1718–1721
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1718–1721](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1718-L1721)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1718–1721](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1718-L1721)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9364,18 +9364,18 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1660–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1660-L1660) | IsChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1660–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1660-L1660) | IsChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1660–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1660-L1660) | IsChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1660–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1660-L1660) | IsChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1660–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1660-L1660) | IsChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1660–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1660-L1660) | IsChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1660–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1660-L1660) | IsChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1660–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1660-L1660) | IsChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1660–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1660-L1660) | IsChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1660–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1660-L1660) | IsChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1660–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1660-L1660) | IsChanged | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1660–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1660-L1660) | IsChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1660–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1660-L1660) | IsChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1660–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1660-L1660) | IsChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1660–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1660-L1660) | IsChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1660–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1660-L1660) | IsChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1660–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1660-L1660) | IsChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1660–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1660-L1660) | IsChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1660–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1660-L1660) | IsChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1660–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1660-L1660) | IsChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1660–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1660-L1660) | IsChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1660–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1660-L1660) | IsChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1660–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1660-L1660) | IsChanged | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1660–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1660-L1660) | IsChanged | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9398,7 +9398,7 @@ flowchart TD
 
 ### MethodDeclaration `Normalize` · L1723–1726
 
-[Drilling.UI/Menu/Menus/CMenuSetting.cs:1723–1726](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1723-L1726)
+[Drilling.UI/Menu/Menus/CMenuSetting.cs:1723–1726](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1723-L1726)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9417,8 +9417,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1720–1720](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1720-L1720) | Normalize | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1720–1720](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1720-L1720) | Normalize | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1720–1720](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1720-L1720) | Normalize | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1720–1720](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1720-L1720) | Normalize | False |
 
 호출하는 대상과 해석 범위:
 

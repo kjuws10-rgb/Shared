@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 543678f2c0c5632cfffefca3a42214eb50f93a8c |
+| 원본 Commit | f5126ea4caf51660a4c20e40aceaacddb32e705d |
 | 원본 SHA256 | 6d6b32dc762009c52a92207671689945e1412eb127f3803e59d6002aad33d929 |
 | 파일 분류 | code |
 | 원본 크기/행 | 28,795 bytes / 246 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -62,7 +62,7 @@
 
 ### MethodDeclaration `RunReplacementWorkflowCsvChecks` · L15–226
 
-[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:15–226](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L15-L226)
+[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:15–226](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L15-L226)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -89,8 +89,8 @@
 | 80 | System.IO.File.ReadAllBytes | candidate | OverloadResolutionFailure |
 | 81 | new CsvWriterSeam | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 81 | new ReplacementCsvSeam | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 82 | new CManualInspectionController | resolved | Drilling.UI.Menu.Menus.CManualInspectionController.CManualInspectionController(Drilling.UI.Menu.Menus.IManualInspectionBackend, System.Action<string>?, System.TimeProvider?, System.Func<Drilling.Common.Review.ST_REVIEW_RESULT_LEVEL_SETTINGS>?) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:134 |
-| 82 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:145 |
+| 82 | new CManualInspectionController | resolved | Drilling.UI.Menu.Menus.CManualInspectionController.CManualInspectionController(Drilling.UI.Menu.Menus.IManualInspectionBackend, System.Action<string>?, System.TimeProvider?, System.Func<Drilling.Common.Review.ST_REVIEW_RESULT_LEVEL_SETTINGS>?) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:136 |
+| 82 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:147 |
 | 83 | Send | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 83 | Send | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 83 | Ui | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -130,9 +130,9 @@
 | 96 | f.Offsets.SaveNew | candidate | OverloadResolutionFailure |
 | 96 | Row | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 96 | new CsvWriterSeam | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 96 | new CManualInspectionController | resolved | Drilling.UI.Menu.Menus.CManualInspectionController.CManualInspectionController(Drilling.UI.Menu.Menus.IManualInspectionBackend, System.Action<string>?, System.TimeProvider?, System.Func<Drilling.Common.Review.ST_REVIEW_RESULT_LEVEL_SETTINGS>?) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:134 |
+| 96 | new CManualInspectionController | resolved | Drilling.UI.Menu.Menus.CManualInspectionController.CManualInspectionController(Drilling.UI.Menu.Menus.IManualInspectionBackend, System.Action<string>?, System.TimeProvider?, System.Func<Drilling.Common.Review.ST_REVIEW_RESULT_LEVEL_SETTINGS>?) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:136 |
 | 96 | new ReplacementCsvSeam | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 96 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:145 |
+| 96 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:147 |
 | 97 | Send | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 98 | True | candidate | OverloadResolutionFailure |
 | 98 | Ui | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -159,8 +159,8 @@
 | 106 | Row | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 107 | new CsvWriterSeam | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 107 | new ReplacementCsvSeam | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 108 | new CManualInspectionController | resolved | Drilling.UI.Menu.Menus.CManualInspectionController.CManualInspectionController(Drilling.UI.Menu.Menus.IManualInspectionBackend, System.Action<string>?, System.TimeProvider?, System.Func<Drilling.Common.Review.ST_REVIEW_RESULT_LEVEL_SETTINGS>?) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:134 |
-| 108 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:145 |
+| 108 | new CManualInspectionController | resolved | Drilling.UI.Menu.Menus.CManualInspectionController.CManualInspectionController(Drilling.UI.Menu.Menus.IManualInspectionBackend, System.Action<string>?, System.TimeProvider?, System.Func<Drilling.Common.Review.ST_REVIEW_RESULT_LEVEL_SETTINGS>?) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:136 |
+| 108 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:147 |
 | 109 | Send | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 109 | Send | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 110 | True | candidate | OverloadResolutionFailure |
@@ -201,8 +201,8 @@
 | 121 | System.IO.File.ReadAllBytes | resolved | byte[] System.IO.File.ReadAllBytes(string) |
 | 122 | new CsvWriterSeam | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 122 | new ReplacementCsvSeam | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 123 | new CManualInspectionController | resolved | Drilling.UI.Menu.Menus.CManualInspectionController.CManualInspectionController(Drilling.UI.Menu.Menus.IManualInspectionBackend, System.Action<string>?, System.TimeProvider?, System.Func<Drilling.Common.Review.ST_REVIEW_RESULT_LEVEL_SETTINGS>?) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:134 |
-| 123 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:145 |
+| 123 | new CManualInspectionController | resolved | Drilling.UI.Menu.Menus.CManualInspectionController.CManualInspectionController(Drilling.UI.Menu.Menus.IManualInspectionBackend, System.Action<string>?, System.TimeProvider?, System.Func<Drilling.Common.Review.ST_REVIEW_RESULT_LEVEL_SETTINGS>?) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:136 |
+| 123 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:147 |
 | 124 | Send | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 124 | Send | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 124 | Send | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -261,8 +261,8 @@
 | 141 | new | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 142 | new CsvWriterSeam | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 142 | new ReplacementCsvSeam | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 143 | new CManualInspectionController | resolved | Drilling.UI.Menu.Menus.CManualInspectionController.CManualInspectionController(Drilling.UI.Menu.Menus.IManualInspectionBackend, System.Action<string>?, System.TimeProvider?, System.Func<Drilling.Common.Review.ST_REVIEW_RESULT_LEVEL_SETTINGS>?) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:134 |
-| 143 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:145 |
+| 143 | new CManualInspectionController | resolved | Drilling.UI.Menu.Menus.CManualInspectionController.CManualInspectionController(Drilling.UI.Menu.Menus.IManualInspectionBackend, System.Action<string>?, System.TimeProvider?, System.Func<Drilling.Common.Review.ST_REVIEW_RESULT_LEVEL_SETTINGS>?) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:136 |
+| 143 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:147 |
 | 143 | Send | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 143 | Send | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 144 | Ui | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -313,7 +313,7 @@
 | 163 | True | candidate | OverloadResolutionFailure |
 | 163 | legacy.GetPoint | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.GetPoint(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:149 |
 | 163 | legacy.ValidateCandidate | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_VALIDATION Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.ValidateCandidate(bool) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:956 |
-| 164 | new CManualInspectionController.SessionBundle | resolved | Drilling.UI.Menu.Menus.CManualInspectionController.SessionBundle.SessionBundle(int, bool, string, Drilling.Common.Review.ManualInspection.ST_MANUAL_SESSION, bool, string, double[], string[]) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:1806 |
+| 164 | new CManualInspectionController.SessionBundle | resolved | Drilling.UI.Menu.Menus.CManualInspectionController.SessionBundle.SessionBundle(int, bool, string, Drilling.Common.Review.ManualInspection.ST_MANUAL_SESSION, bool, string, double[], string[]) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:1850 |
 | 164 | legacy.CaptureSession | resolved | Drilling.Common.Review.ManualInspection.ST_MANUAL_SESSION Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.CaptureSession() · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:1427 |
 | 165 | Path.Combine | candidate | OverloadResolutionFailure |
 | 165 | CManualInspectionBackend.Digest | candidate | OverloadResolutionFailure |
@@ -322,9 +322,9 @@
 | 165 | System.IO.File.WriteAllTextAsync | resolved | System.Threading.Tasks.Task System.IO.File.WriteAllTextAsync(string, string?, System.Threading.CancellationToken) |
 | 165 | JsonSerializer.Serialize | resolved | string System.Text.Json.JsonSerializer.Serialize<Drilling.UI.Menu.Menus.CManualInspectionController.SessionBundle>(Drilling.UI.Menu.Menus.CManualInspectionController.SessionBundle, System.Text.Json.JsonSerializerOptions?) |
 | 166 | new CsvWriterSeam | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 166 | new CManualInspectionController | resolved | Drilling.UI.Menu.Menus.CManualInspectionController.CManualInspectionController(Drilling.UI.Menu.Menus.IManualInspectionBackend, System.Action<string>?, System.TimeProvider?, System.Func<Drilling.Common.Review.ST_REVIEW_RESULT_LEVEL_SETTINGS>?) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:134 |
+| 166 | new CManualInspectionController | resolved | Drilling.UI.Menu.Menus.CManualInspectionController.CManualInspectionController(Drilling.UI.Menu.Menus.IManualInspectionBackend, System.Action<string>?, System.TimeProvider?, System.Func<Drilling.Common.Review.ST_REVIEW_RESULT_LEVEL_SETTINGS>?) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:136 |
 | 166 | new ReplacementCsvSeam | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 166 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:145 |
+| 166 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:147 |
 | 167 | True | candidate | OverloadResolutionFailure |
 | 167 | Ui | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 168 | Send | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -349,9 +349,9 @@
 | 178 | Row | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 178 | System.IO.File.ReadAllBytes | candidate | OverloadResolutionFailure |
 | 179 | new CsvWriterSeam | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 179 | new CManualInspectionController | resolved | Drilling.UI.Menu.Menus.CManualInspectionController.CManualInspectionController(Drilling.UI.Menu.Menus.IManualInspectionBackend, System.Action<string>?, System.TimeProvider?, System.Func<Drilling.Common.Review.ST_REVIEW_RESULT_LEVEL_SETTINGS>?) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:134 |
+| 179 | new CManualInspectionController | resolved | Drilling.UI.Menu.Menus.CManualInspectionController.CManualInspectionController(Drilling.UI.Menu.Menus.IManualInspectionBackend, System.Action<string>?, System.TimeProvider?, System.Func<Drilling.Common.Review.ST_REVIEW_RESULT_LEVEL_SETTINGS>?) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:136 |
 | 179 | new ReplacementCsvSeam | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 179 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:145 |
+| 179 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:147 |
 | 180 | GeneratedScript | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 180 | Send | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 181 | Send | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -395,9 +395,9 @@
 | 198 | Row | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 198 | System.IO.File.ReadAllBytes | candidate | OverloadResolutionFailure |
 | 199 | new CsvWriterSeam | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 199 | new CManualInspectionController | resolved | Drilling.UI.Menu.Menus.CManualInspectionController.CManualInspectionController(Drilling.UI.Menu.Menus.IManualInspectionBackend, System.Action<string>?, System.TimeProvider?, System.Func<Drilling.Common.Review.ST_REVIEW_RESULT_LEVEL_SETTINGS>?) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:134 |
+| 199 | new CManualInspectionController | resolved | Drilling.UI.Menu.Menus.CManualInspectionController.CManualInspectionController(Drilling.UI.Menu.Menus.IManualInspectionBackend, System.Action<string>?, System.TimeProvider?, System.Func<Drilling.Common.Review.ST_REVIEW_RESULT_LEVEL_SETTINGS>?) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:136 |
 | 199 | new ReplacementCsvSeam | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 199 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:145 |
+| 199 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:147 |
 | 200 | Send | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 200 | Send | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 201 | Send | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -427,9 +427,9 @@
 | 211 | receipts.All | resolved | bool System.Collections.Generic.IEnumerable<System.Collections.Generic.KeyValuePair<string, string>>.All<System.Collections.Generic.KeyValuePair<string, string>>(System.Func<System.Collections.Generic.KeyValuePair<string, string>, bool>) |
 | 211 | f.Backend.ConsumedMeasurements.Contains | resolved | bool System.Collections.Generic.IEnumerable<System.Collections.Generic.KeyValuePair<string, string>>.Contains<System.Collections.Generic.KeyValuePair<string, string>>(System.Collections.Generic.KeyValuePair<string, string>) |
 | 212 | new CsvWriterSeam | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 212 | new CManualInspectionController | resolved | Drilling.UI.Menu.Menus.CManualInspectionController.CManualInspectionController(Drilling.UI.Menu.Menus.IManualInspectionBackend, System.Action<string>?, System.TimeProvider?, System.Func<Drilling.Common.Review.ST_REVIEW_RESULT_LEVEL_SETTINGS>?) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:134 |
+| 212 | new CManualInspectionController | resolved | Drilling.UI.Menu.Menus.CManualInspectionController.CManualInspectionController(Drilling.UI.Menu.Menus.IManualInspectionBackend, System.Action<string>?, System.TimeProvider?, System.Func<Drilling.Common.Review.ST_REVIEW_RESULT_LEVEL_SETTINGS>?) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:136 |
 | 212 | new ReplacementCsvSeam | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 212 | reopened.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:145 |
+| 212 | reopened.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:147 |
 | 213 | Reject | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 213 | Send | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 214 | Reject | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -447,8 +447,8 @@
 | 220 | Row | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 220 | new CsvWriterSeam | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 220 | new ReplacementCsvSeam | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 221 | new CManualInspectionController | resolved | Drilling.UI.Menu.Menus.CManualInspectionController.CManualInspectionController(Drilling.UI.Menu.Menus.IManualInspectionBackend, System.Action<string>?, System.TimeProvider?, System.Func<Drilling.Common.Review.ST_REVIEW_RESULT_LEVEL_SETTINGS>?) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:134 |
-| 221 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:145 |
+| 221 | new CManualInspectionController | resolved | Drilling.UI.Menu.Menus.CManualInspectionController.CManualInspectionController(Drilling.UI.Menu.Menus.IManualInspectionBackend, System.Action<string>?, System.TimeProvider?, System.Func<Drilling.Common.Review.ST_REVIEW_RESULT_LEVEL_SETTINGS>?) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:136 |
+| 221 | c.EnsureLoaded | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:147 |
 | 221 | Send | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 222 | Send | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 223 | True | candidate | OverloadResolutionFailure |
@@ -1218,7 +1218,7 @@ flowchart TD
 
 ### LocalFunctionStatement `TwoCells` · L17–17
 
-[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L17-L17)
+[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1250,7 +1250,7 @@ flowchart TD
 
 ### LocalFunctionStatement `CellPoints` · L18–18
 
-[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L18-L18)
+[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L18-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1292,7 +1292,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Matrix` · L19–19
 
-[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L19-L19)
+[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L19-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1330,7 +1330,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Row` · L20–20
 
-[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L20-L20)
+[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L20-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1369,7 +1369,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Stored` · L21–21
 
-[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L21-L21)
+[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L21-L21)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1406,7 +1406,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Send` · L22–23
 
-[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:22–23](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L22-L23)
+[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:22–23](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L22-L23)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1432,7 +1432,7 @@ flowchart TD
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
 | 23 | new CManualInspectionUiRequest | resolved | Drilling.UI.Views.CManualInspectionUiRequest.CManualInspectionUiRequest() · Drilling.UI/Views/CManualInspectionUiContract.cs:292 |
-| 23 | c.ExecuteAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.ExecuteAsync(Drilling.UI.Views.EN_MANUAL_INSPECTION_UI_ACTION, Drilling.UI.Views.CManualInspectionUiRequest, System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:426 |
+| 23 | c.ExecuteAsync | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.ExecuteAsync(Drilling.UI.Views.EN_MANUAL_INSPECTION_UI_ACTION, Drilling.UI.Views.CManualInspectionUiRequest, System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:466 |
 | 23 | .Invoke | resolved · 동적 구현 선택 가능 | Drilling.UI.Views.CManualInspectionUiRequest System.Func<Drilling.UI.Views.CManualInspectionUiRequest, Drilling.UI.Views.CManualInspectionUiRequest>.Invoke(Drilling.UI.Views.CManualInspectionUiRequest) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
@@ -1453,7 +1453,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Ui` · L24–24
 
-[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L24-L24)
+[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L24-L24)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1487,7 +1487,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SameObservation` · L25–28
 
-[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:25–28](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L25-L28)
+[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:25–28](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L25-L28)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1521,7 +1521,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Monitor` · L29–42
 
-[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:29–42](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L29-L42)
+[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:29–42](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L29-L42)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1615,7 +1615,7 @@ flowchart TD
 
 ### LocalFunctionStatement `GeneratedScript` · L43–76
 
-[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:43–76](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L43-L76)
+[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:43–76](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L43-L76)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1808,7 +1808,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Number` · L67–67
 
-[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L67-L67)
+[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L67-L67)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1841,7 +1841,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Value` · L71–71
 
-[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L71-L71)
+[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L71-L71)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1874,7 +1874,7 @@ flowchart TD
 
 ### FieldDeclaration `Responses` · L230–230
 
-[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:230–230](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L230-L230)
+[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:230–230](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L230-L230)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1902,7 +1902,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsSimulation` · L231–231
 
-[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:231–231](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L231-L231)
+[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:231–231](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L231-L231)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1917,7 +1917,7 @@ flowchart TD
 
 ### PropertyDeclaration `StateDirectory` · L231–231
 
-[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:231–231](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L231-L231)
+[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:231–231](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L231-L231)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1932,7 +1932,7 @@ flowchart TD
 
 ### PropertyDeclaration `LastSavedValues` · L232–232
 
-[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:232–232](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L232-L232)
+[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:232–232](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L232-L232)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1947,7 +1947,7 @@ flowchart TD
 
 ### PropertyDeclaration `ConsumedMeasurements` · L233–233
 
-[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:233–233](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L233-L233)
+[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:233–233](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L233-L233)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1962,7 +1962,7 @@ flowchart TD
 
 ### PropertyDeclaration `ImportedInitializedOffsetKeys` · L234–234
 
-[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:234–234](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L234-L234)
+[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:234–234](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L234-L234)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1977,7 +1977,7 @@ flowchart TD
 
 ### PropertyDeclaration `ImportedOffsetDescription` · L235–235
 
-[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:235–235](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L235-L235)
+[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:235–235](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L235-L235)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1992,7 +1992,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadAsync` · L236–236
 
-[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:236–236](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L236-L236)
+[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:236–236](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L236-L236)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2027,7 +2027,7 @@ flowchart TD
 
 ### MethodDeclaration `EnsureCurrentAsync` · L237–237
 
-[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:237–237](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L237-L237)
+[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:237–237](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L237-L237)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2061,7 +2061,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadSavedOffsetSnapshotAsync` · L238–238
 
-[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:238–238](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L238-L238)
+[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:238–238](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L238-L238)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2095,7 +2095,7 @@ flowchart TD
 
 ### MethodDeclaration `ImportOffsetBundleAsync` · L239–239
 
-[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:239–239](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L239-L239)
+[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:239–239](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L239-L239)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2130,7 +2130,7 @@ flowchart TD
 
 ### MethodDeclaration `GuardOperation` · L240–240
 
-[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:240–240](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L240-L240)
+[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:240–240](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L240-L240)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2157,7 +2157,7 @@ flowchart TD
 
 ### MethodDeclaration `Stop` · L240–240
 
-[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:240–240](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L240-L240)
+[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:240–240](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L240-L240)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2172,7 +2172,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecutePointAsync` · L241–242
 
-[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:241–242](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L241-L242)
+[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:241–242](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L241-L242)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2227,7 +2227,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteFlyingAsync` · L243–243
 
-[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:243–243](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L243-L243)
+[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:243–243](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L243-L243)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2265,7 +2265,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveAsync` · L244–244
 
-[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:244–244](https://github.com/kjuws10-rgb/A3Drilling/blob/543678f2c0c5632cfffefca3a42214eb50f93a8c/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L244-L244)
+[tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:244–244](https://github.com/kjuws10-rgb/A3Drilling/blob/f5126ea4caf51660a4c20e40aceaacddb32e705d/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L244-L244)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

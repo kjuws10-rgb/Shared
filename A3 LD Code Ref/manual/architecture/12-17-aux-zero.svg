@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1260" height="760" viewBox="0 0 1260 760" font-family="Malgun Gothic, sans-serif" role="img" aria-labelledby="title desc">
 <title id="title">AUX ZERO SET의 조건과 확인 순서</title>
-<desc id="desc">543678f2c0c5632cfffefca3a42214eb50f93a8c 수동 Head 목록과 MOF의 Head 계획은 같은 축별 확인을 거칩니다. 0이 아닌 축에만 쓴 뒤 다시 읽습니다.</desc>
+<desc id="desc">f5126ea4caf51660a4c20e40aceaacddb32e705d 수동 Head 목록과 MOF의 Head 계획은 같은 축별 확인을 거칩니다. 0이 아닌 축에만 쓴 뒤 다시 읽습니다.</desc>
 <rect width="1260" height="760" fill="#f3f7fa"/>
 <defs><marker id="arr" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#52687b"/></marker></defs>
 <text x="35" y="49" font-weight="700" font-size="31" fill="#17364b">AUX ZERO SET은 어느 축에 쓰고, 언제 완료될까?</text>
