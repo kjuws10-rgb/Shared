@@ -1,0 +1,80 @@
+{
+  "id": "T04",
+  "channel": "코트한수",
+  "playlist": "테니스",
+  "playlist_order": 4,
+  "batch": 3,
+  "directory": "Tennis/T04/",
+  "files": {
+    "video": "T04.mp4",
+    "cover": "T04.cover.jpg",
+    "captions": {
+      "ko": {
+        "srt": "T04.ko.srt",
+        "vtt": "T04.ko.vtt"
+      },
+      "en": {
+        "srt": "T04.en.srt",
+        "vtt": "T04.en.vtt"
+      }
+    }
+  },
+  "title": "랠리 첫 공을 대각선으로 보내는 두 가지 이유 | 테니스 04",
+  "description": "대각선으로 보낼 때는 공이 갈 거리와 네트를 지나는 위치가 모두 달라집니다. 직선 랠리와 비교해 보세요.\n\n오늘의 연습  ·  랠리 길이 비교\n직선과 대각선 각 3번씩 최장 기록 비교\n\n참고 · LTA\nAI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트\n\n#테니스 #크로스랠리 #코트한수",
+  "tags": [
+    "테니스 크로스 랠리",
+    "크로스 랠리",
+    "크로스코트",
+    "테니스 랠리",
+    "테니스 레슨",
+    "테니스",
+    "Tennis",
+    "코트한수"
+  ],
+  "hashtags": [
+    "#테니스",
+    "#크로스랠리",
+    "#코트한수"
+  ],
+  "pinned_comment": "직선과 대각선으로 3번씩 해 보셨나요? 가장 길게 이어진 랠리는 몇 번이었나요?",
+  "translations": {
+    "en": {
+      "title": "Two Reasons to Start a Rally Crosscourt | Tennis 04",
+      "description": "The diagonal gives you more distance and can take the ball over the lower middle of the net. Compare three rallies in each direction.\n\nCOURT POINT  |  Tennis 04\nReference · LTA\nMade with AI · Korean narration · music · illustrations\n\n#Tennis #TennisTips #CourtPoint"
+    }
+  },
+  "suggested_settings": {
+    "visibility": "비공개",
+    "schedule": "예약 없음",
+    "audience": "아동용 아님 · 일반 동호인 대상",
+    "age_restriction": "없음",
+    "language": "한국어",
+    "title_language": "한국어",
+    "category": "스포츠",
+    "license": "표준 YouTube 라이선스",
+    "paid_promotion": "없음 · 협찬이 없는 원본 기준",
+    "ai_disclosure": "예",
+    "ai_details": "AI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트",
+    "caption_certification": "미국 TV 방영 이력 없음 · 이 프로젝트에서 새로 제작한 원본 기준",
+    "comments": "공개 전환 후 허용 · 기본 검토 · 인기순",
+    "likes": "표시",
+    "embedding": "허용",
+    "chapters": "사용 안 함",
+    "places": "사용 안 함",
+    "recording_location": "미입력",
+    "recording_date": "미입력",
+    "remix": "채널 기본값 확인",
+    "subscriber_notifications": "일괄 알림 없이 개별 공개 시 결정",
+    "monetization": "채널 자격과 권리 확인 후 결정",
+    "related_when_available": {
+      "id": "T07",
+      "title": "랠리 박자가 들쑥날쑥할 때, 입으로 맞추는 두 박자 | 테니스 07"
+    }
+  },
+  "source": "https://www.lta.org.uk/play/tennis-tips-and-techniques/beginner-doubles-tips-for-playing-with-your-friends/",
+  "source_label": "LTA",
+  "topic": "크로스 랠리",
+  "cover_text": "직선보다 대각선 · 뭐가 유리할까?",
+  "caption_upload": "언어별 SRT 한 개, 타이밍 포함. VTT는 대체 파일.",
+  "thumbnail": "Studio에서 9:16 JPG 업로드. 메뉴가 없으면 YouTube 앱의 썸네일 수정에서 첫 제목 장면 선택."
+}

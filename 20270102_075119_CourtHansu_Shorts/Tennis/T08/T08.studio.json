@@ -1,0 +1,80 @@
+{
+  "id": "T08",
+  "channel": "코트한수",
+  "playlist": "테니스",
+  "playlist_order": 8,
+  "batch": 3,
+  "directory": "Tennis/T08/",
+  "files": {
+    "video": "T08.mp4",
+    "cover": "T08.cover.jpg",
+    "captions": {
+      "ko": {
+        "srt": "T08.ko.srt",
+        "vtt": "T08.ko.vtt"
+      },
+      "en": {
+        "srt": "T08.en.srt",
+        "vtt": "T08.en.vtt"
+      }
+    }
+  },
+  "title": "서브가 늘 같은 곳에 간다면 박스를 세 칸으로 나눠 보세요 | 테니스 08",
+  "description": "오른쪽 서비스 코트에서 T, 중앙, 와이드로 목표를 바꿔 보세요. 한 곳에 몰리는 서브를 구분하는 연습입니다.\n\n오늘의 연습  ·  서브 9구 도전\n세 코스에 3번씩 넣고 성공 수 비교\n\n참고 · USTA Net Generation · PDF p. 72\nAI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트\n\n#테니스 #서브코스 #코트한수",
+  "tags": [
+    "테니스 서브 코스",
+    "서브 코스",
+    "테니스 서브 연습",
+    "T 서브",
+    "테니스 레슨",
+    "테니스",
+    "Tennis",
+    "코트한수"
+  ],
+  "hashtags": [
+    "#테니스",
+    "#서브코스",
+    "#코트한수"
+  ],
+  "pinned_comment": "T, 중앙, 와이드에 각각 3번씩 서브하면 어느 코스에 가장 많이 들어가나요?",
+  "translations": {
+    "en": {
+      "title": "Three Serve Targets From the Deuce Court | Tennis 08",
+      "description": "Use the center line, the middle of the box and the singles sideline as references. Try three serves to each target and compare.\n\nCOURT POINT  |  Tennis 08\nReference · USTA Net Generation · PDF p. 72\nMade with AI · Korean narration · music · illustrations\n\n#Tennis #TennisTips #CourtPoint"
+    }
+  },
+  "suggested_settings": {
+    "visibility": "비공개",
+    "schedule": "예약 없음",
+    "audience": "아동용 아님 · 일반 동호인 대상",
+    "age_restriction": "없음",
+    "language": "한국어",
+    "title_language": "한국어",
+    "category": "스포츠",
+    "license": "표준 YouTube 라이선스",
+    "paid_promotion": "없음 · 협찬이 없는 원본 기준",
+    "ai_disclosure": "예",
+    "ai_details": "AI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트",
+    "caption_certification": "미국 TV 방영 이력 없음 · 이 프로젝트에서 새로 제작한 원본 기준",
+    "comments": "공개 전환 후 허용 · 기본 검토 · 인기순",
+    "likes": "표시",
+    "embedding": "허용",
+    "chapters": "사용 안 함",
+    "places": "사용 안 함",
+    "recording_location": "미입력",
+    "recording_date": "미입력",
+    "remix": "채널 기본값 확인",
+    "subscriber_notifications": "일괄 알림 없이 개별 공개 시 결정",
+    "monetization": "채널 자격과 권리 확인 후 결정",
+    "related_when_available": {
+      "id": "T09",
+      "title": "더블 폴트가 걱정될 때, 세컨드 서브 전 3단계 | 테니스 09"
+    }
+  },
+  "source": "https://netgeneration.usta.com/content/dam/netgen/curriculum/coaching/practice_plans/Practice%20Plan%20Green.pdf#page=72",
+  "source_label": "USTA Net Generation · PDF p. 72",
+  "topic": "서브 코스",
+  "cover_text": "서브 방향 훈련 · 딱 세 칸이면 돼요",
+  "caption_upload": "언어별 SRT 한 개, 타이밍 포함. VTT는 대체 파일.",
+  "thumbnail": "Studio에서 9:16 JPG 업로드. 메뉴가 없으면 YouTube 앱의 썸네일 수정에서 첫 제목 장면 선택."
+}

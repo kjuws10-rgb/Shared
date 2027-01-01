@@ -1,0 +1,80 @@
+{
+  "id": "T09",
+  "channel": "코트한수",
+  "playlist": "테니스",
+  "playlist_order": 9,
+  "batch": 3,
+  "directory": "Tennis/T09/",
+  "files": {
+    "video": "T09.mp4",
+    "cover": "T09.cover.jpg",
+    "captions": {
+      "ko": {
+        "srt": "T09.ko.srt",
+        "vtt": "T09.ko.vtt"
+      },
+      "en": {
+        "srt": "T09.en.srt",
+        "vtt": "T09.en.vtt"
+      }
+    }
+  },
+  "title": "더블 폴트가 걱정될 때, 세컨드 서브 전 3단계 | 테니스 09",
+  "description": "첫 서브를 놓쳤을 때 어깨, 목표 지점, 호흡을 순서대로 확인해 보세요. 서브 기회를 한 번만 주는 연습에 적용해 봅니다.\n\n오늘의 연습  ·  서브 1번만 주기\n5점 동안 서브 기회는 한 번씩\n\n참고 · LTA\nAI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트\n\n#테니스 #세컨드서브 #코트한수",
+  "tags": [
+    "테니스 세컨드 서브",
+    "세컨드 서브",
+    "더블폴트",
+    "서브 루틴",
+    "테니스 레슨",
+    "테니스",
+    "Tennis",
+    "코트한수"
+  ],
+  "hashtags": [
+    "#테니스",
+    "#세컨드서브",
+    "#코트한수"
+  ],
+  "pinned_comment": "두 번째 서브 때 가장 먼저 돌아보게 되는 건 힘, 목표 지점, 호흡 중 무엇인가요?",
+  "translations": {
+    "en": {
+      "title": "Three Steps to Reset Before Your Second Serve | Tennis 09",
+      "description": "Loosen your shoulders, picture the target and exhale at comfortable high contact. Play five points with only one serve each.\n\nCOURT POINT  |  Tennis 09\nReference · LTA\nMade with AI · Korean narration · music · illustrations\n\n#Tennis #TennisTips #CourtPoint"
+    }
+  },
+  "suggested_settings": {
+    "visibility": "비공개",
+    "schedule": "예약 없음",
+    "audience": "아동용 아님 · 일반 동호인 대상",
+    "age_restriction": "없음",
+    "language": "한국어",
+    "title_language": "한국어",
+    "category": "스포츠",
+    "license": "표준 YouTube 라이선스",
+    "paid_promotion": "없음 · 협찬이 없는 원본 기준",
+    "ai_disclosure": "예",
+    "ai_details": "AI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트",
+    "caption_certification": "미국 TV 방영 이력 없음 · 이 프로젝트에서 새로 제작한 원본 기준",
+    "comments": "공개 전환 후 허용 · 기본 검토 · 인기순",
+    "likes": "표시",
+    "embedding": "허용",
+    "chapters": "사용 안 함",
+    "places": "사용 안 함",
+    "recording_location": "미입력",
+    "recording_date": "미입력",
+    "remix": "채널 기본값 확인",
+    "subscriber_notifications": "일괄 알림 없이 개별 공개 시 결정",
+    "monetization": "채널 자격과 권리 확인 후 결정",
+    "related_when_available": {
+      "id": "T08",
+      "title": "서브가 늘 같은 곳에 간다면 박스를 세 칸으로 나눠 보세요 | 테니스 08"
+    }
+  },
+  "source": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-improve-your-second-serve/",
+  "source_label": "LTA",
+  "topic": "세컨드 서브",
+  "cover_text": "두 번째 서브만 · 팔이 굳는다면?",
+  "caption_upload": "언어별 SRT 한 개, 타이밍 포함. VTT는 대체 파일.",
+  "thumbnail": "Studio에서 9:16 JPG 업로드. 메뉴가 없으면 YouTube 앱의 썸네일 수정에서 첫 제목 장면 선택."
+}

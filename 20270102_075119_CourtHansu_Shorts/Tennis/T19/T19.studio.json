@@ -1,0 +1,80 @@
+{
+  "id": "T19",
+  "channel": "코트한수",
+  "playlist": "테니스",
+  "playlist_order": 19,
+  "batch": 4,
+  "directory": "Tennis/T19/",
+  "files": {
+    "video": "T19.mp4",
+    "cover": "T19.cover.jpg",
+    "captions": {
+      "ko": {
+        "srt": "T19.ko.srt",
+        "vtt": "T19.ko.vtt"
+      },
+      "en": {
+        "srt": "T19.en.srt",
+        "vtt": "T19.en.vtt"
+      }
+    }
+  },
+  "title": "상대가 네트로 들어올 때, 단식에서 써 볼 세 가지 코스 | 테니스 19",
+  "description": "상대가 네트로 들어오는 중인지, 한쪽을 비웠는지, 바짝 붙었는지 살펴보세요. 발밑과 옆 공간, 머리 위를 나눠 공략하는 연습입니다.\n\n오늘의 연습  ·  세 코스 각 3구\n네트 쪽 파트너가 위치를 바꾸며 연습\n\n참고 · LTA\nAI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트\n\n#테니스 #단식패싱 #코트한수",
+  "tags": [
+    "테니스 단식 패싱",
+    "단식 패싱",
+    "테니스 패싱샷",
+    "로브 전술",
+    "테니스 레슨",
+    "테니스",
+    "Tennis",
+    "코트한수"
+  ],
+  "hashtags": [
+    "#테니스",
+    "#단식패싱",
+    "#코트한수"
+  ],
+  "pinned_comment": "낮게 발밑으로, 옆으로 패싱, 높게 로브. 세 코스 중 가장 자신 있는 선택은 무엇인가요?",
+  "translations": {
+    "en": {
+      "title": "Three Options Against a Player Coming to the Net | Tennis 19",
+      "description": "Read the net player’s position. Try a low ball to the feet, a passing shot into space and a deep lob three times each.\n\nCOURT POINT  |  Tennis 19\nReference · LTA\nMade with AI · Korean narration · music · illustrations\n\n#Tennis #TennisTips #CourtPoint"
+    }
+  },
+  "suggested_settings": {
+    "visibility": "비공개",
+    "schedule": "예약 없음",
+    "audience": "아동용 아님 · 일반 동호인 대상",
+    "age_restriction": "없음",
+    "language": "한국어",
+    "title_language": "한국어",
+    "category": "스포츠",
+    "license": "표준 YouTube 라이선스",
+    "paid_promotion": "없음 · 협찬이 없는 원본 기준",
+    "ai_disclosure": "예",
+    "ai_details": "AI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트",
+    "caption_certification": "미국 TV 방영 이력 없음 · 이 프로젝트에서 새로 제작한 원본 기준",
+    "comments": "공개 전환 후 허용 · 기본 검토 · 인기순",
+    "likes": "표시",
+    "embedding": "허용",
+    "chapters": "사용 안 함",
+    "places": "사용 안 함",
+    "recording_location": "미입력",
+    "recording_date": "미입력",
+    "remix": "채널 기본값 확인",
+    "subscriber_notifications": "일괄 알림 없이 개별 공개 시 결정",
+    "monetization": "채널 자격과 권리 확인 후 결정",
+    "related_when_available": {
+      "id": "T11",
+      "title": "단식에서 코트 밖으로 밀렸을 때, 한 번 더 버티는 수비구 | 테니스 11"
+    }
+  },
+  "source": "https://www4.lta.org.uk/play-compete/getting-started/tennis-coaching-tips/tactics/",
+  "source_label": "LTA",
+  "topic": "단식 패싱",
+  "cover_text": "상대가 전진하면 · 어떻게 넘길까?",
+  "caption_upload": "언어별 SRT 한 개, 타이밍 포함. VTT는 대체 파일.",
+  "thumbnail": "Studio에서 9:16 JPG 업로드. 메뉴가 없으면 YouTube 앱의 썸네일 수정에서 첫 제목 장면 선택."
+}

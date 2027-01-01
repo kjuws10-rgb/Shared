@@ -1,0 +1,79 @@
+{
+  "id": "B15",
+  "channel": "코트한수",
+  "playlist": "배드민턴",
+  "playlist_order": 15,
+  "batch": 2,
+  "directory": "Badminton/B15/",
+  "files": {
+    "video": "B15.mp4",
+    "cover": "B15.cover.jpg",
+    "captions": {
+      "ko": {
+        "srt": "B15.ko.srt",
+        "vtt": "B15.ko.vtt"
+      },
+      "en": {
+        "srt": "B15.en.srt",
+        "vtt": "B15.en.vtt"
+      }
+    }
+  },
+  "title": "파트너가 오른쪽에서 스매시할 때 전위가 먼저 좁힐 길 | 배드민턴 15",
+  "description": "파트너가 오른쪽 뒤에서 직선 스매시를 할 때 전위도 같은 쪽으로 조금 옮겨 짧은 블록에 대비해 보세요.\n\n오늘의 연습  ·  전위와 후위 호흡\n짝이 치는 쪽으로 5번 움직이기\n\n참고 · Badminton Insight\nAI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트\n\n#배드민턴 #복식전위 #코트한수",
+  "tags": [
+    "배드민턴 복식 전위",
+    "복식 전위",
+    "직선 스매시",
+    "배드민턴 레슨",
+    "배드민턴",
+    "Badminton",
+    "코트한수"
+  ],
+  "hashtags": [
+    "#배드민턴",
+    "#복식전위",
+    "#코트한수"
+  ],
+  "pinned_comment": "직선 스매시 다음에 오는 짧은 블록, 전위에서 몇 번이나 먼저 잡으셨나요?",
+  "translations": {
+    "en": {
+      "title": "Where to Move When Your Partner Smashes Straight | Badminton 15",
+      "description": "Shift slightly toward your partner’s straight smash with your racket up. Follow five attacks from alternating sides and look for a short block.\n\nCOURT POINT  |  Badminton 15\nReference · Badminton Insight\nMade with AI · Korean narration · music · illustrations\n\n#Badminton #BadmintonTips #CourtPoint"
+    }
+  },
+  "suggested_settings": {
+    "visibility": "비공개",
+    "schedule": "예약 없음",
+    "audience": "아동용 아님 · 일반 동호인 대상",
+    "age_restriction": "없음",
+    "language": "한국어",
+    "title_language": "한국어",
+    "category": "스포츠",
+    "license": "표준 YouTube 라이선스",
+    "paid_promotion": "없음 · 협찬이 없는 원본 기준",
+    "ai_disclosure": "예",
+    "ai_details": "AI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트",
+    "caption_certification": "미국 TV 방영 이력 없음 · 이 프로젝트에서 새로 제작한 원본 기준",
+    "comments": "공개 전환 후 허용 · 기본 검토 · 인기순",
+    "likes": "표시",
+    "embedding": "허용",
+    "chapters": "사용 안 함",
+    "places": "사용 안 함",
+    "recording_location": "미입력",
+    "recording_date": "미입력",
+    "remix": "채널 기본값 확인",
+    "subscriber_notifications": "일괄 알림 없이 개별 공개 시 결정",
+    "monetization": "채널 자격과 권리 확인 후 결정",
+    "related_when_available": {
+      "id": "B01",
+      "title": "복식에서 가운데가 뚫릴 때, 두 사람이 함께 옮길 한 걸음 | 배드민턴 01"
+    }
+  },
+  "source": "https://badminton-insight.com/6-common-net-mistakes/",
+  "source_label": "Badminton Insight",
+  "topic": "복식 전위",
+  "cover_text": "파트너가 쳤는데 · 난 어디에 서지?",
+  "caption_upload": "언어별 SRT 한 개, 타이밍 포함. VTT는 대체 파일.",
+  "thumbnail": "Studio에서 9:16 JPG 업로드. 메뉴가 없으면 YouTube 앱의 썸네일 수정에서 첫 제목 장면 선택."
+}

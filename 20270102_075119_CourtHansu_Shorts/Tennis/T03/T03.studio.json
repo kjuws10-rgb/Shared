@@ -1,0 +1,80 @@
+{
+  "id": "T03",
+  "channel": "코트한수",
+  "playlist": "테니스",
+  "playlist_order": 3,
+  "batch": 3,
+  "directory": "Tennis/T03/",
+  "files": {
+    "video": "T03.mp4",
+    "cover": "T03.cover.jpg",
+    "captions": {
+      "ko": {
+        "srt": "T03.ko.srt",
+        "vtt": "T03.ko.vtt"
+      },
+      "en": {
+        "srt": "T03.en.srt",
+        "vtt": "T03.en.vtt"
+      }
+    }
+  },
+  "title": "양손 백핸드, 손이 꼬일 땐 아래 손부터 확인하세요 | 테니스 03",
+  "description": "오른손잡이 기준으로 아래 손과 위 손의 위치부터 확인해 보세요. 양손 백핸드를 몸 앞에서 맞히는 연습입니다.\n\n오늘의 연습  ·  느린 공 6개\n그립 순서를 확인하며 중앙으로 보내기\n\n참고 · LTA\nAI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트\n\n#테니스 #양손백핸드 #코트한수",
+  "tags": [
+    "테니스 양손 백핸드",
+    "양손 백핸드",
+    "투핸드 백핸드",
+    "백핸드 그립",
+    "테니스 레슨",
+    "테니스",
+    "Tennis",
+    "코트한수"
+  ],
+  "hashtags": [
+    "#테니스",
+    "#양손백핸드",
+    "#코트한수"
+  ],
+  "pinned_comment": "양손 백핸드에서 어느 손이 그립 아래쪽에 오나요? 주로 쓰는 손도 알려 주세요.",
+  "translations": {
+    "en": {
+      "title": "Two-Handed Backhand: Which Hand Goes on the Bottom? | Tennis 03",
+      "description": "For a right-hander, place the right hand below the left. Turn with the racket, meet the ball in front and send six slow balls down the middle.\n\nCOURT POINT  |  Tennis 03\nReference · LTA\nMade with AI · Korean narration · music · illustrations\n\n#Tennis #TennisTips #CourtPoint"
+    }
+  },
+  "suggested_settings": {
+    "visibility": "비공개",
+    "schedule": "예약 없음",
+    "audience": "아동용 아님 · 일반 동호인 대상",
+    "age_restriction": "없음",
+    "language": "한국어",
+    "title_language": "한국어",
+    "category": "스포츠",
+    "license": "표준 YouTube 라이선스",
+    "paid_promotion": "없음 · 협찬이 없는 원본 기준",
+    "ai_disclosure": "예",
+    "ai_details": "AI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트",
+    "caption_certification": "미국 TV 방영 이력 없음 · 이 프로젝트에서 새로 제작한 원본 기준",
+    "comments": "공개 전환 후 허용 · 기본 검토 · 인기순",
+    "likes": "표시",
+    "embedding": "허용",
+    "chapters": "사용 안 함",
+    "places": "사용 안 함",
+    "recording_location": "미입력",
+    "recording_date": "미입력",
+    "remix": "채널 기본값 확인",
+    "subscriber_notifications": "일괄 알림 없이 개별 공개 시 결정",
+    "monetization": "채널 자격과 권리 확인 후 결정",
+    "related_when_available": {
+      "id": "T02",
+      "title": "포핸드 타점이 늦다면 바운드 전에 끝낼 일 | 테니스 02"
+    }
+  },
+  "source": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-hit-a-tennis-backhand/",
+  "source_label": "LTA",
+  "topic": "양손 백핸드",
+  "cover_text": "양손 백핸드 · 어느 손이 아래?",
+  "caption_upload": "언어별 SRT 한 개, 타이밍 포함. VTT는 대체 파일.",
+  "thumbnail": "Studio에서 9:16 JPG 업로드. 메뉴가 없으면 YouTube 앱의 썸네일 수정에서 첫 제목 장면 선택."
+}

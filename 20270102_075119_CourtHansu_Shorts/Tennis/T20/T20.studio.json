@@ -1,0 +1,80 @@
+{
+  "id": "T20",
+  "channel": "코트한수",
+  "playlist": "테니스",
+  "playlist_order": 20,
+  "batch": 4,
+  "directory": "Tennis/T20/",
+  "files": {
+    "video": "T20.mp4",
+    "cover": "T20.cover.jpg",
+    "captions": {
+      "ko": {
+        "srt": "T20.ko.srt",
+        "vtt": "T20.ko.vtt"
+      },
+      "en": {
+        "srt": "T20.en.srt",
+        "vtt": "T20.en.vtt"
+      }
+    }
+  },
+  "title": "연습 경기가 서브와 리턴으로 끝날 때, 네 번 뒤부터 점수 내기 | 테니스 20",
+  "description": "서브와 리턴 뒤에 둘이 네 번 더 주고받을 때까지 협력합니다. 그다음부터 빈 곳을 노리며 먼저 5점을 얻는 연습 게임입니다.\n\n오늘의 연습  ·  먼저 5점 내기\n4번 연결할 때까지 협력한 뒤 승부\n\n참고 · LTA\nAI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트\n\n#테니스 #랠리게임 #코트한수",
+  "tags": [
+    "테니스 랠리 게임",
+    "랠리 게임",
+    "테니스 랠리 연습",
+    "테니스 포인트 게임",
+    "테니스 레슨",
+    "테니스",
+    "Tennis",
+    "코트한수"
+  ],
+  "hashtags": [
+    "#테니스",
+    "#랠리게임",
+    "#코트한수"
+  ],
+  "pinned_comment": "서브와 리턴 뒤 네 번을 더 이었을 때, 어느 샷부터 공격할 기회가 보였나요?",
+  "translations": {
+    "en": {
+      "title": "A Rally Game: Cooperate for Four Shots, Then Compete | Tennis 20",
+      "description": "After the serve and return, rally four more shots together. From the next shot, play out the point. First to five points wins.\n\nCOURT POINT  |  Tennis 20\nReference · LTA\nMade with AI · Korean narration · music · illustrations\n\n#Tennis #TennisTips #CourtPoint"
+    }
+  },
+  "suggested_settings": {
+    "visibility": "비공개",
+    "schedule": "예약 없음",
+    "audience": "아동용 아님 · 일반 동호인 대상",
+    "age_restriction": "없음",
+    "language": "한국어",
+    "title_language": "한국어",
+    "category": "스포츠",
+    "license": "표준 YouTube 라이선스",
+    "paid_promotion": "없음 · 협찬이 없는 원본 기준",
+    "ai_disclosure": "예",
+    "ai_details": "AI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트",
+    "caption_certification": "미국 TV 방영 이력 없음 · 이 프로젝트에서 새로 제작한 원본 기준",
+    "comments": "공개 전환 후 허용 · 기본 검토 · 인기순",
+    "likes": "표시",
+    "embedding": "허용",
+    "chapters": "사용 안 함",
+    "places": "사용 안 함",
+    "recording_location": "미입력",
+    "recording_date": "미입력",
+    "remix": "채널 기본값 확인",
+    "subscriber_notifications": "일괄 알림 없이 개별 공개 시 결정",
+    "monetization": "채널 자격과 권리 확인 후 결정",
+    "related_when_available": {
+      "id": "T07",
+      "title": "랠리 박자가 들쑥날쑥할 때, 입으로 맞추는 두 박자 | 테니스 07"
+    }
+  },
+  "source": "https://www.lta.org.uk/play/tennis-tips-and-techniques/tennis-drills-to-help-build-consistency-in-your-game/",
+  "source_label": "LTA",
+  "topic": "랠리 게임",
+  "cover_text": "랠리 두 번 만에 · 또 끝났나요?",
+  "caption_upload": "언어별 SRT 한 개, 타이밍 포함. VTT는 대체 파일.",
+  "thumbnail": "Studio에서 9:16 JPG 업로드. 메뉴가 없으면 YouTube 앱의 썸네일 수정에서 첫 제목 장면 선택."
+}

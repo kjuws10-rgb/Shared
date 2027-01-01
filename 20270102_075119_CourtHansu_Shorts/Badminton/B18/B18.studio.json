@@ -1,0 +1,80 @@
+{
+  "id": "B18",
+  "channel": "코트한수",
+  "playlist": "배드민턴",
+  "playlist_order": 18,
+  "batch": 2,
+  "directory": "Badminton/B18/",
+  "files": {
+    "video": "B18.mp4",
+    "cover": "B18.cover.jpg",
+    "captions": {
+      "ko": {
+        "srt": "B18.ko.srt",
+        "vtt": "B18.ko.vtt"
+      },
+      "en": {
+        "srt": "B18.en.srt",
+        "vtt": "B18.en.vtt"
+      }
+    }
+  },
+  "title": "단식에서 같은 구석을 두 번 공략하면 언제 코스를 바꿀까? | 배드민턴 18",
+  "description": "같은 뒤 구석을 두 번 공략한 뒤 상대가 어디에 멈췄는지 보세요. 다음 샷의 방향은 상대의 복귀에 따라 달라집니다.\n\n오늘의 연습  ·  3구 패턴 연습\n상대가 돌아오면 코스 전환 보류\n\n참고 · Badminton Bible\nAI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트\n\n#배드민턴 #단식코스 #코트한수",
+  "tags": [
+    "배드민턴 단식 코스",
+    "단식 코스",
+    "배드민턴 단식 전술",
+    "코너 공략",
+    "배드민턴 레슨",
+    "배드민턴",
+    "Badminton",
+    "코트한수"
+  ],
+  "hashtags": [
+    "#배드민턴",
+    "#단식코스",
+    "#코트한수"
+  ],
+  "pinned_comment": "같은 구석을 다시 노렸을 때 상대는 중앙으로 돌아오나요, 뒤에 남아 있나요?",
+  "translations": {
+    "en": {
+      "title": "When to Attack the Same Badminton Corner Twice | Badminton 18",
+      "description": "Play deep again if the opponent recovers toward the center. If they stay back and you have time, try the opposite front corner.\n\nCOURT POINT  |  Badminton 18\nReference · Badminton Bible\nMade with AI · Korean narration · music · illustrations\n\n#Badminton #BadmintonTips #CourtPoint"
+    }
+  },
+  "suggested_settings": {
+    "visibility": "비공개",
+    "schedule": "예약 없음",
+    "audience": "아동용 아님 · 일반 동호인 대상",
+    "age_restriction": "없음",
+    "language": "한국어",
+    "title_language": "한국어",
+    "category": "스포츠",
+    "license": "표준 YouTube 라이선스",
+    "paid_promotion": "없음 · 협찬이 없는 원본 기준",
+    "ai_disclosure": "예",
+    "ai_details": "AI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트",
+    "caption_certification": "미국 TV 방영 이력 없음 · 이 프로젝트에서 새로 제작한 원본 기준",
+    "comments": "공개 전환 후 허용 · 기본 검토 · 인기순",
+    "likes": "표시",
+    "embedding": "허용",
+    "chapters": "사용 안 함",
+    "places": "사용 안 함",
+    "recording_location": "미입력",
+    "recording_date": "미입력",
+    "remix": "채널 기본값 확인",
+    "subscriber_notifications": "일괄 알림 없이 개별 공개 시 결정",
+    "monetization": "채널 자격과 권리 확인 후 결정",
+    "related_when_available": {
+      "id": "B06",
+      "title": "드롭샷을 미리 읽힌다면 클리어와 준비 자세를 맞추세요 | 배드민턴 06"
+    }
+  },
+  "source": "https://www.badmintonbible.com/tactics/singles/corners",
+  "source_label": "Badminton Bible",
+  "topic": "단식 코스",
+  "cover_text": "단식에서 같은 곳 · 두 번 쳐도 될까?",
+  "caption_upload": "언어별 SRT 한 개, 타이밍 포함. VTT는 대체 파일.",
+  "thumbnail": "Studio에서 9:16 JPG 업로드. 메뉴가 없으면 YouTube 앱의 썸네일 수정에서 첫 제목 장면 선택."
+}

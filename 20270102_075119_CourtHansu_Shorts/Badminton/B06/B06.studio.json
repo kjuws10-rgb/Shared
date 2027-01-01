@@ -1,0 +1,80 @@
+{
+  "id": "B06",
+  "channel": "코트한수",
+  "playlist": "배드민턴",
+  "playlist_order": 6,
+  "batch": 1,
+  "directory": "Badminton/B06/",
+  "files": {
+    "video": "B06.mp4",
+    "cover": "B06.cover.jpg",
+    "captions": {
+      "ko": {
+        "srt": "B06.ko.srt",
+        "vtt": "B06.ko.vtt"
+      },
+      "en": {
+        "srt": "B06.en.srt",
+        "vtt": "B06.en.vtt"
+      }
+    }
+  },
+  "title": "드롭샷을 미리 읽힌다면 클리어와 준비 자세를 맞추세요 | 배드민턴 06",
+  "description": "상대가 드롭을 미리 알아챈다면 클리어와 드롭을 준비할 때 팔을 드는 높이부터 비교해 보세요.\n\n오늘의 연습  ·  클리어와 섞어 8번\n짝은 타격 전에 길고 짧음을 맞혀요\n\n참고 · BWF Shuttle Time · PDF p. 78\nAI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트\n\n#배드민턴 #드롭샷 #코트한수",
+  "tags": [
+    "배드민턴 드롭샷",
+    "드롭샷",
+    "배드민턴 드롭",
+    "클리어 준비 자세",
+    "배드민턴 레슨",
+    "배드민턴",
+    "Badminton",
+    "코트한수"
+  ],
+  "hashtags": [
+    "#배드민턴",
+    "#드롭샷",
+    "#코트한수"
+  ],
+  "pinned_comment": "클리어와 드롭을 8번 섞었을 때, 짝은 몇 번이나 미리 맞혔나요?",
+  "translations": {
+    "en": {
+      "title": "How to Disguise a Badminton Drop Shot | Badminton 06",
+      "description": "Start the drop and clear with the same racket preparation. Mix eight shots and ask a partner to call them before contact.\n\nCOURT POINT  |  Badminton 06\nReference · BWF Shuttle Time · PDF p. 78\nMade with AI · Korean narration · music · illustrations\n\n#Badminton #BadmintonTips #CourtPoint"
+    }
+  },
+  "suggested_settings": {
+    "visibility": "비공개",
+    "schedule": "예약 없음",
+    "audience": "아동용 아님 · 일반 동호인 대상",
+    "age_restriction": "없음",
+    "language": "한국어",
+    "title_language": "한국어",
+    "category": "스포츠",
+    "license": "표준 YouTube 라이선스",
+    "paid_promotion": "없음 · 협찬이 없는 원본 기준",
+    "ai_disclosure": "예",
+    "ai_details": "AI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트",
+    "caption_certification": "미국 TV 방영 이력 없음 · 이 프로젝트에서 새로 제작한 원본 기준",
+    "comments": "공개 전환 후 허용 · 기본 검토 · 인기순",
+    "likes": "표시",
+    "embedding": "허용",
+    "chapters": "사용 안 함",
+    "places": "사용 안 함",
+    "recording_location": "미입력",
+    "recording_date": "미입력",
+    "remix": "채널 기본값 확인",
+    "subscriber_notifications": "일괄 알림 없이 개별 공개 시 결정",
+    "monetization": "채널 자격과 권리 확인 후 결정",
+    "related_when_available": {
+      "id": "B05",
+      "title": "수비 클리어를 높고 깊게 치는 이유는 다음 한 걸음에 있다 | 배드민턴 05"
+    }
+  },
+  "source": "https://badminton.gr/wp-content/uploads/2025/11/Shuttle-Time-Manual.pdf#page=78",
+  "source_label": "BWF Shuttle Time · PDF p. 78",
+  "topic": "드롭샷",
+  "cover_text": "드롭샷만 치면 · 왜 먼저 나올까?",
+  "caption_upload": "언어별 SRT 한 개, 타이밍 포함. VTT는 대체 파일.",
+  "thumbnail": "Studio에서 9:16 JPG 업로드. 메뉴가 없으면 YouTube 앱의 썸네일 수정에서 첫 제목 장면 선택."
+}

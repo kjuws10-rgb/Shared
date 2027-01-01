@@ -1,0 +1,80 @@
+{
+  "id": "T07",
+  "channel": "코트한수",
+  "playlist": "테니스",
+  "playlist_order": 7,
+  "batch": 3,
+  "directory": "Tennis/T07/",
+  "files": {
+    "video": "T07.mp4",
+    "cover": "T07.cover.jpg",
+    "captions": {
+      "ko": {
+        "srt": "T07.ko.srt",
+        "vtt": "T07.ko.vtt"
+      },
+      "en": {
+        "srt": "T07.en.srt",
+        "vtt": "T07.en.vtt"
+      }
+    }
+  },
+  "title": "랠리 박자가 들쑥날쑥할 때, 입으로 맞추는 두 박자 | 테니스 07",
+  "description": "내 코트에 튀는 소리와 라켓에 맞는 소리를 따라 말해 보세요. 두 소리 사이의 간격을 들으면서 달라지는 랠리 리듬을 따라가 보세요.\n\n오늘의 연습  ·  둘이서 10번 연결\n통과 탁을 말하며 성공하면 한 걸음 뒤로\n\n참고 · LTA\nAI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트\n\n#테니스 #랠리리듬 #코트한수",
+  "tags": [
+    "테니스 랠리 리듬",
+    "랠리 리듬",
+    "미니 테니스",
+    "바운드 히트",
+    "테니스 레슨",
+    "테니스",
+    "Tennis",
+    "코트한수"
+  ],
+  "hashtags": [
+    "#테니스",
+    "#랠리리듬",
+    "#코트한수"
+  ],
+  "pinned_comment": "‘통, 탁’을 말하면서 10번 이은 뒤 한 걸음 물러나도 박자를 맞출 수 있나요?",
+  "translations": {
+    "en": {
+      "title": "Find Your Rally Rhythm With Two Sounds | Tennis 07",
+      "description": "Start in the service boxes. Say “bounce” when the ball lands and “hit” at contact. Move a step back after ten exchanges.\n\nCOURT POINT  |  Tennis 07\nReference · LTA\nMade with AI · Korean narration · music · illustrations\n\n#Tennis #TennisTips #CourtPoint"
+    }
+  },
+  "suggested_settings": {
+    "visibility": "비공개",
+    "schedule": "예약 없음",
+    "audience": "아동용 아님 · 일반 동호인 대상",
+    "age_restriction": "없음",
+    "language": "한국어",
+    "title_language": "한국어",
+    "category": "스포츠",
+    "license": "표준 YouTube 라이선스",
+    "paid_promotion": "없음 · 협찬이 없는 원본 기준",
+    "ai_disclosure": "예",
+    "ai_details": "AI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트",
+    "caption_certification": "미국 TV 방영 이력 없음 · 이 프로젝트에서 새로 제작한 원본 기준",
+    "comments": "공개 전환 후 허용 · 기본 검토 · 인기순",
+    "likes": "표시",
+    "embedding": "허용",
+    "chapters": "사용 안 함",
+    "places": "사용 안 함",
+    "recording_location": "미입력",
+    "recording_date": "미입력",
+    "remix": "채널 기본값 확인",
+    "subscriber_notifications": "일괄 알림 없이 개별 공개 시 결정",
+    "monetization": "채널 자격과 권리 확인 후 결정",
+    "related_when_available": {
+      "id": "T04",
+      "title": "랠리 첫 공을 대각선으로 보내는 두 가지 이유 | 테니스 04"
+    }
+  },
+  "source": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-play-better-tennis-rallies/",
+  "source_label": "LTA",
+  "topic": "랠리 리듬",
+  "cover_text": "공이 튈 때 딱 · 한마디 해보세요",
+  "caption_upload": "언어별 SRT 한 개, 타이밍 포함. VTT는 대체 파일.",
+  "thumbnail": "Studio에서 9:16 JPG 업로드. 메뉴가 없으면 YouTube 앱의 썸네일 수정에서 첫 제목 장면 선택."
+}

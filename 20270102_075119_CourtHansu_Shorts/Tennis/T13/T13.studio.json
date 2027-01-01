@@ -1,0 +1,80 @@
+{
+  "id": "T13",
+  "channel": "코트한수",
+  "playlist": "테니스",
+  "playlist_order": 13,
+  "batch": 4,
+  "directory": "Tennis/T13/",
+  "files": {
+    "video": "T13.mp4",
+    "cover": "T13.cover.jpg",
+    "captions": {
+      "ko": {
+        "srt": "T13.ko.srt",
+        "vtt": "T13.ko.vtt"
+      },
+      "en": {
+        "srt": "T13.en.srt",
+        "vtt": "T13.en.vtt"
+      }
+    }
+  },
+  "title": "발리가 자꾸 늦는다면 라켓이 출발하는 곳을 보세요 | 테니스 13",
+  "description": "발리 반응이 늦으면 상대가 치기 전 라켓이 어디에 있는지 살펴보세요. 짧게 막은 뒤 다음 공을 기다리는 위치까지 확인합니다.\n\n오늘의 연습  ·  발리 8구\n좌우 번갈아 받고 매번 가슴 앞으로 복귀\n\n참고 · LTA\nAI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트\n\n#테니스 #기본발리 #코트한수",
+  "tags": [
+    "테니스 기본 발리",
+    "기본 발리",
+    "테니스 발리",
+    "발리 준비 자세",
+    "테니스 레슨",
+    "테니스",
+    "Tennis",
+    "코트한수"
+  ],
+  "hashtags": [
+    "#테니스",
+    "#기본발리",
+    "#코트한수"
+  ],
+  "pinned_comment": "좌우로 8개를 받았을 때, 라켓을 가슴 앞으로 되돌리기 더 어려운 쪽은 어디인가요?",
+  "translations": {
+    "en": {
+      "title": "Late on Volleys? Check Your Racket’s Starting Position | Tennis 13",
+      "description": "Start with the racket in front of your chest. Block out in front and return to ready position on each of eight alternating volleys.\n\nCOURT POINT  |  Tennis 13\nReference · LTA\nMade with AI · Korean narration · music · illustrations\n\n#Tennis #TennisTips #CourtPoint"
+    }
+  },
+  "suggested_settings": {
+    "visibility": "비공개",
+    "schedule": "예약 없음",
+    "audience": "아동용 아님 · 일반 동호인 대상",
+    "age_restriction": "없음",
+    "language": "한국어",
+    "title_language": "한국어",
+    "category": "스포츠",
+    "license": "표준 YouTube 라이선스",
+    "paid_promotion": "없음 · 협찬이 없는 원본 기준",
+    "ai_disclosure": "예",
+    "ai_details": "AI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트",
+    "caption_certification": "미국 TV 방영 이력 없음 · 이 프로젝트에서 새로 제작한 원본 기준",
+    "comments": "공개 전환 후 허용 · 기본 검토 · 인기순",
+    "likes": "표시",
+    "embedding": "허용",
+    "chapters": "사용 안 함",
+    "places": "사용 안 함",
+    "recording_location": "미입력",
+    "recording_date": "미입력",
+    "remix": "채널 기본값 확인",
+    "subscriber_notifications": "일괄 알림 없이 개별 공개 시 결정",
+    "monetization": "채널 자격과 권리 확인 후 결정",
+    "related_when_available": {
+      "id": "T14",
+      "title": "드롭 발리, 상대와 내 위치만 봐도 타이밍이 보입니다 | 테니스 14"
+    }
+  },
+  "source": "https://www.lta.org.uk/advantage-home/content/five-easy-tips-for-playing-volleys/",
+  "source_label": "LTA",
+  "topic": "기본 발리",
+  "cover_text": "코앞에서 발리 · 왜 자꾸 늦을까?",
+  "caption_upload": "언어별 SRT 한 개, 타이밍 포함. VTT는 대체 파일.",
+  "thumbnail": "Studio에서 9:16 JPG 업로드. 메뉴가 없으면 YouTube 앱의 썸네일 수정에서 첫 제목 장면 선택."
+}

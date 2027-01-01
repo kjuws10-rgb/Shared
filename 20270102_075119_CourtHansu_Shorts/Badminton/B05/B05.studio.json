@@ -1,0 +1,80 @@
+{
+  "id": "B05",
+  "channel": "코트한수",
+  "playlist": "배드민턴",
+  "playlist_order": 5,
+  "batch": 1,
+  "directory": "Badminton/B05/",
+  "files": {
+    "video": "B05.mp4",
+    "cover": "B05.cover.jpg",
+    "captions": {
+      "ko": {
+        "srt": "B05.ko.srt",
+        "vtt": "B05.ko.vtt"
+      },
+      "en": {
+        "srt": "B05.en.srt",
+        "vtt": "B05.en.vtt"
+      }
+    }
+  },
+  "title": "수비 클리어를 높고 깊게 치는 이유는 다음 한 걸음에 있다 | 배드민턴 05",
+  "description": "뒤로 몰렸을 때 높고 깊은 클리어로 시간을 벌어 보세요. 어디에 떨어지느냐만큼 다음 샷을 기다리는 자세도 중요합니다.\n\n오늘의 연습  ·  반 코트 랠리 6번\n끝선 근처로 보내고 균형 잡기\n\n참고 · BWF Shuttle Time · PDF p. 75\nAI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트\n\n#배드민턴 #수비클리어 #코트한수",
+  "tags": [
+    "배드민턴 수비 클리어",
+    "수비 클리어",
+    "하이클리어",
+    "배드민턴 복귀",
+    "배드민턴 레슨",
+    "배드민턴",
+    "Badminton",
+    "코트한수"
+  ],
+  "hashtags": [
+    "#배드민턴",
+    "#수비클리어",
+    "#코트한수"
+  ],
+  "pinned_comment": "반 코트에서 6번 넘겨 보세요. 상대가 치기 전에 몇 번이나 균형을 되찾았나요?",
+  "translations": {
+    "en": {
+      "title": "Buy Time to Recover With a High Defensive Clear | Badminton 05",
+      "description": "Turn sideways and play a high, deep clear. Use the flight time to recover your balance on each of six half-court shots.\n\nCOURT POINT  |  Badminton 05\nReference · BWF Shuttle Time · PDF p. 75\nMade with AI · Korean narration · music · illustrations\n\n#Badminton #BadmintonTips #CourtPoint"
+    }
+  },
+  "suggested_settings": {
+    "visibility": "비공개",
+    "schedule": "예약 없음",
+    "audience": "아동용 아님 · 일반 동호인 대상",
+    "age_restriction": "없음",
+    "language": "한국어",
+    "title_language": "한국어",
+    "category": "스포츠",
+    "license": "표준 YouTube 라이선스",
+    "paid_promotion": "없음 · 협찬이 없는 원본 기준",
+    "ai_disclosure": "예",
+    "ai_details": "AI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트",
+    "caption_certification": "미국 TV 방영 이력 없음 · 이 프로젝트에서 새로 제작한 원본 기준",
+    "comments": "공개 전환 후 허용 · 기본 검토 · 인기순",
+    "likes": "표시",
+    "embedding": "허용",
+    "chapters": "사용 안 함",
+    "places": "사용 안 함",
+    "recording_location": "미입력",
+    "recording_date": "미입력",
+    "remix": "채널 기본값 확인",
+    "subscriber_notifications": "일괄 알림 없이 개별 공개 시 결정",
+    "monetization": "채널 자격과 권리 확인 후 결정",
+    "related_when_available": {
+      "id": "B11",
+      "title": "낮게 잡은 셔틀, 높이 띄워야 할 때와 빠르게 넘길 때 | 배드민턴 11"
+    }
+  },
+  "source": "https://badminton.gr/wp-content/uploads/2025/11/Shuttle-Time-Manual.pdf#page=75",
+  "source_label": "BWF Shuttle Time · PDF p. 75",
+  "topic": "수비 클리어",
+  "cover_text": "뒤로 밀렸을 때 · 시간을 버는 샷",
+  "caption_upload": "언어별 SRT 한 개, 타이밍 포함. VTT는 대체 파일.",
+  "thumbnail": "Studio에서 9:16 JPG 업로드. 메뉴가 없으면 YouTube 앱의 썸네일 수정에서 첫 제목 장면 선택."
+}
