@@ -1,0 +1,80 @@
+{
+  "id": "T05",
+  "channel": "코트한수",
+  "playlist": "테니스",
+  "playlist_order": 5,
+  "batch": 3,
+  "directory": "Tennis/T05/",
+  "files": {
+    "video": "T05.mp4",
+    "cover": "T05.cover.jpg",
+    "captions": {
+      "ko": {
+        "srt": "T05.ko.srt",
+        "vtt": "T05.ko.vtt"
+      },
+      "en": {
+        "srt": "T05.en.srt",
+        "vtt": "T05.en.vtt"
+      }
+    }
+  },
+  "title": "공까지 갔는데 몸이 붙는다면 발걸음을 두 번 바꿔 보세요 | 테니스 05",
+  "description": "공이 몸에 붙는다면 처음부터 끝까지 같은 보폭으로 움직이는지 보세요. 멀리 갈 때와 타점을 잡을 때 필요한 걸음이 다릅니다.\n\n오늘의 연습  ·  좌우 각 5회\n큰 걸음 → 잔발 → 복귀를 소리 내기\n\n참고 · LTA\nAI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트\n\n#테니스 #풋워크 #코트한수",
+  "tags": [
+    "테니스 풋워크",
+    "풋워크",
+    "테니스 스텝",
+    "거리 조절",
+    "테니스 레슨",
+    "테니스",
+    "Tennis",
+    "코트한수"
+  ],
+  "hashtags": [
+    "#테니스",
+    "#풋워크",
+    "#코트한수"
+  ],
+  "pinned_comment": "포핸드와 백핸드 중 어느 쪽에서 잔발을 생략하고 공에 더 자주 붙으시나요?",
+  "translations": {
+    "en": {
+      "title": "Too Close to the Ball? Change Your Step Size | Tennis 05",
+      "description": "Cover distance with longer steps, adjust with short steps and push back into position. Try five repetitions on each side.\n\nCOURT POINT  |  Tennis 05\nReference · LTA\nMade with AI · Korean narration · music · illustrations\n\n#Tennis #TennisTips #CourtPoint"
+    }
+  },
+  "suggested_settings": {
+    "visibility": "비공개",
+    "schedule": "예약 없음",
+    "audience": "아동용 아님 · 일반 동호인 대상",
+    "age_restriction": "없음",
+    "language": "한국어",
+    "title_language": "한국어",
+    "category": "스포츠",
+    "license": "표준 YouTube 라이선스",
+    "paid_promotion": "없음 · 협찬이 없는 원본 기준",
+    "ai_disclosure": "예",
+    "ai_details": "AI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트",
+    "caption_certification": "미국 TV 방영 이력 없음 · 이 프로젝트에서 새로 제작한 원본 기준",
+    "comments": "공개 전환 후 허용 · 기본 검토 · 인기순",
+    "likes": "표시",
+    "embedding": "허용",
+    "chapters": "사용 안 함",
+    "places": "사용 안 함",
+    "recording_location": "미입력",
+    "recording_date": "미입력",
+    "remix": "채널 기본값 확인",
+    "subscriber_notifications": "일괄 알림 없이 개별 공개 시 결정",
+    "monetization": "채널 자격과 권리 확인 후 결정",
+    "related_when_available": {
+      "id": "T02",
+      "title": "포핸드 타점이 늦다면 바운드 전에 끝낼 일 | 테니스 02"
+    }
+  },
+  "source": "https://www.lta.org.uk/play/tennis-tips-and-techniques/improve-your-tennis-footwork-on-court-with-these-simple-tips/",
+  "source_label": "LTA",
+  "topic": "풋워크",
+  "cover_text": "공은 따라갔는데 · 몸에 붙는다면?",
+  "caption_upload": "언어별 SRT 한 개, 타이밍 포함. VTT는 대체 파일.",
+  "thumbnail": "Studio에서 9:16 JPG 업로드. 메뉴가 없으면 YouTube 앱의 썸네일 수정에서 첫 제목 장면 선택."
+}

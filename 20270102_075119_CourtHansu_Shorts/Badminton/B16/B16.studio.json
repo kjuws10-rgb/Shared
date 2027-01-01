@@ -1,0 +1,80 @@
+{
+  "id": "B16",
+  "channel": "코트한수",
+  "playlist": "배드민턴",
+  "playlist_order": 16,
+  "batch": 2,
+  "directory": "Badminton/B16/",
+  "files": {
+    "video": "B16.mp4",
+    "cover": "B16.cover.jpg",
+    "captions": {
+      "ko": {
+        "srt": "B16.ko.srt",
+        "vtt": "B16.ko.vtt"
+      },
+      "en": {
+        "srt": "B16.en.srt",
+        "vtt": "B16.en.vtt"
+      }
+    }
+  },
+  "title": "복식 스매시, 힘을 더 쓰기 전에 비교할 두 코스 | 배드민턴 16",
+  "description": "직선과 두 수비수 사이로 각각 스매시를 보내 보세요. 다음 공을 전위가 잡기 쉬웠던 코스가 오늘의 답입니다.\n\n오늘의 연습  ·  각 코스로 5개씩\n전위가 처리한 횟수 비교하기\n\n참고 · BWF Coach Education Level 1 · PDF p. 194\nAI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트\n\n#배드민턴 #스매시코스 #코트한수",
+  "tags": [
+    "배드민턴 스매시 코스",
+    "스매시 코스",
+    "복식 스매시 방향",
+    "배드민턴 공격 전술",
+    "배드민턴 레슨",
+    "배드민턴",
+    "Badminton",
+    "코트한수"
+  ],
+  "hashtags": [
+    "#배드민턴",
+    "#스매시코스",
+    "#코트한수"
+  ],
+  "pinned_comment": "직선 5개와 가운데 5개 중 전위가 잡기 좋은 리턴은 어느 쪽에서 더 많이 왔나요?",
+  "translations": {
+    "en": {
+      "title": "Doubles Smash Placement: Straight or Down the Middle? | Badminton 16",
+      "description": "Hit five straight smashes and five between the defenders. Compare how often your net player can intercept the reply.\n\nCOURT POINT  |  Badminton 16\nReference · BWF Coach Education Level 1 · PDF p. 194\nMade with AI · Korean narration · music · illustrations\n\n#Badminton #BadmintonTips #CourtPoint"
+    }
+  },
+  "suggested_settings": {
+    "visibility": "비공개",
+    "schedule": "예약 없음",
+    "audience": "아동용 아님 · 일반 동호인 대상",
+    "age_restriction": "없음",
+    "language": "한국어",
+    "title_language": "한국어",
+    "category": "스포츠",
+    "license": "표준 YouTube 라이선스",
+    "paid_promotion": "없음 · 협찬이 없는 원본 기준",
+    "ai_disclosure": "예",
+    "ai_details": "AI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트",
+    "caption_certification": "미국 TV 방영 이력 없음 · 이 프로젝트에서 새로 제작한 원본 기준",
+    "comments": "공개 전환 후 허용 · 기본 검토 · 인기순",
+    "likes": "표시",
+    "embedding": "허용",
+    "chapters": "사용 안 함",
+    "places": "사용 안 함",
+    "recording_location": "미입력",
+    "recording_date": "미입력",
+    "remix": "채널 기본값 확인",
+    "subscriber_notifications": "일괄 알림 없이 개별 공개 시 결정",
+    "monetization": "채널 자격과 권리 확인 후 결정",
+    "related_when_available": {
+      "id": "B15",
+      "title": "파트너가 오른쪽에서 스매시할 때 전위가 먼저 좁힐 길 | 배드민턴 15"
+    }
+  },
+  "source": "https://www.badminton-israel.co.il/newsNdata/General/CoachEducationBWF/BWF_Coach_Manual_Level_1.pdf#page=194",
+  "source_label": "BWF Coach Education Level 1 · PDF p. 194",
+  "topic": "스매시 코스",
+  "cover_text": "스매시를 해도 · 반격이 거세다면?",
+  "caption_upload": "언어별 SRT 한 개, 타이밍 포함. VTT는 대체 파일.",
+  "thumbnail": "Studio에서 9:16 JPG 업로드. 메뉴가 없으면 YouTube 앱의 썸네일 수정에서 첫 제목 장면 선택."
+}

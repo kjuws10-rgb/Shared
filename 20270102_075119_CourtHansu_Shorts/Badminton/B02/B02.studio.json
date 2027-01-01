@@ -1,0 +1,80 @@
+{
+  "id": "B02",
+  "channel": "코트한수",
+  "playlist": "배드민턴",
+  "playlist_order": 2,
+  "batch": 1,
+  "directory": "Badminton/B02/",
+  "files": {
+    "video": "B02.mp4",
+    "cover": "B02.cover.jpg",
+    "captions": {
+      "ko": {
+        "srt": "B02.ko.srt",
+        "vtt": "B02.ko.vtt"
+      },
+      "en": {
+        "srt": "B02.en.srt",
+        "vtt": "B02.en.vtt"
+      }
+    }
+  },
+  "title": "백핸드 숏 서브가 뜬다면, 라켓을 얼마나 뒤로 빼고 있나요? | 배드민턴 02",
+  "description": "짧게 넣은 서브가 자꾸 뜬다면 라켓을 뒤로 빼는 폭부터 확인해 보세요. 목표는 대각선 앞 서비스 라인 바로 뒤입니다.\n\n오늘의 연습  ·  서브 10개 점검\n낮게 넘어 앞줄 근처에 든 횟수 세기\n\n참고 · BWF Shuttle Time · PDF p. 56\nAI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트\n\n#배드민턴 #백핸드서브 #코트한수",
+  "tags": [
+    "배드민턴 백핸드 서브",
+    "백핸드 서브",
+    "배드민턴 숏 서브",
+    "백핸드 쇼트 서비스",
+    "배드민턴 레슨",
+    "배드민턴",
+    "Badminton",
+    "코트한수"
+  ],
+  "hashtags": [
+    "#배드민턴",
+    "#백핸드서브",
+    "#코트한수"
+  ],
+  "pinned_comment": "숏 서브 10개 중 네트를 낮게 넘겨 앞줄 가까이 보낸 건 몇 개인가요?",
+  "translations": {
+    "en": {
+      "title": "Is Your Low Serve Sitting Up? Check the Backswing | Badminton 02",
+      "description": "Support the grip with your thumb and shorten the backswing. Count how many of ten low serves land just past the short service line.\n\nCOURT POINT  |  Badminton 02\nReference · BWF Shuttle Time · PDF p. 56\nMade with AI · Korean narration · music · illustrations\n\n#Badminton #BadmintonTips #CourtPoint"
+    }
+  },
+  "suggested_settings": {
+    "visibility": "비공개",
+    "schedule": "예약 없음",
+    "audience": "아동용 아님 · 일반 동호인 대상",
+    "age_restriction": "없음",
+    "language": "한국어",
+    "title_language": "한국어",
+    "category": "스포츠",
+    "license": "표준 YouTube 라이선스",
+    "paid_promotion": "없음 · 협찬이 없는 원본 기준",
+    "ai_disclosure": "예",
+    "ai_details": "AI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트",
+    "caption_certification": "미국 TV 방영 이력 없음 · 이 프로젝트에서 새로 제작한 원본 기준",
+    "comments": "공개 전환 후 허용 · 기본 검토 · 인기순",
+    "likes": "표시",
+    "embedding": "허용",
+    "chapters": "사용 안 함",
+    "places": "사용 안 함",
+    "recording_location": "미입력",
+    "recording_date": "미입력",
+    "remix": "채널 기본값 확인",
+    "subscriber_notifications": "일괄 알림 없이 개별 공개 시 결정",
+    "monetization": "채널 자격과 권리 확인 후 결정",
+    "related_when_available": {
+      "id": "B14",
+      "title": "숏 서브만 기다리는 상대를 뒤로 보내는 복식 플릭 서브 | 배드민턴 14"
+    }
+  },
+  "source": "https://badminton.gr/wp-content/uploads/2025/11/Shuttle-Time-Manual.pdf#page=56",
+  "source_label": "BWF Shuttle Time · PDF p. 56",
+  "topic": "백핸드 서브",
+  "cover_text": "숏 서브가 뜨면 · 여기부터 보세요",
+  "caption_upload": "언어별 SRT 한 개, 타이밍 포함. VTT는 대체 파일.",
+  "thumbnail": "Studio에서 9:16 JPG 업로드. 메뉴가 없으면 YouTube 앱의 썸네일 수정에서 첫 제목 장면 선택."
+}

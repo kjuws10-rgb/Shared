@@ -1,0 +1,80 @@
+{
+  "id": "B13",
+  "channel": "코트한수",
+  "playlist": "배드민턴",
+  "playlist_order": 13,
+  "batch": 2,
+  "directory": "Badminton/B13/",
+  "files": {
+    "video": "B13.mp4",
+    "cover": "B13.cover.jpg",
+    "captions": {
+      "ko": {
+        "srt": "B13.ko.srt",
+        "vtt": "B13.ko.vtt"
+      },
+      "en": {
+        "srt": "B13.en.srt",
+        "vtt": "B13.en.vtt"
+      }
+    }
+  },
+  "title": "숏 서브 다음 공, 서버와 파트너가 맡을 자리 나누기 | 배드민턴 13",
+  "description": "숏 서브 다음 짧은 리턴과 서버 옆을 빠져나가는 긴 리턴을 구분하면 파트너와 동선이 덜 겹칩니다.\n\n오늘의 연습  ·  서브부터 3구까지\n상대는 짧게 또는 길게 6번 섞기\n\n참고 · BWF Coach Education Level 1 · PDF p. 189\nAI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트\n\n#배드민턴 #세번째샷 #코트한수",
+  "tags": [
+    "배드민턴 세 번째 샷",
+    "세 번째 샷",
+    "복식 서브 후 움직임",
+    "배드민턴 3구",
+    "배드민턴 레슨",
+    "배드민턴",
+    "Badminton",
+    "코트한수"
+  ],
+  "hashtags": [
+    "#배드민턴",
+    "#세번째샷",
+    "#코트한수"
+  ],
+  "pinned_comment": "두 분은 서브 뒤 어떤 리턴에서 라켓이 자주 겹치나요?",
+  "translations": {
+    "en": {
+      "title": "Who Plays the Third Shot After a Low Serve? | Badminton 13",
+      "description": "The server covers tight net returns while the partner handles deeper replies that pass the server. Play six points up to the third shot.\n\nCOURT POINT  |  Badminton 13\nReference · BWF Coach Education Level 1 · PDF p. 189\nMade with AI · Korean narration · music · illustrations\n\n#Badminton #BadmintonTips #CourtPoint"
+    }
+  },
+  "suggested_settings": {
+    "visibility": "비공개",
+    "schedule": "예약 없음",
+    "audience": "아동용 아님 · 일반 동호인 대상",
+    "age_restriction": "없음",
+    "language": "한국어",
+    "title_language": "한국어",
+    "category": "스포츠",
+    "license": "표준 YouTube 라이선스",
+    "paid_promotion": "없음 · 협찬이 없는 원본 기준",
+    "ai_disclosure": "예",
+    "ai_details": "AI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트",
+    "caption_certification": "미국 TV 방영 이력 없음 · 이 프로젝트에서 새로 제작한 원본 기준",
+    "comments": "공개 전환 후 허용 · 기본 검토 · 인기순",
+    "likes": "표시",
+    "embedding": "허용",
+    "chapters": "사용 안 함",
+    "places": "사용 안 함",
+    "recording_location": "미입력",
+    "recording_date": "미입력",
+    "remix": "채널 기본값 확인",
+    "subscriber_notifications": "일괄 알림 없이 개별 공개 시 결정",
+    "monetization": "채널 자격과 권리 확인 후 결정",
+    "related_when_available": {
+      "id": "B03",
+      "title": "복식 리시브를 앞사람에게 자꾸 뺏긴다면, 옆줄로 푸시 | 배드민턴 03"
+    }
+  },
+  "source": "https://www.badminton-israel.co.il/newsNdata/General/CoachEducationBWF/BWF_Coach_Manual_Level_1.pdf#page=189",
+  "source_label": "BWF Coach Education Level 1 · PDF p. 189",
+  "topic": "세 번째 샷",
+  "cover_text": "서브 넣은 뒤 · 누가 어디를 맡지?",
+  "caption_upload": "언어별 SRT 한 개, 타이밍 포함. VTT는 대체 파일.",
+  "thumbnail": "Studio에서 9:16 JPG 업로드. 메뉴가 없으면 YouTube 앱의 썸네일 수정에서 첫 제목 장면 선택."
+}

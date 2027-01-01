@@ -1,0 +1,80 @@
+{
+  "id": "B17",
+  "channel": "코트한수",
+  "playlist": "배드민턴",
+  "playlist_order": 17,
+  "batch": 2,
+  "directory": "Badminton/B17/",
+  "files": {
+    "video": "B17.mp4",
+    "cover": "B17.cover.jpg",
+    "captions": {
+      "ko": {
+        "srt": "B17.ko.srt",
+        "vtt": "B17.ko.vtt"
+      },
+      "en": {
+        "srt": "B17.en.srt",
+        "vtt": "B17.en.vtt"
+      }
+    }
+  },
+  "title": "단식 하이 서브, 가운데 선 가까이 길게 보내는 이유 | 배드민턴 17",
+  "description": "단식에서 하이 서브를 대각선 뒤쪽 중앙선 가까이 보내면 상대가 큰 각을 만들기 어렵습니다.\n\n오늘의 연습  ·  서비스 칸 바꿔 5개씩\n단식 끝선 안쪽 착지 지점 비교\n\n참고 · BWF Shuttle Time · PDF p. 61\nAI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트\n\n#배드민턴 #하이서브 #코트한수",
+  "tags": [
+    "배드민턴 하이 서브",
+    "하이 서브",
+    "배드민턴 단식 서브",
+    "포핸드 하이 서브",
+    "배드민턴 레슨",
+    "배드민턴",
+    "Badminton",
+    "코트한수"
+  ],
+  "hashtags": [
+    "#배드민턴",
+    "#하이서브",
+    "#코트한수"
+  ],
+  "pinned_comment": "왼쪽과 오른쪽에서 5개씩 넣으면 어느 쪽 서브가 끝선까지 더 깊게 들어가나요?",
+  "translations": {
+    "en": {
+      "title": "Why Aim a High Singles Serve Near the Center Line? | Badminton 17",
+      "description": "Aim high and deep toward the center line of the opposite service court. Serve five from each side and check the distance to the back line.\n\nCOURT POINT  |  Badminton 17\nReference · BWF Shuttle Time · PDF p. 61\nMade with AI · Korean narration · music · illustrations\n\n#Badminton #BadmintonTips #CourtPoint"
+    }
+  },
+  "suggested_settings": {
+    "visibility": "비공개",
+    "schedule": "예약 없음",
+    "audience": "아동용 아님 · 일반 동호인 대상",
+    "age_restriction": "없음",
+    "language": "한국어",
+    "title_language": "한국어",
+    "category": "스포츠",
+    "license": "표준 YouTube 라이선스",
+    "paid_promotion": "없음 · 협찬이 없는 원본 기준",
+    "ai_disclosure": "예",
+    "ai_details": "AI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트",
+    "caption_certification": "미국 TV 방영 이력 없음 · 이 프로젝트에서 새로 제작한 원본 기준",
+    "comments": "공개 전환 후 허용 · 기본 검토 · 인기순",
+    "likes": "표시",
+    "embedding": "허용",
+    "chapters": "사용 안 함",
+    "places": "사용 안 함",
+    "recording_location": "미입력",
+    "recording_date": "미입력",
+    "remix": "채널 기본값 확인",
+    "subscriber_notifications": "일괄 알림 없이 개별 공개 시 결정",
+    "monetization": "채널 자격과 권리 확인 후 결정",
+    "related_when_available": {
+      "id": "B18",
+      "title": "단식에서 같은 구석을 두 번 공략하면 언제 코스를 바꿀까? | 배드민턴 18"
+    }
+  },
+  "source": "https://badminton.gr/wp-content/uploads/2025/11/Shuttle-Time-Manual.pdf#page=61",
+  "source_label": "BWF Shuttle Time · PDF p. 61",
+  "topic": "하이 서브",
+  "cover_text": "단식 첫 서브 · 왜 가운데로 길게?",
+  "caption_upload": "언어별 SRT 한 개, 타이밍 포함. VTT는 대체 파일.",
+  "thumbnail": "Studio에서 9:16 JPG 업로드. 메뉴가 없으면 YouTube 앱의 썸네일 수정에서 첫 제목 장면 선택."
+}

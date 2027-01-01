@@ -1,0 +1,80 @@
+{
+  "id": "T14",
+  "channel": "코트한수",
+  "playlist": "테니스",
+  "playlist_order": 14,
+  "batch": 4,
+  "directory": "Tennis/T14/",
+  "files": {
+    "video": "T14.mp4",
+    "cover": "T14.cover.jpg",
+    "captions": {
+      "ko": {
+        "srt": "T14.ko.srt",
+        "vtt": "T14.ko.vtt"
+      },
+      "en": {
+        "srt": "T14.en.srt",
+        "vtt": "T14.en.vtt"
+      }
+    }
+  },
+  "title": "드롭 발리, 상대와 내 위치만 봐도 타이밍이 보입니다 | 테니스 14",
+  "description": "드롭 발리를 쓰기 전, 나는 네트 가까이에 있고 상대는 아직 뒤에 남았는지 살펴보세요. 먼저 깊게 보내는 공이 기회를 만듭니다.\n\n오늘의 연습  ·  깊게 1번 짧게 1번\n상대가 뒤에 남을 때만 드롭 발리 5회\n\n참고 · USTA\nAI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트\n\n#테니스 #드롭발리 #코트한수",
+  "tags": [
+    "테니스 드롭 발리",
+    "드롭 발리",
+    "테니스 드롭발리",
+    "네트 전술",
+    "테니스 레슨",
+    "테니스",
+    "Tennis",
+    "코트한수"
+  ],
+  "hashtags": [
+    "#테니스",
+    "#드롭발리",
+    "#코트한수"
+  ],
+  "pinned_comment": "깊은 공을 친 다음 상대는 뒤에 남아 있나요, 바로 코트 안으로 들어오나요?",
+  "translations": {
+    "en": {
+      "title": "When Is a Drop Volley the Right Choice? | Tennis 14",
+      "description": "Use a deep ball to push the opponent back. Move in and play five soft drop volleys only when the opponent stays deep.\n\nCOURT POINT  |  Tennis 14\nReference · USTA\nMade with AI · Korean narration · music · illustrations\n\n#Tennis #TennisTips #CourtPoint"
+    }
+  },
+  "suggested_settings": {
+    "visibility": "비공개",
+    "schedule": "예약 없음",
+    "audience": "아동용 아님 · 일반 동호인 대상",
+    "age_restriction": "없음",
+    "language": "한국어",
+    "title_language": "한국어",
+    "category": "스포츠",
+    "license": "표준 YouTube 라이선스",
+    "paid_promotion": "없음 · 협찬이 없는 원본 기준",
+    "ai_disclosure": "예",
+    "ai_details": "AI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트",
+    "caption_certification": "미국 TV 방영 이력 없음 · 이 프로젝트에서 새로 제작한 원본 기준",
+    "comments": "공개 전환 후 허용 · 기본 검토 · 인기순",
+    "likes": "표시",
+    "embedding": "허용",
+    "chapters": "사용 안 함",
+    "places": "사용 안 함",
+    "recording_location": "미입력",
+    "recording_date": "미입력",
+    "remix": "채널 기본값 확인",
+    "subscriber_notifications": "일괄 알림 없이 개별 공개 시 결정",
+    "monetization": "채널 자격과 권리 확인 후 결정",
+    "related_when_available": {
+      "id": "T12",
+      "title": "짧은 공에 들어갔다가 뚫린다면, 전진을 멈추는 순간부터 | 테니스 12"
+    }
+  },
+  "source": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-a-successful-drop-volley.html",
+  "source_label": "USTA",
+  "topic": "드롭 발리",
+  "cover_text": "드롭 발리 전에 · 어디를 볼까요?",
+  "caption_upload": "언어별 SRT 한 개, 타이밍 포함. VTT는 대체 파일.",
+  "thumbnail": "Studio에서 9:16 JPG 업로드. 메뉴가 없으면 YouTube 앱의 썸네일 수정에서 첫 제목 장면 선택."
+}

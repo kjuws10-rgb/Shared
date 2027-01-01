@@ -1,0 +1,80 @@
+{
+  "id": "B01",
+  "channel": "코트한수",
+  "playlist": "배드민턴",
+  "playlist_order": 1,
+  "batch": 1,
+  "directory": "Badminton/B01/",
+  "files": {
+    "video": "B01.mp4",
+    "cover": "B01.cover.jpg",
+    "captions": {
+      "ko": {
+        "srt": "B01.ko.srt",
+        "vtt": "B01.ko.vtt"
+      },
+      "en": {
+        "srt": "B01.en.srt",
+        "vtt": "B01.en.vtt"
+      }
+    }
+  },
+  "title": "복식에서 가운데가 뚫릴 때, 두 사람이 함께 옮길 한 걸음 | 배드민턴 01",
+  "description": "복식에서 오른쪽 깊숙이 셔틀을 올렸을 때, 왼쪽 수비수의 한 걸음이 둘 사이의 빈틈을 줄여 줍니다.\n\n오늘의 연습  ·  파트너와 6번 맞추기\n왼쪽과 오른쪽을 불러 함께 이동해요\n\n참고 · BWF Coach Education Level 1 · PDF p. 197\nAI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트\n\n#배드민턴 #복식수비 #코트한수",
+  "tags": [
+    "배드민턴 복식 수비",
+    "복식 수비",
+    "복식 로테이션",
+    "배드민턴 중앙 수비",
+    "배드민턴 레슨",
+    "배드민턴",
+    "Badminton",
+    "코트한수"
+  ],
+  "hashtags": [
+    "#배드민턴",
+    "#복식수비",
+    "#코트한수"
+  ],
+  "pinned_comment": "가운데로 오는 스매시를 놓칠 때, 두 분 중 어느 쪽이 먼저 움직이시나요?",
+  "translations": {
+    "en": {
+      "title": "How to Close the Middle in Badminton Doubles | Badminton 01",
+      "description": "Lift deep to the right and shift both defenders that way. Alternate left and right calls six times and watch the space between you.\n\nCOURT POINT  |  Badminton 01\nReference · BWF Coach Education Level 1 · PDF p. 197\nMade with AI · Korean narration · music · illustrations\n\n#Badminton #BadmintonTips #CourtPoint"
+    }
+  },
+  "suggested_settings": {
+    "visibility": "비공개",
+    "schedule": "예약 없음",
+    "audience": "아동용 아님 · 일반 동호인 대상",
+    "age_restriction": "없음",
+    "language": "한국어",
+    "title_language": "한국어",
+    "category": "스포츠",
+    "license": "표준 YouTube 라이선스",
+    "paid_promotion": "없음 · 협찬이 없는 원본 기준",
+    "ai_disclosure": "예",
+    "ai_details": "AI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트",
+    "caption_certification": "미국 TV 방영 이력 없음 · 이 프로젝트에서 새로 제작한 원본 기준",
+    "comments": "공개 전환 후 허용 · 기본 검토 · 인기순",
+    "likes": "표시",
+    "embedding": "허용",
+    "chapters": "사용 안 함",
+    "places": "사용 안 함",
+    "recording_location": "미입력",
+    "recording_date": "미입력",
+    "remix": "채널 기본값 확인",
+    "subscriber_notifications": "일괄 알림 없이 개별 공개 시 결정",
+    "monetization": "채널 자격과 권리 확인 후 결정",
+    "related_when_available": {
+      "id": "B15",
+      "title": "파트너가 오른쪽에서 스매시할 때 전위가 먼저 좁힐 길 | 배드민턴 15"
+    }
+  },
+  "source": "https://www.orpingtonjuniors.com/coach_resources/docs/BWFLevel1Handbook.pdf#page=197",
+  "source_label": "BWF Coach Education Level 1 · PDF p. 197",
+  "topic": "복식 수비",
+  "cover_text": "둘 다 지켰는데 · 왜 가운데가 빌까?",
+  "caption_upload": "언어별 SRT 한 개, 타이밍 포함. VTT는 대체 파일.",
+  "thumbnail": "Studio에서 9:16 JPG 업로드. 메뉴가 없으면 YouTube 앱의 썸네일 수정에서 첫 제목 장면 선택."
+}

@@ -1,0 +1,80 @@
+{
+  "id": "T15",
+  "channel": "코트한수",
+  "playlist": "테니스",
+  "playlist_order": 15,
+  "batch": 4,
+  "directory": "Tennis/T15/",
+  "files": {
+    "video": "T15.mp4",
+    "cover": "T15.cover.jpg",
+    "captions": {
+      "ko": {
+        "srt": "T15.ko.srt",
+        "vtt": "T15.ko.vtt"
+      },
+      "en": {
+        "srt": "T15.en.srt",
+        "vtt": "T15.en.vtt"
+      }
+    }
+  },
+  "title": "스매시가 머리 뒤에서 맞을 때, 빈손으로 찾는 타점 | 테니스 15",
+  "description": "로브를 받을 때 공이 머리 뒤로 넘어간다면 빈손으로 먼저 잡아 보세요. 잡는 위치와 스매시를 맞히는 위치를 비교하는 연습입니다.\n\n오늘의 연습  ·  잡기 5번 치기 5번\n같은 앞쪽 타점에서 만나는지 확인\n\n참고 · USTA\nAI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트\n\n#테니스 #스매시 #코트한수",
+  "tags": [
+    "테니스 스매시",
+    "스매시",
+    "테니스 오버헤드",
+    "스매시 타점",
+    "테니스 레슨",
+    "테니스",
+    "Tennis",
+    "코트한수"
+  ],
+  "hashtags": [
+    "#테니스",
+    "#스매시",
+    "#코트한수"
+  ],
+  "pinned_comment": "다섯 번 잡고 다섯 번 쳤을 때, 스매시 타점이 잡을 때보다 뒤로 가나요?",
+  "translations": {
+    "en": {
+      "title": "Find Your Overhead Contact Point With Your Free Hand | Tennis 15",
+      "description": "Get behind the lob and catch it just in front with your free hand. Compare five catches and five overheads, hitting only when balanced.\n\nCOURT POINT  |  Tennis 15\nReference · USTA\nMade with AI · Korean narration · music · illustrations\n\n#Tennis #TennisTips #CourtPoint"
+    }
+  },
+  "suggested_settings": {
+    "visibility": "비공개",
+    "schedule": "예약 없음",
+    "audience": "아동용 아님 · 일반 동호인 대상",
+    "age_restriction": "없음",
+    "language": "한국어",
+    "title_language": "한국어",
+    "category": "스포츠",
+    "license": "표준 YouTube 라이선스",
+    "paid_promotion": "없음 · 협찬이 없는 원본 기준",
+    "ai_disclosure": "예",
+    "ai_details": "AI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트",
+    "caption_certification": "미국 TV 방영 이력 없음 · 이 프로젝트에서 새로 제작한 원본 기준",
+    "comments": "공개 전환 후 허용 · 기본 검토 · 인기순",
+    "likes": "표시",
+    "embedding": "허용",
+    "chapters": "사용 안 함",
+    "places": "사용 안 함",
+    "recording_location": "미입력",
+    "recording_date": "미입력",
+    "remix": "채널 기본값 확인",
+    "subscriber_notifications": "일괄 알림 없이 개별 공개 시 결정",
+    "monetization": "채널 자격과 권리 확인 후 결정",
+    "related_when_available": {
+      "id": "T19",
+      "title": "상대가 네트로 들어올 때, 단식에서 써 볼 세 가지 코스 | 테니스 19"
+    }
+  },
+  "source": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--tips-for-mastering-the-overhead.html",
+  "source_label": "USTA",
+  "topic": "스매시",
+  "cover_text": "스매시 타점이 · 머리 뒤로 가나요?",
+  "caption_upload": "언어별 SRT 한 개, 타이밍 포함. VTT는 대체 파일.",
+  "thumbnail": "Studio에서 9:16 JPG 업로드. 메뉴가 없으면 YouTube 앱의 썸네일 수정에서 첫 제목 장면 선택."
+}

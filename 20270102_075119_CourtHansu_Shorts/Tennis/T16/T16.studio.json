@@ -1,0 +1,80 @@
+{
+  "id": "T16",
+  "channel": "코트한수",
+  "playlist": "테니스",
+  "playlist_order": 16,
+  "batch": 4,
+  "directory": "Tennis/T16/",
+  "files": {
+    "video": "T16.mp4",
+    "cover": "T16.cover.jpg",
+    "captions": {
+      "ko": {
+        "srt": "T16.ko.srt",
+        "vtt": "T16.ko.vtt"
+      },
+      "en": {
+        "srt": "T16.en.srt",
+        "vtt": "T16.en.vtt"
+      }
+    }
+  },
+  "title": "복식에서 파트너가 밖으로 밀렸을 때, 전위가 메울 자리 | 테니스 16",
+  "description": "복식에서 파트너가 바깥으로 밀리면 둘 사이가 벌어집니다. 전위가 중앙을 메웠다가 복귀할 타이밍을 맞춰 보세요.\n\n오늘의 연습  ·  둘이 좌우 6회\n파트너를 따라가며 간격 맞추기\n\n참고 · LTA\nAI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트\n\n#테니스 #복식좌우이동 #코트한수",
+  "tags": [
+    "테니스 복식 좌우 이동",
+    "복식 좌우 이동",
+    "테니스 복식 포지션",
+    "복식 중앙 수비",
+    "테니스 레슨",
+    "테니스",
+    "Tennis",
+    "코트한수"
+  ],
+  "hashtags": [
+    "#테니스",
+    "#복식좌우이동",
+    "#코트한수"
+  ],
+  "pinned_comment": "파트너가 바깥에서 돌아올 때 두 사람의 간격도 처음처럼 돌아오나요?",
+  "translations": {
+    "en": {
+      "title": "Doubles: Close the Gap When Your Partner Is Pulled Wide | Tennis 16",
+      "description": "Shift toward your partner to protect the middle and move back as they recover. Match six side-to-side movements.\n\nCOURT POINT  |  Tennis 16\nReference · LTA\nMade with AI · Korean narration · music · illustrations\n\n#Tennis #TennisTips #CourtPoint"
+    }
+  },
+  "suggested_settings": {
+    "visibility": "비공개",
+    "schedule": "예약 없음",
+    "audience": "아동용 아님 · 일반 동호인 대상",
+    "age_restriction": "없음",
+    "language": "한국어",
+    "title_language": "한국어",
+    "category": "스포츠",
+    "license": "표준 YouTube 라이선스",
+    "paid_promotion": "없음 · 협찬이 없는 원본 기준",
+    "ai_disclosure": "예",
+    "ai_details": "AI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트",
+    "caption_certification": "미국 TV 방영 이력 없음 · 이 프로젝트에서 새로 제작한 원본 기준",
+    "comments": "공개 전환 후 허용 · 기본 검토 · 인기순",
+    "likes": "표시",
+    "embedding": "허용",
+    "chapters": "사용 안 함",
+    "places": "사용 안 함",
+    "recording_location": "미입력",
+    "recording_date": "미입력",
+    "remix": "채널 기본값 확인",
+    "subscriber_notifications": "일괄 알림 없이 개별 공개 시 결정",
+    "monetization": "채널 자격과 권리 확인 후 결정",
+    "related_when_available": {
+      "id": "T17",
+      "title": "복식 전위는 네트에 얼마나 붙어야 할까? 세 위치로 판단하기 | 테니스 17"
+    }
+  },
+  "source": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals/",
+  "source_label": "LTA",
+  "topic": "복식 좌우 이동",
+  "cover_text": "파트너가 밀리면 · 나는 어디로?",
+  "caption_upload": "언어별 SRT 한 개, 타이밍 포함. VTT는 대체 파일.",
+  "thumbnail": "Studio에서 9:16 JPG 업로드. 메뉴가 없으면 YouTube 앱의 썸네일 수정에서 첫 제목 장면 선택."
+}

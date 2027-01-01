@@ -1,0 +1,80 @@
+{
+  "id": "T01",
+  "channel": "코트한수",
+  "playlist": "테니스",
+  "playlist_order": 1,
+  "batch": 3,
+  "directory": "Tennis/T01/",
+  "files": {
+    "video": "T01.mp4",
+    "cover": "T01.cover.jpg",
+    "captions": {
+      "ko": {
+        "srt": "T01.ko.srt",
+        "vtt": "T01.ko.vtt"
+      },
+      "en": {
+        "srt": "T01.en.srt",
+        "vtt": "T01.en.vtt"
+      }
+    }
+  },
+  "title": "첫 서브 리턴, 공이 온 방향에 따라 두 곳만 노리세요 | 테니스 01",
+  "description": "첫 서브에 밀렸을 때는 리턴 목표를 두 곳으로 줄여 보세요. 바깥쪽은 대각선, 몸쪽과 T 서브는 넓은 중앙을 노리는 연습입니다.\n\n오늘의 연습  ·  리턴 10구 테스트\n와이드와 몸쪽을 섞어 목표 명중 수 세기\n\n참고 · USTA\nAI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트\n\n#테니스 #단식리턴 #코트한수",
+  "tags": [
+    "테니스 단식 리턴",
+    "단식 리턴",
+    "테니스 서브 리턴",
+    "와이드 서브",
+    "테니스 레슨",
+    "테니스",
+    "Tennis",
+    "코트한수"
+  ],
+  "hashtags": [
+    "#테니스",
+    "#단식리턴",
+    "#코트한수"
+  ],
+  "pinned_comment": "와이드와 몸쪽을 섞어 10개 받았다면, 정한 코스에 몇 개를 돌려보냈나요?",
+  "translations": {
+    "en": {
+      "title": "Two Targets for Returning a First Serve in Singles | Tennis 01",
+      "description": "Try crosscourt when pulled wide and the middle for body or T serves. Mix ten wide and body serves and count your targets hit.\n\nCOURT POINT  |  Tennis 01\nReference · USTA\nMade with AI · Korean narration · music · illustrations\n\n#Tennis #TennisTips #CourtPoint"
+    }
+  },
+  "suggested_settings": {
+    "visibility": "비공개",
+    "schedule": "예약 없음",
+    "audience": "아동용 아님 · 일반 동호인 대상",
+    "age_restriction": "없음",
+    "language": "한국어",
+    "title_language": "한국어",
+    "category": "스포츠",
+    "license": "표준 YouTube 라이선스",
+    "paid_promotion": "없음 · 협찬이 없는 원본 기준",
+    "ai_disclosure": "예",
+    "ai_details": "AI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트",
+    "caption_certification": "미국 TV 방영 이력 없음 · 이 프로젝트에서 새로 제작한 원본 기준",
+    "comments": "공개 전환 후 허용 · 기본 검토 · 인기순",
+    "likes": "표시",
+    "embedding": "허용",
+    "chapters": "사용 안 함",
+    "places": "사용 안 함",
+    "recording_location": "미입력",
+    "recording_date": "미입력",
+    "remix": "채널 기본값 확인",
+    "subscriber_notifications": "일괄 알림 없이 개별 공개 시 결정",
+    "monetization": "채널 자격과 권리 확인 후 결정",
+    "related_when_available": {
+      "id": "T10",
+      "title": "빠른 서브와 느린 서브, 리턴 스윙은 얼마나 달라야 할까? | 테니스 10"
+    }
+  },
+  "source": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-strategy--returning-first-and-second-serves.html",
+  "source_label": "USTA",
+  "topic": "단식 리턴",
+  "cover_text": "첫 서브 리턴 · 어디로 칠까?",
+  "caption_upload": "언어별 SRT 한 개, 타이밍 포함. VTT는 대체 파일.",
+  "thumbnail": "Studio에서 9:16 JPG 업로드. 메뉴가 없으면 YouTube 앱의 썸네일 수정에서 첫 제목 장면 선택."
+}

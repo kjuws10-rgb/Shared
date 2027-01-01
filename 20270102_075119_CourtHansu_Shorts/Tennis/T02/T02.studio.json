@@ -1,0 +1,80 @@
+{
+  "id": "T02",
+  "channel": "코트한수",
+  "playlist": "테니스",
+  "playlist_order": 2,
+  "batch": 3,
+  "directory": "Tennis/T02/",
+  "files": {
+    "video": "T02.mp4",
+    "cover": "T02.cover.jpg",
+    "captions": {
+      "ko": {
+        "srt": "T02.ko.srt",
+        "vtt": "T02.ko.vtt"
+      },
+      "en": {
+        "srt": "T02.en.srt",
+        "vtt": "T02.en.vtt"
+      }
+    }
+  },
+  "title": "포핸드 타점이 늦다면 바운드 전에 끝낼 일 | 테니스 02",
+  "description": "포핸드가 늦을 때는 공이 튀는 순간에 영상을 멈춰 보세요. 어깨가 돌아가 있는지, 몸과 공 사이가 충분한지 확인할 시간입니다.\n\n오늘의 연습  ·  옆에서 5구 촬영\n공이 튈 때 어깨가 돌았는지 확인\n\n참고 · LTA\nAI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트\n\n#테니스 #포핸드 #코트한수",
+  "tags": [
+    "테니스 포핸드",
+    "포핸드",
+    "테니스 포핸드 타점",
+    "유닛턴",
+    "테니스 레슨",
+    "테니스",
+    "Tennis",
+    "코트한수"
+  ],
+  "hashtags": [
+    "#테니스",
+    "#포핸드",
+    "#코트한수"
+  ],
+  "pinned_comment": "포핸드 5개를 옆에서 찍어 보면 바운드 전에 어깨가 몇 번 돌아가 있나요?",
+  "translations": {
+    "en": {
+      "title": "Late on the Forehand? Check Before the Bounce | Tennis 02",
+      "description": "Turn the shoulders before the bounce, leave space and meet the ball out in front. Film five forehands from the side.\n\nCOURT POINT  |  Tennis 02\nReference · LTA\nMade with AI · Korean narration · music · illustrations\n\n#Tennis #TennisTips #CourtPoint"
+    }
+  },
+  "suggested_settings": {
+    "visibility": "비공개",
+    "schedule": "예약 없음",
+    "audience": "아동용 아님 · 일반 동호인 대상",
+    "age_restriction": "없음",
+    "language": "한국어",
+    "title_language": "한국어",
+    "category": "스포츠",
+    "license": "표준 YouTube 라이선스",
+    "paid_promotion": "없음 · 협찬이 없는 원본 기준",
+    "ai_disclosure": "예",
+    "ai_details": "AI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트",
+    "caption_certification": "미국 TV 방영 이력 없음 · 이 프로젝트에서 새로 제작한 원본 기준",
+    "comments": "공개 전환 후 허용 · 기본 검토 · 인기순",
+    "likes": "표시",
+    "embedding": "허용",
+    "chapters": "사용 안 함",
+    "places": "사용 안 함",
+    "recording_location": "미입력",
+    "recording_date": "미입력",
+    "remix": "채널 기본값 확인",
+    "subscriber_notifications": "일괄 알림 없이 개별 공개 시 결정",
+    "monetization": "채널 자격과 권리 확인 후 결정",
+    "related_when_available": {
+      "id": "T05",
+      "title": "공까지 갔는데 몸이 붙는다면 발걸음을 두 번 바꿔 보세요 | 테니스 05"
+    }
+  },
+  "source": "https://www.lta.org.uk/play/tennis-tips-and-techniques/how-to-play-a-tennis-forehand/",
+  "source_label": "LTA",
+  "topic": "포핸드",
+  "cover_text": "포핸드가 늘 · 한 박자 늦나요?",
+  "caption_upload": "언어별 SRT 한 개, 타이밍 포함. VTT는 대체 파일.",
+  "thumbnail": "Studio에서 9:16 JPG 업로드. 메뉴가 없으면 YouTube 앱의 썸네일 수정에서 첫 제목 장면 선택."
+}

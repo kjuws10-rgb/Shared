@@ -1,0 +1,80 @@
+{
+  "id": "B07",
+  "channel": "코트한수",
+  "playlist": "배드민턴",
+  "playlist_order": 7,
+  "batch": 1,
+  "directory": "Badminton/B07/",
+  "files": {
+    "video": "B07.mp4",
+    "cover": "B07.cover.jpg",
+    "captions": {
+      "ko": {
+        "srt": "B07.ko.srt",
+        "vtt": "B07.ko.vtt"
+      },
+      "en": {
+        "srt": "B07.en.srt",
+        "vtt": "B07.en.vtt"
+      }
+    }
+  },
+  "title": "스매시가 길고 평평하다면 셔틀보다 먼저 뒤로 가세요 | 배드민턴 07",
+  "description": "스매시가 길고 평평하다면 셔틀이 떨어질 자리보다 먼저 뒤로 이동해 보세요. 옆에서 보면 타점이 잘 드러납니다.\n\n오늘의 연습  ·  반 스매시 5개\n옆에서 촬영해 어깨와 타점 비교\n\n참고 · BWF Shuttle Time · PDF p. 80\nAI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트\n\n#배드민턴 #스매시타점 #코트한수",
+  "tags": [
+    "배드민턴 스매시 타점",
+    "스매시 타점",
+    "배드민턴 스매싱",
+    "오버헤드 타점",
+    "배드민턴 레슨",
+    "배드민턴",
+    "Badminton",
+    "코트한수"
+  ],
+  "hashtags": [
+    "#배드민턴",
+    "#스매시타점",
+    "#코트한수"
+  ],
+  "pinned_comment": "반 스매시를 옆에서 찍어 보면 셔틀이 어깨 앞에 있나요, 바로 위에 있나요?",
+  "translations": {
+    "en": {
+      "title": "Smash Too Flat? Get Behind the Shuttle Earlier | Badminton 07",
+      "description": "Move behind the shuttle and make contact high and slightly in front of the racket shoulder. Film five half-smashes from the side.\n\nCOURT POINT  |  Badminton 07\nReference · BWF Shuttle Time · PDF p. 80\nMade with AI · Korean narration · music · illustrations\n\n#Badminton #BadmintonTips #CourtPoint"
+    }
+  },
+  "suggested_settings": {
+    "visibility": "비공개",
+    "schedule": "예약 없음",
+    "audience": "아동용 아님 · 일반 동호인 대상",
+    "age_restriction": "없음",
+    "language": "한국어",
+    "title_language": "한국어",
+    "category": "스포츠",
+    "license": "표준 YouTube 라이선스",
+    "paid_promotion": "없음 · 협찬이 없는 원본 기준",
+    "ai_disclosure": "예",
+    "ai_details": "AI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트",
+    "caption_certification": "미국 TV 방영 이력 없음 · 이 프로젝트에서 새로 제작한 원본 기준",
+    "comments": "공개 전환 후 허용 · 기본 검토 · 인기순",
+    "likes": "표시",
+    "embedding": "허용",
+    "chapters": "사용 안 함",
+    "places": "사용 안 함",
+    "recording_location": "미입력",
+    "recording_date": "미입력",
+    "remix": "채널 기본값 확인",
+    "subscriber_notifications": "일괄 알림 없이 개별 공개 시 결정",
+    "monetization": "채널 자격과 권리 확인 후 결정",
+    "related_when_available": {
+      "id": "B16",
+      "title": "복식 스매시, 힘을 더 쓰기 전에 비교할 두 코스 | 배드민턴 16"
+    }
+  },
+  "source": "https://badminton.gr/wp-content/uploads/2025/11/Shuttle-Time-Manual.pdf#page=80",
+  "source_label": "BWF Shuttle Time · PDF p. 80",
+  "topic": "스매시 타점",
+  "cover_text": "스매시가 왜 · 밑으로 안 꽂힐까?",
+  "caption_upload": "언어별 SRT 한 개, 타이밍 포함. VTT는 대체 파일.",
+  "thumbnail": "Studio에서 9:16 JPG 업로드. 메뉴가 없으면 YouTube 앱의 썸네일 수정에서 첫 제목 장면 선택."
+}

@@ -1,0 +1,80 @@
+{
+  "id": "B08",
+  "channel": "코트한수",
+  "playlist": "배드민턴",
+  "playlist_order": 8,
+  "batch": 1,
+  "directory": "Badminton/B08/",
+  "files": {
+    "video": "B08.mp4",
+    "cover": "B08.cover.jpg",
+    "captions": {
+      "ko": {
+        "srt": "B08.ko.srt",
+        "vtt": "B08.ko.vtt"
+      },
+      "en": {
+        "srt": "B08.en.srt",
+        "vtt": "B08.en.vtt"
+      }
+    }
+  },
+  "title": "몸으로 오는 스매시를 빈 곳에 돌려놓는 백핸드 블록 | 배드민턴 08",
+  "description": "몸으로 들어오는 스매시에는 팔꿈치가 움직일 공간이 필요합니다. 상대 앞이 비었다면 짧은 블록을 연습해 보세요.\n\n오늘의 연습  ·  약한 스매시로 6번\n허리 쪽으로 받아 앞줄 안에 놓기\n\n참고 · BWF Shuttle Time · PDF p. 81\nAI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트\n\n#배드민턴 #백핸드블록 #코트한수",
+  "tags": [
+    "배드민턴 백핸드 블록",
+    "백핸드 블록",
+    "배드민턴 스매시 수비",
+    "백핸드 리시브",
+    "배드민턴 레슨",
+    "배드민턴",
+    "Badminton",
+    "코트한수"
+  ],
+  "hashtags": [
+    "#배드민턴",
+    "#백핸드블록",
+    "#코트한수"
+  ],
+  "pinned_comment": "몸 쪽 스매시를 받을 때 가장 자주 놓치는 건 준비 자세인가요, 라켓 면의 각도인가요?",
+  "translations": {
+    "en": {
+      "title": "Block a Body Smash With Your Backhand | Badminton 08",
+      "description": "Keep your elbow in front and use a short block if the forecourt is open. Try to land six gentle returns between the net and short service line.\n\nCOURT POINT  |  Badminton 08\nReference · BWF Shuttle Time · PDF p. 81\nMade with AI · Korean narration · music · illustrations\n\n#Badminton #BadmintonTips #CourtPoint"
+    }
+  },
+  "suggested_settings": {
+    "visibility": "비공개",
+    "schedule": "예약 없음",
+    "audience": "아동용 아님 · 일반 동호인 대상",
+    "age_restriction": "없음",
+    "language": "한국어",
+    "title_language": "한국어",
+    "category": "스포츠",
+    "license": "표준 YouTube 라이선스",
+    "paid_promotion": "없음 · 협찬이 없는 원본 기준",
+    "ai_disclosure": "예",
+    "ai_details": "AI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트",
+    "caption_certification": "미국 TV 방영 이력 없음 · 이 프로젝트에서 새로 제작한 원본 기준",
+    "comments": "공개 전환 후 허용 · 기본 검토 · 인기순",
+    "likes": "표시",
+    "embedding": "허용",
+    "chapters": "사용 안 함",
+    "places": "사용 안 함",
+    "recording_location": "미입력",
+    "recording_date": "미입력",
+    "remix": "채널 기본값 확인",
+    "subscriber_notifications": "일괄 알림 없이 개별 공개 시 결정",
+    "monetization": "채널 자격과 권리 확인 후 결정",
+    "related_when_available": {
+      "id": "B20",
+      "title": "둘이서 하는 반 코트 랠리 훈련, 로빙부터 블록까지 연결하기 | 배드민턴 20"
+    }
+  },
+  "source": "https://badminton.gr/wp-content/uploads/2025/11/Shuttle-Time-Manual.pdf#page=81",
+  "source_label": "BWF Shuttle Time · PDF p. 81",
+  "topic": "백핸드 블록",
+  "cover_text": "몸 쪽 스매시 · 어떻게 받을까?",
+  "caption_upload": "언어별 SRT 한 개, 타이밍 포함. VTT는 대체 파일.",
+  "thumbnail": "Studio에서 9:16 JPG 업로드. 메뉴가 없으면 YouTube 앱의 썸네일 수정에서 첫 제목 장면 선택."
+}

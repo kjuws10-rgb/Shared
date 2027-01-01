@@ -1,0 +1,80 @@
+{
+  "id": "B03",
+  "channel": "코트한수",
+  "playlist": "배드민턴",
+  "playlist_order": 3,
+  "batch": 1,
+  "directory": "Badminton/B03/",
+  "files": {
+    "video": "B03.mp4",
+    "cover": "B03.cover.jpg",
+    "captions": {
+      "ko": {
+        "srt": "B03.ko.srt",
+        "vtt": "B03.ko.vtt"
+      },
+      "en": {
+        "srt": "B03.en.srt",
+        "vtt": "B03.en.vtt"
+      }
+    }
+  },
+  "title": "복식 리시브를 앞사람에게 자꾸 뺏긴다면, 옆줄로 푸시 | 배드민턴 03",
+  "description": "복식 리시브가 상대 전위에게 자꾸 잡힌다면 앞뒤 두 사람 사이, 옆줄 쪽 빈 곳을 찾아보세요.\n\n오늘의 연습  ·  양쪽 푸시 5개씩\n바깥 두 줄 사이에 몇 개 들어갔나요?\n\n참고 · Badminton Bible\nAI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트\n\n#배드민턴 #푸시리시브 #코트한수",
+  "tags": [
+    "배드민턴 푸시 리시브",
+    "푸시 리시브",
+    "복식 리시브",
+    "배드민턴 푸시",
+    "배드민턴 레슨",
+    "배드민턴",
+    "Badminton",
+    "코트한수"
+  ],
+  "hashtags": [
+    "#배드민턴",
+    "#푸시리시브",
+    "#코트한수"
+  ],
+  "pinned_comment": "왼쪽과 오른쪽에 5개씩 밀어보면 어느 쪽이 앞사람을 더 잘 지나가나요?",
+  "translations": {
+    "en": {
+      "title": "A Doubles Return That Gets Past the Net Player | Badminton 03",
+      "description": "Step in with the racket in front and push past the front player into the gap near the sideline. Try five on each side.\n\nCOURT POINT  |  Badminton 03\nReference · Badminton Bible\nMade with AI · Korean narration · music · illustrations\n\n#Badminton #BadmintonTips #CourtPoint"
+    }
+  },
+  "suggested_settings": {
+    "visibility": "비공개",
+    "schedule": "예약 없음",
+    "audience": "아동용 아님 · 일반 동호인 대상",
+    "age_restriction": "없음",
+    "language": "한국어",
+    "title_language": "한국어",
+    "category": "스포츠",
+    "license": "표준 YouTube 라이선스",
+    "paid_promotion": "없음 · 협찬이 없는 원본 기준",
+    "ai_disclosure": "예",
+    "ai_details": "AI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트",
+    "caption_certification": "미국 TV 방영 이력 없음 · 이 프로젝트에서 새로 제작한 원본 기준",
+    "comments": "공개 전환 후 허용 · 기본 검토 · 인기순",
+    "likes": "표시",
+    "embedding": "허용",
+    "chapters": "사용 안 함",
+    "places": "사용 안 함",
+    "recording_location": "미입력",
+    "recording_date": "미입력",
+    "remix": "채널 기본값 확인",
+    "subscriber_notifications": "일괄 알림 없이 개별 공개 시 결정",
+    "monetization": "채널 자격과 권리 확인 후 결정",
+    "related_when_available": {
+      "id": "B13",
+      "title": "숏 서브 다음 공, 서버와 파트너가 맡을 자리 나누기 | 배드민턴 13"
+    }
+  },
+  "source": "https://www.badmintonbible.com/shots/serve-and-return/serve-return/low/basic-push",
+  "source_label": "Badminton Bible",
+  "topic": "푸시 리시브",
+  "cover_text": "리시브가 자꾸 · 앞에서 끊긴다면?",
+  "caption_upload": "언어별 SRT 한 개, 타이밍 포함. VTT는 대체 파일.",
+  "thumbnail": "Studio에서 9:16 JPG 업로드. 메뉴가 없으면 YouTube 앱의 썸네일 수정에서 첫 제목 장면 선택."
+}

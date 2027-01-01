@@ -1,0 +1,80 @@
+{
+  "id": "T06",
+  "channel": "코트한수",
+  "playlist": "테니스",
+  "playlist_order": 6,
+  "batch": 3,
+  "directory": "Tennis/T06/",
+  "files": {
+    "video": "T06.mp4",
+    "cover": "T06.cover.jpg",
+    "captions": {
+      "ko": {
+        "srt": "T06.ko.srt",
+        "vtt": "T06.ko.vtt"
+      },
+      "en": {
+        "srt": "T06.en.srt",
+        "vtt": "T06.en.vtt"
+      }
+    }
+  },
+  "title": "네트에 걸리거나 길게 나갈 때, 톱스핀으로 높이 바꾸기 | 테니스 06",
+  "description": "네트에 걸리는 공과 길게 벗어나는 공을 따로 세어 보세요. 라켓이 공 아래에서 출발하는지 확인하며 회전을 연습합니다.\n\n오늘의 연습  ·  톱스핀 10구\n네트와 베이스라인 실수를 따로 기록\n\n참고 · USTA\nAI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트\n\n#테니스 #톱스핀 #코트한수",
+  "tags": [
+    "테니스 톱스핀",
+    "톱스핀",
+    "탑스핀",
+    "테니스 회전",
+    "테니스 레슨",
+    "테니스",
+    "Tennis",
+    "코트한수"
+  ],
+  "hashtags": [
+    "#테니스",
+    "#톱스핀",
+    "#코트한수"
+  ],
+  "pinned_comment": "톱스핀 10개 중 네트에 걸린 공과 길게 나간 공, 어느 쪽이 더 많았나요?",
+  "translations": {
+    "en": {
+      "title": "Add Topspin Without Losing Net Clearance | Tennis 06",
+      "description": "Start below the ball and brush forward and up. Aim beyond the service line. In ten attempts, count net errors and long misses separately.\n\nCOURT POINT  |  Tennis 06\nReference · USTA\nMade with AI · Korean narration · music · illustrations\n\n#Tennis #TennisTips #CourtPoint"
+    }
+  },
+  "suggested_settings": {
+    "visibility": "비공개",
+    "schedule": "예약 없음",
+    "audience": "아동용 아님 · 일반 동호인 대상",
+    "age_restriction": "없음",
+    "language": "한국어",
+    "title_language": "한국어",
+    "category": "스포츠",
+    "license": "표준 YouTube 라이선스",
+    "paid_promotion": "없음 · 협찬이 없는 원본 기준",
+    "ai_disclosure": "예",
+    "ai_details": "AI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트",
+    "caption_certification": "미국 TV 방영 이력 없음 · 이 프로젝트에서 새로 제작한 원본 기준",
+    "comments": "공개 전환 후 허용 · 기본 검토 · 인기순",
+    "likes": "표시",
+    "embedding": "허용",
+    "chapters": "사용 안 함",
+    "places": "사용 안 함",
+    "recording_location": "미입력",
+    "recording_date": "미입력",
+    "remix": "채널 기본값 확인",
+    "subscriber_notifications": "일괄 알림 없이 개별 공개 시 결정",
+    "monetization": "채널 자격과 권리 확인 후 결정",
+    "related_when_available": {
+      "id": "T04",
+      "title": "랠리 첫 공을 대각선으로 보내는 두 가지 이유 | 테니스 04"
+    }
+  },
+  "source": "https://www.usta.com/en/home/improve/tips-and-instruction/national/improve-your-tennis-game--a-quick-tip-for-creating-topspin.html",
+  "source_label": "USTA",
+  "topic": "톱스핀",
+  "cover_text": "걸리거나 길거나 · 중간은 없나요?",
+  "caption_upload": "언어별 SRT 한 개, 타이밍 포함. VTT는 대체 파일.",
+  "thumbnail": "Studio에서 9:16 JPG 업로드. 메뉴가 없으면 YouTube 앱의 썸네일 수정에서 첫 제목 장면 선택."
+}

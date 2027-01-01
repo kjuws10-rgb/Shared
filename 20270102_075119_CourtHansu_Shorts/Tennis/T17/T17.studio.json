@@ -1,0 +1,79 @@
+{
+  "id": "T17",
+  "channel": "코트한수",
+  "playlist": "테니스",
+  "playlist_order": 17,
+  "batch": 4,
+  "directory": "Tennis/T17/",
+  "files": {
+    "video": "T17.mp4",
+    "cover": "T17.cover.jpg",
+    "captions": {
+      "ko": {
+        "srt": "T17.ko.srt",
+        "vtt": "T17.ko.vtt"
+      },
+      "en": {
+        "srt": "T17.en.srt",
+        "vtt": "T17.en.vtt"
+      }
+    }
+  },
+  "title": "복식 전위는 네트에 얼마나 붙어야 할까? 세 위치로 판단하기 | 테니스 17",
+  "description": "복식 전위의 출발점을 서비스 박스 가운데로 정하고, 어느 쪽이 밀리고 있는지에 따라 네트와의 거리를 바꿔 보세요.\n\n오늘의 연습  ·  세 가지 구호 훈련\n중립·공격·수비를 듣고 9번 자리 잡기\n\n참고 · LTA\nAI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트\n\n#테니스 #복식전위 #코트한수",
+  "tags": [
+    "테니스 복식 전위",
+    "복식 전위",
+    "네트 포지션",
+    "테니스 레슨",
+    "테니스",
+    "Tennis",
+    "코트한수"
+  ],
+  "hashtags": [
+    "#테니스",
+    "#복식전위",
+    "#코트한수"
+  ],
+  "pinned_comment": "중립, 공격, 수비 중 전위가 앞으로 갈지 뒤로 갈지 가장 헷갈리는 순간은 언제인가요?",
+  "translations": {
+    "en": {
+      "title": "Three Positions for the Net Player in Doubles | Tennis 17",
+      "description": "Start near mid-box, move closer when attacking and drop toward the service line when defending. Respond to nine mixed calls.\n\nCOURT POINT  |  Tennis 17\nReference · LTA\nMade with AI · Korean narration · music · illustrations\n\n#Tennis #TennisTips #CourtPoint"
+    }
+  },
+  "suggested_settings": {
+    "visibility": "비공개",
+    "schedule": "예약 없음",
+    "audience": "아동용 아님 · 일반 동호인 대상",
+    "age_restriction": "없음",
+    "language": "한국어",
+    "title_language": "한국어",
+    "category": "스포츠",
+    "license": "표준 YouTube 라이선스",
+    "paid_promotion": "없음 · 협찬이 없는 원본 기준",
+    "ai_disclosure": "예",
+    "ai_details": "AI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트",
+    "caption_certification": "미국 TV 방영 이력 없음 · 이 프로젝트에서 새로 제작한 원본 기준",
+    "comments": "공개 전환 후 허용 · 기본 검토 · 인기순",
+    "likes": "표시",
+    "embedding": "허용",
+    "chapters": "사용 안 함",
+    "places": "사용 안 함",
+    "recording_location": "미입력",
+    "recording_date": "미입력",
+    "remix": "채널 기본값 확인",
+    "subscriber_notifications": "일괄 알림 없이 개별 공개 시 결정",
+    "monetization": "채널 자격과 권리 확인 후 결정",
+    "related_when_available": {
+      "id": "T16",
+      "title": "복식에서 파트너가 밖으로 밀렸을 때, 전위가 메울 자리 | 테니스 16"
+    }
+  },
+  "source": "https://www.lta.org.uk/play/tennis-tips-and-techniques/essential-doubles-tactics-and-hand-signals/",
+  "source_label": "LTA",
+  "topic": "복식 전위",
+  "cover_text": "전위는 무조건 · 네트에 붙을까?",
+  "caption_upload": "언어별 SRT 한 개, 타이밍 포함. VTT는 대체 파일.",
+  "thumbnail": "Studio에서 9:16 JPG 업로드. 메뉴가 없으면 YouTube 앱의 썸네일 수정에서 첫 제목 장면 선택."
+}

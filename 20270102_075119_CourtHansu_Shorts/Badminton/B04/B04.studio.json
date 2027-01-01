@@ -1,0 +1,80 @@
+{
+  "id": "B04",
+  "channel": "코트한수",
+  "playlist": "배드민턴",
+  "playlist_order": 4,
+  "batch": 1,
+  "directory": "Badminton/B04/",
+  "files": {
+    "video": "B04.mp4",
+    "cover": "B04.cover.jpg",
+    "captions": {
+      "ko": {
+        "srt": "B04.ko.srt",
+        "vtt": "B04.ko.vtt"
+      },
+      "en": {
+        "srt": "B04.en.srt",
+        "vtt": "B04.en.vtt"
+      }
+    }
+  },
+  "title": "첫발이 늦을 때, 스플릿 스텝은 언제 착지할까? | 배드민턴 04",
+  "description": "첫발이 늦을 때는 어디로 뛸지보다 언제 착지하는지 살펴보세요. 상대 타격 직후가 기준입니다.\n\n오늘의 연습  ·  짝과 신호 맞추기\n짝이 가리킨 쪽으로 첫발만 8번\n\n참고 · Badminton England · PDF p. 3\nAI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트\n\n#배드민턴 #스플릿스텝 #코트한수",
+  "tags": [
+    "배드민턴 스플릿 스텝",
+    "스플릿 스텝",
+    "배드민턴 풋워크",
+    "스플릿스텝 타이밍",
+    "배드민턴 레슨",
+    "배드민턴",
+    "Badminton",
+    "코트한수"
+  ],
+  "hashtags": [
+    "#배드민턴",
+    "#스플릿스텝",
+    "#코트한수"
+  ],
+  "pinned_comment": "첫발이 늦은 영상을 천천히 보면, 상대가 칠 때 두 발이 이미 땅에 붙어 있나요?",
+  "translations": {
+    "en": {
+      "title": "Badminton Split Step: When Should You Land? | Badminton 04",
+      "description": "Make a small hop just before contact and land just after your opponent hits. Follow a partner’s signal for eight first steps.\n\nCOURT POINT  |  Badminton 04\nReference · Badminton England · PDF p. 3\nMade with AI · Korean narration · music · illustrations\n\n#Badminton #BadmintonTips #CourtPoint"
+    }
+  },
+  "suggested_settings": {
+    "visibility": "비공개",
+    "schedule": "예약 없음",
+    "audience": "아동용 아님 · 일반 동호인 대상",
+    "age_restriction": "없음",
+    "language": "한국어",
+    "title_language": "한국어",
+    "category": "스포츠",
+    "license": "표준 YouTube 라이선스",
+    "paid_promotion": "없음 · 협찬이 없는 원본 기준",
+    "ai_disclosure": "예",
+    "ai_details": "AI 활용 · 한국어 가상 음성 · 배경음악 · 일러스트",
+    "caption_certification": "미국 TV 방영 이력 없음 · 이 프로젝트에서 새로 제작한 원본 기준",
+    "comments": "공개 전환 후 허용 · 기본 검토 · 인기순",
+    "likes": "표시",
+    "embedding": "허용",
+    "chapters": "사용 안 함",
+    "places": "사용 안 함",
+    "recording_location": "미입력",
+    "recording_date": "미입력",
+    "remix": "채널 기본값 확인",
+    "subscriber_notifications": "일괄 알림 없이 개별 공개 시 결정",
+    "monetization": "채널 자격과 권리 확인 후 결정",
+    "related_when_available": {
+      "id": "B12",
+      "title": "네트 앞에서 휘청일 때, 런지 발끝과 무릎 방향 확인하기 | 배드민턴 12"
+    }
+  },
+  "source": "https://images.gc.badmintonenglandservices.co.uk/448110e0-7aaf-11f0-9c36-1577a1c24d46.pdf#page=3",
+  "source_label": "Badminton England · PDF p. 3",
+  "topic": "스플릿 스텝",
+  "cover_text": "첫발이 늦다면 · 착지부터 맞춰요",
+  "caption_upload": "언어별 SRT 한 개, 타이밍 포함. VTT는 대체 파일.",
+  "thumbnail": "Studio에서 9:16 JPG 업로드. 메뉴가 없으면 YouTube 앱의 썸네일 수정에서 첫 제목 장면 선택."
+}
